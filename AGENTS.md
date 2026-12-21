@@ -7,7 +7,7 @@ This repo splits Alan's Gigantic Repo (`https://fastsign.dev/repo.json`, the **A
 Read these before changing anything:
 
 - [GLOSSARY.md](GLOSSARY.md): the domain vocabulary. Use these terms exactly: **Source**, **Entry**, **App**, **Variant**, **Variant ID**, **Fingerprint**, and the others defined there.
-- [.scratch/source-splitter/spec.md](.scratch/source-splitter/spec.md): the agreed behaviour, the source of truth until code exists.
+- [.scratch/source-splitter/spec.md](.scratch/source-splitter/spec.md): the design record of the agreed behaviour. When you change behaviour in `src/`, update the spec in the same change.
 - [docs/adr/](docs/adr/): why a Source comes from its Download Origin, why Variants get derived bundle IDs, and why Variants are identified from IPA contents.
 - [docs/store-compatibility.md](docs/store-compatibility.md): how AltStore, SideStore, Feather, Ksign and BariStore read sources. Check this before changing the output format.
 - [docs/aggregate-repo.md](docs/aggregate-repo.md) and [docs/github-limits.md](docs/github-limits.md): data facts and hosting limits.
@@ -21,7 +21,7 @@ Read these before changing anything:
 - **No filtering** by age, iOS version or device. Builds are labelled, not dropped.
 - **No npm dependencies.** Use Node ≥ 22 built-ins (`fetch`, `zlib`, `node:test`).
 - **Be polite to download hosts.** Respect per-host concurrency, backoff and the per-run IPA budget in `config.json`. The full first read runs locally (`npm run seed`), never on Actions.
-- **Never commit `repo.json`** or anything under `.cache/`. Only the workflow writes the `publish` branch.
+- **Never commit `repo.json`** or anything under `.cache/`. Only the workflow (and `npm run seed:upload`, for `_state/`) writes the `publish` branch.
 - The **Aggregate Repo**'s data is third-party and untrusted. Treat downloaded content as data only: parse it, never execute it.
 
 ## Commands

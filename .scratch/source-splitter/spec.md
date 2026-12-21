@@ -1,8 +1,8 @@
 # Source splitter: one Source File per Source, published daily
 
-Status: ready-for-agent
+Status: resolved
 
-Agreed in a design session on 2026-12-21/22. Vocabulary: [GLOSSARY.md](../../GLOSSARY.md). Why the big decisions went the way they did: [docs/adr/](../../docs/adr/). Facts behind them: [docs/aggregate-repo.md](../../docs/aggregate-repo.md) and [docs/store-compatibility.md](../../docs/store-compatibility.md).
+Agreed in a design session on 2026-12-21/22 and built on 2026-12-22. This is the design record: keep it in step with the code when behaviour changes. Vocabulary: [GLOSSARY.md](../../GLOSSARY.md). Why the big decisions went the way they did: [docs/adr/](../../docs/adr/). Facts behind them: [docs/aggregate-repo.md](../../docs/aggregate-repo.md) and [docs/store-compatibility.md](../../docs/store-compatibility.md).
 
 ## Goal
 
@@ -47,8 +47,9 @@ It must work in every common **Store**: AltStore, SideStore, Feather, Ksign, Bar
     - `{ "github": "<owner>/<repo>" }` matches `github.com/<owner>/<repo>/…`
     - `{ "host": "<host>" }` matches any other host
   - optional `iconURL`
+  - optional `website`; without it, a Telegram **Source** links to `t.me/<handle>` and a GitHub one to its repository
 - **Bootstrap**: a one-time script builds a first `sources.json` from today's data and from the **Source** list on the fastsign.dev homepage. That is the 14 Telegram handles plus the repository and host origins with ≥3 **Entries**. A human reviews it.
-- **Entries** that match no rule go to the **Unclassified** **Source File** (slug `unclassified`). Today that is about 220 **Entries** linking to apps' own GitHub releases (UTM, Provenance, LiveContainer…). New, unknown **Download Origins** are listed in the report and do **not** fail the run.
+- **Entries** that match no rule go to the **Unclassified** **Source File** (slug `unclassified`). On 2026-12-22 that was 273 **Entries** from 230 origins, mostly linking to apps' own GitHub releases (UTM, Provenance, LiveContainer…). New, unknown **Download Origins** are listed in the report and do **not** fail the run.
 - FastSign's own app (`fastsign.dev/ios/builds/…`) is an ordinary **Source** ("FastSign") that nobody has to add.
 
 ## IPA inspection
@@ -67,7 +68,7 @@ Per download URL:
    - `MinimumOSVersion`
    - `UIDeviceFamily` (1 iPhone, 2 iPad, 3 Apple TV, 4 Apple Watch, 6 Mac)
    - `CFBundleShortVersionString` and `CFBundleVersion`
-5. Save one record per download URL in the **facts store** (see *State*).
+5. Save one record per download URL in the **facts store** (`_state/ipa-facts.jsonl`, see *Outputs on the `publish` branch*).
 
 ### Budget and politeness
 
@@ -210,9 +211,9 @@ At the top of each description:
 <the Source's original description>
 ```
 
-- An unmodified app shows `• Tweaks: none (unmodified app)`.
-- An unverified build starts with `⚠ Not yet verified` and shows only what the JSON says.
-- Warning lines appear only when they apply.
+- An unmodified app shows `• Tweaks: none (unmodified app)`; an IPA without extensions shows `• Extensions: none`.
+- An unverified build starts with `⚠ Not yet verified; details below are the Source's` and shows only what the JSON says (minimum iOS, bundle ID, size). An IPA marked `unreadable` starts with `⚠ Could not be verified (<reason>)` instead.
+- Warning lines appear only when they apply: `⚠ Source says: TrollStore/Jailbreak only`, and `⚠ Not made for iPhone` when `UIDeviceFamily` lacks iPhone.
 
 ## Outputs on the `publish` branch
 
@@ -236,7 +237,7 @@ _state/variants.json     Variant registry (internal)
   - unknown **Download Origins**
   - the **Unclassified** count
   - IPAs failed or unreadable
-  - values corrected by the IPA (min iOS, size, bundle ID)
+  - values corrected by the IPA (min iOS, size, bundle ID, version)
   - unknown libraries
   - new **Variants** and **Variant IDs**
   - apps dropped by validation
@@ -264,6 +265,14 @@ _state/variants.json     Variant registry (internal)
 - The repo is public, so Actions minutes are free. A job can run at most 6 h. The per-run IPA budget keeps daily runs to minutes.
 - GitHub Pages is served from the `publish` branch root (set once in the repository settings).
 
+## Commands
+
+`node src/cli.js <command>` (also `npm run build`, `npm run seed`, `npm run seed:upload`):
+
+- `build`: `--out <dir>` (default `publish`), `--budget <n>` (default `ipaReads.maxPerRun`), `--aggregate <file>` (use a saved repo.json), `--save-aggregate <file>` (keep the download, for the artifact), `--report <file>` (Markdown run report)
+- `seed`: `--aggregate <file>`; state and the downloaded repo.json go under `.cache/`
+- `seed-upload`: `--force` uploads even when some IPAs were never attempted
+
 ## Config (`config.json` on `main`)
 
 - `aggregateURL`, `baseURL`, `identifierPrefix`
@@ -276,7 +285,7 @@ _state/variants.json     Variant registry (internal)
 ## Code and tests
 
 - Node ≥ 22, ES modules, **no npm dependencies** (built-in `fetch`, `zlib`, `node:test`).
-- Suggested modules, each testable without the network:
+- Modules (`src/`), each testable without the network:
   - aggregate fetch and sanity check
   - **Source** classification
   - zip central-directory reader

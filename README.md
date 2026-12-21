@@ -4,7 +4,7 @@ Splits **Alan's Gigantic Repo** ([fastsign.dev](https://fastsign.dev), `repo.jso
 
 The files are rebuilt every day by GitHub Actions and published to the `publish` branch, which is served with GitHub Pages.
 
-> **Status:** design complete, code not written yet. The full spec is in [`.scratch/source-splitter/spec.md`](.scratch/source-splitter/spec.md).
+> **Status:** built and tested. Not live yet: it is waiting on the first full IPA read (`npm run seed`), GitHub Pages setup and the first workflow run. The design record is [`.scratch/source-splitter/spec.md`](.scratch/source-splitter/spec.md).
 
 > **Disclaimer:** every app and download link comes from third-party Sources through the Aggregate Repo. This project doesn't host IPAs and doesn't vouch for any Source. Which Sources to trust is your decision.
 
@@ -46,13 +46,13 @@ The vocabulary is in [GLOSSARY.md](GLOSSARY.md). The reasons behind the big deci
 | Path | What |
 |---|---|
 | `config.json` | Settings: Aggregate Repo URL, `baseURL`, `identifierPrefix`, IPA-reading limits, library ignore list, maker names |
-| `sources.json` | Source mapping, maintained by hand: slug, name, kind, matching rules, Variant overrides *(created during implementation)* |
-| `src/`, `test/` | Code and tests *(to be written)* |
-| `.github/workflows/publish.yml` | Daily build and publish *(to be written)* |
+| `sources.json` | Source mapping, maintained by hand: slug, name, kind, matching rules, Variant overrides |
+| `src/`, `test/` | Code and tests (`npm test`) |
+| `.github/workflows/publish.yml` | Daily build and publish |
 | `docs/` | ADRs, Store research, data notes, GitHub limits |
-| `.scratch/` | Specs and parked ideas (local issue tracker) |
+| `.scratch/` | Design spec, open tickets and parked ideas (local issue tracker) |
 
-The `publish` branch is written only by the workflow. It holds `index.html`, `index.json`, `sources/` and an internal `_state/` folder (IPA facts store and Variant registry).
+The `publish` branch is written only by the workflow, plus once by `npm run seed:upload`, which adds the first full IPA read to `_state/`. It holds `index.html`, `index.json`, `sources/` and an internal `_state/` folder (IPA facts store and Variant registry).
 
 ## Running it
 

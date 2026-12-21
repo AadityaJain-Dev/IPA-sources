@@ -2,7 +2,7 @@
 
 Status: ready-for-human
 Type: task
-Blocked by: 09
+Blocked by: none (tickets 01–09 are done; see git history)
 
 Spec: "Workflow".
 

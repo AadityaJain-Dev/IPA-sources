@@ -32,8 +32,12 @@ BariStore only ever reads the first version of an app in a source. Older version
 - Show a version list on the app page, newest first, each installable; default stays the first.
 - Optionally, like AltStore, fall back to the newest version whose `minOSVersion`/`maxOSVersion` fits the device.
 
+## Why it matters more now
+
+This repo's Source Files publish builds of one tweak made for older iOS ("YTKACE … iOS 15+") as older versions inside one app (one **Variant**). BariStore shows only the newest, which may need a newer iOS than the device has, so those older builds are unreachable there.
+
 ## Related, not in scope
 
-Different tweaks sharing one bundle ID (e.g. "InstaRocketCracked" and "InstagramNyx" on `com.burbn.instagram`) collapse into one app in every store, because the AltSource spec allows only one app per bundle ID per source. That is not a BariStore bug.
+Different tweaks sharing one bundle ID (e.g. "InstaRocketCracked" and "InstagramNyx" on `com.burbn.instagram`) used to collapse into one app in every store, because the AltSource spec allows one app per bundle ID per source. This repo now avoids that by giving each **Variant** its own derived bundle ID (ADR-0002), so it needs no BariStore change.
 
 ## Comments
