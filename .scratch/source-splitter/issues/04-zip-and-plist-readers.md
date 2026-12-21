@@ -1,6 +1,6 @@
 # 04 Zip central-directory and plist readers
 
-Status: ready-for-agent
+Status: resolved
 Type: task
 Blocked by: 01
 

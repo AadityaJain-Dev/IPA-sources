@@ -57,7 +57,7 @@ The IPA itself is the only trustworthy record of what a build is. An IPA is a zi
 
 Per download URL:
 
-1. `HEAD` gives the real size (`Content-Length`). GitHub needs explicit ranges (`bytes=a-b`); it rejects suffix ranges with 501.
+1. `HEAD` gives the real size (`Content-Length`). GitHub needs explicit ranges (`bytes=a-b`); it rejects suffix ranges with 501. A host that ignores ranges (fastsign.dev's own builds) is read in full when the file is at most 100 MB, otherwise the IPA is recorded as failed.
 2. Read the last 128 KB, find the end-of-central-directory record (and the ZIP64 records when sizes or offsets overflow), then read the central directory.
 3. From the file list:
    - **Extensions**: `Payload/*.app/PlugIns/*.appex` and `Payload/*.app/Extensions/*.appex`. Record the count and names.
@@ -103,7 +103,7 @@ Within one **Source**, **Entries** that share a bundle ID form an **App**. The b
 
 Within one **App**, **Entries** with the same **Fingerprint** are the same **Variant**. The **Fingerprint** is made of two things:
 
-- the set of injected library names, normalized: basename, lowercase, `.dylib` and digits removed. Libraries on the `ignoredLibraries` list in `config.json` (generic sideload helpers such as `zxpluginsinject`, `libsubstrate`, `sideloadkeychainfix`, `cachefixpatch`, `sideloadbypass`, `filepickerfix`, `stopreviews`, `fixcrash`) are left out.
+- the set of injected library names, normalized: basename, lowercase, `.dylib`, digits and punctuation removed (`NXTikTok-1.0.dylib` → `nxtiktok`). Libraries on the `ignoredLibraries` list in `config.json` (generic sideload helpers such as `zxpluginsinject`, `libsubstrate`, `sideloadkeychainfix`, `cachefixpatch`, `sideloadbypass`, `filepickerfix`, `stopreviews`, `fixcrash`) are left out.
 - whether the IPA has any extensions (yes or no; the count and names are not used).
 
 Consequences, all deliberate:
@@ -115,13 +115,19 @@ Consequences, all deliberate:
 
 **Unverified Entries** (IPA not read yet) are grouped by their **exact** name within the **App**, and their **Variant IDs** are provisional (not pinned). When the IPA is read later, the **Entry** joins its **Fingerprint**'s **Variant**.
 
-Manual overrides in `sources.json` (`variantOverrides`) can merge or split **Variants** for the rare cases the rule gets wrong.
+Manual overrides in `sources.json` (`variantOverrides`) can merge or split **Variants** for the rare cases the rule gets wrong:
+
+- `{ "source": "<slug>", "bundleID": "<real ID>", "merge": ["<Fingerprint>", "<Fingerprint>"] }`: these **Fingerprints** become one **Variant** (it takes the first one's ID).
+- `{ "source": "<slug>", "split": ["<download URL>", …], "as": "<label>" }`: these **Entries** form their own **Variant**.
+
+A **Fingerprint** is written as the sorted library names joined by `+` (or `none`), then `|ext` or `|noext`, for example `ytabconfig+ytkace|ext`. The report shows it for every new **Variant**.
 
 ### Variant ID
 
 - **Real-ID keeper**: per **App**, one **Variant** keeps the real bundle ID unchanged, so AltStore can install it (AltStore rejects an IPA whose bundle ID differs from the source's). It is the **Variant** with the most **Entries** when the **App** first has a verified **Variant**, and it is **pinned forever**. An **App** with one **Variant** always uses the real ID.
 - Every other **Variant** gets `<real ID>.<tweak>[-<maker>]`, for example `com.burbn.instagram.instarocketcracked-nowesr1`:
-  - `<tweak>` comes from the name of the first **Entry** seen for that **Variant**.
+  - `<tweak>` comes from the name of the newest **Entry** of the **Variant** when it is first seen. Words that only repeat the bundle ID are dropped ("YouTube (YTPlus 6.0.3)" on `com.google.ios.youtube` gives `ytplus`), and so are repeated words.
+  - When nothing is left, `<tweak>` comes from the **Fingerprint**: the library names, or `no-extensions` / `unmodified` when there are none.
   - `<maker>` is added only when a name from the `makers` list in `config.json` is found in the library names or the **Entry** name (for example `blatants`, `nowesr1`, `ipavault`, `sa1y0miii`, `mrdrvt99`). It is never guessed, and never repeated if `<tweak>` already contains it.
 - Normalization:
   1. NFKD, strip accents
@@ -129,11 +135,12 @@ Manual overrides in `sources.json` (`variantOverrides`) can merge or split **Var
   3. remove version-like tokens (`1.2.2`, `v9.51.1`, `b24`, `beta 24`, `build 10`)
   4. anything not `a–z`/`0–9` becomes `-`; collapse and trim `-`
   5. at most 40 characters for the suffix
-  6. empty after this → `variant`
+  6. still empty → `variant`
   7. a clash inside the same **App** → `-2`, `-3`…
 
   Lowercase output also avoids the `Beta` suffix checks in Feather, Ksign and BariStore.
-- **Pinned**: the **Variant** registry (`_state/variants.json`) maps (Source slug, real bundle ID, **Fingerprint**) to its **Variant ID**, records which **Variant** keeps the real ID, and lists each **Variant**'s **Entry** download URLs. A **Variant ID** is computed once, then always looked up. If the **Fingerprint** rules change (for example `ignoredLibraries` grows), existing **Variants** carry their **Variant ID** over through **Entry** membership: the new group inherits the ID of the old **Variant** that holds most of its **Entries**.
+- **Pinned**: the **Variant** registry (`_state/variants.json`) maps (Source slug, real bundle ID, **Fingerprint**) to its **Variant ID**, records which **Variant** keeps the real ID, and lists each **Variant**'s current **Entry** download URLs. A **Variant** that disappears from the **Aggregate Repo** stays in the registry, so its ID is never reused. A **Variant ID** is computed once, then always looked up. If the **Fingerprint** rules change (for example `ignoredLibraries` grows), existing **Variants** carry their **Variant ID** over through **Entry** membership: the new group inherits the ID of the old, now-absent **Variant** that holds most of its **Entries**.
+- **Provisional IDs**: before any build of an **App** is verified, its largest name group borrows the real ID; other unverified groups get a derived ID computed from their name. Neither is stored.
 
 ### Versions inside a Variant
 
@@ -165,7 +172,7 @@ Each app (**Variant**):
 - `developerName`, `subtitle`, `iconURL`, `icon`, `tintColor`, `category`, `screenshots`, `screenshotURLs`: from the newest **Entry**, unchanged
 - `localizedDescription`: the **Facts Summary** of the newest version, then the newest **Entry**'s cleaned description
 - `versions[]`, newest first, each with:
-  - `version` and `buildVersion` (when present)
+  - `version` and `buildVersion`: from the IPA's Info.plist when known (AltStore refuses an install whose version differs from the source's), otherwise from the JSON; `buildVersion` only when known
   - `date`
   - `downloadURL`
   - `size`: the real `Content-Length` when known

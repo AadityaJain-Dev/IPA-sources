@@ -1,6 +1,6 @@
 # 02 Fetch the Aggregate Repo, sanity check, clean Entries
 
-Status: ready-for-agent
+Status: resolved
 Type: task
 Blocked by: 01
 

@@ -1,6 +1,6 @@
 # 08 index.html, index.json and run report
 
-Status: ready-for-agent
+Status: resolved
 Type: task
 Blocked by: 07
 

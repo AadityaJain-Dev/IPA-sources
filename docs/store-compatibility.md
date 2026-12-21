@@ -35,6 +35,7 @@ Common to all of them:
 - Also fatal: an invalid `tintColor`, iPad screenshots without a size, a privacy permission without a usage description, or any `marketplaceID`.
 - The JSON `identifier` is not read. The source ID is the normalized URL (`Source.sourceID(from:)`).
 - `VerifyAppOperation.swift`: `guard app.bundleIdentifier == self.context.bundleIdentifier else { throw VerificationError.mismatchedBundleIdentifiers }`, with the message: "The bundle ID … does not match the one specified by the source". There is no setting to skip it; the only exception is hardcoded for Dolphin.
+- The same operation then checks the version (`verifyDownloadedVersion`): the IPA's version must equal the source's `version` (`VerificationError.mismatchedVersion`), and, when the source gives a `buildVersion`, the IPA's build version must equal it (`mismatchedBuildVersion`). This is why published `version` and `buildVersion` come from the IPA's Info.plist when it has been read.
 - It also checks the IPA's version against the source's and the app's entitlements against `appPermissions`. Those failures stop the install, not the source.
 - Re-signing always changes the ID to `<IPA id>.<teamID>`.
 - Update link: `installedApp.storeApp` is set at install. Updates compare versions only.

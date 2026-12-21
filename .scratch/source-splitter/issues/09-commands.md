@@ -1,6 +1,6 @@
 # 09 Commands: build, seed, seed-upload
 
-Status: ready-for-agent
+Status: resolved
 Type: task
 Blocked by: 02, 03, 05, 06, 07, 08
 

@@ -106,8 +106,8 @@ export function localFileRange(entry, margin = 1024) {
   return { start, end };
 }
 
-/** Extracts one file from a buffer that starts at its local header. Supports stored (0) and deflated (8). */
-export function readLocalFile(buffer, entry) {
+/** Extracts one file from a buffer that starts at its local header. Supports stored (0) and deflated (8); output is capped at maxBytes. */
+export function readLocalFile(buffer, entry, { maxBytes = 64 * 1024 * 1024 } = {}) {
   if (buffer.length < 30) throw new ZipNeedMoreError('Local header is incomplete.', 30);
   if (buffer.readUInt32LE(0) !== LOCAL) throw new ZipError(`No local header for ${entry.name}.`);
   const dataStart = 30 + buffer.readUInt16LE(26) + buffer.readUInt16LE(28);
@@ -115,6 +115,12 @@ export function readLocalFile(buffer, entry) {
   if (buffer.length < needed) throw new ZipNeedMoreError(`Need ${needed} bytes for ${entry.name}.`, needed);
   const data = buffer.subarray(dataStart, needed);
   if (entry.method === 0) return Buffer.from(data);
-  if (entry.method === 8) return inflateRawSync(data);
+  if (entry.method === 8) {
+    try {
+      return inflateRawSync(data, { maxOutputLength: maxBytes });
+    } catch (error) {
+      throw new ZipError(`Could not inflate ${entry.name}: ${error.message}`);
+    }
+  }
   throw new ZipError(`Unsupported compression method ${entry.method} for ${entry.name}.`);
 }

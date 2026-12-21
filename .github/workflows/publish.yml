@@ -1,0 +1,76 @@
+# Daily: fetch Alan's Gigantic Repo, read new IPAs (up to the per-run limit), rebuild every Source File
+# and push the result to the `publish` branch, which GitHub Pages serves. See .scratch/source-splitter/spec.md "Workflow".
+name: Publish sources
+
+on:
+  schedule:
+    - cron: '0 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+
+      - name: Test
+        run: npm test
+
+      - name: Check out the publish branch into ./publish
+        run: |
+          if git ls-remote --exit-code --heads origin publish > /dev/null; then
+            git fetch --depth=1 origin publish
+            git worktree add --detach publish FETCH_HEAD
+          else
+            echo "No publish branch yet: starting an empty one."
+            git worktree add --detach publish HEAD
+            git -C publish checkout --orphan publish-new
+            git -C publish rm -r -f -q .
+          fi
+
+      - name: Build
+        run: node src/cli.js build --out publish --report report.md --save-aggregate repo.json
+
+      - name: Run report
+        if: always()
+        run: |
+          if [ -f report.md ]; then cat report.md >> "$GITHUB_STEP_SUMMARY"; fi
+          echo "Repository size: $(du -sh .git | cut -f1) (.git), publish folder $(du -sh --exclude=.git publish | cut -f1)" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Keep repo.json and the report for 14 days
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: run-${{ github.run_id }}
+          path: |
+            repo.json
+            report.md
+          retention-days: 14
+          if-no-files-found: ignore
+
+      - name: Commit and push
+        working-directory: publish
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git commit -q -m "Update sources $(date -u +%Y-%m-%d)"
+          git push origin HEAD:refs/heads/publish

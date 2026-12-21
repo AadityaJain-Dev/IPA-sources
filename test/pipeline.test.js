@@ -1,0 +1,141 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { mkdtempSync, readFileSync, readdirSync, writeFileSync, existsSync } from 'node:fs';
+import { join } from 'node:path';
+import { tmpdir } from 'node:os';
+import { execFileSync } from 'node:child_process';
+import { validateConfig } from '../src/config.js';
+import { runBuild, runSeed, mergeFacts, neverAttempted, ipaURLs } from '../src/pipeline.js';
+import { seedUpload, SeedUploadError } from '../src/seed-upload.js';
+import { readFactsFile } from '../src/facts-store.js';
+import { fakeFetch, fakeClock, makeIpa } from './helpers/fake-host.js';
+
+const fixtureText = readFileSync(new URL('./fixtures/repo.json', import.meta.url), 'utf8');
+const fixture = JSON.parse(fixtureText);
+const config = validateConfig({
+  aggregateURL: 'https://fastsign.dev/repo.json',
+  baseURL: 'https://example.github.io/ipa-sources',
+  identifierPrefix: 'io.github.example.ipa-sources',
+  stripDescriptionPatterns: ['\\s*Get pinged when any of your tweaks update\\. Free on Discord:\\s*https://discord\\.gg/mnJjP5qJRC\\s*$'],
+  ipaReads: { maxPerRun: 1000, concurrency: { 'github.com': 6, default: 2 }, delayMs: 0, timeoutMs: 5000, maxTries: 5 },
+  ignoredLibraries: ['libsubstrate'],
+  makers: ['ipavault'],
+});
+const sourcesFile = JSON.parse(readFileSync(new URL('../sources.json', import.meta.url), 'utf8'));
+const temp = (prefix) => mkdtempSync(join(tmpdir(), prefix));
+
+/** Serves the fixture and an IPA for every Entry, except one that 404s. */
+function network() {
+  const files = { [config.aggregateURL]: () => new Response(fixtureText, { status: 200 }) };
+  for (const entry of fixture.apps) {
+    if (entry.name === 'UTM') continue; // 404
+    const spotifyNoPlugins = entry.name === 'Spotify' && /2040/.test(entry.downloadURL);
+    files[entry.downloadURL] = makeIpa({
+      bundleID: entry.bundleIdentifier,
+      version: entry.version,
+      build: entry.version,
+      libraries: entry.bundleIdentifier === 'com.google.ios.youtube' ? [`${entry.name.split(' ')[0].replace(/\W/g, '')}.dylib`] : entry.name === 'Spotify' ? ['EeveeSpotify.dylib'] : [],
+      extensions: spotifyNoPlugins ? [] : ['Widget'],
+    });
+  }
+  return fakeFetch(files);
+}
+
+test('build writes the whole publish tree, and a second run keeps every ID', async () => {
+  const out = temp('publish-');
+  const fetch = network();
+  const options = { config, out, sourcesFile, fetch, clock: fakeClock(), now: () => new Date('2026-12-22T03:00:00Z') };
+  const first = await runBuild(options);
+
+  const files = readdirSync(join(out, 'sources')).sort();
+  assert.equal(files.length, sourcesFile.sources.length + 1, 'one file per Source plus unclassified.json');
+  assert.ok(files.includes('unclassified.json') && files.includes('ipavault.json'));
+  for (const name of ['index.json', 'index.html', '_state/ipa-facts.jsonl', '_state/variants.json']) assert.ok(existsSync(join(out, name)), name);
+
+  const ipavault = JSON.parse(readFileSync(join(out, 'sources', 'ipavault.json'), 'utf8'));
+  assert.equal(ipavault.identifier, 'io.github.example.ipa-sources.ipavault');
+  assert.deepEqual(ipavault.apps.map((a) => a.name).sort(), ['Spotify', 'Spotify (No Plugins)', 'YouTube (YTPlus 6.0.3)']);
+  const identifiers = files.map((f) => JSON.parse(readFileSync(join(out, 'sources', f), 'utf8')).identifier);
+  assert.equal(new Set(identifiers).size, identifiers.length, 'unique identifiers');
+
+  assert.equal(first.run.inspection.ok, fixture.apps.length - 1);
+  assert.equal(first.run.inspection.failed, 1);
+  assert.match(first.report, /HTTP 404/);
+  assert.equal(first.index.aggregate.entries, fixture.apps.length);
+  const facts = readFileSync(join(out, '_state/ipa-facts.jsonl'), 'utf8').trim().split('\n').map((l) => JSON.parse(l).url);
+  assert.deepEqual(facts, [...facts].sort(), 'facts store is compacted and sorted');
+
+  const allIDs = () => readdirSync(join(out, 'sources')).flatMap((f) => JSON.parse(readFileSync(join(out, 'sources', f), 'utf8')).apps.map((a) => a.bundleIdentifier)).sort();
+  const before = allIDs();
+  const requestsBefore = fetch.requests.length;
+  const second = await runBuild(options);
+  assert.deepEqual(allIDs(), before);
+  assert.equal(second.run.inspection.total, 0, 'nothing re-read: ok URLs skipped, the 404 waits for its retry day');
+  assert.equal(fetch.requests.length - requestsBefore, 1, 'only the Aggregate Repo was fetched');
+  assert.equal(second.run.newVariants.length, 0);
+});
+
+test('a sudden drop in Entries stops the build before anything is written', async () => {
+  const out = temp('publish-');
+  writeFileSync(join(out, 'index.json'), JSON.stringify({ aggregate: { entries: 1000 } }));
+  await assert.rejects(runBuild({ config, out, sourcesFile, fetch: network(), clock: fakeClock() }), /fewer than half/);
+  assert.equal(existsSync(join(out, 'sources', 'ipavault.json')), false);
+});
+
+test('budget 0 publishes everything as unverified', async () => {
+  const out = temp('publish-');
+  const result = await runBuild({ config, out, sourcesFile, fetch: network(), clock: fakeClock(), budget: 0 });
+  assert.equal(result.run.inspection.done, 0);
+  const tubevault = JSON.parse(readFileSync(join(out, 'sources', 'tubevault.json'), 'utf8'));
+  assert.ok(tubevault.apps.every((a) => a.localizedDescription.startsWith('⚠ Not yet verified')));
+});
+
+test('ipaURLs puts the newest Entries first', () => {
+  const urls = ipaURLs(fixture.apps);
+  assert.equal(urls.length, new Set(fixture.apps.map((a) => a.downloadURL)).size);
+  assert.match(urls.at(-1), /UTM/, 'the 2024 UTM build is last');
+});
+
+test('mergeFacts prefers ok records, then the latest attempt', () => {
+  const a = new Map([['u1', { url: 'u1', status: 'ok' }], ['u2', { url: 'u2', status: 'failed', lastTriedAt: '2026-01-01' }]]);
+  const b = new Map([['u1', { url: 'u1', status: 'failed', lastTriedAt: '2026-12-01' }], ['u2', { url: 'u2', status: 'failed', lastTriedAt: '2026-02-01' }], ['u3', { url: 'u3', status: 'ok' }]]);
+  const merged = mergeFacts(a, b);
+  assert.equal(merged.get('u1').status, 'ok');
+  assert.equal(merged.get('u2').lastTriedAt, '2026-02-01');
+  assert.equal(merged.size, 3);
+});
+
+test('seed then seed-upload pushes the facts store to a new publish branch, merging on later uploads', async () => {
+  const root = temp('seed-');
+  const remote = join(root, 'remote.git');
+  const repo = join(root, 'repo');
+  const env = { GIT_AUTHOR_NAME: 'Test', GIT_AUTHOR_EMAIL: 'test@example.invalid', GIT_COMMITTER_NAME: 'Test', GIT_COMMITTER_EMAIL: 'test@example.invalid' };
+  const git = (args, cwd) => execFileSync('git', args, { cwd, env: { ...process.env, ...env }, encoding: 'utf8' }).trim();
+  git(['init', '-q', '--bare', remote], root);
+  git(['init', '-q', '-b', 'main', repo], root);
+  writeFileSync(join(repo, 'README.md'), 'x');
+  git(['add', '.'], repo);
+  git(['commit', '-q', '-m', 'init'], repo);
+  git(['remote', 'add', 'origin', remote], repo);
+  git(['push', '-q', 'origin', 'main'], repo);
+
+  const stateDir = join(repo, '.cache', '_state');
+  const aggregateFile = join(repo, '.cache', 'repo.json');
+  // The seed has no budget: every IPA is attempted (the 404 one is recorded as failed).
+  const summary = await runSeed({ config, stateDir, fetch: network(), clock: fakeClock(), saveAggregate: aggregateFile });
+  assert.equal(summary.ok, fixture.apps.length - 1);
+  assert.equal(neverAttempted(fixture.apps, readFactsFile(join(stateDir, 'ipa-facts.jsonl'))).length, 0);
+
+  const first = seedUpload({ repoDir: repo, stateDir, aggregateFile, env });
+  assert.equal(first.pushed, true);
+  const published = git(['show', 'origin/publish:_state/ipa-facts.jsonl'], repo);
+  assert.equal(published.split('\n').length, fixture.apps.length);
+  assert.equal(git(['ls-tree', '--name-only', 'origin/publish'], repo), '_state', 'the publish branch holds only _state');
+  assert.equal(git(['branch', '--list', 'publish*'], repo), '', 'no leftover local branch');
+  assert.equal(seedUpload({ repoDir: repo, stateDir, aggregateFile, env }).pushed, false, 'nothing new to push');
+
+  writeFileSync(join(stateDir, 'ipa-facts.jsonl'), '');
+  assert.throws(() => seedUpload({ repoDir: repo, stateDir, aggregateFile, env }), SeedUploadError);
+  writeFileSync(join(stateDir, 'ipa-facts.jsonl'), `${JSON.stringify({ url: fixture.apps[0].downloadURL, status: 'ok' })}\n`);
+  assert.throws(() => seedUpload({ repoDir: repo, stateDir, aggregateFile, env }), /never attempted/);
+});

@@ -1,6 +1,6 @@
 # 05 IPA inspector with facts store, backoff and resume
 
-Status: ready-for-agent
+Status: resolved
 Type: task
 Blocked by: 04
 

@@ -1,6 +1,6 @@
 # 06 Fingerprints, Variant grouping and Variant ID registry
 
-Status: ready-for-agent
+Status: resolved
 Type: task
 Blocked by: 04, 05
 

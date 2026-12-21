@@ -60,12 +60,12 @@ export function infoPlistFacts(plist) {
   };
 }
 
-/** Normalizes an injected library name for the Fingerprint: basename, lowercase, no `.dylib`, no digits. */
+/** Normalizes an injected library name for the Fingerprint: basename, lowercase, no `.dylib`, no digits or punctuation. */
 export function normalizeLibraryName(name) {
   return name
     .split('/')
     .pop()
     .toLowerCase()
     .replace(/\.dylib$/, '')
-    .replace(/[0-9]/g, '');
+    .replace(/[^a-z]/g, '');
 }

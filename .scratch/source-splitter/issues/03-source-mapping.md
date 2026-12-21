@@ -1,6 +1,6 @@
 # 03 Source mapping and sources.json bootstrap
 
-Status: ready-for-agent
+Status: resolved
 Type: task
 Blocked by: 01
 

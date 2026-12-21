@@ -73,4 +73,5 @@ test('normalizes library names for the Fingerprint', () => {
   assert.equal(normalizeLibraryName('Payload/X.app/Frameworks/YTKACE.dylib'), 'ytkace');
   assert.equal(normalizeLibraryName('uYouPlus2.dylib'), 'uyouplus');
   assert.equal(normalizeLibraryName('libSubstrate.dylib'), 'libsubstrate');
+  assert.equal(normalizeLibraryName('NXTikTok-1.0.dylib'), 'nxtiktok');
 });

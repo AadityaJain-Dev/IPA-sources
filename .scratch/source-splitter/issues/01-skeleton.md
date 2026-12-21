@@ -1,6 +1,6 @@
 # 01 Skeleton: CLI, config loader, test fixture
 
-Status: ready-for-agent
+Status: resolved
 Type: task
 Blocked by: none
 

@@ -162,3 +162,4 @@ vite.config.ts.timestamp-*
 # Local seed-run state and the publish-branch work folder
 .cache/
 /publish/
+/report.md

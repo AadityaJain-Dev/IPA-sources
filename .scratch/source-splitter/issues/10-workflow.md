@@ -1,6 +1,6 @@
 # 10 GitHub Actions workflow
 
-Status: ready-for-agent
+Status: ready-for-human
 Type: task
 Blocked by: 09
 
@@ -11,3 +11,7 @@ Spec: "Workflow".
 
 ## Done when
 - Workflow passes `actionlint`-style review; first manual run on GitHub succeeds (needs the user to merge and trigger).
+
+## Comments
+
+- Workflow written (`.github/workflows/publish.yml`); actionlint was not available locally, reviewed by hand. Left for a human: merge to `main`, run `npm run seed` and `npm run seed:upload`, set GitHub Pages to serve the `publish` branch root, then trigger the workflow once by hand.

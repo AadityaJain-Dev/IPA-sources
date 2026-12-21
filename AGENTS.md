@@ -17,7 +17,7 @@ Read these before changing anything:
 - **Never change a published identity.** That covers a Source's `slug`, `identifierPrefix`, and any pinned **Variant ID** or real-ID choice in `_state/variants.json`. Stores link installed apps to these; changing one silently cuts users off from updates.
 - **One invalid app breaks a whole Source File** in AltStore, SideStore and Feather. Validate every app before writing (rules in the spec).
 - **Versions are newest-first**, with no repeated `version`+`buildVersion` inside one app. Stores never sort.
-- **The IPA's facts win** over the JSON: real bundle ID, `minOSVersion`, `size`.
+- **The IPA's facts win** over the JSON: real bundle ID, `minOSVersion`, `size`, and `version`/`buildVersion` (AltStore checks these against the downloaded app).
 - **No filtering** by age, iOS version or device. Builds are labelled, not dropped.
 - **No npm dependencies.** Use Node ≥ 22 built-ins (`fetch`, `zlib`, `node:test`).
 - **Be polite to download hosts.** Respect per-host concurrency, backoff and the per-run IPA budget in `config.json`. The full first read runs locally (`npm run seed`), never on Actions.

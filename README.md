@@ -63,6 +63,7 @@ npm test               # run the tests
 npm run build          # one full run: fetch, inspect up to the per-run limit, write output
 npm run seed           # first-time: read every IPA (about 1–1.5 h, about 6.5 GB in small pieces); resumable
 npm run seed:upload    # push the seed results to the publish branch's _state/
+npm run build -- --out .cache/trial --budget 40   # a small local trial: 40 IPA reads, output under .cache/
 ```
 
 `npm run seed` saves after every IPA. If your internet drops, a host blocks you, or you press Ctrl+C, run it again and it continues where it stopped.
