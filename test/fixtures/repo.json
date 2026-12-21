@@ -1,0 +1,421 @@
+{
+  "name": "Alan's Gigantic Repo",
+  "identifier": "dev.fastsign.repo",
+  "subtitle": "Probably too large, but it has everything you'd want",
+  "sourceURL": "https://fastsign.dev/repo.json",
+  "website": "https://fastsign.dev",
+  "iconURL": "https://fastsign.dev/icon.png",
+  "META": {
+    "repoName": "Alan's Gigantic Repo",
+    "repoIcon": "https://fastsign.dev/icon.png"
+  },
+  "news": [
+    {
+      "title": "Done hunting for certs?",
+      "identifier": "certfish-2026-11",
+      "caption": "Buy a cert.",
+      "date": "2026-11-21",
+      "tintColor": "000000",
+      "imageURL": "https://fastsign.dev/news/x.png",
+      "url": "https://cert.fish/buy?ref=fastsign-news",
+      "notify": false
+    }
+  ],
+  "userInfo": {},
+  "apps": [
+    {
+      "name": "FastSign",
+      "bundleIdentifier": "dev.fastsign.app",
+      "developerName": "FastSign",
+      "subtitle": "Injected with Pro",
+      "localizedDescription": "A test app.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://example.com/icon.png",
+      "versions": [
+        {
+          "version": "1.1",
+          "date": "2026-12-21",
+          "localizedDescription": "A test app.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+          "downloadURL": "https://fastsign.dev/ios/builds/FastSign-1.1-9.ipa",
+          "size": 1000000,
+          "minOSVersion": "17.0",
+          "buildVersion": "9"
+        }
+      ],
+      "version": "1.1",
+      "versionDate": "2026-12-21",
+      "size": 1000000,
+      "minOSVersion": "17.0",
+      "downloadURL": "https://fastsign.dev/ios/builds/FastSign-1.1-9.ipa",
+      "tintColor": "000000",
+      "icon": "https://example.com/icon.png",
+      "bundleID": "dev.fastsign.app",
+      "fullDate": "20261221000000",
+      "type": 1,
+      "category": "utilities"
+    },
+    {
+      "name": "YouTube (YTPlus 6.0.3)",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "@ipavault",
+      "subtitle": "Tweaks: YTLite",
+      "localizedDescription": "A test app.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://example.com/icon.png",
+      "versions": [
+        {
+          "version": "19.20.2",
+          "date": "2026-12-21",
+          "localizedDescription": "A test app.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+          "downloadURL": "https://fastsign.dev/d/9esg0fvt/ipavault/2036-YouTube%2019.20.2%20%28YTPlus%206.0.3%29%20%5B@ipavault%5D.ipa",
+          "size": 1000000,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "19.20.2",
+      "versionDate": "2026-12-21",
+      "size": 1000000,
+      "minOSVersion": "15.0",
+      "downloadURL": "https://fastsign.dev/d/9esg0fvt/ipavault/2036-YouTube%2019.20.2%20%28YTPlus%206.0.3%29%20%5B@ipavault%5D.ipa",
+      "tintColor": "000000",
+      "icon": "https://example.com/icon.png",
+      "bundleID": "com.google.ios.youtube",
+      "fullDate": "20261221000000",
+      "type": 1
+    },
+    {
+      "name": "YouTube (YTPlus 6.0.2)",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "@ipavault",
+      "subtitle": "Tweaks: YTLite",
+      "localizedDescription": "A test app.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://example.com/icon.png",
+      "versions": [
+        {
+          "version": "19.20.2",
+          "date": "2026-12-16",
+          "localizedDescription": "A test app.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+          "downloadURL": "https://fastsign.dev/d/9esg0fvt/ipavault/1923-YouTube%2019.20.2%20%28YTPlus%206.0.2%29%20%5B@ipavault%5D.ipa",
+          "size": 1000000,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "19.20.2",
+      "versionDate": "2026-12-16",
+      "size": 1000000,
+      "minOSVersion": "15.0",
+      "downloadURL": "https://fastsign.dev/d/9esg0fvt/ipavault/1923-YouTube%2019.20.2%20%28YTPlus%206.0.2%29%20%5B@ipavault%5D.ipa",
+      "tintColor": "000000",
+      "icon": "https://example.com/icon.png",
+      "bundleID": "com.google.ios.youtube",
+      "fullDate": "20261216000000",
+      "type": 1
+    },
+    {
+      "name": "Spotify",
+      "bundleIdentifier": "com.spotify.client",
+      "developerName": "@ipavault",
+      "subtitle": "Tweaks: spotifyglass",
+      "localizedDescription": "A test app.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://example.com/icon.png",
+      "versions": [
+        {
+          "version": "9.2.10",
+          "date": "2026-12-20",
+          "localizedDescription": "A test app.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+          "downloadURL": "https://fastsign.dev/d/9esg0fvt/ipavault/2041-Spotify%209.2.10%20%28Vitrine%201.0.0-b24%29%20No%20Plugins.ipa",
+          "size": 1000000,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "9.2.10",
+      "versionDate": "2026-12-20",
+      "size": 1000000,
+      "minOSVersion": "15.0",
+      "downloadURL": "https://fastsign.dev/d/9esg0fvt/ipavault/2041-Spotify%209.2.10%20%28Vitrine%201.0.0-b24%29%20No%20Plugins.ipa",
+      "tintColor": "000000",
+      "icon": "https://example.com/icon.png",
+      "bundleID": "com.spotify.client",
+      "fullDate": "20261220000000",
+      "type": 1
+    },
+    {
+      "name": "Spotify",
+      "bundleIdentifier": "com.spotify.client",
+      "developerName": "@ipavault",
+      "subtitle": "Tweaks: spotifyglass",
+      "localizedDescription": "A test app.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://example.com/icon.png",
+      "versions": [
+        {
+          "version": "9.2.10",
+          "date": "2026-12-19",
+          "localizedDescription": "A test app.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+          "downloadURL": "https://fastsign.dev/d/9esg0fvt/ipavault/2040-Spotify%209.2.10%20%28Vitrine%201.0.0-b24%29.ipa",
+          "size": 1000000,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "9.2.10",
+      "versionDate": "2026-12-19",
+      "size": 1000000,
+      "minOSVersion": "15.0",
+      "downloadURL": "https://fastsign.dev/d/9esg0fvt/ipavault/2040-Spotify%209.2.10%20%28Vitrine%201.0.0-b24%29.ipa",
+      "tintColor": "000000",
+      "icon": "https://example.com/icon.png",
+      "bundleID": "com.spotify.client",
+      "fullDate": "20261219000000",
+      "type": 1
+    },
+    {
+      "name": "Car Parking",
+      "bundleIdentifier": "com.olzhas.carparking.multyplayer",
+      "developerName": "@kamohacks",
+      "subtitle": "Injected with Pro",
+      "localizedDescription": "A test app.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://example.com/icon.png",
+      "versions": [
+        {
+          "version": "4.10.0",
+          "date": "2026-12-15",
+          "localizedDescription": "A test app.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+          "downloadURL": "https://fastsign.dev/d/9esg0fvt/kamohacks/17162-Car%20Parking%20-%20KamoHacks%20%5B4.10.0%5D.ipa",
+          "size": 2147483647,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "4.10.0",
+      "versionDate": "2026-12-15",
+      "size": 2147483647,
+      "minOSVersion": "15.0",
+      "downloadURL": "https://fastsign.dev/d/9esg0fvt/kamohacks/17162-Car%20Parking%20-%20KamoHacks%20%5B4.10.0%5D.ipa",
+      "tintColor": "000000",
+      "icon": "https://example.com/icon.png",
+      "bundleID": "com.olzhas.carparking.multyplayer",
+      "fullDate": "20261215000000",
+      "type": 1
+    },
+    {
+      "name": "Fitia",
+      "bundleIdentifier": "com.ulisesolave.Fitia",
+      "developerName": "AppTesters IPA Repo",
+      "subtitle": "Injected with Pro",
+      "localizedDescription": "A test app.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://example.com/icon.png",
+      "versions": [
+        {
+          "version": "25.4.5",
+          "date": "2026-12-14",
+          "localizedDescription": "A test app.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Fitia_25.4.5_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 1000000,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "25.4.5",
+      "versionDate": "2026-12-14",
+      "size": 1000000,
+      "minOSVersion": "16.0",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Fitia_25.4.5_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "tintColor": "000000",
+      "icon": "https://example.com/icon.png",
+      "bundleID": "com.ulisesolave.Fitia",
+      "fullDate": "20261214000000",
+      "type": 1
+    },
+    {
+      "name": "Fitia",
+      "bundleIdentifier": "com.ulisesolave.Fitia",
+      "developerName": "AppTesters IPA Repo",
+      "subtitle": "Injected with Pro",
+      "localizedDescription": "A test app.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://example.com/icon.png",
+      "versions": [
+        {
+          "version": "25.5",
+          "date": "2026-12-17",
+          "localizedDescription": "A test app.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/Fitia_25.5_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 1000000,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "25.5",
+      "versionDate": "2026-12-17",
+      "size": 1000000,
+      "minOSVersion": "16.0",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/Fitia_25.5_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "tintColor": "000000",
+      "icon": "https://example.com/icon.png",
+      "bundleID": "com.ulisesolave.Fitia",
+      "fullDate": "20261217000000",
+      "type": 1
+    },
+    {
+      "name": "Ketoapp",
+      "bundleIdentifier": "com.lappir.keto",
+      "developerName": "AppTesters IPA Repo",
+      "subtitle": "Injected with Pro",
+      "localizedDescription": "A test app.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://example.com/icon.png",
+      "versions": [
+        {
+          "version": "10.2",
+          "date": "2026-12-21",
+          "localizedDescription": "A test app.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Ketoapp_10.2_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 1000000,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "10.2",
+      "versionDate": "2026-12-21",
+      "size": 1000000,
+      "minOSVersion": "15.0",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Ketoapp_10.2_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "tintColor": "000000",
+      "icon": "https://example.com/icon.png",
+      "bundleID": "com.lappir.keto",
+      "fullDate": "20261221000000",
+      "type": 1
+    },
+    {
+      "name": "YTKACE (1.2.2)",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "TubeVault",
+      "subtitle": "Tweaks: YTKACE",
+      "localizedDescription": "A test app.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://example.com/icon.png",
+      "versions": [
+        {
+          "version": "21.50.4",
+          "date": "2026-12-14",
+          "localizedDescription": "A test app.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+          "downloadURL": "https://repo.ballermc.com/tubevault/YTKACE_1.2.2_YouTube_21.50.4.ipa",
+          "size": 1000000,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "21.50.4",
+      "versionDate": "2026-12-14",
+      "size": 1000000,
+      "minOSVersion": "15.0",
+      "downloadURL": "https://repo.ballermc.com/tubevault/YTKACE_1.2.2_YouTube_21.50.4.ipa",
+      "tintColor": "000000",
+      "icon": "https://example.com/icon.png",
+      "bundleID": "com.google.ios.youtube",
+      "fullDate": "20261214000000",
+      "type": 1
+    },
+    {
+      "name": "uYouEnhanced (3.0.6)",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "TubeVault",
+      "subtitle": "Tweaks: uYouEnhanced",
+      "localizedDescription": "A test app.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://example.com/icon.png",
+      "versions": [
+        {
+          "version": "21.49.5",
+          "date": "2026-12-20",
+          "localizedDescription": "A test app.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+          "downloadURL": "https://repo.ballermc.com/tubevault/uYouEnhanced%20v21.49.5-3.0.6.ipa",
+          "size": 1000000,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "21.49.5",
+      "versionDate": "2026-12-20",
+      "size": 1000000,
+      "minOSVersion": "15.0",
+      "downloadURL": "https://repo.ballermc.com/tubevault/uYouEnhanced%20v21.49.5-3.0.6.ipa",
+      "tintColor": "000000",
+      "icon": "https://example.com/icon.png",
+      "bundleID": "com.google.ios.youtube",
+      "fullDate": "20261220000000",
+      "type": 1
+    },
+    {
+      "name": "LocSim_1.4.1k_TS",
+      "bundleIdentifier": "com.locsim.app",
+      "developerName": "LocSim_1.4.1k_TS x CyPwn",
+      "subtitle": "Subscription unlocked. TrollStore/Jailbreak only",
+      "localizedDescription": "A test app.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://example.com/icon.png",
+      "versions": [
+        {
+          "version": "1.4.1k",
+          "date": "2025-06-01",
+          "localizedDescription": "A test app.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+          "downloadURL": "https://ipa.cypwn.xyz/ipas/LocSim_1.4.1k_TS.ipa",
+          "size": 1000000,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "1.4.1k",
+      "versionDate": "2025-06-01",
+      "size": 1000000,
+      "minOSVersion": "15.0",
+      "downloadURL": "https://ipa.cypwn.xyz/ipas/LocSim_1.4.1k_TS.ipa",
+      "tintColor": "000000",
+      "icon": "https://example.com/icon.png",
+      "bundleID": "com.locsim.app",
+      "fullDate": "20250601000000",
+      "type": 1
+    },
+    {
+      "name": "UTM",
+      "bundleIdentifier": "com.utmapp.UTM",
+      "developerName": "osy",
+      "subtitle": "Virtual machines for iOS",
+      "localizedDescription": "A test app.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://example.com/icon.png",
+      "versions": [
+        {
+          "version": "4.6.4",
+          "date": "2024-03-01",
+          "localizedDescription": "A test app.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v4.6.4/UTM.ipa",
+          "size": 1000000,
+          "minOSVersion": "14.0"
+        }
+      ],
+      "version": "4.6.4",
+      "versionDate": "2024-03-01",
+      "size": 1000000,
+      "minOSVersion": "14.0",
+      "downloadURL": "https://github.com/utmapp/UTM/releases/download/v4.6.4/UTM.ipa",
+      "tintColor": "000000",
+      "icon": "https://example.com/icon.png",
+      "bundleID": "com.utmapp.UTM",
+      "fullDate": "20240301000000",
+      "type": 1
+    },
+    {
+      "name": "Broken Icon",
+      "bundleIdentifier": "com.example.broken",
+      "developerName": "@kamohacks",
+      "subtitle": "Injected with Pro",
+      "localizedDescription": "A test app.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-10",
+          "localizedDescription": "A test app.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+          "downloadURL": "https://fastsign.dev/d/9esg0fvt/kamohacks/17000-Broken.ipa",
+          "size": 1000000,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-12-10",
+      "size": 1000000,
+      "minOSVersion": "15.0",
+      "downloadURL": "https://fastsign.dev/d/9esg0fvt/kamohacks/17000-Broken.ipa",
+      "tintColor": "000000",
+      "icon": "",
+      "bundleID": "com.example.broken",
+      "fullDate": "20261210000000",
+      "type": 1
+    }
+  ]
+}

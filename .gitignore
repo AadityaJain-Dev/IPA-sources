@@ -158,7 +158,7 @@ vite.config.ts.timestamp-*
 
 # IPA-sources
 # The Aggregate Repo download is never committed (kept only as a workflow artifact)
-repo.json
+/repo.json
 # Local seed-run state and the publish-branch work folder
 .cache/
 /publish/
