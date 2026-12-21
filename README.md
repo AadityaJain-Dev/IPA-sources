@@ -1,1 +1,80 @@
 # IPA-sources
+
+Splits **Alan's Gigantic Repo** ([fastsign.dev](https://fastsign.dev), `repo.json`) into **one source per upstream Source**: one per Telegram channel, app repository or website. Your sideloading app then shows who really publishes each app, and you add only the Sources you trust. Every build also gets a short **Facts Summary**, read from the IPA itself: its tweaks, extensions, supported devices, minimum iOS, real bundle ID and size.
+
+The files are rebuilt every day by GitHub Actions and published to the `publish` branch, which is served with GitHub Pages.
+
+> **Status:** design complete, code not written yet. The full spec is in [`.scratch/source-splitter/spec.md`](.scratch/source-splitter/spec.md).
+
+> **Disclaimer:** every app and download link comes from third-party Sources through the Aggregate Repo. This project doesn't host IPAs and doesn't vouch for any Source. Which Sources to trust is your decision.
+
+## Using the sources
+
+1. Open the published index page (`<baseURL>/index.html`).
+2. Tick the Sources you trust and copy the generated list (one URL per line).
+3. Add them to your Store app. BariStore can bulk-import up to 500 URLs at once. Other apps take one URL at a time.
+
+Each Source File lives at `<baseURL>/sources/<slug>.json`. Its URL and `identifier` never change.
+
+### Which Store app?
+
+Some Sources list several different tweaks of the same app, for example a dozen YouTube tweaks. Each tweak (a **Variant**) is published as its own app. One Variant per app keeps the app's real bundle ID; the others get a derived one such as `com.burbn.instagram.instarocketcracked-nowesr1`.
+
+| Store | Works? |
+|---|---|
+| **Feather**, **Ksign**, **BariStore** | ✅ Every Variant shows and installs. Feather and BariStore track updates per Variant. Feather and Ksign also show older versions. |
+| **SideStore** | ⚠️ Turn off *Settings → Advanced → Bundle Identifier Check* to install Variants that have a derived ID. The main Variant always installs. |
+| **AltStore** | ⚠️ Only the main Variant of each app installs. Others fail with "bundle ID does not match", and AltStore has no setting to allow them. |
+
+More detail is in [docs/store-compatibility.md](docs/store-compatibility.md).
+
+Builds whose Source says they need TrollStore or a jailbreak are labelled "(TrollStore)". Builds without iPhone support are labelled "(iPad)" or "(Apple TV)". All of them are kept.
+
+## How it works
+
+1. Download `repo.json`. If it's broken or shrank by more than half, nothing is published that day.
+2. Remove the aggregator's ad and promo line.
+3. Assign each **Entry** to its **Source** by where its download link points, using [`sources.json`](sources.json). Entries that match nothing go to the **Unclassified** Source.
+4. Read each new IPA's file list and `Info.plist` with small partial downloads (about 0.4 MB per IPA). Results are saved, so each IPA is read only once.
+5. Group Entries into **Apps** (by real bundle ID) and **Variants** (by what is injected into the IPA). Give each Variant a permanent **Variant ID**.
+6. Write one Source File per Source, plus `index.html` and `index.json`, and commit them to the `publish` branch.
+
+The vocabulary is in [GLOSSARY.md](GLOSSARY.md). The reasons behind the big decisions are in [docs/adr/](docs/adr/). The data facts are in [docs/aggregate-repo.md](docs/aggregate-repo.md).
+
+## Repository layout
+
+| Path | What |
+|---|---|
+| `config.json` | Settings: Aggregate Repo URL, `baseURL`, `identifierPrefix`, IPA-reading limits, library ignore list, maker names |
+| `sources.json` | Source mapping, maintained by hand: slug, name, kind, matching rules, Variant overrides *(created during implementation)* |
+| `src/`, `test/` | Code and tests *(to be written)* |
+| `.github/workflows/publish.yml` | Daily build and publish *(to be written)* |
+| `docs/` | ADRs, Store research, data notes, GitHub limits |
+| `.scratch/` | Specs and parked ideas (local issue tracker) |
+
+The `publish` branch is written only by the workflow. It holds `index.html`, `index.json`, `sources/` and an internal `_state/` folder (IPA facts store and Variant registry).
+
+## Running it
+
+Requires **Node.js 22 or newer** (see `.nvmrc`). There are no npm dependencies.
+
+```sh
+npm test               # run the tests
+npm run build          # one full run: fetch, inspect up to the per-run limit, write output
+npm run seed           # first-time: read every IPA (about 1–1.5 h, about 6.5 GB in small pieces); resumable
+npm run seed:upload    # push the seed results to the publish branch's _state/
+```
+
+`npm run seed` saves after every IPA. If your internet drops, a host blocks you, or you press Ctrl+C, run it again and it continues where it stopped.
+
+### Setting up GitHub Pages
+
+In the repository settings, go to *Pages* and choose *Deploy from a branch*: `publish`, folder `/ (root)`. Don't add a `.nojekyll` file: the default build keeps the internal `_state/` folder off the site.
+
+### Custom domain
+
+Set `baseURL` in `config.json`. Changing it changes every Source URL, so anyone who already added a Source has to add it again. Choose it before sharing links. `identifierPrefix` must never change once Sources are published.
+
+## License
+
+[GPL-3.0](LICENSE)

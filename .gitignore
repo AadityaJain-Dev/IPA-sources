@@ -155,3 +155,10 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# IPA-sources
+# The Aggregate Repo download is never committed (kept only as a workflow artifact)
+repo.json
+# Local seed-run state and the publish-branch work folder
+.cache/
+/publish/
