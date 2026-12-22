@@ -51,11 +51,11 @@ test('build writes the whole publish tree, and a second run keeps every ID', asy
   assert.equal(files.length, sourcesFile.sources.length + 2, 'one file per Source, plus UTM\'s Developer Source and unclassified.json');
   assert.ok(files.includes('unclassified.json') && files.includes('ipavault.json') && files.includes('github-utmapp.json'));
   const utm = JSON.parse(readFileSync(join(out, 'site', 'sources', 'github-utmapp.json'), 'utf8'));
-  assert.equal(utm.name, 'osy');
+  assert.equal(utm.name, 'osy (utmapp)');
   assert.equal(utm.identifier, 'io.github.example.ipa-sources.github-utmapp');
   assert.equal(utm.website, 'https://github.com/utmapp');
   assert.deepEqual(first.index.sources.slice(-2).map((s) => [s.slug, s.kind]), [['github-utmapp', 'developer'], ['unclassified', 'mixed']]);
-  assert.match(first.report, /Developer Sources: 1, new this run: osy/);
+  assert.match(first.report, /Developer Sources: 1, new this run: osy \(utmapp\)/);
   for (const name of ['site/index.json', 'site/index.html', '_state/ipa-facts.jsonl', '_state/variants.json']) assert.ok(existsSync(join(out, name)), name);
 
   const ipavault = JSON.parse(readFileSync(join(out, 'site', 'sources', 'ipavault.json'), 'utf8'));

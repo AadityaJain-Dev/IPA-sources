@@ -70,7 +70,7 @@ test('classifyEntries assigns Entries to Sources, own GitHub releases to Develop
   assert.equal(bySlug.get('github-utmapp').length, 1);
   assert.deepEqual(developers.get('github-utmapp'), {
     slug: 'github-utmapp',
-    name: 'osy',
+    name: 'osy (utmapp)',
     kind: 'developer',
     match: [],
     owner: 'utmapp',
@@ -104,7 +104,18 @@ test('a Developer Source is one per GitHub owner, named by its most common devel
   assert.equal(bySlug.get('unclassified'), undefined);
 });
 
+test('a developerName unlike its GitHub owner gets the owner added; one like it stays as it is', () => {
+  const { developers } = classifyEntries([
+    gh('raulsaeed', 'TikTok-BH', 'ByteDance'),
+    gh('Provenance-Emu', 'Provenance', 'Provenance-EMU'),
+    gh('LiveContainer', 'LiveContainer', 'LiveContainer Team'),
+  ], loadSources(sourcesFile));
+  assert.deepEqual([...developers.values()].map((d) => d.name), ['ByteDance (raulsaeed)', 'Provenance-EMU', 'LiveContainer Team']);
+});
+
 test('Developer Sources that share a name get their GitHub owner added', () => {
+  const both = classifyEntries([gh('nekohasekai', 'a', 'nekohasekai'), gh('nekohasekai-labs', 'b', 'nekohasekai')], loadSources(sourcesFile));
+  assert.deepEqual([...both.developers.values()].map((d) => d.name), ['nekohasekai', 'nekohasekai (nekohasekai-labs)']);
   const { developers } = classifyEntries([
     gh('hrydgard', 'ppsspp', 'Henrik Rydgård'),
     gh('quarksources', 'ppsspp', 'Henrik Rydgård'),
@@ -112,6 +123,17 @@ test('Developer Sources that share a name get their GitHub owner added', () => {
     gh('nearframe', 'OpenParsec', 'hugeblack'),
   ], loadSources(sourcesFile));
   assert.deepEqual([...developers.values()].map((d) => d.name), ['Henrik Rydgård (hrydgard)', 'Henrik Rydgård (quarksources)', 'hugeBlack', 'hugeblack (nearframe)']);
+});
+
+test('an owner whose repositories belong to exactly one Source goes to that Source', () => {
+  const file = structuredClone(sourcesFile);
+  file.sources.push(
+    { slug: 'random-a', name: 'Random A', kind: 'repository', match: [{ github: 'Randomblock1/altstore' }] },
+    { slug: 'random-b', name: 'Random B', kind: 'repository', match: [{ github: 'Randomblock1/randomsource' }] },
+  );
+  const { bySlug, developers } = classifyEntries([gh('apptesters-org', 'PPSSPP', 'Henrik Rydgård'), gh('randomblock1', 'app', 'Randomblock1')], loadSources(file));
+  assert.equal(bySlug.get('apptesters').length, 1, 'another repository of the AppTesters owner');
+  assert.deepEqual([...developers.keys()], ['github-randomblock1'], 'an owner shared by two Sources gets its own Developer Source');
 });
 
 test('a match rule in sources.json wins over the Developer Source', () => {
@@ -126,7 +148,7 @@ test('Developer Sources from earlier runs are kept, even with no Entries left', 
   });
   assert.deepEqual([...developers.keys()].sort(), ['github-gone', 'github-utmapp']);
   assert.equal(developers.get('github-gone').name, 'Gone Dev');
-  assert.equal(developers.get('github-utmapp').name, 'osy', 'a name from today\'s Entries wins');
+  assert.equal(developers.get('github-utmapp').name, 'osy (utmapp)', 'a name from today\'s Entries wins');
 });
 
 test('developerSlug and orderedSources', () => {

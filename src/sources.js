@@ -54,6 +54,7 @@ export function loadSources(file) {
   if (!file || !Array.isArray(file.sources)) throw new SourcesError('sources.json needs a "sources" list.');
   const bySlug = new Map();
   const byOrigin = new Map();
+  const byGithubOwner = new Map();
   for (const source of file.sources) {
     const slug = source?.slug;
     if (typeof slug !== 'string' || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug)) {
@@ -76,11 +77,16 @@ export function loadSources(file) {
       const other = byOrigin.get(key);
       if (other) throw new SourcesError(`The rule ${key} matches both "${other.slug}" and "${slug}".`);
       byOrigin.set(key, source);
+      if (key.startsWith('github:')) {
+        // An owner whose repositories belong to exactly one Source; null when two Sources share the owner.
+        const owner = key.slice('github:'.length).split('/')[0];
+        byGithubOwner.set(owner, byGithubOwner.has(owner) && byGithubOwner.get(owner) !== source ? null : source);
+      }
     }
     bySlug.set(slug, source);
   }
   bySlug.set(UNCLASSIFIED.slug, UNCLASSIFIED);
-  return { bySlug, byOrigin, variantOverrides: file.variantOverrides ?? [] };
+  return { bySlug, byOrigin, byGithubOwner, variantOverrides: file.variantOverrides ?? [] };
 }
 
 /** The slug of the Developer Source for a GitHub owner, or null if nothing usable is left. */
@@ -129,6 +135,7 @@ export function classifyEntries(entries, sources, { knownDevelopers = [] } = {})
     const origin = downloadOrigin(url);
     const source = origin ? sources.byOrigin.get(origin) : undefined;
     let slug = source?.slug;
+    if (!slug && origin?.startsWith('github:')) slug = sources.byGithubOwner?.get(origin.slice('github:'.length).split('/')[0])?.slug;
     if (!slug && origin?.startsWith('github:')) {
       const owner = githubOwner(url);
       slug = developerSlug(owner);
@@ -151,16 +158,34 @@ export function classifyEntries(entries, sources, { knownDevelopers = [] } = {})
     const owner = known.slug.slice(DEVELOPER_PREFIX.length);
     developers.set(known.slug, developerSource(known.slug, known.owner ?? owner, known.name || owner));
   }
-  for (const [slug, { owner, names }] of owners) developers.set(slug, developerSource(slug, owner, commonName(names) ?? owner));
-  // Two owners can share a developerName ("Henrik Rydgård" on hrydgard and quarksources); a Store would then show two
-  // Sources with one name, so both get their owner added.
-  const sameName = (name) => name.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
-  const seen = new Map();
-  for (const dev of developers.values()) seen.set(sameName(dev.name), (seen.get(sameName(dev.name)) ?? 0) + 1);
-  for (const dev of developers.values()) {
-    if (seen.get(sameName(dev.name)) > 1 && sameName(dev.name) !== sameName(dev.owner)) dev.name = `${dev.name} (${dev.owner})`;
+  for (const [slug, { owner, names }] of owners) {
+    // A developerName unlike the owner may name the original app's maker ("ByteDance" on a TikTok tweak), so the
+    // owner who really publishes the build is added: "ByteDance (raulsaeed)", "osy (utmapp)".
+    const name = commonName(names);
+    developers.set(slug, developerSource(slug, owner, !name ? owner : resembles(name, owner) ? name : withOwner(name, owner)));
   }
+  // Two owners can still share a name; a Store would then show two Sources with one name, so both get their owner.
+  const seen = new Map();
+  for (const dev of developers.values()) seen.set(fold(dev.name), (seen.get(fold(dev.name)) ?? 0) + 1);
+  for (const dev of developers.values()) if (seen.get(fold(dev.name)) > 1) dev.name = withOwner(dev.name, dev.owner);
   return { bySlug, unknownOrigins, developers };
+}
+
+/** Lowercase letters and digits only, accents removed, for comparing names. */
+function fold(value) {
+  return String(value ?? '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
+}
+
+/** Whether a developerName looks like its GitHub owner: one holds the first four characters of the other. */
+function resembles(name, owner) {
+  const a = fold(name);
+  const b = fold(owner);
+  return Boolean(a && b) && (a.includes(b.slice(0, 4)) || b.includes(a.slice(0, 4)));
+}
+
+/** "name (owner)", unless the name already holds the owner (for example a name kept from an earlier run). */
+function withOwner(name, owner) {
+  return fold(name).includes(fold(owner)) ? name : `${name} (${owner})`;
 }
 
 function developerSource(slug, owner, name) {
