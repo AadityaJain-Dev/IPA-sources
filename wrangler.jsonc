@@ -1,6 +1,6 @@
 // Copied by the build to the root of the publish branch, where Cloudflare Workers Builds reads it.
 // The Worker serves only site/ as static assets; _state/ is never uploaded.
-// "name" must match the Worker's name in the Cloudflare dashboard, or the build fails.
+// "name" must match the Worker's name in the Cloudflare dashboard, or the build fails..
 {
   "name": "ipa-sources",
   "compatibility_date": "2026-12-22",
