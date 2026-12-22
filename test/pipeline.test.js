@@ -6,7 +6,7 @@ import { tmpdir } from 'node:os';
 import { execFileSync } from 'node:child_process';
 import { validateConfig } from '../src/config.js';
 import { runBuild, runSeed, mergeFacts, neverAttempted, ipaURLs } from '../src/pipeline.js';
-import { seedUpload, SeedUploadError } from '../src/seed-upload.js';
+import { seedUpload, seedDownload, SeedUploadError } from '../src/seed-upload.js';
 import { readFactsFile } from '../src/facts-store.js';
 import { fakeFetch, fakeClock, makeIpa } from './helpers/fake-host.js';
 
@@ -138,6 +138,16 @@ test('seed then seed-upload pushes the facts store to a new publish branch, merg
   assert.equal(git(['ls-tree', '--name-only', 'origin/publish:_state'], repo), 'ipa-facts.jsonl', 'hosts.json stays local');
   assert.equal(git(['branch', '--list', 'publish*'], repo), '', 'no leftover local branch');
   assert.equal(seedUpload({ repoDir: repo, stateDir, aggregateFile, env }).pushed, false, 'nothing new to push');
+
+  // Another computer: a fresh clone gets the uploaded facts and keeps its own newer ones.
+  const clone = join(root, 'clone');
+  git(['clone', '-q', remote, clone], root);
+  const cloneState = join(clone, '.cache', '_state');
+  assert.deepEqual(seedDownload({ repoDir: clone, stateDir: cloneState, env }), { downloaded: fixture.apps.length, records: fixture.apps.length });
+  assert.equal(readFactsFile(join(cloneState, 'ipa-facts.jsonl')).size, fixture.apps.length);
+  writeFileSync(join(cloneState, 'ipa-facts.jsonl'), `${JSON.stringify({ url: 'https://example.com/new.ipa', status: 'ok' })}\n`);
+  assert.equal(seedDownload({ repoDir: clone, stateDir: cloneState, env }).records, fixture.apps.length + 1);
+  assert.equal(seedDownload({ repoDir: clone, stateDir: cloneState, env, branch: 'missing' }).downloaded, 0);
 
   writeFileSync(join(stateDir, 'ipa-facts.jsonl'), '');
   assert.throws(() => seedUpload({ repoDir: repo, stateDir, aggregateFile, env }), SeedUploadError);

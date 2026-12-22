@@ -31,6 +31,7 @@ npm test             # node --test
 npm run build        # full run into the local publish work folder
 npm run seed         # first full IPA read, resumable; report in .cache/seed-report.md
 npm run seed:upload  # push seed results to publish/_state
+npm run seed:download # merge publish/_state into .cache/_state (seed does this on a fresh clone)
 ```
 
 ## Agent skills

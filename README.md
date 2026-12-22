@@ -63,6 +63,7 @@ npm test               # run the tests
 npm run build          # one full run: fetch, inspect up to the per-run limit, write output
 npm run seed           # first-time: read every IPA (about 1–1.5 h, about 6.5 GB in small pieces); resumable
 npm run seed:upload    # push the seed results to the publish branch's _state/
+npm run seed:download  # merge the publish branch's seed results into .cache/_state/
 npm run build -- --out .cache/trial --budget 40   # a small local trial: 40 IPA reads, output under .cache/
 ```
 
@@ -75,6 +76,16 @@ Where the seed keeps its results (all under `.cache/` in the repository folder, 
 - `.cache/_state/hosts.json`: hosts that gave no answer while the internet worked. They are skipped for a week. On another network or a VPN, run `npm run seed -- --recheck-hosts` to try them now.
 
 A broken IPA is tried 3 times (a day or two apart), then marked unreadable and checked again once a week. An IPA whose zip index is damaged is still published, with a "⚠ Damaged zip" line in its description.
+
+### Continuing the seed on another computer
+
+The seed results are not in git on `main`, so move them through the `publish` branch:
+
+1. On the first computer: `npm run seed:upload -- --force` (`--force` because some IPAs are still unread).
+2. On the other computer (Node 22 or later, and git signed in to GitHub so it can push): clone the repository, then run `npm run seed`. On a fresh clone it first merges the results from the `publish` branch, then reads only what is left. `npm run seed:download` does the same merge by hand at any time.
+3. When the seed is finished: `npm run seed:upload`. It merges with what is already on `publish`, so nothing read on either computer is lost.
+
+`hosts.json` is never moved: hosts that one network blocks are tried again on the other.
 
 ### Setting up GitHub Pages
 

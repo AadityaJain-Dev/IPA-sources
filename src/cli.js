@@ -2,12 +2,12 @@
 // Entry point for `npm run build`, `npm run seed` and `npm run seed:upload`.
 import { pathToFileURL, fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
-import { writeFileSync, readFileSync, mkdirSync } from 'node:fs';
+import { writeFileSync, readFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join, resolve, dirname } from 'node:path';
 import { loadConfig } from './config.js';
-import { runBuild, runSeed, progressLine } from './pipeline.js';
+import { runBuild, runSeed, progressLine, FACTS_FILE } from './pipeline.js';
 import { renderSeedReport } from './site.js';
-import { seedUpload } from './seed-upload.js';
+import { seedUpload, seedDownload } from './seed-upload.js';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const CACHE = join(ROOT, '.cache');
@@ -22,6 +22,8 @@ Commands:
   seed          First-time run: inspect every IPA with no per-run limit. Resumable:
                 run it again after any interruption and it continues.
   seed-upload   Push the seed results to the publish branch's _state/ folder.
+  seed-download Merge the publish branch's seed results into .cache/_state/, to continue
+                a seed on another computer. "seed" does this by itself on a fresh clone.
 
 build options:
   --out <dir>             Publish work folder (default: publish)
@@ -124,11 +126,20 @@ const COMMANDS = {
     const { values } = parseArgs({ args, options: { aggregate: { type: 'string' }, 'recheck-hosts': { type: 'boolean', default: false } } });
     const config = await loadConfig();
     mkdirSync(CACHE, { recursive: true });
+    const stateDir = join(CACHE, '_state');
+    if (!existsSync(join(stateDir, FACTS_FILE))) {
+      try {
+        const { downloaded } = seedDownload({ repoDir: ROOT, stateDir, log: (m) => err(m) });
+        if (downloaded) out(`Continuing from the seed results on the publish branch (${downloaded} IPAs).`);
+      } catch (error) {
+        err(`Could not get the seed results from the publish branch (${error.message}); starting from scratch.`);
+      }
+    }
     const signals = interruptHandling(err);
     const printer = progressPrinter(err);
     try {
       const summary = await runSeed({
-        config, stateDir: join(CACHE, '_state'), aggregateFile: values.aggregate,
+        config, stateDir, aggregateFile: values.aggregate,
         saveAggregate: values.aggregate ? undefined : join(CACHE, 'repo.json'), recheckHosts: values['recheck-hosts'],
         stopSignal: signals.graceful, hardSignal: signals.hard, log: printer.log, onProgress: printer.onProgress,
       });
@@ -151,6 +162,13 @@ const COMMANDS = {
     } finally {
       signals.dispose();
     }
+  },
+
+  async 'seed-download'(args, { out, err }) {
+    parseArgs({ args, options: {} });
+    const { downloaded, records } = seedDownload({ repoDir: ROOT, stateDir: join(CACHE, '_state'), log: (m) => err(m) });
+    out(downloaded ? `Local seed results now hold ${records} IPAs.` : 'The publish branch has no seed results yet.');
+    return 0;
   },
 
   async 'seed-upload'(args, { out, err }) {

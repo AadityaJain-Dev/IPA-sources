@@ -1,8 +1,10 @@
 // `seed-upload`: puts the local seed run's facts store into `_state/` on the publish branch and pushes it
 // (spec "Local seed run"). Uses a temporary git worktree so the user's checkout is never touched.
+// `seedDownload` does the reverse, so a seed can continue on another computer.
 import { execFileSync } from 'node:child_process';
-import { existsSync, mkdirSync, readFileSync, rmSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
+import { tmpdir } from 'node:os';
 import { readFactsFile, compactFactsFile } from './facts-store.js';
 import { neverAttempted, mergeFacts, STATE_DIR, FACTS_FILE } from './pipeline.js';
 
@@ -11,7 +13,7 @@ export class SeedUploadError extends Error {}
 function gitRunner(cwd, env) {
   return (args, { dir = cwd, allowFail = false } = {}) => {
     try {
-      return execFileSync('git', args, { cwd: dir, env: { ...process.env, ...env }, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }).trim();
+      return execFileSync('git', args, { cwd: dir, env: { ...process.env, ...env }, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], maxBuffer: 512 * 1024 * 1024 }).trim();
     } catch (error) {
       if (allowFail) return null;
       throw new SeedUploadError(`git ${args.join(' ')} failed: ${(error.stderr || error.message).trim()}`);
@@ -71,5 +73,35 @@ export function seedUpload({ repoDir, stateDir, aggregateFile, force = false, re
     git(['worktree', 'remove', '--force', worktree], { allowFail: true });
     rmSync(worktree, { recursive: true, force: true });
     if (!exists) git(['branch', '-D', `${branch}-seed-upload`], { allowFail: true });
+  }
+}
+
+/**
+ * Merges the facts store on the publish branch into the local one (an `ok` record wins, otherwise the
+ * newer attempt), so a seed started on one computer continues on another. Never pushes anything.
+ * Returns { downloaded, records }: downloaded is 0 when the branch or its facts store does not exist.
+ */
+export function seedDownload({ repoDir, stateDir, remote = 'origin', branch = 'publish', log = () => {}, env = {} }) {
+  const git = gitRunner(repoDir, env);
+  const path = join(stateDir, FACTS_FILE);
+  const local = readFactsFile(path);
+  if (git(['ls-remote', '--exit-code', '--heads', remote, branch], { allowFail: true }) === null) {
+    return { downloaded: 0, records: local.size };
+  }
+  git(['fetch', '-q', remote, `+refs/heads/${branch}:refs/remotes/${remote}/${branch}`]);
+  const text = git(['show', `${remote}/${branch}:${STATE_DIR}/${FACTS_FILE}`], { allowFail: true });
+  if (!text) return { downloaded: 0, records: local.size };
+  const tempDir = mkdtempSync(join(tmpdir(), 'seed-download-'));
+  try {
+    const tempFile = join(tempDir, FACTS_FILE);
+    writeFileSync(tempFile, `${text}\n`);
+    const published = readFactsFile(tempFile);
+    mkdirSync(stateDir, { recursive: true });
+    const merged = mergeFacts(local, published);
+    compactFactsFile(path, merged);
+    log(`Merged ${published.size} IPA records from ${remote}/${branch} into ${path} (now ${merged.size}).`);
+    return { downloaded: published.size, records: merged.size };
+  } finally {
+    rmSync(tempDir, { recursive: true, force: true });
   }
 }

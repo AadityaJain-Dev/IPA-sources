@@ -100,6 +100,7 @@ Re-running the same command resumes: URLs already `ok`, and `unreadable` ones no
 
 - `npm run seed`: inspects every IPA with no per-run limit. Expected to take about 1–1.5 h and about 6.5 GB in small pieces. It writes the facts store and `hosts.json` under `.cache/_state/` (gitignored), and at the end of every run `.cache/seed-report.md`: this run's counts, where every IPA stands (ok, damaged, failed, unreadable, never tried), a per-host table of what is left, unreachable hosts, and every failed or unreadable IPA with its reason.
 - `npm run seed:upload`: commits the facts store into `_state/` on the `publish` branch (creating the branch if it does not exist) and pushes. It never uploads `hosts.json`: reachability depends on the network. It refuses while some IPAs were never attempted, and says how many remain; `--force` overrides. Failed IPAs still waiting for a retry do not block it, because the daily runs retry them.
+- `npm run seed:download`: merges the facts store from `_state/` on the `publish` branch into the local one (an `ok` record wins, otherwise the newer attempt) and pushes nothing. `npm run seed` does this by itself when there is no local facts store, so a seed continues on another computer after a fresh clone. If the branch cannot be reached, the seed starts from scratch and says so.
 
 ## Variants
 
@@ -282,6 +283,7 @@ _state/hosts.json        hosts unreachable from GitHub Actions, with the date of
 - `build`: `--out <dir>` (default `publish`), `--budget <n>` (default `ipaReads.maxPerRun`), `--aggregate <file>` (use a saved repo.json), `--save-aggregate <file>` (keep the download, for the artifact), `--report <file>` (Markdown run report), `--recheck-hosts`
 - `seed`: `--aggregate <file>`, `--recheck-hosts`; state, the downloaded repo.json and `seed-report.md` go under `.cache/`
 - `seed-upload`: `--force` uploads even when some IPAs were never attempted
+- `seed-download`: no options
 
 ## Config (`config.json` on `main`)
 
