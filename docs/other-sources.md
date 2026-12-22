@@ -254,10 +254,10 @@ The rest of the gap is lag: 274 older AppTesters builds are missing, and Alan's 
 
 ## Specs
 
-Three independent specs build on this page. Any of them can be built without the others:
+The [roadmap](../.scratch/roadmap.md) turns this page into specs, in order:
 
-- [own-collection](../.scratch/own-collection/spec.md): read every **Source** the **Aggregate Repo** reads (about 60 feeds and 14 Telegram channels) ourselves, keep its history, and switch away from it once coverage matches.
-- [direct-sources](../.scratch/direct-sources/spec.md): read the 17 GitHub apps above, plus the feeds with missing apps and lag.
-- [website-scraping](../.scratch/website-scraping/spec.md): adapters for websites without a feed, starting with the ones that link IPAs directly.
-
-A fourth spec, [contributed-sources](../.scratch/contributed-sources/spec.md), lets outside contributors add **Sources** of each kind once its **Collector** from the three above ships.
+- [feed-collector](../.scratch/feed-collector/spec.md): read AltStore-format feeds ourselves, starting with the four that have gaps, then every feed the **Aggregate Repo** reads.
+- [github-collector](../.scratch/github-collector/spec.md): read the 17 GitHub apps above.
+- [leave-aggregate-repo](../.scratch/leave-aggregate-repo/spec.md): compare coverage, then make the **Aggregate Repo** optional.
+- [contributing](../.scratch/contributing/spec.md): let anyone add a **Source**, including Telegram channels and websites, which are recorded here and read through a **Bridge**.
+- Telegram channels and websites without a feed are never read by this repository. [telegram-bridge](../.scratch/telegram-bridge/spec.md) and [website-bridge](../.scratch/website-bridge/spec.md) describe separate projects that would publish them as feeds.

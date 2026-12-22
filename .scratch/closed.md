@@ -8,6 +8,15 @@ Check here before proposing a feature. When a spec or ticket is built or rejecte
 - **Index page redesign** (spec and tickets 01–03), 2026-12-22. Light-theme page with filters, sorting, hand-set **Trust Levels** and self-hosted **Developer Source** icons. The behaviour is in [docs/design.md](../docs/design.md).
 - **Source icons** (spec and tickets 01–04), 2026-12-22. Each **Source** shows its own current picture, `iconFrom` in `sources.json` records where it came from, and `npm run icons:check` reports upstream changes. The behaviour is in [docs/design.md](../docs/design.md).
 
+## Rewritten
+
+- **own-collection, direct-sources, website-scraping and contributed-sources**, 2026-12-22. Written at different times, they repeated one pipeline section three times, designed the Feed **Collector** twice, disagreed on where upstreams are declared, kept old **Entries** two ways and left content decisions open that another had settled. Rewritten into nine specs with small steps, listed in the [roadmap](roadmap.md):
+  - own-collection → [entry-archive](entry-archive/spec.md) (part 1), [feed-collector](feed-collector/spec.md) (part 2), [telegram-bridge](telegram-bridge/spec.md) (part 3, now a separate project), [leave-aggregate-repo](leave-aggregate-repo/spec.md) (part 4)
+  - direct-sources → [github-collector](github-collector/spec.md) (part 1), [feed-collector](feed-collector/spec.md) (part 2)
+  - website-scraping → [website-bridge](website-bridge/spec.md) (now a separate project)
+  - contributed-sources → [contributing](contributing/spec.md), [per-source-files](per-source-files/spec.md)
+  - the shared "How it plugs into the pipeline" section → [collect-step](collect-step/spec.md)
+
 ## Rejected
 
 Decisions made while building, with details in [docs/design.md](../docs/design.md):
