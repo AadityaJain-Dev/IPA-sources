@@ -3,11 +3,11 @@
   "identifier": "io.github.aadityajain-dev.ipa-sources.madari-media",
   "subtitle": "Website",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/madari-media.json",
-  "iconURL": "https://ipa-sources.aadityajain.dev/icons/madari-media.png",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/madari-media.jpg",
   "website": "https://madari.media",
   "META": {
     "repoName": "Madari Media",
-    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/madari-media.png"
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/madari-media.jpg"
   },
   "news": [],
   "apps": [

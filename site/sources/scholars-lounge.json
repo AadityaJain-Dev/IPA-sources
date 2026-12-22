@@ -3,11 +3,11 @@
   "identifier": "io.github.aadityajain-dev.ipa-sources.scholars-lounge",
   "subtitle": "Telegram channel",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/scholars-lounge.json",
-  "iconURL": "https://ipa-sources.aadityajain.dev/icons/scholars-lounge.png",
-  "website": "https://t.me/scholars-lounge",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/scholars-lounge.jpg",
+  "website": "https://t.me/thescholarslounge",
   "META": {
     "repoName": "scholars lounge",
-    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/scholars-lounge.png"
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/scholars-lounge.jpg"
   },
   "news": [],
   "apps": [

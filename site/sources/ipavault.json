@@ -12,12 +12,51 @@
   "news": [],
   "apps": [
     {
-      "name": "Recon Bolt Revived (No Plugins)",
+      "name": "Recon Bolt Revived",
+      "bundleIdentifier": "com.dtl21.Recon-Bolt",
+      "bundleID": "com.dtl21.Recon-Bolt",
+      "developerName": "@ipavault",
+      "subtitle": "Recon Bolt Revived is a utility app that adds 12 interactive widgets for your Home and Lock Screen, giving you quick access to controls and…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (Recon_Bolt_Widgets)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.dtl21.Recon-Bolt\n• Size: 80 MB\n──────────\nRecon Bolt Revived is a utility app that adds 12 interactive widgets for your Home and Lock Screen, giving you quick access to controls and information without opening the app.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2071.png",
+      "icon": "https://fastsign.dev/tg-icon/ipavault/2071.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.6.1",
+          "buildVersion": "261",
+          "date": "2026-12-22",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/ipavault/2071-Recon%20Bolt%20Revived%202.6.1.ipa",
+          "size": 79906601,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (Recon_Bolt_Widgets)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.dtl21.Recon-Bolt\n• Size: 80 MB\n──────────\nRecon Bolt Revived is a utility app that adds 12 interactive widgets for your Home and Lock Screen, giving you quick access to controls and…"
+        },
+        {
+          "version": "2.6",
+          "buildVersion": "260",
+          "date": "2026-12-15",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/ipavault/1913-Recon%20Bolt%20Revived%202.6.ipa",
+          "size": 79076369,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (Recon_Bolt_Widgets)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.dtl21.Recon-Bolt\n• Size: 79 MB\n──────────\nRecon Bolt Revived is a utility app that adds 12 interactive widgets for your Home and Lock Screen, giving you quick access to controls and…"
+        }
+      ],
+      "version": "2.6.1",
+      "versionDate": "2026-12-22",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (Recon_Bolt_Widgets)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.dtl21.Recon-Bolt\n• Size: 80 MB\n──────────\nRecon Bolt Revived is a utility app that adds 12 interactive widgets for your Home and Lock Screen, giving you quick access to controls and…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/ipavault/2071-Recon%20Bolt%20Revived%202.6.1.ipa",
+      "size": 79906601,
+      "minOSVersion": "16.0",
+      "fullDate": "20261222000000",
+      "type": 1
+    },
+    {
+      "name": "Recon Bolt Revived (no plugins)",
       "bundleIdentifier": "com.dtl21.Recon-Bolt.revived-no-plugins",
       "bundleID": "com.dtl21.Recon-Bolt.revived-no-plugins",
       "developerName": "@ipavault",
-      "subtitle": "Recon Bolt Revived is a utility app that adds 12 interactive widgets for your Home and Lock Screen, giving you quick access to controls and…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.dtl21.Recon-Bolt\n• Size: 120 MB\n──────────\nRecon Bolt Revived is a utility app that adds 12 interactive widgets for your Home and Lock Screen, giving you quick access to controls and information without opening the app.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "subtitle": "Recon Bolt Revived is a companion app for Valorant players, offering match stats, MMR history, daily store and Night Market rotations with…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.dtl21.Recon-Bolt\n• Size: 120 MB\n──────────\nRecon Bolt Revived is a companion app for Valorant players, offering match stats, MMR history, daily store and Night Market rotations with notifications, loadout presets, crosshairs, and live match tracking. This build ships without plugins.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/2072.png",
       "icon": "https://fastsign.dev/tg-icon/ipavault/2072.png",
       "tintColor": "000000",
@@ -29,7 +68,7 @@
           "downloadURL": "https://fastsign.dev/d/pjdn5amu/ipavault/2072-Recon%20Bolt%20Revived%202.6.1%20%28No%20Plugins%29.ipa",
           "size": 120458351,
           "minOSVersion": "16.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.dtl21.Recon-Bolt\n• Size: 120 MB\n──────────\nRecon Bolt Revived is a utility app that adds 12 interactive widgets for your Home and Lock Screen, giving you quick access to controls and…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.dtl21.Recon-Bolt\n• Size: 120 MB\n──────────\nRecon Bolt Revived is a companion app for Valorant players, offering match stats, MMR history, daily store and Night Market rotations with…"
         },
         {
           "version": "2.6",
@@ -43,7 +82,7 @@
       ],
       "version": "2.6.1",
       "versionDate": "2026-12-22",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.dtl21.Recon-Bolt\n• Size: 120 MB\n──────────\nRecon Bolt Revived is a utility app that adds 12 interactive widgets for your Home and Lock Screen, giving you quick access to controls and…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.dtl21.Recon-Bolt\n• Size: 120 MB\n──────────\nRecon Bolt Revived is a companion app for Valorant players, offering match stats, MMR history, daily store and Night Market rotations with…",
       "downloadURL": "https://fastsign.dev/d/pjdn5amu/ipavault/2072-Recon%20Bolt%20Revived%202.6.1%20%28No%20Plugins%29.ipa",
       "size": 120458351,
       "minOSVersion": "16.0",
@@ -77,6 +116,93 @@
       "downloadURL": "https://fastsign.dev/d/pjdn5amu/ipavault/2068-GoldenNuggetMobile%2010.1.1.ipa",
       "size": 10095765,
       "minOSVersion": "26.0",
+      "fullDate": "20261222000000",
+      "type": 1
+    },
+    {
+      "name": "TikTok (Infinitok 1.1.0)",
+      "bundleIdentifier": "com.zhiliaoapp.musically",
+      "bundleID": "com.zhiliaoapp.musically",
+      "developerName": "@ipavault",
+      "subtitle": "Tweaks: Infinitok",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Infinitok\n• Extensions: 10 (AWEVideoWidget, AwemeBroadcastExtension, AwemeNotificationService…)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.zhiliaoapp.musically\n• Size: 571 MB\n──────────\nA TikTok build with Infinitok, adding watermark-free downloads for videos, photos and music, a media vault, anonymous story viewing, ghost mode and feed options. Infinitok settings live under Settings and Privacy in the Account section, and a clean install is recommended if the app crashes.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2073.png",
+      "icon": "https://fastsign.dev/tg-icon/ipavault/2073.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "48.3.0",
+          "buildVersion": "483034",
+          "date": "2026-12-22",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/ipavault/2073-TikTok%2048.3.0%20%28Infinitok%201.1.0%29%20%5B@ipavault%5D.ipa",
+          "size": 571309176,
+          "minOSVersion": "14.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Infinitok\n• Extensions: 10 (AWEVideoWidget, AwemeBroadcastExtension, AwemeNotificationService…)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.zhiliaoapp.musically\n• Size: 571 MB\n──────────\nA TikTok build with Infinitok, adding watermark-free downloads for videos, photos and music, a media vault, anonymous story viewing, ghost mode and…"
+        },
+        {
+          "version": "48.2.0",
+          "buildVersion": "482034",
+          "date": "2026-12-15",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/ipavault/1907-TikTok%2048.2.0%20%28Infinitok%201.1.0%29%20%5B@ipavault%5D.ipa",
+          "size": 559892984,
+          "minOSVersion": "14.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Infinitok\n• Extensions: 10 (AWEVideoWidget, AwemeBroadcastExtension, AwemeNotificationService…)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.zhiliaoapp.musically\n• Size: 560 MB\n──────────\nA TikTok build with Infinitok, adding watermark-free downloads for videos, photos and music, a media vault, anonymous story viewing, ghost mode and…"
+        },
+        {
+          "version": "48.1.0",
+          "buildVersion": "481032",
+          "date": "2026-12-14",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/ipavault/1884-TikTok%2048.1.0%20%28Infinitok%201.1.0%29%20%5B@ipavault%5D.ipa",
+          "size": 553122479,
+          "minOSVersion": "14.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Infinitok\n• Extensions: 10 (AWEVideoWidget, AwemeBroadcastExtension, AwemeNotificationService…)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.zhiliaoapp.musically\n• Size: 553 MB\n──────────\nA TikTok build with Infinitok, adding watermark-free downloads for videos, photos and music, a media vault, anonymous story viewing, ghost mode and…"
+        }
+      ],
+      "version": "48.3.0",
+      "versionDate": "2026-12-22",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Infinitok\n• Extensions: 10 (AWEVideoWidget, AwemeBroadcastExtension, AwemeNotificationService…)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.zhiliaoapp.musically\n• Size: 571 MB\n──────────\nA TikTok build with Infinitok, adding watermark-free downloads for videos, photos and music, a media vault, anonymous story viewing, ghost mode and…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/ipavault/2073-TikTok%2048.3.0%20%28Infinitok%201.1.0%29%20%5B@ipavault%5D.ipa",
+      "size": 571309176,
+      "minOSVersion": "14.0",
+      "fullDate": "20261222000000",
+      "type": 1
+    },
+    {
+      "name": "TikTok (RXTikTok 2.1.1)",
+      "bundleIdentifier": "com.zhiliaoapp.musically.tiktok-rxtiktok",
+      "bundleID": "com.zhiliaoapp.musically.tiktok-rxtiktok",
+      "developerName": "@ipavault",
+      "subtitle": "Tweaks: RXTikTok, FLEXing",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: FLEXing, ___RXTikTok, libFLEX\n• Extensions: 10 (AWEVideoWidget, AwemeBroadcastExtension, AwemeNotificationService…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.zhiliaoapp.musically\n• Size: 616 MB\n──────────\nRXTikTok is an all-in-one modification for TikTok that requires a license key. It adds media downloads, ad blocking, anonymous story viewing, region switching, and options to hide parts of the interface, with settings found under Settings and Privacy in your profile.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2075.png",
+      "icon": "https://fastsign.dev/tg-icon/ipavault/2075.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "48.3.0",
+          "buildVersion": "483034",
+          "date": "2026-12-22",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/ipavault/2075-TikTok%2048.3.0%20%28RXTikTok%202.1.1%29%20%5B@ipavault%5D.ipa",
+          "size": 616120881,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: FLEXing, ___RXTikTok, libFLEX\n• Extensions: 10 (AWEVideoWidget, AwemeBroadcastExtension, AwemeNotificationService…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.zhiliaoapp.musically\n• Size: 616 MB\n──────────\nRXTikTok is an all-in-one modification for TikTok that requires a license key. It adds media downloads, ad blocking, anonymous story viewing, region…"
+        },
+        {
+          "version": "48.2.0",
+          "buildVersion": "482034",
+          "date": "2026-12-15",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/ipavault/1906-TikTok%2048.2.0%20%28RXTikTok%202.1.1%29%20%5B@ipavault%5D.ipa",
+          "size": 604196604,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: FLEXing, ___RXTikTok, libFLEX\n• Extensions: 10 (AWEVideoWidget, AwemeBroadcastExtension, AwemeNotificationService…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.zhiliaoapp.musically\n• Size: 604 MB\n──────────\nRXTikTok is an all-in-one modification for TikTok that requires a license key. It adds media downloads, ad blocking, anonymous story viewing, region…"
+        }
+      ],
+      "version": "48.3.0",
+      "versionDate": "2026-12-22",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: FLEXing, ___RXTikTok, libFLEX\n• Extensions: 10 (AWEVideoWidget, AwemeBroadcastExtension, AwemeNotificationService…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.zhiliaoapp.musically\n• Size: 616 MB\n──────────\nRXTikTok is an all-in-one modification for TikTok that requires a license key. It adds media downloads, ad blocking, anonymous story viewing, region…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/ipavault/2075-TikTok%2048.3.0%20%28RXTikTok%202.1.1%29%20%5B@ipavault%5D.ipa",
+      "size": 616120881,
+      "minOSVersion": "15.0",
       "fullDate": "20261222000000",
       "type": 1
     },
@@ -1950,75 +2076,6 @@
       "type": 1
     },
     {
-      "name": "Recon Bolt Revived",
-      "bundleIdentifier": "com.dtl21.Recon-Bolt",
-      "bundleID": "com.dtl21.Recon-Bolt",
-      "developerName": "@ipavault",
-      "subtitle": "Recon Bolt Revived is a utility app that adds 12 interactive widgets for your Home and Lock Screen, giving you quick access to controls and…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (Recon_Bolt_Widgets)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.dtl21.Recon-Bolt\n• Size: 79 MB\n──────────\nRecon Bolt Revived is a utility app that adds 12 interactive widgets for your Home and Lock Screen, giving you quick access to controls and information without opening the app.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/1913.png",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/1913.png",
-      "tintColor": "000000",
-      "versions": [
-        {
-          "version": "2.6",
-          "buildVersion": "260",
-          "date": "2026-12-15",
-          "downloadURL": "https://fastsign.dev/d/pjdn5amu/ipavault/1913-Recon%20Bolt%20Revived%202.6.ipa",
-          "size": 79076369,
-          "minOSVersion": "16.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (Recon_Bolt_Widgets)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.dtl21.Recon-Bolt\n• Size: 79 MB\n──────────\nRecon Bolt Revived is a utility app that adds 12 interactive widgets for your Home and Lock Screen, giving you quick access to controls and…"
-        }
-      ],
-      "version": "2.6",
-      "versionDate": "2026-12-15",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (Recon_Bolt_Widgets)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.dtl21.Recon-Bolt\n• Size: 79 MB\n──────────\nRecon Bolt Revived is a utility app that adds 12 interactive widgets for your Home and Lock Screen, giving you quick access to controls and…",
-      "downloadURL": "https://fastsign.dev/d/pjdn5amu/ipavault/1913-Recon%20Bolt%20Revived%202.6.ipa",
-      "size": 79076369,
-      "minOSVersion": "16.0",
-      "fullDate": "20261215000000",
-      "type": 1
-    },
-    {
-      "name": "TikTok (Infinitok 1.1.0)",
-      "bundleIdentifier": "com.zhiliaoapp.musically",
-      "bundleID": "com.zhiliaoapp.musically",
-      "developerName": "@ipavault",
-      "subtitle": "Tweaks: Infinitok",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Infinitok\n• Extensions: 10 (AWEVideoWidget, AwemeBroadcastExtension, AwemeNotificationService…)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.zhiliaoapp.musically\n• Size: 560 MB\n──────────\nA TikTok build with Infinitok, adding watermark-free downloads for videos, photos and music, a media vault, anonymous story viewing, ghost mode and feed options. Infinitok settings live under Settings and Privacy in the Account section, and a clean install is recommended if the app crashes.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/1907.png",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/1907.png",
-      "tintColor": "000000",
-      "versions": [
-        {
-          "version": "48.2.0",
-          "buildVersion": "482034",
-          "date": "2026-12-15",
-          "downloadURL": "https://fastsign.dev/d/pjdn5amu/ipavault/1907-TikTok%2048.2.0%20%28Infinitok%201.1.0%29%20%5B@ipavault%5D.ipa",
-          "size": 559892984,
-          "minOSVersion": "14.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Infinitok\n• Extensions: 10 (AWEVideoWidget, AwemeBroadcastExtension, AwemeNotificationService…)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.zhiliaoapp.musically\n• Size: 560 MB\n──────────\nA TikTok build with Infinitok, adding watermark-free downloads for videos, photos and music, a media vault, anonymous story viewing, ghost mode and…"
-        },
-        {
-          "version": "48.1.0",
-          "buildVersion": "481032",
-          "date": "2026-12-14",
-          "downloadURL": "https://fastsign.dev/d/pjdn5amu/ipavault/1884-TikTok%2048.1.0%20%28Infinitok%201.1.0%29%20%5B@ipavault%5D.ipa",
-          "size": 553122479,
-          "minOSVersion": "14.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Infinitok\n• Extensions: 10 (AWEVideoWidget, AwemeBroadcastExtension, AwemeNotificationService…)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.zhiliaoapp.musically\n• Size: 553 MB\n──────────\nA TikTok build with Infinitok, adding watermark-free downloads for videos, photos and music, a media vault, anonymous story viewing, ghost mode and…"
-        }
-      ],
-      "version": "48.2.0",
-      "versionDate": "2026-12-15",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Infinitok\n• Extensions: 10 (AWEVideoWidget, AwemeBroadcastExtension, AwemeNotificationService…)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.zhiliaoapp.musically\n• Size: 560 MB\n──────────\nA TikTok build with Infinitok, adding watermark-free downloads for videos, photos and music, a media vault, anonymous story viewing, ghost mode and…",
-      "downloadURL": "https://fastsign.dev/d/pjdn5amu/ipavault/1907-TikTok%2048.2.0%20%28Infinitok%201.1.0%29%20%5B@ipavault%5D.ipa",
-      "size": 559892984,
-      "minOSVersion": "14.0",
-      "fullDate": "20261215000000",
-      "type": 1
-    },
-    {
       "name": "TikTok (gtok 2.7)",
       "bundleIdentifier": "com.zhiliaoapp.musically.tiktok-gtok",
       "bundleID": "com.zhiliaoapp.musically.tiktok-gtok",
@@ -2044,36 +2101,6 @@
       "versionDescription": "✔ Verified from the IPA\n• Tweaks: GTok\n• Extensions: 10 (AWEVideoWidget, AwemeBroadcastExtension, AwemeNotificationService…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.zhiliaoapp.musically\n• Size: 594 MB\n──────────\nThis TikTok build adds GTok, which lets you download videos, audio and covers without a watermark, plus faster feed scrolling and auto-expanded…",
       "downloadURL": "https://fastsign.dev/d/pjdn5amu/ipavault/1905-TikTok%2048.2.0%20%28gtok%202.7%29%20%5B@ipavault%5D.ipa",
       "size": 594410708,
-      "minOSVersion": "15.0",
-      "fullDate": "20261215000000",
-      "type": 1
-    },
-    {
-      "name": "TikTok (RXTikTok 2.1.1)",
-      "bundleIdentifier": "com.zhiliaoapp.musically.tiktok-rxtiktok",
-      "bundleID": "com.zhiliaoapp.musically.tiktok-rxtiktok",
-      "developerName": "@ipavault",
-      "subtitle": "Tweaks: RXTikTok, FLEXing",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: FLEXing, ___RXTikTok, libFLEX\n• Extensions: 10 (AWEVideoWidget, AwemeBroadcastExtension, AwemeNotificationService…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.zhiliaoapp.musically\n• Size: 604 MB\n──────────\nRXTikTok is an all-in-one modification for TikTok that requires a license key. It adds media downloads, ad blocking, anonymous story viewing, region switching, and options to hide parts of the interface, with settings found under Settings and Privacy in your profile.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/1906.png",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/1906.png",
-      "tintColor": "000000",
-      "versions": [
-        {
-          "version": "48.2.0",
-          "buildVersion": "482034",
-          "date": "2026-12-15",
-          "downloadURL": "https://fastsign.dev/d/pjdn5amu/ipavault/1906-TikTok%2048.2.0%20%28RXTikTok%202.1.1%29%20%5B@ipavault%5D.ipa",
-          "size": 604196604,
-          "minOSVersion": "15.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: FLEXing, ___RXTikTok, libFLEX\n• Extensions: 10 (AWEVideoWidget, AwemeBroadcastExtension, AwemeNotificationService…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.zhiliaoapp.musically\n• Size: 604 MB\n──────────\nRXTikTok is an all-in-one modification for TikTok that requires a license key. It adds media downloads, ad blocking, anonymous story viewing, region…"
-        }
-      ],
-      "version": "48.2.0",
-      "versionDate": "2026-12-15",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: FLEXing, ___RXTikTok, libFLEX\n• Extensions: 10 (AWEVideoWidget, AwemeBroadcastExtension, AwemeNotificationService…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.zhiliaoapp.musically\n• Size: 604 MB\n──────────\nRXTikTok is an all-in-one modification for TikTok that requires a license key. It adds media downloads, ad blocking, anonymous story viewing, region…",
-      "downloadURL": "https://fastsign.dev/d/pjdn5amu/ipavault/1906-TikTok%2048.2.0%20%28RXTikTok%202.1.1%29%20%5B@ipavault%5D.ipa",
-      "size": 604196604,
       "minOSVersion": "15.0",
       "fullDate": "20261215000000",
       "type": 1

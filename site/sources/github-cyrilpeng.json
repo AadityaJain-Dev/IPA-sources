@@ -23,22 +23,22 @@
       "tintColor": "000000",
       "versions": [
         {
-          "version": "1.20.2",
-          "buildVersion": "259",
-          "date": "2026-12-18",
-          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.20.2/VeneraNext-ios-1.20.2+259.ipa",
-          "size": 22168163,
+          "version": "1.21.0",
+          "buildVersion": "260",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.21.0/VeneraNext-ios-1.21.0+260.ipa",
+          "size": 22276471,
           "minOSVersion": "14.0",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.github.cyrilpeng.veneranext\n• Size: 22 MB\n──────────\nVeneraNext is a cross-platform comic reader built with Flutter that handles local comic files, WebDAV libraries, and third-party online comic…"
         }
       ],
-      "version": "1.20.2",
-      "versionDate": "2026-12-18",
+      "version": "1.21.0",
+      "versionDate": "2026-12-22",
       "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.github.cyrilpeng.veneranext\n• Size: 22 MB\n──────────\nVeneraNext is a cross-platform comic reader built with Flutter that handles local comic files, WebDAV libraries, and third-party online comic…",
-      "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.20.2/VeneraNext-ios-1.20.2+259.ipa",
-      "size": 22168163,
+      "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.21.0/VeneraNext-ios-1.21.0+260.ipa",
+      "size": 22276471,
       "minOSVersion": "14.0",
-      "fullDate": "20261218000000",
+      "fullDate": "20261222000000",
       "type": 1
     }
   ]

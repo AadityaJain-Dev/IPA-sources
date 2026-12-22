@@ -23,20 +23,20 @@
       "tintColor": "000000",
       "versions": [
         {
-          "version": "3.2.9",
+          "version": "3.3.0",
           "buildVersion": "1",
           "date": "2026-12-22",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.9/APP_3.2.9.ipa",
-          "size": 70114894,
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.0/APP_3.3.0.ipa",
+          "size": 70074513,
           "minOSVersion": "17.0",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: InAppPurchase\n• Extensions: 1 (APPWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.pxx917144686.App\n• Size: 70 MB\n──────────\nA tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates."
         }
       ],
-      "version": "3.2.9",
+      "version": "3.3.0",
       "versionDate": "2026-12-22",
       "versionDescription": "✔ Verified from the IPA\n• Tweaks: InAppPurchase\n• Extensions: 1 (APPWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.pxx917144686.App\n• Size: 70 MB\n──────────\nA tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates.",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.9/APP_3.2.9.ipa",
-      "size": 70114894,
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.0/APP_3.3.0.ipa",
+      "size": 70074513,
       "minOSVersion": "17.0",
       "fullDate": "20261222000000",
       "type": 1

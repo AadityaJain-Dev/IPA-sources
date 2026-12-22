@@ -23,22 +23,22 @@
       "tintColor": "000000",
       "versions": [
         {
-          "version": "3.1.1",
-          "buildVersion": "160",
-          "date": "2026-12-21",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.1.1/DouDuo-3.1.1-unsigned.ipa",
-          "size": 24542189,
+          "version": "3.1.2",
+          "buildVersion": "161",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.1.2/DouDuo-3.1.2-unsigned.ipa",
+          "size": 24562638,
           "minOSVersion": "26.0",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: me.rrmm.douduo\n• Size: 25 MB\n──────────\nDouDuo is an open source, unofficial third party Douyin client built in native SwiftUI, with layouts adapted for iPhone Duo foldables, iPad, and…"
         }
       ],
-      "version": "3.1.1",
-      "versionDate": "2026-12-21",
+      "version": "3.1.2",
+      "versionDate": "2026-12-22",
       "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: me.rrmm.douduo\n• Size: 25 MB\n──────────\nDouDuo is an open source, unofficial third party Douyin client built in native SwiftUI, with layouts adapted for iPhone Duo foldables, iPad, and…",
-      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.1.1/DouDuo-3.1.1-unsigned.ipa",
-      "size": 24542189,
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.1.2/DouDuo-3.1.2-unsigned.ipa",
+      "size": 24562638,
       "minOSVersion": "26.0",
-      "fullDate": "20261221000000",
+      "fullDate": "20261222000000",
       "type": 1
     },
     {

@@ -12,6 +12,36 @@
   "news": [],
   "apps": [
     {
+      "name": "WhatsApp (000WatusiTranslation)",
+      "bundleIdentifier": "net.whatsapp.WhatsApp.watusi-watusiext-watusitranslation",
+      "bundleID": "net.whatsapp.WhatsApp.watusi-watusiext-watusitranslation",
+      "developerName": "@spyg_vault",
+      "subtitle": "Tweaks: Watusi",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: 000WatusiTranslation, Watusi, WatusiExt\n• Extensions: 6 (BroadcastUploadExtension, Intents, NotificationExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.5\n• Installs as: net.whatsapp.WhatsApp\n• Size: 207 MB\n──────────\nWatusi adds privacy controls to WhatsApp, letting you freeze your last seen, turn off read receipts, and hide typing and recording indicators. It also saves statuses and view-once media, plus adds sticker tools and auto replies. Delete the original WhatsApp before installing this build.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/spyg-vault/309.png",
+      "icon": "https://fastsign.dev/tg-icon/spyg-vault/309.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "26.49.75",
+          "buildVersion": "1141576722",
+          "date": "2026-12-22",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/spyg-vault/309-WatusiOffline-2.0-sideload.ipa",
+          "size": 207236125,
+          "minOSVersion": "15.5",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: 000WatusiTranslation, Watusi, WatusiExt\n• Extensions: 6 (BroadcastUploadExtension, Intents, NotificationExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.5\n• Installs as: net.whatsapp.WhatsApp\n• Size: 207 MB\n──────────\nWatusi adds privacy controls to WhatsApp, letting you freeze your last seen, turn off read receipts, and hide typing and recording indicators. It…"
+        }
+      ],
+      "version": "26.49.75",
+      "versionDate": "2026-12-22",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: 000WatusiTranslation, Watusi, WatusiExt\n• Extensions: 6 (BroadcastUploadExtension, Intents, NotificationExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.5\n• Installs as: net.whatsapp.WhatsApp\n• Size: 207 MB\n──────────\nWatusi adds privacy controls to WhatsApp, letting you freeze your last seen, turn off read receipts, and hide typing and recording indicators. It…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/spyg-vault/309-WatusiOffline-2.0-sideload.ipa",
+      "size": 207236125,
+      "minOSVersion": "15.5",
+      "fullDate": "20261222000000",
+      "type": 1
+    },
+    {
       "name": "YouTube",
       "bundleIdentifier": "com.google.ios.youtube",
       "bundleID": "com.google.ios.youtube",

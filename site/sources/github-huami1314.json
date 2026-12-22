@@ -12,6 +12,36 @@
   "news": [],
   "apps": [
     {
+      "name": "GestaltX",
+      "bundleIdentifier": "com.huami.gestultx",
+      "bundleID": "com.huami.gestultx",
+      "developerName": "huamidev",
+      "subtitle": "GestaltX is a MobileGestalt editor for iOS 27 that lets you change region codes and sales regions, apply device presets, back up your current…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (GestaltXShare)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.huami.gestultx\n• Size: 7 MB\n──────────\nGestaltX is a MobileGestalt editor for iOS 27 that lets you change region codes and sales regions, apply device presets, back up your current values, and edit fields directly. It needs iOS 27 for on-device MobileGestalt access, and re-signing requires a shared App Group.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GestaltX/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GestaltX/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "buildVersion": "12222100",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.0/GestaltX_1.2.0.ipa",
+          "size": 7135513,
+          "minOSVersion": "26.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (GestaltXShare)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.huami.gestultx\n• Size: 7 MB\n──────────\nGestaltX is a MobileGestalt editor for iOS 27 that lets you change region codes and sales regions, apply device presets, back up your current…"
+        }
+      ],
+      "version": "1.2.0",
+      "versionDate": "2026-12-22",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (GestaltXShare)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.huami.gestultx\n• Size: 7 MB\n──────────\nGestaltX is a MobileGestalt editor for iOS 27 that lets you change region codes and sales regions, apply device presets, back up your current…",
+      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.0/GestaltX_1.2.0.ipa",
+      "size": 7135513,
+      "minOSVersion": "26.0",
+      "fullDate": "20261222000000",
+      "type": 1
+    },
+    {
       "name": "Facet",
       "bundleIdentifier": "com.huami.facet",
       "bundleID": "com.huami.facet",
@@ -99,36 +129,6 @@
       "size": 15354937,
       "minOSVersion": "26.0",
       "fullDate": "20261208000000",
-      "type": 1
-    },
-    {
-      "name": "GestaltX",
-      "bundleIdentifier": "com.huami.gestultx",
-      "bundleID": "com.huami.gestultx",
-      "developerName": "huamidev",
-      "subtitle": "GestaltX is a MobileGestalt editor for iOS 27 that lets you change region codes and sales regions, apply device presets, back up your current…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (GestaltXShare)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.huami.gestultx\n• Size: 7 MB\n──────────\nGestaltX is a MobileGestalt editor for iOS 27 that lets you change region codes and sales regions, apply device presets, back up your current values, and edit fields directly. It needs iOS 27 for on-device MobileGestalt access, and re-signing requires a shared App Group.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GestaltX/icon.webp",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GestaltX/icon.webp",
-      "tintColor": "000000",
-      "versions": [
-        {
-          "version": "1.1.1",
-          "buildVersion": "11140102",
-          "date": "2026-11-13",
-          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
-          "size": 6774794,
-          "minOSVersion": "26.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (GestaltXShare)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.huami.gestultx\n• Size: 7 MB\n──────────\nGestaltX is a MobileGestalt editor for iOS 27 that lets you change region codes and sales regions, apply device presets, back up your current…"
-        }
-      ],
-      "version": "1.1.1",
-      "versionDate": "2026-11-13",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (GestaltXShare)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.huami.gestultx\n• Size: 7 MB\n──────────\nGestaltX is a MobileGestalt editor for iOS 27 that lets you change region codes and sales regions, apply device presets, back up your current…",
-      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
-      "size": 6774794,
-      "minOSVersion": "26.0",
-      "fullDate": "20261113000000",
       "type": 1
     }
   ]

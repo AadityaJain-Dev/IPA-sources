@@ -17,28 +17,28 @@
       "bundleID": "com.rayc.cilicili",
       "developerName": "Rone89",
       "subtitle": "Cilicili is an experimental third-party iOS client built with SwiftUI for browsing BiliBili, with a focus on a lighter feed, video playback, and…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.1\n• Installs as: com.rayc.cilicili\n• Size: 25 MB\n──────────\nCilicili is an experimental third-party iOS client built with SwiftUI for browsing BiliBili, with a focus on a lighter feed, video playback, and danmaku. It is a work in progress rather than a finished replacement for the main app.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.1\n• Installs as: com.rayc.cilicili\n• Size: 26 MB\n──────────\nCilicili is an experimental third-party iOS client built with SwiftUI for browsing BiliBili, with a focus on a lighter feed, video playback, and danmaku. It is a work in progress rather than a finished replacement for the main app.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/cilicili/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/cilicili/icon.webp",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "2.2.3",
-          "buildVersion": "1040",
-          "date": "2026-12-18",
-          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.3/bili-release-unsigned.ipa",
-          "size": 25320689,
+          "version": "2.2.4",
+          "buildVersion": "1127",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.4/bili-release-unsigned.ipa",
+          "size": 26321235,
           "minOSVersion": "26.1",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.1\n• Installs as: com.rayc.cilicili\n• Size: 25 MB\n──────────\nCilicili is an experimental third-party iOS client built with SwiftUI for browsing BiliBili, with a focus on a lighter feed, video playback, and…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.1\n• Installs as: com.rayc.cilicili\n• Size: 26 MB\n──────────\nCilicili is an experimental third-party iOS client built with SwiftUI for browsing BiliBili, with a focus on a lighter feed, video playback, and…"
         }
       ],
-      "version": "2.2.3",
-      "versionDate": "2026-12-18",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.1\n• Installs as: com.rayc.cilicili\n• Size: 25 MB\n──────────\nCilicili is an experimental third-party iOS client built with SwiftUI for browsing BiliBili, with a focus on a lighter feed, video playback, and…",
-      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.3/bili-release-unsigned.ipa",
-      "size": 25320689,
+      "version": "2.2.4",
+      "versionDate": "2026-12-22",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.1\n• Installs as: com.rayc.cilicili\n• Size: 26 MB\n──────────\nCilicili is an experimental third-party iOS client built with SwiftUI for browsing BiliBili, with a focus on a lighter feed, video playback, and…",
+      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.4/bili-release-unsigned.ipa",
+      "size": 26321235,
       "minOSVersion": "26.1",
-      "fullDate": "20261218000000",
+      "fullDate": "20261222000000",
       "type": 1
     }
   ]

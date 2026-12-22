@@ -1725,6 +1725,7 @@
     "watusiext",
     "watusisb",
     "watusischedules",
+    "watusitranslation",
     "waunlimitedsend",
     "wazeplus",
     "wbnoads",
@@ -7267,6 +7268,7 @@
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/Cleanup_6.24.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-09-2025/Cleanup_6.1.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-09-2026/Cleanup_6.22.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+              "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Cleanup_6.31.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-06-2026/Cleanup_6.17.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-10-2026/Cleanup_6.25.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-08-2025/Cleanup_6.0.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
@@ -9218,6 +9220,7 @@
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/Focos_2.11.39_Pro_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-08-2025/Focos_2.11.34_Pro_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-09-2025/Focos_2.11.36_Pro_@thisismanpreets_apptesters.org.ipa",
+              "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Focos_2.11.40_Pro_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-03-2026/Focos_2.11.38_Pro_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-11-2025/Focos_2.11.37_Pro_@thisismanpreets_apptesters.org.ipa"
             ],
@@ -11758,6 +11761,7 @@
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-06-2026/FitnessAI_20.2_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/FitnessAI_25.4_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-05-2026/FitnessAI_19.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+              "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/FitnessAI_26.2_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-07-2026/FitnessAI_21.3_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-11-2025/FitnessAI_14.6_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-12-2025/FitnessAI_15.0.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
@@ -19157,6 +19161,7 @@
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/Yazio_26.41.2_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-06-2026/Yazio_26.25.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-10-2026/Yazio_26.42.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+              "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Yazio_26.50.4_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-03-2026/Yazio_12.77.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-05-2026/Yazio_12.85.2_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-08-2026/Yazio_26.34.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
@@ -26010,7 +26015,7 @@
         "variants": {
           "none|noext": {
             "entries": [
-              "https://github.com/81199000/DouDuo/releases/download/v3.1.1/DouDuo-3.1.1-unsigned.ipa"
+              "https://github.com/81199000/DouDuo/releases/download/v3.1.2/DouDuo-3.1.2-unsigned.ipa"
             ],
             "id": "me.rrmm.douduo"
           }
@@ -26459,7 +26464,7 @@
         "variants": {
           "none|noext": {
             "entries": [
-              "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.20.2/VeneraNext-ios-1.20.2+259.ipa"
+              "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.21.0/VeneraNext-ios-1.21.0+260.ipa"
             ],
             "id": "com.github.cyrilpeng.veneranext"
           }
@@ -26770,7 +26775,7 @@
         "variants": {
           "none|ext": {
             "entries": [
-              "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa"
+              "https://github.com/huami1314/GestaltX/releases/download/v1.2.0/GestaltX_1.2.0.ipa"
             ],
             "id": "com.huami.gestultx"
           }
@@ -27047,7 +27052,7 @@
         "variants": {
           "none|noext": {
             "entries": [
-              "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa"
+              "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa"
             ],
             "id": "cz.kolbi.wqfiles"
           }
@@ -27060,7 +27065,7 @@
         "variants": {
           "none|noext": {
             "entries": [
-              "https://github.com/kuroyukihime0/DSMgr/releases/download/v1.8.4/DSMgr-1.8.4.ipa"
+              "https://github.com/kuroyukihime0/DSMgr/releases/download/v1.8.7/DSMgr-1.8.7.ipa"
             ],
             "id": "com.iky.dsmgr"
           }
@@ -27991,7 +27996,7 @@
         "variants": {
           "inapppurchase|ext": {
             "entries": [
-              "https://github.com/pxx917144686/APP/releases/download/3.2.9/APP_3.2.9.ipa"
+              "https://github.com/pxx917144686/APP/releases/download/3.3.0/APP_3.3.0.ipa"
             ],
             "id": "com.pxx917144686.App"
           }
@@ -28054,7 +28059,7 @@
         "variants": {
           "none|noext": {
             "entries": [
-              "https://github.com/Rone89/cilicili/releases/download/v2.2.3/bili-release-unsigned.ipa"
+              "https://github.com/Rone89/cilicili/releases/download/v2.2.4/bili-release-unsigned.ipa"
             ],
             "id": "com.rayc.cilicili"
           }
@@ -37549,7 +37554,8 @@
         "variants": {
           "none|ext": {
             "entries": [
-              "https://fastsign.dev/d/pjdn5amu/ipavault/1913-Recon%20Bolt%20Revived%202.6.ipa"
+              "https://fastsign.dev/d/pjdn5amu/ipavault/1913-Recon%20Bolt%20Revived%202.6.ipa",
+              "https://fastsign.dev/d/pjdn5amu/ipavault/2071-Recon%20Bolt%20Revived%202.6.1.ipa"
             ],
             "id": "com.dtl21.Recon-Bolt"
           },
@@ -37871,7 +37877,8 @@
         "variants": {
           "flexing+libflex+rxtiktok|ext": {
             "entries": [
-              "https://fastsign.dev/d/pjdn5amu/ipavault/1906-TikTok%2048.2.0%20%28RXTikTok%202.1.1%29%20%5B@ipavault%5D.ipa"
+              "https://fastsign.dev/d/pjdn5amu/ipavault/1906-TikTok%2048.2.0%20%28RXTikTok%202.1.1%29%20%5B@ipavault%5D.ipa",
+              "https://fastsign.dev/d/pjdn5amu/ipavault/2075-TikTok%2048.3.0%20%28RXTikTok%202.1.1%29%20%5B@ipavault%5D.ipa"
             ],
             "id": "com.zhiliaoapp.musically.tiktok-rxtiktok"
           },
@@ -37884,7 +37891,8 @@
           "infinitok|ext": {
             "entries": [
               "https://fastsign.dev/d/pjdn5amu/ipavault/1884-TikTok%2048.1.0%20%28Infinitok%201.1.0%29%20%5B@ipavault%5D.ipa",
-              "https://fastsign.dev/d/pjdn5amu/ipavault/1907-TikTok%2048.2.0%20%28Infinitok%201.1.0%29%20%5B@ipavault%5D.ipa"
+              "https://fastsign.dev/d/pjdn5amu/ipavault/1907-TikTok%2048.2.0%20%28Infinitok%201.1.0%29%20%5B@ipavault%5D.ipa",
+              "https://fastsign.dev/d/pjdn5amu/ipavault/2073-TikTok%2048.3.0%20%28Infinitok%201.1.0%29%20%5B@ipavault%5D.ipa"
             ],
             "id": "com.zhiliaoapp.musically"
           },
@@ -48336,7 +48344,8 @@
               "https://github.com/OwO-Network/Repo/releases/download/JavDB_1.9.41/JavDB_1.9.41_Nothing_@repo.owo.network.ipa",
               "https://github.com/OwO-Network/Repo/releases/download/JavDB_1.9.42/JavDB_1.9.42_Nothing_@repo.owo.network.ipa",
               "https://github.com/OwO-Network/Repo/releases/download/JavDB_1.9.43/JavDB_1.9.43_Nothing_@repo.owo.network.ipa",
-              "https://github.com/OwO-Network/Repo/releases/download/JavDB_1.9.44/JavDB_1.9.44_Nothing_@repo.owo.network.ipa"
+              "https://github.com/OwO-Network/Repo/releases/download/JavDB_1.9.44/JavDB_1.9.44_Nothing_@repo.owo.network.ipa",
+              "https://github.com/OwO-Network/Repo/releases/download/JavDB_1.9.46/JavDB_1.9.46_Nothing_@repo.owo.network.ipa"
             ],
             "id": "com.javdb6.com"
           }
@@ -54572,6 +54581,12 @@
       "net.whatsapp.WhatsApp": {
         "keeper": "watusi+watusiext|ext",
         "variants": {
+          "watusi+watusiext+watusitranslation|ext": {
+            "entries": [
+              "https://fastsign.dev/d/pjdn5amu/spyg-vault/309-WatusiOffline-2.0-sideload.ipa"
+            ],
+            "id": "net.whatsapp.WhatsApp.watusi-watusiext-watusitranslation"
+          },
           "watusi+watusiext|ext": {
             "entries": [
               "https://fastsign.dev/d/pjdn5amu/spyg-vault/288-Watusi_1.2_patched_spyg.ipa"
@@ -57712,7 +57727,6 @@
           },
           "lastfmytmusic+returnyoutubemusicdislikes+volumeboostyt+ytmabconfig+ytmusicultimate|ext": {
             "entries": [
-              "https://repo.ballermc.com/tubevault/MaxMusic_2.4.1_9.45.2.ipa",
               "https://repo.ballermc.com/tubevault/YTMUltimate+%209.46.3%20No%20PIP_FM%20%5B@ipavault%5D.ipa"
             ],
             "id": "com.google.ios.youtubemusic.ytmusicultimate-patched-no-youmusicpip-l"

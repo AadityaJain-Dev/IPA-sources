@@ -2166,15 +2166,6 @@
           "size": 109743253,
           "minOSVersion": "17.0",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: LastFMYTMusic, ReturnYouTubeMusicDislikes, VolumeBoostYT, YTMABConfig, YTMusicUltimate\n• Extensions: 2 (NotificationServiceExtension, YouTubeMusicWidgetKitExtension)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.google.ios.youtubemusic\n• Size: 110 MB\n──────────\nA modified YouTube Music build that adds background playback, audio and cover art downloads, ad removal, and SponsorBlock skipping. It also brings…"
-        },
-        {
-          "version": "9.45.2",
-          "buildVersion": "9.45.2",
-          "date": "2026-11-08",
-          "downloadURL": "https://repo.ballermc.com/tubevault/MaxMusic_2.4.1_9.45.2.ipa",
-          "size": 107241993,
-          "minOSVersion": "17.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: LastFMYTMusic, ReturnYouTubeMusicDislikes, VolumeBoostYT, YTMABConfig, YTMusicUltimate\n• Extensions: 3 (NotificationServiceExtension, YouTubeMusicIntentsExtension, YouTubeMusicWidgetKitExtension)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.google.ios.youtubemusic\n• Size: 107 MB\n──────────\nA modified YouTube Music build that adds background playback, audio and cover art downloads, ad removal, and SponsorBlock skipping. It also brings…"
         }
       ],
       "version": "9.46.3",
