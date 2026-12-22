@@ -196,7 +196,6 @@ function developerSource(slug, owner, name) {
     match: [],
     owner,
     website: `https://github.com/${owner}`,
-    iconURL: `https://github.com/${owner}.png`,
   };
 }
 

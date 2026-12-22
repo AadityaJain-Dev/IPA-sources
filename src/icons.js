@@ -1,6 +1,7 @@
-// Source icons (spec "Source icons"): a saved picture from icons/, or a generated tile with the Source's initial.
+// Source icons (spec "Source icons"): a saved picture from icons/, a Developer Source's cached avatar, or a generated
+// tile with the Source's initial.
 import { copyFileSync, existsSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
-import { join } from 'node:path';
+import { extname, join } from 'node:path';
 import { crc32, deflateSync } from 'node:zlib';
 
 const SIZE = 256;
@@ -112,17 +113,18 @@ export function tilePNG(name, slug) {
 
 /**
  * Writes one icon per Source into `<site>/icons/`, replacing what was there: `<iconsDir>/<slug>.png|jpg`
- * when saved, otherwise a tile. Returns a map of slug to published URL.
+ * when saved, else the file `avatars` holds for the slug, otherwise a tile. Returns a map of slug to published URL.
  */
-export function publishIcons(sources, { iconsDir, site, baseURL }) {
+export function publishIcons(sources, { iconsDir, site, baseURL, avatars = new Map() }) {
   const out = join(site, 'icons');
   rmSync(out, { recursive: true, force: true });
   mkdirSync(out, { recursive: true });
   const urls = new Map();
   for (const [slug, source] of sources) {
     const saved = EXTENSIONS.map((ext) => `${slug}.${ext}`).find((name) => existsSync(join(iconsDir, name)));
-    const file = saved ?? `${slug}.png`;
-    if (saved) copyFileSync(join(iconsDir, saved), join(out, file));
+    const from = saved ? join(iconsDir, saved) : avatars.get(slug);
+    const file = saved ?? `${slug}${from ? extname(from) : '.png'}`;
+    if (from) copyFileSync(from, join(out, file));
     else writeFileSync(join(out, file), tilePNG(source.name, slug));
     urls.set(slug, `${baseURL}/icons/${file}`);
   }

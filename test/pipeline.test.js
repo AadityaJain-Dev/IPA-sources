@@ -8,6 +8,7 @@ import { validateConfig } from '../src/config.js';
 import { runBuild, runSeed, mergeFacts, neverAttempted, ipaURLs } from '../src/pipeline.js';
 import { seedUpload, seedDownload, SeedUploadError } from '../src/seed-upload.js';
 import { readFactsFile } from '../src/facts-store.js';
+import { tilePNG } from '../src/icons.js';
 import { fakeFetch, fakeClock, makeIpa } from './helpers/fake-host.js';
 
 const fixtureText = readFileSync(new URL('./fixtures/repo.json', import.meta.url), 'utf8');
@@ -38,6 +39,7 @@ function network() {
       extensions: spotifyNoPlugins ? [] : ['Widget'],
     });
   }
+  files['https://github.com/utmapp.png?size=256'] = tilePNG('U', 'avatar');
   return fakeFetch(files);
 }
 
