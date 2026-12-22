@@ -89,13 +89,29 @@ TrollStore only works up to iOS 17.0, and there is no public jailbreak for iOS 2
 
 ## Reading IPAs with partial downloads (tested 2026-12-22)
 
-- Hosts tested: GitHub release assets, fastsign.dev, repo.ballermc.com, ipa.cypwn.xyz and cdn.altstore.io. All of them support range requests. GitHub needs an explicit `bytes=a-b` range after a `HEAD`; a suffix range gets HTTP 501.
+- Hosts tested: GitHub release assets, fastsign.dev, repo.ballermc.com, ipa.cypwn.xyz and cdn.altstore.io. All of them support range requests, except fastsign.dev's own builds: those ignore ranges and have no `Content-Length` on `HEAD`, so they are read whole (up to 100 MB). GitHub needs an explicit `bytes=a-b` range after a `HEAD`; a suffix range gets HTTP 501.
 - 40 random **Entries**: **40/40 read**, averaging **415 KB** (median 291 KB, max 3.4 MB) and about 1.9 s each. 35 had injected libraries and 31 had extensions.
 - `Info.plist` is 4–11 KB, in XML or binary plist format, and contains `UIDeviceFamily`, `MinimumOSVersion` and `CFBundleIdentifier`.
 - Typical injected libraries:
   - tweak libraries: `YTKACE.dylib`, `YTLite.dylib`, `spotifyglass.dylib`, `Rocket.dylib`
   - builder patches: `blatantsPatch.dylib`, `RocketCracknowesr1.dylib`
   - generic helpers: `zxPluginsInject`, `libsubstrate`, `sideloadKeychainfix1/2`, `CachefixPatch`, `Sideloadbypass1/2`, `FilePickerFix`, `StopReviews`, `FixCrash1/2`
+
+## The first full IPA read (seed, 2026-12-21/22)
+
+Read over about 9 hours on two computers. GitHub reads ran at about 100 a minute. The **Aggregate Repo** had 16,155 **Entries** (16,149 distinct download URLs) by then. The facts store holds 18,215 records, because URLs that left the **Aggregate Repo** keep theirs.
+
+- **Read**: 18,135 ok, 80 failed. The IPAs add up to about 2.5 TB (median 118 MB), of which only the zip file lists and Info.plists were downloaded.
+- **Contents**: 16,827 IPAs have injected libraries and 12,607 have extensions.
+- **Devices** (`UIDeviceFamily`): iPhone and iPad 14,663 · iPhone only 3,131 · also Apple TV 307 · iPad only 28.
+- **Minimum iOS**: below 14: 3,560 · 14–15: 6,754 · 16–17: 6,204 · 18 or later: 1,548.
+- **Values the IPA corrected** (trial build on these results): bundle ID 416, version 10, minimum iOS 9, size 7.
+- **Failures** (80):
+  - 44 TrollStore apps from `Neoncat-OG/TrollStore-IPAs` pack their Info.plist with LZMA (zip method 14). They are published as unchecked.
+  - 11 AppTesters builds have damaged zip offsets (the file list or Info.plist is not where the zip says; the one downloaded whole carries `blatantsPatch.dylib`). They failed before damaged zips were read leniently, and are read that way on their next retry.
+  - 18 are not zips at all (`ipa.cypwn.xyz` 5, Neoncat 6, `files.ipaspot.app` 3, SharePoint 2, `bsdbrawl.com` 1, `git.ryujinx.app` 1), 3 return 404, 1 has no Info.plist, and 3 more have unreadable zip indexes.
+- **Damaged zips read leniently**: 6 (5 Neoncat tweaks, 1 fastsign build), published with a note.
+- **Hosts some networks block**: `release-assets.githubusercontent.com` (all GitHub release downloads) and `files.catbox.moe`. The seed finished on another network.
 
 ## JSON size and speed
 

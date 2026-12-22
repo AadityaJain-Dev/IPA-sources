@@ -12,7 +12,7 @@ An IPA is a zip with its file list at the end. HTTP range requests read only tha
 
 ## Consequences
 
-- The first full read (~16,000 IPAs, ~6.5 GB, ~1 h) runs once on a local machine (`npm run seed`). GitHub Actions then reads at most 1,000 new IPAs a day. This keeps clear of the Actions terms' unquantified "burden"/"excessive usage" clause.
+- The first full read (~16,000 IPAs, ~6.5 GB, ~1 h) runs once on a local machine (`npm run seed`). GitHub Actions then reads at most 1,000 new IPAs a day. This keeps clear of the Actions terms' unquantified "burden"/"excessive usage" clause. (Note, 2026-12-22: the real first read took about 9 hours over two computers; see [docs/aggregate-repo.md](../aggregate-repo.md).)
 - Reading must be resumable and polite. Results are saved per IPA as they arrive, backoff applies per host, and the run stops cleanly when offline.
 - Until an IPA is read, its **Entry** is grouped by exact name with a provisional ID.
 - The same reads give the real bundle ID, minimum iOS, supported devices and size. These override the JSON and feed the **Facts Summary**.

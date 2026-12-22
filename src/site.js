@@ -74,7 +74,7 @@ export function renderIndexHTML(index, { title = 'IPA Sources' } = {}) {
 <p class="muted">One source per original Source, split from <code>${escapeHTML(index.aggregate.url)}</code> (${Number(index.aggregate.entries)} builds). Last updated <time datetime="${escapeHTML(index.generatedAt)}">${escapeHTML(updated.toISOString().replace('T', ' ').slice(0, 16))} UTC</time>.</p>
 
 <h2>Sources</h2>
-<p class="muted">Tick the Sources you trust, then copy the list below into your store’s bulk import (BariStore takes up to 500 at once). “Unverified” counts builds whose IPA has not been read yet.</p>
+<p class="muted">Tick the Sources you trust, then copy the list below into your store’s bulk import (BariStore takes up to 500 at once). “Unverified” counts builds whose IPA, or its Info.plist, has not been read.</p>
 <div class="bar"><button type="button" id="all">Select all</button><button type="button" id="none">Select none</button></div>
 <div class="scroll">
 <table>

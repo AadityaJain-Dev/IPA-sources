@@ -15,3 +15,4 @@ Spec: "Workflow".
 ## Comments
 
 - Workflow written (`.github/workflows/publish.yml`); actionlint was not available locally, reviewed by hand. Left for a human: merge to `main`, run `npm run seed` and `npm run seed:upload`, set GitHub Pages to serve the `publish` branch root, then trigger the workflow once by hand.
+- 2026-12-22: seed finished and uploaded (18,215 records on `publish`); a local trial build on those results wrote 33 Source Files with no validation drops; the PR is merged. Left: GitHub Pages setting and the first manual run. Close this ticket once that run succeeds and the index page loads.

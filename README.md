@@ -4,17 +4,31 @@ Splits **Alan's Gigantic Repo** ([fastsign.dev](https://fastsign.dev), `repo.jso
 
 The files are rebuilt every day by GitHub Actions and published to the `publish` branch, which is served with GitHub Pages.
 
-> **Status:** built and tested. Not live yet: it is waiting on the first full IPA read (`npm run seed`), GitHub Pages setup and the first workflow run. The design record is [`.scratch/source-splitter/spec.md`](.scratch/source-splitter/spec.md).
+> **Status:** running. The first full IPA read finished on 2026-12-22 (18,135 IPAs read), and the workflow updates every Source daily. The design record is [`.scratch/source-splitter/spec.md`](.scratch/source-splitter/spec.md).
 
 > **Disclaimer:** every app and download link comes from third-party Sources through the Aggregate Repo. This project doesn't host IPAs and doesn't vouch for any Source. Which Sources to trust is your decision.
 
 ## Using the sources
 
-1. Open the published index page (`<baseURL>/index.html`).
+1. Open the index page: <https://aadityajain-dev.github.io/IPA-sources/>.
 2. Tick the Sources you trust and copy the generated list (one URL per line).
 3. Add them to your Store app. BariStore can bulk-import up to 500 URLs at once. Other apps take one URL at a time.
 
-Each Source File lives at `<baseURL>/sources/<slug>.json`. Its URL and `identifier` never change.
+Each Source File lives at `https://aadityajain-dev.github.io/IPA-sources/sources/<slug>.json`. Its URL and `identifier` never change.
+
+### Reading a Facts Summary
+
+The first line of each build's description says how much was checked in its IPA:
+
+| First line | Meaning |
+|---|---|
+| ✔ Verified from the IPA | Everything below was read from the IPA. |
+| ✔ Partly verified from the IPA (file list only) | Tweaks, extensions and size come from the IPA. The IPA's `Info.plist` couldn't be read, so lines marked "(Source says)" come from the Source. |
+| ⚠ Unchecked: … | The IPA's `Info.plist` is packed in a way this project doesn't read (LZMA, seen in one TrollStore Source). Tweaks, extensions and size still come from the IPA. |
+| ⚠ Not yet verified | The IPA hasn't been read yet. Everything comes from the Source. |
+| ⚠ Could not be verified (…; rechecked weekly) | The download failed 3 times (for example a 404 or a file that isn't an IPA). It's tried again every week. |
+
+A "⚠ Damaged zip" line means the IPA's zip index is wrong, as in some patched builds. It may not install.
 
 ### Which Store app?
 
@@ -52,7 +66,7 @@ The vocabulary is in [GLOSSARY.md](GLOSSARY.md). The reasons behind the big deci
 | `docs/` | ADRs, Store research, data notes, GitHub limits |
 | `.scratch/` | Design spec, open tickets and parked ideas (local issue tracker) |
 
-The `publish` branch is written only by the workflow, plus once by `npm run seed:upload`, which adds the first full IPA read to `_state/`. It holds `index.html`, `index.json`, `sources/` and an internal `_state/` folder (IPA facts store and Variant registry).
+The `publish` branch is written only by the workflow, plus by `npm run seed:upload`, which adds a full IPA read to `_state/`. It holds `index.html`, `index.json`, `sources/` and an internal `_state/` folder: the IPA facts store, the Variant registry, and the hosts GitHub Actions couldn't reach (`hosts.json`).
 
 ## Running it
 
@@ -61,7 +75,7 @@ Requires **Node.js 22 or newer** (see `.nvmrc`). There are no npm dependencies.
 ```sh
 npm test               # run the tests
 npm run build          # one full run: fetch, inspect up to the per-run limit, write output
-npm run seed           # first-time: read every IPA (about 1–1.5 h, about 6.5 GB in small pieces); resumable
+npm run seed           # read every IPA with no per-run limit (several hours); resumable
 npm run seed:upload    # push the seed results to the publish branch's _state/
 npm run seed:download  # merge the publish branch's seed results into .cache/_state/
 npm run build -- --out .cache/trial --budget 40   # a small local trial: 40 IPA reads, output under .cache/
@@ -75,7 +89,9 @@ Where the seed keeps its results (all under `.cache/` in the repository folder, 
 - `.cache/_state/ipa-facts.jsonl`: one line per IPA download URL with everything read from it (the facts store).
 - `.cache/_state/hosts.json`: hosts that gave no answer while the internet worked. They are skipped for a week. On another network or a VPN, run `npm run seed -- --recheck-hosts` to try them now.
 
-A broken IPA is tried 3 times (a day or two apart), then marked unreadable and checked again once a week. An IPA whose zip index is damaged is still published, with a "⚠ Damaged zip" line in its description.
+A broken IPA is tried 3 times (a day or two apart), then marked unreadable and checked again once a week. An IPA whose zip index is damaged is still published, with a "⚠ Damaged zip" line in its description. One packed with LZMA is published as "Unchecked".
+
+Some internet providers block GitHub's download host (`release-assets.githubusercontent.com`) or `files.catbox.moe`. The seed then marks the host unreachable after 3 tries and skips it for a week. Finish on another network or a VPN with `npm run seed -- --recheck-hosts`, or let the daily workflow read what's left.
 
 ### Continuing the seed on another computer
 

@@ -17,4 +17,5 @@ Read from docs.github.com on 2026-12-22. The repository is public.
   - a soft limit of 10 builds/hour for branch builds
 - **Repository size**: "ideally less than 1 GB, and less than 5 GB is strongly recommended". Files over 50 MiB give a warning, and files over 100 MiB are blocked.
   - The `publish` branch keeps history, so each run's report prints the repository size. If it nears 1 GB, squash the `publish` history.
-  - The facts store (`_state/ipa-facts.jsonl`, about 6–7 MB) should be written in a stable sorted order so git stores only small daily differences.
+  - The facts store (`_state/ipa-facts.jsonl`, 8.8 MB for 18,215 IPAs after the seed) is written in a stable sorted order so git stores only small daily differences.
+  - A full build's publish folder was 33 MB (33 Source Files, 4,478 apps), well under the limits.
