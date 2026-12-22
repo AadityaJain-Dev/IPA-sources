@@ -96,10 +96,13 @@ _This section is the same in all three specs. Whichever spec is built first adds
 | `downloadURL` | the asset's `browser_download_url`, or the raw URL at the commit |
 | `iconURL` | `iconURL` override, else `https://github.com/{owner}.png` (always a valid URL, so validation passes) |
 
-**Sources.** _Decide:_ how these repositories become **Sources**. Recommended: one new **Source**, "Developer releases" (slug `developer-releases`, kind `repository`), with one `github` match rule per repository. The alternative, one **Source** per repository, gives 17 **Source Files** of one app each.
+**Sources.** There is nothing to configure. An **Entry** that links to `github.com/<owner>/…` and matches no rule already goes to that owner's **Developer Source** (`github-<owner>`; see [source-splitter](../source-splitter/spec.md) and the 2026-12-22 update to ADR-0001).
 
-- **Download Origin** rules already match `github.com/<owner>/<repo>/…`, so no `sourceSlug` is needed, and ADR-0001 holds as it is.
-- **Guard:** add a repository only if the **Aggregate Repo** has no **Entry** from it. Otherwise its **Entries** would leave **Unclassified** (or another **Source**), and the published identities there would change. The bootstrap check prints the count per repository and refuses a non-zero one unless `--force` is given.
+- The 17 apps have 17 owners, and none of them is in `sources.json`.
+- 16 of those owners have no **Entry** in the **Aggregate Repo**, so each gets a new **Developer Source**.
+- `swipt-automation` already has one **Entry** there, so Swipterm joins its existing **Developer Source**.
+- No `sourceSlug` is needed, and ADR-0001 holds as it is.
+- **Nothing moves.** New builds only add **Entries**: an app never leaves one **Source** for another, so no published identity changes. If an owner is later given a hand-made **Source** in `sources.json`, the usual rule applies: an owner used by exactly one hand-made **Source** goes to it.
 
 ### 2. Feed Collector for feeds already in the Aggregate Repo
 
@@ -110,7 +113,7 @@ _This section is the same in all three specs. Whichever spec is built first adds
 
 ### Finding more repositories later
 
-- The ~220 **Unclassified** **Entries** that link to apps' own GitHub releases already arrive through the **Aggregate Repo**. They need no Collector.
+- Apps whose own GitHub releases the **Aggregate Repo** already lists arrive in their **Developer Sources** already. They need no Collector.
 - New candidates come from lists such as `dkhamsing/open-source-ios-apps`. Add a repository by hand after checking that its releases hold IPAs. There is no automatic discovery: every new **Source** is a human decision.
 
 ## Risks
@@ -121,7 +124,7 @@ _This section is the same in all three specs. Whichever spec is built first adds
 
 ## Rules this must keep (from AGENTS.md)
 
-- Never change a published identity (see the guard above).
+- Never change a published identity. New builds only add **Entries** to **Developer Sources**, and nothing moves.
 - Validate every app before writing.
 - Versions newest-first, with no repeated `version`+`buildVersion` in one app.
 - The IPA's facts win over the release's tag name.

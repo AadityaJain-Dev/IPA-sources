@@ -61,7 +61,7 @@ Without this, switching to our own reading would shrink some **Source Files** to
 - Add an optional `feeds` list (feed URLs) to each `sources.json` record. Feeds whose **Entries** all link elsewhere (for example the SideStore community feed, which points at apps' own GitHub releases) get a record too.
 - Read each feed with a plain GET. Accept the formats seen in the wild: AltStore (`apps[].versions[]`, or the older flat `version`/`downloadURL`), and the ESign/Feather/TrollApps variants (`apps_esign.json`, `feather.json`). A feed that cannot be parsed is a failed Collector run for that feed only.
 - Turn every version into one **Entry**, as the **Aggregate Repo** does.
-- Classify by **Download Origin**, exactly as today, so output matches the **Aggregate Repo**-based output. Attributing **Entries** by the feed that listed them would empty most of **Unclassified** (272 **Entries**, mostly apps' own GitHub releases), but it moves apps between **Sources**. That changes published identities, so it is a separate decision for later.
+- Classify by **Download Origin**, exactly as today, **Developer Sources** included, so the output matches the **Aggregate Repo**-based output. Do not attribute **Entries** to the feed that listed them: the 2026-12-22 update to ADR-0001 tried that and rejected it, and it would move apps between **Sources**.
 - Two feed URLs on the homepage are redirects (`bit.ly/Quantumsource-plus`), and some are site roots that serve JSON (`repo.owo.network/`, `source.ryuksign.com/`). Store the final URL in `sources.json`.
 
 ### 3. Telegram Collector (14 channels, 13% of Entries)

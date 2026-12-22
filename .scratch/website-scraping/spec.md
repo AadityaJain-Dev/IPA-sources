@@ -110,7 +110,7 @@ Tier 1 links such as `/ios.ipa` keep the same URL from version to version.
 _Decide:_ how sites become **Sources**. Recommended:
 
 - One **Source** per library site (kind `website`), for example `ipa-archive` and `ios-obscura`.
-- One shared **Source**, "Developer websites", for single-app developer sites (VyseTV, Fly Stream, …), so they don't become one-app **Source Files**.
+- One website **Source** per developer site (VyseTV, Fly Stream, …). This matches main, where each host that serves one developer's own builds has its own hand-written **Source**, just as each GitHub owner has a **Developer Source**.
 
 None of these sites has an **Entry** in the **Aggregate Repo** today, so no published identity moves.
 

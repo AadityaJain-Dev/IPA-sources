@@ -196,7 +196,7 @@ A build counts as present when Alan's repo has the same download URL, or the sam
 | Neoncat-OG | 286 | 286 | 279 (97.6%) | 285 | 279 | `neoncat-og-trollstore-ipas`: 1,803 Entries (older builds the feed has since dropped) |
 | CyPwn | 180 | 210 | 204 (97.1%) | 174 | 173 | `cypwn-ipa-library`: 302 Entries |
 | driftywinds | 4 | 4 | 3 | 3 | 3 | None: the 3 arrive through other Sources |
-| iTorrent | 1 | 30 | 4 | 1 | 1 | None: the newest build arrives from `XITRIX/iTorrent` GitHub releases, in Unclassified |
+| iTorrent | 1 | 30 | 4 | 1 | 1 | None: the newest build arrives from `XITRIX/iTorrent` GitHub releases, in the `github-xitrix` **Developer Source** |
 
 Apps in these feeds that Alan's repo does not have at all:
 
