@@ -1,6 +1,6 @@
 {
   "aggregateURL": "https://fastsign.dev/repo.json",
-  "baseURL": "https://aadityajain-dev.github.io/IPA-sources",
+  "baseURL": "https://ipa-sources.aadityajain.dev",
   "identifierPrefix": "io.github.aadityajain-dev.ipa-sources",
   "minEntryRatio": 0.5,
   "stripDescriptionPatterns": [

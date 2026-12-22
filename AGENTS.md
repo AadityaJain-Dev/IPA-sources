@@ -2,7 +2,7 @@
 
 ## What this repo is
 
-This repo splits Alan's Gigantic Repo (`https://fastsign.dev/repo.json`, the **Aggregate Repo**) into one AltSource-format **Source File** per upstream **Source**. Each IPA is checked with partial downloads, and every build gets a **Facts Summary**. A daily GitHub Actions run publishes the output to the `publish` branch, which GitHub Pages serves.
+This repo splits Alan's Gigantic Repo (`https://fastsign.dev/repo.json`, the **Aggregate Repo**) into one AltSource-format **Source File** per upstream **Source**. Each IPA is checked with partial downloads, and every build gets a **Facts Summary**. A daily GitHub Actions run publishes the output to the `publish` branch. Cloudflare Pages serves that branch's `site/` folder at `https://ipa-sources.aadityajain.dev`.
 
 Read these before changing anything:
 
