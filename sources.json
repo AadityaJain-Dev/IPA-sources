@@ -226,6 +226,9 @@
       "match": [
         {
           "host": "cdn.altstore.io"
+        },
+        {
+          "host": "f000.backblazeb2.com"
         }
       ],
       "website": "https://cdn.altstore.io"
@@ -339,6 +342,105 @@
         }
       ],
       "website": "https://t.me/compiledipas"
+    },
+    {
+      "slug": "sidestore-connect",
+      "name": "SideStore Connect",
+      "kind": "website",
+      "match": [
+        {
+          "host": "connect.sidestore.io"
+        }
+      ],
+      "website": "https://connect.sidestore.io"
+    },
+    {
+      "slug": "pokemmo",
+      "name": "PokeMMO",
+      "kind": "website",
+      "match": [
+        {
+          "host": "dl.pokemmo.com"
+        }
+      ],
+      "website": "https://pokemmo.com"
+    },
+    {
+      "slug": "hot-tub",
+      "name": "Hot Tub",
+      "kind": "website",
+      "match": [
+        {
+          "host": "cdn.hottubapp.io"
+        }
+      ],
+      "website": "https://hottubapp.io"
+    },
+    {
+      "slug": "madari-media",
+      "name": "Madari Media",
+      "kind": "website",
+      "match": [
+        {
+          "host": "downloads.madari.media"
+        }
+      ],
+      "website": "https://madari.media"
+    },
+    {
+      "slug": "libretro",
+      "name": "Libretro",
+      "kind": "website",
+      "match": [
+        {
+          "host": "buildbot.libretro.com"
+        }
+      ],
+      "website": "https://www.libretro.com"
+    },
+    {
+      "slug": "scummvm",
+      "name": "ScummVM",
+      "kind": "website",
+      "match": [
+        {
+          "host": "downloads.scummvm.org"
+        }
+      ],
+      "website": "https://www.scummvm.org"
+    },
+    {
+      "slug": "unc0ver",
+      "name": "unc0ver",
+      "kind": "website",
+      "match": [
+        {
+          "host": "unc0ver.dev"
+        }
+      ],
+      "website": "https://unc0ver.dev"
+    },
+    {
+      "slug": "crystall1ne",
+      "name": "crystall1ne.dev",
+      "kind": "website",
+      "match": [
+        {
+          "host": "alt.crystall1ne.dev"
+        }
+      ],
+      "website": "https://alt.crystall1ne.dev"
+    },
+    {
+      "slug": "melonx",
+      "name": "MeloNX",
+      "kind": "website",
+      "match": [
+        {
+          "host": "git.ryujinx.app"
+        }
+      ],
+      "website": "https://git.ryujinx.app/projects/MeloNX"
     }
   ],
   "variantOverrides": []

@@ -4,7 +4,7 @@ import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { fetchAggregate, checkSanity, cleanAggregate, includedEntries } from './aggregate.js';
 import { publishIcons } from './icons.js';
-import { loadSources, classifyEntries } from './sources.js';
+import { loadSources, classifyEntries, orderedSources } from './sources.js';
 import { openFactsStore, STATUS } from './facts-store.js';
 import { createIpaReader } from './ipa-reader.js';
 import { inspect, realClock, hostKey } from './inspector.js';
@@ -124,7 +124,8 @@ export async function runBuild({ config, out, sourcesFile, aggregateFile, deploy
 
   // 1. The Aggregate Repo, checked against the last run so a broken download never wipes the Sources.
   const previousIndexPath = [join(site, 'index.json'), join(out, 'index.json')].find((path) => existsSync(path)) ?? join(site, 'index.json');
-  const previousEntryCount = existsSync(previousIndexPath) ? JSON.parse(readFileSync(previousIndexPath, 'utf8')).aggregate?.entries ?? null : null;
+  const previousIndex = existsSync(previousIndexPath) ? JSON.parse(readFileSync(previousIndexPath, 'utf8')) : null;
+  const previousEntryCount = previousIndex?.aggregate?.entries ?? null;
   const { data, text } = await loadAggregate({ config, aggregateFile, fetch });
   const { entryCount } = checkSanity(data, { previousEntryCount, minEntryRatio: config.minEntryRatio });
   if (saveAggregate) {
@@ -136,7 +137,9 @@ export async function runBuild({ config, out, sourcesFile, aggregateFile, deploy
   // 2. Sources.
   const sources = loadSources(sourcesFile);
   const overrides = validateOverrides(sources.variantOverrides);
-  const { bySlug, unknownOrigins } = classifyEntries(aggregate.apps, sources);
+  // Developer Sources published before are kept, so their Source Files never vanish.
+  const knownDevelopers = (previousIndex?.sources ?? []).filter((s) => s.kind === 'developer');
+  const { bySlug, unknownOrigins, developers } = classifyEntries(aggregate.apps, sources, { knownDevelopers });
 
   // 3. IPA facts, within the per-run budget.
   const store = openFactsStore(join(stateDir, FACTS_FILE));
@@ -163,7 +166,8 @@ export async function runBuild({ config, out, sourcesFile, aggregateFile, deploy
   const newVariants = [];
   const unknownLibraries = new Set();
   const dropped = [];
-  for (const [slug, source] of sources.bySlug) {
+  for (const source of orderedSources(sources, developers)) {
+    const { slug } = source;
     const entries = bySlug.get(slug) ?? [];
     const grouped = groupVariants(slug, entries, { facts: store.facts, registry, config, overrides });
     newVariants.push(...grouped.newVariants);
@@ -188,6 +192,10 @@ export async function runBuild({ config, out, sourcesFile, aggregateFile, deploy
     entryCount,
     sources: records,
     unclassified: bySlug.get('unclassified')?.length ?? 0,
+    developerSources: {
+      total: developers.size,
+      added: [...developers.values()].filter((d) => !knownDevelopers.some((k) => k.slug === d.slug)).map((d) => d.name).sort((a, b) => a.localeCompare(b)),
+    },
     inspection,
     corrections: countCorrections(aggregate.apps, store.facts),
     unknownOrigins: [...unknownOrigins.entries()].sort((a, b) => b[1] - a[1]),

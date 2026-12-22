@@ -26,6 +26,7 @@ test('index.html escapes Source text and loads nothing external', () => {
   assert.match(html, /value="https:\/\/example\.github\.io\/x\/sources\/evil\.json"/);
   assert.match(html, /Bundle Identifier Check/);
   assert.match(html, /Unclassified<\/strong> mixes/);
+  assert.match(html, /<strong>Developer<\/strong> Source/);
   assert.match(html, /2026-12-22 03:00 UTC/);
   assert.match(html, /urls\.join\('\\n'\)/, 'the newline survives into the page script');
 });
