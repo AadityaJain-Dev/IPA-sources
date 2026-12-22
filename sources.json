@@ -10,7 +10,10 @@
           "github": "apptesters-org/AppTesters_Repo"
         }
       ],
-      "website": "https://github.com/apptesters-org/AppTesters_Repo"
+      "website": "https://github.com/apptesters-org/AppTesters_Repo",
+      "iconFrom": {
+        "catalog": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/apps.json"
+      }
     },
     {
       "slug": "neoncat-og-trollstore-ipas",
@@ -21,7 +24,10 @@
           "github": "Neoncat-OG/TrollStore-IPAs"
         }
       ],
-      "website": "https://github.com/Neoncat-OG/TrollStore-IPAs"
+      "website": "https://github.com/Neoncat-OG/TrollStore-IPAs",
+      "iconFrom": {
+        "github": "Neoncat-OG"
+      }
     },
     {
       "slug": "iosdecrypted",
@@ -31,7 +37,11 @@
         {
           "telegram": "iosdecrypted"
         }
-      ]
+      ],
+      "website": "https://t.me/iosdecrypted",
+      "iconFrom": {
+        "telegram": "iosdecrypted"
+      }
     },
     {
       "slug": "swaggyp36000-trollstore-ipas",
@@ -42,7 +52,10 @@
           "github": "swaggyP36000/TrollStore-IPAs"
         }
       ],
-      "website": "https://github.com/swaggyP36000/TrollStore-IPAs"
+      "website": "https://github.com/swaggyP36000/TrollStore-IPAs",
+      "iconFrom": {
+        "github": "swaggyP36000"
+      }
     },
     {
       "slug": "sa1y0miii",
@@ -53,7 +66,10 @@
           "telegram": "sa1y0miii"
         }
       ],
-      "website": "https://t.me/Sa1y0miii"
+      "website": "https://t.me/Sa1y0miii",
+      "iconFrom": {
+        "telegram": "Sa1y0miii"
+      }
     },
     {
       "slug": "kamohacks",
@@ -64,7 +80,10 @@
           "telegram": "kamohacks"
         }
       ],
-      "website": "https://t.me/kamohacks"
+      "website": "https://t.me/kamohacks",
+      "iconFrom": {
+        "telegram": "kamohacks"
+      }
     },
     {
       "slug": "cypwn-ipa-library",
@@ -75,7 +94,10 @@
           "host": "ipa.cypwn.xyz"
         }
       ],
-      "website": "https://ipa.cypwn.xyz"
+      "website": "https://ipa.cypwn.xyz",
+      "iconFrom": {
+        "catalog": "https://ipa.cypwn.xyz/cypwn.json"
+      }
     },
     {
       "slug": "tubevault",
@@ -86,7 +108,10 @@
           "host": "repo.ballermc.com"
         }
       ],
-      "website": "https://repo.ballermc.com"
+      "website": "https://repo.ballermc.com",
+      "iconFrom": {
+        "catalog": "https://repo.ballermc.com/repo.json"
+      }
     },
     {
       "slug": "ipavault",
@@ -97,7 +122,10 @@
           "telegram": "ipavault"
         }
       ],
-      "website": "https://t.me/ipavault"
+      "website": "https://t.me/ipavault",
+      "iconFrom": {
+        "telegram": "ipavault"
+      }
     },
     {
       "slug": "owo-source",
@@ -108,7 +136,10 @@
           "github": "OwO-Network/Repo"
         }
       ],
-      "website": "https://github.com/OwO-Network/Repo"
+      "website": "https://github.com/OwO-Network/Repo",
+      "iconFrom": {
+        "catalog": "https://raw.githubusercontent.com/OwO-Network/Repo/main/apps.json"
+      }
     },
     {
       "slug": "ipa-dark",
@@ -119,7 +150,10 @@
           "telegram": "ipa-dark"
         }
       ],
-      "website": "https://t.me/ipa_dark"
+      "website": "https://t.me/ipa_dark",
+      "iconFrom": {
+        "telegram": "ipa_dark"
+      }
     },
     {
       "slug": "riftysipalibrary",
@@ -130,7 +164,10 @@
           "telegram": "riftysipalibrary"
         }
       ],
-      "website": "https://t.me/riftysIPAlibrary"
+      "website": "https://t.me/riftysIPAlibrary",
+      "iconFrom": {
+        "telegram": "riftysIPAlibrary"
+      }
     },
     {
       "slug": "tdmbest-ipas",
@@ -141,7 +178,10 @@
           "telegram": "tdmbest-ipas"
         }
       ],
-      "website": "https://t.me/tdmbest_ipas"
+      "website": "https://t.me/tdmbest_ipas",
+      "iconFrom": {
+        "telegram": "tdmbest_ipas"
+      }
     },
     {
       "slug": "blatants",
@@ -152,7 +192,10 @@
           "telegram": "blatants"
         }
       ],
-      "website": "https://t.me/blatants"
+      "website": "https://t.me/blatants",
+      "iconFrom": {
+        "telegram": "blatants"
+      }
     },
     {
       "slug": "scholars-lounge",
@@ -162,7 +205,11 @@
         {
           "telegram": "scholars-lounge"
         }
-      ]
+      ],
+      "website": "https://t.me/thescholarslounge",
+      "iconFrom": {
+        "telegram": "thescholarslounge"
+      }
     },
     {
       "slug": "glesign",
@@ -173,7 +220,10 @@
           "telegram": "glesign"
         }
       ],
-      "website": "https://t.me/glesign"
+      "website": "https://t.me/glesign",
+      "iconFrom": {
+        "telegram": "glesign"
+      }
     },
     {
       "slug": "wuxu-s-library",
@@ -184,7 +234,10 @@
           "github": "WuXu1/WuXu1.github.io"
         }
       ],
-      "website": "https://github.com/WuXu1/WuXu1.github.io"
+      "website": "https://github.com/WuXu1/WuXu1.github.io",
+      "iconFrom": {
+        "image": "https://i.imgur.com/g17kMl9.jpeg"
+      }
     },
     {
       "slug": "quantum-source",
@@ -195,7 +248,10 @@
           "github": "QuarkSources/quarksources.github.io"
         }
       ],
-      "website": "https://github.com/QuarkSources/quarksources.github.io"
+      "website": "https://github.com/QuarkSources/quarksources.github.io",
+      "iconFrom": {
+        "catalog": "https://raw.githubusercontent.com/QuarkSources/quarksources.github.io/main/quantumsource.json"
+      }
     },
     {
       "slug": "dvntm",
@@ -206,7 +262,10 @@
           "github": "dvntm0/AltStore"
         }
       ],
-      "website": "https://github.com/dvntm0/AltStore"
+      "website": "https://github.com/dvntm0/AltStore",
+      "iconFrom": {
+        "catalog": "https://raw.githubusercontent.com/dvntm0/AltStore/main/repo.json"
+      }
     },
     {
       "slug": "bunduuk",
@@ -231,7 +290,10 @@
           "host": "f000.backblazeb2.com"
         }
       ],
-      "website": "https://cdn.altstore.io"
+      "website": "https://altstore.io",
+      "iconFrom": {
+        "image": "https://altstore.io/images/webclip.png"
+      }
     },
     {
       "slug": "ryuksign",
@@ -242,7 +304,10 @@
           "host": "source.ryuksign.com"
         }
       ],
-      "website": "https://source.ryuksign.com"
+      "website": "https://source.ryuksign.com",
+      "iconFrom": {
+        "catalog": "https://source.ryuksign.com/"
+      }
     },
     {
       "slug": "ciesipas",
@@ -253,7 +318,10 @@
           "telegram": "ciesipas"
         }
       ],
-      "website": "https://t.me/ciesIPAs"
+      "website": "https://t.me/ciesIPAs",
+      "iconFrom": {
+        "telegram": "ciesIPAs"
+      }
     },
     {
       "slug": "spyg-vault",
@@ -264,7 +332,10 @@
           "telegram": "spyg-vault"
         }
       ],
-      "website": "https://t.me/spyg_vault"
+      "website": "https://t.me/spyg_vault",
+      "iconFrom": {
+        "telegram": "spyg_vault"
+      }
     },
     {
       "slug": "fouad-raheb",
@@ -275,7 +346,10 @@
           "host": "fouadraheb.com"
         }
       ],
-      "website": "https://fouadraheb.com"
+      "website": "https://fouadraheb.com",
+      "iconFrom": {
+        "image": "https://fouadraheb.com/icons/icon-512x512.png"
+      }
     },
     {
       "slug": "binnichtaktivsipas",
@@ -286,7 +360,10 @@
           "telegram": "binnichtaktivsipas"
         }
       ],
-      "website": "https://t.me/binnichtaktivsipas"
+      "website": "https://t.me/binnichtaktivsipas",
+      "iconFrom": {
+        "telegram": "binnichtaktivsipas"
+      }
     },
     {
       "slug": "nexsideloading",
@@ -297,7 +374,10 @@
           "github": "NexSideloading/app-source"
         }
       ],
-      "website": "https://github.com/NexSideloading/app-source"
+      "website": "https://github.com/NexSideloading/app-source",
+      "iconFrom": {
+        "catalog": "https://raw.githubusercontent.com/NexSideloading/app-source/main/repo.json"
+      }
     },
     {
       "slug": "ramramzz",
@@ -319,7 +399,10 @@
           "github": "Randomblock1/altstore"
         }
       ],
-      "website": "https://github.com/Randomblock1/altstore"
+      "website": "https://github.com/Randomblock1/altstore",
+      "iconFrom": {
+        "github": "Randomblock1"
+      }
     },
     {
       "slug": "randomblock1",
@@ -330,7 +413,10 @@
           "github": "Randomblock1/randomsource"
         }
       ],
-      "website": "https://github.com/Randomblock1/randomsource"
+      "website": "https://github.com/Randomblock1/randomsource",
+      "iconFrom": {
+        "github": "Randomblock1"
+      }
     },
     {
       "slug": "compiledipas",
@@ -341,7 +427,10 @@
           "telegram": "compiledipas"
         }
       ],
-      "website": "https://t.me/compiledipas"
+      "website": "https://t.me/compiledipas",
+      "iconFrom": {
+        "telegram": "compiledipas"
+      }
     },
     {
       "slug": "sidestore-connect",
@@ -352,7 +441,10 @@
           "host": "connect.sidestore.io"
         }
       ],
-      "website": "https://connect.sidestore.io"
+      "website": "https://connect.sidestore.io",
+      "iconFrom": {
+        "image": "https://connect.sidestore.io/apple-touch-icon.png"
+      }
     },
     {
       "slug": "pokemmo",
@@ -363,7 +455,10 @@
           "host": "dl.pokemmo.com"
         }
       ],
-      "website": "https://pokemmo.com"
+      "website": "https://pokemmo.com",
+      "iconFrom": {
+        "image": "https://pokemmo.com/build/images/altstore.f5930b35.png"
+      }
     },
     {
       "slug": "hot-tub",
@@ -374,7 +469,10 @@
           "host": "cdn.hottubapp.io"
         }
       ],
-      "website": "https://hottubapp.io"
+      "website": "https://hottubapp.io",
+      "iconFrom": {
+        "image": "https://cdn.hottubapp.io/assets/appicon.png"
+      }
     },
     {
       "slug": "madari-media",
@@ -385,7 +483,10 @@
           "host": "downloads.madari.media"
         }
       ],
-      "website": "https://madari.media"
+      "website": "https://madari.media",
+      "iconFrom": {
+        "image": "https://downloads.madari.media/icon_new.jpg"
+      }
     },
     {
       "slug": "libretro",
@@ -396,7 +497,10 @@
           "host": "buildbot.libretro.com"
         }
       ],
-      "website": "https://www.libretro.com"
+      "website": "https://www.libretro.com",
+      "iconFrom": {
+        "image": "https://www.libretro.com/wp-content/uploads/2016/01/ic_launcher.png"
+      }
     },
     {
       "slug": "scummvm",
@@ -407,7 +511,10 @@
           "host": "downloads.scummvm.org"
         }
       ],
-      "website": "https://www.scummvm.org"
+      "website": "https://www.scummvm.org",
+      "iconFrom": {
+        "image": "https://www.scummvm.org/apple-touch-icon.png"
+      }
     },
     {
       "slug": "unc0ver",
@@ -418,7 +525,10 @@
           "host": "unc0ver.dev"
         }
       ],
-      "website": "https://unc0ver.dev"
+      "website": "https://unc0ver.dev",
+      "iconFrom": {
+        "image": "https://unc0ver.dev/Icon.png"
+      }
     },
     {
       "slug": "crystall1ne",
@@ -429,7 +539,10 @@
           "host": "alt.crystall1ne.dev"
         }
       ],
-      "website": "https://alt.crystall1ne.dev"
+      "website": "https://alt.crystall1ne.dev",
+      "iconFrom": {
+        "catalog": "https://alt.crystall1ne.dev/"
+      }
     },
     {
       "slug": "melonx",
@@ -440,7 +553,10 @@
           "host": "git.ryujinx.app"
         }
       ],
-      "website": "https://git.ryujinx.app/projects/MeloNX"
+      "website": "https://git.ryujinx.app/projects/MeloNX",
+      "iconFrom": {
+        "image": "https://melonx.org/logo.png"
+      }
     }
   ],
   "variantOverrides": []
