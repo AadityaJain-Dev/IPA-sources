@@ -31,15 +31,17 @@ function setup(owners = ['utmapp']) {
   };
   const sourceFile = (slug) => JSON.parse(readFileSync(join(out, 'site', 'sources', `${slug}.json`), 'utf8'));
   const icon = (name) => readFileSync(join(out, 'site', 'icons', name));
-  return { out, build, sourceFile, icon };
+  const index = () => JSON.parse(readFileSync(join(out, 'site', 'index.json'), 'utf8'));
+  return { out, build, sourceFile, icon, index };
 }
 
 test('a Developer Source publishes its owner\'s avatar as its own icon', async () => {
-  const { build, sourceFile, icon } = setup();
+  const { build, sourceFile, icon, index } = setup();
   await build({ [avatarURL('utmapp')]: picture('A') });
   assert.equal(sourceFile('github-utmapp').iconURL, `${config.baseURL}/icons/github-utmapp.png`);
   assert.equal(sourceFile('github-utmapp').META.repoIcon, sourceFile('github-utmapp').iconURL);
   assert.deepEqual(icon('github-utmapp.png'), picture('A'));
+  assert.equal(index().sources.find((s) => s.slug === 'github-utmapp').icon, 'icons/github-utmapp.png');
 });
 
 test('a cached avatar is reused for a week, then downloaded again', async () => {

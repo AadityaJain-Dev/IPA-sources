@@ -1,0 +1,50 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { loadTrust, TrustError } from '../src/trust.js';
+
+test('a listed Source gets its Trust Level; only Caution has a reason', () => {
+  const trust = loadTrust({
+    ipavault: { level: 'trusted' },
+    kamohacks: { level: 'standard' },
+    glesign: { level: 'caution', reason: ' Bundles ads ' },
+  });
+  assert.deepEqual(trust.of('ipavault'), { trust: 'trusted', cautionReason: null });
+  assert.deepEqual(trust.of('kamohacks'), { trust: 'standard', cautionReason: null });
+  assert.deepEqual(trust.of('glesign'), { trust: 'caution', cautionReason: 'Bundles ads' });
+});
+
+test('a Source that is not listed is standard', () => {
+  const trust = loadTrust({});
+  for (const slug of ['github-utmapp', 'unclassified', 'constructor']) assert.deepEqual(trust.of(slug), { trust: 'standard', cautionReason: null }, slug);
+});
+
+for (const [label, file, message] of [
+  ['a missing file', null, /trust\.json/],
+  ['a list', [], /trust\.json/],
+  ['an entry that is not an object', { ipavault: 'trusted' }, /ipavault/],
+  ['an unknown level', { ipavault: { level: 'great' } }, /ipavault.*"great"/],
+  ['no level', { ipavault: {} }, /ipavault/],
+  ['Caution without a reason', { glesign: { level: 'caution' } }, /glesign.*reason/],
+  ['Caution with a blank reason', { glesign: { level: 'caution', reason: '  ' } }, /glesign.*reason/],
+  ['a reason over two lines', { glesign: { level: 'caution', reason: 'a\nb' } }, /glesign.*reason/],
+  ['a reason without Caution', { ipavault: { level: 'trusted', reason: 'why' } }, /ipavault.*reason/],
+]) {
+  test(`loadTrust rejects ${label}`, () => {
+    assert.throws(() => loadTrust(file), (error) => error instanceof TrustError && message.test(error.message));
+  });
+}
+
+test('listed slugs that match no Source are named', () => {
+  const trust = loadTrust({ ipavault: { level: 'trusted' }, gone: { level: 'standard' }, 'github-nobody': { level: 'trusted' } });
+  assert.deepEqual(trust.unknownSlugs(['ipavault', 'unclassified']), ['github-nobody', 'gone']);
+});
+
+test('the committed trust.json lists every Source in sources.json as trusted, and nothing else', async () => {
+  const read = async (name) => JSON.parse(await readFile(new URL(`../${name}`, import.meta.url), 'utf8'));
+  const { sources } = await read('sources.json');
+  const trust = loadTrust(await read('trust.json'));
+  const slugs = sources.map((s) => s.slug);
+  assert.deepEqual(slugs.filter((slug) => trust.of(slug).trust !== 'trusted'), []);
+  assert.deepEqual(trust.unknownSlugs(slugs), []);
+});
