@@ -143,5 +143,19 @@ test('helpers', () => {
   assert.equal(saysTrollStoreOnly({ name: 'App', subtitle: 'No jailbreak required' }, 'https://x/a.ipa'), false);
   assert.equal(saysTrollStoreOnly({ name: 'App' }, 'https://x/App.tipa'), true);
   const unreadable = factsSummary({ facts: null, entry: { size: 5_000_000 }, jsonBundleID: 'a.b' }, { record: { status: 'unreadable', reason: 'Not a zip' } });
-  assert.equal(unreadable, '⚠ Could not be verified (Not a zip); details below are the Source\'s\n• Bundle ID: a.b\n• Size: 5 MB');
+  assert.equal(unreadable, '⚠ Could not be verified (Not a zip; rechecked weekly); details below are the Source\'s\n• Bundle ID: a.b\n• Size: 5 MB');
+});
+
+test('a damaged zip read only as far as its file list says so, and falls back to the Source for the rest', () => {
+  const facts = { size: 5_000_000, libraries: ['Tweak.dylib'], extensions: [], bundleID: null, minOSVersion: null, deviceFamilies: null, version: null, buildVersion: null, damaged: "Info.plist is not where the zip's file list says" };
+  const summary = factsSummary({ facts, entry: { minOSVersion: '16.0' }, jsonBundleID: 'a.b' });
+  assert.equal(summary, [
+    '✔ Partly verified from the IPA (file list only)',
+    "⚠ Damaged zip: Info.plist is not where the zip's file list says. It may not install.",
+    '• Tweaks: Tweak',
+    '• Extensions: none',
+    '• Devices: unknown · Minimum iOS 16.0 (Source says)',
+    '• Installs as: a.b (Source says)',
+    '• Size: 5 MB',
+  ].join('\n'));
 });

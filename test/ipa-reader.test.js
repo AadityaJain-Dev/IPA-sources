@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { createIpaReader, FileError, HostTroubleError, ConnectionError, parseRetryAfter, WHOLE_FILE_LIMIT } from '../src/ipa-reader.js';
 import { fakeFetch, makeIpa, serve } from './helpers/fake-host.js';
 import { buildZip } from './helpers/zip-builder.js';
+import { findLocalHeader } from '../src/zip.js';
 
 const URL_A = 'https://github.com/o/r/releases/download/v1/App.ipa';
 
@@ -70,6 +71,48 @@ test('a host with no size on HEAD that answers a range with the whole file is do
   const facts = await createIpaReader({ fetch: host })(URL_A);
   assert.equal(facts.size, ipa.length);
   assert.equal(host.requests.filter((r) => r.method === 'GET').length, 1);
+});
+
+// Damage seen in real patched IPAs (AppTesters): offsets in the zip index that do not match the data.
+function setCentralOffset(zip, name, offset) {
+  for (let i = zip.indexOf(Buffer.from('504b0102', 'hex')); i !== -1; i = zip.indexOf(Buffer.from('504b0102', 'hex'), i + 1)) {
+    if (zip.subarray(i + 46, i + 46 + zip.readUInt16LE(i + 28)).toString() === name) zip.writeUInt32LE(offset, i + 42);
+  }
+  return zip;
+}
+function shortenListOffset(zip, by) {
+  const eocd = zip.length - 22;
+  zip.writeUInt32LE(zip.readUInt32LE(eocd + 12) + by, eocd + 12);
+  zip.writeUInt32LE(zip.readUInt32LE(eocd + 16) - by, eocd + 16);
+  return zip;
+}
+const PLIST = 'Payload/App.app/Info.plist';
+
+test('damaged zip: a file list that starts later than recorded is still read, with a note', async () => {
+  const zip = shortenListOffset(makeIpa({ libraries: ['Tweak.dylib'], extensions: ['Widget'] }), 12);
+  const facts = await createIpaReader({ fetch: fakeFetch({ [URL_A]: zip }) })(URL_A);
+  assert.equal(facts.bundleID, 'com.example.app');
+  assert.deepEqual(facts.libraries, ['Tweak.dylib']);
+  assert.match(facts.damaged, /file list starts 12 bytes later/);
+});
+
+test('damaged zip: Info.plist a little after its recorded offset is found', async () => {
+  const zip = makeIpa({ prefixBytes: 500 });
+  setCentralOffset(zip, PLIST, 400);
+  const facts = await createIpaReader({ fetch: fakeFetch({ [URL_A]: zip }) })(URL_A);
+  assert.equal(facts.version, '1.0');
+  assert.match(facts.damaged, /Info\.plist is 100 bytes from/);
+});
+
+test('damaged zip: Info.plist nowhere near its offset gives partial facts, never another file\'s data', async () => {
+  const zip = makeIpa({ libraries: ['Tweak.dylib'], prefixBytes: 3000 });
+  setCentralOffset(zip, PLIST, findLocalHeader(zip, 'Payload/App.app/App'));
+  const facts = await createIpaReader({ fetch: fakeFetch({ [URL_A]: zip }) })(URL_A);
+  assert.equal(facts.bundleID, null);
+  assert.equal(facts.minOSVersion, null);
+  assert.deepEqual(facts.libraries, ['Tweak.dylib']);
+  assert.equal(facts.size, zip.length);
+  assert.match(facts.damaged, /Info\.plist is not where/);
 });
 
 test('rate limits, blocks and outages are host trouble with Retry-After', async () => {

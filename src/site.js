@@ -126,6 +126,38 @@ function list(items, render, limit = 50) {
   return `${shown}\n${items.length > limit ? `- …and ${items.length - limit} more\n` : ''}`;
 }
 
+/** The seed report in Markdown (.cache/seed-report.md): this run, then where every IPA stands. */
+export function renderSeedReport(summary, { generatedAt }) {
+  const t = summary.totals;
+  const lines = [`# Seed report, ${generatedAt}`, ''];
+  lines.push('## This run', '');
+  lines.push(`- Read: ${summary.done} of ${summary.total} (ok ${summary.ok}, failed ${summary.failed}, unreadable ${summary.unreadable})`);
+  if (summary.stoppedReason) lines.push(`- **Stopped early: ${escapeMarkdown(summary.stoppedReason)}**`);
+  lines.push('');
+  lines.push('## All IPAs', '');
+  lines.push(`- URLs in the Aggregate Repo: ${t.urls}`);
+  lines.push(`- ok: ${t.ok} (damaged zips among them: ${t.damaged.length})`);
+  lines.push(`- failed, retried later: ${t.failed}`);
+  lines.push(`- unreadable, rechecked weekly: ${t.unreadable}`);
+  lines.push(`- never tried: ${t.neverTried}`, '');
+  const open = Object.entries(t.byHost)
+    .filter(([, r]) => r.failed + r.unreadable + r.neverTried > 0)
+    .sort((a, b) => b[1].neverTried - a[1].neverTried || a[0].localeCompare(b[0]));
+  lines.push('## Hosts with IPAs left', '');
+  if (!open.length) lines.push('_None._', '');
+  else {
+    lines.push('| Host | ok | failed | unreadable | never tried |', '| --- | ---: | ---: | ---: | ---: |');
+    for (const [host, r] of open) lines.push(`| ${escapeMarkdown(host)} | ${r.ok} | ${r.failed} | ${r.unreadable} | ${r.neverTried} |`);
+    lines.push('');
+  }
+  const day = (iso) => String(iso).slice(0, 10);
+  lines.push('## Unreachable hosts (checked again a week later)', '', list(summary.unreachableHosts ?? [], (h) => `${escapeMarkdown(h.host)}: ${h.notRead} not read, next check ${day(h.nextCheckAt)} (${escapeMarkdown(h.reason)})`));
+  if (summary.skippedHosts?.length) lines.push('## Hosts skipped this run', '', list(summary.skippedHosts, (h) => `${escapeMarkdown(h.host)}: ${h.notRead} not read (${escapeMarkdown(h.reason)})`));
+  lines.push('## Failed or unreadable IPAs', '', list(t.problems, (f) => `${f.status} (try ${f.tries}${f.nextTryAt ? `, next ${day(f.nextTryAt)}` : ''}): ${escapeMarkdown(f.reason)} · ${escapeMarkdown(f.url)}`, 1000));
+  lines.push('## Damaged zips (published with a note)', '', list(t.damaged, (d) => `${escapeMarkdown(d.damaged)} · ${escapeMarkdown(d.url)}`, 1000));
+  return `${lines.join('\n').replace(/\n{3,}/g, '\n\n')}\n`;
+}
+
 /** The run report in Markdown, for the GitHub step summary and the artifact. */
 export function renderReport(run) {
   const i = run.inspection ?? {};
@@ -138,10 +170,11 @@ export function renderReport(run) {
   lines.push('');
   lines.push('## IPA reads', '');
   lines.push(`- Read this run: ${i.done ?? 0} of ${i.total ?? 0} (ok ${i.ok ?? 0}, failed ${i.failed ?? 0}, unreadable ${i.unreadable ?? 0})`);
-  lines.push(`- Never tried before this run: ${i.neverTried ?? 0}; retries due: ${i.dueRetries ?? 0}; retries waiting: ${i.waitingRetries ?? 0}; left for later runs (budget): ${i.overBudget ?? 0}`);
+  lines.push(`- Never tried before this run: ${i.neverTried ?? 0}; retries due: ${i.dueRetries ?? 0}; retries waiting: ${i.waitingRetries ?? 0}; weekly rechecks due: ${i.dueRechecks ?? 0}; rechecks waiting: ${i.waitingRechecks ?? 0}; left for later runs (budget): ${i.overBudget ?? 0}`);
   if (i.stoppedReason) lines.push(`- **Stopped early: ${escapeMarkdown(i.stoppedReason)}**`);
   lines.push(`- Unverified builds published: ${run.sources.reduce((s, x) => s + x.unverified, 0)}`);
   lines.push('');
+  if (i.unreachableHosts?.length) lines.push('### Unreachable hosts (checked again a week later)', '', list(i.unreachableHosts, (h) => `${escapeMarkdown(h.host)}: ${h.notRead} not read, next check ${String(h.nextCheckAt).slice(0, 10)}${h.markedThisRun ? ' (new this run)' : ''} (${escapeMarkdown(h.reason)})`));
   if (i.skippedHosts?.length) lines.push('### Hosts skipped', '', list(i.skippedHosts, (h) => `${escapeMarkdown(h.host)}: ${h.notRead} not read (${escapeMarkdown(h.reason)})`));
   lines.push('### Failed or unreadable IPAs', '', list(i.failures ?? [], (f) => `${f.status} (try ${f.tries}): ${escapeMarkdown(f.reason)} · ${escapeMarkdown(f.url)}`));
   const c = run.corrections ?? { minOSVersion: 0, size: 0, bundleID: 0, version: 0 };

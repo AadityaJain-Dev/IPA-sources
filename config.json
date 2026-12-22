@@ -14,12 +14,15 @@
     },
     "delayMs": 250,
     "timeoutMs": 60000,
-    "maxTries": 5,
+    "maxTries": 3,
+    "recheckAfterDays": 7,
     "userAgent": "ipa-sources-bot"
   },
   "hostBackoff": {
     "maxWaitMinutes": 30,
-    "giveUpAfterMinutes": 60
+    "giveUpAfterMinutes": 60,
+    "unreachableAfterTries": 3,
+    "recheckAfterDays": 7
   },
   "offline": {
     "retryEverySeconds": 60,

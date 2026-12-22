@@ -68,6 +68,14 @@ npm run build -- --out .cache/trial --budget 40   # a small local trial: 40 IPA 
 
 `npm run seed` saves after every IPA. If your internet drops, a host blocks you, or you press Ctrl+C, run it again and it continues where it stopped.
 
+Where the seed keeps its results (all under `.cache/` in the repository folder, which is hidden and never committed):
+
+- `.cache/seed-report.md`: written at the end of every seed run. It shows how many IPAs are ok, damaged, failed, unreadable or never tried, which hosts still have work left, and every failed IPA with its reason.
+- `.cache/_state/ipa-facts.jsonl`: one line per IPA download URL with everything read from it (the facts store).
+- `.cache/_state/hosts.json`: hosts that gave no answer while the internet worked. They are skipped for a week. On another network or a VPN, run `npm run seed -- --recheck-hosts` to try them now.
+
+A broken IPA is tried 3 times (a day or two apart), then marked unreadable and checked again once a week. An IPA whose zip index is damaged is still published, with a "⚠ Damaged zip" line in its description.
+
 ### Setting up GitHub Pages
 
 In the repository settings, go to *Pages* and choose *Deploy from a branch*: `publish`, folder `/ (root)`. Don't add a `.nojekyll` file: the default build keeps the internal `_state/` folder off the site.

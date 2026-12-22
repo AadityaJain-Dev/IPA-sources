@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { buildIndex, renderIndexHTML, renderReport, escapeHTML, escapeMarkdown } from '../src/site.js';
+import { buildIndex, renderIndexHTML, renderReport, renderSeedReport, escapeHTML, escapeMarkdown } from '../src/site.js';
 
 const index = buildIndex({
   generatedAt: '2026-12-22T03:00:00.000Z',
@@ -55,4 +55,22 @@ test('the report lists what needs attention, escaped', () => {
 test('escaping helpers', () => {
   assert.equal(escapeHTML(`<a href='x'>&</a>`), '&lt;a href=&#39;x&#39;&gt;&amp;&lt;/a&gt;');
   assert.equal(escapeMarkdown('a|b\n*c*'), 'a\\|b \\*c\\*');
+});
+
+test('the seed report shows where every IPA stands, per host', () => {
+  const report = renderSeedReport({
+    done: 2, total: 3, ok: 1, failed: 1, unreadable: 0, stoppedReason: null, skippedHosts: [],
+    unreachableHosts: [{ host: 'github.com', notRead: 5, nextCheckAt: '2026-12-29T00:00:00Z', reason: 'HEAD: timed out' }],
+    totals: {
+      urls: 10, ok: 8, failed: 1, unreadable: 0, neverTried: 1,
+      damaged: [{ url: 'https://x.com/a.ipa', damaged: 'Info.plist is not where the file list says' }],
+      problems: [{ url: 'https://x.com/b.ipa', status: 'failed', reason: 'Not a zip', tries: 1, nextTryAt: '2026-12-23T00:00:00Z' }],
+      byHost: { 'github.com': { ok: 5, failed: 1, unreadable: 0, neverTried: 1 }, 'x.com': { ok: 3, failed: 0, unreadable: 0, neverTried: 0 } },
+    },
+  }, { generatedAt: '2026-12-22T00:00:00Z' });
+  assert.match(report, /- ok: 8 \(damaged zips among them: 1\)/);
+  assert.match(report, /\| github\.com \| 5 \| 1 \| 0 \| 1 \|/);
+  assert.doesNotMatch(report, /\| x\.com/, 'finished hosts are left out of the table');
+  assert.match(report, /github\.com: 5 not read, next check 2026-12-29/);
+  assert.match(report, /failed \(try 1, next 2026-12-23\): Not a zip/);
 });

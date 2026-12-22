@@ -124,6 +124,10 @@ test('seed then seed-upload pushes the facts store to a new publish branch, merg
   // The seed has no budget: every IPA is attempted (the 404 one is recorded as failed).
   const summary = await runSeed({ config, stateDir, fetch: network(), clock: fakeClock(), saveAggregate: aggregateFile });
   assert.equal(summary.ok, fixture.apps.length - 1);
+  assert.equal(summary.totals.ok, fixture.apps.length - 1);
+  assert.equal(summary.totals.neverTried, 0);
+  assert.equal(summary.totals.problems.length, 1);
+  assert.ok(existsSync(join(stateDir, 'hosts.json')));
   assert.equal(neverAttempted(fixture.apps, readFactsFile(join(stateDir, 'ipa-facts.jsonl'))).length, 0);
 
   const first = seedUpload({ repoDir: repo, stateDir, aggregateFile, env });
@@ -131,6 +135,7 @@ test('seed then seed-upload pushes the facts store to a new publish branch, merg
   const published = git(['show', 'origin/publish:_state/ipa-facts.jsonl'], repo);
   assert.equal(published.split('\n').length, fixture.apps.length);
   assert.equal(git(['ls-tree', '--name-only', 'origin/publish'], repo), '_state', 'the publish branch holds only _state');
+  assert.equal(git(['ls-tree', '--name-only', 'origin/publish:_state'], repo), 'ipa-facts.jsonl', 'hosts.json stays local');
   assert.equal(git(['branch', '--list', 'publish*'], repo), '', 'no leftover local branch');
   assert.equal(seedUpload({ repoDir: repo, stateDir, aggregateFile, env }).pushed, false, 'nothing new to push');
 
@@ -138,4 +143,22 @@ test('seed then seed-upload pushes the facts store to a new publish branch, merg
   assert.throws(() => seedUpload({ repoDir: repo, stateDir, aggregateFile, env }), SeedUploadError);
   writeFileSync(join(stateDir, 'ipa-facts.jsonl'), `${JSON.stringify({ url: fixture.apps[0].downloadURL, status: 'ok' })}\n`);
   assert.throws(() => seedUpload({ repoDir: repo, stateDir, aggregateFile, env }), /never attempted/);
+});
+
+test('seed: a host that never answers is saved as unreachable, skipped next time, and --recheck-hosts tries it again', async () => {
+  const stateDir = temp('seed-hosts-');
+  const files = network();
+  const fetch = async (url, init) => (new URL(url).hostname === 'github.com' ? Promise.reject(new TypeError('fetch failed', { cause: { code: 'UND_ERR_CONNECT_TIMEOUT' } })) : files(url, init));
+  const ghCount = ipaURLs(fixture.apps).filter((u) => new URL(u).hostname === 'github.com').length;
+  assert.ok(ghCount > 0);
+  const first = await runSeed({ config, stateDir, fetch, clock: fakeClock() });
+  assert.deepEqual(first.unreachableHosts.map((h) => [h.host, h.notRead]), [['github.com', ghCount]]);
+  assert.equal(first.totals.neverTried, ghCount);
+  assert.ok(JSON.parse(readFileSync(join(stateDir, 'hosts.json'), 'utf8')).unreachable['github.com']);
+
+  const second = await runSeed({ config, stateDir, fetch, clock: fakeClock() });
+  assert.equal(second.total, 0);
+  const third = await runSeed({ config, stateDir, fetch: files, clock: fakeClock(), recheckHosts: true });
+  assert.equal(third.done, ghCount, 'every github.com URL is read again (UTM is a 404 in the fixture)');
+  assert.deepEqual(JSON.parse(readFileSync(join(stateDir, 'hosts.json'), 'utf8')).unreachable, {});
 });

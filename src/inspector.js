@@ -1,5 +1,6 @@
 // Inspects many IPAs politely: per-host queues and concurrency, a per-run budget, per-host backoff,
-// an offline stop, retries spaced over days, and a graceful stop (spec "Budget and politeness", "Failure handling").
+// an offline stop, retries spaced over days, weekly rechecks, hosts unreachable for a week, and a graceful stop
+// (spec "Budget and politeness", "Failure handling").
 import { STATUS } from './facts-store.js';
 import { HostTroubleError, FileError } from './ipa-reader.js';
 
@@ -30,32 +31,66 @@ export function hostKey(url) {
   }
 }
 
-/**
- * Chooses what to read this run: never-tried URLs first (in the given order), then failed ones whose
- * retry is due. URLs already `ok` or `unreadable` are skipped, which is what makes a re-run resume.
- */
-export function selectWork(urls, facts, { now, budget = Infinity }) {
-  const fresh = [];
-  const due = [];
-  let waiting = 0;
-  for (const url of new Set(urls)) {
-    const record = facts.get(url);
-    if (!record) fresh.push(url);
-    else if (record.status === STATUS.FAILED) {
-      if (!record.nextTryAt || Date.parse(record.nextTryAt) <= now) due.push(url);
-      else waiting += 1;
-    }
-  }
-  const all = [...fresh, ...due];
-  return { work: all.slice(0, budget), neverTried: fresh.length, dueRetries: due.length, waitingRetries: waiting, overBudget: Math.max(0, all.length - budget) };
+/** When an `unreadable` record is due for its weekly recheck (records from before rechecks: a week after the last try). */
+function recheckAt(record, recheckAfterDays) {
+  return Date.parse(record.nextTryAt ?? '') || (Date.parse(record.lastTriedAt ?? '') || 0) + recheckAfterDays * DAY;
 }
 
-/** The record to store after a file failed: retried after 1, 2, 4… days, `unreadable` after maxTries. */
-export function failureRecord(url, reason, previous, { now, maxTries }) {
-  const tries = (previous?.status === STATUS.FAILED ? previous.tries ?? 0 : 0) + 1;
+/**
+ * Chooses what to read this run: never-tried URLs first (in the given order), then failed ones whose
+ * retry is due, then `unreadable` ones due for their weekly recheck. `ok` URLs are skipped, which is
+ * what makes a re-run resume. URLs on `skipHosts` (unreachable hosts) are held back and counted per host.
+ */
+export function selectWork(urls, facts, { now, budget = Infinity, recheckAfterDays = 7, skipHosts = new Set() }) {
+  const fresh = [];
+  const due = [];
+  const rechecks = [];
+  let waiting = 0;
+  let waitingRechecks = 0;
+  const held = new Map();
+  for (const url of new Set(urls)) {
+    const record = facts.get(url);
+    let list = null;
+    if (!record) list = fresh;
+    else if (record.status === STATUS.FAILED) {
+      if (!record.nextTryAt || Date.parse(record.nextTryAt) <= now) list = due;
+      else waiting += 1;
+    } else if (record.status === STATUS.UNREADABLE) {
+      if (recheckAt(record, recheckAfterDays) <= now) list = rechecks;
+      else waitingRechecks += 1;
+    }
+    if (!list) continue;
+    const host = hostKey(url);
+    if (skipHosts.has(host)) held.set(host, (held.get(host) ?? 0) + 1);
+    else list.push(url);
+  }
+  const all = [...fresh, ...due, ...rechecks];
+  return {
+    work: all.slice(0, budget),
+    neverTried: fresh.length,
+    dueRetries: due.length,
+    waitingRetries: waiting,
+    dueRechecks: rechecks.length,
+    waitingRechecks,
+    heldByHost: held,
+    overBudget: Math.max(0, all.length - budget),
+  };
+}
+
+/**
+ * The record to store after a file failed: retried after 1, 2, 4… days; after maxTries it is
+ * `unreadable` and rechecked every recheckAfterDays days (a failed recheck stays `unreadable`).
+ */
+export function failureRecord(url, reason, previous, { now, maxTries, recheckAfterDays = 7 }) {
+  const tries = (previous && previous.status !== STATUS.OK ? previous.tries ?? 0 : 0) + 1;
   const lastTriedAt = new Date(now).toISOString();
-  if (tries >= maxTries) return { url, status: STATUS.UNREADABLE, reason, tries, lastTriedAt };
+  if (tries >= maxTries) return { url, status: STATUS.UNREADABLE, reason, tries, lastTriedAt, nextTryAt: new Date(now + DAY * recheckAfterDays).toISOString() };
   return { url, status: STATUS.FAILED, reason, tries, lastTriedAt, nextTryAt: new Date(now + DAY * 2 ** (tries - 1)).toISOString() };
+}
+
+/** Hosts still unreachable at `now`, from the saved host state (host → { reason, since, nextCheckAt }). */
+export function unreachableHosts(hostState, now) {
+  return new Map([...hostState].filter(([, record]) => Date.parse(record.nextCheckAt) > now));
 }
 
 /**
@@ -63,12 +98,15 @@ export function failureRecord(url, reason, previous, { now, maxTries }) {
  * - store: from openFactsStore; readIpa: from createIpaReader; config: validated config
  * - budget: most IPAs to attempt (default config.ipaReads.maxPerRun; Infinity for the seed run)
  * - stopSignal: abort to stop gracefully (finish in-flight reads, start nothing new)
+ * - hostState: Map host → { reason, since, nextCheckAt } of unreachable hosts; updated in place, the caller saves it
+ * - checkInternet(): resolves true when the internet works (asked before a host is marked unreachable)
  * - clock: { now, sleep(ms, signal) }; onProgress(progress); log(message)
  */
-export async function inspect(urls, { store, readIpa, config, budget = config.ipaReads.maxPerRun, stopSignal, clock = realClock, onProgress = () => {}, log = () => {} }) {
+export async function inspect(urls, { store, readIpa, config, budget = config.ipaReads.maxPerRun, stopSignal, hostState = new Map(), checkInternet = async () => false, clock = realClock, onProgress = () => {}, log = () => {} }) {
   const { ipaReads, hostBackoff, offline } = config;
   const startedAt = clock.now();
-  const selection = selectWork(urls, store.facts, { now: startedAt, budget });
+  const stillUnreachable = unreachableHosts(hostState, startedAt);
+  const selection = selectWork(urls, store.facts, { now: startedAt, budget, recheckAfterDays: ipaReads.recheckAfterDays, skipHosts: new Set(stillUnreachable.keys()) });
   const summary = {
     ...selection,
     total: selection.work.length,
@@ -78,9 +116,11 @@ export async function inspect(urls, { store, readIpa, config, budget = config.ip
     unreadable: 0,
     failures: [],
     skippedHosts: [],
+    unreachableHosts: [...selection.heldByHost].map(([host, notRead]) => ({ host, notRead, ...stillUnreachable.get(host), markedThisRun: false })),
     stoppedReason: null,
   };
   delete summary.work;
+  delete summary.heldByHost;
 
   const wake = new AbortController();
   const sleepSignal = stopSignal ? AbortSignal.any([stopSignal, wake.signal]) : wake.signal;
@@ -106,6 +146,10 @@ export async function inspect(urls, { store, readIpa, config, budget = config.ip
         pausedAt: -Infinity,
         troubleSince: null,
         attempt: 0,
+        noAnswerTries: 0,
+        lastNoAnswerAt: -Infinity,
+        lastAnswerAt: -Infinity,
+        checking: null,
         inFlight: 0,
         skipped: false,
       });
@@ -116,7 +160,12 @@ export async function inspect(urls, { store, readIpa, config, budget = config.ip
   // Offline detection: no HTTP answer from any host, several times in a row, across the hosts that have work.
   const network = { streak: 0, streakHosts: new Set(), offlineSince: null };
   const activeHostCount = () => [...hosts.values()].filter((h) => !h.skipped && (h.queue.length > 0 || h.inFlight > 0)).length;
-  const gotAnswer = () => {
+  const gotAnswer = (host) => {
+    if (host) {
+      host.noAnswerTries = 0;
+      host.lastAnswerAt = clock.now();
+      if (hostState.delete(host.key)) log(`${host.key} answers again.`);
+    }
     network.streak = 0;
     network.streakHosts.clear();
     if (network.offlineSince !== null) {
@@ -172,6 +221,35 @@ export async function inspect(urls, { store, readIpa, config, budget = config.ip
     log(`Pausing ${host.key} for ${Math.round(wait / 1000)} s (${error.message}).`);
   };
 
+  // A host that gives no answer several times while the internet works is unreachable from here:
+  // skip it, and check it again after hostBackoff.recheckAfterDays days.
+  const otherHostAnswered = (host) => [...hosts.values()].some((h) => h !== host && clock.now() - h.lastAnswerAt < 5 * MINUTE);
+  const unreachable = async (host, error, requestStartedAt) => {
+    if (requestStartedAt > host.lastNoAnswerAt) {
+      host.noAnswerTries += 1;
+      host.lastNoAnswerAt = clock.now();
+    }
+    if (host.noAnswerTries < hostBackoff.unreachableAfterTries || host.skipped) return host.skipped;
+    if (otherHostAnswered(host)) return mark(host, error);
+    host.checking ??= Promise.resolve(checkInternet()).catch(() => false).finally(() => { host.checking = null; });
+    const online = await host.checking;
+    if (online && !host.skipped) mark(host, error);
+    return host.skipped;
+  };
+  const mark = (host, error) => {
+    const now = clock.now();
+    host.skipped = true;
+    const record = { reason: error.message, since: new Date(now).toISOString(), nextCheckAt: new Date(now + hostBackoff.recheckAfterDays * DAY).toISOString() };
+    hostState.set(host.key, record);
+    summary.unreachableHosts.push({ host: host.key, notRead: 0, ...record, markedThisRun: true });
+    // The internet works, so this was not an outage.
+    network.streak = 0;
+    network.streakHosts.clear();
+    network.offlineSince = null;
+    log(`${host.key} is unreachable from here (${error.message}); skipping it until ${record.nextCheckAt.slice(0, 10)}.`);
+    return true;
+  };
+
   const save = (url, record) => {
     store.append(record);
     summary.done += 1;
@@ -198,22 +276,25 @@ export async function inspect(urls, { store, readIpa, config, budget = config.ip
       host.inFlight += 1;
       try {
         const facts = await readIpa(url);
-        gotAnswer();
+        gotAnswer(host);
         host.troubleSince = null;
         host.attempt = 0;
         save(url, { url, status: STATUS.OK, checkedAt: new Date(clock.now()).toISOString(), ...facts });
       } catch (error) {
         if (error instanceof HostTroubleError) {
           host.queue.unshift(url);
-          if (error.status !== null) gotAnswer();
-          else noAnswer(host);
+          if (error.status !== null) gotAnswer(host);
+          else {
+            if (await unreachable(host, error, requestStartedAt)) continue;
+            noAnswer(host);
+          }
           backOff(host, error, requestStartedAt);
         } else if (stopSignal?.aborted && error?.name === 'AbortError') {
           host.queue.unshift(url);
         } else {
-          gotAnswer();
+          gotAnswer(host);
           const reason = error instanceof FileError ? error.message : `Unexpected error: ${error?.message ?? error}`;
-          save(url, failureRecord(url, reason, store.facts.get(url), { now: clock.now(), maxTries: ipaReads.maxTries }));
+          save(url, failureRecord(url, reason, store.facts.get(url), { now: clock.now(), maxTries: ipaReads.maxTries, recheckAfterDays: ipaReads.recheckAfterDays }));
         }
       } finally {
         host.inFlight -= 1;
@@ -228,6 +309,8 @@ export async function inspect(urls, { store, readIpa, config, budget = config.ip
   }
   await Promise.all(workers);
   stopping();
+  for (const entry of summary.unreachableHosts) if (entry.markedThisRun) entry.notRead = hosts.get(entry.host).queue.length;
+  for (const entry of summary.skippedHosts) entry.notRead = hosts.get(entry.host).queue.length;
   summary.notAttempted = summary.total - summary.done;
   summary.elapsedMs = clock.now() - startedAt;
   return summary;

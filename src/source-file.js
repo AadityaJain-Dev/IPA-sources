@@ -88,19 +88,23 @@ export function factsSummary(build, { record = null, trollStoreOnly = false, ign
   const lines = [];
   const facts = build.facts;
   if (facts) {
-    lines.push('✔ Verified from the IPA');
+    const partial = !facts.bundleID;
+    lines.push(partial ? '✔ Partly verified from the IPA (file list only)' : '✔ Verified from the IPA');
+    if (facts.damaged) lines.push(`⚠ Damaged zip: ${facts.damaged}. It may not install.`);
     const tweaks = tweakNames(facts.libraries, ignoredLibraries);
     lines.push(`• Tweaks: ${tweaks.length ? tweaks.join(', ') : 'none (unmodified app)'}`);
     const extensions = facts.extensions ?? [];
     lines.push(`• Extensions: ${extensions.length === 0 ? 'none' : `${extensions.length} (${extensions.slice(0, 3).join(', ')}${extensions.length > 3 ? '…' : ''})`}`);
     const devices = (facts.deviceFamilies ?? []).map((d) => DEVICE_NAMES[d]).filter(Boolean);
-    lines.push(`• Devices: ${devices.length ? devices.join(', ') : 'unknown'}${facts.minOSVersion ? ` · Minimum iOS ${facts.minOSVersion}` : ''}`);
-    lines.push(`• Installs as: ${facts.bundleID}`);
+    const minOS = facts.minOSVersion ?? (partial ? text(build.entry.minOSVersion ?? build.entry.versions?.[0]?.minOSVersion) : null);
+    lines.push(`• Devices: ${devices.length ? devices.join(', ') : 'unknown'}${minOS ? ` · Minimum iOS ${minOS}${facts.minOSVersion ? '' : ' (Source says)'}` : ''}`);
+    const bundleID = facts.bundleID ?? build.jsonBundleID;
+    if (bundleID) lines.push(`• Installs as: ${bundleID}${facts.bundleID ? '' : ' (Source says)'}`);
     const size = formatSize(facts.size);
     if (size) lines.push(`• Size: ${size}`);
   } else {
     const status = record?.status;
-    lines.push(status === STATUS.UNREADABLE ? `⚠ Could not be verified (${record.reason ?? 'unreadable'}); details below are the Source's` : '⚠ Not yet verified; details below are the Source\'s');
+    lines.push(status === STATUS.UNREADABLE ? `⚠ Could not be verified (${record.reason ?? 'unreadable'}; rechecked weekly); details below are the Source's` : '⚠ Not yet verified; details below are the Source\'s');
     const minOS = text(build.entry.minOSVersion ?? build.entry.versions?.[0]?.minOSVersion);
     if (minOS) lines.push(`• Minimum iOS ${minOS}`);
     if (build.jsonBundleID) lines.push(`• Bundle ID: ${build.jsonBundleID}`);

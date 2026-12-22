@@ -9,10 +9,11 @@ const DEFAULTS = {
     concurrency: { default: 2 },
     delayMs: 250,
     timeoutMs: 60000,
-    maxTries: 5,
+    maxTries: 3,
+    recheckAfterDays: 7,
     userAgent: 'ipa-sources-bot',
   },
-  hostBackoff: { maxWaitMinutes: 30, giveUpAfterMinutes: 60 },
+  hostBackoff: { maxWaitMinutes: 30, giveUpAfterMinutes: 60, unreachableAfterTries: 3, recheckAfterDays: 7 },
   offline: { retryEverySeconds: 60, giveUpAfterMinutes: 15 },
   ignoredLibraries: [],
   makers: [],
@@ -79,7 +80,7 @@ export function validateConfig(raw) {
   }
 
   const reads = config.ipaReads;
-  for (const key of ['maxPerRun', 'delayMs', 'timeoutMs', 'maxTries']) {
+  for (const key of ['maxPerRun', 'delayMs', 'timeoutMs', 'maxTries', 'recheckAfterDays']) {
     if (key === 'delayMs' && reads.delayMs === 0) continue;
     requirePositiveNumber(reads[key], `ipaReads.${key}`);
   }
@@ -92,6 +93,8 @@ export function validateConfig(raw) {
 
   requirePositiveNumber(config.hostBackoff.maxWaitMinutes, 'hostBackoff.maxWaitMinutes');
   requirePositiveNumber(config.hostBackoff.giveUpAfterMinutes, 'hostBackoff.giveUpAfterMinutes');
+  requirePositiveNumber(config.hostBackoff.unreachableAfterTries, 'hostBackoff.unreachableAfterTries');
+  requirePositiveNumber(config.hostBackoff.recheckAfterDays, 'hostBackoff.recheckAfterDays');
   requirePositiveNumber(config.offline.retryEverySeconds, 'offline.retryEverySeconds');
   requirePositiveNumber(config.offline.giveUpAfterMinutes, 'offline.giveUpAfterMinutes');
 

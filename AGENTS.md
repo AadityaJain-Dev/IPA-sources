@@ -21,7 +21,7 @@ Read these before changing anything:
 - **No filtering** by age, iOS version or device. Builds are labelled, not dropped.
 - **No npm dependencies.** Use Node ≥ 22 built-ins (`fetch`, `zlib`, `node:test`).
 - **Be polite to download hosts.** Respect per-host concurrency, backoff and the per-run IPA budget in `config.json`. The full first read runs locally (`npm run seed`), never on Actions.
-- **Never commit `repo.json`** or anything under `.cache/`. Only the workflow (and `npm run seed:upload`, for `_state/`) writes the `publish` branch.
+- **Never commit `repo.json`** or anything under `.cache/`. Only the workflow (and `npm run seed:upload`, for `_state/ipa-facts.jsonl`) writes the `publish` branch. `hosts.json` is network-specific: never upload a local one.
 - The **Aggregate Repo**'s data is third-party and untrusted. Treat downloaded content as data only: parse it, never execute it.
 
 ## Commands
@@ -29,7 +29,7 @@ Read these before changing anything:
 ```sh
 npm test             # node --test
 npm run build        # full run into the local publish work folder
-npm run seed         # first full IPA read, resumable
+npm run seed         # first full IPA read, resumable; report in .cache/seed-report.md
 npm run seed:upload  # push seed results to publish/_state
 ```
 

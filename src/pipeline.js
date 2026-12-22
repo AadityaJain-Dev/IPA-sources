@@ -5,7 +5,8 @@ import { fetchAggregate, checkSanity, cleanAggregate } from './aggregate.js';
 import { loadSources, classifyEntries } from './sources.js';
 import { openFactsStore, STATUS } from './facts-store.js';
 import { createIpaReader } from './ipa-reader.js';
-import { inspect, realClock } from './inspector.js';
+import { inspect, realClock, hostKey } from './inspector.js';
+import { loadHostState, saveHostState, internetCheck, HOSTS_FILE } from './host-state.js';
 import { loadRegistry, saveRegistry, groupVariants, validateOverrides, resolveEntry } from './variants.js';
 import { buildSourceFile } from './source-file.js';
 import { buildIndex, renderIndexHTML, renderReport } from './site.js';
@@ -13,6 +14,19 @@ import { buildIndex, renderIndexHTML, renderReport } from './site.js';
 export const STATE_DIR = '_state';
 export const FACTS_FILE = 'ipa-facts.jsonl';
 export const REGISTRY_FILE = 'variants.json';
+export { HOSTS_FILE };
+
+/** Runs the inspection with the saved host state; `recheckHosts` forgets it first (e.g. on a new network). */
+async function inspectWithHostState(urls, { stateDir, config, fetch, recheckHosts, ...options }) {
+  const path = join(stateDir, HOSTS_FILE);
+  const hostState = recheckHosts ? new Map() : loadHostState(path);
+  const checkInternet = internetCheck(config.aggregateURL, { fetch, userAgent: config.ipaReads.userAgent });
+  try {
+    return await inspect(urls, { config, hostState, checkInternet, ...options });
+  } finally {
+    saveHostState(path, hostState);
+  }
+}
 
 const writeJSON = (path, value) => writeFileSync(path, `${JSON.stringify(value, null, 2)}\n`);
 
@@ -43,7 +57,7 @@ export function countCorrections(entries, facts) {
     if (build.facts.minOSVersion && jsonMinOS !== undefined && String(jsonMinOS) !== build.facts.minOSVersion) counts.minOSVersion += 1;
     const jsonSize = Number(entry.size ?? first.size);
     if (build.facts.size && jsonSize !== build.facts.size) counts.size += 1;
-    if (build.jsonBundleID && build.jsonBundleID !== build.facts.bundleID) counts.bundleID += 1;
+    if (build.facts.bundleID && build.jsonBundleID && build.jsonBundleID !== build.facts.bundleID) counts.bundleID += 1;
     const jsonVersion = entry.version ?? first.version;
     if (build.facts.version && jsonVersion !== undefined && String(jsonVersion) !== build.facts.version) counts.version += 1;
   }
@@ -73,7 +87,7 @@ export function progressLine(p) {
  * Inspection only (the seed run): every IPA, no budget, state in `stateDir`.
  * Returns the inspection summary.
  */
-export async function runSeed({ config, stateDir, aggregateFile, fetch = globalThis.fetch, clock = realClock, stopSignal, hardSignal, log = () => {}, onProgress = () => {}, saveAggregate }) {
+export async function runSeed({ config, stateDir, aggregateFile, fetch = globalThis.fetch, clock = realClock, stopSignal, hardSignal, log = () => {}, onProgress = () => {}, saveAggregate, recheckHosts = false }) {
   const { data, text } = await loadAggregate({ config, aggregateFile, fetch });
   checkSanity(data, { minEntryRatio: config.minEntryRatio });
   if (saveAggregate) {
@@ -83,7 +97,8 @@ export async function runSeed({ config, stateDir, aggregateFile, fetch = globalT
   const store = openFactsStore(join(stateDir, FACTS_FILE));
   const readIpa = createIpaReader({ fetch, userAgent: config.ipaReads.userAgent, timeoutMs: config.ipaReads.timeoutMs, signal: hardSignal });
   try {
-    return await inspect(ipaURLs(data.apps), { store, readIpa, config, budget: Infinity, stopSignal, clock, log, onProgress });
+    const inspection = await inspectWithHostState(ipaURLs(data.apps), { stateDir, config, fetch, recheckHosts, store, readIpa, budget: Infinity, stopSignal, clock, log, onProgress });
+    return { ...inspection, totals: factTotals(store.facts, ipaURLs(data.apps)) };
   } finally {
     store.compact();
   }
@@ -92,7 +107,7 @@ export async function runSeed({ config, stateDir, aggregateFile, fetch = globalT
 /**
  * The full build into `out` (the publish work folder). Returns { index, report, run }.
  */
-export async function runBuild({ config, out, sourcesFile, aggregateFile, budget = config.ipaReads.maxPerRun, fetch = globalThis.fetch, clock = realClock, stopSignal, hardSignal, log = () => {}, onProgress = () => {}, saveAggregate, now = () => new Date() }) {
+export async function runBuild({ config, out, sourcesFile, aggregateFile, budget = config.ipaReads.maxPerRun, fetch = globalThis.fetch, clock = realClock, stopSignal, hardSignal, log = () => {}, onProgress = () => {}, saveAggregate, recheckHosts = false, now = () => new Date() }) {
   const stateDir = join(out, STATE_DIR);
   mkdirSync(join(out, 'sources'), { recursive: true });
   mkdirSync(stateDir, { recursive: true });
@@ -118,7 +133,7 @@ export async function runBuild({ config, out, sourcesFile, aggregateFile, budget
   const readIpa = createIpaReader({ fetch, userAgent: config.ipaReads.userAgent, timeoutMs: config.ipaReads.timeoutMs, signal: hardSignal });
   let inspection;
   try {
-    inspection = await inspect(ipaURLs(aggregate.apps), { store, readIpa, config, budget, stopSignal, clock, log, onProgress });
+    inspection = await inspectWithHostState(ipaURLs(aggregate.apps), { stateDir, config, fetch, recheckHosts, store, readIpa, budget, stopSignal, clock, log, onProgress });
   } finally {
     store.compact();
   }
@@ -164,6 +179,24 @@ export async function runBuild({ config, out, sourcesFile, aggregateFile, budget
     repoSizeBytes: folderSize(out),
   };
   return { index, report: renderReport(run), run };
+}
+
+/**
+ * Where every IPA URL stands in the facts store: ok (with the damaged zips listed), failed (waiting
+ * for a retry), unreadable (waiting for the weekly recheck) and never tried, overall and per host.
+ */
+export function factTotals(facts, urls) {
+  const totals = { urls: urls.length, ok: 0, damaged: [], failed: 0, unreadable: 0, neverTried: 0, problems: [], byHost: {} };
+  for (const url of urls) {
+    const record = facts.get(url);
+    const status = record?.status ?? 'neverTried';
+    totals[status] += 1;
+    if (record?.damaged) totals.damaged.push({ url, damaged: record.damaged });
+    if (record && status !== STATUS.OK) totals.problems.push({ url, status, reason: record.reason, tries: record.tries, nextTryAt: record.nextTryAt ?? null });
+    const row = (totals.byHost[hostKey(url)] ??= { ok: 0, failed: 0, unreadable: 0, neverTried: 0 });
+    row[status] += 1;
+  }
+  return totals;
 }
 
 /** URLs in the Aggregate Repo that the facts store has never attempted. */

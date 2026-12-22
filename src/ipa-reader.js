@@ -1,6 +1,15 @@
 // Reads one IPA's facts over HTTP with range requests: size, file list, Info.plist (spec "IPA inspection").
 // The IPA is untrusted: it is only parsed, and every read is capped in size.
-import { findCentralDirectory, parseCentralDirectory, localFileRange, readLocalFile, TAIL_BYTES, ZipNeedMoreError } from './zip.js';
+import { findCentralDirectory, parseCentralDirectoryLenient, findLocalHeader, localFileRange, readLocalFile, TAIL_BYTES, ZipNeedMoreError } from './zip.js';
+
+const LOCAL_HEADER = 0x04034b50;
+
+/** Is there a local header for `name` at the start of `buffer`? (A header for another file does not count.) */
+function isHeaderFor(buffer, name) {
+  if (buffer.readUInt32LE(0) !== LOCAL_HEADER) return false;
+  const length = buffer.readUInt16LE(26);
+  return buffer.subarray(30, 30 + length).toString('utf8') === name;
+}
 import { parsePlist } from './plist.js';
 import { describeFileList, infoPlistFacts } from './ipa-contents.js';
 
@@ -154,12 +163,22 @@ export function createIpaReader({ fetch = globalThis.fetch, userAgent, timeoutMs
       ? tail.subarray(directory.offset - tailStart, directory.offset - tailStart + directory.size)
       : await range(url, directory.offset, directory.offset + directory.size - 1, totalLength, 'Zip file list', cache);
 
+    // Some patched IPAs record slightly wrong offsets. Read what can be read, and say so (`damaged`).
+    const damage = [];
     let contents;
     try {
-      contents = describeFileList(parseCentralDirectory(directoryBytes));
+      const { entries, shift } = parseCentralDirectoryLenient(directoryBytes, directory.count);
+      if (shift) damage.push(`its file list starts ${shift} bytes later than the archive says`);
+      contents = describeFileList(entries);
     } catch (error) {
       throw new FileError(error.message);
     }
+    const listFacts = { size: totalLength, extensions: contents.extensions, libraries: contents.libraries };
+    const partial = (reason) => ({
+      ...listFacts, bundleID: null, minOSVersion: null, deviceFamilies: null, version: null, buildVersion: null,
+      damaged: [...damage, reason].join('; '),
+    });
+
     const entry = contents.infoPlist;
     if (entry.compressedSize > MAX_INFO_PLIST || entry.uncompressedSize > MAX_INFO_PLIST) {
       throw new FileError('Info.plist is implausibly large.');
@@ -168,6 +187,14 @@ export function createIpaReader({ fetch = globalThis.fetch, userAgent, timeoutMs
     let { start, end } = localFileRange(entry);
     end = Math.min(end, totalLength - 1);
     let local = await range(url, start, end, totalLength, 'Info.plist', cache);
+    if (local.length >= 30 && !isHeaderFor(local, entry.name)) {
+      // Not where the file list says: look inside the bytes already fetched, then give up on Info.plist.
+      const found = findLocalHeader(local, entry.name);
+      if (found === -1) return partial("Info.plist is not where the zip's file list says");
+      damage.push(`Info.plist is ${found} bytes from where the file list says`);
+      start += found;
+      local = local.subarray(found);
+    }
     let plistBytes;
     try {
       try {
@@ -179,7 +206,7 @@ export function createIpaReader({ fetch = globalThis.fetch, userAgent, timeoutMs
       }
       if (plistBytes.length > MAX_INFO_PLIST) throw new FileError('Info.plist is implausibly large.');
       const facts = infoPlistFacts(parsePlist(plistBytes));
-      return { size: totalLength, ...facts, extensions: contents.extensions, libraries: contents.libraries };
+      return { ...listFacts, ...facts, ...(damage.length ? { damaged: damage.join('; ') } : {}) };
     } catch (error) {
       if (error instanceof HostTroubleError || error instanceof FileError) throw error;
       throw new FileError(`Info.plist: ${error.message}`);

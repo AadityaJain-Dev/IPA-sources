@@ -6,7 +6,7 @@ import { tmpdir } from 'node:os';
 import { validateConfig } from '../src/config.js';
 import { openFactsStore, readFactsFile, compactFactsFile } from '../src/facts-store.js';
 import { createIpaReader } from '../src/ipa-reader.js';
-import { inspect, selectWork, failureRecord, hostKey } from '../src/inspector.js';
+import { inspect, selectWork, failureRecord, hostKey, unreachableHosts } from '../src/inspector.js';
 import { fakeFetch, fakeClock, makeIpa } from './helpers/fake-host.js';
 
 const config = validateConfig({
@@ -39,7 +39,7 @@ test('reads every IPA and stores one line per URL', async () => {
 
 test('resumes: URLs already ok or unreadable are not fetched again', async () => {
   const path = tempFile();
-  writeFileSync(path, `${JSON.stringify({ url: gh(1), status: 'ok', bundleID: 'a.b' })}\n${JSON.stringify({ url: gh(2), status: 'unreadable', reason: 'x', tries: 5 })}\n{"url":"broken half-writ`);
+  writeFileSync(path, `${JSON.stringify({ url: gh(1), status: 'ok', bundleID: 'a.b' })}\n${JSON.stringify({ url: gh(2), status: 'unreadable', reason: 'x', tries: 3, lastTriedAt: '2026-12-21T00:00:00Z', nextTryAt: '2026-12-28T00:00:00Z' })}\n{"url":"broken half-writ`);
   const { fetch, run } = setup({ [gh(1)]: makeIpa(), [gh(2)]: makeIpa(), [gh(3)]: makeIpa() }, { path });
   const summary = await run([gh(1), gh(2), gh(3)]);
   assert.equal(summary.total, 1);
@@ -54,7 +54,12 @@ test('a broken file is recorded as failed, retried days later, then unreadable',
   assert.equal(first.nextTryAt, '2026-12-23T00:00:00.000Z');
   const second = failureRecord(gh(1), 'Not a zip', first, { now, maxTries: 3 });
   assert.equal(second.nextTryAt, '2026-12-24T00:00:00.000Z');
-  assert.equal(failureRecord(gh(1), 'Not a zip', second, { now, maxTries: 3 }).status, 'unreadable');
+  const third = failureRecord(gh(1), 'Not a zip', second, { now, maxTries: 3, recheckAfterDays: 7 });
+  assert.equal(third.status, 'unreadable');
+  assert.equal(third.nextTryAt, '2026-12-29T00:00:00.000Z', 'rechecked a week later');
+  const recheck = failureRecord(gh(1), 'Not a zip', third, { now: now + 7 * 86_400_000, maxTries: 3, recheckAfterDays: 7 });
+  assert.equal(recheck.status, 'unreadable', 'a failed recheck stays unreadable');
+  assert.equal(recheck.nextTryAt, '2027-01-05T00:00:00.000Z');
 
   const { store, clock, run } = setup({ [gh(1)]: Buffer.alloc(100, 1) });
   const summary = await run([gh(1)]);
@@ -151,4 +156,63 @@ test('compaction keeps the latest record per URL, sorted by URL', () => {
 test('hostKey groups by hostname without www', () => {
   assert.equal(hostKey('https://www.GitHub.com/a'), 'github.com');
   assert.equal(hostKey('nope'), 'invalid');
+});
+
+test('selectWork: unreadable URLs come back for their weekly recheck, after new work', () => {
+  const now = Date.parse('2026-12-22T00:00:00Z');
+  const facts = new Map([
+    [gh(1), { url: gh(1), status: 'unreadable', tries: 3, nextTryAt: '2026-12-21T00:00:00Z' }],
+    [gh(2), { url: gh(2), status: 'unreadable', tries: 3, nextTryAt: '2026-12-25T00:00:00Z' }],
+    [gh(3), { url: gh(3), status: 'unreadable', tries: 5, lastTriedAt: '2026-12-01T00:00:00Z' }],
+  ]);
+  const selection = selectWork([gh(1), gh(2), gh(3), gh(4)], facts, { now });
+  assert.deepEqual(selection.work, [gh(4), gh(1), gh(3)]);
+  assert.equal(selection.dueRechecks, 2);
+  assert.equal(selection.waitingRechecks, 1);
+});
+
+test('selectWork holds back URLs on unreachable hosts and counts them', () => {
+  const selection = selectWork([gh(1), gh(2), other(1)], new Map(), { now: 0, skipHosts: new Set(['github.com']) });
+  assert.deepEqual(selection.work, [other(1)]);
+  assert.deepEqual([...selection.heldByHost], [['github.com', 2]]);
+});
+
+const timesOut = async () => { throw new TypeError('fetch failed', { cause: { code: 'UND_ERR_CONNECT_TIMEOUT' } }); };
+
+test('a host that never answers while the internet works is unreachable for a week; its files are not blamed', async () => {
+  const files = { [gh(1)]: timesOut, [gh(2)]: timesOut, [other(1)]: makeIpa() };
+  const { store, clock, run } = setup(files);
+  const hostState = new Map();
+  const messages = [];
+  const summary = await run([gh(1), gh(2), other(1)], { hostState, checkInternet: async () => true, log: (m) => messages.push(m) });
+  assert.equal(summary.ok, 1);
+  assert.equal(summary.stoppedReason, null);
+  assert.equal(store.facts.has(gh(1)), false, 'not blamed on the file');
+  assert.deepEqual(summary.unreachableHosts.map((h) => [h.host, h.notRead, h.markedThisRun]), [['github.com', 2, true]]);
+  const record = hostState.get('github.com');
+  assert.equal(Date.parse(record.nextCheckAt) - clock.t, 7 * 86_400_000);
+  assert.ok(messages.some((m) => /github\.com is unreachable from here/.test(m)));
+
+  const later = await run([gh(1), gh(2), other(1)], { hostState, checkInternet: async () => true });
+  assert.equal(later.total, 0, 'skipped until the recheck');
+  assert.deepEqual(later.unreachableHosts.map((h) => [h.host, h.notRead, h.markedThisRun]), [['github.com', 2, false]]);
+  assert.equal(unreachableHosts(hostState, clock.t + 8 * 86_400_000).size, 0);
+});
+
+test('an unreachable host that answers at its weekly recheck is cleared', async () => {
+  const { clock, run } = setup({ [gh(1)]: makeIpa() });
+  const hostState = new Map([['github.com', { reason: 'x', since: '2026-12-01T00:00:00Z', nextCheckAt: new Date(clock.t - 1).toISOString() }]]);
+  const summary = await run([gh(1)], { hostState });
+  assert.equal(summary.ok, 1);
+  assert.equal(hostState.size, 0);
+});
+
+test('a host is not marked unreachable when the internet itself is down', async () => {
+  const clock = fakeClock();
+  const store = openFactsStore(tempFile());
+  const readIpa = createIpaReader({ fetch: timesOut, now: clock.now });
+  const hostState = new Map();
+  const summary = await inspect([gh(1)], { store, readIpa, config, clock, hostState, checkInternet: async () => false });
+  assert.equal(summary.stoppedReason, 'offline');
+  assert.equal(hostState.size, 0);
 });

@@ -6,6 +6,7 @@ import { writeFileSync, readFileSync, mkdirSync } from 'node:fs';
 import { join, resolve, dirname } from 'node:path';
 import { loadConfig } from './config.js';
 import { runBuild, runSeed, progressLine } from './pipeline.js';
+import { renderSeedReport } from './site.js';
 import { seedUpload } from './seed-upload.js';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -28,9 +29,13 @@ build options:
   --aggregate <file>      Use a saved repo.json instead of downloading it
   --save-aggregate <file> Save the downloaded repo.json here (for the run artifact)
   --report <file>         Write the run report (Markdown) here
+  --recheck-hosts         Try hosts marked unreachable now instead of waiting a week
 
 seed options:
   --aggregate <file>      Use a saved repo.json instead of downloading it
+  --recheck-hosts         Try hosts marked unreachable now (e.g. on another network or a VPN)
+
+The seed writes its report to .cache/seed-report.md and its state to .cache/_state/.
 
 seed-upload options:
   --force                 Upload even though some IPAs were never attempted
@@ -86,6 +91,7 @@ const COMMANDS = {
       aggregate: { type: 'string' },
       'save-aggregate': { type: 'string' },
       report: { type: 'string' },
+      'recheck-hosts': { type: 'boolean', default: false },
     } });
     const config = await loadConfig();
     const budget = values.budget === undefined ? config.ipaReads.maxPerRun : Number(values.budget);
@@ -96,7 +102,7 @@ const COMMANDS = {
     try {
       const result = await runBuild({
         config, out: resolve(values.out), sourcesFile, aggregateFile: values.aggregate, budget,
-        saveAggregate: values['save-aggregate'], stopSignal: signals.graceful, hardSignal: signals.hard,
+        saveAggregate: values['save-aggregate'], recheckHosts: values['recheck-hosts'], stopSignal: signals.graceful, hardSignal: signals.hard,
         log: printer.log, onProgress: printer.onProgress,
       });
       printer.end();
@@ -115,7 +121,7 @@ const COMMANDS = {
   },
 
   async seed(args, { out, err }) {
-    const { values } = parseArgs({ args, options: { aggregate: { type: 'string' } } });
+    const { values } = parseArgs({ args, options: { aggregate: { type: 'string' }, 'recheck-hosts': { type: 'boolean', default: false } } });
     const config = await loadConfig();
     mkdirSync(CACHE, { recursive: true });
     const signals = interruptHandling(err);
@@ -123,12 +129,18 @@ const COMMANDS = {
     try {
       const summary = await runSeed({
         config, stateDir: join(CACHE, '_state'), aggregateFile: values.aggregate,
-        saveAggregate: values.aggregate ? undefined : join(CACHE, 'repo.json'),
+        saveAggregate: values.aggregate ? undefined : join(CACHE, 'repo.json'), recheckHosts: values['recheck-hosts'],
         stopSignal: signals.graceful, hardSignal: signals.hard, log: printer.log, onProgress: printer.onProgress,
       });
       printer.end();
       out(`Read ${summary.done} IPAs this run: ${summary.ok} ok, ${summary.failed} failed (retried later), ${summary.unreadable} unreadable.`);
       if (summary.skippedHosts.length) out(`Skipped hosts: ${summary.skippedHosts.map((h) => `${h.host} (${h.notRead} left)`).join(', ')}. Run seed again later to read them.`);
+      if (summary.unreachableHosts.length) out(`Unreachable hosts: ${summary.unreachableHosts.map((h) => `${h.host} (${h.notRead} left, next check ${String(h.nextCheckAt).slice(0, 10)})`).join(', ')}. On another network, add --recheck-hosts.`);
+      const t = summary.totals;
+      out(`All IPAs: ${t.ok} ok (${t.damaged.length} damaged zips), ${t.failed} failed, ${t.unreadable} unreadable, ${t.neverTried} never tried.`);
+      const reportPath = join(CACHE, 'seed-report.md');
+      writeFileSync(reportPath, renderSeedReport(summary, { generatedAt: new Date().toISOString() }));
+      out(`Report: ${reportPath}`);
       const message = stoppedMessage(summary);
       if (message) {
         err(message);

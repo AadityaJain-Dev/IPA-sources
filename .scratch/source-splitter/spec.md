@@ -70,6 +70,12 @@ Per download URL:
    - `CFBundleShortVersionString` and `CFBundleVersion`
 5. Save one record per download URL in the **facts store** (`_state/ipa-facts.jsonl`, see *Outputs on the `publish` branch*).
 
+**Damaged zips.** Some patched IPAs have wrong offsets in their zip index (seen on AppTesters builds that carry an injected dylib: Python's zipfile and `unzip -t` reject them too). They are read as far as possible instead of failing:
+
+- A file list that starts a little later than the end record says is found by scanning for the next `PK\1\2` record that yields the expected number of entries.
+- An Info.plist whose local header is not at its recorded offset is looked for in the bytes already fetched. If it is found, the build is read in full. If not, the record keeps only the file list facts (size, extensions, libraries) and leaves bundle ID, minimum iOS, devices and version empty, so those come from the JSON.
+- The record is `ok` with a `damaged` note, and the **Facts Summary** shows it (see *Facts Summary*). A valid header for a different file is never taken for Info.plist.
+
 ### Budget and politeness
 
 - `ipaReads.maxPerRun`: 1,000 on GitHub Actions; no limit for the local seed run.
@@ -82,17 +88,18 @@ Per download URL:
 | Situation | Behaviour |
 |---|---|
 | Every host failing at once (no internet) | Retry every 60 s for up to 15 min, then stop cleanly: "Stopped: no internet. Run the same command to resume." |
-| One host returns 429/403/503 or keeps timing out | Back off **that host only**: honour `Retry-After`, otherwise wait 1, 2, 4… minutes up to 30. Other hosts continue. Still blocked after about 60 min: skip that host for the rest of the run and report it. |
-| One file is broken (404, not a zip, no Info.plist) | Record `failed` with the reason and the try count. Retry in later runs with spacing measured in days. After `maxTries` (5) mark it `unreadable` and never fetch it again; that **Entry** stays unverified and is listed in the report. |
+| One host returns 429/403/503 | Back off **that host only**: honour `Retry-After`, otherwise wait 1, 2, 4… minutes up to 30. Other hosts continue. Still blocked after about 60 min: skip that host for the rest of the run and report it. A rate limit never marks a host unreachable. |
+| One host gives no answer (connection refused or timed out) while the internet works | After `hostBackoff.unreachableAfterTries` (3) tries, spaced by the backoff above, mark the host **unreachable** in `hosts.json` and skip its URLs for `hostBackoff.recheckAfterDays` (7) days. "The internet works" means another host answered in the last 5 minutes, or a `HEAD` to `aggregateURL` gets any answer. Its files get no record, so they are not blamed. The first answer from the host clears it. `--recheck-hosts` forgets the saved state (for example on another network or a VPN). |
+| One file is broken (404, not a zip, no Info.plist) | Record `failed` with the reason and the try count. Retry after 1, then 2 days. After `ipaReads.maxTries` (3) mark it `unreadable` and recheck it every `ipaReads.recheckAfterDays` (7) days, forever; a failed recheck stays `unreadable`, a good one makes it `ok`. That **Entry** stays unverified meanwhile and is listed in the report. |
 | Ctrl+C or sleep | First Ctrl+C: finish in-flight reads, save, exit. Second Ctrl+C: exit at once. |
 | Crash mid-write | During a run the facts store is append-only: one JSON line per result, written right away. An unparseable last line is ignored on the next start. At the end of each run (and before `seed:upload`) it is compacted: the latest record per URL is kept and lines are sorted by URL, so git stores only small daily differences. |
 
-Re-running the same command resumes: URLs already `ok` or `unreadable` are skipped. A live progress line shows: done / total · failed · paused hosts · estimated time left.
+Re-running the same command resumes: URLs already `ok`, and `unreadable` ones not yet due for their weekly recheck, are skipped. Work order: never-tried URLs, then due retries, then due rechecks. A live progress line shows: done / total · failed · paused hosts · estimated time left.
 
 ### Local seed run
 
-- `npm run seed`: inspects every IPA with no per-run limit. Expected to take about 1–1.5 h and about 6.5 GB in small pieces. It writes the facts store locally under `.cache/` (gitignored).
-- `npm run seed:upload`: commits the facts store into `_state/` on the `publish` branch (creating the branch if it does not exist) and pushes. It refuses while some IPAs were never attempted, and says how many remain; `--force` overrides. Failed IPAs still waiting for a retry do not block it, because the daily runs retry them.
+- `npm run seed`: inspects every IPA with no per-run limit. Expected to take about 1–1.5 h and about 6.5 GB in small pieces. It writes the facts store and `hosts.json` under `.cache/_state/` (gitignored), and at the end of every run `.cache/seed-report.md`: this run's counts, where every IPA stands (ok, damaged, failed, unreadable, never tried), a per-host table of what is left, unreachable hosts, and every failed or unreadable IPA with its reason.
+- `npm run seed:upload`: commits the facts store into `_state/` on the `publish` branch (creating the branch if it does not exist) and pushes. It never uploads `hosts.json`: reachability depends on the network. It refuses while some IPAs were never attempted, and says how many remain; `--force` overrides. Failed IPAs still waiting for a retry do not block it, because the daily runs retry them.
 
 ## Variants
 
@@ -212,7 +219,8 @@ At the top of each description:
 ```
 
 - An unmodified app shows `• Tweaks: none (unmodified app)`; an IPA without extensions shows `• Extensions: none`.
-- An unverified build starts with `⚠ Not yet verified; details below are the Source's` and shows only what the JSON says (minimum iOS, bundle ID, size). An IPA marked `unreadable` starts with `⚠ Could not be verified (<reason>)` instead.
+- An unverified build starts with `⚠ Not yet verified; details below are the Source's` and shows only what the JSON says (minimum iOS, bundle ID, size). An IPA marked `unreadable` starts with `⚠ Could not be verified (<reason>; rechecked weekly)` instead.
+- A damaged zip adds `⚠ Damaged zip: <what is wrong>. It may not install.` under the first line. When its Info.plist could not be read, the first line is `✔ Partly verified from the IPA (file list only)`, devices are `unknown`, and minimum iOS and `Installs as` come from the JSON, marked `(Source says)`.
 - Warning lines appear only when they apply: `⚠ Source says: TrollStore/Jailbreak only`, and `⚠ Not made for iPhone` when `UIDeviceFamily` lacks iPhone.
 
 ## Outputs on the `publish` branch
@@ -223,6 +231,7 @@ index.json            run summary + one record per Source
 sources/<slug>.json   one Source File per Source (including unclassified.json)
 _state/ipa-facts.jsonl   facts store, one line per download URL (internal)
 _state/variants.json     Variant registry (internal)
+_state/hosts.json        hosts unreachable from GitHub Actions, with the date of their next check (internal)
 ```
 
 - `_state/` is internal: it is not linked from `index.html`, and GitHub Pages' default Jekyll build skips folders starting with `_`. Do not add `.nojekyll`.
@@ -236,7 +245,8 @@ _state/variants.json     Variant registry (internal)
 - **Run report**: GitHub step summary plus a workflow artifact. It lists:
   - unknown **Download Origins**
   - the **Unclassified** count
-  - IPAs failed or unreadable
+  - IPAs failed or unreadable, retries and weekly rechecks due or waiting
+  - unreachable hosts and their next check
   - values corrected by the IPA (min iOS, size, bundle ID, version)
   - unknown libraries
   - new **Variants** and **Variant IDs**
@@ -269,8 +279,8 @@ _state/variants.json     Variant registry (internal)
 
 `node src/cli.js <command>` (also `npm run build`, `npm run seed`, `npm run seed:upload`):
 
-- `build`: `--out <dir>` (default `publish`), `--budget <n>` (default `ipaReads.maxPerRun`), `--aggregate <file>` (use a saved repo.json), `--save-aggregate <file>` (keep the download, for the artifact), `--report <file>` (Markdown run report)
-- `seed`: `--aggregate <file>`; state and the downloaded repo.json go under `.cache/`
+- `build`: `--out <dir>` (default `publish`), `--budget <n>` (default `ipaReads.maxPerRun`), `--aggregate <file>` (use a saved repo.json), `--save-aggregate <file>` (keep the download, for the artifact), `--report <file>` (Markdown run report), `--recheck-hosts`
+- `seed`: `--aggregate <file>`, `--recheck-hosts`; state, the downloaded repo.json and `seed-report.md` go under `.cache/`
 - `seed-upload`: `--force` uploads even when some IPAs were never attempted
 
 ## Config (`config.json` on `main`)
@@ -278,8 +288,9 @@ _state/variants.json     Variant registry (internal)
 - `aggregateURL`, `baseURL`, `identifierPrefix`
 - `minEntryRatio`
 - `stripDescriptionPatterns`
-- `ipaReads`: `maxPerRun`, `concurrency` per host plus a default, `delayMs`, `timeoutMs`, `maxTries`
-- `hostBackoff`, `offline`
+- `ipaReads`: `maxPerRun`, `concurrency` per host plus a default, `delayMs`, `timeoutMs`, `maxTries` (3), `recheckAfterDays` (7)
+- `hostBackoff`: `maxWaitMinutes`, `giveUpAfterMinutes`, `unreachableAfterTries` (3), `recheckAfterDays` (7)
+- `offline`
 - `ignoredLibraries`, `makers`
 
 ## Code and tests

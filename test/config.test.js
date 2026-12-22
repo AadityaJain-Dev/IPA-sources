@@ -26,7 +26,8 @@ test('defaults fill missing optional settings and baseURL loses its trailing sla
 test('nested overrides merge instead of replacing whole sections', () => {
   const config = validateConfig({ ...minimal, ipaReads: { maxPerRun: 10 } });
   assert.equal(config.ipaReads.maxPerRun, 10);
-  assert.equal(config.ipaReads.maxTries, 5);
+  assert.equal(config.ipaReads.maxTries, 3);
+  assert.equal(config.hostBackoff.recheckAfterDays, 7);
 });
 
 test('library and maker names are lower-cased', () => {

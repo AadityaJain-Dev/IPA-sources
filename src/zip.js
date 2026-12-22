@@ -97,6 +97,36 @@ export function parseCentralDirectory(buffer) {
 }
 
 /**
+ * Like parseCentralDirectory, but copes with archives whose recorded file-list offset is a little short
+ * (seen in some patched IPAs): when the list does not start where recorded, the first position from which
+ * exactly `expectedCount` entries parse is used. Returns { entries, shift } (shift = bytes skipped).
+ */
+export function parseCentralDirectoryLenient(buffer, expectedCount) {
+  if (buffer.length >= 4 && buffer.readUInt32LE(0) === CENTRAL) return { entries: parseCentralDirectory(buffer), shift: 0 };
+  const signature = Buffer.from([0x50, 0x4b, 0x01, 0x02]);
+  for (let i = buffer.indexOf(signature, 1), tries = 0; i !== -1 && tries < 16; i = buffer.indexOf(signature, i + 1), tries += 1) {
+    try {
+      const entries = parseCentralDirectory(buffer.subarray(i));
+      if (entries.length === expectedCount) return { entries, shift: i };
+    } catch {
+      // keep looking
+    }
+  }
+  throw new ZipError('Could not read the central directory.');
+}
+
+/** Finds the local header of `name` inside `buffer` (for archives whose recorded offsets are wrong); -1 if absent. */
+export function findLocalHeader(buffer, name) {
+  const signature = Buffer.from([0x50, 0x4b, 0x03, 0x04]);
+  const wanted = Buffer.from(name, 'utf8');
+  for (let i = buffer.indexOf(signature); i !== -1 && i + 30 <= buffer.length; i = buffer.indexOf(signature, i + 1)) {
+    const nameLength = buffer.readUInt16LE(i + 26);
+    if (nameLength === wanted.length && buffer.subarray(i + 30, i + 30 + nameLength).equals(wanted)) return i;
+  }
+  return -1;
+}
+
+/**
  * The byte range to fetch for one file's local header and data. Local headers may carry a different
  * extra field than the central directory, so a margin is added; readLocalFile asks for more if needed.
  */
