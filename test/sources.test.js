@@ -75,7 +75,6 @@ test('classifyEntries assigns Entries to Sources, own GitHub releases to Develop
     match: [],
     owner: 'utmapp',
     website: 'https://github.com/utmapp',
-    iconURL: 'https://github.com/utmapp.png',
   });
   // FastSign, kamohacks (2) and cypwn match no rule in this small mapping.
   assert.equal(bySlug.get('unclassified').length, 4);

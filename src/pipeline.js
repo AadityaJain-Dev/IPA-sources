@@ -4,6 +4,7 @@ import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { fetchAggregate, checkSanity, cleanAggregate, includedEntries } from './aggregate.js';
 import { publishIcons } from './icons.js';
+import { refreshAvatars, AVATARS_DIR } from './avatars.js';
 import { loadSources, classifyEntries, orderedSources } from './sources.js';
 import { openFactsStore, STATUS } from './facts-store.js';
 import { createIpaReader } from './ipa-reader.js';
@@ -159,7 +160,8 @@ export async function runBuild({ config, out, sourcesFile, aggregateFile, deploy
   // Rebuilt from nothing, so a Source removed from sources.json stops being published.
   rmSync(join(site, 'sources'), { recursive: true, force: true });
   mkdirSync(join(site, 'sources'), { recursive: true });
-  const icons = publishIcons(sources.bySlug, { iconsDir, site, baseURL: config.baseURL });
+  const avatars = await refreshAvatars([...developers.values()], { dir: join(stateDir, AVATARS_DIR), fetch, userAgent: config.ipaReads.userAgent, delayMs: config.ipaReads.delayMs, clock, now, stopSignal, log });
+  const icons = publishIcons(new Map([...sources.bySlug, ...developers]), { iconsDir, site, baseURL: config.baseURL, avatars });
   const registryPath = join(stateDir, REGISTRY_FILE);
   const registry = loadRegistry(registryPath);
   const records = [];

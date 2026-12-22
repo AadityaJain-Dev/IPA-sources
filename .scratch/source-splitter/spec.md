@@ -56,7 +56,7 @@ It must work in every common **Store**: AltStore, SideStore, Feather, Ksign, Bar
   - `name`: the most common `developerName` among the owner's **Entries** (a tie goes to the one seen first); without one, the owner. The name follows the data; the slug never changes.
     - When that name doesn't look like the owner (neither holds the first four letters of the other, ignoring case, accents and punctuation), the owner is added in brackets: "osy (utmapp)". Some `developerName` values name the maker of the original app, not whoever publishes the build ("ByteDance" on a TikTok tweak by `raulsaeed`), and the owner shows who really does.
     - When two **Developer Sources** still end up with the same name, the owner is added to each name that doesn't already hold it.
-  - `kind`: `developer`; `website` `https://github.com/<owner>`; `iconURL` `https://github.com/<owner>.png` (the owner's GitHub avatar)
+  - `kind`: `developer`; `website` `https://github.com/<owner>`; the icon is a copy of the owner's GitHub avatar (see *Source icons*)
   - a rule in `sources.json` always wins, so a hand-written rule can move an owner's repository into a named **Source**
   - an owner whose repositories appear in the `github` rules of exactly one **Source** goes to that **Source**, not to a **Developer Source** (`quarksources`' PPSSPP joins Quantum Source). An owner shared by two **Sources** (Randomblock1) gets a **Developer Source**.
   - a **Developer Source** listed in the previous `index.json` is written again even when it has no **Entries** left, so a published **Source File** never vanishes
@@ -70,8 +70,12 @@ It must work in every common **Store**: AltStore, SideStore, Feather, Ksign, Bar
 Each **Source File** has its own icon, so none borrows the **Aggregate Repo**'s.
 
 - `icons/<slug>.png` or `icons/<slug>.jpg` on `main` is a saved copy of the **Source**'s public picture (Telegram channel photo, GitHub owner avatar, or its website's or feed's icon), served from `<baseURL>/icons/`. It is refreshed by hand: Telegram's image links expire, so nothing is hotlinked.
-- A **Developer Source** is the exception: it is made by the build, so its `iconURL` is its owner's GitHub avatar (`https://github.com/<owner>.png`), linked rather than copied. Those links are stable.
-- Any other **Source** with no saved picture, including a newly added one and **Unclassified**, gets a generated 256×256 tile: its initial on a colour picked from its slug.
+- A **Developer Source** is made by the build, so the build saves its picture too: its owner's GitHub avatar (`https://github.com/<owner>.png?size=256`). The copy is cached in `_state/avatars/`, with the download dates in `avatars.json` there, published in `site/icons/` as `<slug>.png` or `.jpg`, and its **Source File**'s `iconURL` points at that copy.
+  - A new **Developer Source** gets its avatar on its first run. A copy is downloaded again after 7 days.
+  - A failed download keeps the cached copy and is tried again on the next run.
+  - A download is untrusted data: only a whole PNG or JPEG, 16 to 1024 pixels on each side and at most 1 MB, is kept.
+  - Downloads run one at a time, `ipaReads.delayMs` apart, with a 15 s timeout. The rest wait for the next run after a 403, 429 or 503, or after 5 failures in a row (no answer or a server error).
+- Any **Source** with no picture, including a newly added one, **Unclassified** and a **Developer Source** whose avatar was never downloaded, gets a generated 256×256 tile: its initial on a colour picked from its slug.
 - The download links and app icons in a **Source File** still point where the **Aggregate Repo** points, `fastsign.dev` included: this project hosts neither.
 
 ## IPA inspection
@@ -257,9 +261,10 @@ At the top of each description:
 site/index.html            list of Sources, checkboxes, bulk-import text, Store compatibility notes
 site/index.json            run summary + one record per Source
 site/sources/<slug>.json   one Source File per Source (including github-<owner>.json and unclassified.json)
-site/icons/<slug>.png|jpg  one icon per Source (Developer Sources use their GitHub avatar)
+site/icons/<slug>.png|jpg  one icon per Source (Developer Sources: a copy of their GitHub avatar)
 _state/ipa-facts.jsonl   facts store, one line per download URL (internal)
 _state/variants.json     Variant registry (internal)
+_state/avatars/          cached Developer Source avatars and avatars.json, their download dates (internal)
 _state/hosts.json        hosts unreachable from GitHub Actions, with the date of their next check (internal)
 ```
 
@@ -337,7 +342,7 @@ _state/hosts.json        hosts unreachable from GitHub Actions, with the date of
   - **Fingerprint**
   - **Variant** grouping and **Variant ID** registry
   - **Source File** builder and validation
-  - **Source** icons
+  - **Source** icons and **Developer Source** avatars (cache, refresh, rejected files)
   - **Facts Summary**
   - index and report writers
   - IPA inspector with backoff (network behind an injectable fetch)
