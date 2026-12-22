@@ -59,6 +59,10 @@ test('build writes the whole publish tree, and a second run keeps every ID', asy
   assert.deepEqual(first.index.sources.slice(-2).map((s) => [s.slug, s.kind]), [['github-utmapp', 'developer'], ['unclassified', 'mixed']]);
   assert.match(first.report, /Developer Sources: 1, new this run: osy \(utmapp\)/);
   for (const name of ['site/index.json', 'site/index.html', '_state/ipa-facts.jsonl', '_state/variants.json']) assert.ok(existsSync(join(out, name)), name);
+  for (const name of ['app.js', 'logic.js', 'favicon.svg']) assert.ok(existsSync(join(out, 'site', name)), name);
+  const styles = readFileSync(join(out, 'site', 'styles.css'), 'utf8');
+  assert.match(styles, /\.pill-green/, 'the stylesheet is compiled');
+  assert.doesNotMatch(styles, /@apply|@tailwind|@import|url\(\s*["']?https?:/, 'nothing left to compile or fetch');
 
   const ipavault = JSON.parse(readFileSync(join(out, 'site', 'sources', 'ipavault.json'), 'utf8'));
   assert.equal(ipavault.identifier, 'io.github.example.ipa-sources.ipavault');

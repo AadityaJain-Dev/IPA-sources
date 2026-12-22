@@ -1,7 +1,5 @@
-// index.json, index.html and the run report (spec "Outputs on the publish branch").
-// Source names and other text come from third parties: everything is escaped, and the page loads nothing external.
-
-const KIND_LABELS = { telegram: 'Telegram', repository: 'Repository', website: 'Website', developer: 'Developer', mixed: 'Mixed' };
+// index.json and the run report (spec "Outputs on the publish branch"). The page is in page/.
+// Source names and other text come from third parties: everything is escaped.
 
 export function escapeHTML(value) {
   return String(value ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -19,106 +17,6 @@ export function buildIndex({ generatedAt, entryCount, sources }) {
     aggregate: { entries: entryCount },
     sources: sources.map(({ slug, name, kind, url, apps, entries, unverified, trust, cautionReason, icon }) => ({ slug, name, kind, url, apps, entries, unverified, trust, cautionReason, icon })),
   };
-}
-
-const STORE_NOTES = [
-  ['Feather, Ksign, BariStore', 'Every Variant shows as its own app and installs. Feather and BariStore track updates per Variant.'],
-  ['SideStore', 'Variants with a derived bundle ID install only after turning off Settings → Advanced → Bundle Identifier Check. The Variant that keeps the real bundle ID always installs.'],
-  ['AltStore', 'Only the Variant that keeps the real bundle ID installs. The others fail with “bundle ID does not match”, and AltStore has no setting to skip that check.'],
-];
-
-/** The static index page. */
-export function renderIndexHTML(index, { title = 'IPA Sources' } = {}) {
-  const updated = new Date(index.generatedAt);
-  const rows = index.sources.map((source) => `
-      <tr>
-        <td><input type="checkbox" class="pick" value="${escapeHTML(source.url)}" aria-label="Select ${escapeHTML(source.name)}"></td>
-        <td>${escapeHTML(source.name)}${source.slug === 'unclassified' ? ' <span class="tag">mixed</span>' : ''}</td>
-        <td>${escapeHTML(KIND_LABELS[source.kind] ?? source.kind)}</td>
-        <td class="num">${Number(source.apps)}</td>
-        <td class="num">${Number(source.entries)}</td>
-        <td class="num">${Number(source.unverified)}</td>
-        <td class="url"><code>${escapeHTML(source.url)}</code> <button type="button" class="copy" data-url="${escapeHTML(source.url)}">Copy</button></td>
-      </tr>`).join('');
-  const notes = STORE_NOTES.map(([store, note]) => `<li><strong>${escapeHTML(store)}</strong>: ${escapeHTML(note)}</li>`).join('\n        ');
-
-  return `<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'none'">
-<meta name="referrer" content="no-referrer">
-<title>${escapeHTML(title)}</title>
-<style>
-  :root { color-scheme: light dark; --line: #8884; --muted: #888; --accent: #2f6fde; }
-  body { font: 15px/1.5 system-ui, -apple-system, sans-serif; margin: 0 auto; padding: 1.5rem 1rem 3rem; max-width: 72rem; }
-  h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
-  h2 { font-size: 1.1rem; margin-top: 2rem; }
-  .muted { color: var(--muted); }
-  table { border-collapse: collapse; width: 100%; font-size: 14px; }
-  th, td { border-bottom: 1px solid var(--line); padding: .4rem .5rem; text-align: left; vertical-align: top; }
-  th { font-weight: 600; white-space: nowrap; }
-  .num { text-align: right; font-variant-numeric: tabular-nums; }
-  .url code { font-size: 12px; word-break: break-all; }
-  .tag { font-size: 11px; border: 1px solid var(--line); border-radius: 4px; padding: 0 .3rem; color: var(--muted); }
-  button { font: inherit; font-size: 12px; padding: .15rem .5rem; border: 1px solid var(--line); border-radius: 6px; background: transparent; color: inherit; cursor: pointer; }
-  button:hover { border-color: var(--accent); }
-  textarea { width: 100%; box-sizing: border-box; min-height: 8rem; font: 12px ui-monospace, monospace; }
-  .bar { display: flex; gap: .5rem; align-items: center; flex-wrap: wrap; margin: .5rem 0; }
-  .scroll { overflow-x: auto; }
-</style>
-</head>
-<body>
-<h1>${escapeHTML(title)}</h1>
-<p class="muted">One source per original Source (${Number(index.aggregate.entries)} builds). Last updated <time datetime="${escapeHTML(index.generatedAt)}">${escapeHTML(updated.toISOString().replace('T', ' ').slice(0, 16))} UTC</time>.</p>
-
-<h2>Sources</h2>
-<p class="muted">Tick the Sources you trust, then copy the list below into your store’s bulk import (BariStore takes up to 500 at once). “Unverified” counts builds whose IPA, or its Info.plist, has not been read.</p>
-<div class="bar"><button type="button" id="all">Select all</button><button type="button" id="none">Select none</button></div>
-<div class="scroll">
-<table>
-  <thead><tr><th></th><th>Source</th><th>Kind</th><th class="num">Apps</th><th class="num">Builds</th><th class="num">Unverified</th><th>Source URL</th></tr></thead>
-  <tbody>${rows}
-  </tbody>
-</table>
-</div>
-
-<h2>Selected</h2>
-<div class="bar"><span id="count" class="muted">0 selected</span><button type="button" id="copyall">Copy list</button></div>
-<textarea id="list" readonly aria-label="Selected source URLs, one per line"></textarea>
-
-<h2>Store compatibility</h2>
-<ul>
-        ${notes}
-</ul>
-<p>Some Sources publish several tweaks of one app. Each tweak (Variant) is its own app here, with its own bundle ID that never changes once published. Each description starts with what the IPA itself contains.</p>
-<p>A <strong>Developer</strong> Source holds the builds one developer publishes on their own GitHub releases, named after that developer.</p>
-<p><strong>Unclassified</strong> mixes builds on shared file hosts whose Source is not known. Add it only if you trust all of them.</p>
-
-<script>
-  const picks = [...document.querySelectorAll('.pick')];
-  const list = document.getElementById('list');
-  const count = document.getElementById('count');
-  function update() {
-    const urls = picks.filter((p) => p.checked).map((p) => p.value);
-    list.value = urls.join('\\n');
-    count.textContent = urls.length + ' selected';
-  }
-  async function copy(text, button) {
-    try { await navigator.clipboard.writeText(text); } catch { list.focus(); list.select(); }
-    const old = button.textContent; button.textContent = 'Copied'; setTimeout(() => { button.textContent = old; }, 1200);
-  }
-  picks.forEach((p) => p.addEventListener('change', update));
-  document.getElementById('all').onclick = () => { picks.forEach((p) => { p.checked = true; }); update(); };
-  document.getElementById('none').onclick = () => { picks.forEach((p) => { p.checked = false; }); update(); };
-  document.getElementById('copyall').onclick = (e) => copy(list.value, e.currentTarget);
-  document.querySelectorAll('.copy').forEach((b) => { b.onclick = () => copy(b.dataset.url, b); });
-  update();
-</script>
-</body>
-</html>
-`;
 }
 
 function list(items, render, limit = 50) {
