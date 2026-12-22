@@ -1,0 +1,45 @@
+{
+  "name": "Will Faust",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-willfaust",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-willfaust.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-willfaust.png",
+  "website": "https://github.com/willfaust",
+  "META": {
+    "repoName": "Will Faust",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-willfaust.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Madeira",
+      "bundleIdentifier": "com.willfaust.madeora",
+      "bundleID": "com.willfaust.madeora",
+      "developerName": "Will Faust",
+      "subtitle": "Madeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (MadeiraJITHelper, MadeiraMemoryHost)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.willfaust.madeora\n• Size: 186 MB\n──────────\nMadeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam sign-in, controller and touch controls. It needs iOS 26 or later and JIT enabled through StikDebug.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.2.0",
+          "buildVersion": "5",
+          "date": "2026-11-04",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.2.0/Madeira-0.2.0.ipa",
+          "size": 186400561,
+          "minOSVersion": "18.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (MadeiraJITHelper, MadeiraMemoryHost)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.willfaust.madeora\n• Size: 186 MB\n──────────\nMadeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam…"
+        }
+      ],
+      "version": "0.2.0",
+      "versionDate": "2026-11-04",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (MadeiraJITHelper, MadeiraMemoryHost)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.willfaust.madeora\n• Size: 186 MB\n──────────\nMadeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam…",
+      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.2.0/Madeira-0.2.0.ipa",
+      "size": 186400561,
+      "minOSVersion": "18.0",
+      "fullDate": "20261104000000",
+      "type": 1
+    }
+  ]
+}

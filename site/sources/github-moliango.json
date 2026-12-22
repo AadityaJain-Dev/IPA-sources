@@ -1,0 +1,45 @@
+{
+  "name": "moliango",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-moliango",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-moliango.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-moliango.jpg",
+  "website": "https://github.com/moliango",
+  "META": {
+    "repoName": "moliango",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-moliango.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Doer",
+      "bundleIdentifier": "com.naine.doer",
+      "bundleID": "com.naine.doer",
+      "developerName": "moliango",
+      "subtitle": "Doer is a native iOS client for the Linux.do community forum, built with UIKit and Swift rather than SwiftUI. It gives you a fast, lightweight way…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (DoerShare, DoerWidget)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.naine.doer\n• Size: 29 MB\n──────────\nDoer is a native iOS client for the Linux.do community forum, built with UIKit and Swift rather than SwiftUI. It gives you a fast, lightweight way to browse and take part in discussions on the go.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.8.8.1",
+          "buildVersion": "47",
+          "date": "2026-11-17",
+          "downloadURL": "https://github.com/moliango/doer/releases/download/v1.8.8.1/doer-unsigned.ipa",
+          "size": 28504713,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (DoerShare, DoerWidget)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.naine.doer\n• Size: 29 MB\n──────────\nDoer is a native iOS client for the Linux.do community forum, built with UIKit and Swift rather than SwiftUI. It gives you a fast, lightweight way…"
+        }
+      ],
+      "version": "1.8.8.1",
+      "versionDate": "2026-11-17",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (DoerShare, DoerWidget)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.naine.doer\n• Size: 29 MB\n──────────\nDoer is a native iOS client for the Linux.do community forum, built with UIKit and Swift rather than SwiftUI. It gives you a fast, lightweight way…",
+      "downloadURL": "https://github.com/moliango/doer/releases/download/v1.8.8.1/doer-unsigned.ipa",
+      "size": 28504713,
+      "minOSVersion": "15.0",
+      "fullDate": "20261117000000",
+      "type": 1
+    }
+  ]
+}

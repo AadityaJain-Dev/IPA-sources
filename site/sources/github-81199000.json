@@ -1,0 +1,75 @@
+{
+  "name": "81199000",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-81199000",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-81199000.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-81199000.png",
+  "website": "https://github.com/81199000",
+  "META": {
+    "repoName": "81199000",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-81199000.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "DouDuo",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "bundleID": "me.rrmm.douduo",
+      "developerName": "81199000",
+      "subtitle": "DouDuo is an open source, unofficial third party Douyin client built in native SwiftUI, with layouts adapted for iPhone Duo foldables, iPad, and…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: me.rrmm.douduo\n• Size: 25 MB\n──────────\nDouDuo is an open source, unofficial third party Douyin client built in native SwiftUI, with layouts adapted for iPhone Duo foldables, iPad, and standard iPhones. The IPA is unsigned, so you need to sign it with your own certificate before installing.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "3.1.1",
+          "buildVersion": "160",
+          "date": "2026-12-21",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.1.1/DouDuo-3.1.1-unsigned.ipa",
+          "size": 24542189,
+          "minOSVersion": "26.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: me.rrmm.douduo\n• Size: 25 MB\n──────────\nDouDuo is an open source, unofficial third party Douyin client built in native SwiftUI, with layouts adapted for iPhone Duo foldables, iPad, and…"
+        }
+      ],
+      "version": "3.1.1",
+      "versionDate": "2026-12-21",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: me.rrmm.douduo\n• Size: 25 MB\n──────────\nDouDuo is an open source, unofficial third party Douyin client built in native SwiftUI, with layouts adapted for iPhone Duo foldables, iPad, and…",
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.1.1/DouDuo-3.1.1-unsigned.ipa",
+      "size": 24542189,
+      "minOSVersion": "26.0",
+      "fullDate": "20261221000000",
+      "type": 1
+    },
+    {
+      "name": "GuoDuo",
+      "bundleIdentifier": "me.rrmm.hongguo",
+      "bundleID": "me.rrmm.hongguo",
+      "developerName": "81199000",
+      "subtitle": "GuoDuo is an open source, unofficial client for Hongguo short dramas, built in native SwiftUI and adapted for iPhone Duo foldables, iPad, and…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.4\n• Installs as: me.rrmm.hongguo\n• Size: 16 MB\n──────────\nGuoDuo is an open source, unofficial client for Hongguo short dramas, built in native SwiftUI and adapted for iPhone Duo foldables, iPad, and regular iPhones. The IPA is unsigned, so you need to sign it with your own certificate.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.0",
+          "buildVersion": "58",
+          "date": "2026-12-21",
+          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.0/GuoDuo-2.0-unsigned.ipa",
+          "size": 15618057,
+          "minOSVersion": "18.4",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.4\n• Installs as: me.rrmm.hongguo\n• Size: 16 MB\n──────────\nGuoDuo is an open source, unofficial client for Hongguo short dramas, built in native SwiftUI and adapted for iPhone Duo foldables, iPad, and…"
+        }
+      ],
+      "version": "2.0",
+      "versionDate": "2026-12-21",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.4\n• Installs as: me.rrmm.hongguo\n• Size: 16 MB\n──────────\nGuoDuo is an open source, unofficial client for Hongguo short dramas, built in native SwiftUI and adapted for iPhone Duo foldables, iPad, and…",
+      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.0/GuoDuo-2.0-unsigned.ipa",
+      "size": 15618057,
+      "minOSVersion": "18.4",
+      "fullDate": "20261221000000",
+      "type": 1
+    }
+  ]
+}

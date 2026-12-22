@@ -1,0 +1,45 @@
+{
+  "name": "vrcm-team",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-vrcm-team",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-vrcm-team.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-vrcm-team.png",
+  "website": "https://github.com/vrcm-team",
+  "META": {
+    "repoName": "vrcm-team",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-vrcm-team.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "VRCM",
+      "bundleIdentifier": "io.github.vrcmteam.vrcm",
+      "bundleID": "io.github.vrcmteam.vrcm",
+      "developerName": "vrcm-team",
+      "subtitle": "VRCM is a companion app for VRChat that helps you keep track of your social circles, remember time spent with friends, and jump from shared links to…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.3\n• Installs as: io.github.vrcmteam.vrcm\n• Size: 23 MB\n──────────\nVRCM is a companion app for VRChat that helps you keep track of your social circles, remember time spent with friends, and jump from shared links to worlds, interactions, and real-world meetups.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/VRCM/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/VRCM/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.1.6",
+          "buildVersion": "11",
+          "date": "2026-11-16",
+          "downloadURL": "https://github.com/vrcm-team/VRCM/releases/download/1.1.6/VRCM-v1.1.6.ipa",
+          "size": 23232985,
+          "minOSVersion": "15.3",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.3\n• Installs as: io.github.vrcmteam.vrcm\n• Size: 23 MB\n──────────\nVRCM is a companion app for VRChat that helps you keep track of your social circles, remember time spent with friends, and jump from shared links to…"
+        }
+      ],
+      "version": "1.1.6",
+      "versionDate": "2026-11-16",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.3\n• Installs as: io.github.vrcmteam.vrcm\n• Size: 23 MB\n──────────\nVRCM is a companion app for VRChat that helps you keep track of your social circles, remember time spent with friends, and jump from shared links to…",
+      "downloadURL": "https://github.com/vrcm-team/VRCM/releases/download/1.1.6/VRCM-v1.1.6.ipa",
+      "size": 23232985,
+      "minOSVersion": "15.3",
+      "fullDate": "20261116000000",
+      "type": 1
+    }
+  ]
+}

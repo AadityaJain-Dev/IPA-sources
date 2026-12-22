@@ -1,0 +1,45 @@
+{
+  "name": "Mak5er",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-mak5er",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-mak5er.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-mak5er.jpg",
+  "website": "https://github.com/Mak5er",
+  "META": {
+    "repoName": "Mak5er",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-mak5er.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "AirCard-iOS",
+      "bundleIdentifier": "com.mak5er.aircard",
+      "bundleID": "com.mak5er.aircard",
+      "developerName": "Mak5er",
+      "subtitle": "AirCard-iOS lets you customize Apple Wallet card artwork, lock screen passcode dialers, and PosterBoard wallpapers directly on device without a…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.mak5er.aircard\n• Size: 5 MB\n──────────\nAirCard-iOS lets you customize Apple Wallet card artwork, lock screen passcode dialers, and PosterBoard wallpapers directly on device without a jailbreak. It requires iOS 27 or newer, LocalDevVPN running in loopback mode, and Developer Mode pairing.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirCard/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirCard/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.3.2",
+          "buildVersion": "1.3.2",
+          "date": "2026-10-04",
+          "downloadURL": "https://github.com/Mak5er/AirCard-iOS/releases/download/v1.3.2/AirCard-iOS.ipa",
+          "size": 4638147,
+          "minOSVersion": "18.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.mak5er.aircard\n• Size: 5 MB\n──────────\nAirCard-iOS lets you customize Apple Wallet card artwork, lock screen passcode dialers, and PosterBoard wallpapers directly on device without a…"
+        }
+      ],
+      "version": "1.3.2",
+      "versionDate": "2026-10-04",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.mak5er.aircard\n• Size: 5 MB\n──────────\nAirCard-iOS lets you customize Apple Wallet card artwork, lock screen passcode dialers, and PosterBoard wallpapers directly on device without a…",
+      "downloadURL": "https://github.com/Mak5er/AirCard-iOS/releases/download/v1.3.2/AirCard-iOS.ipa",
+      "size": 4638147,
+      "minOSVersion": "18.0",
+      "fullDate": "20261004000000",
+      "type": 1
+    }
+  ]
+}

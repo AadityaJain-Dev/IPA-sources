@@ -1,13 +1,13 @@
 {
   "name": "@ciesIPAs",
   "identifier": "io.github.aadityajain-dev.ipa-sources.ciesipas",
-  "subtitle": "Telegram channel · split from Alan's Gigantic Repo",
+  "subtitle": "Telegram channel",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/ciesipas.json",
-  "iconURL": "https://fastsign.dev/icon.png",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/ciesipas.jpg",
   "website": "https://t.me/ciesIPAs",
   "META": {
     "repoName": "@ciesIPAs",
-    "repoIcon": "https://fastsign.dev/icon.png"
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/ciesipas.jpg"
   },
   "news": [],
   "apps": [

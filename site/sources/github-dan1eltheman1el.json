@@ -1,0 +1,45 @@
+{
+  "name": "DanielTheManiel (Dan1elTheMan1el)",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-dan1eltheman1el",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-dan1eltheman1el.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-dan1eltheman1el.png",
+  "website": "https://github.com/Dan1elTheMan1el",
+  "META": {
+    "repoName": "DanielTheManiel (Dan1elTheMan1el)",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-dan1eltheman1el.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "LiveRedirect",
+      "bundleIdentifier": "danielthemaniel.DynamicRedirect",
+      "bundleID": "danielthemaniel.DynamicRedirect",
+      "developerName": "DanielTheManiel",
+      "subtitle": "LiveRedirect is a Safari extension that opens matching webpages in LiveContainer instead of Safari. Manage URL or domain patterns in the popup, with…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: LiveRedirect.debug, __preview\n• Extensions: 1 (LiveRedirect Extension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: danielthemaniel.DynamicRedirect\n• Size: 658 KB\n──────────\nLiveRedirect is a Safari extension that opens matching webpages in LiveContainer instead of Safari. Manage URL or domain patterns in the popup, with clipboard import and export. Sideload with app extensions enabled or it won't work.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/Dan1elTheMan1el/LiveRedirect/refs/heads/main/DynamicRedirect%20Extension/images/icon-256.png",
+      "icon": "https://raw.githubusercontent.com/Dan1elTheMan1el/LiveRedirect/refs/heads/main/DynamicRedirect%20Extension/images/icon-256.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.1",
+          "buildVersion": "1",
+          "date": "2025-08-10",
+          "downloadURL": "https://github.com/Dan1elTheMan1el/LiveRedirect/releases/download/1.1/LiveRedirect1.1.ipa",
+          "size": 658336,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: LiveRedirect.debug, __preview\n• Extensions: 1 (LiveRedirect Extension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: danielthemaniel.DynamicRedirect\n• Size: 658 KB\n──────────\nLiveRedirect is a Safari extension that opens matching webpages in LiveContainer instead of Safari. Manage URL or domain patterns in the popup, with…"
+        }
+      ],
+      "version": "1.1",
+      "versionDate": "2025-08-10",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: LiveRedirect.debug, __preview\n• Extensions: 1 (LiveRedirect Extension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: danielthemaniel.DynamicRedirect\n• Size: 658 KB\n──────────\nLiveRedirect is a Safari extension that opens matching webpages in LiveContainer instead of Safari. Manage URL or domain patterns in the popup, with…",
+      "downloadURL": "https://github.com/Dan1elTheMan1el/LiveRedirect/releases/download/1.1/LiveRedirect1.1.ipa",
+      "size": 658336,
+      "minOSVersion": "15.0",
+      "fullDate": "20250810000000",
+      "type": 1
+    }
+  ]
+}

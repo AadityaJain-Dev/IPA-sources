@@ -1,0 +1,45 @@
+{
+  "name": "pookjw",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-pookjw",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-pookjw.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-pookjw.jpg",
+  "website": "https://github.com/pookjw",
+  "META": {
+    "repoName": "pookjw",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-pookjw.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "HermesEnabler",
+      "bundleIdentifier": "com.example.HermesEnabler",
+      "bundleID": "com.example.HermesEnabler",
+      "developerName": "pookjw",
+      "subtitle": "A utility that unlocks Hermès and Ultra watch faces on any Apple Watch, plus display, sensor, and Siri tweaks via MobileGestalt changes with…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.example.HermesEnabler\n• Size: 965 KB\n──────────\nA utility that unlocks Hermès and Ultra watch faces on any Apple Watch, plus display, sensor, and Siri tweaks via MobileGestalt changes with automatic backups. It requires watchOS 27.0 through 27.3 beta 1 and a paid Apple Developer account.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HermesEnabler/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HermesEnabler/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-11-30",
+          "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.6.6/HermesEnabler.ipa",
+          "size": 964996,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.example.HermesEnabler\n• Size: 965 KB\n──────────\nA utility that unlocks Hermès and Ultra watch faces on any Apple Watch, plus display, sensor, and Siri tweaks via MobileGestalt changes with…"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-11-30",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.example.HermesEnabler\n• Size: 965 KB\n──────────\nA utility that unlocks Hermès and Ultra watch faces on any Apple Watch, plus display, sensor, and Siri tweaks via MobileGestalt changes with…",
+      "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.6.6/HermesEnabler.ipa",
+      "size": 964996,
+      "minOSVersion": "17.0",
+      "fullDate": "20261130000000",
+      "type": 1
+    }
+  ]
+}

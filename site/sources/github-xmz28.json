@@ -1,0 +1,45 @@
+{
+  "name": "xmz28",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-xmz28",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-xmz28.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-xmz28.jpg",
+  "website": "https://github.com/xmz28",
+  "META": {
+    "repoName": "xmz28",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-xmz28.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "CarWithin",
+      "bundleIdentifier": "com.hanlinzhou.SameDeviceCarPlayPoC",
+      "bundleID": "com.hanlinzhou.SameDeviceCarPlayPoC",
+      "developerName": "xmz28",
+      "subtitle": "CarWithin runs and controls CarPlay directly on your iPhone, and can stream the screen to a car head unit, tablet, computer, or another phone on…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ProjectionWidget)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.hanlinzhou.SameDeviceCarPlayPoC\n• Size: 7 MB\n──────────\nCarWithin runs and controls CarPlay directly on your iPhone, and can stream the screen to a car head unit, tablet, computer, or another phone on your local network. The browser receiver supports touch input back to the iPhone.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarWithin/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarWithin/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.2.2",
+          "buildVersion": "30",
+          "date": "2026-12-21",
+          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.2.2/CarWithin-1.2.2-unsigned.ipa",
+          "size": 7233955,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ProjectionWidget)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.hanlinzhou.SameDeviceCarPlayPoC\n• Size: 7 MB\n──────────\nCarWithin runs and controls CarPlay directly on your iPhone, and can stream the screen to a car head unit, tablet, computer, or another phone on…"
+        }
+      ],
+      "version": "1.2.2",
+      "versionDate": "2026-12-21",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ProjectionWidget)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.hanlinzhou.SameDeviceCarPlayPoC\n• Size: 7 MB\n──────────\nCarWithin runs and controls CarPlay directly on your iPhone, and can stream the screen to a car head unit, tablet, computer, or another phone on…",
+      "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.2.2/CarWithin-1.2.2-unsigned.ipa",
+      "size": 7233955,
+      "minOSVersion": "16.0",
+      "fullDate": "20261221000000",
+      "type": 1
+    }
+  ]
+}

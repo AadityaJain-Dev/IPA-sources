@@ -1,13 +1,13 @@
 {
   "name": "@tdmbest_ipas",
   "identifier": "io.github.aadityajain-dev.ipa-sources.tdmbest-ipas",
-  "subtitle": "Telegram channel · split from Alan's Gigantic Repo",
+  "subtitle": "Telegram channel",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/tdmbest-ipas.json",
-  "iconURL": "https://fastsign.dev/icon.png",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/tdmbest-ipas.jpg",
   "website": "https://t.me/tdmbest_ipas",
   "META": {
     "repoName": "@tdmbest_ipas",
-    "repoIcon": "https://fastsign.dev/icon.png"
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/tdmbest-ipas.jpg"
   },
   "news": [],
   "apps": [

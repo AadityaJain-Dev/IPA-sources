@@ -1,0 +1,165 @@
+{
+  "name": "osy (utmapp)",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-utmapp",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-utmapp.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-utmapp.png",
+  "website": "https://github.com/utmapp",
+  "META": {
+    "repoName": "osy (utmapp)",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-utmapp.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "UTM",
+      "bundleIdentifier": "com.utmapp.UTM",
+      "bundleID": "com.utmapp.UTM",
+      "developerName": "osy",
+      "subtitle": "UTM is a virtual machine host for iPhone and iPad that runs Windows, Linux, Android and more, with support for over 30 processors via QEMU. This…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (iOSHelper)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.utmapp.UTM\n• Size: 151 MB\n──────────\nUTM is a virtual machine host for iPhone and iPad that runs Windows, Linux, Android and more, with support for over 30 processors via QEMU. This build requires AltJIT, so install UTM SE instead if you need slower emulation without JIT.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/UTM/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/UTM/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "5.0.9",
+          "buildVersion": "132",
+          "date": "2026-11-18",
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM.ipa",
+          "size": 150730029,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (iOSHelper)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.utmapp.UTM\n• Size: 151 MB\n──────────\nUTM is a virtual machine host for iPhone and iPad that runs Windows, Linux, Android and more, with support for over 30 processors via QEMU. This…"
+        }
+      ],
+      "version": "5.0.9",
+      "versionDate": "2026-11-18",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (iOSHelper)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.utmapp.UTM\n• Size: 151 MB\n──────────\nUTM is a virtual machine host for iPhone and iPad that runs Windows, Linux, Android and more, with support for over 30 processors via QEMU. This…",
+      "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM.ipa",
+      "size": 150730029,
+      "minOSVersion": "15.0",
+      "fullDate": "20261118000000",
+      "type": 1
+    },
+    {
+      "name": "UTM SE",
+      "bundleIdentifier": "com.utmapp.UTM-SE",
+      "bundleID": "com.utmapp.UTM-SE",
+      "developerName": "osy",
+      "subtitle": "UTM SE is a virtual machine host that lets you run Windows, Linux, and other operating systems on your iPhone or iPad. This build works on all iOS…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (iOSHelper-SE)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.utmapp.UTM-SE\n• Size: 237 MB\n──────────\nUTM SE is a virtual machine host that lets you run Windows, Linux, and other operating systems on your iPhone or iPad. This build works on all iOS 14+ devices without a jailbreak, but it lacks JIT support and runs slower than regular UTM.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://alt.getutm.app/icon.png",
+      "icon": "https://alt.getutm.app/icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "5.0.9",
+          "buildVersion": "132",
+          "date": "2026-11-18",
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-SE.ipa",
+          "size": 237418770,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (iOSHelper-SE)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.utmapp.UTM-SE\n• Size: 237 MB\n──────────\nUTM SE is a virtual machine host that lets you run Windows, Linux, and other operating systems on your iPhone or iPad. This build works on all iOS…"
+        }
+      ],
+      "version": "5.0.9",
+      "versionDate": "2026-11-18",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (iOSHelper-SE)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.utmapp.UTM-SE\n• Size: 237 MB\n──────────\nUTM SE is a virtual machine host that lets you run Windows, Linux, and other operating systems on your iPhone or iPad. This build works on all iOS…",
+      "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-SE.ipa",
+      "size": 237418770,
+      "minOSVersion": "15.0",
+      "fullDate": "20261118000000",
+      "type": 1
+    },
+    {
+      "name": "UTM Virtual Machines",
+      "bundleIdentifier": "com.utmapp.UTM.virtual-machines",
+      "bundleID": "com.utmapp.UTM.virtual-machines",
+      "developerName": "osy",
+      "subtitle": "UTM is a virtual machine host for iPhone and iPad that runs Windows, Linux, Android and more, with support for over 30 processors via QEMU. This…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.utmapp.UTM\n• Size: 122 MB\n──────────\nUTM is a virtual machine host for iPhone and iPad that runs Windows, Linux, Android and more, with support for over 30 processors via QEMU. This build requires AltJIT, so install UTM SE instead if you need slower emulation without JIT.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://connect.sidestore.io/public/apps/com.utmapp.UTM/icon.png",
+      "icon": "https://connect.sidestore.io/public/apps/com.utmapp.UTM/icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "4.5.4",
+          "buildVersion": "100",
+          "date": "2024-11-10",
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v4.5.4/UTM.ipa",
+          "size": 122064838,
+          "minOSVersion": "14.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.utmapp.UTM\n• Size: 122 MB\n──────────\nUTM is a virtual machine host for iPhone and iPad that runs Windows, Linux, Android and more, with support for over 30 processors via QEMU. This…"
+        }
+      ],
+      "version": "4.5.4",
+      "versionDate": "2024-11-10",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.utmapp.UTM\n• Size: 122 MB\n──────────\nUTM is a virtual machine host for iPhone and iPad that runs Windows, Linux, Android and more, with support for over 30 processors via QEMU. This…",
+      "downloadURL": "https://github.com/utmapp/UTM/releases/download/v4.5.4/UTM.ipa",
+      "size": 122064838,
+      "minOSVersion": "14.0",
+      "fullDate": "20241110000000",
+      "type": 1
+    },
+    {
+      "name": "UTM (libphodav-2.0.0)",
+      "bundleIdentifier": "com.osy86.UTM",
+      "bundleID": "com.osy86.UTM",
+      "developerName": "osy",
+      "subtitle": "UTM is a virtual machine host for iPhone and iPad that lets you run Windows, Linux, Android and more on your device, with support for over 30…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libcrypto.1.1, libffi.6, libgcrypt.20, libgio-2.0.0, libglib-2.0.0, libgmodule-2.0.0, libgobject-2.0.0, libgpg-error.0, libgstallocators-1.0.0, libgstapp-1.0.0, libgstaudio-1.0.0, libgstbase-1.0.0, libgstcheck-1.0.0, libgstcontroller-1.0.0, libgstfft-1.0.0, libgstgl-1.0.0, libgstnet-1.0.0, libgstpbutils-1.0.0, libgstreamer-1.0.0, libgstriff-1.0.0, libgstrtp-1.0.0, libgstrtsp-1.0.0, libgstsdp-1.0.0, libgsttag-1.0.0, libgstvideo-1.0.0, libgthread-2.0.0, libiconv.2, libintl.8, libjpeg.62, libjson-glib-1.0.0, libopus.0, libphodav-2.0.0, libpixman-1.0, libpng16.16, libqemu-img, libqemu-system-aarch64, libqemu-system-alpha, libqemu-system-arm, libqemu-system-cris, libqemu-system-hppa, libqemu-system-i386, libqemu-system-lm32, libqemu-system-m68k, libqemu-system-microblaze, libqemu-system-microblazeel, libqemu-system-mips, libqemu-system-mips64, libqemu-system-mips64el, libqemu-system-mipsel, libqemu-system-moxie, libqemu-system-nios2, libqemu-system-or1k, libqemu-system-ppc, libqemu-system-ppc64, libqemu-system-riscv32, libqemu-system-riscv64, libqemu-system-s390x, libqemu-system-sh4, libqemu-system-sh4eb, libqemu-system-sparc, libqemu-system-sparc64, libqemu-system-tricore, libqemu-system-unicore32, libqemu-system-x86_64, libqemu-system-xtensa, libqemu-system-xtensaeb, libspice-client-glib-2.0.8, libspice-server.1, libssl.1.1\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: com.osy86.UTM\n• Size: 128 MB\n──────────\nUTM is a virtual machine host for iPhone and iPad that lets you run Windows, Linux, Android and more on your device, with support for over 30 processor types via QEMU. It uses JIT compilation and SPICE for faster emulation and needs no jailbreak.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://bunduuk.github.io/altstore-source/img/UTM/icon.png",
+      "icon": "https://bunduuk.github.io/altstore-source/img/UTM/icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0-rc3",
+          "buildVersion": "12",
+          "date": "2020-05-21",
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v1.0-rc3/UTM.ipa",
+          "size": 127507230,
+          "minOSVersion": "11.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libcrypto.1.1, libffi.6, libgcrypt.20, libgio-2.0.0, libglib-2.0.0, libgmodule-2.0.0, libgobject-2.0.0, libgpg-error.0, libgstallocators-1.0.0, libgstapp-1.0.0, libgstaudio-1.0.0, libgstbase-1.0.0, libgstcheck-1.0.0, libgstcontroller-1.0.0, libgstfft-1.0.0, libgstgl-1.0.0, libgstnet-1.0.0, libgstpbutils-1.0.0, libgstreamer-1.0.0, libgstriff-1.0.0, libgstrtp-1.0.0, libgstrtsp-1.0.0, libgstsdp-1.0.0, libgsttag-1.0.0, libgstvideo-1.0.0, libgthread-2.0.0, libiconv.2, libintl.8, libjpeg.62, libjson-glib-1.0.0, libopus.0, libphodav-2.0.0, libpixman-1.0, libpng16.16, libqemu-img, libqemu-system-aarch64, libqemu-system-alpha, libqemu-system-arm, libqemu-system-cris, libqemu-system-hppa, libqemu-system-i386, libqemu-system-lm32, libqemu-system-m68k, libqemu-system-microblaze, libqemu-system-microblazeel, libqemu-system-mips, libqemu-system-mips64, libqemu-system-mips64el, libqemu-system-mipsel, libqemu-system-moxie, libqemu-system-nios2, libqemu-system-or1k, libqemu-system-ppc, libqemu-system-ppc64, libqemu-system-riscv32, libqemu-system-riscv64, libqemu-system-s390x, libqemu-system-sh4, libqemu-system-sh4eb, libqemu-system-sparc, libqemu-system-sparc64, libqemu-system-tricore, libqemu-system-unicore32, libqemu-system-x86_64, libqemu-system-xtensa, libqemu-system-xtensaeb, libspice-client-glib-2.0.8, libspice-server.1, libssl.1.1\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: com.osy86.UTM\n• Size: 128 MB\n──────────\nUTM is a virtual machine host for iPhone and iPad that lets you run Windows, Linux, Android and more on your device, with support for over 30…"
+        }
+      ],
+      "version": "1.0-rc3",
+      "versionDate": "2020-05-21",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: libcrypto.1.1, libffi.6, libgcrypt.20, libgio-2.0.0, libglib-2.0.0, libgmodule-2.0.0, libgobject-2.0.0, libgpg-error.0, libgstallocators-1.0.0, libgstapp-1.0.0, libgstaudio-1.0.0, libgstbase-1.0.0, libgstcheck-1.0.0, libgstcontroller-1.0.0, libgstfft-1.0.0, libgstgl-1.0.0, libgstnet-1.0.0, libgstpbutils-1.0.0, libgstreamer-1.0.0, libgstriff-1.0.0, libgstrtp-1.0.0, libgstrtsp-1.0.0, libgstsdp-1.0.0, libgsttag-1.0.0, libgstvideo-1.0.0, libgthread-2.0.0, libiconv.2, libintl.8, libjpeg.62, libjson-glib-1.0.0, libopus.0, libphodav-2.0.0, libpixman-1.0, libpng16.16, libqemu-img, libqemu-system-aarch64, libqemu-system-alpha, libqemu-system-arm, libqemu-system-cris, libqemu-system-hppa, libqemu-system-i386, libqemu-system-lm32, libqemu-system-m68k, libqemu-system-microblaze, libqemu-system-microblazeel, libqemu-system-mips, libqemu-system-mips64, libqemu-system-mips64el, libqemu-system-mipsel, libqemu-system-moxie, libqemu-system-nios2, libqemu-system-or1k, libqemu-system-ppc, libqemu-system-ppc64, libqemu-system-riscv32, libqemu-system-riscv64, libqemu-system-s390x, libqemu-system-sh4, libqemu-system-sh4eb, libqemu-system-sparc, libqemu-system-sparc64, libqemu-system-tricore, libqemu-system-unicore32, libqemu-system-x86_64, libqemu-system-xtensa, libqemu-system-xtensaeb, libspice-client-glib-2.0.8, libspice-server.1, libssl.1.1\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: com.osy86.UTM\n• Size: 128 MB\n──────────\nUTM is a virtual machine host for iPhone and iPad that lets you run Windows, Linux, Android and more on your device, with support for over 30…",
+      "downloadURL": "https://github.com/utmapp/UTM/releases/download/v1.0-rc3/UTM.ipa",
+      "size": 127507230,
+      "minOSVersion": "11.0",
+      "fullDate": "20200521000000",
+      "type": 1
+    },
+    {
+      "name": "UTM (No Plugins)",
+      "bundleIdentifier": "com.osy86.UTM.libcrypto-libffi-libgcrypt-libgio-libgli",
+      "bundleID": "com.osy86.UTM.libcrypto-libffi-libgcrypt-libgio-libgli",
+      "developerName": "osy86",
+      "subtitle": "UTM is a virtual machine host for iPhone and iPad that lets you run Windows, Android, and other operating systems on your device. It supports 30+…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libcrypto.1.1, libffi.6, libgcrypt.20, libgio-2.0.0, libglib-2.0.0, libgmodule-2.0.0, libgobject-2.0.0, libgpg-error.0, libgstallocators-1.0.0, libgstapp-1.0.0, libgstaudio-1.0.0, libgstbase-1.0.0, libgstcheck-1.0.0, libgstcontroller-1.0.0, libgstfft-1.0.0, libgstgl-1.0.0, libgstnet-1.0.0, libgstpbutils-1.0.0, libgstreamer-1.0.0, libgstriff-1.0.0, libgstrtp-1.0.0, libgstrtsp-1.0.0, libgstsdp-1.0.0, libgsttag-1.0.0, libgstvideo-1.0.0, libgthread-2.0.0, libiconv.2, libintl.8, libjpeg.62, libjson-glib-1.0.0, libopus.0, libpixman-1.0, libpng16.16, libqemu-img, libqemu-system-aarch64, libqemu-system-alpha, libqemu-system-arm, libqemu-system-cris, libqemu-system-hppa, libqemu-system-i386, libqemu-system-lm32, libqemu-system-m68k, libqemu-system-microblaze, libqemu-system-microblazeel, libqemu-system-mips, libqemu-system-mips64, libqemu-system-mips64el, libqemu-system-mipsel, libqemu-system-moxie, libqemu-system-nios2, libqemu-system-or1k, libqemu-system-ppc, libqemu-system-ppc64, libqemu-system-riscv32, libqemu-system-riscv64, libqemu-system-s390x, libqemu-system-sh4, libqemu-system-sh4eb, libqemu-system-sparc, libqemu-system-sparc64, libqemu-system-tricore, libqemu-system-unicore32, libqemu-system-x86_64, libqemu-system-xtensa, libqemu-system-xtensaeb, libspice-client-glib-2.0.8, libspice-server.1, libssl.1.1\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: com.osy86.UTM\n• Size: 125 MB\n──────────\nUTM is a virtual machine host for iPhone and iPad that lets you run Windows, Android, and other operating systems on your device. It supports 30+ processor types including x86_64, ARM64, and RISC-V, with fast native graphics and JIT-based acceleration, and needs no jailbreak.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://getutm.app/assets/appicon.png",
+      "icon": "https://getutm.app/assets/appicon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2020-02-19",
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v0.1/UTM.ipa",
+          "size": 124967347,
+          "minOSVersion": "11.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libcrypto.1.1, libffi.6, libgcrypt.20, libgio-2.0.0, libglib-2.0.0, libgmodule-2.0.0, libgobject-2.0.0, libgpg-error.0, libgstallocators-1.0.0, libgstapp-1.0.0, libgstaudio-1.0.0, libgstbase-1.0.0, libgstcheck-1.0.0, libgstcontroller-1.0.0, libgstfft-1.0.0, libgstgl-1.0.0, libgstnet-1.0.0, libgstpbutils-1.0.0, libgstreamer-1.0.0, libgstriff-1.0.0, libgstrtp-1.0.0, libgstrtsp-1.0.0, libgstsdp-1.0.0, libgsttag-1.0.0, libgstvideo-1.0.0, libgthread-2.0.0, libiconv.2, libintl.8, libjpeg.62, libjson-glib-1.0.0, libopus.0, libpixman-1.0, libpng16.16, libqemu-img, libqemu-system-aarch64, libqemu-system-alpha, libqemu-system-arm, libqemu-system-cris, libqemu-system-hppa, libqemu-system-i386, libqemu-system-lm32, libqemu-system-m68k, libqemu-system-microblaze, libqemu-system-microblazeel, libqemu-system-mips, libqemu-system-mips64, libqemu-system-mips64el, libqemu-system-mipsel, libqemu-system-moxie, libqemu-system-nios2, libqemu-system-or1k, libqemu-system-ppc, libqemu-system-ppc64, libqemu-system-riscv32, libqemu-system-riscv64, libqemu-system-s390x, libqemu-system-sh4, libqemu-system-sh4eb, libqemu-system-sparc, libqemu-system-sparc64, libqemu-system-tricore, libqemu-system-unicore32, libqemu-system-x86_64, libqemu-system-xtensa, libqemu-system-xtensaeb, libspice-client-glib-2.0.8, libspice-server.1, libssl.1.1\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: com.osy86.UTM\n• Size: 125 MB\n──────────\nUTM is a virtual machine host for iPhone and iPad that lets you run Windows, Android, and other operating systems on your device. It supports 30+…"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2020-02-19",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: libcrypto.1.1, libffi.6, libgcrypt.20, libgio-2.0.0, libglib-2.0.0, libgmodule-2.0.0, libgobject-2.0.0, libgpg-error.0, libgstallocators-1.0.0, libgstapp-1.0.0, libgstaudio-1.0.0, libgstbase-1.0.0, libgstcheck-1.0.0, libgstcontroller-1.0.0, libgstfft-1.0.0, libgstgl-1.0.0, libgstnet-1.0.0, libgstpbutils-1.0.0, libgstreamer-1.0.0, libgstriff-1.0.0, libgstrtp-1.0.0, libgstrtsp-1.0.0, libgstsdp-1.0.0, libgsttag-1.0.0, libgstvideo-1.0.0, libgthread-2.0.0, libiconv.2, libintl.8, libjpeg.62, libjson-glib-1.0.0, libopus.0, libpixman-1.0, libpng16.16, libqemu-img, libqemu-system-aarch64, libqemu-system-alpha, libqemu-system-arm, libqemu-system-cris, libqemu-system-hppa, libqemu-system-i386, libqemu-system-lm32, libqemu-system-m68k, libqemu-system-microblaze, libqemu-system-microblazeel, libqemu-system-mips, libqemu-system-mips64, libqemu-system-mips64el, libqemu-system-mipsel, libqemu-system-moxie, libqemu-system-nios2, libqemu-system-or1k, libqemu-system-ppc, libqemu-system-ppc64, libqemu-system-riscv32, libqemu-system-riscv64, libqemu-system-s390x, libqemu-system-sh4, libqemu-system-sh4eb, libqemu-system-sparc, libqemu-system-sparc64, libqemu-system-tricore, libqemu-system-unicore32, libqemu-system-x86_64, libqemu-system-xtensa, libqemu-system-xtensaeb, libspice-client-glib-2.0.8, libspice-server.1, libssl.1.1\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: com.osy86.UTM\n• Size: 125 MB\n──────────\nUTM is a virtual machine host for iPhone and iPad that lets you run Windows, Android, and other operating systems on your device. It supports 30+…",
+      "downloadURL": "https://github.com/utmapp/UTM/releases/download/v0.1/UTM.ipa",
+      "size": 124967347,
+      "minOSVersion": "11.0",
+      "fullDate": "20200219000000",
+      "type": 1
+    }
+  ]
+}

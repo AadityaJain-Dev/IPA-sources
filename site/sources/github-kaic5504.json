@@ -1,0 +1,45 @@
+{
+  "name": "KaiC",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-kaic5504",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-kaic5504.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-kaic5504.jpg",
+  "website": "https://github.com/KaiC5504",
+  "META": {
+    "repoName": "KaiC",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-kaic5504.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "BiliFast",
+      "bundleIdentifier": "com.kaichuan.bilifast",
+      "bundleID": "com.kaichuan.bilifast",
+      "developerName": "KaiC",
+      "subtitle": "BiliFast is an unofficial third-party Bilibili client built from scratch, with an interface that mirrors the official app. It includes a built-in…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.kaichuan.bilifast\n• Size: 20 MB\n──────────\nBiliFast is an unofficial third-party Bilibili client built from scratch, with an interface that mirrors the official app. It includes a built-in BTR download engine that pulls video from multiple CDN nodes at once for faster playback.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliFast/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliFast/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.6.2",
+          "buildVersion": "1",
+          "date": "2026-12-20",
+          "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.6.2-1/BiliFast-1.6.2.ipa",
+          "size": 19785700,
+          "minOSVersion": "26.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.kaichuan.bilifast\n• Size: 20 MB\n──────────\nBiliFast is an unofficial third-party Bilibili client built from scratch, with an interface that mirrors the official app. It includes a built-in…"
+        }
+      ],
+      "version": "1.6.2",
+      "versionDate": "2026-12-20",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.kaichuan.bilifast\n• Size: 20 MB\n──────────\nBiliFast is an unofficial third-party Bilibili client built from scratch, with an interface that mirrors the official app. It includes a built-in…",
+      "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.6.2-1/BiliFast-1.6.2.ipa",
+      "size": 19785700,
+      "minOSVersion": "26.0",
+      "fullDate": "20261220000000",
+      "type": 1
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "openAnimeFlow",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-openanimeflow",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-openanimeflow.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-openanimeflow.png",
+  "website": "https://github.com/openAnimeFlow",
+  "META": {
+    "repoName": "openAnimeFlow",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-openanimeflow.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "AnimeFlow",
+      "bundleIdentifier": "com.ligg.animeflow",
+      "bundleID": "com.ligg.animeflow",
+      "developerName": "openAnimeFlow",
+      "subtitle": "AnimeFlow is a cross-platform anime streaming app with multiple built-in sources, custom XPath scraper support, and Bangumi sync for your watchlist…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.ligg.animeflow\n• Size: 40 MB\n──────────\nAnimeFlow is a cross-platform anime streaming app with multiple built-in sources, custom XPath scraper support, and Bangumi sync for your watchlist. It also offers real-time 4K upscaling via Anime4K and multi-platform danmaku with detailed display settings.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AnimeFlow/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AnimeFlow/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.8.1",
+          "buildVersion": "2.8.1",
+          "date": "2026-12-18",
+          "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.1/AnimeFlow-ios-2.8.1.ipa",
+          "size": 40083240,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.ligg.animeflow\n• Size: 40 MB\n──────────\nAnimeFlow is a cross-platform anime streaming app with multiple built-in sources, custom XPath scraper support, and Bangumi sync for your watchlist…"
+        }
+      ],
+      "version": "2.8.1",
+      "versionDate": "2026-12-18",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.ligg.animeflow\n• Size: 40 MB\n──────────\nAnimeFlow is a cross-platform anime streaming app with multiple built-in sources, custom XPath scraper support, and Bangumi sync for your watchlist…",
+      "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.1/AnimeFlow-ios-2.8.1.ipa",
+      "size": 40083240,
+      "minOSVersion": "15.0",
+      "fullDate": "20261218000000",
+      "type": 1
+    }
+  ]
+}

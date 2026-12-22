@@ -1,0 +1,45 @@
+{
+  "name": "Eslzzyl",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-eslzzyl",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-eslzzyl.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-eslzzyl.png",
+  "website": "https://github.com/Eslzzyl",
+  "META": {
+    "repoName": "Eslzzyl",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-eslzzyl.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Pixiv-SwiftUI",
+      "bundleIdentifier": "org.eu.eslzzyl.Pixiv-SwiftUI",
+      "bundleID": "org.eu.eslzzyl.Pixiv-SwiftUI",
+      "developerName": "Eslzzyl",
+      "subtitle": "Pixiv-SwiftUI is a third-party Pixiv client built with SwiftUI for iOS, iPadOS and macOS, covering illustration, manga and novel recommendations…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: org.eu.eslzzyl.Pixiv-SwiftUI\n• Size: 13 MB\n──────────\nPixiv-SwiftUI is a third-party Pixiv client built with SwiftUI for iOS, iPadOS and macOS, covering illustration, manga and novel recommendations, rankings, search and bookmarks. It adds a built-in comment system, batch downloads, data import and export, dark mode and theme customization.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pixiv-SwiftUI/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pixiv-SwiftUI/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.17.2",
+          "buildVersion": "1",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.2/Pixiv-SwiftUI.ipa",
+          "size": 13402745,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: org.eu.eslzzyl.Pixiv-SwiftUI\n• Size: 13 MB\n──────────\nPixiv-SwiftUI is a third-party Pixiv client built with SwiftUI for iOS, iPadOS and macOS, covering illustration, manga and novel recommendations…"
+        }
+      ],
+      "version": "0.17.2",
+      "versionDate": "2026-12-22",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: org.eu.eslzzyl.Pixiv-SwiftUI\n• Size: 13 MB\n──────────\nPixiv-SwiftUI is a third-party Pixiv client built with SwiftUI for iOS, iPadOS and macOS, covering illustration, manga and novel recommendations…",
+      "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.2/Pixiv-SwiftUI.ipa",
+      "size": 13402745,
+      "minOSVersion": "17.0",
+      "fullDate": "20261222000000",
+      "type": 1
+    }
+  ]
+}

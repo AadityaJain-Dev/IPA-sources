@@ -1,13 +1,13 @@
 {
   "name": "TubeVault",
   "identifier": "io.github.aadityajain-dev.ipa-sources.tubevault",
-  "subtitle": "Repository · split from Alan's Gigantic Repo",
+  "subtitle": "Repository",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/tubevault.json",
-  "iconURL": "https://fastsign.dev/icon.png",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/tubevault.png",
   "website": "https://repo.ballermc.com",
   "META": {
     "repoName": "TubeVault",
-    "repoIcon": "https://fastsign.dev/icon.png"
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/tubevault.png"
   },
   "news": [],
   "apps": [

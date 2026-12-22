@@ -1,0 +1,45 @@
+{
+  "name": "Auties00",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-auties00",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-auties00.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-auties00.png",
+  "website": "https://github.com/Auties00",
+  "META": {
+    "repoName": "Auties00",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-auties00.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Artemis",
+      "bundleIdentifier": "com.github.auties00.artemis",
+      "bundleID": "com.github.auties00.artemis",
+      "developerName": "Auties00",
+      "subtitle": "Artemis is an open source alternative streaming client for HIDIVE, giving you a different way to browse and watch the service's anime catalog. No…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 17.0\n• Installs as: com.github.auties00.artemis\n• Size: 3 MB\n──────────\nArtemis is an open source alternative streaming client for HIDIVE, giving you a different way to browse and watch the service's anime catalog. No tweaks or modifications are documented for this build.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://github.com/Auties00/Artemis/blob/main/Artemis/Assets.xcassets/AppIcon.appiconset/appstore.png?raw=true",
+      "icon": "https://github.com/Auties00/Artemis/blob/main/Artemis/Assets.xcassets/AppIcon.appiconset/appstore.png?raw=true",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "3.0",
+          "buildVersion": "20",
+          "date": "2024-10-31",
+          "downloadURL": "https://github.com/Auties00/Artemis/releases/download/3.0-19/Artemis.ipa",
+          "size": 2839462,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 17.0\n• Installs as: com.github.auties00.artemis\n• Size: 3 MB\n──────────\nArtemis is an open source alternative streaming client for HIDIVE, giving you a different way to browse and watch the service's anime catalog. No…"
+        }
+      ],
+      "version": "3.0",
+      "versionDate": "2024-10-31",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 17.0\n• Installs as: com.github.auties00.artemis\n• Size: 3 MB\n──────────\nArtemis is an open source alternative streaming client for HIDIVE, giving you a different way to browse and watch the service's anime catalog. No…",
+      "downloadURL": "https://github.com/Auties00/Artemis/releases/download/3.0-19/Artemis.ipa",
+      "size": 2839462,
+      "minOSVersion": "17.0",
+      "fullDate": "20241031000000",
+      "type": 1
+    }
+  ]
+}

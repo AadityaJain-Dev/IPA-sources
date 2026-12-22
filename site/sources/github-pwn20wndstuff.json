@@ -1,0 +1,45 @@
+{
+  "name": "Pwn20wnd & Sam Bingner",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-pwn20wndstuff",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-pwn20wndstuff.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-pwn20wndstuff.jpg",
+  "website": "https://github.com/pwn20wndstuff",
+  "META": {
+    "repoName": "Pwn20wnd & Sam Bingner",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-pwn20wndstuff.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "unc0ver",
+      "bundleIdentifier": "science.xnu.undecimus",
+      "bundleID": "science.xnu.undecimus",
+      "developerName": "Pwn20wnd & Sam Bingner",
+      "subtitle": "unc0ver is a jailbreaking tool that unlocks root access on iOS, letting you customize the system, install tweaks, and reach hidden features. It…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: science.xnu.undecimus\n• Size: 36 MB\n──────────\nunc0ver is a jailbreaking tool that unlocks root access on iOS, letting you customize the system, install tweaks, and reach hidden features. It supports iOS 11.0 through 14.3, excluding 13.5.1 and 13.3.1.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/pwn20wndstuff/Undecimus/master/Undecimus/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@3x.png",
+      "icon": "https://raw.githubusercontent.com/pwn20wndstuff/Undecimus/master/Undecimus/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@3x.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "4.0.3",
+          "buildVersion": "1",
+          "date": "2020-02-15",
+          "downloadURL": "https://github.com/pwn20wndstuff/Undecimus/releases/download/v4.0.3/Undecimus-v4.0.3.ipa",
+          "size": 36322878,
+          "minOSVersion": "11.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: science.xnu.undecimus\n• Size: 36 MB\n──────────\nunc0ver is a jailbreaking tool that unlocks root access on iOS, letting you customize the system, install tweaks, and reach hidden features. It…"
+        }
+      ],
+      "version": "4.0.3",
+      "versionDate": "2020-02-15",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: science.xnu.undecimus\n• Size: 36 MB\n──────────\nunc0ver is a jailbreaking tool that unlocks root access on iOS, letting you customize the system, install tweaks, and reach hidden features. It…",
+      "downloadURL": "https://github.com/pwn20wndstuff/Undecimus/releases/download/v4.0.3/Undecimus-v4.0.3.ipa",
+      "size": 36322878,
+      "minOSVersion": "11.0",
+      "fullDate": "20200215000000",
+      "type": 1
+    }
+  ]
+}

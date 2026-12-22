@@ -1,0 +1,45 @@
+{
+  "name": "nspire-emus",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-nspire-emus",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-nspire-emus.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-nspire-emus.jpg",
+  "website": "https://github.com/nspire-emus",
+  "META": {
+    "repoName": "nspire-emus",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-nspire-emus.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Firebird Emu",
+      "bundleIdentifier": "com.adriweb.firebird-emu",
+      "bundleID": "com.adriweb.firebird-emu",
+      "developerName": "nspire-emus",
+      "subtitle": "Firebird Emu is a third-party emulator that runs ARM-based TI-Nspire calculator software on your iPhone, letting you use calculator apps and files…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.adriweb.firebird-emu\n• Size: 10 MB\n──────────\nFirebird Emu is a third-party emulator that runs ARM-based TI-Nspire calculator software on your iPhone, letting you use calculator apps and files on the go. This build is a clean port with no tweaks or modifications.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://i.imgur.com/U2HvZFZ.png",
+      "icon": "https://i.imgur.com/U2HvZFZ.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.5",
+          "buildVersion": "1.5",
+          "date": "2023-01-07",
+          "downloadURL": "https://github.com/nspire-emus/firebird/releases/download/v1.6/firebird-iOS.ipa",
+          "size": 9953289,
+          "minOSVersion": "12.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.adriweb.firebird-emu\n• Size: 10 MB\n──────────\nFirebird Emu is a third-party emulator that runs ARM-based TI-Nspire calculator software on your iPhone, letting you use calculator apps and files…"
+        }
+      ],
+      "version": "1.5",
+      "versionDate": "2023-01-07",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.adriweb.firebird-emu\n• Size: 10 MB\n──────────\nFirebird Emu is a third-party emulator that runs ARM-based TI-Nspire calculator software on your iPhone, letting you use calculator apps and files…",
+      "downloadURL": "https://github.com/nspire-emus/firebird/releases/download/v1.6/firebird-iOS.ipa",
+      "size": 9953289,
+      "minOSVersion": "12.0",
+      "fullDate": "20230107000000",
+      "type": 1
+    }
+  ]
+}

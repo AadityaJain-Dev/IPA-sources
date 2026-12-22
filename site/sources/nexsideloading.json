@@ -1,16 +1,46 @@
 {
   "name": "NexSideloading",
   "identifier": "io.github.aadityajain-dev.ipa-sources.nexsideloading",
-  "subtitle": "Repository · split from Alan's Gigantic Repo",
+  "subtitle": "Repository",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/nexsideloading.json",
-  "iconURL": "https://fastsign.dev/icon.png",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/nexsideloading.png",
   "website": "https://github.com/NexSideloading/app-source",
   "META": {
     "repoName": "NexSideloading",
-    "repoIcon": "https://fastsign.dev/icon.png"
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/nexsideloading.png"
   },
   "news": [],
   "apps": [
+    {
+      "name": "iRAM+",
+      "bundleIdentifier": "novadev.iram-plus",
+      "bundleID": "novadev.iram-plus",
+      "developerName": "NexSideloading",
+      "subtitle": "iRAM+ lets you add the Increased Memory Limit and Extended Virtual Addressing entitlements to sideloaded apps on device. Sign in with the Apple…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: novadev.iram-plus\n• Size: 5 MB\n──────────\niRAM+ lets you add the Increased Memory Limit and Extended Virtual Addressing entitlements to sideloaded apps on device. Sign in with the Apple Account that signed the app, pick it, add the entitlement, then reinstall. It only works with Apple Account signed apps, not enterprise certificates.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iRAM-Plus/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iRAM-Plus/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.3.2",
+          "buildVersion": "8",
+          "date": "2026-12-16",
+          "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.2/iRAM-Plus.ipa",
+          "size": 4678509,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: novadev.iram-plus\n• Size: 5 MB\n──────────\niRAM+ lets you add the Increased Memory Limit and Extended Virtual Addressing entitlements to sideloaded apps on device. Sign in with the Apple…"
+        }
+      ],
+      "version": "1.3.2",
+      "versionDate": "2026-12-16",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: novadev.iram-plus\n• Size: 5 MB\n──────────\niRAM+ lets you add the Increased Memory Limit and Extended Virtual Addressing entitlements to sideloaded apps on device. Sign in with the Apple…",
+      "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.2/iRAM-Plus.ipa",
+      "size": 4678509,
+      "minOSVersion": "16.0",
+      "fullDate": "20261216000000",
+      "type": 1
+    },
     {
       "name": "SideInstaller",
       "bundleIdentifier": "com.frizzlem.sideinstaller",

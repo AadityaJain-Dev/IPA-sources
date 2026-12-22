@@ -1,0 +1,45 @@
+{
+  "name": "huamurui",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-huamurui",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-huamurui.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-huamurui.jpg",
+  "website": "https://github.com/huamurui",
+  "META": {
+    "repoName": "huamurui",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-huamurui.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "ZhihuMinusMinus",
+      "bundleIdentifier": "com.huamurui.ZhihuMinusMinus",
+      "bundleID": "com.huamurui.ZhihuMinusMinus",
+      "developerName": "huamurui",
+      "subtitle": "A lightweight third-party Zhihu client built with React Native, offering an ad-free way to browse hot lists, recommendations, answers, articles…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: com.huamurui.ZhihuMinusMinus\n• Size: 15 MB\n──────────\nA lightweight third-party Zhihu client built with React Native, offering an ad-free way to browse hot lists, recommendations, answers, articles, thoughts, and comments. It adds multi-account switching, guest mode, custom global theme colors, dark mode, and automatic updates from GitHub Releases.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZhihuMinusMinus/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZhihuMinusMinus/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.10.3",
+          "buildVersion": "1",
+          "date": "2026-12-16",
+          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.3/zhihu-minus-minus-v0.10.3-unsigned.ipa",
+          "size": 15361147,
+          "minOSVersion": "16.4",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: com.huamurui.ZhihuMinusMinus\n• Size: 15 MB\n──────────\nA lightweight third-party Zhihu client built with React Native, offering an ad-free way to browse hot lists, recommendations, answers, articles…"
+        }
+      ],
+      "version": "0.10.3",
+      "versionDate": "2026-12-16",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: com.huamurui.ZhihuMinusMinus\n• Size: 15 MB\n──────────\nA lightweight third-party Zhihu client built with React Native, offering an ad-free way to browse hot lists, recommendations, answers, articles…",
+      "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.3/zhihu-minus-minus-v0.10.3-unsigned.ipa",
+      "size": 15361147,
+      "minOSVersion": "16.4",
+      "fullDate": "20261216000000",
+      "type": 1
+    }
+  ]
+}

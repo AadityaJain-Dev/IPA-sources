@@ -1,0 +1,45 @@
+{
+  "name": "zarzet (mornyeapp)",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-mornyeapp",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-mornyeapp.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-mornyeapp.png",
+  "website": "https://github.com/mornyeapp",
+  "META": {
+    "repoName": "zarzet (mornyeapp)",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-mornyeapp.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Mornye",
+      "bundleIdentifier": "com.zarz.mornye",
+      "bundleID": "com.zarz.mornye",
+      "developerName": "zarzet",
+      "subtitle": "Mornye is a music player with a full-screen player, hi-res and bit-perfect output, and synced word-by-word lyrics. Installable extensions add…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (LinkNowPlaying, PlayerWidget)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.zarz.mornye\n• Size: 40 MB\n──────────\nMornye is a music player with a full-screen player, hi-res and bit-perfect output, and synced word-by-word lyrics. Installable extensions add metadata and audio downloads, and your downloads and local folders share one library alongside SMB, WebDAV, HTTP, and Subsonic streaming.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "5.5.5",
+          "buildVersion": "183",
+          "date": "2026-12-18",
+          "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.5.5/Mornye-v5.5.5-ios-unsigned.ipa",
+          "size": 39977719,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (LinkNowPlaying, PlayerWidget)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.zarz.mornye\n• Size: 40 MB\n──────────\nMornye is a music player with a full-screen player, hi-res and bit-perfect output, and synced word-by-word lyrics. Installable extensions add…"
+        }
+      ],
+      "version": "5.5.5",
+      "versionDate": "2026-12-18",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (LinkNowPlaying, PlayerWidget)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.zarz.mornye\n• Size: 40 MB\n──────────\nMornye is a music player with a full-screen player, hi-res and bit-perfect output, and synced word-by-word lyrics. Installable extensions add…",
+      "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.5.5/Mornye-v5.5.5-ios-unsigned.ipa",
+      "size": 39977719,
+      "minOSVersion": "15.0",
+      "fullDate": "20261218000000",
+      "type": 1
+    }
+  ]
+}

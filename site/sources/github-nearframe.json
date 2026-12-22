@@ -1,0 +1,45 @@
+{
+  "name": "hugeBlack (NearFrame)",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-nearframe",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-nearframe.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-nearframe.png",
+  "website": "https://github.com/NearFrame",
+  "META": {
+    "repoName": "hugeBlack (NearFrame)",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-nearframe.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "OpenParsec",
+      "bundleIdentifier": "com.aigch.OpenParsec",
+      "bundleID": "com.aigch.OpenParsec",
+      "developerName": "hugeBlack",
+      "subtitle": "OpenParsec is an open-source client for Parsec, the game streaming service, letting you connect to a remote PC from your iPhone or iPad. It supports…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.aigch.OpenParsec\n• Size: 4 MB\n──────────\nOpenParsec is an open-source client for Parsec, the game streaming service, letting you connect to a remote PC from your iPhone or iPad. It supports mouse, keyboard, and touch-screen input for controlling the host machine.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenParsec/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenParsec/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "buildVersion": "262",
+          "date": "2026-11-13",
+          "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/2.0.0/OpenParsec.ipa",
+          "size": 4445097,
+          "minOSVersion": "14.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.aigch.OpenParsec\n• Size: 4 MB\n──────────\nOpenParsec is an open-source client for Parsec, the game streaming service, letting you connect to a remote PC from your iPhone or iPad. It supports…"
+        }
+      ],
+      "version": "2.0.0",
+      "versionDate": "2026-11-13",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.aigch.OpenParsec\n• Size: 4 MB\n──────────\nOpenParsec is an open-source client for Parsec, the game streaming service, letting you connect to a remote PC from your iPhone or iPad. It supports…",
+      "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/2.0.0/OpenParsec.ipa",
+      "size": 4445097,
+      "minOSVersion": "14.0",
+      "fullDate": "20261113000000",
+      "type": 1
+    }
+  ]
+}

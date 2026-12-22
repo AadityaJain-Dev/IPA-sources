@@ -1,13 +1,13 @@
 {
   "name": "swaggyP36000 TrollStore IPAs",
   "identifier": "io.github.aadityajain-dev.ipa-sources.swaggyp36000-trollstore-ipas",
-  "subtitle": "Repository · split from Alan's Gigantic Repo",
+  "subtitle": "Repository",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/swaggyp36000-trollstore-ipas.json",
-  "iconURL": "https://fastsign.dev/icon.png",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/swaggyp36000-trollstore-ipas.png",
   "website": "https://github.com/swaggyP36000/TrollStore-IPAs",
   "META": {
     "repoName": "swaggyP36000 TrollStore IPAs",
-    "repoIcon": "https://fastsign.dev/icon.png"
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/swaggyp36000-trollstore-ipas.png"
   },
   "news": [],
   "apps": [

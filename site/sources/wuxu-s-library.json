@@ -1,13 +1,13 @@
 {
   "name": "WuXu's Library",
   "identifier": "io.github.aadityajain-dev.ipa-sources.wuxu-s-library",
-  "subtitle": "Repository · split from Alan's Gigantic Repo",
+  "subtitle": "Repository",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/wuxu-s-library.json",
-  "iconURL": "https://fastsign.dev/icon.png",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/wuxu-s-library.png",
   "website": "https://github.com/WuXu1/WuXu1.github.io",
   "META": {
     "repoName": "WuXu's Library",
-    "repoIcon": "https://fastsign.dev/icon.png"
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/wuxu-s-library.png"
   },
   "news": [],
   "apps": [

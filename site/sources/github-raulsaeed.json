@@ -1,0 +1,45 @@
+{
+  "name": "ByteDance (raulsaeed)",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-raulsaeed",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-raulsaeed.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-raulsaeed.png",
+  "website": "https://github.com/raulsaeed",
+  "META": {
+    "repoName": "ByteDance (raulsaeed)",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-raulsaeed.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "TikTok BH++",
+      "bundleIdentifier": "com.zhiliaoapp.musically",
+      "bundleID": "com.zhiliaoapp.musically",
+      "developerName": "ByteDance",
+      "subtitle": "Tweaks: BHTikTok",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: BHTikTok\n• Extensions: 8 (AWEVideoWidget, AwemeBroadcastExtension, AwemeNotificationService…)\n• Devices: iPhone, iPad · Minimum iOS 10.0\n• Installs as: com.zhiliaoapp.musically\n• Size: 308 MB\n──────────\nBHTikTokPlus adds downloads for videos and music, ad removal, copyable descriptions and links, and confirmation prompts for likes, comments and follows to TikTok. Configure the tweak on a stable version first, since the settings menu won't open on the latest app.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://cdn.omnidev.org/Web_P_Image-iE.png",
+      "icon": "https://cdn.omnidev.org/Web_P_Image-iE.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "36.4.0",
+          "buildVersion": "364020",
+          "date": "2024-09-24",
+          "downloadURL": "https://github.com/raulsaeed/TikTokPlusPlus/releases/download/v.1.1.0/TikTok_36.4.0_BH_v1.1.0.ipa",
+          "size": 308007331,
+          "minOSVersion": "10.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: BHTikTok\n• Extensions: 8 (AWEVideoWidget, AwemeBroadcastExtension, AwemeNotificationService…)\n• Devices: iPhone, iPad · Minimum iOS 10.0\n• Installs as: com.zhiliaoapp.musically\n• Size: 308 MB\n──────────\nBHTikTokPlus adds downloads for videos and music, ad removal, copyable descriptions and links, and confirmation prompts for likes, comments and…"
+        }
+      ],
+      "version": "36.4.0",
+      "versionDate": "2024-09-24",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: BHTikTok\n• Extensions: 8 (AWEVideoWidget, AwemeBroadcastExtension, AwemeNotificationService…)\n• Devices: iPhone, iPad · Minimum iOS 10.0\n• Installs as: com.zhiliaoapp.musically\n• Size: 308 MB\n──────────\nBHTikTokPlus adds downloads for videos and music, ad removal, copyable descriptions and links, and confirmation prompts for likes, comments and…",
+      "downloadURL": "https://github.com/raulsaeed/TikTokPlusPlus/releases/download/v.1.1.0/TikTok_36.4.0_BH_v1.1.0.ipa",
+      "size": 308007331,
+      "minOSVersion": "10.0",
+      "fullDate": "20240924000000",
+      "type": 1
+    }
+  ]
+}

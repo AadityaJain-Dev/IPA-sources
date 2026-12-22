@@ -1,0 +1,45 @@
+{
+  "name": "imxieyi",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-imxieyi",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-imxieyi.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-imxieyi.jpg",
+  "website": "https://github.com/imxieyi",
+  "META": {
+    "repoName": "imxieyi",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-imxieyi.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Andarium",
+      "bundleIdentifier": "com.imxieyi.andarium",
+      "bundleID": "com.imxieyi.andarium",
+      "developerName": "imxieyi",
+      "subtitle": "Andarium runs the Android system on iPhone and iPad, built on the Kernarium runtime that runs a real Linux kernel natively and emulates only app…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.imxieyi.andarium\n• Size: 1.3 GB\n──────────\nAndarium runs the Android system on iPhone and iPad, built on the Kernarium runtime that runs a real Linux kernel natively and emulates only app code, with graphics drawn through Metal. It requires iOS 26 or later, and free Apple ID certificates get less memory.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Andarium/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Andarium/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.3",
+          "buildVersion": "20",
+          "date": "2026-12-15",
+          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.3/Andarium-1.3-20.ipa",
+          "size": 1274099672,
+          "minOSVersion": "26.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.imxieyi.andarium\n• Size: 1.3 GB\n──────────\nAndarium runs the Android system on iPhone and iPad, built on the Kernarium runtime that runs a real Linux kernel natively and emulates only app…"
+        }
+      ],
+      "version": "1.3",
+      "versionDate": "2026-12-15",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.imxieyi.andarium\n• Size: 1.3 GB\n──────────\nAndarium runs the Android system on iPhone and iPad, built on the Kernarium runtime that runs a real Linux kernel natively and emulates only app…",
+      "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.3/Andarium-1.3-20.ipa",
+      "size": 1274099672,
+      "minOSVersion": "26.0",
+      "fullDate": "20261215000000",
+      "type": 1
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "neoarz",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-neoarz",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-neoarz.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-neoarz.jpg",
+  "website": "https://github.com/neoarz",
+  "META": {
+    "repoName": "neoarz",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-neoarz.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Countdown",
+      "bundleIdentifier": "com.neo.countdown",
+      "bundleID": "com.neo.countdown",
+      "developerName": "neoarz",
+      "subtitle": "Countdown is a novelty app that generates a fictional countdown for entertainment only. It is not meant to predict or influence real events, and the…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Countdown.debug, __preview\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: com.neo.countdown\n• Size: 716 KB\n──────────\nCountdown is a novelty app that generates a fictional countdown for entertainment only. It is not meant to predict or influence real events, and the results should not be taken seriously.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://github.com/neoarz/Countdown-App/raw/main/Assets/CountdownLogo.jpg",
+      "icon": "https://github.com/neoarz/Countdown-App/raw/main/Assets/CountdownLogo.jpg",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.6",
+          "buildVersion": "1",
+          "date": "2025-02-22",
+          "downloadURL": "https://github.com/neoarz/Countdown-App/releases/download/1.6/Countdown.ipa",
+          "size": 715711,
+          "minOSVersion": "15.6",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Countdown.debug, __preview\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: com.neo.countdown\n• Size: 716 KB\n──────────\nCountdown is a novelty app that generates a fictional countdown for entertainment only. It is not meant to predict or influence real events, and the…"
+        }
+      ],
+      "version": "1.6",
+      "versionDate": "2025-02-22",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Countdown.debug, __preview\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: com.neo.countdown\n• Size: 716 KB\n──────────\nCountdown is a novelty app that generates a fictional countdown for entertainment only. It is not meant to predict or influence real events, and the…",
+      "downloadURL": "https://github.com/neoarz/Countdown-App/releases/download/1.6/Countdown.ipa",
+      "size": 715711,
+      "minOSVersion": "15.6",
+      "fullDate": "20250222000000",
+      "type": 1
+    }
+  ]
+}

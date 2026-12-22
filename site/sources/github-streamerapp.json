@@ -1,0 +1,45 @@
+{
+  "name": "StreamerApp",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-streamerapp",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-streamerapp.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-streamerapp.png",
+  "website": "https://github.com/StreamerApp",
+  "META": {
+    "repoName": "StreamerApp",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-streamerapp.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Streamer",
+      "bundleIdentifier": "com.streamerapp.ios",
+      "bundleID": "com.streamerapp.ios",
+      "developerName": "StreamerApp",
+      "subtitle": "Streamer is an iOS and tvOS app for watching movies and TV shows pulled from multiple websites, with ads stripped out. It supports Chromecast…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.streamerapp.ios\n• Size: 46 MB\n──────────\nStreamer is an iOS and tvOS app for watching movies and TV shows pulled from multiple websites, with ads stripped out. It supports Chromecast streaming to FireTV and Chromecast devices, multi-language subtitles, and favorites for quick access to the shows and movies you watch most.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://i.imgur.com/JbUuxP9.png",
+      "icon": "https://i.imgur.com/JbUuxP9.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.3.0",
+          "buildVersion": "15",
+          "date": "2025-05-18",
+          "downloadURL": "https://github.com/StreamerApp/Streamer/releases/download/1.3.0/Streamer-iOS.ipa",
+          "size": 45740550,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.streamerapp.ios\n• Size: 46 MB\n──────────\nStreamer is an iOS and tvOS app for watching movies and TV shows pulled from multiple websites, with ads stripped out. It supports Chromecast…"
+        }
+      ],
+      "version": "1.3.0",
+      "versionDate": "2025-05-18",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.streamerapp.ios\n• Size: 46 MB\n──────────\nStreamer is an iOS and tvOS app for watching movies and TV shows pulled from multiple websites, with ads stripped out. It supports Chromecast…",
+      "downloadURL": "https://github.com/StreamerApp/Streamer/releases/download/1.3.0/Streamer-iOS.ipa",
+      "size": 45740550,
+      "minOSVersion": "15.0",
+      "fullDate": "20250518000000",
+      "type": 1
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "abooodix0",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-abooodix0",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-abooodix0.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-abooodix0.png",
+  "website": "https://github.com/abooodix0",
+  "META": {
+    "repoName": "abooodix0",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-abooodix0.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "MetricMeasurement",
+      "bundleIdentifier": "com.research.metricmeasurement-poc",
+      "bundleID": "com.research.metricmeasurement-poc",
+      "developerName": "abooodix0",
+      "subtitle": "MetricMeasurement is a CocoaTop-style process monitor for iPhone that shows live device-wide CPU and RAM usage alongside process snapshots from…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 26.0\n• Installs as: com.research.metricmeasurement-poc\n• Size: 1 MB\n──────────\nMetricMeasurement is a CocoaTop-style process monitor for iPhone that shows live device-wide CPU and RAM usage alongside process snapshots from performance traces. You can inspect memory, CPU time, thread states, and I/O counters, and share the latest trace.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MetricMeasurement/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MetricMeasurement/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "date": "2026-12-06",
+          "downloadURL": "https://github.com/abooodix0/SysMetricMeasurement/releases/download/v0.1.0/MetricMeasurement-v0.1.0.ipa",
+          "size": 1333733,
+          "minOSVersion": "26.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 26.0\n• Installs as: com.research.metricmeasurement-poc\n• Size: 1 MB\n──────────\nMetricMeasurement is a CocoaTop-style process monitor for iPhone that shows live device-wide CPU and RAM usage alongside process snapshots from…"
+        }
+      ],
+      "version": "0.1.0",
+      "versionDate": "2026-12-06",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 26.0\n• Installs as: com.research.metricmeasurement-poc\n• Size: 1 MB\n──────────\nMetricMeasurement is a CocoaTop-style process monitor for iPhone that shows live device-wide CPU and RAM usage alongside process snapshots from…",
+      "downloadURL": "https://github.com/abooodix0/SysMetricMeasurement/releases/download/v0.1.0/MetricMeasurement-v0.1.0.ipa",
+      "size": 1333733,
+      "minOSVersion": "26.0",
+      "fullDate": "20261206000000",
+      "type": 1
+    }
+  ]
+}

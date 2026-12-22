@@ -1,0 +1,45 @@
+{
+  "name": "pxx917144686",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-pxx917144686",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-pxx917144686.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-pxx917144686.png",
+  "website": "https://github.com/pxx917144686",
+  "META": {
+    "repoName": "pxx917144686",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-pxx917144686.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "bundleID": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "subtitle": "A tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: InAppPurchase\n• Extensions: 1 (APPWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.pxx917144686.App\n• Size: 70 MB\n──────────\nA tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "3.2.9",
+          "buildVersion": "1",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.9/APP_3.2.9.ipa",
+          "size": 70114894,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: InAppPurchase\n• Extensions: 1 (APPWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.pxx917144686.App\n• Size: 70 MB\n──────────\nA tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates."
+        }
+      ],
+      "version": "3.2.9",
+      "versionDate": "2026-12-22",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: InAppPurchase\n• Extensions: 1 (APPWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.pxx917144686.App\n• Size: 70 MB\n──────────\nA tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates.",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.9/APP_3.2.9.ipa",
+      "size": 70114894,
+      "minOSVersion": "17.0",
+      "fullDate": "20261222000000",
+      "type": 1
+    }
+  ]
+}

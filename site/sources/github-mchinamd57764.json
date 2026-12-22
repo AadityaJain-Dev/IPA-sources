@@ -1,0 +1,45 @@
+{
+  "name": "MchinaMd57764",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-mchinamd57764",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-mchinamd57764.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-mchinamd57764.jpg",
+  "website": "https://github.com/MchinaMd57764",
+  "META": {
+    "repoName": "MchinaMd57764",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-mchinamd57764.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "WQToolkit",
+      "bundleIdentifier": "com.zhangfuhao.wqtoolkit",
+      "bundleID": "com.zhangfuhao.wqtoolkit",
+      "developerName": "MchinaMd57764",
+      "subtitle": "WQToolkit lets you browse, clean and inspect your own app data containers on iOS without a jailbreak. It includes a file browser, cache scan, device…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 27.0\n• Installs as: com.zhangfuhao.wqtoolkit\n• Size: 5 MB\n──────────\nWQToolkit lets you browse, clean and inspect your own app data containers on iOS without a jailbreak. It includes a file browser, cache scan, device info, a MobileGestalt cache panel and data lenses, with a bilingual interface and separate iPhone and iPad layouts.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQToolkit/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQToolkit/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-11-11",
+          "downloadURL": "https://github.com/MchinaMd57764/WQToolkit/releases/download/v1.0/WQToolkit-unsigned.ipa",
+          "size": 4819436,
+          "minOSVersion": "27.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 27.0\n• Installs as: com.zhangfuhao.wqtoolkit\n• Size: 5 MB\n──────────\nWQToolkit lets you browse, clean and inspect your own app data containers on iOS without a jailbreak. It includes a file browser, cache scan, device…"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-11-11",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 27.0\n• Installs as: com.zhangfuhao.wqtoolkit\n• Size: 5 MB\n──────────\nWQToolkit lets you browse, clean and inspect your own app data containers on iOS without a jailbreak. It includes a file browser, cache scan, device…",
+      "downloadURL": "https://github.com/MchinaMd57764/WQToolkit/releases/download/v1.0/WQToolkit-unsigned.ipa",
+      "size": 4819436,
+      "minOSVersion": "27.0",
+      "fullDate": "20261111000000",
+      "type": 1
+    }
+  ]
+}

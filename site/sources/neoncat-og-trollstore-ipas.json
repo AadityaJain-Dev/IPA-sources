@@ -1,13 +1,13 @@
 {
   "name": "Neoncat-OG TrollStore IPAs",
   "identifier": "io.github.aadityajain-dev.ipa-sources.neoncat-og-trollstore-ipas",
-  "subtitle": "Repository · split from Alan's Gigantic Repo",
+  "subtitle": "Repository",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/neoncat-og-trollstore-ipas.json",
-  "iconURL": "https://fastsign.dev/icon.png",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/neoncat-og-trollstore-ipas.png",
   "website": "https://github.com/Neoncat-OG/TrollStore-IPAs",
   "META": {
     "repoName": "Neoncat-OG TrollStore IPAs",
-    "repoIcon": "https://fastsign.dev/icon.png"
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/neoncat-og-trollstore-ipas.png"
   },
   "news": [],
   "apps": [

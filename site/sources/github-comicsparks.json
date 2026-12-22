@@ -1,0 +1,45 @@
+{
+  "name": "ComicSparks",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-comicsparks",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-comicsparks.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-comicsparks.jpg",
+  "website": "https://github.com/ComicSparks",
+  "META": {
+    "repoName": "ComicSparks",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-comicsparks.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Pikapika",
+      "bundleIdentifier": "opensource.pikapika",
+      "bundleID": "opensource.pikapika",
+      "developerName": "ComicSparks",
+      "subtitle": "An easy-to-use, ad-free client for browsing Bika comics, with downloads, offline reading, and the ability to transfer downloads between devices.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: opensource.pikapika\n• Size: 22 MB\n──────────\nAn easy-to-use, ad-free client for browsing Bika comics, with downloads, offline reading, and the ability to transfer downloads between devices.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.8.32",
+          "buildVersion": "55",
+          "date": "2026-12-19",
+          "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.32/pikapika-v1.8.32-ios_nosign-flutter_3.38.4.ipa",
+          "size": 22241531,
+          "minOSVersion": "13.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: opensource.pikapika\n• Size: 22 MB\n──────────\nAn easy-to-use, ad-free client for browsing Bika comics, with downloads, offline reading, and the ability to transfer downloads between devices."
+        }
+      ],
+      "version": "1.8.32",
+      "versionDate": "2026-12-19",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: opensource.pikapika\n• Size: 22 MB\n──────────\nAn easy-to-use, ad-free client for browsing Bika comics, with downloads, offline reading, and the ability to transfer downloads between devices.",
+      "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.32/pikapika-v1.8.32-ios_nosign-flutter_3.38.4.ipa",
+      "size": 22241531,
+      "minOSVersion": "13.0",
+      "fullDate": "20261219000000",
+      "type": 1
+    }
+  ]
+}

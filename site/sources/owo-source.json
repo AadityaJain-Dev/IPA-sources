@@ -1,13 +1,13 @@
 {
   "name": "OwO Source",
   "identifier": "io.github.aadityajain-dev.ipa-sources.owo-source",
-  "subtitle": "Repository · split from Alan's Gigantic Repo",
+  "subtitle": "Repository",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/owo-source.json",
-  "iconURL": "https://fastsign.dev/icon.png",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/owo-source.png",
   "website": "https://github.com/OwO-Network/Repo",
   "META": {
     "repoName": "OwO Source",
-    "repoIcon": "https://fastsign.dev/icon.png"
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/owo-source.png"
   },
   "news": [],
   "apps": [

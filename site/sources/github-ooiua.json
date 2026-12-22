@@ -1,0 +1,45 @@
+{
+  "name": "OOIUa",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-ooiua",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-ooiua.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-ooiua.jpg",
+  "website": "https://github.com/OOIUa",
+  "META": {
+    "repoName": "OOIUa",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-ooiua.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "红果独立版",
+      "bundleIdentifier": "com.ooiua.hongguo.ios",
+      "bundleID": "com.ooiua.hongguo.ios",
+      "developerName": "OOIUa",
+      "subtitle": "A native iOS short-drama client built with SwiftUI and AVFoundation. Request signing, media decryption, caching, and playback all happen on-device…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.ooiua.hongguo.ios\n• Size: 5 MB\n──────────\nA native iOS short-drama client built with SwiftUI and AVFoundation. Request signing, media decryption, caching, and playback all happen on-device, so no server deployment or API key setup is needed.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.2.2",
+          "buildVersion": "43",
+          "date": "2026-12-16",
+          "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.2/Hongguo-iOS-0.2.2-unsigned.ipa",
+          "size": 4545893,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.ooiua.hongguo.ios\n• Size: 5 MB\n──────────\nA native iOS short-drama client built with SwiftUI and AVFoundation. Request signing, media decryption, caching, and playback all happen on-device…"
+        }
+      ],
+      "version": "0.2.2",
+      "versionDate": "2026-12-16",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.ooiua.hongguo.ios\n• Size: 5 MB\n──────────\nA native iOS short-drama client built with SwiftUI and AVFoundation. Request signing, media decryption, caching, and playback all happen on-device…",
+      "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.2/Hongguo-iOS-0.2.2-unsigned.ipa",
+      "size": 4545893,
+      "minOSVersion": "16.0",
+      "fullDate": "20261216000000",
+      "type": 1
+    }
+  ]
+}

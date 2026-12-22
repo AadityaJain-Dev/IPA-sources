@@ -1,0 +1,45 @@
+{
+  "name": "copymuse",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-copymuse",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-copymuse.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-copymuse.jpg",
+  "website": "https://github.com/copymuse",
+  "META": {
+    "repoName": "copymuse",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-copymuse.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "iReloc",
+      "bundleIdentifier": "com.ireloc.ios",
+      "bundleID": "com.ireloc.ios",
+      "developerName": "copymuse",
+      "subtitle": "iReloc simulates GPS location directly on your iPhone or iPad by posing as a virtual GPS accessory through the system's CoreAccessories framework…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.ireloc.ios\n• Size: 7 MB\n──────────\niReloc simulates GPS location directly on your iPhone or iPad by posing as a virtual GPS accessory through the system's CoreAccessories framework. It needs no physical hardware, computer, VPN, or Wi-Fi and works over cellular data alone.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iReloc/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iReloc/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "buildVersion": "10",
+          "date": "2026-12-10",
+          "downloadURL": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
+          "size": 6845016,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.ireloc.ios\n• Size: 7 MB\n──────────\niReloc simulates GPS location directly on your iPhone or iPad by posing as a virtual GPS accessory through the system's CoreAccessories framework…"
+        }
+      ],
+      "version": "1.1.0",
+      "versionDate": "2026-12-10",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.ireloc.ios\n• Size: 7 MB\n──────────\niReloc simulates GPS location directly on your iPhone or iPad by posing as a virtual GPS accessory through the system's CoreAccessories framework…",
+      "downloadURL": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
+      "size": 6845016,
+      "minOSVersion": "16.0",
+      "fullDate": "20261210000000",
+      "type": 1
+    }
+  ]
+}

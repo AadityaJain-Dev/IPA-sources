@@ -1,0 +1,45 @@
+{
+  "name": "TMaume",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-tmaume",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-tmaume.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-tmaume.png",
+  "website": "https://github.com/TMaume",
+  "META": {
+    "repoName": "TMaume",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-tmaume.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Recon Bolt Revived",
+      "bundleIdentifier": "com.dtl21.Recon-Bolt",
+      "bundleID": "com.dtl21.Recon-Bolt",
+      "developerName": "TMaume",
+      "subtitle": "Recon Bolt Revived is a utility app that adds 12 interactive widgets for your Home and Lock Screen, giving you quick access to controls and…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (Recon_Bolt_Widgets)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.dtl21.Recon-Bolt\n• Size: 245 MB\n──────────\nRecon Bolt Revived is a utility app that adds 12 interactive widgets for your Home and Lock Screen, giving you quick access to controls and information without opening the app.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.6.1",
+          "buildVersion": "261",
+          "date": "2026-12-21",
+          "downloadURL": "https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.6.1/Recon_Bolt-v2.6.1-Widgets.ipa",
+          "size": 245448702,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (Recon_Bolt_Widgets)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.dtl21.Recon-Bolt\n• Size: 245 MB\n──────────\nRecon Bolt Revived is a utility app that adds 12 interactive widgets for your Home and Lock Screen, giving you quick access to controls and…"
+        }
+      ],
+      "version": "2.6.1",
+      "versionDate": "2026-12-21",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (Recon_Bolt_Widgets)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.dtl21.Recon-Bolt\n• Size: 245 MB\n──────────\nRecon Bolt Revived is a utility app that adds 12 interactive widgets for your Home and Lock Screen, giving you quick access to controls and…",
+      "downloadURL": "https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.6.1/Recon_Bolt-v2.6.1-Widgets.ipa",
+      "size": 245448702,
+      "minOSVersion": "16.0",
+      "fullDate": "20261221000000",
+      "type": 1
+    }
+  ]
+}

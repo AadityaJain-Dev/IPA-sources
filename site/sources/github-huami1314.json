@@ -1,0 +1,135 @@
+{
+  "name": "huamidev",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-huami1314",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-huami1314.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-huami1314.jpg",
+  "website": "https://github.com/huami1314",
+  "META": {
+    "repoName": "huamidev",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-huami1314.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Facet",
+      "bundleIdentifier": "com.huami.facet",
+      "bundleID": "com.huami.facet",
+      "developerName": "huamidev",
+      "subtitle": "Facet is an iOS customization utility that lets you change Apple Wallet card artwork, app icons and badges, status bar overrides, Camera switches…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (FacetWidgets)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.huami.facet\n• Size: 3 MB\n──────────\nFacet is an iOS customization utility that lets you change Apple Wallet card artwork, app icons and badges, status bar overrides, Camera switches, call-recording tones, and Control Center widgets. It also supports system tweaks and Shortcuts, and requires iOS 16 or later.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Facet/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Facet/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.2.6",
+          "buildVersion": "1",
+          "date": "2026-12-20",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
+          "size": 2621336,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (FacetWidgets)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.huami.facet\n• Size: 3 MB\n──────────\nFacet is an iOS customization utility that lets you change Apple Wallet card artwork, app icons and badges, status bar overrides, Camera switches…"
+        }
+      ],
+      "version": "0.2.6",
+      "versionDate": "2026-12-20",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (FacetWidgets)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.huami.facet\n• Size: 3 MB\n──────────\nFacet is an iOS customization utility that lets you change Apple Wallet card artwork, app icons and badges, status bar overrides, Camera switches…",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
+      "size": 2621336,
+      "minOSVersion": "16.0",
+      "fullDate": "20261220000000",
+      "type": 1
+    },
+    {
+      "name": "WCLab (TrollStore)",
+      "bundleIdentifier": "com.huami.wclab",
+      "bundleID": "com.huami.wclab",
+      "developerName": "huami1314",
+      "subtitle": "WCLab lets you toggle WeChat's hidden experiment flags directly on your iPhone by editing WeChat's local experiment cache, with no injection…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.huami.wclab\n• Size: 1 MB\n⚠ Source says: TrollStore/Jailbreak only\n──────────\nWCLab lets you toggle WeChat's hidden experiment flags directly on your iPhone by editing WeChat's local experiment cache, with no injection, re-signing, or jailbreak required. Quit WeChat and back up your data first, as changing the cache can cause WeChat features to misbehave.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WCLab/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WCLab/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.0.5",
+          "buildVersion": "12161641",
+          "date": "2026-12-16",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
+          "size": 1152643,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.huami.wclab\n• Size: 1 MB\n⚠ Source says: TrollStore/Jailbreak only\n──────────\nWCLab lets you toggle WeChat's hidden experiment flags directly on your iPhone by editing WeChat's local experiment cache, with no injection…"
+        }
+      ],
+      "version": "2.0.5",
+      "versionDate": "2026-12-16",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.huami.wclab\n• Size: 1 MB\n⚠ Source says: TrollStore/Jailbreak only\n──────────\nWCLab lets you toggle WeChat's hidden experiment flags directly on your iPhone by editing WeChat's local experiment cache, with no injection…",
+      "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
+      "size": 1152643,
+      "minOSVersion": "16.0",
+      "fullDate": "20261216000000",
+      "type": 1
+    },
+    {
+      "name": "Orca",
+      "bundleIdentifier": "com.thm.orcaios",
+      "bundleID": "com.thm.orcaios",
+      "developerName": "huami1314",
+      "subtitle": "Orca is a community-maintained iPhone client for the Orca agent dev environment. Pair with Orca on your Mac to chat with agents, follow tool calls…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (OrcaWidgets)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.thm.orcaios\n• Size: 15 MB\n──────────\nOrca is a community-maintained iPhone client for the Orca agent dev environment. Pair with Orca on your Mac to chat with agents, follow tool calls, run commands in an embedded Ghostty terminal, and get Live Activities, PiP and push notifications. Requires iOS 26 and a Mac running Orca.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orca/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orca/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.1.10",
+          "buildVersion": "11",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.1.10/Orca-iOS-v0.1.10-unsigned.ipa",
+          "size": 15354937,
+          "minOSVersion": "26.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (OrcaWidgets)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.thm.orcaios\n• Size: 15 MB\n──────────\nOrca is a community-maintained iPhone client for the Orca agent dev environment. Pair with Orca on your Mac to chat with agents, follow tool calls…"
+        }
+      ],
+      "version": "0.1.10",
+      "versionDate": "2026-12-08",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (OrcaWidgets)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.thm.orcaios\n• Size: 15 MB\n──────────\nOrca is a community-maintained iPhone client for the Orca agent dev environment. Pair with Orca on your Mac to chat with agents, follow tool calls…",
+      "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.1.10/Orca-iOS-v0.1.10-unsigned.ipa",
+      "size": 15354937,
+      "minOSVersion": "26.0",
+      "fullDate": "20261208000000",
+      "type": 1
+    },
+    {
+      "name": "GestaltX",
+      "bundleIdentifier": "com.huami.gestultx",
+      "bundleID": "com.huami.gestultx",
+      "developerName": "huamidev",
+      "subtitle": "GestaltX is a MobileGestalt editor for iOS 27 that lets you change region codes and sales regions, apply device presets, back up your current…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (GestaltXShare)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.huami.gestultx\n• Size: 7 MB\n──────────\nGestaltX is a MobileGestalt editor for iOS 27 that lets you change region codes and sales regions, apply device presets, back up your current values, and edit fields directly. It needs iOS 27 for on-device MobileGestalt access, and re-signing requires a shared App Group.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GestaltX/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GestaltX/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "buildVersion": "11140102",
+          "date": "2026-11-13",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
+          "size": 6774794,
+          "minOSVersion": "26.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (GestaltXShare)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.huami.gestultx\n• Size: 7 MB\n──────────\nGestaltX is a MobileGestalt editor for iOS 27 that lets you change region codes and sales regions, apply device presets, back up your current…"
+        }
+      ],
+      "version": "1.1.1",
+      "versionDate": "2026-11-13",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (GestaltXShare)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.huami.gestultx\n• Size: 7 MB\n──────────\nGestaltX is a MobileGestalt editor for iOS 27 that lets you change region codes and sales regions, apply device presets, back up your current…",
+      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
+      "size": 6774794,
+      "minOSVersion": "26.0",
+      "fullDate": "20261113000000",
+      "type": 1
+    }
+  ]
+}

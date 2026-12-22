@@ -1,0 +1,45 @@
+{
+  "name": "sagarkothari88 (spknetwork)",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-spknetwork",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-spknetwork.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-spknetwork.png",
+  "website": "https://github.com/spknetwork",
+  "META": {
+    "repoName": "sagarkothari88 (spknetwork)",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-spknetwork.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "3Speak.tv - Acela",
+      "bundleIdentifier": "com.example.acela",
+      "bundleID": "com.example.acela",
+      "developerName": "sagarkothari88",
+      "subtitle": "3Speak.tv is a video platform built on the Hive blockchain, where creators publish and earn from their content. This build was submitted to Apple…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.example.acela\n• Size: 23 MB\n──────────\n3Speak.tv is a video platform built on the Hive blockchain, where creators publish and earn from their content. This build was submitted to Apple for TestFlight review.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://github.com/spknetwork/Android-App/releases/download/v1.0.3_48/AppIcon-512.png",
+      "icon": "https://github.com/spknetwork/Android-App/releases/download/v1.0.3_48/AppIcon-512.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0.3",
+          "buildVersion": "52",
+          "date": "2022-12-08",
+          "downloadURL": "https://github.com/spknetwork/Android-App/releases/download/v1.0.3_48/Runner.ipa",
+          "size": 23266581,
+          "minOSVersion": "13.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.example.acela\n• Size: 23 MB\n──────────\n3Speak.tv is a video platform built on the Hive blockchain, where creators publish and earn from their content. This build was submitted to Apple…"
+        }
+      ],
+      "version": "1.0.3",
+      "versionDate": "2022-12-08",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.example.acela\n• Size: 23 MB\n──────────\n3Speak.tv is a video platform built on the Hive blockchain, where creators publish and earn from their content. This build was submitted to Apple…",
+      "downloadURL": "https://github.com/spknetwork/Android-App/releases/download/v1.0.3_48/Runner.ipa",
+      "size": 23266581,
+      "minOSVersion": "13.0",
+      "fullDate": "20221208000000",
+      "type": 1
+    }
+  ]
+}

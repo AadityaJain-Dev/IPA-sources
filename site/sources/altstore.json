@@ -1,13 +1,13 @@
 {
   "name": "AltStore",
   "identifier": "io.github.aadityajain-dev.ipa-sources.altstore",
-  "subtitle": "Repository · split from Alan's Gigantic Repo",
+  "subtitle": "Repository",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/altstore.json",
-  "iconURL": "https://fastsign.dev/icon.png",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/altstore.png",
   "website": "https://cdn.altstore.io",
   "META": {
     "repoName": "AltStore",
-    "repoIcon": "https://fastsign.dev/icon.png"
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/altstore.png"
   },
   "news": [],
   "apps": [
@@ -117,6 +117,15 @@
           "size": 46299284,
           "minOSVersion": "12.2",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.2\n• Installs as: com.rileytestut.Delta.Beta\n• Size: 46 MB\n──────────\nDelta is a retro game emulator for iPhone and iPad that plays classic console titles. This beta build adds support for Nintendo DS and Sega Genesis…"
+        },
+        {
+          "version": "1.2b2",
+          "buildVersion": "23",
+          "date": "2020-04-27",
+          "downloadURL": "https://f000.backblazeb2.com/file/altstore/delta-beta.ipa",
+          "size": 18607156,
+          "minOSVersion": "12.2",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 12.2\n• Installs as: com.rileytestut.Delta.Beta\n• Size: 19 MB\n──────────\nDelta is a multi-system emulator for iPhone and iPad, and this beta build adds Nintendo DS support, including save states and a hold button. Fast…"
         }
       ],
       "version": "1.7b5",
@@ -147,6 +156,15 @@
           "size": 578213,
           "minOSVersion": "15.0",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ClipboardReader)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.rileytestut.Clip\n• Size: 578 KB\n──────────\nClip is a clipboard manager that keeps saving text, URLs, and images even while running in the background, so you don't have to open an app before…"
+        },
+        {
+          "version": "1.0",
+          "buildVersion": "7",
+          "date": "2020-06-17",
+          "downloadURL": "https://f000.backblazeb2.com/file/altstore/apps/clip/1_0.ipa",
+          "size": 445056,
+          "minOSVersion": "13.5",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ClipboardReader)\n• Devices: iPhone · Minimum iOS 13.5\n• Installs as: com.rileytestut.Clip\n• Size: 445 KB\n──────────\nClip is a clipboard manager that keeps saving text, URLs, and images even while running in the background, so you don't have to open an app before…"
         }
       ],
       "version": "1.1",
@@ -177,6 +195,24 @@
           "size": 601183,
           "minOSVersion": "15.0",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (ClipBoard, ClipboardReader)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.rileytestut.Clip.Beta\n• Size: 601 KB\n──────────\nClip is a clipboard manager that keeps saving text, URLs, and images even while running in the background, so you never lose something you copied…"
+        },
+        {
+          "version": "1.1b1",
+          "buildVersion": "8",
+          "date": "2020-06-17",
+          "downloadURL": "https://f000.backblazeb2.com/file/altstore/apps/clip/1_1_b1.ipa",
+          "size": 502396,
+          "minOSVersion": "13.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (ClipBoard, ClipboardReader)\n• Devices: iPhone · Minimum iOS 13.0\n• Installs as: com.rileytestut.Clip.Beta\n• Size: 502 KB\n──────────\nClip is a clipboard manager for iOS that keeps monitoring in the background, so copied text, URLs, and images are saved automatically without…"
+        },
+        {
+          "version": "1.0b",
+          "buildVersion": "4",
+          "date": "2019-01-24",
+          "downloadURL": "https://f000.backblazeb2.com/file/altstore/clip-beta.ipa",
+          "size": 462771,
+          "minOSVersion": "12.2",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ClipboardReader)\n• Devices: iPhone · Minimum iOS 12.2\n• Installs as: com.rileytestut.Clip.Beta\n• Size: 463 KB\n──────────\nClip is a clipboard manager that keeps saving text, URLs, and images even while running in the background, so you never lose something you copied…"
         }
       ],
       "version": "1.2b",
@@ -246,6 +282,36 @@
       "size": 19728572,
       "minOSVersion": "12.2",
       "fullDate": "20210311000000",
+      "type": 1
+    },
+    {
+      "name": "Delta Lite Beta",
+      "bundleIdentifier": "com.rileytestut.Delta.Lite.Beta",
+      "bundleID": "com.rileytestut.Delta.Lite.Beta",
+      "developerName": "Riley Testut",
+      "subtitle": "Delta Lite is a lightweight emulator that plays NES and Game Boy Color games on iPhone. This beta build adds GBC support alongside NES, and it is…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 12.2\n• Installs as: com.rileytestut.Delta.Lite.Beta\n• Size: 17 MB\n──────────\nDelta Lite is a lightweight emulator that plays NES and Game Boy Color games on iPhone. This beta build adds GBC support alongside NES, and it is distributed through AltStore Classic and SideStore rather than the App Store.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://user-images.githubusercontent.com/705880/63391976-4d311700-c37a-11e9-91a8-4fb0c454413d.png",
+      "icon": "https://user-images.githubusercontent.com/705880/63391976-4d311700-c37a-11e9-91a8-4fb0c454413d.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0b",
+          "buildVersion": "13",
+          "date": "2019-09-25",
+          "downloadURL": "https://f000.backblazeb2.com/file/altstore/delta-lite-beta.ipa",
+          "size": 16509767,
+          "minOSVersion": "12.2",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 12.2\n• Installs as: com.rileytestut.Delta.Lite.Beta\n• Size: 17 MB\n──────────\nDelta Lite is a lightweight emulator that plays NES and Game Boy Color games on iPhone. This beta build adds GBC support alongside NES, and it is…"
+        }
+      ],
+      "version": "1.0b",
+      "versionDate": "2019-09-25",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 12.2\n• Installs as: com.rileytestut.Delta.Lite.Beta\n• Size: 17 MB\n──────────\nDelta Lite is a lightweight emulator that plays NES and Game Boy Color games on iPhone. This beta build adds GBC support alongside NES, and it is…",
+      "downloadURL": "https://f000.backblazeb2.com/file/altstore/delta-lite-beta.ipa",
+      "size": 16509767,
+      "minOSVersion": "12.2",
+      "fullDate": "20190925000000",
       "type": 1
     }
   ]

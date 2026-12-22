@@ -1,0 +1,45 @@
+{
+  "name": "StikDebug Team",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-stikdebug",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-stikdebug.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-stikdebug.png",
+  "website": "https://github.com/StikDebug",
+  "META": {
+    "repoName": "StikDebug Team",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-stikdebug.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "StikDebug",
+      "bundleIdentifier": "com.stik.stikdebug",
+      "bundleID": "com.stik.stikdebug",
+      "developerName": "StikDebug Team",
+      "subtitle": "StikDebug is an on-device debugger and developer toolbox for iOS 17.4 and later, built on idevice. It requires LocalDevVPN, and it can't be used…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (KeepAliveWidget)\n• Devices: iPhone, iPad · Minimum iOS 17.4\n• Installs as: com.stik.stikdebug\n• Size: 17 MB\n──────────\nStikDebug is an on-device debugger and developer toolbox for iOS 17.4 and later, built on idevice. It requires LocalDevVPN, and it can't be used natively inside LiveContainer to enable JIT for that same LiveContainer.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://github.com/StikDebug/StikDebug/blob/main/assets/StikDebug.png?raw=true",
+      "icon": "https://github.com/StikDebug/StikDebug/blob/main/assets/StikDebug.png?raw=true",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "3.4.0",
+          "buildVersion": "1",
+          "date": "2026-12-16",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+          "size": 17399661,
+          "minOSVersion": "17.4",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (KeepAliveWidget)\n• Devices: iPhone, iPad · Minimum iOS 17.4\n• Installs as: com.stik.stikdebug\n• Size: 17 MB\n──────────\nStikDebug is an on-device debugger and developer toolbox for iOS 17.4 and later, built on idevice. It requires LocalDevVPN, and it can't be used…"
+        }
+      ],
+      "version": "3.4.0",
+      "versionDate": "2026-12-16",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (KeepAliveWidget)\n• Devices: iPhone, iPad · Minimum iOS 17.4\n• Installs as: com.stik.stikdebug\n• Size: 17 MB\n──────────\nStikDebug is an on-device debugger and developer toolbox for iOS 17.4 and later, built on idevice. It requires LocalDevVPN, and it can't be used…",
+      "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+      "size": 17399661,
+      "minOSVersion": "17.4",
+      "fullDate": "20261216000000",
+      "type": 1
+    }
+  ]
+}

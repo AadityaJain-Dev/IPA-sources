@@ -1,0 +1,45 @@
+{
+  "name": "deretame (breeze-project-org)",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-breeze-project-org",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-breeze-project-org.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-breeze-project-org.png",
+  "website": "https://github.com/breeze-project-org",
+  "META": {
+    "repoName": "deretame (breeze-project-org)",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-breeze-project-org.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Breeze",
+      "bundleIdentifier": "com.zephyr.breeze",
+      "bundleID": "com.zephyr.breeze",
+      "developerName": "deretame",
+      "subtitle": "Breeze is a cross-platform manga reader built with Flutter, where manga sources are added as plugins through a built-in plugin store. It also…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.zephyr.breeze\n• Size: 29 MB\n──────────\nBreeze is a cross-platform manga reader built with Flutter, where manga sources are added as plugins through a built-in plugin store. It also supports local and cloud favorites for keeping track of what you read.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Breeze/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Breeze/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "3.1.4",
+          "buildVersion": "2227",
+          "date": "2026-12-14",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-iOS-v3.1.4.ipa",
+          "size": 29177806,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.zephyr.breeze\n• Size: 29 MB\n──────────\nBreeze is a cross-platform manga reader built with Flutter, where manga sources are added as plugins through a built-in plugin store. It also…"
+        }
+      ],
+      "version": "3.1.4",
+      "versionDate": "2026-12-14",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.zephyr.breeze\n• Size: 29 MB\n──────────\nBreeze is a cross-platform manga reader built with Flutter, where manga sources are added as plugins through a built-in plugin store. It also…",
+      "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-iOS-v3.1.4.ipa",
+      "size": 29177806,
+      "minOSVersion": "15.0",
+      "fullDate": "20261214000000",
+      "type": 1
+    }
+  ]
+}

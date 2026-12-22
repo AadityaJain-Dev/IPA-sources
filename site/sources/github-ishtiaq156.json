@@ -1,0 +1,45 @@
+{
+  "name": "ishtiaq156",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-ishtiaq156",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-ishtiaq156.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-ishtiaq156.jpg",
+  "website": "https://github.com/ishtiaq156",
+  "META": {
+    "repoName": "ishtiaq156",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-ishtiaq156.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Stats",
+      "bundleIdentifier": "com.ishtiaqsyed.StatsForIOS",
+      "bundleID": "com.ishtiaqsyed.StatsForIOS",
+      "developerName": "ishtiaq156",
+      "subtitle": "Stats shows your Mac's system activity on your iPhone over a local encrypted connection. It pairs a lightweight Mac companion with a native…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 17.0\n• Installs as: com.ishtiaqsyed.StatsForIOS\n• Size: 3 MB\n──────────\nStats shows your Mac's system activity on your iPhone over a local encrypted connection. It pairs a lightweight Mac companion with a native, local-first mobile dashboard for monitoring CPU, memory, and other live stats.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Stats/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Stats/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.3.18",
+          "buildVersion": "21",
+          "date": "2026-11-18",
+          "downloadURL": "https://github.com/ishtiaq156/stats/releases/download/v0.3.27/Stats-v0.3.18-iOS.ipa",
+          "size": 2881745,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 17.0\n• Installs as: com.ishtiaqsyed.StatsForIOS\n• Size: 3 MB\n──────────\nStats shows your Mac's system activity on your iPhone over a local encrypted connection. It pairs a lightweight Mac companion with a native…"
+        }
+      ],
+      "version": "0.3.18",
+      "versionDate": "2026-11-18",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 17.0\n• Installs as: com.ishtiaqsyed.StatsForIOS\n• Size: 3 MB\n──────────\nStats shows your Mac's system activity on your iPhone over a local encrypted connection. It pairs a lightweight Mac companion with a native…",
+      "downloadURL": "https://github.com/ishtiaq156/stats/releases/download/v0.3.27/Stats-v0.3.18-iOS.ipa",
+      "size": 2881745,
+      "minOSVersion": "17.0",
+      "fullDate": "20261118000000",
+      "type": 1
+    }
+  ]
+}

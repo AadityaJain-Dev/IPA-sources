@@ -1,13 +1,13 @@
 {
   "name": "@ipa_dark",
   "identifier": "io.github.aadityajain-dev.ipa-sources.ipa-dark",
-  "subtitle": "Telegram channel · split from Alan's Gigantic Repo",
+  "subtitle": "Telegram channel",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/ipa-dark.json",
-  "iconURL": "https://fastsign.dev/icon.png",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/ipa-dark.jpg",
   "website": "https://t.me/ipa_dark",
   "META": {
     "repoName": "@ipa_dark",
-    "repoIcon": "https://fastsign.dev/icon.png"
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/ipa-dark.jpg"
   },
   "news": [],
   "apps": [

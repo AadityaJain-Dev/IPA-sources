@@ -1,0 +1,45 @@
+{
+  "name": "Reddit Development Team (level3tjg)",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-level3tjg",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-level3tjg.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-level3tjg.png",
+  "website": "https://github.com/level3tjg",
+  "META": {
+    "repoName": "Reddit Development Team (level3tjg)",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-level3tjg.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Reddit RedditFilter",
+      "bundleIdentifier": "com.reddit.Reddit",
+      "bundleID": "com.reddit.Reddit",
+      "developerName": "Reddit Development Team",
+      "subtitle": "RedditPlus is a modified Reddit build with RedditFilter and RedditSideloadFix injected, adding content filtering and sideload fixes to the app…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: RedditFilter, RedditSideloadFix\n• Extensions: 4 (NotificationServiceExtension, RedditIntents, RedditWidgetsExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.reddit.Reddit\n• Size: 127 MB\n──────────\nRedditPlus is a modified Reddit build with RedditFilter and RedditSideloadFix injected, adding content filtering and sideload fixes to the app. Riskkit is also bundled, though its purpose isn't documented.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://cdn.omnidev.org/unnamed_7-7v.png",
+      "icon": "https://cdn.omnidev.org/unnamed_7-7v.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2024.26.0",
+          "buildVersion": "614809",
+          "date": "2024-09-26",
+          "downloadURL": "https://github.com/level3tjg/RedditFilter/releases/download/v2024.26.0-1.1.6/RedditFilter_2024.26.0-1.1.6.ipa",
+          "size": 126529082,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: RedditFilter, RedditSideloadFix\n• Extensions: 4 (NotificationServiceExtension, RedditIntents, RedditWidgetsExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.reddit.Reddit\n• Size: 127 MB\n──────────\nRedditPlus is a modified Reddit build with RedditFilter and RedditSideloadFix injected, adding content filtering and sideload fixes to the app…"
+        }
+      ],
+      "version": "2024.26.0",
+      "versionDate": "2024-09-26",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: RedditFilter, RedditSideloadFix\n• Extensions: 4 (NotificationServiceExtension, RedditIntents, RedditWidgetsExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.reddit.Reddit\n• Size: 127 MB\n──────────\nRedditPlus is a modified Reddit build with RedditFilter and RedditSideloadFix injected, adding content filtering and sideload fixes to the app…",
+      "downloadURL": "https://github.com/level3tjg/RedditFilter/releases/download/v2024.26.0-1.1.6/RedditFilter_2024.26.0-1.1.6.ipa",
+      "size": 126529082,
+      "minOSVersion": "15.0",
+      "fullDate": "20240926000000",
+      "type": 1
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "name": "Kianuni",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-kianuni",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-kianuni.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-kianuni.png",
+  "website": "https://github.com/Kianuni",
+  "META": {
+    "repoName": "Kianuni",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-kianuni.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Erosion-CN",
+      "bundleIdentifier": "com.jbdotparty.Erosion",
+      "bundleID": "com.jbdotparty.Erosion",
+      "developerName": "Kianuni",
+      "subtitle": "Erosion is a MobileGestalt toolbox for iOS and iPadOS, letting you inspect and modify system configuration values. This Simplified Chinese build…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.jbdotparty.Erosion\n• Size: 7 MB\n──────────\nErosion is a MobileGestalt toolbox for iOS and iPadOS, letting you inspect and modify system configuration values. This Simplified Chinese build strengthens the write and backup flow for iOS and iPadOS 27.x, with partial support for 26.x. Re-signing requires at least one App Group entitlement.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Erosion-CN/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Erosion-CN/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0.11",
+          "buildVersion": "36",
+          "date": "2026-12-16",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
+          "size": 7104594,
+          "minOSVersion": "26.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.jbdotparty.Erosion\n• Size: 7 MB\n──────────\nErosion is a MobileGestalt toolbox for iOS and iPadOS, letting you inspect and modify system configuration values. This Simplified Chinese build…"
+        }
+      ],
+      "version": "1.0.11",
+      "versionDate": "2026-12-16",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.jbdotparty.Erosion\n• Size: 7 MB\n──────────\nErosion is a MobileGestalt toolbox for iOS and iPadOS, letting you inspect and modify system configuration values. This Simplified Chinese build…",
+      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
+      "size": 7104594,
+      "minOSVersion": "26.0",
+      "fullDate": "20261216000000",
+      "type": 1
+    },
+    {
+      "name": "WQGuard",
+      "bundleIdentifier": "com.wqguard.app",
+      "bundleID": "com.wqguard.app",
+      "developerName": "Kianuni",
+      "subtitle": "WQGuard is a security tool that detects sandbox escapes, audits Mach-O binaries, and checks firmware against known CVEs. It is built for iOS 26.2…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.wqguard.app\n• Size: 3 MB\n──────────\nWQGuard is a security tool that detects sandbox escapes, audits Mach-O binaries, and checks firmware against known CVEs. It is built for iOS 26.2 and later, including iOS 27.x, and runs with no external dependencies.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQGuard/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQGuard/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.3.7",
+          "buildVersion": "28",
+          "date": "2026-12-14",
+          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.7/WQGuard_v1.3.7.ipa",
+          "size": 2790172,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.wqguard.app\n• Size: 3 MB\n──────────\nWQGuard is a security tool that detects sandbox escapes, audits Mach-O binaries, and checks firmware against known CVEs. It is built for iOS 26.2…"
+        }
+      ],
+      "version": "1.3.7",
+      "versionDate": "2026-12-14",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.wqguard.app\n• Size: 3 MB\n──────────\nWQGuard is a security tool that detects sandbox escapes, audits Mach-O binaries, and checks firmware against known CVEs. It is built for iOS 26.2…",
+      "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.7/WQGuard_v1.3.7.ipa",
+      "size": 2790172,
+      "minOSVersion": "16.0",
+      "fullDate": "20261214000000",
+      "type": 1
+    },
+    {
+      "name": "Camlo",
+      "bundleIdentifier": "com.kianuni.Camlo",
+      "bundleID": "com.kianuni.Camlo",
+      "developerName": "Kianuni",
+      "subtitle": "Camlo is a native iOS and iPadOS lock screen studio for animated, sliding wallpapers with 120Hz live preview, gyroscope 3D parallax, day and night…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.kianuni.Camlo\n• Size: 10 MB\n──────────\nCamlo is a native iOS and iPadOS lock screen studio for animated, sliding wallpapers with 120Hz live preview, gyroscope 3D parallax, day and night pairs, AI subject cutouts over the clock, and seamless video or Live Photo loops. It writes straight to your lock screen with no computer.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Camlo/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Camlo/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.3.5",
+          "buildVersion": "28",
+          "date": "2026-12-12",
+          "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.5/Camlo_v1.3.5_Bilingual.ipa",
+          "size": 9566762,
+          "minOSVersion": "26.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.kianuni.Camlo\n• Size: 10 MB\n──────────\nCamlo is a native iOS and iPadOS lock screen studio for animated, sliding wallpapers with 120Hz live preview, gyroscope 3D parallax, day and night…"
+        }
+      ],
+      "version": "1.3.5",
+      "versionDate": "2026-12-12",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.kianuni.Camlo\n• Size: 10 MB\n──────────\nCamlo is a native iOS and iPadOS lock screen studio for animated, sliding wallpapers with 120Hz live preview, gyroscope 3D parallax, day and night…",
+      "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.5/Camlo_v1.3.5_Bilingual.ipa",
+      "size": 9566762,
+      "minOSVersion": "26.0",
+      "fullDate": "20261212000000",
+      "type": 1
+    }
+  ]
+}

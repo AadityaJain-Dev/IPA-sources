@@ -1,0 +1,45 @@
+{
+  "name": "AsrielXuwu",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-asrielxuwu",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-asrielxuwu.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-asrielxuwu.png",
+  "website": "https://github.com/AsrielXuwu",
+  "META": {
+    "repoName": "AsrielXuwu",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-asrielxuwu.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Swift C001APK",
+      "bundleIdentifier": "app.asxw.s001.ios",
+      "bundleID": "app.asxw.s001.ios",
+      "developerName": "AsrielXuwu",
+      "subtitle": "A third-party Coolapk client built natively in SwiftUI, covering feeds, private messages, favorites sync and keyword filtering. This build adds a…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.1\n• Installs as: app.asxw.s001.ios\n• Size: 11 MB\n──────────\nA third-party Coolapk client built natively in SwiftUI, covering feeds, private messages, favorites sync and keyword filtering. This build adds a Liquid Glass interface plus Live and HDR image support.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swift-C001APK/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swift-C001APK/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "3.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v3.0.0/Swift-C001APK-v3.0.0-unsigned.ipa",
+          "size": 11329022,
+          "minOSVersion": "26.1",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.1\n• Installs as: app.asxw.s001.ios\n• Size: 11 MB\n──────────\nA third-party Coolapk client built natively in SwiftUI, covering feeds, private messages, favorites sync and keyword filtering. This build adds a…"
+        }
+      ],
+      "version": "3.0.0",
+      "versionDate": "2026-12-22",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.1\n• Installs as: app.asxw.s001.ios\n• Size: 11 MB\n──────────\nA third-party Coolapk client built natively in SwiftUI, covering feeds, private messages, favorites sync and keyword filtering. This build adds a…",
+      "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v3.0.0/Swift-C001APK-v3.0.0-unsigned.ipa",
+      "size": 11329022,
+      "minOSVersion": "26.1",
+      "fullDate": "20261222000000",
+      "type": 1
+    }
+  ]
+}

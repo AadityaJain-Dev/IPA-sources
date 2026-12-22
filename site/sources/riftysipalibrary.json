@@ -1,13 +1,13 @@
 {
   "name": "@riftysIPAlibrary",
   "identifier": "io.github.aadityajain-dev.ipa-sources.riftysipalibrary",
-  "subtitle": "Telegram channel · split from Alan's Gigantic Repo",
+  "subtitle": "Telegram channel",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/riftysipalibrary.json",
-  "iconURL": "https://fastsign.dev/icon.png",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/riftysipalibrary.jpg",
   "website": "https://t.me/riftysIPAlibrary",
   "META": {
     "repoName": "@riftysIPAlibrary",
-    "repoIcon": "https://fastsign.dev/icon.png"
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/riftysipalibrary.jpg"
   },
   "news": [],
   "apps": [

@@ -1,0 +1,45 @@
+{
+  "name": "T-Pau",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-t-pau",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-t-pau.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-t-pau.png",
+  "website": "https://github.com/T-Pau",
+  "META": {
+    "repoName": "T-Pau",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-t-pau.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Ready (iPad)",
+      "bundleIdentifier": "at.spiderlab.c64",
+      "bundleID": "at.spiderlab.c64",
+      "developerName": "T-Pau",
+      "subtitle": "Ready is an open source emulator for 8-bit home computers like the Commodore 64, VIC-20, Plus/4 and ZX Spectrum, with preliminary support for the…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPad · Minimum iOS 13.4\n• Installs as: at.spiderlab.c64\n• Size: 64 MB\n⚠ Not made for iPhone\n──────────\nReady is an open source emulator for 8-bit home computers like the Commodore 64, VIC-20, Plus/4 and ZX Spectrum, with preliminary support for the Atari XL, Commodore 128 and Commander X16. It emulates real hardware rather than abstract settings, including authentic software keyboards and disk drive sounds.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://i.imgur.com/S9WS2C2.png",
+      "icon": "https://i.imgur.com/S9WS2C2.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.6",
+          "buildVersion": "1",
+          "date": "2020-07-08",
+          "downloadURL": "https://github.com/T-Pau/Ready/releases/download/release-1.6/Ready-1.6.ipa",
+          "size": 63972294,
+          "minOSVersion": "13.4",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPad · Minimum iOS 13.4\n• Installs as: at.spiderlab.c64\n• Size: 64 MB\n⚠ Not made for iPhone\n──────────\nReady is an open source emulator for 8-bit home computers like the Commodore 64, VIC-20, Plus/4 and ZX Spectrum, with preliminary support for the…"
+        }
+      ],
+      "version": "1.6",
+      "versionDate": "2020-07-08",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPad · Minimum iOS 13.4\n• Installs as: at.spiderlab.c64\n• Size: 64 MB\n⚠ Not made for iPhone\n──────────\nReady is an open source emulator for 8-bit home computers like the Commodore 64, VIC-20, Plus/4 and ZX Spectrum, with preliminary support for the…",
+      "downloadURL": "https://github.com/T-Pau/Ready/releases/download/release-1.6/Ready-1.6.ipa",
+      "size": 63972294,
+      "minOSVersion": "13.4",
+      "fullDate": "20200708000000",
+      "type": 1
+    }
+  ]
+}

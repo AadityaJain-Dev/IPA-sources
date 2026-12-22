@@ -1,0 +1,45 @@
+{
+  "name": "Ceylo",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-ceylo",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-ceylo.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-ceylo.jpg",
+  "website": "https://github.com/Ceylo",
+  "META": {
+    "repoName": "Ceylo",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-ceylo.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Fur Affinity",
+      "bundleIdentifier": "ceylo.FurAffinity",
+      "bundleID": "ceylo.FurAffinity",
+      "developerName": "Ceylo",
+      "subtitle": "A native iOS client for Fur Affinity, letting you browse submissions from artists you follow, favorite and comment, read journals, and check notes…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 17.4\n• Installs as: ceylo.FurAffinity\n• Size: 20 MB\n──────────\nA native iOS client for Fur Affinity, letting you browse submissions from artists you follow, favorite and comment, read journals, and check notes and notifications. It is an open source project that signs in with your own furaffinity.net account.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://get.furaffinity.app/altstore/AppIconLG.heic",
+      "icon": "https://get.furaffinity.app/altstore/AppIconLG.heic",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.16.3",
+          "buildVersion": "1",
+          "date": "2026-11-19",
+          "downloadURL": "https://github.com/Ceylo/FurAffinityApp/releases/download/1.16.3/FurAffinity-1.16.3-516ef13.ipa",
+          "size": 20217707,
+          "minOSVersion": "17.4",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 17.4\n• Installs as: ceylo.FurAffinity\n• Size: 20 MB\n──────────\nA native iOS client for Fur Affinity, letting you browse submissions from artists you follow, favorite and comment, read journals, and check notes…"
+        }
+      ],
+      "version": "1.16.3",
+      "versionDate": "2026-11-19",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 17.4\n• Installs as: ceylo.FurAffinity\n• Size: 20 MB\n──────────\nA native iOS client for Fur Affinity, letting you browse submissions from artists you follow, favorite and comment, read journals, and check notes…",
+      "downloadURL": "https://github.com/Ceylo/FurAffinityApp/releases/download/1.16.3/FurAffinity-1.16.3-516ef13.ipa",
+      "size": 20217707,
+      "minOSVersion": "17.4",
+      "fullDate": "20261119000000",
+      "type": 1
+    }
+  ]
+}

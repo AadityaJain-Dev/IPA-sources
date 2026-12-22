@@ -1,0 +1,45 @@
+{
+  "name": "Unofficial Mindustry repository (sonphantrung)",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-sonphantrung",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-sonphantrung.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-sonphantrung.png",
+  "website": "https://github.com/sonphantrung",
+  "META": {
+    "repoName": "Unofficial Mindustry repository (sonphantrung)",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-sonphantrung.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Mindustry",
+      "bundleIdentifier": "io.anuke.mindustry.be",
+      "bundleID": "io.anuke.mindustry.be",
+      "developerName": "Unofficial Mindustry repository",
+      "subtitle": "Mindustry is a factory-building strategy game that blends tower defense and RTS elements, tasking you with building supply chains, producing…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.0.0\n• Installs as: io.anuke.mindustry.be\n• Size: 118 MB\n──────────\nMindustry is a factory-building strategy game that blends tower defense and RTS elements, tasking you with building supply chains, producing materials, and commanding units to defend your core from waves of enemies. It includes cross-platform multiplayer co-op and team PvP.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://connect.sidestore.io/public/apps/io.anuke.mindustry.be/icon.png",
+      "icon": "https://connect.sidestore.io/public/apps/io.anuke.mindustry.be/icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "7.20021.0",
+          "buildVersion": "41",
+          "date": "2025-01-07",
+          "downloadURL": "https://github.com/sonphantrung/MindustryiOS-Compiler/releases/download/20021/IOSLauncher.ipa",
+          "size": 118182344,
+          "minOSVersion": "9.0.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.0.0\n• Installs as: io.anuke.mindustry.be\n• Size: 118 MB\n──────────\nMindustry is a factory-building strategy game that blends tower defense and RTS elements, tasking you with building supply chains, producing…"
+        }
+      ],
+      "version": "7.20021.0",
+      "versionDate": "2025-01-07",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.0.0\n• Installs as: io.anuke.mindustry.be\n• Size: 118 MB\n──────────\nMindustry is a factory-building strategy game that blends tower defense and RTS elements, tasking you with building supply chains, producing…",
+      "downloadURL": "https://github.com/sonphantrung/MindustryiOS-Compiler/releases/download/20021/IOSLauncher.ipa",
+      "size": 118182344,
+      "minOSVersion": "9.0.0",
+      "fullDate": "20250107000000",
+      "type": 1
+    }
+  ]
+}

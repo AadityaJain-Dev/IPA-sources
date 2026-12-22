@@ -1,13 +1,13 @@
 {
   "name": "@Sa1y0miii",
   "identifier": "io.github.aadityajain-dev.ipa-sources.sa1y0miii",
-  "subtitle": "Telegram channel · split from Alan's Gigantic Repo",
+  "subtitle": "Telegram channel",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/sa1y0miii.json",
-  "iconURL": "https://fastsign.dev/icon.png",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/sa1y0miii.jpg",
   "website": "https://t.me/Sa1y0miii",
   "META": {
     "repoName": "@Sa1y0miii",
-    "repoIcon": "https://fastsign.dev/icon.png"
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/sa1y0miii.jpg"
   },
   "news": [],
   "apps": [

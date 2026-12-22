@@ -1,0 +1,45 @@
+{
+  "name": "zhosix",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-zhosix",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-zhosix.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-zhosix.jpg",
+  "website": "https://github.com/zhosix",
+  "META": {
+    "repoName": "zhosix",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-zhosix.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "LiquidGlassHelper",
+      "bundleIdentifier": "com.zhosix.glass",
+      "bundleID": "com.zhosix.glass",
+      "developerName": "zhosix",
+      "subtitle": "LiquidGlassHelper turns on the Liquid Glass interface in WeChat, QQ, X, Weibo, Taobao, Xiaohongshu, Bilibili, Dianping and TikTok on regular…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 17.0\n• Installs as: com.zhosix.glass\n• Size: 2 MB\n──────────\nLiquidGlassHelper turns on the Liquid Glass interface in WeChat, QQ, X, Weibo, Taobao, Xiaohongshu, Bilibili, Dianping and TikTok on regular iPhones. It only edits each app's local experimental and rollout settings, with no injection, re-signing or jailbreak, and requires iOS 26 or later.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiquidGlassHelper/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiquidGlassHelper/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0.6",
+          "buildVersion": "7",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.6/LiquidGlassHelper-1.0.6.ipa",
+          "size": 1959221,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 17.0\n• Installs as: com.zhosix.glass\n• Size: 2 MB\n──────────\nLiquidGlassHelper turns on the Liquid Glass interface in WeChat, QQ, X, Weibo, Taobao, Xiaohongshu, Bilibili, Dianping and TikTok on regular…"
+        }
+      ],
+      "version": "1.0.6",
+      "versionDate": "2026-12-22",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 17.0\n• Installs as: com.zhosix.glass\n• Size: 2 MB\n──────────\nLiquidGlassHelper turns on the Liquid Glass interface in WeChat, QQ, X, Weibo, Taobao, Xiaohongshu, Bilibili, Dianping and TikTok on regular…",
+      "downloadURL": "https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.6/LiquidGlassHelper-1.0.6.ipa",
+      "size": 1959221,
+      "minOSVersion": "17.0",
+      "fullDate": "20261222000000",
+      "type": 1
+    }
+  ]
+}

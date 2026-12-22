@@ -1,0 +1,63 @@
+{
+  "name": "Odyssey Team",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-odyssey-team",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-odyssey-team.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-odyssey-team.png",
+  "website": "https://github.com/Odyssey-Team",
+  "META": {
+    "repoName": "Odyssey Team",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-odyssey-team.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Taurine",
+      "bundleIdentifier": "org.coolstar.taurine",
+      "bundleID": "org.coolstar.taurine",
+      "developerName": "Odyssey Team",
+      "subtitle": "Taurine is a jailbreak tool for iOS 14.0 through 14.8.1, built on the Procursus bootstrap and Libhooker injection system. It lets you install tweaks…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: org.coolstar.taurine\n• Size: 32 MB\n──────────\nTaurine is a jailbreak tool for iOS 14.0 through 14.8.1, built on the Procursus bootstrap and Libhooker injection system. It lets you install tweaks and run unsandboxed code on supported devices.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://taurine.app/assets/images/icon.png",
+      "icon": "https://taurine.app/assets/images/icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.1.7-3",
+          "buildVersion": "1",
+          "date": "2023-09-23",
+          "downloadURL": "https://github.com/Odyssey-Team/Taurine/releases/download/1.1.7-3/Taurine.1.1.7-3.ipa",
+          "size": 32244737,
+          "minOSVersion": "14.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: org.coolstar.taurine\n• Size: 32 MB\n──────────\nTaurine is a jailbreak tool for iOS 14.0 through 14.8.1, built on the Procursus bootstrap and Libhooker injection system. It lets you install tweaks…"
+        },
+        {
+          "version": "1.1.7b1",
+          "buildVersion": "1",
+          "date": "2023-08-23",
+          "downloadURL": "https://github.com/Odyssey-Team/Taurine/releases/download/1.1.7b1/Taurine_1.1.7b1.ipa",
+          "size": 32214714,
+          "minOSVersion": "14.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: org.coolstar.taurine\n• Size: 32 MB\n──────────\nTaurine is a jailbreak tool for iOS 14.0 through 14.8.1, built on Procursus and Libhooker. It lets you install tweaks and run a package manager on…"
+        },
+        {
+          "version": "1.1.6",
+          "buildVersion": "1",
+          "date": "2022-04-20",
+          "downloadURL": "https://github.com/Odyssey-Team/Taurine/releases/download/1.1.6/Taurine-1.1.6.ipa",
+          "size": 31938370,
+          "minOSVersion": "14.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: org.coolstar.taurine\n• Size: 32 MB\n──────────\nTaurine is a jailbreak tool for iOS 14.0 through 14.8.1, built on Procursus and Libhooker. It lets you install tweaks and run a package manager on…"
+        }
+      ],
+      "version": "1.1.7-3",
+      "versionDate": "2023-09-23",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: org.coolstar.taurine\n• Size: 32 MB\n──────────\nTaurine is a jailbreak tool for iOS 14.0 through 14.8.1, built on the Procursus bootstrap and Libhooker injection system. It lets you install tweaks…",
+      "downloadURL": "https://github.com/Odyssey-Team/Taurine/releases/download/1.1.7-3/Taurine.1.1.7-3.ipa",
+      "size": 32244737,
+      "minOSVersion": "14.0",
+      "fullDate": "20230923000000",
+      "type": 1
+    }
+  ]
+}

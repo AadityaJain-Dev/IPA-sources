@@ -1,0 +1,45 @@
+{
+  "name": "iam567",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-iam567",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-iam567.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-iam567.png",
+  "website": "https://github.com/iam567",
+  "META": {
+    "repoName": "iam567",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-iam567.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Rich4Renew",
+      "bundleIdentifier": "pro.areu.rich4",
+      "bundleID": "pro.areu.rich4",
+      "developerName": "iam567",
+      "subtitle": "Rich4Renew is an HD remake of the classic board game Richman 4, rebuilt in Vite and TypeScript and packaged for iOS with Capacitor. Rules are…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: pro.areu.rich4\n• Size: 1.5 GB\n──────────\nRich4Renew is an HD remake of the classic board game Richman 4, rebuilt in Vite and TypeScript and packaged for iOS with Capacitor. Rules are restored from the original game, plus a new Tycoon mode and a Kabukicho map, with iPhone and iPad support.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Rich4Renew/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Rich4Renew/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.4.2",
+          "buildVersion": "66",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/iam567/rich4-renew-app/releases/download/v1.4.2/rich4-1.4.2-unsigned.ipa",
+          "size": 1544522042,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: pro.areu.rich4\n• Size: 1.5 GB\n──────────\nRich4Renew is an HD remake of the classic board game Richman 4, rebuilt in Vite and TypeScript and packaged for iOS with Capacitor. Rules are…"
+        }
+      ],
+      "version": "1.4.2",
+      "versionDate": "2026-12-08",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: pro.areu.rich4\n• Size: 1.5 GB\n──────────\nRich4Renew is an HD remake of the classic board game Richman 4, rebuilt in Vite and TypeScript and packaged for iOS with Capacitor. Rules are…",
+      "downloadURL": "https://github.com/iam567/rich4-renew-app/releases/download/v1.4.2/rich4-1.4.2-unsigned.ipa",
+      "size": 1544522042,
+      "minOSVersion": "15.0",
+      "fullDate": "20261208000000",
+      "type": 1
+    }
+  ]
+}

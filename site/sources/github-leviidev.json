@@ -1,0 +1,75 @@
+{
+  "name": "Leviidev",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-leviidev",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-leviidev.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-leviidev.jpg",
+  "website": "https://github.com/Leviidev",
+  "META": {
+    "repoName": "Leviidev",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-leviidev.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Husk",
+      "bundleIdentifier": "com.husk.app",
+      "bundleID": "com.husk.app",
+      "developerName": "Leviidev",
+      "subtitle": "Husk runs Android apps on iOS: drop in an APK, tap it, and it opens full-screen in a QEMU guest with hardware-accelerated display and audio. It…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libANGLE-shared, libFilePickerFix, libhuskps4, libqemu-aarch64-softmmu\n• Extensions: 2 (HuskDownloadsWidget, HuskJITHelper)\n• Devices: iPhone, iPad · Minimum iOS 15.5\n• Installs as: com.husk.app\n• Size: 142 MB\n──────────\nHusk runs Android apps on iOS: drop in an APK, tap it, and it opens full-screen in a QEMU guest with hardware-accelerated display and audio. It needs JIT and a debugger attached, so your sideloading setup must provide get-task-allow.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Husk/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Husk/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "3.4",
+          "buildVersion": "149",
+          "date": "2026-11-04",
+          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.4/Husk.ipa",
+          "size": 142303569,
+          "minOSVersion": "15.5",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libANGLE-shared, libFilePickerFix, libhuskps4, libqemu-aarch64-softmmu\n• Extensions: 2 (HuskDownloadsWidget, HuskJITHelper)\n• Devices: iPhone, iPad · Minimum iOS 15.5\n• Installs as: com.husk.app\n• Size: 142 MB\n──────────\nHusk runs Android apps on iOS: drop in an APK, tap it, and it opens full-screen in a QEMU guest with hardware-accelerated display and audio. It…"
+        }
+      ],
+      "version": "3.4",
+      "versionDate": "2026-11-04",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: libANGLE-shared, libFilePickerFix, libhuskps4, libqemu-aarch64-softmmu\n• Extensions: 2 (HuskDownloadsWidget, HuskJITHelper)\n• Devices: iPhone, iPad · Minimum iOS 15.5\n• Installs as: com.husk.app\n• Size: 142 MB\n──────────\nHusk runs Android apps on iOS: drop in an APK, tap it, and it opens full-screen in a QEMU guest with hardware-accelerated display and audio. It…",
+      "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.4/Husk.ipa",
+      "size": 142303569,
+      "minOSVersion": "15.5",
+      "fullDate": "20261104000000",
+      "type": 1
+    },
+    {
+      "name": "Fathom",
+      "bundleIdentifier": "app.fathom.emulator",
+      "bundleID": "app.fathom.emulator",
+      "developerName": "Leviidev",
+      "subtitle": "Fathom runs x86-64 Linux programs on iOS by translating instructions to ARM64 via FEXCore. Import a statically linked PIE executable and press Run…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: app.fathom.emulator\n• Size: 1 MB\n──────────\nFathom runs x86-64 Linux programs on iOS by translating instructions to ARM64 via FEXCore. Import a statically linked PIE executable and press Run. Only static PIE binaries work today, with no dynamic linking, 32-bit x86, or threads, and JIT needs StikDebug attached.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fathom/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fathom/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-09-14",
+          "downloadURL": "https://github.com/Leviidev/Fathom/releases/download/v1.0.0/Fathom.ipa",
+          "size": 1175175,
+          "minOSVersion": "18.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: app.fathom.emulator\n• Size: 1 MB\n──────────\nFathom runs x86-64 Linux programs on iOS by translating instructions to ARM64 via FEXCore. Import a statically linked PIE executable and press Run…"
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-09-14",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: app.fathom.emulator\n• Size: 1 MB\n──────────\nFathom runs x86-64 Linux programs on iOS by translating instructions to ARM64 via FEXCore. Import a statically linked PIE executable and press Run…",
+      "downloadURL": "https://github.com/Leviidev/Fathom/releases/download/v1.0.0/Fathom.ipa",
+      "size": 1175175,
+      "minOSVersion": "18.0",
+      "fullDate": "20260914000000",
+      "type": 1
+    }
+  ]
+}

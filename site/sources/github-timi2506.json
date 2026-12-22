@@ -1,0 +1,135 @@
+{
+  "name": "timi2506",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-timi2506",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-timi2506.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-timi2506.jpg",
+  "website": "https://github.com/timi2506",
+  "META": {
+    "repoName": "timi2506",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-timi2506.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Haptics",
+      "bundleIdentifier": "com.timi2506.haptics",
+      "bundleID": "com.timi2506.haptics",
+      "developerName": "timi2506",
+      "subtitle": "Haptics is a small developer tool for testing the haptic feedback options offered by the HapticEase Swift package. It lets you try each haptic, copy…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: __preview, haptics.debug\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16\n• Installs as: com.timi2506.haptics\n• Size: 4 MB\n──────────\nHaptics is a small developer tool for testing the haptic feedback options offered by the HapticEase Swift package. It lets you try each haptic, copy the matching code, and follow a short guide for adding the package to your own project.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://github.com/WhySooooFurious/Ultimate-Sideloading-Guide/blob/main/raw-files/App%20Icons/Haptics.png?raw=true",
+      "icon": "https://github.com/WhySooooFurious/Ultimate-Sideloading-Guide/blob/main/raw-files/App%20Icons/Haptics.png?raw=true",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-07-09",
+          "downloadURL": "https://github.com/timi2506/swiftui-haptics-helper/releases/download/1.0.0/haptics-1.0.0.ipa",
+          "size": 3957713,
+          "minOSVersion": "16",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: __preview, haptics.debug\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16\n• Installs as: com.timi2506.haptics\n• Size: 4 MB\n──────────\nHaptics is a small developer tool for testing the haptic feedback options offered by the HapticEase Swift package. It lets you try each haptic, copy…"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-07-09",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: __preview, haptics.debug\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16\n• Installs as: com.timi2506.haptics\n• Size: 4 MB\n──────────\nHaptics is a small developer tool for testing the haptic feedback options offered by the HapticEase Swift package. It lets you try each haptic, copy…",
+      "downloadURL": "https://github.com/timi2506/swiftui-haptics-helper/releases/download/1.0.0/haptics-1.0.0.ipa",
+      "size": 3957713,
+      "minOSVersion": "16",
+      "fullDate": "20260709000000",
+      "type": 1
+    },
+    {
+      "name": "macOS Icons",
+      "bundleIdentifier": "com.timi2506.macOS-Icons",
+      "bundleID": "com.timi2506.macOS-Icons",
+      "developerName": "timi2506",
+      "subtitle": "A SwiftUI app for quickly searching, browsing, and sharing or downloading macOS icons from macOSicons.com. It runs on iOS 16 and later, and also…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: __preview, macOS-Icons.debug\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16\n• Installs as: com.timi2506.macOS-Icons\n• Size: 2 MB\n──────────\nA SwiftUI app for quickly searching, browsing, and sharing or downloading macOS icons from macOSicons.com. It runs on iOS 16 and later, and also requires macOS 13 or higher.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://github.com/WhySooooFurious/Ultimate-Sideloading-Guide/blob/main/raw-files/App%20Icons/macOS-Icons.png?raw=true",
+      "icon": "https://github.com/WhySooooFurious/Ultimate-Sideloading-Guide/blob/main/raw-files/App%20Icons/macOS-Icons.png?raw=true",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-07-09",
+          "downloadURL": "https://github.com/timi2506/macOS-Icons-SwiftUI/releases/download/1.0/macOS-Icons-iOS-1.0.ipa",
+          "size": 1751164,
+          "minOSVersion": "16",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: __preview, macOS-Icons.debug\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16\n• Installs as: com.timi2506.macOS-Icons\n• Size: 2 MB\n──────────\nA SwiftUI app for quickly searching, browsing, and sharing or downloading macOS icons from macOSicons.com. It runs on iOS 16 and later, and also…"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-07-09",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: __preview, macOS-Icons.debug\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16\n• Installs as: com.timi2506.macOS-Icons\n• Size: 2 MB\n──────────\nA SwiftUI app for quickly searching, browsing, and sharing or downloading macOS icons from macOSicons.com. It runs on iOS 16 and later, and also…",
+      "downloadURL": "https://github.com/timi2506/macOS-Icons-SwiftUI/releases/download/1.0/macOS-Icons-iOS-1.0.ipa",
+      "size": 1751164,
+      "minOSVersion": "16",
+      "fullDate": "20260709000000",
+      "type": 1
+    },
+    {
+      "name": "YT-TV",
+      "bundleIdentifier": "com.timi2506.YT-TV",
+      "bundleID": "com.timi2506.YT-TV",
+      "developerName": "timi2506",
+      "subtitle": "YT-TV brings the YouTube TV interface to iOS by loading it in a WebView with a custom user agent. It is a lightweight wrapper rather than a native…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: YT-TV.debug, __preview\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15\n• Installs as: com.timi2506.YT-TV\n• Size: 173 KB\n──────────\nYT-TV brings the YouTube TV interface to iOS by loading it in a WebView with a custom user agent. It is a lightweight wrapper rather than a native app, so expect the TV layout's quirks on a touchscreen.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://github.com/WhySooooFurious/Ultimate-Sideloading-Guide/blob/main/raw-files/App%20Icons/YT-TV.png?raw=true",
+      "icon": "https://github.com/WhySooooFurious/Ultimate-Sideloading-Guide/blob/main/raw-files/App%20Icons/YT-TV.png?raw=true",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-07-09",
+          "downloadURL": "https://github.com/timi2506/YT-TV-SwiftUI/releases/download/1.0/YT-TV-iOS.ipa",
+          "size": 173031,
+          "minOSVersion": "15",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: YT-TV.debug, __preview\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15\n• Installs as: com.timi2506.YT-TV\n• Size: 173 KB\n──────────\nYT-TV brings the YouTube TV interface to iOS by loading it in a WebView with a custom user agent. It is a lightweight wrapper rather than a native…"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-07-09",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: YT-TV.debug, __preview\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15\n• Installs as: com.timi2506.YT-TV\n• Size: 173 KB\n──────────\nYT-TV brings the YouTube TV interface to iOS by loading it in a WebView with a custom user agent. It is a lightweight wrapper rather than a native…",
+      "downloadURL": "https://github.com/timi2506/YT-TV-SwiftUI/releases/download/1.0/YT-TV-iOS.ipa",
+      "size": 173031,
+      "minOSVersion": "15",
+      "fullDate": "20260709000000",
+      "type": 1
+    },
+    {
+      "name": "Browser",
+      "bundleIdentifier": "com.timi2506.VisionOSBrowser",
+      "bundleID": "com.timi2506.VisionOSBrowser",
+      "developerName": "timi2506",
+      "subtitle": "A lightweight web browser built with SwiftUI and WebView, styled after the visionOS look. It offers a simple, clean browsing experience with a…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Browser.debug, __preview\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15\n• Installs as: com.timi2506.VisionOSBrowser\n• Size: 3 MB\n──────────\nA lightweight web browser built with SwiftUI and WebView, styled after the visionOS look. It offers a simple, clean browsing experience with a spatial-inspired interface.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://github.com/WhySooooFurious/Ultimate-Sideloading-Guide/blob/main/raw-files/App%20Icons/Browser.png?raw=true",
+      "icon": "https://github.com/WhySooooFurious/Ultimate-Sideloading-Guide/blob/main/raw-files/App%20Icons/Browser.png?raw=true",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.5",
+          "buildVersion": "1",
+          "date": "2024-12-10",
+          "downloadURL": "https://github.com/timi2506/Browser/releases/download/0.5/Browser-0.5-beta-iOS.ipa",
+          "size": 3008565,
+          "minOSVersion": "15",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Browser.debug, __preview\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15\n• Installs as: com.timi2506.VisionOSBrowser\n• Size: 3 MB\n──────────\nA lightweight web browser built with SwiftUI and WebView, styled after the visionOS look. It offers a simple, clean browsing experience with a…"
+        }
+      ],
+      "version": "0.5",
+      "versionDate": "2024-12-10",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Browser.debug, __preview\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15\n• Installs as: com.timi2506.VisionOSBrowser\n• Size: 3 MB\n──────────\nA lightweight web browser built with SwiftUI and WebView, styled after the visionOS look. It offers a simple, clean browsing experience with a…",
+      "downloadURL": "https://github.com/timi2506/Browser/releases/download/0.5/Browser-0.5-beta-iOS.ipa",
+      "size": 3008565,
+      "minOSVersion": "15",
+      "fullDate": "20241210000000",
+      "type": 1
+    }
+  ]
+}

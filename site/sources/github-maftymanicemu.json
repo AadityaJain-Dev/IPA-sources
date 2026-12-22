@@ -1,0 +1,45 @@
+{
+  "name": "Manic EMU Development Team (MaftyManicEMU)",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-maftymanicemu",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-maftymanicemu.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-maftymanicemu.png",
+  "website": "https://github.com/MaftyManicEMU",
+  "META": {
+    "repoName": "Manic EMU Development Team (MaftyManicEMU)",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-maftymanicemu.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "DukeX",
+      "bundleIdentifier": "com.mafty.dukex",
+      "bundleID": "com.mafty.dukex",
+      "developerName": "Manic EMU Development Team",
+      "subtitle": "DukeX is an experimental iOS frontend for xemu, the original Xbox emulator, wrapping the xemu core in a native Swift shell and rendering through…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libslirp.0, libxemu-ios-core\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.mafty.dukex\n• Size: 20 MB\n──────────\nDukeX is an experimental iOS frontend for xemu, the original Xbox emulator, wrapping the xemu core in a native Swift shell and rendering through Vulkan via MoltenVK and Metal. It is an early-stage project, so expect rough edges.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DukeX/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DukeX/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "buildVersion": "102",
+          "date": "2026-06-30",
+          "downloadURL": "https://github.com/MaftyManicEMU/DukeX/releases/download/v1.0.2/DukeX.v1.0.2.ipa",
+          "size": 20345841,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libslirp.0, libxemu-ios-core\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.mafty.dukex\n• Size: 20 MB\n──────────\nDukeX is an experimental iOS frontend for xemu, the original Xbox emulator, wrapping the xemu core in a native Swift shell and rendering through…"
+        }
+      ],
+      "version": "1.0.2",
+      "versionDate": "2026-06-30",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: libslirp.0, libxemu-ios-core\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.mafty.dukex\n• Size: 20 MB\n──────────\nDukeX is an experimental iOS frontend for xemu, the original Xbox emulator, wrapping the xemu core in a native Swift shell and rendering through…",
+      "downloadURL": "https://github.com/MaftyManicEMU/DukeX/releases/download/v1.0.2/DukeX.v1.0.2.ipa",
+      "size": 20345841,
+      "minOSVersion": "16.0",
+      "fullDate": "20260630000000",
+      "type": 1
+    }
+  ]
+}

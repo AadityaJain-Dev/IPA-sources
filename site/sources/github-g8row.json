@@ -1,0 +1,45 @@
+{
+  "name": "g8row",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-g8row",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-g8row.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-g8row.jpg",
+  "website": "https://github.com/g8row",
+  "META": {
+    "repoName": "g8row",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-g8row.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Photos Backup",
+      "bundleIdentifier": "com.g8row.photosbackup",
+      "bundleID": "com.g8row.photosbackup",
+      "developerName": "g8row",
+      "subtitle": "An experimental iPhone app that backs up selected photos, videos, and albums to Google Photos, with all processing done on device.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.g8row.photosbackup\n• Size: 3 MB\n──────────\nAn experimental iPhone app that backs up selected photos, videos, and albums to Google Photos, with all processing done on device.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PhotosBackup/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PhotosBackup/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.4.1",
+          "buildVersion": "18",
+          "date": "2026-11-27",
+          "downloadURL": "https://github.com/g8row/PhotosBackup/releases/download/0.4.1/PhotosBackup.ipa",
+          "size": 2973509,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.g8row.photosbackup\n• Size: 3 MB\n──────────\nAn experimental iPhone app that backs up selected photos, videos, and albums to Google Photos, with all processing done on device."
+        }
+      ],
+      "version": "0.4.1",
+      "versionDate": "2026-11-27",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.g8row.photosbackup\n• Size: 3 MB\n──────────\nAn experimental iPhone app that backs up selected photos, videos, and albums to Google Photos, with all processing done on device.",
+      "downloadURL": "https://github.com/g8row/PhotosBackup/releases/download/0.4.1/PhotosBackup.ipa",
+      "size": 2973509,
+      "minOSVersion": "15.0",
+      "fullDate": "20261127000000",
+      "type": 1
+    }
+  ]
+}

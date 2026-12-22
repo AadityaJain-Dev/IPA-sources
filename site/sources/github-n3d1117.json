@@ -1,0 +1,45 @@
+{
+  "name": "n3d1117",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-n3d1117",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-n3d1117.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-n3d1117.jpg",
+  "website": "https://github.com/n3d1117",
+  "META": {
+    "repoName": "n3d1117",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-n3d1117.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "appdb",
+      "bundleIdentifier": "it.ned.appdb-ios",
+      "bundleID": "it.ned.appdb-ios",
+      "developerName": "n3d1117",
+      "subtitle": "appdb is a web-based service for installing apps and tweaked builds onto your device, the successor to the older appaddict site. It was rebuilt by…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.0\n• Installs as: it.ned.appdb-ios\n• Size: 24 MB\n──────────\nappdb is a web-based service for installing apps and tweaked builds onto your device, the successor to the older appaddict site. It was rebuilt by former staff with a focus on simplicity, offering a straightforward interface that installs apps without needing a dedicated app.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://static.appdb.to/images/cydia-1900000538-icon.png",
+      "icon": "https://static.appdb.to/images/cydia-1900000538-icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0.4",
+          "buildVersion": "1",
+          "date": "2019-12-07",
+          "downloadURL": "https://github.com/n3d1117/appdb/releases/download/v1.0.4/appdb_1.0.4.ipa",
+          "size": 23554600,
+          "minOSVersion": "9.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.0\n• Installs as: it.ned.appdb-ios\n• Size: 24 MB\n──────────\nappdb is a web-based service for installing apps and tweaked builds onto your device, the successor to the older appaddict site. It was rebuilt by…"
+        }
+      ],
+      "version": "1.0.4",
+      "versionDate": "2019-12-07",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.0\n• Installs as: it.ned.appdb-ios\n• Size: 24 MB\n──────────\nappdb is a web-based service for installing apps and tweaked builds onto your device, the successor to the older appaddict site. It was rebuilt by…",
+      "downloadURL": "https://github.com/n3d1117/appdb/releases/download/v1.0.4/appdb_1.0.4.ipa",
+      "size": 23554600,
+      "minOSVersion": "9.0",
+      "fullDate": "20191207000000",
+      "type": 1
+    }
+  ]
+}

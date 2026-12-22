@@ -1,0 +1,45 @@
+{
+  "name": "zzanehip",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-zzanehip",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-zzanehip.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-zzanehip.jpg",
+  "website": "https://github.com/zzanehip",
+  "META": {
+    "repoName": "zzanehip",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-zzanehip.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "OldOS",
+      "bundleIdentifier": "com.zurac.OldOS",
+      "bundleID": "com.zurac.OldOS",
+      "developerName": "zzanehip",
+      "subtitle": "OldOS recreates the iOS 4 interface on modern iPhones, letting you browse and use a nostalgic early-iOS style home screen and built-in apps. It is a…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.1\n• Installs as: com.zurac.OldOS\n• Size: 88 MB\n──────────\nOldOS recreates the iOS 4 interface on modern iPhones, letting you browse and use a nostalgic early-iOS style home screen and built-in apps. It is a standalone emulation project rather than a modification of the system itself.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://cdn.omnidev.org/D_Gy5_hww_400x400-aK.png",
+      "icon": "https://cdn.omnidev.org/D_Gy5_hww_400x400-aK.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "18",
+          "date": "2024-09-26",
+          "downloadURL": "https://github.com/zzanehip/The-OldOS-Project/releases/download/1.0_18/OldOS.ipa",
+          "size": 88173533,
+          "minOSVersion": "14.1",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.1\n• Installs as: com.zurac.OldOS\n• Size: 88 MB\n──────────\nOldOS recreates the iOS 4 interface on modern iPhones, letting you browse and use a nostalgic early-iOS style home screen and built-in apps. It is a…"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2024-09-26",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.1\n• Installs as: com.zurac.OldOS\n• Size: 88 MB\n──────────\nOldOS recreates the iOS 4 interface on modern iPhones, letting you browse and use a nostalgic early-iOS style home screen and built-in apps. It is a…",
+      "downloadURL": "https://github.com/zzanehip/The-OldOS-Project/releases/download/1.0_18/OldOS.ipa",
+      "size": 88173533,
+      "minOSVersion": "14.1",
+      "fullDate": "20240926000000",
+      "type": 1
+    }
+  ]
+}

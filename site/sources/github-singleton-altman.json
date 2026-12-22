@@ -1,0 +1,45 @@
+{
+  "name": "singleton-altman",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-singleton-altman",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-singleton-altman.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-singleton-altman.png",
+  "website": "https://github.com/singleton-altman",
+  "META": {
+    "repoName": "singleton-altman",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-singleton-altman.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "MoviePilotLite",
+      "bundleIdentifier": "com.altman.moviepilot",
+      "bundleID": "com.altman.moviepilot",
+      "developerName": "singleton-altman",
+      "subtitle": "MoviePilotLite is a Flutter client for MoviePilot v2 that lets you manage your media server from your phone, covering subscriptions, search…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (MoviePilotWidgets)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.altman.moviepilot\n• Size: 38 MB\n──────────\nMoviePilotLite is a Flutter client for MoviePilot v2 that lets you manage your media server from your phone, covering subscriptions, search, downloads, file organization, and system maintenance.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilotLite/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilotLite/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.3.3",
+          "buildVersion": "42",
+          "date": "2026-12-04",
+          "downloadURL": "https://github.com/singleton-altman/MoviePilotLite/releases/download/release-v1.3.3-2026-12-04/ios-v1.3.3-2026-12-04.ipa",
+          "size": 37758545,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (MoviePilotWidgets)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.altman.moviepilot\n• Size: 38 MB\n──────────\nMoviePilotLite is a Flutter client for MoviePilot v2 that lets you manage your media server from your phone, covering subscriptions, search…"
+        }
+      ],
+      "version": "1.3.3",
+      "versionDate": "2026-12-04",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (MoviePilotWidgets)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.altman.moviepilot\n• Size: 38 MB\n──────────\nMoviePilotLite is a Flutter client for MoviePilot v2 that lets you manage your media server from your phone, covering subscriptions, search…",
+      "downloadURL": "https://github.com/singleton-altman/MoviePilotLite/releases/download/release-v1.3.3-2026-12-04/ios-v1.3.3-2026-12-04.ipa",
+      "size": 37758545,
+      "minOSVersion": "15.0",
+      "fullDate": "20261204000000",
+      "type": 1
+    }
+  ]
+}

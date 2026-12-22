@@ -1,0 +1,45 @@
+{
+  "name": "StikNES Team",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-stikemu",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-stikemu.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-stikemu.png",
+  "website": "https://github.com/StikEMU",
+  "META": {
+    "repoName": "StikNES Team",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-stikemu.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "StikNES",
+      "bundleIdentifier": "com.stik.StikNES",
+      "bundleID": "com.stik.StikNES",
+      "developerName": "StikNES Team",
+      "subtitle": "StikNES is an NES emulator for iOS that pairs a clean SwiftUI interface with the nes-rust emulation core to run classic 8-bit games. No tweaks or…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.stik.StikNES\n• Size: 7 MB\n──────────\nStikNES is an NES emulator for iOS that pairs a clean SwiftUI interface with the nes-rust emulation core to run classic 8-bit games. No tweaks or modifications are documented for this build.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://github.com/StikEMU/StikNES-Site/blob/main/Website/logo.png?raw=true",
+      "icon": "https://github.com/StikEMU/StikNES-Site/blob/main/Website/logo.png?raw=true",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "5.2",
+          "buildVersion": "1",
+          "date": "2025-02-22",
+          "downloadURL": "https://github.com/StikEMU/StikNES-2.0/releases/download/v2.0.2/StikNES.ipa",
+          "size": 7141231,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.stik.StikNES\n• Size: 7 MB\n──────────\nStikNES is an NES emulator for iOS that pairs a clean SwiftUI interface with the nes-rust emulation core to run classic 8-bit games. No tweaks or…"
+        }
+      ],
+      "version": "5.2",
+      "versionDate": "2025-02-22",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.stik.StikNES\n• Size: 7 MB\n──────────\nStikNES is an NES emulator for iOS that pairs a clean SwiftUI interface with the nes-rust emulation core to run classic 8-bit games. No tweaks or…",
+      "downloadURL": "https://github.com/StikEMU/StikNES-2.0/releases/download/v2.0.2/StikNES.ipa",
+      "size": 7141231,
+      "minOSVersion": "17.0",
+      "fullDate": "20250222000000",
+      "type": 1
+    }
+  ]
+}

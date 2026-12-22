@@ -1,0 +1,45 @@
+{
+  "name": "lcmovie",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-lcmovie",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-lcmovie.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-lcmovie.png",
+  "website": "https://github.com/lcmovie",
+  "META": {
+    "repoName": "lcmovie",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-lcmovie.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "BiliSponsorBlock",
+      "bundleIdentifier": "tv.danmaku.bilianime",
+      "bundleID": "tv.danmaku.bilianime",
+      "developerName": "lcmovie",
+      "subtitle": "BiliBiliSponsorBlock adds SponsorBlock to the Bilibili iOS app, flagging sponsored segments, self-promotions, interaction reminders, intros, outros…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: BiliBiliTweak, BiliSponsorBlock-v2.0.0\n• Extensions: 9 (intentextension, intentuiextension, notificationcontentextension_universal…)\n• Devices: iPhone, iPad\n• Installs as: tv.danmaku.bilianime\n• Size: 280 MB\n──────────\nBiliBiliSponsorBlock adds SponsorBlock to the Bilibili iOS app, flagging sponsored segments, self-promotions, interaction reminders, intros, outros, and off-topic sections on the player progress bar in category colors. You can set how each category is handled, including automatic skipping.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSponsorBlock/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSponsorBlock/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "9.10.0",
+          "buildVersion": "91000100",
+          "date": "2026-10-19",
+          "downloadURL": "https://github.com/lcmovie/BiliSponsorBlock-ios/releases/download/v2.0.0/bili-9.10.0-BiliSponsorBlock.V2.0.0.ipa",
+          "size": 279835183,
+          "minOSVersion": "10.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: BiliBiliTweak, BiliSponsorBlock-v2.0.0\n• Extensions: 9 (intentextension, intentuiextension, notificationcontentextension_universal…)\n• Devices: iPhone, iPad\n• Installs as: tv.danmaku.bilianime\n• Size: 280 MB\n──────────\nBiliBiliSponsorBlock adds SponsorBlock to the Bilibili iOS app, flagging sponsored segments, self-promotions, interaction reminders, intros, outros…"
+        }
+      ],
+      "version": "9.10.0",
+      "versionDate": "2026-10-19",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: BiliBiliTweak, BiliSponsorBlock-v2.0.0\n• Extensions: 9 (intentextension, intentuiextension, notificationcontentextension_universal…)\n• Devices: iPhone, iPad\n• Installs as: tv.danmaku.bilianime\n• Size: 280 MB\n──────────\nBiliBiliSponsorBlock adds SponsorBlock to the Bilibili iOS app, flagging sponsored segments, self-promotions, interaction reminders, intros, outros…",
+      "downloadURL": "https://github.com/lcmovie/BiliSponsorBlock-ios/releases/download/v2.0.0/bili-9.10.0-BiliSponsorBlock.V2.0.0.ipa",
+      "size": 279835183,
+      "minOSVersion": "10.0",
+      "fullDate": "20261019000000",
+      "type": 1
+    }
+  ]
+}

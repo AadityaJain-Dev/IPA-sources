@@ -1,0 +1,45 @@
+{
+  "name": "Ckxkx",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-ckxkx",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-ckxkx.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-ckxkx.png",
+  "website": "https://github.com/Ckxkx",
+  "META": {
+    "repoName": "Ckxkx",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-ckxkx.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Account Atlas",
+      "bundleIdentifier": "dev.huichen.atlas",
+      "bundleID": "dev.huichen.atlas",
+      "developerName": "Ckxkx",
+      "subtitle": "Account Atlas keeps track of which websites and apps each of your email addresses and phone numbers are registered with or linked to. It offers a…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 17.0\n• Installs as: dev.huichen.atlas\n• Size: 9 MB\n──────────\nAccount Atlas keeps track of which websites and apps each of your email addresses and phone numbers are registered with or linked to. It offers a card wallet view, a relationship graph, privacy masking, and optional end-to-end encrypted sync, with data stored only on your device by default.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AccountAtlas/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AccountAtlas/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "3.0.1",
+          "buildVersion": "1208",
+          "date": "2026-12-18",
+          "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v3.0.1/Atlas.ipa",
+          "size": 8885860,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 17.0\n• Installs as: dev.huichen.atlas\n• Size: 9 MB\n──────────\nAccount Atlas keeps track of which websites and apps each of your email addresses and phone numbers are registered with or linked to. It offers a…"
+        }
+      ],
+      "version": "3.0.1",
+      "versionDate": "2026-12-18",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 17.0\n• Installs as: dev.huichen.atlas\n• Size: 9 MB\n──────────\nAccount Atlas keeps track of which websites and apps each of your email addresses and phone numbers are registered with or linked to. It offers a…",
+      "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v3.0.1/Atlas.ipa",
+      "size": 8885860,
+      "minOSVersion": "17.0",
+      "fullDate": "20261218000000",
+      "type": 1
+    }
+  ]
+}

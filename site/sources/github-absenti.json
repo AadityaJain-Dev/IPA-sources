@@ -1,0 +1,45 @@
+{
+  "name": "Absenti",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-absenti",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-absenti.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-absenti.jpg",
+  "website": "https://github.com/Absenti",
+  "META": {
+    "repoName": "Absenti",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-absenti.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "iBuilder",
+      "bundleIdentifier": "dev.ibuilder.app",
+      "bundleID": "dev.ibuilder.app",
+      "developerName": "Absenti",
+      "subtitle": "iBuilder converts a Switch game dump you own into a native iOS build right on your iPhone, handling extraction, shader translation, signing and…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: host-prebuilt\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: dev.ibuilder.app\n• Size: 113 MB\n──────────\niBuilder converts a Switch game dump you own into a native iOS build right on your iPhone, handling extraction, shader translation, signing and launching. It is experimental, so results vary by game, and you must supply your own games and console keys.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iBuilder/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iBuilder/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.2.6",
+          "buildVersion": "202612181150",
+          "date": "2026-12-18",
+          "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.6/iBuilder-0.2.6.ipa",
+          "size": 112614912,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: host-prebuilt\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: dev.ibuilder.app\n• Size: 113 MB\n──────────\niBuilder converts a Switch game dump you own into a native iOS build right on your iPhone, handling extraction, shader translation, signing and…"
+        }
+      ],
+      "version": "0.2.6",
+      "versionDate": "2026-12-18",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: host-prebuilt\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: dev.ibuilder.app\n• Size: 113 MB\n──────────\niBuilder converts a Switch game dump you own into a native iOS build right on your iPhone, handling extraction, shader translation, signing and…",
+      "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.6/iBuilder-0.2.6.ipa",
+      "size": 112614912,
+      "minOSVersion": "17.0",
+      "fullDate": "20261218000000",
+      "type": 1
+    }
+  ]
+}

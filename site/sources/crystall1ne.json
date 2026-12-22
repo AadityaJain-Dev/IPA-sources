@@ -1,0 +1,45 @@
+{
+  "name": "crystall1ne.dev",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.crystall1ne",
+  "subtitle": "Website",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/crystall1ne.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/crystall1ne.png",
+  "website": "https://alt.crystall1ne.dev",
+  "META": {
+    "repoName": "crystall1ne.dev",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/crystall1ne.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Angel Aura Amethyst",
+      "bundleIdentifier": "org.angelauramc.amethyst",
+      "bundleID": "org.angelauramc.amethyst",
+      "developerName": "AngelAuraMC",
+      "subtitle": "Angel Aura Amethyst is an iOS launcher for Minecraft: Java Edition, built on PojavLauncher, running versions from early betas to recent snapshots…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libAFNetworking, libAmethystAccountJNI, libMoltenVK, libOSMesa.8, libawt_xawt, libfreetype, libgl4es_114, libglapi.0, liblwjgl, liblwjgl_nanovg, liblwjgl_opengl, liblwjgl_stb, liblwjgl_tinyfd, liblwjgl_vma, libmobileglues, libopenal, libshaderc, libspirv-cross-c-shared.0, libtinygl4angle, libvirgl_test_server\n• Extensions: none\n• Devices: iPhone, iPad, Apple TV · Minimum iOS 14.0\n• Installs as: org.angelauramc.amethyst\n• Size: 191 MB\n──────────\nAngel Aura Amethyst is an iOS launcher for Minecraft: Java Edition, built on PojavLauncher, running versions from early betas to recent snapshots with mods, resource packs, shaders, multiple instances, and online servers. It needs JIT, auto-enabled via AltServer, TrollStore, or jailbreak.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/AngelAuraMC/Amethyst-iOS/main/Natives/Assets.xcassets/AppIcon-Light.appiconset/1024x1024.png",
+      "icon": "https://raw.githubusercontent.com/AngelAuraMC/Amethyst-iOS/main/Natives/Assets.xcassets/AppIcon-Light.appiconset/1024x1024.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0.f98c413",
+          "buildVersion": "1.0.f98c413",
+          "date": "2026-10-05",
+          "downloadURL": "https://alt.crystall1ne.dev/resources/amethyst/f98c413/org.angelauramc.amethyst-1.0-ios.ipa",
+          "size": 191479328,
+          "minOSVersion": "14.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libAFNetworking, libAmethystAccountJNI, libMoltenVK, libOSMesa.8, libawt_xawt, libfreetype, libgl4es_114, libglapi.0, liblwjgl, liblwjgl_nanovg, liblwjgl_opengl, liblwjgl_stb, liblwjgl_tinyfd, liblwjgl_vma, libmobileglues, libopenal, libshaderc, libspirv-cross-c-shared.0, libtinygl4angle, libvirgl_test_server\n• Extensions: none\n• Devices: iPhone, iPad, Apple TV · Minimum iOS 14.0\n• Installs as: org.angelauramc.amethyst\n• Size: 191 MB\n──────────\nAngel Aura Amethyst is an iOS launcher for Minecraft: Java Edition, built on PojavLauncher, running versions from early betas to recent snapshots…"
+        }
+      ],
+      "version": "1.0.f98c413",
+      "versionDate": "2026-10-05",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: libAFNetworking, libAmethystAccountJNI, libMoltenVK, libOSMesa.8, libawt_xawt, libfreetype, libgl4es_114, libglapi.0, liblwjgl, liblwjgl_nanovg, liblwjgl_opengl, liblwjgl_stb, liblwjgl_tinyfd, liblwjgl_vma, libmobileglues, libopenal, libshaderc, libspirv-cross-c-shared.0, libtinygl4angle, libvirgl_test_server\n• Extensions: none\n• Devices: iPhone, iPad, Apple TV · Minimum iOS 14.0\n• Installs as: org.angelauramc.amethyst\n• Size: 191 MB\n──────────\nAngel Aura Amethyst is an iOS launcher for Minecraft: Java Edition, built on PojavLauncher, running versions from early betas to recent snapshots…",
+      "downloadURL": "https://alt.crystall1ne.dev/resources/amethyst/f98c413/org.angelauramc.amethyst-1.0-ios.ipa",
+      "size": 191479328,
+      "minOSVersion": "14.0",
+      "fullDate": "20261005000000",
+      "type": 1
+    }
+  ]
+}

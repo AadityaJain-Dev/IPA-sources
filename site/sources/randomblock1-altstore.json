@@ -1,13 +1,13 @@
 {
   "name": "Randomblock1 AltStore",
   "identifier": "io.github.aadityajain-dev.ipa-sources.randomblock1-altstore",
-  "subtitle": "Repository · split from Alan's Gigantic Repo",
+  "subtitle": "Repository",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/randomblock1-altstore.json",
-  "iconURL": "https://fastsign.dev/icon.png",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/randomblock1-altstore.jpg",
   "website": "https://github.com/Randomblock1/altstore",
   "META": {
     "repoName": "Randomblock1 AltStore",
-    "repoIcon": "https://fastsign.dev/icon.png"
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/randomblock1-altstore.jpg"
   },
   "news": [],
   "apps": [

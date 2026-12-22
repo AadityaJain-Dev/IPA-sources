@@ -1,13 +1,13 @@
 {
   "name": "Fouad Raheb",
   "identifier": "io.github.aadityajain-dev.ipa-sources.fouad-raheb",
-  "subtitle": "Repository · split from Alan's Gigantic Repo",
+  "subtitle": "Repository",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/fouad-raheb.json",
-  "iconURL": "https://fastsign.dev/icon.png",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/fouad-raheb.png",
   "website": "https://fouadraheb.com",
   "META": {
     "repoName": "Fouad Raheb",
-    "repoIcon": "https://fastsign.dev/icon.png"
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/fouad-raheb.png"
   },
   "news": [],
   "apps": [

@@ -1,0 +1,45 @@
+{
+  "name": "EmuPC (yabdelsa2862-lab)",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-yabdelsa2862-lab",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-yabdelsa2862-lab.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-yabdelsa2862-lab.jpg",
+  "website": "https://github.com/yabdelsa2862-lab",
+  "META": {
+    "repoName": "EmuPC (yabdelsa2862-lab)",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-yabdelsa2862-lab.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "EmuPC",
+      "bundleIdentifier": "io.github.emupc.EmuPC",
+      "bundleID": "io.github.emupc.EmuPC",
+      "developerName": "EmuPC",
+      "subtitle": "EmuPC runs Windows games from Steam, GOG, Epic, EA, itch.io, and Amazon Games on iPhone and iPad using FEX-Emu, Wine, and Metal. You can play with a…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (MadeiraJITHelper, MadeiraMemoryHost)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: io.github.emupc.EmuPC\n• Size: 184 MB\n──────────\nEmuPC runs Windows games from Steam, GOG, Epic, EA, itch.io, and Amazon Games on iPhone and iPad using FEX-Emu, Wine, and Metal. You can play with a controller, touch controls, or keyboard and mouse, but JIT is required.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EmuPC/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EmuPC/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.1.3",
+          "buildVersion": "49",
+          "date": "2026-12-21",
+          "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.1.3/EmuPC-2.1.3.ipa",
+          "size": 184254322,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (MadeiraJITHelper, MadeiraMemoryHost)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: io.github.emupc.EmuPC\n• Size: 184 MB\n──────────\nEmuPC runs Windows games from Steam, GOG, Epic, EA, itch.io, and Amazon Games on iPhone and iPad using FEX-Emu, Wine, and Metal. You can play with a…"
+        }
+      ],
+      "version": "2.1.3",
+      "versionDate": "2026-12-21",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (MadeiraJITHelper, MadeiraMemoryHost)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: io.github.emupc.EmuPC\n• Size: 184 MB\n──────────\nEmuPC runs Windows games from Steam, GOG, Epic, EA, itch.io, and Amazon Games on iPhone and iPad using FEX-Emu, Wine, and Metal. You can play with a…",
+      "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.1.3/EmuPC-2.1.3.ipa",
+      "size": 184254322,
+      "minOSVersion": "17.0",
+      "fullDate": "20261221000000",
+      "type": 1
+    }
+  ]
+}

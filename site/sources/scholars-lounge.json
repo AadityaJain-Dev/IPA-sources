@@ -1,13 +1,13 @@
 {
   "name": "scholars lounge",
   "identifier": "io.github.aadityajain-dev.ipa-sources.scholars-lounge",
-  "subtitle": "Telegram channel · split from Alan's Gigantic Repo",
+  "subtitle": "Telegram channel",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/scholars-lounge.json",
-  "iconURL": "https://fastsign.dev/icon.png",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/scholars-lounge.png",
   "website": "https://t.me/scholars-lounge",
   "META": {
     "repoName": "scholars lounge",
-    "repoIcon": "https://fastsign.dev/icon.png"
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/scholars-lounge.png"
   },
   "news": [],
   "apps": [

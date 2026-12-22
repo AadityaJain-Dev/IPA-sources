@@ -1,0 +1,45 @@
+{
+  "name": "CloudySn0w",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-cloudysn0w",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-cloudysn0w.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-cloudysn0w.jpg",
+  "website": "https://github.com/CloudySn0w",
+  "META": {
+    "repoName": "CloudySn0w",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-cloudysn0w.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "BTLoader (Discord)",
+      "bundleIdentifier": "com.hammerandchisel.discord",
+      "bundleID": "com.hammerandchisel.discord",
+      "developerName": "CloudySn0w",
+      "subtitle": "Tweaks: BTLoader",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: BTLoader\n• Extensions: 4 (BroadcastUpload, LockscreenWidget, NotificationService…)\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: com.hammerandchisel.discord\n• Size: 91 MB\n──────────\nBTLoader is a Discord mod loader that fetches and runs custom client bundles, letting you switch bundle versions and use a safe mode. It also includes options to reset plugins, themes, and mod data. Note that this project is archived and no longer maintained.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/com.hammerandchisel.discord.png",
+      "icon": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/com.hammerandchisel.discord.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "317.0",
+          "buildVersion": "94145",
+          "date": "2026-02-25",
+          "downloadURL": "https://github.com/CloudySn0w/BTLoader/releases/download/v317.0/bound.ipa",
+          "size": 91203523,
+          "minOSVersion": "15.1",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: BTLoader\n• Extensions: 4 (BroadcastUpload, LockscreenWidget, NotificationService…)\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: com.hammerandchisel.discord\n• Size: 91 MB\n──────────\nBTLoader is a Discord mod loader that fetches and runs custom client bundles, letting you switch bundle versions and use a safe mode. It also…"
+        }
+      ],
+      "version": "317.0",
+      "versionDate": "2026-02-25",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: BTLoader\n• Extensions: 4 (BroadcastUpload, LockscreenWidget, NotificationService…)\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: com.hammerandchisel.discord\n• Size: 91 MB\n──────────\nBTLoader is a Discord mod loader that fetches and runs custom client bundles, letting you switch bundle versions and use a safe mode. It also…",
+      "downloadURL": "https://github.com/CloudySn0w/BTLoader/releases/download/v317.0/bound.ipa",
+      "size": 91203523,
+      "minOSVersion": "15.1",
+      "fullDate": "20260225000000",
+      "type": 1
+    }
+  ]
+}

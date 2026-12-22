@@ -1,0 +1,75 @@
+{
+  "name": "SideStore Connect",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.sidestore-connect",
+  "subtitle": "Website",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/sidestore-connect.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/sidestore-connect.png",
+  "website": "https://connect.sidestore.io",
+  "META": {
+    "repoName": "SideStore Connect",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/sidestore-connect.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "SideJIT",
+      "bundleIdentifier": "com.stossy11.SideJIT",
+      "bundleID": "com.stossy11.SideJIT",
+      "developerName": "Stossy11 | nythepegasus",
+      "subtitle": "SideJIT lets you enable JIT on iOS 17 devices from a Mac or Windows PC running SideJITServer, without touching the computer once it is set up. The…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.4\n• Installs as: com.stossy11.SideJIT\n• Size: 635 KB\n──────────\nSideJIT lets you enable JIT on iOS 17 devices from a Mac or Windows PC running SideJITServer, without touching the computer once it is set up. The server must be running with administrator rights for the connection to work.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://connect.sidestore.io/public/apps/com.stossy11.SideJIT/icon.png",
+      "icon": "https://connect.sidestore.io/public/apps/com.stossy11.SideJIT/icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2024-04-16",
+          "downloadURL": "https://connect.sidestore.io/public/apps/com.stossy11.SideJIT/app.ipa",
+          "size": 634794,
+          "minOSVersion": "17.4",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.4\n• Installs as: com.stossy11.SideJIT\n• Size: 635 KB\n──────────\nSideJIT lets you enable JIT on iOS 17 devices from a Mac or Windows PC running SideJITServer, without touching the computer once it is set up. The…"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2024-04-16",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.4\n• Installs as: com.stossy11.SideJIT\n• Size: 635 KB\n──────────\nSideJIT lets you enable JIT on iOS 17 devices from a Mac or Windows PC running SideJITServer, without touching the computer once it is set up. The…",
+      "downloadURL": "https://connect.sidestore.io/public/apps/com.stossy11.SideJIT/app.ipa",
+      "size": 634794,
+      "minOSVersion": "17.4",
+      "fullDate": "20240416000000",
+      "type": 1
+    },
+    {
+      "name": "RNGTool",
+      "bundleIdentifier": "com.NCX-Programming.RNGToolMobile",
+      "bundleID": "com.NCX-Programming.RNGToolMobile",
+      "developerName": "NCX Programming",
+      "subtitle": "RNGTool is a simple randomizer for iPhone and iPad that generates numbers, flips coins, rolls dice, draws cards, and picks random letters. It covers…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: com.NCX-Programming.RNGToolMobile\n• Size: 4 MB\n──────────\nRNGTool is a simple randomizer for iPhone and iPad that generates numbers, flips coins, rolls dice, draws cards, and picks random letters. It covers five modes, with limits like 50 coins, 9 dice, 7 cards, and 9 marbles per roll on iOS.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://connect.sidestore.io/public/apps/com.NCX-Programming.RNGToolMobile/icon.png",
+      "icon": "https://connect.sidestore.io/public/apps/com.NCX-Programming.RNGToolMobile/icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "3.0.0",
+          "buildVersion": "18",
+          "date": "2024-03-09",
+          "downloadURL": "https://connect.sidestore.io/public/apps/com.NCX-Programming.RNGToolMobile/app.ipa",
+          "size": 3563495,
+          "minOSVersion": "15.6",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: com.NCX-Programming.RNGToolMobile\n• Size: 4 MB\n──────────\nRNGTool is a simple randomizer for iPhone and iPad that generates numbers, flips coins, rolls dice, draws cards, and picks random letters. It covers…"
+        }
+      ],
+      "version": "3.0.0",
+      "versionDate": "2024-03-09",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: com.NCX-Programming.RNGToolMobile\n• Size: 4 MB\n──────────\nRNGTool is a simple randomizer for iPhone and iPad that generates numbers, flips coins, rolls dice, draws cards, and picks random letters. It covers…",
+      "downloadURL": "https://connect.sidestore.io/public/apps/com.NCX-Programming.RNGToolMobile/app.ipa",
+      "size": 3563495,
+      "minOSVersion": "15.6",
+      "fullDate": "20240309000000",
+      "type": 1
+    }
+  ]
+}

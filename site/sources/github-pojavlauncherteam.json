@@ -1,0 +1,45 @@
+{
+  "name": "PojavLauncherTeam",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-pojavlauncherteam",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-pojavlauncherteam.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-pojavlauncherteam.png",
+  "website": "https://github.com/PojavLauncherTeam",
+  "META": {
+    "repoName": "PojavLauncherTeam",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-pojavlauncherteam.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "PojavLauncher iOS",
+      "bundleIdentifier": "net.kdt.pojavlauncher",
+      "bundleID": "net.kdt.pojavlauncher",
+      "developerName": "PojavLauncherTeam",
+      "subtitle": "PojavLauncher was an iOS and Android launcher for running Minecraft: Java Edition, built on the Boardwalk project. It has been discontinued and…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libAFNetworking, libMoltenVK, libOSMesa.8, libOSMesaOverride, libawt_xawt, libgl4es_114, libglapi.0, libjnidispatch, liblwjgl, liblwjgl_opengl, liblwjgl_stb, liblwjgl_tinyfd, liblwjgl_vma, libopenal, libshaderc, libtinygl4angle, libvirgl_test_server\n• Extensions: none\n• Devices: iPhone, iPad, Apple TV · Minimum iOS 12.2\n• Installs as: net.kdt.pojavlauncher\n• Size: 108 MB\n──────────\nPojavLauncher was an iOS and Android launcher for running Minecraft: Java Edition, built on the Boardwalk project. It has been discontinued and replaced by Amethyst, so this build is kept for archival purposes only and no longer works on current iOS versions.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/PojavLauncherTeam/PojavLauncher_iOS/main/Natives/Assets.xcassets/AppIcon-Dark.appiconset/AppIcon-Dark_1024x1024.png",
+      "icon": "https://raw.githubusercontent.com/PojavLauncherTeam/PojavLauncher_iOS/main/Natives/Assets.xcassets/AppIcon-Dark.appiconset/AppIcon-Dark_1024x1024.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.2",
+          "buildVersion": "2.2",
+          "date": "2023-05-06",
+          "downloadURL": "https://github.com/PojavLauncherTeam/PojavLauncher_iOS/releases/download/v2.2/net.kdt.pojavlauncher-2.2-ios.ipa",
+          "size": 108175347,
+          "minOSVersion": "12.2",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libAFNetworking, libMoltenVK, libOSMesa.8, libOSMesaOverride, libawt_xawt, libgl4es_114, libglapi.0, libjnidispatch, liblwjgl, liblwjgl_opengl, liblwjgl_stb, liblwjgl_tinyfd, liblwjgl_vma, libopenal, libshaderc, libtinygl4angle, libvirgl_test_server\n• Extensions: none\n• Devices: iPhone, iPad, Apple TV · Minimum iOS 12.2\n• Installs as: net.kdt.pojavlauncher\n• Size: 108 MB\n──────────\nPojavLauncher was an iOS and Android launcher for running Minecraft: Java Edition, built on the Boardwalk project. It has been discontinued and…"
+        }
+      ],
+      "version": "2.2",
+      "versionDate": "2023-05-06",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: libAFNetworking, libMoltenVK, libOSMesa.8, libOSMesaOverride, libawt_xawt, libgl4es_114, libglapi.0, libjnidispatch, liblwjgl, liblwjgl_opengl, liblwjgl_stb, liblwjgl_tinyfd, liblwjgl_vma, libopenal, libshaderc, libtinygl4angle, libvirgl_test_server\n• Extensions: none\n• Devices: iPhone, iPad, Apple TV · Minimum iOS 12.2\n• Installs as: net.kdt.pojavlauncher\n• Size: 108 MB\n──────────\nPojavLauncher was an iOS and Android launcher for running Minecraft: Java Edition, built on the Boardwalk project. It has been discontinued and…",
+      "downloadURL": "https://github.com/PojavLauncherTeam/PojavLauncher_iOS/releases/download/v2.2/net.kdt.pojavlauncher-2.2-ios.ipa",
+      "size": 108175347,
+      "minOSVersion": "12.2",
+      "fullDate": "20230506000000",
+      "type": 1
+    }
+  ]
+}

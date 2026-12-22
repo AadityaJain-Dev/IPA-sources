@@ -1,0 +1,45 @@
+{
+  "name": "Ahmed Bafkir",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-ahmedbafkir",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-ahmedbafkir.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-ahmedbafkir.jpg",
+  "website": "https://github.com/AhmedBafkir",
+  "META": {
+    "repoName": "Ahmed Bafkir",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-ahmedbafkir.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "DLiPA",
+      "bundleIdentifier": "com.ahmedbafkir.dlipa",
+      "bundleID": "com.ahmedbafkir.dlipa",
+      "developerName": "Ahmed Bafkir",
+      "subtitle": "DLiPA is an iOS tool inspired by ipatool that lets you sign in with your Apple ID, search the App Store, and download apps as IPA files, including…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.ahmedbafkir.dlipa\n• Size: 534 KB\n──────────\nDLiPA is an iOS tool inspired by ipatool that lets you sign in with your Apple ID, search the App Store, and download apps as IPA files, including older versions, then install or share them without a jailbreak.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DLiPA/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DLiPA/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.4",
+          "buildVersion": "1",
+          "date": "2026-08-03",
+          "downloadURL": "https://github.com/AhmedBafkir/DLiPA/releases/download/v1.4/DLiPA_v1.4.ipa",
+          "size": 534245,
+          "minOSVersion": "13.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.ahmedbafkir.dlipa\n• Size: 534 KB\n──────────\nDLiPA is an iOS tool inspired by ipatool that lets you sign in with your Apple ID, search the App Store, and download apps as IPA files, including…"
+        }
+      ],
+      "version": "1.4",
+      "versionDate": "2026-08-03",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.ahmedbafkir.dlipa\n• Size: 534 KB\n──────────\nDLiPA is an iOS tool inspired by ipatool that lets you sign in with your Apple ID, search the App Store, and download apps as IPA files, including…",
+      "downloadURL": "https://github.com/AhmedBafkir/DLiPA/releases/download/v1.4/DLiPA_v1.4.ipa",
+      "size": 534245,
+      "minOSVersion": "13.0",
+      "fullDate": "20260803000000",
+      "type": 1
+    }
+  ]
+}

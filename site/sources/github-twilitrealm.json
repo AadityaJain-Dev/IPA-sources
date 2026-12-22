@@ -1,0 +1,45 @@
+{
+  "name": "Twilit Realm",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-twilitrealm",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-twilitrealm.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-twilitrealm.png",
+  "website": "https://github.com/TwilitRealm",
+  "META": {
+    "repoName": "Twilit Realm",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-twilitrealm.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Dusklight",
+      "bundleIdentifier": "dev.twilitrealm.dusk",
+      "bundleID": "dev.twilitrealm.dusk",
+      "developerName": "Twilit Realm",
+      "subtitle": "Dusklight is a classic adventure game brought natively to iPhone and iPad with modern rendering, flexible controls and quality-of-life options. You…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: dev.twilitrealm.dusk\n• Size: 37 MB\n──────────\nDusklight is a classic adventure game brought natively to iPhone and iPad with modern rendering, flexible controls and quality-of-life options. You must supply a dump of your own copy of the original game to play.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dusklight/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dusklight/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.0.4",
+          "buildVersion": "2.0.4.0",
+          "date": "2026-12-18",
+          "downloadURL": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.4/Dusklight-v2.0.4-ios-arm64.ipa",
+          "size": 37094188,
+          "minOSVersion": "14.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: dev.twilitrealm.dusk\n• Size: 37 MB\n──────────\nDusklight is a classic adventure game brought natively to iPhone and iPad with modern rendering, flexible controls and quality-of-life options. You…"
+        }
+      ],
+      "version": "2.0.4",
+      "versionDate": "2026-12-18",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: dev.twilitrealm.dusk\n• Size: 37 MB\n──────────\nDusklight is a classic adventure game brought natively to iPhone and iPad with modern rendering, flexible controls and quality-of-life options. You…",
+      "downloadURL": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.4/Dusklight-v2.0.4-ios-arm64.ipa",
+      "size": 37094188,
+      "minOSVersion": "14.0",
+      "fullDate": "20261218000000",
+      "type": 1
+    }
+  ]
+}

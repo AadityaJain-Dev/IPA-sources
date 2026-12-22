@@ -1,0 +1,45 @@
+{
+  "name": "alibusut (mrdrvt99)",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-mrdrvt99",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-mrdrvt99.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-mrdrvt99.png",
+  "website": "https://github.com/mrdrvt99",
+  "META": {
+    "repoName": "alibusut (mrdrvt99)",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-mrdrvt99.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "YouProEXTRA",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "bundleID": "com.google.ios.youtube",
+      "developerName": "alibusut",
+      "subtitle": "Tweaks: DontEatMyContent, IAmYouTube, YouTubeDislikesReturn +14",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: DontEatMyContent, IAmYouTube, LowContrastMode, YTABConfig, YTUHD, YTVideoOverlay, YTweaks, YouChooseQuality, YouGetCaption, YouGroupSettings, YouLoop, YouMute, YouPiP, YouPro, YouQuality, YouSpeed, YouTubeDislikesReturn\n• Extensions: 1 (OpenYouTubeSafariExtension)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.google.ios.youtube\n• Size: 139 MB\n──────────\nTweaks: DontEatMyContent, IAmYouTube, YouTubeDislikesReturn, YouGetCaption, YouGroupSettings, YouMute, YouChooseQuality, YouLoop, YouPiP, YouPro, YouQuality, YouSpeed +5\n\nYouPro mod of YouTube for iOS. Includes no ads, background playback, downloads, iSponsorBlock, PiP, and a host of customizable tweaks.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "21.51.1",
+          "buildVersion": "21.51.1",
+          "date": "2026-12-21",
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youproextra-ipa3/YouProExtra_21.51.1_1.3.4.ipa",
+          "size": 139324719,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: DontEatMyContent, IAmYouTube, LowContrastMode, YTABConfig, YTUHD, YTVideoOverlay, YTweaks, YouChooseQuality, YouGetCaption, YouGroupSettings, YouLoop, YouMute, YouPiP, YouPro, YouQuality, YouSpeed, YouTubeDislikesReturn\n• Extensions: 1 (OpenYouTubeSafariExtension)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.google.ios.youtube\n• Size: 139 MB\n──────────\nTweaks: DontEatMyContent, IAmYouTube, YouTubeDislikesReturn, YouGetCaption, YouGroupSettings, YouMute, YouChooseQuality, YouLoop, YouPiP, YouPro, YouQuality, YouSpeed +5\n\nYouPro mod of YouTube for iOS. Includes no ads, background playback, downloads, iSponsorBlock, PiP, and a host of customizable tweaks."
+        }
+      ],
+      "version": "21.51.1",
+      "versionDate": "2026-12-21",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: DontEatMyContent, IAmYouTube, LowContrastMode, YTABConfig, YTUHD, YTVideoOverlay, YTweaks, YouChooseQuality, YouGetCaption, YouGroupSettings, YouLoop, YouMute, YouPiP, YouPro, YouQuality, YouSpeed, YouTubeDislikesReturn\n• Extensions: 1 (OpenYouTubeSafariExtension)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.google.ios.youtube\n• Size: 139 MB\n──────────\nTweaks: DontEatMyContent, IAmYouTube, YouTubeDislikesReturn, YouGetCaption, YouGroupSettings, YouMute, YouChooseQuality, YouLoop, YouPiP, YouPro, YouQuality, YouSpeed +5\n\nYouPro mod of YouTube for iOS. Includes no ads, background playback, downloads, iSponsorBlock, PiP, and a host of customizable tweaks.",
+      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youproextra-ipa3/YouProExtra_21.51.1_1.3.4.ipa",
+      "size": 139324719,
+      "minOSVersion": "17.0",
+      "fullDate": "20261221000000",
+      "type": 1
+    }
+  ]
+}

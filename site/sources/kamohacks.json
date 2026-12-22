@@ -1,13 +1,13 @@
 {
   "name": "@kamohacks",
   "identifier": "io.github.aadityajain-dev.ipa-sources.kamohacks",
-  "subtitle": "Telegram channel · split from Alan's Gigantic Repo",
+  "subtitle": "Telegram channel",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/kamohacks.json",
-  "iconURL": "https://fastsign.dev/icon.png",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/kamohacks.jpg",
   "website": "https://t.me/kamohacks",
   "META": {
     "repoName": "@kamohacks",
-    "repoIcon": "https://fastsign.dev/icon.png"
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/kamohacks.jpg"
   },
   "news": [],
   "apps": [

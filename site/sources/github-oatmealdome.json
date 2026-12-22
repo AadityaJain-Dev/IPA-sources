@@ -1,0 +1,75 @@
+{
+  "name": "OatmealDome",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-oatmealdome",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-oatmealdome.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-oatmealdome.png",
+  "website": "https://github.com/OatmealDome",
+  "META": {
+    "repoName": "OatmealDome",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-oatmealdome.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "DolphiniOS (Public Beta)",
+      "bundleIdentifier": "me.oatmealdome.DolphiniOS-njb-patreon-beta",
+      "bundleID": "me.oatmealdome.DolphiniOS-njb-patreon-beta",
+      "developerName": "OatmealDome",
+      "subtitle": "DolphiniOS brings the Dolphin emulator to iOS so you can play GameCube and Wii games with higher resolutions, save states, and Virtual Console…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libdolphin\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: me.oatmealdome.DolphiniOS-njb-patreon-beta\n• Size: 18 MB\n──────────\nDolphiniOS brings the Dolphin emulator to iOS so you can play GameCube and Wii games with higher resolutions, save states, and Virtual Console classics. Note that devices with A8 processors or older are not supported.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://cdn.oatmealdome.me/dolphinios/AppIcon.appiconset/BetaAppStore.png",
+      "icon": "https://cdn.oatmealdome.me/dolphinios/AppIcon.appiconset/BetaAppStore.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "5.0.0b6",
+          "buildVersion": "26",
+          "date": "2026-06-16",
+          "downloadURL": "https://github.com/OatmealDome/dolphin-ios/releases/download/v5.0.0b6/Non-Jailbroken.ipa",
+          "size": 17963367,
+          "minOSVersion": "14.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libdolphin\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: me.oatmealdome.DolphiniOS-njb-patreon-beta\n• Size: 18 MB\n──────────\nDolphiniOS brings the Dolphin emulator to iOS so you can play GameCube and Wii games with higher resolutions, save states, and Virtual Console…"
+        }
+      ],
+      "version": "5.0.0b6",
+      "versionDate": "2026-06-16",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: libdolphin\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: me.oatmealdome.DolphiniOS-njb-patreon-beta\n• Size: 18 MB\n──────────\nDolphiniOS brings the Dolphin emulator to iOS so you can play GameCube and Wii games with higher resolutions, save states, and Virtual Console…",
+      "downloadURL": "https://github.com/OatmealDome/dolphin-ios/releases/download/v5.0.0b6/Non-Jailbroken.ipa",
+      "size": 17963367,
+      "minOSVersion": "14.0",
+      "fullDate": "20260616000000",
+      "type": 1
+    },
+    {
+      "name": "DolphiniOS",
+      "bundleIdentifier": "me.oatmealdome.DolphiniOS-njb",
+      "bundleID": "me.oatmealdome.DolphiniOS-njb",
+      "developerName": "OatmealDome",
+      "subtitle": "DolphiniOS brings the Dolphin emulator to iOS, letting you play GameCube and Wii games with enhancements like higher resolutions and save states…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libMoltenVK\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: me.oatmealdome.DolphiniOS-njb\n• Size: 80 MB\n──────────\nDolphiniOS brings the Dolphin emulator to iOS, letting you play GameCube and Wii games with enhancements like higher resolutions and save states, plus Virtual Console classics. Devices with A8 processors or older are not supported.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://cdn.oatmealdome.me/dolphinios/AppIcon.appiconset/ios_marketing1024x1024.png",
+      "icon": "https://cdn.oatmealdome.me/dolphinios/AppIcon.appiconset/ios_marketing1024x1024.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "3.2.1",
+          "buildVersion": "213",
+          "date": "2022-09-11",
+          "downloadURL": "https://github.com/OatmealDome/dolphin/releases/download/3.2.1/DolphiniOS-NJB-3.2.1-213.ipa",
+          "size": 80254375,
+          "minOSVersion": "12.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libMoltenVK\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: me.oatmealdome.DolphiniOS-njb\n• Size: 80 MB\n──────────\nDolphiniOS brings the Dolphin emulator to iOS, letting you play GameCube and Wii games with enhancements like higher resolutions and save states…"
+        }
+      ],
+      "version": "3.2.1",
+      "versionDate": "2022-09-11",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: libMoltenVK\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: me.oatmealdome.DolphiniOS-njb\n• Size: 80 MB\n──────────\nDolphiniOS brings the Dolphin emulator to iOS, letting you play GameCube and Wii games with enhancements like higher resolutions and save states…",
+      "downloadURL": "https://github.com/OatmealDome/dolphin/releases/download/3.2.1/DolphiniOS-NJB-3.2.1-213.ipa",
+      "size": 80254375,
+      "minOSVersion": "12.0",
+      "fullDate": "20220911000000",
+      "type": 1
+    }
+  ]
+}

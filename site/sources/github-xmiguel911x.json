@@ -1,0 +1,45 @@
+{
+  "name": "xmiguel911x",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-xmiguel911x",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-xmiguel911x.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-xmiguel911x.png",
+  "website": "https://github.com/xmiguel911x",
+  "META": {
+    "repoName": "xmiguel911x",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-xmiguel911x.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "PSX3IOS",
+      "bundleIdentifier": "com.miguel.psx3ios",
+      "bundleID": "com.miguel.psx3ios",
+      "developerName": "xmiguel911x",
+      "subtitle": "PSX3IOS is a PlayStation 3 emulator for iPhone and iPad built on RPCS3, letting real games boot and play. It exposes the full emulator core with…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.miguel.psx3ios\n• Size: 68 MB\n──────────\nPSX3IOS is a PlayStation 3 emulator for iPhone and iPad built on RPCS3, letting real games boot and play. It exposes the full emulator core with community game patches, trophies, play time, save data and 14 languages, and works with or without JIT.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PSX3IOS/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PSX3IOS/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "beta.0.2.7",
+          "buildVersion": "202609022211",
+          "date": "2026-09-02",
+          "downloadURL": "https://github.com/xmiguel911x/PSX3IOS/releases/download/v0.2.7-beta/PSX3IOS-beta.0.2.7-unsigned.ipa",
+          "size": 67644766,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.miguel.psx3ios\n• Size: 68 MB\n──────────\nPSX3IOS is a PlayStation 3 emulator for iPhone and iPad built on RPCS3, letting real games boot and play. It exposes the full emulator core with…"
+        }
+      ],
+      "version": "beta.0.2.7",
+      "versionDate": "2026-09-02",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.miguel.psx3ios\n• Size: 68 MB\n──────────\nPSX3IOS is a PlayStation 3 emulator for iPhone and iPad built on RPCS3, letting real games boot and play. It exposes the full emulator core with…",
+      "downloadURL": "https://github.com/xmiguel911x/PSX3IOS/releases/download/v0.2.7-beta/PSX3IOS-beta.0.2.7-unsigned.ipa",
+      "size": 67644766,
+      "minOSVersion": "15.0",
+      "fullDate": "20260902000000",
+      "type": 1
+    }
+  ]
+}

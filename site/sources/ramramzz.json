@@ -1,13 +1,13 @@
 {
   "name": "ramramzz",
   "identifier": "io.github.aadityajain-dev.ipa-sources.ramramzz",
-  "subtitle": "Repository · split from Alan's Gigantic Repo",
+  "subtitle": "Repository",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/ramramzz.json",
-  "iconURL": "https://fastsign.dev/icon.png",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/ramramzz.png",
   "website": "https://github.com/ramramzz/descfsr",
   "META": {
     "repoName": "ramramzz",
-    "repoIcon": "https://fastsign.dev/icon.png"
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/ramramzz.png"
   },
   "news": [],
   "apps": [

@@ -1,0 +1,45 @@
+{
+  "name": "driftywinds",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-driftywinds",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-driftywinds.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-driftywinds.png",
+  "website": "https://github.com/driftywinds",
+  "META": {
+    "repoName": "driftywinds",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-driftywinds.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Balatro",
+      "bundleIdentifier": "org.htf65jud.balatro",
+      "bundleID": "org.htf65jud.balatro",
+      "developerName": "driftywinds",
+      "subtitle": "Balatro is a poker roguelike where you build scoring hands from a deck of cards and stack jokers and upgrades to beat each run's target score. This…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 7.0\n• Installs as: org.htf65jud.balatro\n• Size: 75 MB\n──────────\nBalatro is a poker roguelike where you build scoring hands from a deck of cards and stack jokers and upgrades to beat each run's target score. This build is a straightforward port of the game with no tweaks or changes documented.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/b1/14/a6b114b7-541f-d929-1724-6665b9ccf255/iOS_AppIcon_Premium-0-0-1x_U007epad-0-85-220.png/492x0w.png",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/b1/14/a6b114b7-541f-d929-1724-6665b9ccf255/iOS_AppIcon_Premium-0-0-1x_U007epad-0-85-220.png/492x0w.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0.1c",
+          "buildVersion": "1.0",
+          "date": "2025-02-26",
+          "downloadURL": "https://github.com/driftywinds/balatro-builds/releases/download/v1.0.1o/Balatro.v1.0.1o-FULL.ipa",
+          "size": 75062700,
+          "minOSVersion": "7.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 7.0\n• Installs as: org.htf65jud.balatro\n• Size: 75 MB\n──────────\nBalatro is a poker roguelike where you build scoring hands from a deck of cards and stack jokers and upgrades to beat each run's target score. This…"
+        }
+      ],
+      "version": "1.0.1c",
+      "versionDate": "2025-02-26",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 7.0\n• Installs as: org.htf65jud.balatro\n• Size: 75 MB\n──────────\nBalatro is a poker roguelike where you build scoring hands from a deck of cards and stack jokers and upgrades to beat each run's target score. This…",
+      "downloadURL": "https://github.com/driftywinds/balatro-builds/releases/download/v1.0.1o/Balatro.v1.0.1o-FULL.ipa",
+      "size": 75062700,
+      "minOSVersion": "7.0",
+      "fullDate": "20250226000000",
+      "type": 1
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "name": "Libretro",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.libretro",
+  "subtitle": "Website",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/libretro.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/libretro.png",
+  "website": "https://www.libretro.com",
+  "META": {
+    "repoName": "Libretro",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/libretro.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "RetroArch",
+      "bundleIdentifier": "com.libretro.RetroArchiOS11",
+      "bundleID": "com.libretro.RetroArchiOS11",
+      "developerName": "Libretro",
+      "subtitle": "RetroArch is a frontend that runs classic games through downloadable emulator cores, with unified settings, custom themes, touchscreen controls…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (RetroArchWidgetExtensionExtension)\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.libretro.RetroArchiOS11\n• Size: 461 MB\n──────────\nRetroArch is a frontend that runs classic games through downloadable emulator cores, with unified settings, custom themes, touchscreen controls, shaders, netplay, and rewind. This build targets legacy iOS 11 devices.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://github.com/libretro/RetroArch/raw/master/pkg/apple/iOS/Resources/Media.xcassets/AppIcon.appiconset/Icon-83.5-3.png",
+      "icon": "https://github.com/libretro/RetroArch/raw/master/pkg/apple/iOS/Resources/Media.xcassets/AppIcon.appiconset/Icon-83.5-3.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.22.2",
+          "buildVersion": "1",
+          "date": "2025-11-20",
+          "downloadURL": "https://buildbot.libretro.com/stable/1.22.2/apple/ios-arm64/RetroArch.ipa",
+          "size": 461036714,
+          "minOSVersion": "12.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (RetroArchWidgetExtensionExtension)\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.libretro.RetroArchiOS11\n• Size: 461 MB\n──────────\nRetroArch is a frontend that runs classic games through downloadable emulator cores, with unified settings, custom themes, touchscreen controls…"
+        },
+        {
+          "version": "1.12.0",
+          "buildVersion": "1.12.0",
+          "date": "2022-10-17",
+          "downloadURL": "https://buildbot.libretro.com/stable/1.12.0/apple/ios-arm64/RetroArch.ipa",
+          "size": 435770036,
+          "minOSVersion": "13.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (RetroArchWidgetExtensionExtension)\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.libretro.RetroArchiOS11\n• Size: 436 MB\n──────────\nRetroArch is a frontend that runs classic games through downloadable emulator cores, with unified settings, custom themes, touchscreen controls…"
+        }
+      ],
+      "version": "1.22.2",
+      "versionDate": "2025-11-20",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (RetroArchWidgetExtensionExtension)\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.libretro.RetroArchiOS11\n• Size: 461 MB\n──────────\nRetroArch is a frontend that runs classic games through downloadable emulator cores, with unified settings, custom themes, touchscreen controls…",
+      "downloadURL": "https://buildbot.libretro.com/stable/1.22.2/apple/ios-arm64/RetroArch.ipa",
+      "size": 461036714,
+      "minOSVersion": "12.0",
+      "fullDate": "20251120000000",
+      "type": 1
+    }
+  ]
+}

@@ -1,13 +1,13 @@
 {
   "name": "iOSDecrypted",
   "identifier": "io.github.aadityajain-dev.ipa-sources.iosdecrypted",
-  "subtitle": "Telegram channel · split from Alan's Gigantic Repo",
+  "subtitle": "Telegram channel",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/iosdecrypted.json",
-  "iconURL": "https://fastsign.dev/icon.png",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/iosdecrypted.jpg",
   "website": "https://t.me/iosdecrypted",
   "META": {
     "repoName": "iOSDecrypted",
-    "repoIcon": "https://fastsign.dev/icon.png"
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/iosdecrypted.jpg"
   },
   "news": [],
   "apps": [

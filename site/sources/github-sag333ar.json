@@ -1,0 +1,45 @@
+{
+  "name": "sagarkothari88 (sag333ar)",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-sag333ar",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-sag333ar.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-sag333ar.png",
+  "website": "https://github.com/sag333ar",
+  "META": {
+    "repoName": "sagarkothari88 (sag333ar)",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-sag333ar.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "blurt.blog",
+      "bundleIdentifier": "blog.blurt.blurt",
+      "bundleID": "blog.blurt.blurt",
+      "developerName": "sagarkothari88",
+      "subtitle": "Blurt is a microblogging app for publishing short posts to the Blurt blockchain. This build is the same one submitted to Apple for App Store review…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: blog.blurt.blurt\n• Size: 90 MB\n──────────\nBlurt is a microblogging app for publishing short posts to the Blurt blockchain. This build is the same one submitted to Apple for App Store review, with no tweaks or modifications documented.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://gitlab.com/blurt/openblurt/blurt-mobile-app/-/raw/main/appstore-screenshots/512x512.png",
+      "icon": "https://gitlab.com/blurt/openblurt/blurt-mobile-app/-/raw/main/appstore-screenshots/512x512.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0.7",
+          "buildVersion": "36",
+          "date": "2023-01-01",
+          "downloadURL": "https://github.com/sag333ar/blurt-releases/releases/download/1.0.7%2836%29/Runner.ipa",
+          "size": 89872503,
+          "minOSVersion": "11.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: blog.blurt.blurt\n• Size: 90 MB\n──────────\nBlurt is a microblogging app for publishing short posts to the Blurt blockchain. This build is the same one submitted to Apple for App Store review…"
+        }
+      ],
+      "version": "1.0.7",
+      "versionDate": "2023-01-01",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: blog.blurt.blurt\n• Size: 90 MB\n──────────\nBlurt is a microblogging app for publishing short posts to the Blurt blockchain. This build is the same one submitted to Apple for App Store review…",
+      "downloadURL": "https://github.com/sag333ar/blurt-releases/releases/download/1.0.7%2836%29/Runner.ipa",
+      "size": 89872503,
+      "minOSVersion": "11.0",
+      "fullDate": "20230101000000",
+      "type": 1
+    }
+  ]
+}

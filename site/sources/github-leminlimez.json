@@ -1,0 +1,45 @@
+{
+  "name": "Leminlimez",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-leminlimez",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-leminlimez.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-leminlimez.png",
+  "website": "https://github.com/leminlimez",
+  "META": {
+    "repoName": "Leminlimez",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-leminlimez.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Cowabunga",
+      "bundleIdentifier": "com.leemin.Cowabunga",
+      "bundleID": "com.leemin.Cowabunga",
+      "developerName": "Leminlimez",
+      "subtitle": "Cowabunga is a jailed customization toolbox for iOS 14.0 through 16.1.2 that uses CVE-2022-46689 to apply system tweaks without a jailbreak. On iOS…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.leemin.Cowabunga\n• Size: 16 MB\n──────────\nCowabunga is a jailed customization toolbox for iOS 14.0 through 16.1.2 that uses CVE-2022-46689 to apply system tweaks without a jailbreak. On iOS 14 to 14.8.1 the changes are permanent, so use it at your own risk.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://user-images.githubusercontent.com/52459150/215552092-9dc1e029-da35-43da-867f-17279e3dc180.png",
+      "icon": "https://user-images.githubusercontent.com/52459150/215552092-9dc1e029-da35-43da-867f-17279e3dc180.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "10.3.2",
+          "buildVersion": "0",
+          "date": "2023-05-29",
+          "downloadURL": "https://github.com/leminlimez/Cowabunga/releases/download/v10.3.2/Cowabunga.ipa",
+          "size": 16288960,
+          "minOSVersion": "14.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.leemin.Cowabunga\n• Size: 16 MB\n──────────\nCowabunga is a jailed customization toolbox for iOS 14.0 through 16.1.2 that uses CVE-2022-46689 to apply system tweaks without a jailbreak. On iOS…"
+        }
+      ],
+      "version": "10.3.2",
+      "versionDate": "2023-05-29",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.leemin.Cowabunga\n• Size: 16 MB\n──────────\nCowabunga is a jailed customization toolbox for iOS 14.0 through 16.1.2 that uses CVE-2022-46689 to apply system tweaks without a jailbreak. On iOS…",
+      "downloadURL": "https://github.com/leminlimez/Cowabunga/releases/download/v10.3.2/Cowabunga.ipa",
+      "size": 16288960,
+      "minOSVersion": "14.0",
+      "fullDate": "20230529000000",
+      "type": 1
+    }
+  ]
+}

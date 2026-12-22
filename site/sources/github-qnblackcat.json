@@ -1,0 +1,75 @@
+{
+  "name": "level3tjg (qnblackcat)",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-qnblackcat",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-qnblackcat.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-qnblackcat.png",
+  "website": "https://github.com/qnblackcat",
+  "META": {
+    "repoName": "level3tjg (qnblackcat)",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-qnblackcat.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "RedditFilter",
+      "bundleIdentifier": "com.reddit.Reddit",
+      "bundleID": "com.reddit.Reddit",
+      "developerName": "level3tjg",
+      "subtitle": "RedditFilter lets you hide unwanted posts and content from your Reddit feed, with filters you configure right in the app's settings. It's a…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: RedditFilter, RedditSideloadFix\n• Extensions: 4 (NotificationServiceExtension, RedditIntents, RedditWidgetsExtension…)\n• Devices: iPhone, iPad · Minimum iOS 10.0\n• Installs as: com.reddit.Reddit\n• Size: 126 MB\n──────────\nRedditFilter lets you hide unwanted posts and content from your Reddit feed, with filters you configure right in the app's settings. It's a lightweight tweak for anyone who wants a cleaner, more focused feed.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/qnblackcat/AltStore/main/ScreenShot/free-reddit-logo-icon-2436-thumb.png",
+      "icon": "https://raw.githubusercontent.com/qnblackcat/AltStore/main/ScreenShot/free-reddit-logo-icon-2436-thumb.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2023.50.1",
+          "buildVersion": "614338",
+          "date": "2024-01-05",
+          "downloadURL": "https://github.com/qnblackcat/RedditFilter_Sideloaded/releases/download/v2023.50.1-1.1.1/RedditFilter_2023.50.1_1.1.1.ipa",
+          "size": 126103163,
+          "minOSVersion": "10.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: RedditFilter, RedditSideloadFix\n• Extensions: 4 (NotificationServiceExtension, RedditIntents, RedditWidgetsExtension…)\n• Devices: iPhone, iPad · Minimum iOS 10.0\n• Installs as: com.reddit.Reddit\n• Size: 126 MB\n──────────\nRedditFilter lets you hide unwanted posts and content from your Reddit feed, with filters you configure right in the app's settings. It's a…"
+        }
+      ],
+      "version": "2023.50.1",
+      "versionDate": "2024-01-05",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: RedditFilter, RedditSideloadFix\n• Extensions: 4 (NotificationServiceExtension, RedditIntents, RedditWidgetsExtension…)\n• Devices: iPhone, iPad · Minimum iOS 10.0\n• Installs as: com.reddit.Reddit\n• Size: 126 MB\n──────────\nRedditFilter lets you hide unwanted posts and content from your Reddit feed, with filters you configure right in the app's settings. It's a…",
+      "downloadURL": "https://github.com/qnblackcat/RedditFilter_Sideloaded/releases/download/v2023.50.1-1.1.1/RedditFilter_2023.50.1_1.1.1.ipa",
+      "size": 126103163,
+      "minOSVersion": "10.0",
+      "fullDate": "20240105000000",
+      "type": 1
+    },
+    {
+      "name": "BHTwitter (deprecated)",
+      "bundleIdentifier": "com.atebits.Tweetie2",
+      "bundleID": "com.atebits.Tweetie2",
+      "developerName": "BandarHL",
+      "subtitle": "Tweaks: BHTwitter",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: BHTwitter, BHTwitterPlus\n• Extensions: 4 (ShareExtension, TwitterIntentsExtension, TwitterNotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 13.4\n• Installs as: com.atebits.Tweetie2\n• Size: 135 MB\n──────────\nBHTwitter is a modified build of X (Twitter) that adds video downloads (including from private accounts), ad removal, Twitter Blue features, custom tab bar and themes, and saving posts as images. Note that the Skip Analytics URL option can break embedded pictures.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/qnblackcat/My-AltStore-repo/main/ScreenShot/553d345e375ad6042571f427_twitter.png",
+      "icon": "https://raw.githubusercontent.com/qnblackcat/My-AltStore-repo/main/ScreenShot/553d345e375ad6042571f427_twitter.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "9.2",
+          "buildVersion": "9.2",
+          "date": "2022-03-07",
+          "downloadURL": "https://github.com/qnblackcat/BHTwitter-Plus_Sideloaded/releases/download/v9.2-2.9.2/BHTwitterPlus_9.2-2.9.2.ipa",
+          "size": 134972714,
+          "minOSVersion": "13.4",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: BHTwitter, BHTwitterPlus\n• Extensions: 4 (ShareExtension, TwitterIntentsExtension, TwitterNotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 13.4\n• Installs as: com.atebits.Tweetie2\n• Size: 135 MB\n──────────\nBHTwitter is a modified build of X (Twitter) that adds video downloads (including from private accounts), ad removal, Twitter Blue features, custom…"
+        }
+      ],
+      "version": "9.2",
+      "versionDate": "2022-03-07",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: BHTwitter, BHTwitterPlus\n• Extensions: 4 (ShareExtension, TwitterIntentsExtension, TwitterNotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 13.4\n• Installs as: com.atebits.Tweetie2\n• Size: 135 MB\n──────────\nBHTwitter is a modified build of X (Twitter) that adds video downloads (including from private accounts), ad removal, Twitter Blue features, custom…",
+      "downloadURL": "https://github.com/qnblackcat/BHTwitter-Plus_Sideloaded/releases/download/v9.2-2.9.2/BHTwitterPlus_9.2-2.9.2.ipa",
+      "size": 134972714,
+      "minOSVersion": "13.4",
+      "fullDate": "20220307000000",
+      "type": 1
+    }
+  ]
+}

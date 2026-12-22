@@ -1,0 +1,45 @@
+{
+  "name": "nab138",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-nab138",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-nab138.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-nab138.png",
+  "website": "https://github.com/nab138",
+  "META": {
+    "repoName": "nab138",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-nab138.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "GearGlimpseRevolution",
+      "bundleIdentifier": "me.nabdev.gearglimpserev",
+      "bundleID": "me.nabdev.gearglimpserev",
+      "developerName": "nab138",
+      "subtitle": "GearGlimpseRevolution is an augmented reality tool for FRC robotics that connects to a simulator or robot and shows it on the field in real time, at…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad\n• Installs as: me.nabdev.gearglimpserev\n• Size: 57 MB\n──────────\nGearGlimpseRevolution is an augmented reality tool for FRC robotics that connects to a simulator or robot and shows it on the field in real time, at life size or miniature. It works best on devices with a LIDAR sensor, though other devices are supported.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://connect.sidestore.io/public/apps/me.nabdev.gearglimpserev/icon.png",
+      "icon": "https://connect.sidestore.io/public/apps/me.nabdev.gearglimpserev/icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.0.4",
+          "buildVersion": "1.0",
+          "date": "2024-07-04",
+          "downloadURL": "https://github.com/nab138/GearGlimpseRevolution/releases/download/v0.0.4/me.nabdev.gearglimpserev_0.0.4.ipa",
+          "size": 56509966,
+          "minOSVersion": "14.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad\n• Installs as: me.nabdev.gearglimpserev\n• Size: 57 MB\n──────────\nGearGlimpseRevolution is an augmented reality tool for FRC robotics that connects to a simulator or robot and shows it on the field in real time, at…"
+        }
+      ],
+      "version": "0.0.4",
+      "versionDate": "2024-07-04",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad\n• Installs as: me.nabdev.gearglimpserev\n• Size: 57 MB\n──────────\nGearGlimpseRevolution is an augmented reality tool for FRC robotics that connects to a simulator or robot and shows it on the field in real time, at…",
+      "downloadURL": "https://github.com/nab138/GearGlimpseRevolution/releases/download/v0.0.4/me.nabdev.gearglimpserev_0.0.4.ipa",
+      "size": 56509966,
+      "minOSVersion": "14.0",
+      "fullDate": "20240704000000",
+      "type": 1
+    }
+  ]
+}

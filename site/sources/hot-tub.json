@@ -1,0 +1,45 @@
+{
+  "name": "Hot Tub",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.hot-tub",
+  "subtitle": "Website",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/hot-tub.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/hot-tub.png",
+  "website": "https://hottubapp.io",
+  "META": {
+    "repoName": "Hot Tub",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/hot-tub.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Hot Tub",
+      "bundleIdentifier": "com.c1d3r.Hot-Tub",
+      "bundleID": "com.c1d3r.Hot-Tub",
+      "developerName": "C1d3r",
+      "subtitle": "Hot Tub is a native iOS adult video app with no account required, offering tabbed browsing, favorites, watch history, and multi-network search. It…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 4 (HotTubWidget, importer, messages…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.c1d3r.Hot-Tub\n• Size: 102 MB\n──────────\nHot Tub is a native iOS adult video app with no account required, offering tabbed browsing, favorites, watch history, and multi-network search. It adds Face ID or Touch ID locking, Bluetooth speaker warnings, and filters to block performers or keywords.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://cdn.hottubapp.io/assets/appicon.png",
+      "icon": "https://cdn.hottubapp.io/assets/appicon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.4.0",
+          "buildVersion": "60",
+          "date": "2026-11-11",
+          "downloadURL": "https://cdn.hottubapp.io/releases/Hot%20Tub-2.4.0%2860%29.ipa",
+          "size": 101922650,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 4 (HotTubWidget, importer, messages…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.c1d3r.Hot-Tub\n• Size: 102 MB\n──────────\nHot Tub is a native iOS adult video app with no account required, offering tabbed browsing, favorites, watch history, and multi-network search. It…"
+        }
+      ],
+      "version": "2.4.0",
+      "versionDate": "2026-11-11",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 4 (HotTubWidget, importer, messages…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.c1d3r.Hot-Tub\n• Size: 102 MB\n──────────\nHot Tub is a native iOS adult video app with no account required, offering tabbed browsing, favorites, watch history, and multi-network search. It…",
+      "downloadURL": "https://cdn.hottubapp.io/releases/Hot%20Tub-2.4.0%2860%29.ipa",
+      "size": 101922650,
+      "minOSVersion": "15.0",
+      "fullDate": "20261111000000",
+      "type": 1
+    }
+  ]
+}

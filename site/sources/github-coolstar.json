@@ -1,0 +1,45 @@
+{
+  "name": "Electra Team (coolstar)",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-coolstar",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-coolstar.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-coolstar.png",
+  "website": "https://github.com/coolstar",
+  "META": {
+    "repoName": "Electra Team (coolstar)",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-coolstar.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Chimera",
+      "bundleIdentifier": "com.electrateam.chimera",
+      "bundleID": "com.electrateam.chimera",
+      "developerName": "Electra Team",
+      "subtitle": "Chimera is a jailbreak tool for iOS 12 devices. Support varies by version: all devices are covered on 12.0 to 12.1.2, while 12.1.3 to 12.5.1 works…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.2\n• Installs as: com.electrateam.chimera\n• Size: 34 MB\n──────────\nChimera is a jailbreak tool for iOS 12 devices. Support varies by version: all devices are covered on 12.0 to 12.1.2, while 12.1.3 to 12.5.1 works only on A7 to A11 hardware, and 12.1.2 to 12.3 plus 12.4 on A12 get a nonce setter only.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://chimera.coolstar.org/img/icon.png",
+      "icon": "https://chimera.coolstar.org/img/icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.6.4",
+          "buildVersion": "1",
+          "date": "2021-09-23",
+          "downloadURL": "https://github.com/coolstar/electra-ipas/raw/master/chimera/1.6.4-12.2-12.5.ipa",
+          "size": 34432392,
+          "minOSVersion": "12.2",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.2\n• Installs as: com.electrateam.chimera\n• Size: 34 MB\n──────────\nChimera is a jailbreak tool for iOS 12 devices. Support varies by version: all devices are covered on 12.0 to 12.1.2, while 12.1.3 to 12.5.1 works…"
+        }
+      ],
+      "version": "1.6.4",
+      "versionDate": "2021-09-23",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.2\n• Installs as: com.electrateam.chimera\n• Size: 34 MB\n──────────\nChimera is a jailbreak tool for iOS 12 devices. Support varies by version: all devices are covered on 12.0 to 12.1.2, while 12.1.3 to 12.5.1 works…",
+      "downloadURL": "https://github.com/coolstar/electra-ipas/raw/master/chimera/1.6.4-12.2-12.5.ipa",
+      "size": 34432392,
+      "minOSVersion": "12.2",
+      "fullDate": "20210923000000",
+      "type": 1
+    }
+  ]
+}

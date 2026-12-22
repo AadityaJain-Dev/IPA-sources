@@ -1,0 +1,45 @@
+{
+  "name": "Christian Selig (& Apollo-Reborn contributors)",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-apollo-reborn",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-apollo-reborn.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-apollo-reborn.png",
+  "website": "https://github.com/Apollo-Reborn",
+  "META": {
+    "repoName": "Christian Selig (& Apollo-Reborn contributors)",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-apollo-reborn.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Apollo for Reddit",
+      "bundleIdentifier": "com.christianselig.Apollo",
+      "bundleID": "com.christianselig.Apollo",
+      "developerName": "Christian Selig (& Apollo-Reborn contributors)",
+      "subtitle": "Apollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: ApolloOpenInFix, ApolloReborn, libFLEX\n• Extensions: 7 (ApolloIntentions, ApolloRebornWidgets, Apollofari…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.christianselig.Apollo\n• Size: 136 MB\n──────────\nApollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own Reddit and Imgur API keys, unlocks several Ultra features, and adds inline media, translation, avatars, saved categories and an iOS 26 Liquid Glass refresh.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Apollo-Reborn/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Apollo-Reborn/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "4.2.1",
+          "buildVersion": "306",
+          "date": "2026-12-14",
+          "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.2.1/Apollo-Reborn-4.2.1.ipa",
+          "size": 136008597,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: ApolloOpenInFix, ApolloReborn, libFLEX\n• Extensions: 7 (ApolloIntentions, ApolloRebornWidgets, Apollofari…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.christianselig.Apollo\n• Size: 136 MB\n──────────\nApollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own…"
+        }
+      ],
+      "version": "4.2.1",
+      "versionDate": "2026-12-14",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: ApolloOpenInFix, ApolloReborn, libFLEX\n• Extensions: 7 (ApolloIntentions, ApolloRebornWidgets, Apollofari…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.christianselig.Apollo\n• Size: 136 MB\n──────────\nApollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own…",
+      "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.2.1/Apollo-Reborn-4.2.1.ipa",
+      "size": 136008597,
+      "minOSVersion": "15.0",
+      "fullDate": "20261214000000",
+      "type": 1
+    }
+  ]
+}

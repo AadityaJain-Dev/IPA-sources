@@ -1,0 +1,45 @@
+{
+  "name": "kolbicz",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-kolbicz",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-kolbicz.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-kolbicz.jpg",
+  "website": "https://github.com/kolbicz",
+  "META": {
+    "repoName": "kolbicz",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-kolbicz.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "WQ Files",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "bundleID": "cz.kolbi.wqfiles",
+      "developerName": "kolbicz",
+      "subtitle": "WQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: cz.kolbi.wqfiles\n• Size: 4 MB\n──────────\nWQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite databases, and back up, restore or clear app data without a jailbreak or kernel exploit.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.9.80",
+          "buildVersion": "143",
+          "date": "2026-12-20",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
+          "size": 4250537,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: cz.kolbi.wqfiles\n• Size: 4 MB\n──────────\nWQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite…"
+        }
+      ],
+      "version": "0.9.80",
+      "versionDate": "2026-12-20",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: cz.kolbi.wqfiles\n• Size: 4 MB\n──────────\nWQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite…",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
+      "size": 4250537,
+      "minOSVersion": "15.0",
+      "fullDate": "20261220000000",
+      "type": 1
+    }
+  ]
+}

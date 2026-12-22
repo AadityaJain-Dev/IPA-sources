@@ -1,0 +1,45 @@
+{
+  "name": "Henrik Rydgård (hrydgard)",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-hrydgard",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-hrydgard.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-hrydgard.jpg",
+  "website": "https://github.com/hrydgard",
+  "META": {
+    "repoName": "Henrik Rydgård (hrydgard)",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-hrydgard.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "PPSSPP",
+      "bundleIdentifier": "org.ppsspp.ppsspp",
+      "bundleID": "org.ppsspp.ppsspp",
+      "developerName": "Henrik Rydgård",
+      "subtitle": "PPSSPP is a PSP emulator that runs your PSP games on iPhone and iPad in full HD, and can even upscale textures that were made for the original PSP's…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: org.ppsspp.ppsspp\n• Size: 21 MB\n──────────\nPPSSPP is a PSP emulator that runs your PSP games on iPhone and iPad in full HD, and can even upscale textures that were made for the original PSP's small screen. Many games run at double the original resolution on modern devices.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://external-content.duckduckgo.com/iu/?u=https://external-content.duckduckgo.com/iu/?u=https://i.imgur.com/JP0Fncv.png",
+      "icon": "https://external-content.duckduckgo.com/iu/?u=https://external-content.duckduckgo.com/iu/?u=https://i.imgur.com/JP0Fncv.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "20000.1.0",
+          "buildVersion": "20000.1.0",
+          "date": "2026-12-16",
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa",
+          "size": 20507061,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: org.ppsspp.ppsspp\n• Size: 21 MB\n──────────\nPPSSPP is a PSP emulator that runs your PSP games on iPhone and iPad in full HD, and can even upscale textures that were made for the original PSP's…"
+        }
+      ],
+      "version": "20000.1.0",
+      "versionDate": "2026-12-16",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: org.ppsspp.ppsspp\n• Size: 21 MB\n──────────\nPPSSPP is a PSP emulator that runs your PSP games on iPhone and iPad in full HD, and can even upscale textures that were made for the original PSP's…",
+      "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa",
+      "size": 20507061,
+      "minOSVersion": "15.0",
+      "fullDate": "20261216000000",
+      "type": 1
+    }
+  ]
+}

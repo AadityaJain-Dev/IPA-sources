@@ -1857,7 +1857,8 @@
         "variants": {
           "none|ext": {
             "entries": [
-              "https://cdn.altstore.io/file/altstore/apps/clip/1_1.ipa"
+              "https://cdn.altstore.io/file/altstore/apps/clip/1_1.ipa",
+              "https://f000.backblazeb2.com/file/altstore/apps/clip/1_0.ipa"
             ],
             "id": "com.rileytestut.Clip"
           }
@@ -1868,7 +1869,9 @@
         "variants": {
           "none|ext": {
             "entries": [
-              "https://cdn.altstore.io/file/altstore/apps/clip/1_2_b.ipa"
+              "https://cdn.altstore.io/file/altstore/apps/clip/1_2_b.ipa",
+              "https://f000.backblazeb2.com/file/altstore/apps/clip/1_1_b1.ipa",
+              "https://f000.backblazeb2.com/file/altstore/clip-beta.ipa"
             ],
             "id": "com.rileytestut.Clip.Beta"
           }
@@ -1903,9 +1906,21 @@
           "none|noext": {
             "entries": [
               "https://cdn.altstore.io/file/altstore/apps/delta/1_4_rc.ipa",
-              "https://cdn.altstore.io/file/altstore/apps/delta/1_7_b5.ipa"
+              "https://cdn.altstore.io/file/altstore/apps/delta/1_7_b5.ipa",
+              "https://f000.backblazeb2.com/file/altstore/delta-beta.ipa"
             ],
             "id": "com.rileytestut.Delta.Beta"
+          }
+        }
+      },
+      "com.rileytestut.Delta.Lite.Beta": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://f000.backblazeb2.com/file/altstore/delta-lite-beta.ipa"
+            ],
+            "id": "com.rileytestut.Delta.Lite.Beta"
           }
         }
       }
@@ -3306,6 +3321,7 @@
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/Detail_6.0.4_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/Detail_6.0.5_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2025/Detail_5.5_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+              "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Detail_6.1.5_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-01-2026/Detail_5.5.4_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-12-2025/Detail_5.5.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-03-2026/Detail_5.5.11_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
@@ -9682,6 +9698,7 @@
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-06-2026/Mimo_12.15.0_Pro_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-09-2025/Mimo_9.25.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2025/Mimo_10.0.0_Pro_@thisismanpreets_apptesters.org.ipa",
+              "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Mimo_12.41.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-03-2026/Mimo_12.5.0_Pro_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-11-2026/Mimo_12.37.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-06-2026/Mimo_12.15.1_Pro_@thisismanpreets_apptesters.org.ipa",
@@ -11789,6 +11806,7 @@
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/SimplyDraw_1.32.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-07-2026/SimplyDraw_1.7.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-09-2026/SimplyDraw_1.12.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+              "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/SimplyDraw_1.33.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-11-2026/SimplyDraw_1.25.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-10-2026/SimplyDraw_1.19.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-06-2026/SimplyDraw_1.6.36_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
@@ -13481,6 +13499,7 @@
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-11-2026/ProFit_8.7.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-07-2026/ProFit_8.4.7_Pro_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2025/ProFit_7.13.16_Pro_@thisismanpreets_apptesters.org.ipa",
+              "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/ProFit_8.12.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-06-2026/ProFit_8.2.5_Pro_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-11-2026/ProFit_8.8.3_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-03-2026/ProFit_7.16.18_Pro_@thisismanpreets_apptesters.org.ipa",
@@ -21518,6 +21537,7 @@
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-11-2025/PeakVisor_5.71_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-01-2026/PeakVisor_5.76_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-10-2026/PeakVisor_5.117_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+              "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/PeakVisor_5.134_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-08-2026/PeakVisor_5.107_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-01-2026/PeakVisor_5.77_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
               "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-07-2026/PeakVisor_5.103_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
@@ -22833,6 +22853,19 @@
               "https://fastsign.dev/d/pjdn5amu/compiledipas/1744-SoundCloud%209.3.0%20NoAds.ipa"
             ],
             "id": "com.soundcloud.TouchApp"
+          }
+        }
+      }
+    },
+    "crystall1ne": {
+      "org.angelauramc.amethyst": {
+        "keeper": "libafnetworking+libamethystaccountjni+libawtxawt+libfreetype+libglapi+libgles+liblwjgl+liblwjglnanovg+liblwjglopengl+liblwjglstb+liblwjgltinyfd+liblwjglvma+libmobileglues+libmoltenvk+libopenal+libosmesa+libshaderc+libspirvcrosscshared+libtinyglangle+libvirgltestserver|noext",
+        "variants": {
+          "libafnetworking+libamethystaccountjni+libawtxawt+libfreetype+libglapi+libgles+liblwjgl+liblwjglnanovg+liblwjglopengl+liblwjglstb+liblwjgltinyfd+liblwjglvma+libmobileglues+libmoltenvk+libopenal+libosmesa+libshaderc+libspirvcrosscshared+libtinyglangle+libvirgltestserver|noext": {
+            "entries": [
+              "https://alt.crystall1ne.dev/resources/amethyst/f98c413/org.angelauramc.amethyst-1.0-ios.ipa"
+            ],
+            "id": "org.angelauramc.amethyst"
           }
         }
       }
@@ -25958,6 +25991,2782 @@
         }
       }
     },
+    "github-0xjohnnydev": {
+      "io.github.johnny901901901.applesauce": {
+        "keeper": "libhyperhlecore+libsdl|noext",
+        "variants": {
+          "libhyperhlecore+libsdl|noext": {
+            "entries": [
+              "https://github.com/0xjohnnydev/Applesauce/releases/download/ios-v0.4.2/Applesauce-iOS-unsigned.ipa"
+            ],
+            "id": "io.github.johnny901901901.applesauce"
+          }
+        }
+      }
+    },
+    "github-81199000": {
+      "me.rrmm.douduo": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/81199000/DouDuo/releases/download/v3.1.1/DouDuo-3.1.1-unsigned.ipa"
+            ],
+            "id": "me.rrmm.douduo"
+          }
+        }
+      },
+      "me.rrmm.hongguo": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/81199000/GuoDuo/releases/download/v2.0/GuoDuo-2.0-unsigned.ipa"
+            ],
+            "id": "me.rrmm.hongguo"
+          }
+        }
+      }
+    },
+    "github-999sian": {
+      "dev.melee.melee-pc.KMT3995P5V": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/999sian/melee-pc/releases/download/v0.5.0/Melee-iOS-arm64.ipa"
+            ],
+            "id": "dev.melee.melee-pc.KMT3995P5V"
+          }
+        }
+      }
+    },
+    "github-aayush2622": {
+      "ani.aayush262.dartotsu": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/aayush2622/Dartotsu/releases/download/v1.2.2/Dartotsu-iOS-v1.2.2.ipa"
+            ],
+            "id": "ani.aayush262.dartotsu"
+          }
+        }
+      }
+    },
+    "github-abooodix0": {
+      "com.research.metricmeasurement-poc": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/abooodix0/SysMetricMeasurement/releases/download/v0.1.0/MetricMeasurement-v0.1.0.ipa"
+            ],
+            "id": "com.research.metricmeasurement-poc"
+          }
+        }
+      }
+    },
+    "github-absenti": {
+      "dev.ibuilder.app": {
+        "keeper": "hostprebuilt|noext",
+        "variants": {
+          "hostprebuilt|noext": {
+            "entries": [
+              "https://github.com/Absenti/iBuilder/releases/download/v0.2.6/iBuilder-0.2.6.ipa"
+            ],
+            "id": "dev.ibuilder.app"
+          }
+        }
+      }
+    },
+    "github-ahmedbafkir": {
+      "com.ahmedbafkir.dlipa": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/AhmedBafkir/DLiPA/releases/download/v1.4/DLiPA_v1.4.ipa"
+            ],
+            "id": "com.ahmedbafkir.dlipa"
+          }
+        }
+      }
+    },
+    "github-akinal5765-byte": {
+      "com.silverphase.editor": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/akinal5765-byte/Silverphase/releases/download/v1.1.1/Silverphase-1.1.1-iOS-unsigned.ipa"
+            ],
+            "id": "com.silverphase.editor"
+          }
+        }
+      }
+    },
+    "github-altstoreio": {
+      "com.rileytestut.AltStore": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/altstoreio/AltStore/releases/download/v2.3/AltStore_Classic_Notarized_2_3.ipa"
+            ],
+            "id": "com.rileytestut.AltStore"
+          }
+        }
+      }
+    },
+    "github-aminark": {
+      "com.epiboly.legado": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/Aminark/legado-ios/releases/download/v0.1.26/legado-ios-v0.1.26-build41-unsigned.ipa"
+            ],
+            "id": "com.epiboly.legado"
+          }
+        }
+      }
+    },
+    "github-anibakabaka": {
+      "ani.baka": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/AniBakaBaka/AniBaka/releases/download/5.3.0+261211/baka-5.3.0+261211-ios-unsigned.ipa"
+            ],
+            "id": "ani.baka"
+          }
+        }
+      }
+    },
+    "github-anyu1014": {
+      "com.antunes.app": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/Anyu1014/Antunes/releases/download/4.7/Antunes-4.7.ipa"
+            ],
+            "id": "com.antunes.app"
+          }
+        }
+      }
+    },
+    "github-apollo-reborn": {
+      "com.christianselig.Apollo": {
+        "keeper": "apolloopeninfix+apolloreborn+libflex|ext",
+        "variants": {
+          "apolloopeninfix+apolloreborn+libflex|ext": {
+            "entries": [
+              "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.2.1/Apollo-Reborn-4.2.1.ipa"
+            ],
+            "id": "com.christianselig.Apollo"
+          }
+        }
+      }
+    },
+    "github-armsx2": {
+      "com.armsx2.ios.nightly": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261220/ARMSX2-nightly-20261220-30f990c113-iOS-arm64.ipa"
+            ],
+            "id": "com.armsx2.ios.nightly"
+          }
+        }
+      }
+    },
+    "github-asrielxuwu": {
+      "app.asxw.s001.ios": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v3.0.0/Swift-C001APK-v3.0.0-unsigned.ipa"
+            ],
+            "id": "app.asxw.s001.ios"
+          }
+        }
+      }
+    },
+    "github-auties00": {
+      "com.github.auties00.artemis": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/Auties00/Artemis/releases/download/3.0-19/Artemis.ipa"
+            ],
+            "id": "com.github.auties00.artemis"
+          }
+        }
+      }
+    },
+    "github-baconium": {
+      "com.baconmania.jessi": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/Baconium/JESSI/releases/download/1.1.2/JESSI.ipa"
+            ],
+            "id": "com.baconmania.jessi"
+          }
+        }
+      }
+    },
+    "github-balackburn": {
+      "com.christianselig.Apollo": {
+        "keeper": "apolloimprovedcustomapi+libflex|ext",
+        "variants": {
+          "apolloimprovedcustomapi+libflex|ext": {
+            "entries": [
+              "https://github.com/Balackburn/Apollo/releases/download/v1.15.11-1.1.5b/Apollo-1.15.11_improvedcustomapi-1.1.5b.ipa"
+            ],
+            "id": "com.christianselig.Apollo"
+          }
+        }
+      }
+    },
+    "github-bomberfish": {
+      "ca.bomberfish.AppCommander": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/BomberFish/AppCommander-legacy/releases/download/v1.0.0/AppCommander_v1.0.0.ipa"
+            ],
+            "id": "ca.bomberfish.AppCommander"
+          }
+        }
+      },
+      "ca.bomberfish.Whitelist": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/BomberFish/Whitelist/releases/download/1.1.0/Whitelist.ipa"
+            ],
+            "id": "ca.bomberfish.Whitelist"
+          }
+        }
+      },
+      "com.f1shy-dev.ControlConfig": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/BomberFish/ControlConfig/releases/download/0.1.0/ControlConfig-0.1.0-alpha.ipa"
+            ],
+            "id": "com.f1shy-dev.ControlConfig"
+          }
+        }
+      }
+    },
+    "github-brandonplank": {
+      "org.brandonplank.flappybird": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/brandonplank/flappybird/releases/download/4.3/org.brandonplank.flappybird.ipa"
+            ],
+            "id": "org.brandonplank.flappybird"
+          }
+        }
+      }
+    },
+    "github-breeze-project-org": {
+      "com.zephyr.breeze": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-iOS-v3.1.4.ipa"
+            ],
+            "id": "com.zephyr.breeze"
+          }
+        }
+      }
+    },
+    "github-burritosoftware": {
+      "com.growpixel.blackbox.store.Thermometer": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/burritosoftware/Thermometer/raw/master/Thermometer.ipa"
+            ],
+            "id": "com.growpixel.blackbox.store.Thermometer"
+          }
+        }
+      }
+    },
+    "github-ceylo": {
+      "ceylo.FurAffinity": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/Ceylo/FurAffinityApp/releases/download/1.16.3/FurAffinity-1.16.3-516ef13.ipa"
+            ],
+            "id": "ceylo.FurAffinity"
+          }
+        }
+      }
+    },
+    "github-chrismack32": {
+      "com.chrismack.locus": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/ChrisMack32/Locus/releases/download/v1.0.3/Locus-1.0.3.ipa"
+            ],
+            "id": "com.chrismack.locus"
+          }
+        }
+      }
+    },
+    "github-ckopoer": {
+      "dev.bilisail.bilisail": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/CKopoer/BiliSail/releases/download/v1.3.4+0/BiliSail-1.3.4+0-ios-arm64-unsigned.ipa"
+            ],
+            "id": "dev.bilisail.bilisail"
+          }
+        }
+      }
+    },
+    "github-ckxkx": {
+      "dev.huichen.atlas": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/Ckxkx/account-atlas/releases/download/v3.0.1/Atlas.ipa"
+            ],
+            "id": "dev.huichen.atlas"
+          }
+        }
+      }
+    },
+    "github-claration": {
+      "thewonderofyou.Feather": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa"
+            ],
+            "id": "thewonderofyou.Feather"
+          }
+        }
+      }
+    },
+    "github-cloudysn0w": {
+      "com.hammerandchisel.discord": {
+        "keeper": "btloader|ext",
+        "variants": {
+          "btloader|ext": {
+            "entries": [
+              "https://github.com/CloudySn0w/BTLoader/releases/download/v317.0/bound.ipa"
+            ],
+            "id": "com.hammerandchisel.discord"
+          }
+        }
+      }
+    },
+    "github-coflyn": {
+      "com.mori.downloader": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/coflyn/Mori/releases/download/v4.9.0/Mori-v4.9.0-iOS-Unsigned.ipa"
+            ],
+            "id": "com.mori.downloader"
+          }
+        }
+      }
+    },
+    "github-comicsparks": {
+      "opensource.pikapika": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/ComicSparks/pikapika/releases/download/v1.8.32/pikapika-v1.8.32-ios_nosign-flutter_3.38.4.ipa"
+            ],
+            "id": "opensource.pikapika"
+          }
+        }
+      }
+    },
+    "github-coolapk-desktop": {
+      "com.coolapk.desktop": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.2/coolapk-v1.51.2-ios-arm64-unsigned.ipa"
+            ],
+            "id": "com.coolapk.desktop"
+          }
+        }
+      }
+    },
+    "github-coolstar": {
+      "com.electrateam.chimera": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/coolstar/electra-ipas/raw/master/chimera/1.6.4-12.2-12.5.ipa"
+            ],
+            "id": "com.electrateam.chimera"
+          }
+        }
+      }
+    },
+    "github-copymuse": {
+      "com.ireloc.ios": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa"
+            ],
+            "id": "com.ireloc.ios"
+          }
+        }
+      }
+    },
+    "github-cyrilpeng": {
+      "com.github.cyrilpeng.veneranext": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.20.2/VeneraNext-ios-1.20.2+259.ipa"
+            ],
+            "id": "com.github.cyrilpeng.veneranext"
+          }
+        }
+      }
+    },
+    "github-d2r-mobile": {
+      "org.d2rmobile.app": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/d2r-mobile/d2r-mobile/releases/download/v1.0.1/D2RMobile-shell.ipa"
+            ],
+            "id": "org.d2rmobile.app"
+          }
+        }
+      }
+    },
+    "github-dan1eltheman1el": {
+      "danielthemaniel.DynamicRedirect": {
+        "keeper": "liveredirectdebug+preview|ext",
+        "variants": {
+          "liveredirectdebug+preview|ext": {
+            "entries": [
+              "https://github.com/Dan1elTheMan1el/LiveRedirect/releases/download/1.1/LiveRedirect1.1.ipa"
+            ],
+            "id": "danielthemaniel.DynamicRedirect"
+          }
+        }
+      }
+    },
+    "github-dddevid": {
+      "com.dddevid.musly": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/dddevid/Musly/releases/download/v2.1.0/musly-ios.ipa"
+            ],
+            "id": "com.dddevid.musly"
+          }
+        }
+      }
+    },
+    "github-donbytyqi": {
+      "app.scenebox.SceneBox": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/donbytyqi/scenebox/releases/download/v1.0.4/SceneBox-1.0.4.ipa"
+            ],
+            "id": "app.scenebox.SceneBox"
+          }
+        }
+      }
+    },
+    "github-donutware": {
+      "nl.jknaapen.fladder": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/DonutWare/Fladder/releases/download/v0.12.1/Fladder-iOS-0.12.1.ipa"
+            ],
+            "id": "nl.jknaapen.fladder"
+          }
+        }
+      }
+    },
+    "github-driftywinds": {
+      "org.htf65jud.balatro": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/driftywinds/balatro-builds/releases/download/v1.0.1o/Balatro.v1.0.1o-FULL.ipa"
+            ],
+            "id": "org.htf65jud.balatro"
+          }
+        }
+      }
+    },
+    "github-duke486": {
+      "com.duke486.pixez.ipad": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/Duke486/PixAP/releases/download/v2.4.4/PixAP-iOS.ipa"
+            ],
+            "id": "com.duke486.pixez.ipad"
+          }
+        }
+      }
+    },
+    "github-eater-altria": {
+      "app.altriayu.jellume": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/eater-altria/Jellume/releases/download/direct-v1.30.2+158-gbb724577137e/Jellume-1.30.2-ios-unsigned.ipa"
+            ],
+            "id": "app.altriayu.jellume"
+          }
+        }
+      }
+    },
+    "github-edualexxis": {
+      "com.EduAlexxis.MusicManager": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/EduAlexxis/ByeTunes/releases/download/v3.0/ByeTunes-3.0.ipa"
+            ],
+            "id": "com.EduAlexxis.MusicManager"
+          }
+        }
+      }
+    },
+    "github-ehpanda-team": {
+      "app.ehpanda": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/EhPanda-Team/EhPanda/releases/download/3.1.0/EhPanda-AltStore.ipa",
+              "https://github.com/EhPanda-Team/EhPanda/releases/download/v2.7.10/EhPanda.ipa"
+            ],
+            "id": "app.ehpanda"
+          }
+        }
+      }
+    },
+    "github-ekomlenovic": {
+      "com.rushhours.app": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/ekomlenovic/rush_hour_ios_android/releases/download/v2.2.2-b70/rush-hours-unsigned.ipa"
+            ],
+            "id": "com.rushhours.app"
+          }
+        }
+      }
+    },
+    "github-enmity-mod": {
+      "com.hammerandchisel.discord": {
+        "keeper": "enmity|ext",
+        "variants": {
+          "enmity|ext": {
+            "entries": [
+              "https://github.com/enmity-mod/tweak/releases/download/v2.2.6/Enmity.ipa"
+            ],
+            "id": "com.hammerandchisel.discord"
+          }
+        }
+      }
+    },
+    "github-epxiaohua": {
+      "com.md3music.md3music": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/EPXiaohua/MD3Music-iOS/releases/download/v6.2.0+53/MD3Music-3D-unsigned.ipa"
+            ],
+            "id": "com.md3music.md3music"
+          }
+        }
+      }
+    },
+    "github-eslzzyl": {
+      "org.eu.eslzzyl.Pixiv-SwiftUI": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.2/Pixiv-SwiftUI.ipa"
+            ],
+            "id": "org.eu.eslzzyl.Pixiv-SwiftUI"
+          }
+        }
+      }
+    },
+    "github-faroukbmiled": {
+      "ryuk2.anoxclan.com": {
+        "keeper": "sandboxescapeblock|ext",
+        "variants": {
+          "sandboxescapeblock|ext": {
+            "entries": [
+              "https://github.com/faroukbmiled/RyukSign/releases/download/v4.5.0/RyukSign.ipa"
+            ],
+            "id": "ryuk2.anoxclan.com"
+          }
+        }
+      }
+    },
+    "github-ferrite-ios": {
+      "me.kingbri.Ferrite": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/Ferrite-iOS/Ferrite/releases/download/v0.7.1/Ferrite-iOS_v0.7.1.ipa"
+            ],
+            "id": "me.kingbri.Ferrite"
+          }
+        }
+      }
+    },
+    "github-g8row": {
+      "com.g8row.photosbackup": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/g8row/PhotosBackup/releases/download/0.4.1/PhotosBackup.ipa"
+            ],
+            "id": "com.g8row.photosbackup"
+          }
+        }
+      }
+    },
+    "github-getzemani63": {
+      "GetzemaniCruz.sumee.lite": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/getzemani63/sumee-lite/releases/download/v1.0.5/SUMEE.ipa"
+            ],
+            "id": "GetzemaniCruz.sumee.lite"
+          }
+        }
+      }
+    },
+    "github-ghl3m0n": {
+      "com.atebits.Tweetie2": {
+        "keeper": "alertcm+bhtwitter+keychainfix+libbhflex+oledkeyboard+twitdate+twitternoads|ext",
+        "variants": {
+          "alertcm+bhtwitter+keychainfix+libbhflex+oledkeyboard+twitdate+twitternoads|ext": {
+            "entries": [
+              "https://github.com/ghl3m0n/FuckElon/releases/download/v1.1/X.10.68.1.FuckElon.@ghl3m0n.ipa"
+            ],
+            "id": "com.atebits.Tweetie2"
+          }
+        }
+      }
+    },
+    "github-haxi0": {
+      "org.haxi0.KillMyOTA": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/haxi0/KillMyOTA/releases/download/1.1/KillMyOTA-1.1.ipa"
+            ],
+            "id": "org.haxi0.KillMyOTA"
+          }
+        }
+      }
+    },
+    "github-hrydgard": {
+      "org.ppsspp.ppsspp": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa"
+            ],
+            "id": "org.ppsspp.ppsspp"
+          }
+        }
+      }
+    },
+    "github-hseons": {
+      "mumu.pduola.HDManager": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/hseons/WQManager/releases/download/v0.7.2/HDmanager-0.7.2.ipa"
+            ],
+            "id": "mumu.pduola.HDManager"
+          }
+        }
+      }
+    },
+    "github-huami1314": {
+      "com.huami.facet": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa"
+            ],
+            "id": "com.huami.facet"
+          }
+        }
+      },
+      "com.huami.gestultx": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa"
+            ],
+            "id": "com.huami.gestultx"
+          }
+        }
+      },
+      "com.huami.wclab": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa"
+            ],
+            "id": "com.huami.wclab"
+          }
+        }
+      },
+      "com.thm.orcaios": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/huami1314/orca-ios/releases/download/v0.1.10/Orca-iOS-v0.1.10-unsigned.ipa"
+            ],
+            "id": "com.thm.orcaios"
+          }
+        }
+      }
+    },
+    "github-huamurui": {
+      "com.huamurui.ZhihuMinusMinus": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.3/zhihu-minus-minus-v0.10.3-unsigned.ipa"
+            ],
+            "id": "com.huamurui.ZhihuMinusMinus"
+          }
+        }
+      }
+    },
+    "github-hugeblack": {
+      "com.aigch.nmsl": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/hugeBlack/GetMoreRam/releases/download/nightly/GetMoreRam.ipa"
+            ],
+            "id": "com.aigch.nmsl"
+          }
+        }
+      }
+    },
+    "github-iam567": {
+      "pro.areu.rich4": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/iam567/rich4-renew-app/releases/download/v1.4.2/rich4-1.4.2-unsigned.ipa"
+            ],
+            "id": "pro.areu.rich4"
+          }
+        }
+      }
+    },
+    "github-imxieyi": {
+      "com.imxieyi.andarium": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.3/Andarium-1.3-20.ipa"
+            ],
+            "id": "com.imxieyi.andarium"
+          }
+        }
+      }
+    },
+    "github-inds-team": {
+      "net.nerd.iNDS": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/iNDS-Team/iNDS/releases/download/v1.10.8/iNDS.ipa"
+            ],
+            "id": "net.nerd.iNDS"
+          }
+        }
+      }
+    },
+    "github-infinityf4p": {
+      "dev.infinityf4p.tiebapure": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa"
+            ],
+            "id": "dev.infinityf4p.tiebapure"
+          }
+        }
+      }
+    },
+    "github-intraducine": {
+      "software.iridium": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/intraducine/iridium/releases/download/v0.2.0/Iridium-unsigned.ipa"
+            ],
+            "id": "software.iridium"
+          }
+        }
+      }
+    },
+    "github-inukaasith": {
+      "com.twindesk.ios": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.5/TwinDesk.ipa"
+            ],
+            "id": "com.twindesk.ios"
+          }
+        }
+      }
+    },
+    "github-ish-app": {
+      "app.ish.iSH": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/ish-app/ish/releases/download/builds/494/iSH.ipa",
+              "https://github.com/ish-app/ish/releases/download/builds/813/iSH.ipa"
+            ],
+            "id": "app.ish.iSH"
+          }
+        }
+      }
+    },
+    "github-ishtiaq156": {
+      "com.ishtiaqsyed.StatsForIOS": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/ishtiaq156/stats/releases/download/v0.3.27/Stats-v0.3.18-iOS.ipa"
+            ],
+            "id": "com.ishtiaqsyed.StatsForIOS"
+          }
+        }
+      }
+    },
+    "github-june6699": {
+      "com.xycz.simple-live": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/June6699/dart_simple_live/releases/download/v1.13.4/ios_no_sign.ipa"
+            ],
+            "id": "com.xycz.simple-live"
+          }
+        }
+      }
+    },
+    "github-jxxghp": {
+      "com.moviepilot.app": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.5/MoviePilot-2.1.5-ios-legacy-unsigned.ipa"
+            ],
+            "id": "com.moviepilot.app"
+          }
+        }
+      }
+    },
+    "github-kaic5504": {
+      "com.kaichuan.bilifast": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/KaiC5504/BiliFast/releases/download/v1.6.2-1/BiliFast-1.6.2.ipa"
+            ],
+            "id": "com.kaichuan.bilifast"
+          }
+        }
+      }
+    },
+    "github-khanhduytran0": {
+      "com.kdt.livecontainer": {
+        "keeper": "testjitless+tweakloader|noext",
+        "variants": {
+          "testjitless+tweakloader|noext": {
+            "entries": [
+              "https://github.com/khanhduytran0/LiveContainer/releases/download/2.1.2/com.kdt.livecontainer_2.1.2.ipa"
+            ],
+            "id": "com.kdt.livecontainer"
+          }
+        }
+      }
+    },
+    "github-khcrysalis": {
+      "kh.crysalis.feather": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/khcrysalis/Feather/releases/download/v1.2.0/feather_v1.2.0.ipa"
+            ],
+            "id": "kh.crysalis.feather"
+          }
+        }
+      },
+      "thewonderofyou.Feather": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/khcrysalis/Feather/releases/download/v2.2.2/Feather.ipa"
+            ],
+            "id": "thewonderofyou.Feather"
+          }
+        }
+      }
+    },
+    "github-kianuni": {
+      "com.jbdotparty.Erosion": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa"
+            ],
+            "id": "com.jbdotparty.Erosion"
+          }
+        }
+      },
+      "com.kianuni.Camlo": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/Kianuni/Camlo/releases/download/v1.3.5/Camlo_v1.3.5_Bilingual.ipa"
+            ],
+            "id": "com.kianuni.Camlo"
+          }
+        }
+      },
+      "com.wqguard.app": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/Kianuni/WQGuard/releases/download/v1.3.7/WQGuard_v1.3.7.ipa"
+            ],
+            "id": "com.wqguard.app"
+          }
+        }
+      }
+    },
+    "github-kolbicz": {
+      "cz.kolbi.wqfiles": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa"
+            ],
+            "id": "cz.kolbi.wqfiles"
+          }
+        }
+      }
+    },
+    "github-kuroyukihime0": {
+      "com.iky.dsmgr": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/kuroyukihime0/DSMgr/releases/download/v1.8.4/DSMgr-1.8.4.ipa"
+            ],
+            "id": "com.iky.dsmgr"
+          }
+        }
+      }
+    },
+    "github-kuscholar": {
+      "com.kuschqin.madeira.steamui": {
+        "keeper": "madeiradebug+preview|ext",
+        "variants": {
+          "madeiradebug+preview|ext": {
+            "entries": [
+              "https://github.com/kuscholar/iDeck/releases/download/v0.1.3-alpha.6/iDeck-0.1.3-alpha.6-build145.ipa"
+            ],
+            "id": "com.kuschqin.madeira.steamui"
+          }
+        }
+      }
+    },
+    "github-lakr233": {
+      "wiki.qaq.Asspp": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/Lakr233/Asspp/releases/download/4.2.2/Asspp.ipa"
+            ],
+            "id": "wiki.qaq.Asspp"
+          }
+        }
+      }
+    },
+    "github-lcmovie": {
+      "tv.danmaku.bilianime": {
+        "keeper": "bilibilitweak+bilisponsorblockv|ext",
+        "variants": {
+          "bilibilitweak+bilisponsorblockv|ext": {
+            "entries": [
+              "https://github.com/lcmovie/BiliSponsorBlock-ios/releases/download/v2.0.0/bili-9.10.0-BiliSponsorBlock.V2.0.0.ipa"
+            ],
+            "id": "tv.danmaku.bilianime"
+          }
+        }
+      }
+    },
+    "github-leminlimez": {
+      "com.leemin.Cowabunga": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/leminlimez/Cowabunga/releases/download/v10.3.2/Cowabunga.ipa"
+            ],
+            "id": "com.leemin.Cowabunga"
+          }
+        }
+      }
+    },
+    "github-level3tjg": {
+      "com.reddit.Reddit": {
+        "keeper": "redditfilter+redditsideloadfix|ext",
+        "variants": {
+          "redditfilter+redditsideloadfix|ext": {
+            "entries": [
+              "https://github.com/level3tjg/RedditFilter/releases/download/v2024.26.0-1.1.6/RedditFilter_2024.26.0-1.1.6.ipa"
+            ],
+            "id": "com.reddit.Reddit"
+          }
+        }
+      }
+    },
+    "github-leviidev": {
+      "app.fathom.emulator": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/Leviidev/Fathom/releases/download/v1.0.0/Fathom.ipa"
+            ],
+            "id": "app.fathom.emulator"
+          }
+        }
+      },
+      "com.husk.app": {
+        "keeper": "libangleshared+libfilepickerfix+libhuskps+libqemuaarchsoftmmu|ext",
+        "variants": {
+          "libangleshared+libfilepickerfix+libhuskps+libqemuaarchsoftmmu|ext": {
+            "entries": [
+              "https://github.com/Leviidev/Husk/releases/download/3.4/Husk.ipa"
+            ],
+            "id": "com.husk.app"
+          }
+        }
+      }
+    },
+    "github-lightnovelshelf": {
+      "app.lightnovel.shelf": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/LightNovelShelf/Flutter/releases/download/v1.13.3/app-ios-unsigned.ipa"
+            ],
+            "id": "app.lightnovel.shelf"
+          }
+        }
+      }
+    },
+    "github-linkpass888": {
+      "com.carcanvas.wq": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/LinkPass888/CarCanvas/releases/download/v3.0.4/CarCanvas-v3.0.4-unsigned.ipa"
+            ],
+            "id": "com.carcanvas.wq"
+          }
+        }
+      },
+      "com.linkpass.kazumi": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.1/Kazumi_ios_v3.2.1_no_sign.ipa"
+            ],
+            "id": "com.linkpass.kazumi"
+          }
+        }
+      },
+      "com.linkpass888.airbeep": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa"
+            ],
+            "id": "com.linkpass888.airbeep"
+          }
+        }
+      }
+    },
+    "github-litchie": {
+      "com.litchie.idosgames": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/litchie/dospad/releases/download/2.1/iDOS.ipa"
+            ],
+            "id": "com.litchie.idosgames"
+          }
+        }
+      }
+    },
+    "github-liuchuancong": {
+      "com.mystyle.purelive.liu": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/liuchuancong/pure_live/releases/download/v3.1.19/PureLive-3.1.19-4108-ios-arm64-trollstore.ipa"
+            ],
+            "id": "com.mystyle.purelive.liu"
+          }
+        }
+      }
+    },
+    "github-liuliuya2333": {
+      "com.liuliuya.PiliNative": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.80/LiLite-1.0.80-unsigned.ipa"
+            ],
+            "id": "com.liuliuya.PiliNative"
+          }
+        }
+      }
+    },
+    "github-livecontainer": {
+      "com.kdt.livecontainer": {
+        "keeper": "testjitless+tweakloader|ext",
+        "variants": {
+          "livecontainerui+testjitless+tweakloader|noext": {
+            "entries": [
+              "https://github.com/LiveContainer/LiveContainer/releases/download/2.1.1/com.kdt.livecontainer_2.1.1.ipa"
+            ],
+            "id": "com.kdt.livecontainer.livecontainerui-testjitless-tweakloader"
+          },
+          "testjitless+tweakloader+zsign|ext": {
+            "entries": [
+              "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa"
+            ],
+            "id": "com.kdt.livecontainer.testjitless-tweakloader-zsign"
+          },
+          "testjitless+tweakloader|ext": {
+            "entries": [
+              "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer+SideStore.ipa"
+            ],
+            "id": "com.kdt.livecontainer"
+          }
+        }
+      }
+    },
+    "github-lo-cafe": {
+      "lo.cafe.winston": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/lo-cafe/winston/releases/download/v1.1.5/winston.ipa"
+            ],
+            "id": "lo.cafe.winston"
+          }
+        }
+      }
+    },
+    "github-lollipopkit": {
+      "com.lollipopkit.toolbox": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2155/ServerBox_v1.0.2155_NoSign.ipa"
+            ],
+            "id": "com.lollipopkit.toolbox"
+          }
+        }
+      }
+    },
+    "github-lpfoj": {
+      "com.llayerlinux.LSX4RuntimeProbe": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/lpfoj/lsx4/releases/download/ios-jit-128.9955/LSX4-JIT-128.9955.ipa"
+            ],
+            "id": "com.llayerlinux.LSX4RuntimeProbe"
+          }
+        }
+      }
+    },
+    "github-mac-xk": {
+      "com.macxk.KMusic": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/Mac-XK/KMusic/releases/download/%E6%AD%8C%E4%B8%80%E5%88%802.3.0/_2.3.0_22.2.ipa"
+            ],
+            "id": "com.macxk.KMusic"
+          }
+        }
+      }
+    },
+    "github-maftymanicemu": {
+      "com.mafty.dukex": {
+        "keeper": "libslirp+libxemuioscore|noext",
+        "variants": {
+          "libslirp+libxemuioscore|noext": {
+            "entries": [
+              "https://github.com/MaftyManicEMU/DukeX/releases/download/v1.0.2/DukeX.v1.0.2.ipa"
+            ],
+            "id": "com.mafty.dukex"
+          }
+        }
+      }
+    },
+    "github-mak5er": {
+      "com.mak5er.aircard": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/Mak5er/AirCard-iOS/releases/download/v1.3.2/AirCard-iOS.ipa"
+            ],
+            "id": "com.mak5er.aircard"
+          }
+        }
+      }
+    },
+    "github-makrsas": {
+      "com.makr.orchard": {
+        "keeper": "libqemuaarchsoftmmu|noext",
+        "variants": {
+          "libqemuaarchsoftmmu|noext": {
+            "entries": [
+              "https://github.com/MakrSas/orchard-ios/releases/download/v0.2/Orchard.ipa"
+            ],
+            "id": "com.makr.orchard"
+          }
+        }
+      }
+    },
+    "github-manic-emu": {
+      "com.aoshuang.manicemu": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.0/ManicEMU.v2.1.0.SideloadJIT.ipa"
+            ],
+            "id": "com.aoshuang.manicemu"
+          }
+        }
+      }
+    },
+    "github-margbug01": {
+      "dev.margbug.mydouyin.ios": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.11/mydouyin-ios-0.4.11-unsigned.ipa"
+            ],
+            "id": "dev.margbug.mydouyin.ios"
+          }
+        }
+      }
+    },
+    "github-mchinamd57764": {
+      "com.zhangfuhao.wqtoolkit": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/MchinaMd57764/WQToolkit/releases/download/v1.0/WQToolkit-unsigned.ipa"
+            ],
+            "id": "com.zhangfuhao.wqtoolkit"
+          }
+        }
+      }
+    },
+    "github-mcxen": {
+      "com.mcxen.ZFeed": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/mcxen/ZFeed/releases/download/v0.0.5/zfeed-v0.0.5-unsigned.ipa"
+            ],
+            "id": "com.mcxen.ZFeed"
+          }
+        }
+      }
+    },
+    "github-mengangs": {
+      "app.local.iPadn": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-lite-unsigned.ipa"
+            ],
+            "id": "app.local.iPadn"
+          }
+        }
+      },
+      "com.mengangs.Cloudn": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/mengangs/Cloudn/releases/download/v1.4.2/Cloudn-v1.4.2.ipa"
+            ],
+            "id": "com.mengangs.Cloudn"
+          }
+        }
+      }
+    },
+    "github-michael-128": {
+      "MikeMichael225.qBitControl": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/Michael-128/qBitControl/releases/download/release-1.4.1/qBitControl.ipa"
+            ],
+            "id": "MikeMichael225.qBitControl"
+          }
+        }
+      }
+    },
+    "github-mikevillarroel": {
+      "com.mikevillarroel.buildbox": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.2.0/BuildBox-2.2.0.ipa"
+            ],
+            "id": "com.mikevillarroel.buildbox"
+          }
+        }
+      },
+      "com.mikevillarroel.layers": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/mikevillarroel/layers/releases/download/v1.0.7/Layers-1.0.7.ipa"
+            ],
+            "id": "com.mikevillarroel.layers"
+          }
+        }
+      },
+      "com.tendiemaker.app": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/mikevillarroel/tendiemaker/releases/download/v1.1.1/TendieMaker-1.1.1.ipa"
+            ],
+            "id": "com.tendiemaker.app"
+          }
+        }
+      }
+    },
+    "github-mirarr-app": {
+      "com.example.Mirarr": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/mirarr-app/mirarr/releases/download/1.7.0/mirarr.ipa",
+              "https://github.com/mirarr-app/mirarr/releases/download/1.7.2/mirarr.ipa"
+            ],
+            "id": "com.example.Mirarr"
+          }
+        }
+      }
+    },
+    "github-missuo": {
+      "sb.moe.kumone-ios": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/missuo/kumone/releases/download/v0.4.2/Kumone-iOS-0.4.2.ipa"
+            ],
+            "id": "sb.moe.kumone-ios"
+          }
+        }
+      }
+    },
+    "github-moffatman": {
+      "com.moffatman.chan": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/moffatman/chan/releases/download/v1.2.9+126-forked-engine/Chance.ipa"
+            ],
+            "id": "com.moffatman.chan"
+          }
+        }
+      }
+    },
+    "github-moliango": {
+      "com.naine.doer": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/moliango/doer/releases/download/v1.8.8.1/doer-unsigned.ipa"
+            ],
+            "id": "com.naine.doer"
+          }
+        }
+      }
+    },
+    "github-mornyeapp": {
+      "com.zarz.mornye": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/mornyeapp/Mornye/releases/download/v5.5.5/Mornye-v5.5.5-ios-unsigned.ipa"
+            ],
+            "id": "com.zarz.mornye"
+          }
+        }
+      }
+    },
+    "github-mrdrvt99": {
+      "com.google.ios.youtube": {
+        "keeper": "donteatmycontent+iamyoutube+lowcontrastmode+youchoosequality+yougetcaption+yougroupsettings+youloop+youmute+youpip+youpro+youquality+youspeed+youtubedislikesreturn+ytabconfig+ytuhd+ytvideooverlay+ytweaks|ext",
+        "variants": {
+          "donteatmycontent+iamyoutube+lowcontrastmode+youchoosequality+yougetcaption+yougroupsettings+youloop+youmute+youpip+youpro+youquality+youspeed+youtubedislikesreturn+ytabconfig+ytuhd+ytvideooverlay+ytweaks|ext": {
+            "entries": [
+              "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youproextra-ipa3/YouProExtra_21.51.1_1.3.4.ipa"
+            ],
+            "id": "com.google.ios.youtube"
+          }
+        }
+      }
+    },
+    "github-mxhm11cr": {
+      "dev.linuxrunner.app": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/mxhm11cr/LinuxRunner/releases/download/v1.0.1/LinuxRunner-1.0.1.ipa"
+            ],
+            "id": "dev.linuxrunner.app"
+          }
+        }
+      }
+    },
+    "github-my-name-is-alan": {
+      "com.local.STV": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.37-release/STV-1.0.37b38-unsigned.ipa"
+            ],
+            "id": "com.local.STV"
+          }
+        }
+      }
+    },
+    "github-n3d1117": {
+      "it.ned.appdb-ios": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/n3d1117/appdb/releases/download/v1.0.4/appdb_1.0.4.ipa"
+            ],
+            "id": "it.ned.appdb-ios"
+          }
+        }
+      }
+    },
+    "github-nab138": {
+      "me.nabdev.gearglimpserev": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/nab138/GearGlimpseRevolution/releases/download/v0.0.4/me.nabdev.gearglimpserev_0.0.4.ipa"
+            ],
+            "id": "me.nabdev.gearglimpserev"
+          }
+        }
+      }
+    },
+    "github-ndgthuan": {
+      "com.jeetraj.tdrive": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/ndgthuan/tdrive/releases/download/v3.1.9/TDrive-v3.1.9-ios-unsigned.ipa"
+            ],
+            "id": "com.jeetraj.tdrive"
+          }
+        }
+      }
+    },
+    "github-nearframe": {
+      "com.aigch.OpenParsec": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/NearFrame/OpenParsec/releases/download/2.0.0/OpenParsec.ipa"
+            ],
+            "id": "com.aigch.OpenParsec"
+          }
+        }
+      }
+    },
+    "github-nekohasekai": {
+      "io.nekohasekai.screensharing": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.1.0/OpenScreenSharing.ipa"
+            ],
+            "id": "io.nekohasekai.screensharing"
+          }
+        }
+      }
+    },
+    "github-neoarz": {
+      "com.neo.countdown": {
+        "keeper": "countdowndebug+preview|noext",
+        "variants": {
+          "countdowndebug+preview|noext": {
+            "entries": [
+              "https://github.com/neoarz/Countdown-App/releases/download/1.6/Countdown.ipa"
+            ],
+            "id": "com.neo.countdown"
+          }
+        }
+      }
+    },
+    "github-neofreebird": {
+      "com.atebits.Tweetie2": {
+        "keeper": "bhtwitter+callesskit+libbhflex|ext",
+        "variants": {
+          "bhtwitter+callesskit+libbhflex|ext": {
+            "entries": [
+              "https://github.com/NeoFreeBird/app/releases/download/v7.5.0/NeoFreeBird-sideloaded-Twitter_7.5.0_12.53.ipa"
+            ],
+            "id": "com.atebits.Tweetie2"
+          }
+        }
+      }
+    },
+    "github-notrifty1": {
+      "com.snowman.altos-adventure.the-spirit-of-the-mountain": {
+        "keeper": "decibelxpatch|noext",
+        "variants": {
+          "decibelxpatch|noext": {
+            "entries": [
+              "https://github.com/notrifty1/riftysrepo/releases/download/test/Alto.s.Adventure.-.Remastered.-.v1.0.7.ipa"
+            ],
+            "id": "com.snowman.altos-adventure.the-spirit-of-the-mountain"
+          }
+        }
+      },
+      "com.snowman.altos-odyssey": {
+        "keeper": "fixrm+odyssey+required+rm|noext",
+        "variants": {
+          "fixrm+odyssey+required+rm|noext": {
+            "entries": [
+              "https://github.com/notrifty1/riftysrepo/releases/download/test/Altos-Odyssey-v1.3.0.ipa"
+            ],
+            "id": "com.snowman.altos-odyssey"
+          }
+        }
+      }
+    },
+    "github-nspire-emus": {
+      "com.adriweb.firebird-emu": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/nspire-emus/firebird/releases/download/v1.6/firebird-iOS.ipa"
+            ],
+            "id": "com.adriweb.firebird-emu"
+          }
+        }
+      }
+    },
+    "github-nyasami": {
+      "nya.asami.ksign": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/Nyasami/Ksign/releases/download/beta/Ksign.ipa",
+              "https://github.com/Nyasami/Ksign/releases/download/v1.6/Ksign.ipa"
+            ],
+            "id": "nya.asami.ksign"
+          }
+        }
+      }
+    },
+    "github-oatmealdome": {
+      "me.oatmealdome.DolphiniOS-njb": {
+        "keeper": "libmoltenvk|noext",
+        "variants": {
+          "libmoltenvk|noext": {
+            "entries": [
+              "https://github.com/OatmealDome/dolphin/releases/download/3.2.1/DolphiniOS-NJB-3.2.1-213.ipa"
+            ],
+            "id": "me.oatmealdome.DolphiniOS-njb"
+          }
+        }
+      },
+      "me.oatmealdome.DolphiniOS-njb-patreon-beta": {
+        "keeper": "libdolphin|noext",
+        "variants": {
+          "libdolphin|noext": {
+            "entries": [
+              "https://github.com/OatmealDome/dolphin-ios/releases/download/v5.0.0b6/Non-Jailbroken.ipa"
+            ],
+            "id": "me.oatmealdome.DolphiniOS-njb-patreon-beta"
+          }
+        }
+      }
+    },
+    "github-odyssey-team": {
+      "org.coolstar.taurine": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/Odyssey-Team/Taurine/releases/download/1.1.6/Taurine-1.1.6.ipa",
+              "https://github.com/Odyssey-Team/Taurine/releases/download/1.1.7-3/Taurine.1.1.7-3.ipa",
+              "https://github.com/Odyssey-Team/Taurine/releases/download/1.1.7b1/Taurine_1.1.7b1.ipa"
+            ],
+            "id": "org.coolstar.taurine"
+          }
+        }
+      }
+    },
+    "github-ooiua": {
+      "com.ooiua.hongguo.ios": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.2/Hongguo-iOS-0.2.2-unsigned.ipa"
+            ],
+            "id": "com.ooiua.hongguo.ios"
+          }
+        }
+      }
+    },
+    "github-opa334": {
+      "com.opa334.Dopamine": {
+        "keeper": "libchoma+libjailbreak+libxpf|noext",
+        "variants": {
+          "libchoma+libjailbreak+libxpf|noext": {
+            "entries": [
+              "https://github.com/opa334/Dopamine/releases/download/3.0.13/Dopamine.ipa"
+            ],
+            "id": "com.opa334.Dopamine"
+          }
+        }
+      }
+    },
+    "github-open-ani": {
+      "org.animeko.animeko": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/open-ani/animeko/releases/download/v6.4.1/ani-6.4.1.ipa"
+            ],
+            "id": "org.animeko.animeko"
+          }
+        }
+      }
+    },
+    "github-openanimeflow": {
+      "com.ligg.animeflow": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.1/AnimeFlow-ios-2.8.1.ipa"
+            ],
+            "id": "com.ligg.animeflow"
+          }
+        }
+      }
+    },
+    "github-optimalabsistem": {
+      "com.nusanx.studio": {
+        "keeper": "dmshxlateios|noext",
+        "variants": {
+          "dmshxlateios|noext": {
+            "entries": [
+              "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.4/NusaNX.0.4.ipa"
+            ],
+            "id": "com.nusanx.studio"
+          }
+        }
+      }
+    },
+    "github-owngoal-dev": {
+      "wiki.qaq.GhostRemote": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.4-465/GhostRemote-1.7.4-465.ipa"
+            ],
+            "id": "wiki.qaq.GhostRemote"
+          }
+        }
+      }
+    },
+    "github-paperback-ios": {
+      "dev.faizandurrani.moe.paperback.app": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/Paperback-iOS/app/releases/download/v0.8.11-r2/Paperback.ipa"
+            ],
+            "id": "dev.faizandurrani.moe.paperback.app"
+          }
+        }
+      }
+    },
+    "github-playportdev": {
+      "dev.playport.app": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/playportdev/playport/releases/download/v0.5.0/Playport-0.5.0.ipa"
+            ],
+            "id": "dev.playport.app"
+          }
+        }
+      }
+    },
+    "github-pojavlauncherteam": {
+      "net.kdt.pojavlauncher": {
+        "keeper": "libafnetworking+libawtxawt+libglapi+libgles+libjnidispatch+liblwjgl+liblwjglopengl+liblwjglstb+liblwjgltinyfd+liblwjglvma+libmoltenvk+libopenal+libosmesa+libosmesaoverride+libshaderc+libtinyglangle+libvirgltestserver|noext",
+        "variants": {
+          "libafnetworking+libawtxawt+libglapi+libgles+libjnidispatch+liblwjgl+liblwjglopengl+liblwjglstb+liblwjgltinyfd+liblwjglvma+libmoltenvk+libopenal+libosmesa+libosmesaoverride+libshaderc+libtinyglangle+libvirgltestserver|noext": {
+            "entries": [
+              "https://github.com/PojavLauncherTeam/PojavLauncher_iOS/releases/download/v2.2/net.kdt.pojavlauncher-2.2-ios.ipa"
+            ],
+            "id": "net.kdt.pojavlauncher"
+          }
+        }
+      }
+    },
+    "github-pookjw": {
+      "com.example.HermesEnabler": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/pookjw/HermesEnabler/releases/download/1.6.6/HermesEnabler.ipa"
+            ],
+            "id": "com.example.HermesEnabler"
+          }
+        }
+      }
+    },
+    "github-predidit": {
+      "com.example.kazumi": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa"
+            ],
+            "id": "com.example.kazumi"
+          }
+        }
+      }
+    },
+    "github-provenance-emu": {
+      "com.joemattiello.iCube": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1576.ipa"
+            ],
+            "id": "com.joemattiello.iCube"
+          }
+        }
+      },
+      "com.provenance-emu.provenance": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/Provenance-Emu/Provenance/releases/download/1.4/Provenance-Release-1.4.ipa"
+            ],
+            "id": "com.provenance-emu.provenance"
+          }
+        }
+      },
+      "org.provenance-emu.provenance": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/Provenance-Emu/Provenance/releases/download/2.2.0/Provenance.ipa",
+              "https://github.com/Provenance-Emu/Provenance/releases/download/3.3.0/Provenance-3.3.0-iOS.ipa"
+            ],
+            "id": "org.provenance-emu.provenance"
+          }
+        }
+      },
+      "org.provenance-emu.provenance.alpha": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa"
+            ],
+            "id": "org.provenance-emu.provenance.alpha"
+          }
+        }
+      }
+    },
+    "github-pwn20wndstuff": {
+      "science.xnu.undecimus": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/pwn20wndstuff/Undecimus/releases/download/v4.0.3/Undecimus-v4.0.3.ipa"
+            ],
+            "id": "science.xnu.undecimus"
+          }
+        }
+      }
+    },
+    "github-pwnapplehat": {
+      "com.ipaside.escapeos": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/pwnapplehat/EscapeOS/releases/download/v0.3.2/EscapeOS-0.3.2.ipa"
+            ],
+            "id": "com.ipaside.escapeos"
+          }
+        }
+      }
+    },
+    "github-pxx917144686": {
+      "com.pxx917144686.App": {
+        "keeper": "inapppurchase|ext",
+        "variants": {
+          "inapppurchase|ext": {
+            "entries": [
+              "https://github.com/pxx917144686/APP/releases/download/3.2.9/APP_3.2.9.ipa"
+            ],
+            "id": "com.pxx917144686.App"
+          }
+        }
+      }
+    },
+    "github-qnblackcat": {
+      "com.atebits.Tweetie2": {
+        "keeper": "bhtwitter+bhtwitterplus|ext",
+        "variants": {
+          "bhtwitter+bhtwitterplus|ext": {
+            "entries": [
+              "https://github.com/qnblackcat/BHTwitter-Plus_Sideloaded/releases/download/v9.2-2.9.2/BHTwitterPlus_9.2-2.9.2.ipa"
+            ],
+            "id": "com.atebits.Tweetie2"
+          }
+        }
+      },
+      "com.reddit.Reddit": {
+        "keeper": "redditfilter+redditsideloadfix|ext",
+        "variants": {
+          "redditfilter+redditsideloadfix|ext": {
+            "entries": [
+              "https://github.com/qnblackcat/RedditFilter_Sideloaded/releases/download/v2023.50.1-1.1.1/RedditFilter_2023.50.1_1.1.1.ipa"
+            ],
+            "id": "com.reddit.Reddit"
+          }
+        }
+      }
+    },
+    "github-raulsaeed": {
+      "com.zhiliaoapp.musically": {
+        "keeper": "bhtiktok|ext",
+        "variants": {
+          "bhtiktok|ext": {
+            "entries": [
+              "https://github.com/raulsaeed/TikTokPlusPlus/releases/download/v.1.1.0/TikTok_36.4.0_BH_v1.1.0.ipa"
+            ],
+            "id": "com.zhiliaoapp.musically"
+          }
+        }
+      }
+    },
+    "github-resistanceto": {
+      "org.zhaohe.MiniWatts": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa"
+            ],
+            "id": "org.zhaohe.MiniWatts"
+          }
+        }
+      }
+    },
+    "github-rone89": {
+      "com.rayc.cilicili": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/Rone89/cilicili/releases/download/v2.2.3/bili-release-unsigned.ipa"
+            ],
+            "id": "com.rayc.cilicili"
+          }
+        }
+      }
+    },
+    "github-sag333ar": {
+      "blog.blurt.blurt": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/sag333ar/blurt-releases/releases/download/1.0.7%2836%29/Runner.ipa"
+            ],
+            "id": "blog.blurt.blurt"
+          }
+        }
+      }
+    },
+    "github-seanhowarthdev": {
+      "com.roamcontrol": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/seanhowarthdev/Roam-Control/releases/download/v0.9.9/RoamControl-0.9.9-Build105.ipa"
+            ],
+            "id": "com.roamcontrol"
+          }
+        }
+      }
+    },
+    "github-sidestore": {
+      "com.SideStore.SideStore": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/SideStore/SideStore/releases/download/0.5.8/SideStore.ipa",
+              "https://github.com/SideStore/SideStore/releases/download/0.6.2/SideStore.ipa",
+              "https://github.com/SideStore/SideStore/releases/download/nightly/SideStore.ipa"
+            ],
+            "id": "com.SideStore.SideStore"
+          }
+        }
+      }
+    },
+    "github-singleton-altman": {
+      "com.altman.moviepilot": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/singleton-altman/MoviePilotLite/releases/download/release-v1.3.3-2026-12-04/ios-v1.3.3-2026-12-04.ipa"
+            ],
+            "id": "com.altman.moviepilot"
+          }
+        }
+      }
+    },
+    "github-sle2p": {
+      "app.anich": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-ios-no_sign-1.5.32.ipa"
+            ],
+            "id": "app.anich"
+          }
+        }
+      }
+    },
+    "github-sngxpro3": {
+      "com.sngx.getipa": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/sngxpro3/Getipa/releases/download/v1.5.7/Getipa-unsigned.ipa"
+            ],
+            "id": "com.sngx.getipa"
+          }
+        }
+      }
+    },
+    "github-sonphantrung": {
+      "io.anuke.mindustry.be": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/sonphantrung/MindustryiOS-Compiler/releases/download/20021/IOSLauncher.ipa"
+            ],
+            "id": "io.anuke.mindustry.be"
+          }
+        }
+      }
+    },
+    "github-spknetwork": {
+      "com.example.acela": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/spknetwork/Android-App/releases/download/v1.0.3_48/Runner.ipa"
+            ],
+            "id": "com.example.acela"
+          }
+        }
+      }
+    },
+    "github-starfallan": {
+      "com.example.pilinara": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/Starfallan/PiliNara/releases/download/2.2.1/PiliNara_ios_2.2.1+6286.ipa"
+            ],
+            "id": "com.example.pilinara"
+          }
+        }
+      }
+    },
+    "github-stikdebug": {
+      "com.stik.stikdebug": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa"
+            ],
+            "id": "com.stik.stikdebug"
+          }
+        }
+      }
+    },
+    "github-stikemu": {
+      "com.stik.StikNES": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/StikEMU/StikNES-2.0/releases/download/v2.0.2/StikNES.ipa"
+            ],
+            "id": "com.stik.StikNES"
+          }
+        }
+      }
+    },
+    "github-stossycord": {
+      "com.stossy11.Stossycord": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/Stossycord/Stossycord/releases/download/0.1.1/Stossycord.ipa"
+            ],
+            "id": "com.stossy11.Stossycord"
+          }
+        }
+      }
+    },
+    "github-streamerapp": {
+      "com.streamerapp.ios": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/StreamerApp/Streamer/releases/download/1.3.0/Streamer-iOS.ipa"
+            ],
+            "id": "com.streamerapp.ios"
+          }
+        }
+      }
+    },
+    "github-suversal": {
+      "com.suversal.wrappin": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/suversal/WrapPin/releases/download/v1.0.29/WrapPin-Standard-1.0.29-build108-unsigned.ipa"
+            ],
+            "id": "com.suversal.wrappin"
+          }
+        }
+      }
+    },
+    "github-suwayomi": {
+      "com.suwayomi.tachideskSorayomi": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.7.0/tsumiru-v1.7.0-ios.ipa"
+            ],
+            "id": "com.suwayomi.tachideskSorayomi"
+          }
+        }
+      }
+    },
+    "github-swipt-automation": {
+      "io.nekohasekai.swipt": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa"
+            ],
+            "id": "io.nekohasekai.swipt"
+          }
+        }
+      }
+    },
+    "github-t-pau": {
+      "at.spiderlab.c64": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/T-Pau/Ready/releases/download/release-1.6/Ready-1.6.ipa"
+            ],
+            "id": "at.spiderlab.c64"
+          }
+        }
+      }
+    },
+    "github-tarblefr": {
+      "com.neogamelab.neostation": {
+        "keeper": "librpcscore|ext",
+        "variants": {
+          "librpcscore|ext": {
+            "entries": [
+              "https://github.com/TarbleFR/RewindBox/releases/download/0.0.11/RewindBox-0.0.11.ipa"
+            ],
+            "id": "com.neogamelab.neostation"
+          }
+        }
+      }
+    },
+    "github-team-spotube": {
+      "org.spotube.spotube.Spotube": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/team-spotube/spotube/releases/download/v6.2.0/Spotube-ios.ipa"
+            ],
+            "id": "org.spotube.spotube.Spotube"
+          }
+        }
+      }
+    },
+    "github-techguy541": {
+      "com.techguy.megagames": {
+        "keeper": "megagamesdebug+preview|noext",
+        "variants": {
+          "megagamesdebug+preview|noext": {
+            "entries": [
+              "https://github.com/TechGuy541/MegaGames/releases/download/1.0/MegaGames.ipa"
+            ],
+            "id": "com.techguy.megagames"
+          }
+        }
+      }
+    },
+    "github-thenightmancodeth": {
+      "org.chromium.chrome.ios.dev": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/TheNightmanCodeth/chromium-ios/releases/download/1.0.0/chromium.ipa"
+            ],
+            "id": "org.chromium.chrome.ios.dev"
+          }
+        }
+      }
+    },
+    "github-timi2506": {
+      "com.timi2506.VisionOSBrowser": {
+        "keeper": "browserdebug+preview|noext",
+        "variants": {
+          "browserdebug+preview|noext": {
+            "entries": [
+              "https://github.com/timi2506/Browser/releases/download/0.5/Browser-0.5-beta-iOS.ipa"
+            ],
+            "id": "com.timi2506.VisionOSBrowser"
+          }
+        }
+      },
+      "com.timi2506.YT-TV": {
+        "keeper": "preview+yttvdebug|noext",
+        "variants": {
+          "preview+yttvdebug|noext": {
+            "entries": [
+              "https://github.com/timi2506/YT-TV-SwiftUI/releases/download/1.0/YT-TV-iOS.ipa"
+            ],
+            "id": "com.timi2506.YT-TV"
+          }
+        }
+      },
+      "com.timi2506.haptics": {
+        "keeper": "hapticsdebug+preview|noext",
+        "variants": {
+          "hapticsdebug+preview|noext": {
+            "entries": [
+              "https://github.com/timi2506/swiftui-haptics-helper/releases/download/1.0.0/haptics-1.0.0.ipa"
+            ],
+            "id": "com.timi2506.haptics"
+          }
+        }
+      },
+      "com.timi2506.macOS-Icons": {
+        "keeper": "macosiconsdebug+preview|noext",
+        "variants": {
+          "macosiconsdebug+preview|noext": {
+            "entries": [
+              "https://github.com/timi2506/macOS-Icons-SwiftUI/releases/download/1.0/macOS-Icons-iOS-1.0.ipa"
+            ],
+            "id": "com.timi2506.macOS-Icons"
+          }
+        }
+      }
+    },
+    "github-tmaume": {
+      "com.dtl21.Recon-Bolt": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.6.1/Recon_Bolt-v2.6.1-Widgets.ipa"
+            ],
+            "id": "com.dtl21.Recon-Bolt"
+          }
+        }
+      }
+    },
+    "github-twilitrealm": {
+      "dev.twilitrealm.dusk": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.4/Dusklight-v2.0.4-ios-arm64.ipa"
+            ],
+            "id": "dev.twilitrealm.dusk"
+          }
+        }
+      }
+    },
+    "github-utmapp": {
+      "com.osy86.UTM": {
+        "keeper": "libcrypto+libffi+libgcrypt+libgio+libglib+libgmodule+libgobject+libgpgerror+libgstallocators+libgstapp+libgstaudio+libgstbase+libgstcheck+libgstcontroller+libgstfft+libgstgl+libgstnet+libgstpbutils+libgstreamer+libgstriff+libgstrtp+libgstrtsp+libgstsdp+libgsttag+libgstvideo+libgthread+libiconv+libintl+libjpeg+libjsonglib+libopus+libphodav+libpixman+libpng+libqemuimg+libqemusystemaarch+libqemusystemalpha+libqemusystemarm+libqemusystemcris+libqemusystemhppa+libqemusystemi+libqemusystemlm+libqemusystemmicroblaze+libqemusystemmicroblazeel+libqemusystemmips+libqemusystemmipsel+libqemusystemmk+libqemusystemmoxie+libqemusystemnios+libqemusystemork+libqemusystemppc+libqemusystemriscv+libqemusystemsh+libqemusystemsheb+libqemusystemsparc+libqemusystemsx+libqemusystemtricore+libqemusystemunicore+libqemusystemx+libqemusystemxtensa+libqemusystemxtensaeb+libspiceclientglib+libspiceserver+libssl|noext",
+        "variants": {
+          "libcrypto+libffi+libgcrypt+libgio+libglib+libgmodule+libgobject+libgpgerror+libgstallocators+libgstapp+libgstaudio+libgstbase+libgstcheck+libgstcontroller+libgstfft+libgstgl+libgstnet+libgstpbutils+libgstreamer+libgstriff+libgstrtp+libgstrtsp+libgstsdp+libgsttag+libgstvideo+libgthread+libiconv+libintl+libjpeg+libjsonglib+libopus+libphodav+libpixman+libpng+libqemuimg+libqemusystemaarch+libqemusystemalpha+libqemusystemarm+libqemusystemcris+libqemusystemhppa+libqemusystemi+libqemusystemlm+libqemusystemmicroblaze+libqemusystemmicroblazeel+libqemusystemmips+libqemusystemmipsel+libqemusystemmk+libqemusystemmoxie+libqemusystemnios+libqemusystemork+libqemusystemppc+libqemusystemriscv+libqemusystemsh+libqemusystemsheb+libqemusystemsparc+libqemusystemsx+libqemusystemtricore+libqemusystemunicore+libqemusystemx+libqemusystemxtensa+libqemusystemxtensaeb+libspiceclientglib+libspiceserver+libssl|noext": {
+            "entries": [
+              "https://github.com/utmapp/UTM/releases/download/v1.0-rc3/UTM.ipa"
+            ],
+            "id": "com.osy86.UTM"
+          },
+          "libcrypto+libffi+libgcrypt+libgio+libglib+libgmodule+libgobject+libgpgerror+libgstallocators+libgstapp+libgstaudio+libgstbase+libgstcheck+libgstcontroller+libgstfft+libgstgl+libgstnet+libgstpbutils+libgstreamer+libgstriff+libgstrtp+libgstrtsp+libgstsdp+libgsttag+libgstvideo+libgthread+libiconv+libintl+libjpeg+libjsonglib+libopus+libpixman+libpng+libqemuimg+libqemusystemaarch+libqemusystemalpha+libqemusystemarm+libqemusystemcris+libqemusystemhppa+libqemusystemi+libqemusystemlm+libqemusystemmicroblaze+libqemusystemmicroblazeel+libqemusystemmips+libqemusystemmipsel+libqemusystemmk+libqemusystemmoxie+libqemusystemnios+libqemusystemork+libqemusystemppc+libqemusystemriscv+libqemusystemsh+libqemusystemsheb+libqemusystemsparc+libqemusystemsx+libqemusystemtricore+libqemusystemunicore+libqemusystemx+libqemusystemxtensa+libqemusystemxtensaeb+libspiceclientglib+libspiceserver+libssl|noext": {
+            "entries": [
+              "https://github.com/utmapp/UTM/releases/download/v0.1/UTM.ipa"
+            ],
+            "id": "com.osy86.UTM.libcrypto-libffi-libgcrypt-libgio-libgli"
+          }
+        }
+      },
+      "com.utmapp.UTM": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM.ipa"
+            ],
+            "id": "com.utmapp.UTM"
+          },
+          "none|noext": {
+            "entries": [
+              "https://github.com/utmapp/UTM/releases/download/v4.5.4/UTM.ipa"
+            ],
+            "id": "com.utmapp.UTM.virtual-machines"
+          }
+        }
+      },
+      "com.utmapp.UTM-SE": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-SE.ipa"
+            ],
+            "id": "com.utmapp.UTM-SE"
+          }
+        }
+      }
+    },
+    "github-vcmi": {
+      "eu.vcmi.vcmiclient": {
+        "keeper": "libbattleai+libboostatomic+libboostcharconv+libboostchrono+libboostcontainer+libboostdatetime+libboostfilesystem+libboostiostreams+libboostlocale+libboostprogramoptions+libboostrandom+libboostregex+libboostsystem+libboostthread+libemptyai+libiosutils+libminizip+libnullkiller+libstupidai+libtbb+libvcai+libvcmi|noext",
+        "variants": {
+          "libbattleai+libboostatomic+libboostcharconv+libboostchrono+libboostcontainer+libboostdatetime+libboostfilesystem+libboostiostreams+libboostlocale+libboostprogramoptions+libboostrandom+libboostregex+libboostsystem+libboostthread+libemptyai+libiosutils+libminizip+libnullkiller+libstupidai+libtbb+libvcai+libvcmi|noext": {
+            "entries": [
+              "https://github.com/vcmi/vcmi/releases/download/1.6.7/VCMI-iOS.ipa"
+            ],
+            "id": "eu.vcmi.vcmiclient"
+          }
+        }
+      }
+    },
+    "github-verback2308": {
+      "com.verback.YTLite": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/verback2308/Opaline/releases/download/1.13.0/Opaline_1.13.0.ipa"
+            ],
+            "id": "com.verback.YTLite"
+          }
+        }
+      }
+    },
+    "github-vrcm-team": {
+      "io.github.vrcmteam.vrcm": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/vrcm-team/VRCM/releases/download/1.1.6/VRCM-v1.1.6.ipa"
+            ],
+            "id": "io.github.vrcmteam.vrcm"
+          }
+        }
+      }
+    },
+    "github-weiran": {
+      "com.weiranzhang.Hackers": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/weiran/Hackers/releases/download/v5.6.4+175/Hackers.ipa"
+            ],
+            "id": "com.weiranzhang.Hackers"
+          }
+        }
+      }
+    },
+    "github-wh0ba": {
+      "com.wh0ba.xpatcher": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/Wh0ba/XPatcher/releases/download/v2.2/XPatcher_2.2.ipa"
+            ],
+            "id": "com.wh0ba.xpatcher"
+          }
+        }
+      }
+    },
+    "github-willfaust": {
+      "com.willfaust.madeora": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/willfaust/Madeira/releases/download/v0.2.0/Madeira-0.2.0.ipa"
+            ],
+            "id": "com.willfaust.madeora"
+          }
+        }
+      }
+    },
+    "github-wm0104": {
+      "com.wm0104.RepoPocket": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/wm0104/RepoPocket/releases/download/v1.2.9/RepoPocket.ipa"
+            ],
+            "id": "com.wm0104.RepoPocket"
+          }
+        }
+      }
+    },
+    "github-xiaodou0416": {
+      "com.beans.app": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/XIaodou0416/Beans-Music/releases/download/v1.6.6/Beans-unsigned.ipa"
+            ],
+            "id": "com.beans.app"
+          }
+        }
+      }
+    },
+    "github-xibrox": {
+      "com.shirox.app": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa"
+            ],
+            "id": "com.shirox.app"
+          }
+        }
+      }
+    },
+    "github-xitrix": {
+      "com.xitrix.iTorrent2": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/XITRIX/iTorrent/releases/download/v2.0.10-1/iTorrent.ipa",
+              "https://github.com/XITRIX/iTorrent/releases/download/v2.0.14-1/iTorrent.ipa",
+              "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa"
+            ],
+            "id": "com.xitrix.iTorrent2"
+          }
+        }
+      }
+    },
+    "github-xmiguel911x": {
+      "com.miguel.psx3ios": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/xmiguel911x/PSX3IOS/releases/download/v0.2.7-beta/PSX3IOS-beta.0.2.7-unsigned.ipa"
+            ],
+            "id": "com.miguel.psx3ios"
+          }
+        }
+      }
+    },
+    "github-xmz28": {
+      "com.hanlinzhou.SameDeviceCarPlayPoC": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/xmz28/CarWithin/releases/download/v1.2.2/CarWithin-1.2.2-unsigned.ipa"
+            ],
+            "id": "com.hanlinzhou.SameDeviceCarPlayPoC"
+          }
+        }
+      }
+    },
+    "github-yabdelsa2862-lab": {
+      "io.github.emupc.EmuPC": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.1.3/EmuPC-2.1.3.ipa"
+            ],
+            "id": "io.github.emupc.EmuPC"
+          }
+        }
+      }
+    },
+    "github-yangjiiii": {
+      "com.yangjiii.EnsWilde": {
+        "keeper": "enswildedebug+preview|noext",
+        "variants": {
+          "enswildedebug+preview|noext": {
+            "entries": [
+              "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.3/EnsWilde.ipa"
+            ],
+            "id": "com.yangjiii.EnsWilde"
+          }
+        }
+      }
+    },
+    "github-yangokok886": {
+      "com.xuegao.theosmobilecompiler": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/yangokok886/dylix/releases/download/v1.1.4/Dylix-1.1.4-build284-opensource-unsigned.ipa"
+            ],
+            "id": "com.xuegao.theosmobilecompiler"
+          }
+        }
+      }
+    },
+    "github-yattee": {
+      "stream.yattee.app": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/yattee/yattee/releases/download/v1.3.5/Yattee-1.3.5-iOS.ipa"
+            ],
+            "id": "stream.yattee.app"
+          }
+        }
+      }
+    },
+    "github-yoroin": {
+      "com.yoroin.globalrefresh": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.2/GlobalRefresh_1.1.2_2026112101_unsigned.ipa"
+            ],
+            "id": "com.yoroin.globalrefresh"
+          }
+        }
+      }
+    },
+    "github-yoshisuga": {
+      "com.example.mame4ios": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/yoshisuga/MAME4iOS/releases/download/2022.5/MAME4iOS-2022.5-139.ipa"
+            ],
+            "id": "com.example.mame4ios"
+          }
+        }
+      },
+      "com.yoshisuga.activeGS": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/yoshisuga/activegs-ios/releases/download/2021.9/ActiveGS.ipa"
+            ],
+            "id": "com.yoshisuga.activeGS"
+          }
+        }
+      }
+    },
+    "github-youshen2": {
+      "moye.MeloX": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://github.com/youshen2/MeloX/releases/download/v1.6.1/MeloX-iOS-unsigned.ipa"
+            ],
+            "id": "moye.MeloX"
+          }
+        }
+      }
+    },
+    "github-zhosix": {
+      "com.zhosix.glass": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.6/LiquidGlassHelper-1.0.6.ipa"
+            ],
+            "id": "com.zhosix.glass"
+          }
+        }
+      }
+    },
+    "github-zxsos": {
+      "com.hghubx.app": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/zxsos/HGhubX/releases/download/v3.9.2/HGhubX_3.9.2_ios.ipa"
+            ],
+            "id": "com.hghubx.app"
+          }
+        }
+      }
+    },
+    "github-zydeco": {
+      "net.namedfork.minivmac": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/zydeco/minivmac4ios/releases/download/v2.5/minivmac4ios-2.5.ipa"
+            ],
+            "id": "net.namedfork.minivmac"
+          }
+        }
+      }
+    },
+    "github-zzanehip": {
+      "com.zurac.OldOS": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/zzanehip/The-OldOS-Project/releases/download/1.0_18/OldOS.ipa"
+            ],
+            "id": "com.zurac.OldOS"
+          }
+        }
+      }
+    },
     "glesign": {
       "COFFEE.MOOD": {
         "keeper": "none|ext",
@@ -26198,6 +29007,19 @@
               "https://fastsign.dev/d/pjdn5amu/glesign/1649-SmartQuiz%20v5.10.1%5Btg@glesign%5D.ipa"
             ],
             "id": "smquiz.smquiz.smquiz"
+          }
+        }
+      }
+    },
+    "hot-tub": {
+      "com.c1d3r.Hot-Tub": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://cdn.hottubapp.io/releases/Hot%20Tub-2.4.0%2860%29.ipa"
+            ],
+            "id": "com.c1d3r.Hot-Tub"
           }
         }
       }
@@ -39215,6 +42037,39 @@
         }
       }
     },
+    "libretro": {
+      "com.libretro.RetroArchiOS11": {
+        "keeper": "none|ext",
+        "variants": {
+          "none|ext": {
+            "entries": [
+              "https://buildbot.libretro.com/stable/1.12.0/apple/ios-arm64/RetroArch.ipa",
+              "https://buildbot.libretro.com/stable/1.22.2/apple/ios-arm64/RetroArch.ipa"
+            ],
+            "id": "com.libretro.RetroArchiOS11"
+          }
+        }
+      }
+    },
+    "madari-media": {
+      "media.madari.madariClient": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://downloads.madari.media/nightly/12626708682/ios/app.ipa"
+            ],
+            "id": "media.madari.madariClient"
+          }
+        }
+      }
+    },
+    "melonx": {
+      "com.stossy11.MeloNX": {
+        "keeper": null,
+        "variants": {}
+      }
+    },
     "neoncat-og-trollstore-ipas": {
       "AlexisBarreyat.BeReal": {
         "keeper": "bea|ext",
@@ -45186,6 +48041,17 @@
           }
         }
       },
+      "novadev.iram-plus": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.2/iRAM-Plus.ipa"
+            ],
+            "id": "novadev.iram-plus"
+          }
+        }
+      },
       "org.angelauramc.amethyst": {
         "keeper": "libafnetworking+libamethystaccountjni+libawtxawt+libfreetype+libglapi+libgles+liblwjgl+liblwjglnanovg+liblwjglopengl+liblwjglstb+liblwjgltinyfd+liblwjglvma+libmobileglues+libmoltenvk+libopenal+libosmesa+libshaderc+libspirvcrosscshared+libtinyglangle+libvirgltestserver|noext",
         "variants": {
@@ -45843,6 +48709,19 @@
         }
       }
     },
+    "pokemmo": {
+      "eu.pokemmo.client": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=35835"
+            ],
+            "id": "eu.pokemmo.client"
+          }
+        }
+      }
+    },
     "quantum-source": {
       "com.Lema.Michael.InstagramApp": {
         "keeper": "libinstagramappdylib|noext",
@@ -45973,6 +48852,17 @@
               "https://github.com/QuarkSources/quarksources.github.io/releases/download/v1.0/WhatsApp++.ipa?dl=1"
             ],
             "id": "net.whatsapp.WhatsApp"
+          }
+        }
+      },
+      "org.ppsspp.ppsspp": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://github.com/QuarkSources/ppsspp-builder/releases/download/v1.13.2/PPSSPP_v1.13.2.ipa"
+            ],
+            "id": "org.ppsspp.ppsspp"
           }
         }
       },
@@ -51594,6 +54484,43 @@
         }
       }
     },
+    "scummvm": {
+      "org.scummvm.scummvm": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://downloads.scummvm.org/frs/scummvm/2.6.0/scummvm-2.6.0-ios.ipa"
+            ],
+            "id": "org.scummvm.scummvm"
+          }
+        }
+      }
+    },
+    "sidestore-connect": {
+      "com.NCX-Programming.RNGToolMobile": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://connect.sidestore.io/public/apps/com.NCX-Programming.RNGToolMobile/app.ipa"
+            ],
+            "id": "com.NCX-Programming.RNGToolMobile"
+          }
+        }
+      },
+      "com.stossy11.SideJIT": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://connect.sidestore.io/public/apps/com.stossy11.SideJIT/app.ipa"
+            ],
+            "id": "com.stossy11.SideJIT"
+          }
+        }
+      }
+    },
     "spyg-vault": {
       "com.burbn.instagram": {
         "keeper": "regram+regramextension|ext",
@@ -55056,6 +57983,19 @@
               "https://repo.ballermc.com/tubevault/Twitch_v32.0_TwitchControl_v0.0.7.ipa"
             ],
             "id": "tv.twitch"
+          }
+        }
+      }
+    },
+    "unc0ver": {
+      "science.xnu.undecimus": {
+        "keeper": "none|noext",
+        "variants": {
+          "none|noext": {
+            "entries": [
+              "https://unc0ver.dev/downloads/8.0.2/9e44edfbfd1905cadf23c3b9ad1d5bed683ce061/unc0ver_Release_8.0.2.ipa"
+            ],
+            "id": "science.xnu.undecimus"
           }
         }
       }

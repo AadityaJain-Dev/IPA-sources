@@ -1,16 +1,45 @@
 {
   "name": "Quantum Source",
   "identifier": "io.github.aadityajain-dev.ipa-sources.quantum-source",
-  "subtitle": "Repository · split from Alan's Gigantic Repo",
+  "subtitle": "Repository",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/quantum-source.json",
-  "iconURL": "https://fastsign.dev/icon.png",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/quantum-source.png",
   "website": "https://github.com/QuarkSources/quarksources.github.io",
   "META": {
     "repoName": "Quantum Source",
-    "repoIcon": "https://fastsign.dev/icon.png"
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/quantum-source.png"
   },
   "news": [],
   "apps": [
+    {
+      "name": "PPSSPP",
+      "bundleIdentifier": "org.ppsspp.ppsspp",
+      "bundleID": "org.ppsspp.ppsspp",
+      "developerName": "Henrik Rydgård",
+      "subtitle": "PPSSPP is a PSP emulator that runs your PSP games on iPhone and iPad in full HD, and can even upscale textures that were made for the original PSP's…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: org.ppsspp.ppsspp\n• Size: 15 MB\n──────────\nPPSSPP is a PSP emulator that runs your PSP games on iPhone and iPad in full HD, and can even upscale textures that were made for the original PSP's small screen. Many games run at double the original resolution on modern devices.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://i.imgur.com/JP0Fncv.png",
+      "icon": "https://i.imgur.com/JP0Fncv.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.13.2",
+          "date": "2022-09-18",
+          "downloadURL": "https://github.com/QuarkSources/ppsspp-builder/releases/download/v1.13.2/PPSSPP_v1.13.2.ipa",
+          "size": 14509458,
+          "minOSVersion": "12.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: org.ppsspp.ppsspp\n• Size: 15 MB\n──────────\nPPSSPP is a PSP emulator that runs your PSP games on iPhone and iPad in full HD, and can even upscale textures that were made for the original PSP's…"
+        }
+      ],
+      "version": "1.13.2",
+      "versionDate": "2022-09-18",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: org.ppsspp.ppsspp\n• Size: 15 MB\n──────────\nPPSSPP is a PSP emulator that runs your PSP games on iPhone and iPad in full HD, and can even upscale textures that were made for the original PSP's…",
+      "downloadURL": "https://github.com/QuarkSources/ppsspp-builder/releases/download/v1.13.2/PPSSPP_v1.13.2.ipa",
+      "size": 14509458,
+      "minOSVersion": "12.0",
+      "fullDate": "20220918000000",
+      "type": 1
+    },
     {
       "name": "Infuse Pro 6",
       "bundleIdentifier": "com.firecore.infuse",

@@ -1,0 +1,45 @@
+{
+  "name": "liuchuancong",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-liuchuancong",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-liuchuancong.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-liuchuancong.jpg",
+  "website": "https://github.com/liuchuancong",
+  "META": {
+    "repoName": "liuchuancong",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-liuchuancong.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "PureLive (TrollStore)",
+      "bundleIdentifier": "com.mystyle.purelive.liu",
+      "bundleID": "com.mystyle.purelive.liu",
+      "developerName": "liuchuancong",
+      "subtitle": "PureLive is an open-source live streaming aggregator that pulls streams from BiliBili, Huya, Douyu, Kuaishou, Douyin, NetEase CC, Twitch and custom…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: com.mystyle.purelive.liu\n• Size: 67 MB\n⚠ Source says: TrollStore/Jailbreak only\n──────────\nPureLive is an open-source live streaming aggregator that pulls streams from BiliBili, Huya, Douyu, Kuaishou, Douyin, NetEase CC, Twitch and custom M3U/M3U8 sources into one player.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "3.1.19",
+          "buildVersion": "4108",
+          "date": "2026-10-10",
+          "downloadURL": "https://github.com/liuchuancong/pure_live/releases/download/v3.1.19/PureLive-3.1.19-4108-ios-arm64-trollstore.ipa",
+          "size": 66858114,
+          "minOSVersion": "15.6",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: com.mystyle.purelive.liu\n• Size: 67 MB\n⚠ Source says: TrollStore/Jailbreak only\n──────────\nPureLive is an open-source live streaming aggregator that pulls streams from BiliBili, Huya, Douyu, Kuaishou, Douyin, NetEase CC, Twitch and custom…"
+        }
+      ],
+      "version": "3.1.19",
+      "versionDate": "2026-10-10",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: com.mystyle.purelive.liu\n• Size: 67 MB\n⚠ Source says: TrollStore/Jailbreak only\n──────────\nPureLive is an open-source live streaming aggregator that pulls streams from BiliBili, Huya, Douyu, Kuaishou, Douyin, NetEase CC, Twitch and custom…",
+      "downloadURL": "https://github.com/liuchuancong/pure_live/releases/download/v3.1.19/PureLive-3.1.19-4108-ios-arm64-trollstore.ipa",
+      "size": 66858114,
+      "minOSVersion": "15.6",
+      "fullDate": "20261010000000",
+      "type": 1
+    }
+  ]
+}

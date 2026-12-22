@@ -1,0 +1,45 @@
+{
+  "name": "ndgthuan",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-ndgthuan",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-ndgthuan.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-ndgthuan.jpg",
+  "website": "https://github.com/ndgthuan",
+  "META": {
+    "repoName": "ndgthuan",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-ndgthuan.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "TDrive",
+      "bundleIdentifier": "com.jeetraj.tdrive",
+      "bundleID": "com.jeetraj.tdrive",
+      "developerName": "ndgthuan",
+      "subtitle": "TDrive turns your private Telegram storage into a browsable drive where you can search, preview, share and mount files, with an AI assistant…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.jeetraj.tdrive\n• Size: 36 MB\n──────────\nTDrive turns your private Telegram storage into a browsable drive where you can search, preview, share and mount files, with an AI assistant, automatic photo backup and client-side encryption. It requires your own Telegram API credentials from my.telegram.org.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "3.1.9",
+          "buildVersion": "3.1.9",
+          "date": "2026-11-02",
+          "downloadURL": "https://github.com/ndgthuan/tdrive/releases/download/v3.1.9/TDrive-v3.1.9-ios-unsigned.ipa",
+          "size": 36249723,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.jeetraj.tdrive\n• Size: 36 MB\n──────────\nTDrive turns your private Telegram storage into a browsable drive where you can search, preview, share and mount files, with an AI assistant…"
+        }
+      ],
+      "version": "3.1.9",
+      "versionDate": "2026-11-02",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.jeetraj.tdrive\n• Size: 36 MB\n──────────\nTDrive turns your private Telegram storage into a browsable drive where you can search, preview, share and mount files, with an AI assistant…",
+      "downloadURL": "https://github.com/ndgthuan/tdrive/releases/download/v3.1.9/TDrive-v3.1.9-ios-unsigned.ipa",
+      "size": 36249723,
+      "minOSVersion": "16.0",
+      "fullDate": "20261102000000",
+      "type": 1
+    }
+  ]
+}

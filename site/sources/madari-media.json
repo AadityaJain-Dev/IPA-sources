@@ -1,0 +1,45 @@
+{
+  "name": "Madari Media",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.madari-media",
+  "subtitle": "Website",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/madari-media.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/madari-media.png",
+  "website": "https://madari.media",
+  "META": {
+    "repoName": "Madari Media",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/madari-media.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Madari Media",
+      "bundleIdentifier": "media.madari.madariClient",
+      "bundleID": "media.madari.madariClient",
+      "developerName": "0HexE",
+      "subtitle": "Madari is a modular media center that works across platforms and supports Stremio addons, letting you pull in streams and catalogs from your…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.5\n• Installs as: media.madari.madariClient\n• Size: 42 MB\n──────────\nMadari is a modular media center that works across platforms and supports Stremio addons, letting you pull in streams and catalogs from your existing addon setup. This build is a client for that service.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://downloads.madari.media/icon_new.jpg",
+      "icon": "https://downloads.madari.media/icon_new.jpg",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "buildVersion": "4",
+          "date": "2026-02-27",
+          "downloadURL": "https://downloads.madari.media/nightly/12626708682/ios/app.ipa",
+          "size": 41721988,
+          "minOSVersion": "15.5",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.5\n• Installs as: media.madari.madariClient\n• Size: 42 MB\n──────────\nMadari is a modular media center that works across platforms and supports Stremio addons, letting you pull in streams and catalogs from your…"
+        }
+      ],
+      "version": "1.0.2",
+      "versionDate": "2026-02-27",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.5\n• Installs as: media.madari.madariClient\n• Size: 42 MB\n──────────\nMadari is a modular media center that works across platforms and supports Stremio addons, letting you pull in streams and catalogs from your…",
+      "downloadURL": "https://downloads.madari.media/nightly/12626708682/ios/app.ipa",
+      "size": 41721988,
+      "minOSVersion": "15.5",
+      "fullDate": "20260227000000",
+      "type": 1
+    }
+  ]
+}

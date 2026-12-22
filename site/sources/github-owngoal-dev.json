@@ -1,0 +1,45 @@
+{
+  "name": "OwnGoal Studio",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-owngoal-dev",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-owngoal-dev.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-owngoal-dev.png",
+  "website": "https://github.com/owngoal-dev",
+  "META": {
+    "repoName": "OwnGoal Studio",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-owngoal-dev.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Ghost Remote",
+      "bundleIdentifier": "wiki.qaq.GhostRemote",
+      "bundleID": "wiki.qaq.GhostRemote",
+      "developerName": "OwnGoal Studio",
+      "subtitle": "Ghost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (GhostRemoteWidgets)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: wiki.qaq.GhostRemote\n• Size: 7 MB\n──────────\nGhost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that device, then tap + and pair with the six-digit code it shows.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.7.4",
+          "buildVersion": "465",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.4-465/GhostRemote-1.7.4-465.ipa",
+          "size": 7459039,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (GhostRemoteWidgets)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: wiki.qaq.GhostRemote\n• Size: 7 MB\n──────────\nGhost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that…"
+        }
+      ],
+      "version": "1.7.4",
+      "versionDate": "2026-12-22",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (GhostRemoteWidgets)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: wiki.qaq.GhostRemote\n• Size: 7 MB\n──────────\nGhost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that…",
+      "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.4-465/GhostRemote-1.7.4-465.ipa",
+      "size": 7459039,
+      "minOSVersion": "15.0",
+      "fullDate": "20261222000000",
+      "type": 1
+    }
+  ]
+}

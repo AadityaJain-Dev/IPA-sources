@@ -1,0 +1,105 @@
+{
+  "name": "LinkPass888",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-linkpass888",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-linkpass888.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-linkpass888.jpg",
+  "website": "https://github.com/LinkPass888",
+  "META": {
+    "repoName": "LinkPass888",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-linkpass888.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Kazumi-Swift",
+      "bundleIdentifier": "com.linkpass.kazumi",
+      "bundleID": "com.linkpass.kazumi",
+      "developerName": "LinkPass888",
+      "subtitle": "Kazumi-Swift is a native SwiftUI anime client for browsing and streaming shows from custom sources, with danmaku comments, an mpv player with…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.linkpass.kazumi\n• Size: 21 MB\n──────────\nKazumi-Swift is a native SwiftUI anime client for browsing and streaming shows from custom sources, with danmaku comments, an mpv player with Anime4K upscaling, Bangumi tracking, schedules, downloads, and WebDAV backup.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi-Swift/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi-Swift/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "3.2.1",
+          "buildVersion": "30201",
+          "date": "2026-12-21",
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.1/Kazumi_ios_v3.2.1_no_sign.ipa",
+          "size": 21056800,
+          "minOSVersion": "26.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.linkpass.kazumi\n• Size: 21 MB\n──────────\nKazumi-Swift is a native SwiftUI anime client for browsing and streaming shows from custom sources, with danmaku comments, an mpv player with…"
+        }
+      ],
+      "version": "3.2.1",
+      "versionDate": "2026-12-21",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.linkpass.kazumi\n• Size: 21 MB\n──────────\nKazumi-Swift is a native SwiftUI anime client for browsing and streaming shows from custom sources, with danmaku comments, an mpv player with…",
+      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.1/Kazumi_ios_v3.2.1_no_sign.ipa",
+      "size": 21056800,
+      "minOSVersion": "26.0",
+      "fullDate": "20261221000000",
+      "type": 1
+    },
+    {
+      "name": "CarCanvas",
+      "bundleIdentifier": "com.carcanvas.wq",
+      "bundleID": "com.carcanvas.wq",
+      "developerName": "LinkPass",
+      "subtitle": "CarCanvas lets you replace the CarPlay wallpaper with your own photos, keeping a backup of the original cache so you can restore it later. It…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.carcanvas.wq\n• Size: 890 KB\n──────────\nCarCanvas lets you replace the CarPlay wallpaper with your own photos, keeping a backup of the original cache so you can restore it later. It requires iOS 16.0 through 27.3 RC, and later versions are not blocked.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarCanvas/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarCanvas/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "3.0.4",
+          "buildVersion": "12",
+          "date": "2026-12-20",
+          "downloadURL": "https://github.com/LinkPass888/CarCanvas/releases/download/v3.0.4/CarCanvas-v3.0.4-unsigned.ipa",
+          "size": 890438,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.carcanvas.wq\n• Size: 890 KB\n──────────\nCarCanvas lets you replace the CarPlay wallpaper with your own photos, keeping a backup of the original cache so you can restore it later. It…"
+        }
+      ],
+      "version": "3.0.4",
+      "versionDate": "2026-12-20",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.carcanvas.wq\n• Size: 890 KB\n──────────\nCarCanvas lets you replace the CarPlay wallpaper with your own photos, keeping a backup of the original cache so you can restore it later. It…",
+      "downloadURL": "https://github.com/LinkPass888/CarCanvas/releases/download/v3.0.4/CarCanvas-v3.0.4-unsigned.ipa",
+      "size": 890438,
+      "minOSVersion": "16.0",
+      "fullDate": "20261220000000",
+      "type": 1
+    },
+    {
+      "name": "AirBeep",
+      "bundleIdentifier": "com.linkpass888.airbeep",
+      "bundleID": "com.linkpass888.airbeep",
+      "developerName": "LinkPass888",
+      "subtitle": "AirBeep is an iOS utility that silences the built-in call-recording disclosure tones. Original tones are backed up automatically and can be restored…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.linkpass888.airbeep\n• Size: 256 KB\n──────────\nAirBeep is an iOS utility that silences the built-in call-recording disclosure tones. Original tones are backed up automatically and can be restored at any time.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirBeep/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirBeep/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "3.0.8",
+          "buildVersion": "27",
+          "date": "2026-12-15",
+          "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa",
+          "size": 255858,
+          "minOSVersion": "26.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.linkpass888.airbeep\n• Size: 256 KB\n──────────\nAirBeep is an iOS utility that silences the built-in call-recording disclosure tones. Original tones are backed up automatically and can be restored…"
+        }
+      ],
+      "version": "3.0.8",
+      "versionDate": "2026-12-15",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.linkpass888.airbeep\n• Size: 256 KB\n──────────\nAirBeep is an iOS utility that silences the built-in call-recording disclosure tones. Original tones are backed up automatically and can be restored…",
+      "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa",
+      "size": 255858,
+      "minOSVersion": "26.0",
+      "fullDate": "20261215000000",
+      "type": 1
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "name": "EhPanda-Team",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-ehpanda-team",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-ehpanda-team.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-ehpanda-team.jpg",
+  "website": "https://github.com/EhPanda-Team",
+  "META": {
+    "repoName": "EhPanda-Team",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-ehpanda-team.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "EhPanda",
+      "bundleIdentifier": "app.ehpanda",
+      "bundleID": "app.ehpanda",
+      "developerName": "EhPanda-Team",
+      "subtitle": "EhPanda is a third-party browser for E-Hentai galleries, styled like the App Store, with series details, comments, replies, and reactions. It adds…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 27.0\n• Installs as: app.ehpanda\n• Size: 21 MB\n──────────\nEhPanda is a third-party browser for E-Hentai galleries, styled like the App Store, with series details, comments, replies, and reactions. It adds downloads through your own Hath client, in-app torrenting, customizable filters, and optional settings.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EhPanda/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EhPanda/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "3.1.0",
+          "buildVersion": "170",
+          "date": "2026-11-30",
+          "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/3.1.0/EhPanda-AltStore.ipa",
+          "size": 21045449,
+          "minOSVersion": "27.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 27.0\n• Installs as: app.ehpanda\n• Size: 21 MB\n──────────\nEhPanda is a third-party browser for E-Hentai galleries, styled like the App Store, with series details, comments, replies, and reactions. It adds…"
+        },
+        {
+          "version": "2.7.10",
+          "buildVersion": "156",
+          "date": "2024-12-21",
+          "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/v2.7.10/EhPanda.ipa",
+          "size": 7231227,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: app.ehpanda\n• Size: 7 MB\n──────────\nEhPanda is a third-party browser for E-Hentai galleries, styled like the App Store, with series details, comments, replies, and reactions. It adds…"
+        }
+      ],
+      "version": "3.1.0",
+      "versionDate": "2026-11-30",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 27.0\n• Installs as: app.ehpanda\n• Size: 21 MB\n──────────\nEhPanda is a third-party browser for E-Hentai galleries, styled like the App Store, with series details, comments, replies, and reactions. It adds…",
+      "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/3.1.0/EhPanda-AltStore.ipa",
+      "size": 21045449,
+      "minOSVersion": "27.0",
+      "fullDate": "20261130000000",
+      "type": 1
+    }
+  ]
+}

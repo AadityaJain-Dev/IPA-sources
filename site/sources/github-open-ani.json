@@ -1,0 +1,45 @@
+{
+  "name": "open-ani",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-open-ani",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-open-ani.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-open-ani.png",
+  "website": "https://github.com/open-ani",
+  "META": {
+    "repoName": "open-ani",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-open-ani.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Animeko",
+      "bundleIdentifier": "org.animeko.animeko",
+      "bundleID": "org.animeko.animeko",
+      "developerName": "open-ani",
+      "subtitle": "Animeko is an all-in-one anime app for finding, tracking, and watching shows, with Bangumi watch history sync, multiple video sources including…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: org.animeko.animeko\n• Size: 49 MB\n──────────\nAnimeko is an all-in-one anime app for finding, tracking, and watching shows, with Bangumi watch history sync, multiple video sources including BitTorrent, Jellyfin, and Emby, offline caching, and cloud-filtered danmaku.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Animeko/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Animeko/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "6.4.1",
+          "buildVersion": "6.4.199",
+          "date": "2026-11-18",
+          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.4.1/ani-6.4.1.ipa",
+          "size": 48615556,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: org.animeko.animeko\n• Size: 49 MB\n──────────\nAnimeko is an all-in-one anime app for finding, tracking, and watching shows, with Bangumi watch history sync, multiple video sources including…"
+        }
+      ],
+      "version": "6.4.1",
+      "versionDate": "2026-11-18",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: org.animeko.animeko\n• Size: 49 MB\n──────────\nAnimeko is an all-in-one anime app for finding, tracking, and watching shows, with Bangumi watch history sync, multiple video sources including…",
+      "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.4.1/ani-6.4.1.ipa",
+      "size": 48615556,
+      "minOSVersion": "16.0",
+      "fullDate": "20261118000000",
+      "type": 1
+    }
+  ]
+}

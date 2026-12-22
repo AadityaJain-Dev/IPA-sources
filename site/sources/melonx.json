@@ -1,0 +1,44 @@
+{
+  "name": "MeloNX",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.melonx",
+  "subtitle": "Website",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/melonx.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/melonx.png",
+  "website": "https://git.ryujinx.app/projects/MeloNX",
+  "META": {
+    "repoName": "MeloNX",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/melonx.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "MeloNX",
+      "bundleIdentifier": "com.stossy11.MeloNX",
+      "bundleID": "com.stossy11.MeloNX",
+      "developerName": "DanielTheManiel's Repo",
+      "subtitle": "MeloNX is an open-source Nintendo Switch emulator for iPhone and iPad, letting you run Switch games on your device without a jailbreak.",
+      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.stossy11.MeloNX\n• Size: 49 MB\n──────────\nMeloNX is an open-source Nintendo Switch emulator for iPhone and iPad, letting you run Switch games on your device without a jailbreak.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/com.stossy11.MeloNX.png",
+      "icon": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/com.stossy11.MeloNX.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.6",
+          "date": "2026-08-26",
+          "downloadURL": "https://git.ryujinx.app/projects/MeloNX/releases/download/2.6/MeloNX.ipa",
+          "size": 48811519,
+          "minOSVersion": "15.0",
+          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.stossy11.MeloNX\n• Size: 49 MB\n──────────\nMeloNX is an open-source Nintendo Switch emulator for iPhone and iPad, letting you run Switch games on your device without a jailbreak."
+        }
+      ],
+      "version": "2.6",
+      "versionDate": "2026-08-26",
+      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.stossy11.MeloNX\n• Size: 49 MB\n──────────\nMeloNX is an open-source Nintendo Switch emulator for iPhone and iPad, letting you run Switch games on your device without a jailbreak.",
+      "downloadURL": "https://git.ryujinx.app/projects/MeloNX/releases/download/2.6/MeloNX.ipa",
+      "size": 48811519,
+      "minOSVersion": "15.0",
+      "fullDate": "20260826000000",
+      "type": 1
+    }
+  ]
+}

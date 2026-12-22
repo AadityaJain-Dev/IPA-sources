@@ -1,0 +1,45 @@
+{
+  "name": "VCMI Team",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-vcmi",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-vcmi.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-vcmi.png",
+  "website": "https://github.com/vcmi",
+  "META": {
+    "repoName": "VCMI Team",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-vcmi.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "VCMI",
+      "bundleIdentifier": "eu.vcmi.vcmiclient",
+      "bundleID": "eu.vcmi.vcmiclient",
+      "developerName": "VCMI Team",
+      "subtitle": "VCMI is an open source, cross platform engine for Heroes of Might and Magic III, rebuilt from scratch. It does not include the game's data, so you…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libBattleAI, libEmptyAI, libNullkiller, libStupidAI, libVCAI, libboost_atomic, libboost_charconv, libboost_chrono, libboost_container, libboost_date_time, libboost_filesystem, libboost_iostreams, libboost_locale, libboost_program_options, libboost_random, libboost_regex, libboost_system, libboost_thread, libiOS_utils, libminizip, libtbb.12, libtbb, libvcmi\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: eu.vcmi.vcmiclient\n• Size: 21 MB\n──────────\nVCMI is an open source, cross platform engine for Heroes of Might and Magic III, rebuilt from scratch. It does not include the game's data, so you must copy the files from your own copy of the original game before playing.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://github.com/vcmi/vcmi/raw/develop/clientapp/icons/vcmiclient.512x512.png",
+      "icon": "https://github.com/vcmi/vcmi/raw/develop/clientapp/icons/vcmiclient.512x512.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.6.7",
+          "buildVersion": "2025-02-27-dfda6d2",
+          "date": "2025-02-28",
+          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.6.7/VCMI-iOS.ipa",
+          "size": 20863158,
+          "minOSVersion": "12.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libBattleAI, libEmptyAI, libNullkiller, libStupidAI, libVCAI, libboost_atomic, libboost_charconv, libboost_chrono, libboost_container, libboost_date_time, libboost_filesystem, libboost_iostreams, libboost_locale, libboost_program_options, libboost_random, libboost_regex, libboost_system, libboost_thread, libiOS_utils, libminizip, libtbb.12, libtbb, libvcmi\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: eu.vcmi.vcmiclient\n• Size: 21 MB\n──────────\nVCMI is an open source, cross platform engine for Heroes of Might and Magic III, rebuilt from scratch. It does not include the game's data, so you…"
+        }
+      ],
+      "version": "1.6.7",
+      "versionDate": "2025-02-28",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: libBattleAI, libEmptyAI, libNullkiller, libStupidAI, libVCAI, libboost_atomic, libboost_charconv, libboost_chrono, libboost_container, libboost_date_time, libboost_filesystem, libboost_iostreams, libboost_locale, libboost_program_options, libboost_random, libboost_regex, libboost_system, libboost_thread, libiOS_utils, libminizip, libtbb.12, libtbb, libvcmi\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: eu.vcmi.vcmiclient\n• Size: 21 MB\n──────────\nVCMI is an open source, cross platform engine for Heroes of Might and Magic III, rebuilt from scratch. It does not include the game's data, so you…",
+      "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.6.7/VCMI-iOS.ipa",
+      "size": 20863158,
+      "minOSVersion": "12.0",
+      "fullDate": "20250228000000",
+      "type": 1
+    }
+  ]
+}

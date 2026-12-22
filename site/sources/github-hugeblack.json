@@ -1,0 +1,45 @@
+{
+  "name": "hugeBlack",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-hugeblack",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-hugeblack.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-hugeblack.jpg",
+  "website": "https://github.com/hugeBlack",
+  "META": {
+    "repoName": "hugeBlack",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-hugeblack.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Get More Ram",
+      "bundleIdentifier": "com.aigch.nmsl",
+      "bundleID": "com.aigch.nmsl",
+      "developerName": "hugeBlack",
+      "subtitle": "A utility that turns on the Increased Memory Limit entitlement for sideloaded apps without Xcode. Sign in with the same account used to sign the…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.aigch.nmsl\n• Size: 2 MB\n──────────\nA utility that turns on the Increased Memory Limit entitlement for sideloaded apps without Xcode. Sign in with the same account used to sign the app, refresh your App IDs, add the entitlement, then reinstall the app with your sideloading tool.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/empty.png",
+      "icon": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/empty.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-10-14",
+          "downloadURL": "https://github.com/hugeBlack/GetMoreRam/releases/download/nightly/GetMoreRam.ipa",
+          "size": 2449921,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.aigch.nmsl\n• Size: 2 MB\n──────────\nA utility that turns on the Increased Memory Limit entitlement for sideloaded apps without Xcode. Sign in with the same account used to sign the…"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-10-14",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.aigch.nmsl\n• Size: 2 MB\n──────────\nA utility that turns on the Increased Memory Limit entitlement for sideloaded apps without Xcode. Sign in with the same account used to sign the…",
+      "downloadURL": "https://github.com/hugeBlack/GetMoreRam/releases/download/nightly/GetMoreRam.ipa",
+      "size": 2449921,
+      "minOSVersion": "16.0",
+      "fullDate": "20261014000000",
+      "type": 1
+    }
+  ]
+}

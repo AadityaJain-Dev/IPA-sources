@@ -1,0 +1,63 @@
+{
+  "name": "SideStore Team",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-sidestore",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-sidestore.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-sidestore.jpg",
+  "website": "https://github.com/SideStore",
+  "META": {
+    "repoName": "SideStore Team",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-sidestore.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "SideStore",
+      "bundleIdentifier": "com.SideStore.SideStore",
+      "bundleID": "com.SideStore.SideStore",
+      "developerName": "SideStore Team",
+      "subtitle": "SideStore lets you sideload apps on iOS and iPadOS using just your Apple ID, resigning them with your personal development certificate and…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (AltWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.SideStore.SideStore\n• Size: 31 MB\n──────────\nSideStore lets you sideload apps on iOS and iPadOS using just your Apple ID, resigning them with your personal development certificate and refreshing them in the background so the 7-day limit never expires. It's a community-driven fork of AltStore built for untethered sideloading.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SideStore/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SideStore/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.7.0-20261027.1507+cd260851",
+          "buildVersion": "0700",
+          "date": "2026-10-27",
+          "downloadURL": "https://github.com/SideStore/SideStore/releases/download/nightly/SideStore.ipa",
+          "size": 30681634,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (AltWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.SideStore.SideStore\n• Size: 31 MB\n──────────\nSideStore lets you sideload apps on iOS and iPadOS using just your Apple ID, resigning them with your personal development certificate and…"
+        },
+        {
+          "version": "0.6.2",
+          "buildVersion": "0602",
+          "date": "2025-07-01",
+          "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.6.2/SideStore.ipa",
+          "size": 28873303,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (AltWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.SideStore.SideStore\n• Size: 29 MB\n──────────\nSideStore lets you sideload apps on iOS and iPadOS using just your Apple ID, resigning them with your personal development certificate and…"
+        },
+        {
+          "version": "0.5.8",
+          "buildVersion": "1",
+          "date": "2024-08-16",
+          "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.5.8/SideStore.ipa",
+          "size": 9351984,
+          "minOSVersion": "14.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (AltWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.SideStore.SideStore\n• Size: 9 MB\n──────────\nSideStore lets you sideload apps on iOS and iPadOS using just your Apple ID, resigning them with your personal development certificate and…"
+        }
+      ],
+      "version": "0.7.0-20261027.1507+cd260851",
+      "versionDate": "2026-10-27",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (AltWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.SideStore.SideStore\n• Size: 31 MB\n──────────\nSideStore lets you sideload apps on iOS and iPadOS using just your Apple ID, resigning them with your personal development certificate and…",
+      "downloadURL": "https://github.com/SideStore/SideStore/releases/download/nightly/SideStore.ipa",
+      "size": 30681634,
+      "minOSVersion": "15.0",
+      "fullDate": "20261027000000",
+      "type": 1
+    }
+  ]
+}

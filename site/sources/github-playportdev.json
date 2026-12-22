@@ -1,0 +1,45 @@
+{
+  "name": "playportdev",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-playportdev",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-playportdev.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-playportdev.png",
+  "website": "https://github.com/playportdev",
+  "META": {
+    "repoName": "playportdev",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-playportdev.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Playport",
+      "bundleIdentifier": "dev.playport.app",
+      "bundleID": "dev.playport.app",
+      "developerName": "playportdev",
+      "subtitle": "Playport runs Windows games, both 64-bit and 32-bit, directly on your iPhone's own CPU and GPU with no PC, cloud, or streaming involved. Install a…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (PlayportJIT)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: dev.playport.app\n• Size: 413 MB\n──────────\nPlayport runs Windows games, both 64-bit and 32-bit, directly on your iPhone's own CPU and GPU with no PC, cloud, or streaming involved. Install a game from your library, connect a controller, and press Play. Requires iOS 26 or later with JIT enabled via LocalDevVPN or StikDebug.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Playport/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Playport/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.5.0",
+          "buildVersion": "1",
+          "date": "2026-11-02",
+          "downloadURL": "https://github.com/playportdev/playport/releases/download/v0.5.0/Playport-0.5.0.ipa",
+          "size": 413322913,
+          "minOSVersion": "26.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (PlayportJIT)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: dev.playport.app\n• Size: 413 MB\n──────────\nPlayport runs Windows games, both 64-bit and 32-bit, directly on your iPhone's own CPU and GPU with no PC, cloud, or streaming involved. Install a…"
+        }
+      ],
+      "version": "0.5.0",
+      "versionDate": "2026-11-02",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (PlayportJIT)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: dev.playport.app\n• Size: 413 MB\n──────────\nPlayport runs Windows games, both 64-bit and 32-bit, directly on your iPhone's own CPU and GPU with no PC, cloud, or streaming involved. Install a…",
+      "downloadURL": "https://github.com/playportdev/playport/releases/download/v0.5.0/Playport-0.5.0.ipa",
+      "size": 413322913,
+      "minOSVersion": "26.0",
+      "fullDate": "20261102000000",
+      "type": 1
+    }
+  ]
+}

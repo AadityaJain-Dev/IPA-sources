@@ -1,0 +1,105 @@
+{
+  "name": "BomberFish",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-bomberfish",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-bomberfish.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-bomberfish.jpg",
+  "website": "https://github.com/BomberFish",
+  "META": {
+    "repoName": "BomberFish",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-bomberfish.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "AppCommander",
+      "bundleIdentifier": "ca.bomberfish.AppCommander",
+      "bundleID": "ca.bomberfish.AppCommander",
+      "developerName": "BomberFish",
+      "subtitle": "AppCommander is a utility that lets you inspect and manage the apps installed on your iPhone, from viewing bundle details to backing up or modifying…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: ca.bomberfish.AppCommander\n• Size: 16 MB\n──────────\nAppCommander is a utility that lets you inspect and manage the apps installed on your iPhone, from viewing bundle details to backing up or modifying app data. It works on iOS 15.5 through 16.2.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/BomberFish/AppCommander-legacy/main/AppCommander/Assets.xcassets/AppIcon.appiconset/appcommander%20v3.png",
+      "icon": "https://raw.githubusercontent.com/BomberFish/AppCommander-legacy/main/AppCommander/Assets.xcassets/AppIcon.appiconset/appcommander%20v3.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "Release",
+          "date": "2023-07-12",
+          "downloadURL": "https://github.com/BomberFish/AppCommander-legacy/releases/download/v1.0.0/AppCommander_v1.0.0.ipa",
+          "size": 16030736,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: ca.bomberfish.AppCommander\n• Size: 16 MB\n──────────\nAppCommander is a utility that lets you inspect and manage the apps installed on your iPhone, from viewing bundle details to backing up or modifying…"
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2023-07-12",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: ca.bomberfish.AppCommander\n• Size: 16 MB\n──────────\nAppCommander is a utility that lets you inspect and manage the apps installed on your iPhone, from viewing bundle details to backing up or modifying…",
+      "downloadURL": "https://github.com/BomberFish/AppCommander-legacy/releases/download/v1.0.0/AppCommander_v1.0.0.ipa",
+      "size": 16030736,
+      "minOSVersion": "15.0",
+      "fullDate": "20230712000000",
+      "type": 1
+    },
+    {
+      "name": "ControlConfig",
+      "bundleIdentifier": "com.f1shy-dev.ControlConfig",
+      "bundleID": "com.f1shy-dev.ControlConfig",
+      "developerName": "BomberFish",
+      "subtitle": "ControlConfig is a work-in-progress tool for changing how Control Center tiles behave, letting you customize what individual toggles do. Expect…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.f1shy-dev.ControlConfig\n• Size: 8 MB\n──────────\nControlConfig is a work-in-progress tool for changing how Control Center tiles behave, letting you customize what individual toggles do. Expect rough edges, since the project is still early in development.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/BomberFish/ControlConfig/b1c19aa036cf87cf123439a98be0c01c1e3d6c39/ControlConfig/Assets.xcassets/AppIcon.appiconset/Icon%20Template%20512pt.png",
+      "icon": "https://raw.githubusercontent.com/BomberFish/ControlConfig/b1c19aa036cf87cf123439a98be0c01c1e3d6c39/ControlConfig/Assets.xcassets/AppIcon.appiconset/Icon%20Template%20512pt.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "Alpha",
+          "date": "2023-03-13",
+          "downloadURL": "https://github.com/BomberFish/ControlConfig/releases/download/0.1.0/ControlConfig-0.1.0-alpha.ipa",
+          "size": 7557647,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.f1shy-dev.ControlConfig\n• Size: 8 MB\n──────────\nControlConfig is a work-in-progress tool for changing how Control Center tiles behave, letting you customize what individual toggles do. Expect…"
+        }
+      ],
+      "version": "0.1.0",
+      "versionDate": "2023-03-13",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.f1shy-dev.ControlConfig\n• Size: 8 MB\n──────────\nControlConfig is a work-in-progress tool for changing how Control Center tiles behave, letting you customize what individual toggles do. Expect…",
+      "downloadURL": "https://github.com/BomberFish/ControlConfig/releases/download/0.1.0/ControlConfig-0.1.0-alpha.ipa",
+      "size": 7557647,
+      "minOSVersion": "15.0",
+      "fullDate": "20230313000000",
+      "type": 1
+    },
+    {
+      "name": "Whitelist",
+      "bundleIdentifier": "ca.bomberfish.Whitelist",
+      "bundleID": "ca.bomberfish.Whitelist",
+      "developerName": "BomberFish",
+      "subtitle": "A jailed iOS utility that removes enterprise-signed apps from the system blacklist so they can launch again. Useful when revoked or blocked…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: ca.bomberfish.Whitelist\n• Size: 599 KB\n──────────\nA jailed iOS utility that removes enterprise-signed apps from the system blacklist so they can launch again. Useful when revoked or blocked enterprise apps refuse to open.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/BomberFish/Whitelist/main/img/icon.png",
+      "icon": "https://raw.githubusercontent.com/BomberFish/Whitelist/main/img/icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "buildVersion": "Release",
+          "date": "2023-02-04",
+          "downloadURL": "https://github.com/BomberFish/Whitelist/releases/download/1.1.0/Whitelist.ipa",
+          "size": 599193,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: ca.bomberfish.Whitelist\n• Size: 599 KB\n──────────\nA jailed iOS utility that removes enterprise-signed apps from the system blacklist so they can launch again. Useful when revoked or blocked…"
+        }
+      ],
+      "version": "1.1.0",
+      "versionDate": "2023-02-04",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: ca.bomberfish.Whitelist\n• Size: 599 KB\n──────────\nA jailed iOS utility that removes enterprise-signed apps from the system blacklist so they can launch again. Useful when revoked or blocked…",
+      "downloadURL": "https://github.com/BomberFish/Whitelist/releases/download/1.1.0/Whitelist.ipa",
+      "size": 599193,
+      "minOSVersion": "15.0",
+      "fullDate": "20230204000000",
+      "type": 1
+    }
+  ]
+}

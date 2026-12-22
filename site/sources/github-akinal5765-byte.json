@@ -1,0 +1,45 @@
+{
+  "name": "akinal5765-byte",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-akinal5765-byte",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-akinal5765-byte.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-akinal5765-byte.png",
+  "website": "https://github.com/akinal5765-byte",
+  "META": {
+    "repoName": "akinal5765-byte",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-akinal5765-byte.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Silverphase",
+      "bundleIdentifier": "com.silverphase.editor",
+      "bundleID": "com.silverphase.editor",
+      "developerName": "akinal5765-byte",
+      "subtitle": "Silverphase is a film and darkroom printing simulator for iPhone and iPad. Shoot with the built-in camera or import a photo, then shape it through…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.silverphase.editor\n• Size: 92 MB\n──────────\nSilverphase is a film and darkroom printing simulator for iPhone and iPad. Shoot with the built-in camera or import a photo, then shape it through film choice, development contrast, filters, and paper size, with grain, halation, and film borders all generated in one imaging pipeline.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Silverphase/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Silverphase/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "buildVersion": "3",
+          "date": "2026-11-02",
+          "downloadURL": "https://github.com/akinal5765-byte/Silverphase/releases/download/v1.1.1/Silverphase-1.1.1-iOS-unsigned.ipa",
+          "size": 92284015,
+          "minOSVersion": "18.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.silverphase.editor\n• Size: 92 MB\n──────────\nSilverphase is a film and darkroom printing simulator for iPhone and iPad. Shoot with the built-in camera or import a photo, then shape it through…"
+        }
+      ],
+      "version": "1.1.1",
+      "versionDate": "2026-11-02",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.silverphase.editor\n• Size: 92 MB\n──────────\nSilverphase is a film and darkroom printing simulator for iPhone and iPad. Shoot with the built-in camera or import a photo, then shape it through…",
+      "downloadURL": "https://github.com/akinal5765-byte/Silverphase/releases/download/v1.1.1/Silverphase-1.1.1-iOS-unsigned.ipa",
+      "size": 92284015,
+      "minOSVersion": "18.0",
+      "fullDate": "20261102000000",
+      "type": 1
+    }
+  ]
+}

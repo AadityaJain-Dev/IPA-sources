@@ -1,0 +1,45 @@
+{
+  "name": "coflyn",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-coflyn",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-coflyn.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-coflyn.png",
+  "website": "https://github.com/coflyn",
+  "META": {
+    "repoName": "coflyn",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-coflyn.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Mori",
+      "bundleIdentifier": "com.mori.downloader",
+      "bundleID": "com.mori.downloader",
+      "developerName": "coflyn",
+      "subtitle": "Mori saves videos, photos and audio from TikTok, Instagram, YouTube, X, Spotify, Apple Music, Pinterest, Facebook, Reddit and more, all on-device…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.mori.downloader\n• Size: 2 MB\n──────────\nMori saves videos, photos and audio from TikTok, Instagram, YouTube, X, Spotify, Apple Music, Pinterest, Facebook, Reddit and more, all on-device. It adds stream sniffing, audio extraction, image conversion and PDF compression, with no accounts, ads or tracking.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mori/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mori/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "4.9.0",
+          "buildVersion": "28",
+          "date": "2026-12-16",
+          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.9.0/Mori-v4.9.0-iOS-Unsigned.ipa",
+          "size": 2293453,
+          "minOSVersion": "14.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.mori.downloader\n• Size: 2 MB\n──────────\nMori saves videos, photos and audio from TikTok, Instagram, YouTube, X, Spotify, Apple Music, Pinterest, Facebook, Reddit and more, all on-device…"
+        }
+      ],
+      "version": "4.9.0",
+      "versionDate": "2026-12-16",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.mori.downloader\n• Size: 2 MB\n──────────\nMori saves videos, photos and audio from TikTok, Instagram, YouTube, X, Spotify, Apple Music, Pinterest, Facebook, Reddit and more, all on-device…",
+      "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.9.0/Mori-v4.9.0-iOS-Unsigned.ipa",
+      "size": 2293453,
+      "minOSVersion": "14.0",
+      "fullDate": "20261216000000",
+      "type": 1
+    }
+  ]
+}

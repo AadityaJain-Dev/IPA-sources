@@ -1,0 +1,45 @@
+{
+  "name": "Samara (claration)",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-claration",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-claration.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-claration.png",
+  "website": "https://github.com/claration",
+  "META": {
+    "repoName": "Samara (claration)",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-claration.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Feather",
+      "bundleIdentifier": "thewonderofyou.Feather",
+      "bundleID": "thewonderofyou.Feather",
+      "developerName": "Samara",
+      "subtitle": "Feather is an on-device app manager and installer for iOS and iPadOS that signs and installs IPA files using your own Apple Developer Program…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: thewonderofyou.Feather\n• Size: 14 MB\n──────────\nFeather is an on-device app manager and installer for iOS and iPadOS that signs and installs IPA files using your own Apple Developer Program certificate, with built-in tools for managing installed apps.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://github.com/khcrysalis/Feather/blob/v1.x/iOS/Resources/Icons/Main/Mac@3x.png?raw=true",
+      "icon": "https://github.com/khcrysalis/Feather/blob/v1.x/iOS/Resources/Icons/Main/Mac@3x.png?raw=true",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.10.0",
+          "buildVersion": "2.10.0",
+          "date": "2026-12-09",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+          "size": 14207944,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: thewonderofyou.Feather\n• Size: 14 MB\n──────────\nFeather is an on-device app manager and installer for iOS and iPadOS that signs and installs IPA files using your own Apple Developer Program…"
+        }
+      ],
+      "version": "2.10.0",
+      "versionDate": "2026-12-09",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: thewonderofyou.Feather\n• Size: 14 MB\n──────────\nFeather is an on-device app manager and installer for iOS and iPadOS that signs and installs IPA files using your own Apple Developer Program…",
+      "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+      "size": 14207944,
+      "minOSVersion": "16.0",
+      "fullDate": "20261209000000",
+      "type": 1
+    }
+  ]
+}

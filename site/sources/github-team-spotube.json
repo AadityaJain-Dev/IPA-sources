@@ -1,0 +1,45 @@
+{
+  "name": "team-spotube",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-team-spotube",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-team-spotube.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-team-spotube.png",
+  "website": "https://github.com/team-spotube",
+  "META": {
+    "repoName": "team-spotube",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-team-spotube.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Spotube",
+      "bundleIdentifier": "org.spotube.spotube.Spotube",
+      "bundleID": "org.spotube.spotube.Spotube",
+      "developerName": "team-spotube",
+      "subtitle": "Spotube is an open-source music streaming app that pulls metadata, playlists, and audio from sources you choose via community plugins. It offers…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: org.spotube.spotube.Spotube\n• Size: 48 MB\n──────────\nSpotube is an open-source music streaming app that pulls metadata, playlists, and audio from sources you choose via community plugins. It offers time-synced lyrics, downloadable tracks, and no telemetry or user data collection.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Spotube/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Spotube/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.2.0/Spotube-ios.ipa",
+          "size": 47659467,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: org.spotube.spotube.Spotube\n• Size: 48 MB\n──────────\nSpotube is an open-source music streaming app that pulls metadata, playlists, and audio from sources you choose via community plugins. It offers…"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-12-08",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: org.spotube.spotube.Spotube\n• Size: 48 MB\n──────────\nSpotube is an open-source music streaming app that pulls metadata, playlists, and audio from sources you choose via community plugins. It offers…",
+      "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.2.0/Spotube-ios.ipa",
+      "size": 47659467,
+      "minOSVersion": "15.0",
+      "fullDate": "20261208000000",
+      "type": 1
+    }
+  ]
+}

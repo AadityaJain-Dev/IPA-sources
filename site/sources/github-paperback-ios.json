@@ -1,0 +1,45 @@
+{
+  "name": "Faizan Durrani (Paperback-iOS)",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-paperback-ios",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-paperback-ios.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-paperback-ios.png",
+  "website": "https://github.com/Paperback-iOS",
+  "META": {
+    "repoName": "Faizan Durrani (Paperback-iOS)",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-paperback-ios.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Paperback",
+      "bundleIdentifier": "dev.faizandurrani.moe.paperback.app",
+      "bundleID": "dev.faizandurrani.moe.paperback.app",
+      "developerName": "Faizan Durrani",
+      "subtitle": "Paperback is an ad-free manga reader for iOS that connects to sources like Komga and MangaDex, syncing your library and settings across devices. It…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: dev.faizandurrani.moe.paperback.app\n• Size: 14 MB\n──────────\nPaperback is an ad-free manga reader for iOS that connects to sources like Komga and MangaDex, syncing your library and settings across devices. It also supports an extensive TypeScript and JavaScript scripting API for extending the app's functionality.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://i.imgur.com/q8HqXb6.png",
+      "icon": "https://i.imgur.com/q8HqXb6.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.8.11",
+          "buildVersion": "2",
+          "date": "2025-05-20",
+          "downloadURL": "https://github.com/Paperback-iOS/app/releases/download/v0.8.11-r2/Paperback.ipa",
+          "size": 13597210,
+          "minOSVersion": "13.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: dev.faizandurrani.moe.paperback.app\n• Size: 14 MB\n──────────\nPaperback is an ad-free manga reader for iOS that connects to sources like Komga and MangaDex, syncing your library and settings across devices. It…"
+        }
+      ],
+      "version": "0.8.11",
+      "versionDate": "2025-05-20",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: dev.faizandurrani.moe.paperback.app\n• Size: 14 MB\n──────────\nPaperback is an ad-free manga reader for iOS that connects to sources like Komga and MangaDex, syncing your library and settings across devices. It…",
+      "downloadURL": "https://github.com/Paperback-iOS/app/releases/download/v0.8.11-r2/Paperback.ipa",
+      "size": 13597210,
+      "minOSVersion": "13.0",
+      "fullDate": "20250520000000",
+      "type": 1
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Kinark (lo-cafe)",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-lo-cafe",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-lo-cafe.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-lo-cafe.png",
+  "website": "https://github.com/lo-cafe",
+  "META": {
+    "repoName": "Kinark (lo-cafe)",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-lo-cafe.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Winston for Reddit",
+      "bundleIdentifier": "lo.cafe.winston",
+      "bundleID": "lo.cafe.winston",
+      "developerName": "Kinark",
+      "subtitle": "Winston is a free, open-source Reddit client for iOS with a native, user-friendly interface built for easy navigation. It is still in development…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (winston-everywhere)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: lo.cafe.winston\n• Size: 50 MB\n──────────\nWinston is a free, open-source Reddit client for iOS with a native, user-friendly interface built for easy navigation. It is still in development, so expect rough edges.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/lo-cafe/winston-altstore/main/images/0.png",
+      "icon": "https://raw.githubusercontent.com/lo-cafe/winston-altstore/main/images/0.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.1.5",
+          "buildVersion": "392",
+          "date": "2024-06-24",
+          "downloadURL": "https://github.com/lo-cafe/winston/releases/download/v1.1.5/winston.ipa",
+          "size": 50003343,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (winston-everywhere)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: lo.cafe.winston\n• Size: 50 MB\n──────────\nWinston is a free, open-source Reddit client for iOS with a native, user-friendly interface built for easy navigation. It is still in development…"
+        }
+      ],
+      "version": "1.1.5",
+      "versionDate": "2024-06-24",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (winston-everywhere)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: lo.cafe.winston\n• Size: 50 MB\n──────────\nWinston is a free, open-source Reddit client for iOS with a native, user-friendly interface built for easy navigation. It is still in development…",
+      "downloadURL": "https://github.com/lo-cafe/winston/releases/download/v1.1.5/winston.ipa",
+      "size": 50003343,
+      "minOSVersion": "17.0",
+      "fullDate": "20240624000000",
+      "type": 1
+    }
+  ]
+}

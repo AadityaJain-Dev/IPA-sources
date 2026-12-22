@@ -1,13 +1,13 @@
 {
   "name": "RyukSign",
   "identifier": "io.github.aadityajain-dev.ipa-sources.ryuksign",
-  "subtitle": "Repository · split from Alan's Gigantic Repo",
+  "subtitle": "Repository",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/ryuksign.json",
-  "iconURL": "https://fastsign.dev/icon.png",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/ryuksign.png",
   "website": "https://source.ryuksign.com",
   "META": {
     "repoName": "RyukSign",
-    "repoIcon": "https://fastsign.dev/icon.png"
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/ryuksign.png"
   },
   "news": [],
   "apps": [

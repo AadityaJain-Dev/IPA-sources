@@ -1,0 +1,45 @@
+{
+  "name": "getzemani63",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-getzemani63",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-getzemani63.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-getzemani63.png",
+  "website": "https://github.com/getzemani63",
+  "META": {
+    "repoName": "getzemani63",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-getzemani63.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "SUMEE! Lite",
+      "bundleIdentifier": "GetzemaniCruz.sumee.lite",
+      "bundleID": "GetzemaniCruz.sumee.lite",
+      "developerName": "getzemani63",
+      "subtitle": "SUMEE! Lite is a stylized iOS launcher and frontend inspired by the PS Vita interface and Frutiger Aero design, with streamlined English and Spanish…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (ShareToSumee, SumeeWidgetsExtension)\n• Devices: iPhone · Minimum iOS 18.0\n• Installs as: GetzemaniCruz.sumee.lite\n• Size: 161 MB\n──────────\nSUMEE! Lite is a stylized iOS launcher and frontend inspired by the PS Vita interface and Frutiger Aero design, with streamlined English and Spanish translation support. This Lite fork reorganizes the original into smaller, more modular components while keeping the same look and behavior.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/GetzemaniCruz.sumee.lite.png",
+      "icon": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/GetzemaniCruz.sumee.lite.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.1",
+          "buildVersion": "220",
+          "date": "2026-02-16",
+          "downloadURL": "https://github.com/getzemani63/sumee-lite/releases/download/v1.0.5/SUMEE.ipa",
+          "size": 161031879,
+          "minOSVersion": "18.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (ShareToSumee, SumeeWidgetsExtension)\n• Devices: iPhone · Minimum iOS 18.0\n• Installs as: GetzemaniCruz.sumee.lite\n• Size: 161 MB\n──────────\nSUMEE! Lite is a stylized iOS launcher and frontend inspired by the PS Vita interface and Frutiger Aero design, with streamlined English and Spanish…"
+        }
+      ],
+      "version": "1.1",
+      "versionDate": "2026-02-16",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (ShareToSumee, SumeeWidgetsExtension)\n• Devices: iPhone · Minimum iOS 18.0\n• Installs as: GetzemaniCruz.sumee.lite\n• Size: 161 MB\n──────────\nSUMEE! Lite is a stylized iOS launcher and frontend inspired by the PS Vita interface and Frutiger Aero design, with streamlined English and Spanish…",
+      "downloadURL": "https://github.com/getzemani63/sumee-lite/releases/download/v1.0.5/SUMEE.ipa",
+      "size": 161031879,
+      "minOSVersion": "18.0",
+      "fullDate": "20260216000000",
+      "type": 1
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Gryphel Project & zydeco",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-zydeco",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-zydeco.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-zydeco.jpg",
+  "website": "https://github.com/zydeco",
+  "META": {
+    "repoName": "Gryphel Project & zydeco",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-zydeco.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Mini vMac",
+      "bundleIdentifier": "net.namedfork.minivmac",
+      "bundleID": "net.namedfork.minivmac",
+      "developerName": "Gryphel Project & zydeco",
+      "subtitle": "Mini vMac emulates classic Macintosh computers on iOS, letting you run Mac Plus, Mac II or Mac 128K systems with full keyboard and sound support…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.0\n• Installs as: net.namedfork.minivmac\n• Size: 1 MB\n──────────\nMini vMac emulates classic Macintosh computers on iOS, letting you run Mac Plus, Mac II or Mac 128K systems with full keyboard and sound support. You supply your own ROM and disk images, and swipe left with two fingers to insert disks.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://i.imgur.com/MGxGvKR.png",
+      "icon": "https://i.imgur.com/MGxGvKR.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.5",
+          "buildVersion": "14",
+          "date": "2022-05-26",
+          "downloadURL": "https://github.com/zydeco/minivmac4ios/releases/download/v2.5/minivmac4ios-2.5.ipa",
+          "size": 1194371,
+          "minOSVersion": "9.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.0\n• Installs as: net.namedfork.minivmac\n• Size: 1 MB\n──────────\nMini vMac emulates classic Macintosh computers on iOS, letting you run Mac Plus, Mac II or Mac 128K systems with full keyboard and sound support…"
+        }
+      ],
+      "version": "2.5",
+      "versionDate": "2022-05-26",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.0\n• Installs as: net.namedfork.minivmac\n• Size: 1 MB\n──────────\nMini vMac emulates classic Macintosh computers on iOS, letting you run Mac Plus, Mac II or Mac 128K systems with full keyboard and sound support…",
+      "downloadURL": "https://github.com/zydeco/minivmac4ios/releases/download/v2.5/minivmac4ios-2.5.ipa",
+      "size": 1194371,
+      "minOSVersion": "9.0",
+      "fullDate": "20220526000000",
+      "type": 1
+    }
+  ]
+}

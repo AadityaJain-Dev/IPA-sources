@@ -1,0 +1,75 @@
+{
+  "name": "mengangs",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-mengangs",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-mengangs.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-mengangs.jpg",
+  "website": "https://github.com/mengangs",
+  "META": {
+    "repoName": "mengangs",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-mengangs.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "iPadn",
+      "bundleIdentifier": "app.local.iPadn",
+      "bundleID": "app.local.iPadn",
+      "developerName": "mengangs",
+      "subtitle": "iPadn lets you search, download, and install apps you already own on iPhone and iPad, including older versions and apps pulled from the store, with…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: app.local.iPadn\n• Size: 50 MB\n──────────\niPadn lets you search, download, and install apps you already own on iPhone and iPad, including older versions and apps pulled from the store, with region price comparison and native installation. It covers iPhone, iPad, Apple TV, and Mac apps in 11 languages.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iPadn/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iPadn/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.3.5",
+          "buildVersion": "41",
+          "date": "2026-11-23",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-lite-unsigned.ipa",
+          "size": 49971723,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: app.local.iPadn\n• Size: 50 MB\n──────────\niPadn lets you search, download, and install apps you already own on iPhone and iPad, including older versions and apps pulled from the store, with…"
+        }
+      ],
+      "version": "2.3.5",
+      "versionDate": "2026-11-23",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: app.local.iPadn\n• Size: 50 MB\n──────────\niPadn lets you search, download, and install apps you already own on iPhone and iPad, including older versions and apps pulled from the store, with…",
+      "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-lite-unsigned.ipa",
+      "size": 49971723,
+      "minOSVersion": "16.0",
+      "fullDate": "20261123000000",
+      "type": 1
+    },
+    {
+      "name": "Cloudn",
+      "bundleIdentifier": "com.mengangs.Cloudn",
+      "bundleID": "com.mengangs.Cloudn",
+      "developerName": "mengangs",
+      "subtitle": "Cloudn lets you paste a share link to browse and download files from cloud drives and short videos, with all parsing done locally on your phone. No…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (CloudnShare, CloudnWidget)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.mengangs.Cloudn\n• Size: 9 MB\n──────────\nCloudn lets you paste a share link to browse and download files from cloud drives and short videos, with all parsing done locally on your phone. No servers are involved and no data is collected.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Cloudn/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Cloudn/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.4.2",
+          "buildVersion": "15",
+          "date": "2026-11-14",
+          "downloadURL": "https://github.com/mengangs/Cloudn/releases/download/v1.4.2/Cloudn-v1.4.2.ipa",
+          "size": 9034290,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (CloudnShare, CloudnWidget)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.mengangs.Cloudn\n• Size: 9 MB\n──────────\nCloudn lets you paste a share link to browse and download files from cloud drives and short videos, with all parsing done locally on your phone. No…"
+        }
+      ],
+      "version": "1.4.2",
+      "versionDate": "2026-11-14",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (CloudnShare, CloudnWidget)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.mengangs.Cloudn\n• Size: 9 MB\n──────────\nCloudn lets you paste a share link to browse and download files from cloud drives and short videos, with all parsing done locally on your phone. No…",
+      "downloadURL": "https://github.com/mengangs/Cloudn/releases/download/v1.4.2/Cloudn-v1.4.2.ipa",
+      "size": 9034290,
+      "minOSVersion": "17.0",
+      "fullDate": "20261114000000",
+      "type": 1
+    }
+  ]
+}

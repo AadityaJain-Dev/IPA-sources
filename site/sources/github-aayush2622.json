@@ -1,0 +1,45 @@
+{
+  "name": "aayush2622",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-aayush2622",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-aayush2622.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-aayush2622.jpg",
+  "website": "https://github.com/aayush2622",
+  "META": {
+    "repoName": "aayush2622",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-aayush2622.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Dartotsu",
+      "bundleIdentifier": "ani.aayush262.dartotsu",
+      "bundleID": "ani.aayush262.dartotsu",
+      "developerName": "aayush2622",
+      "subtitle": "Dartotsu is a Flutter rewrite of Dantotsu for tracking and managing your anime, manga and novel lists across AniList, MyAnimeList, Simkl, Kitsu…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: ani.aayush262.dartotsu\n• Size: 89 MB\n──────────\nDartotsu is a Flutter rewrite of Dantotsu for tracking and managing your anime, manga and novel lists across AniList, MyAnimeList, Simkl, Kitsu, MangaBaka and MangaUpdates. It runs on Android, iOS, Windows, Linux and macOS.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dartotsu/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dartotsu/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.2.2",
+          "buildVersion": "1.2.2",
+          "date": "2026-11-24",
+          "downloadURL": "https://github.com/aayush2622/Dartotsu/releases/download/v1.2.2/Dartotsu-iOS-v1.2.2.ipa",
+          "size": 88947089,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: ani.aayush262.dartotsu\n• Size: 89 MB\n──────────\nDartotsu is a Flutter rewrite of Dantotsu for tracking and managing your anime, manga and novel lists across AniList, MyAnimeList, Simkl, Kitsu…"
+        }
+      ],
+      "version": "1.2.2",
+      "versionDate": "2026-11-24",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: ani.aayush262.dartotsu\n• Size: 89 MB\n──────────\nDartotsu is a Flutter rewrite of Dantotsu for tracking and managing your anime, manga and novel lists across AniList, MyAnimeList, Simkl, Kitsu…",
+      "downloadURL": "https://github.com/aayush2622/Dartotsu/releases/download/v1.2.2/Dartotsu-iOS-v1.2.2.ipa",
+      "size": 88947089,
+      "minOSVersion": "15.0",
+      "fullDate": "20261124000000",
+      "type": 1
+    }
+  ]
+}

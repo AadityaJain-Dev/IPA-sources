@@ -1,0 +1,45 @@
+{
+  "name": "pwnapplehat",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-pwnapplehat",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-pwnapplehat.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-pwnapplehat.png",
+  "website": "https://github.com/pwnapplehat",
+  "META": {
+    "repoName": "pwnapplehat",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-pwnapplehat.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "EscapeOS",
+      "bundleIdentifier": "com.ipaside.escapeos",
+      "bundleID": "com.ipaside.escapeos",
+      "developerName": "pwnapplehat",
+      "subtitle": "EscapeOS browses, edits, backs up and restores another app's Data container on device, with file copy, archive support, SQLite viewing and SHA-256…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.ipaside.escapeos\n• Size: 8 MB\n──────────\nEscapeOS browses, edits, backs up and restores another app's Data container on device, with file copy, archive support, SQLite viewing and SHA-256 backup manifests. It needs LocalDevVPN and a pairing file, and leaves the Keychain untouched.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EscapeOS/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EscapeOS/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.3.2",
+          "buildVersion": "14",
+          "date": "2026-11-11",
+          "downloadURL": "https://github.com/pwnapplehat/EscapeOS/releases/download/v0.3.2/EscapeOS-0.3.2.ipa",
+          "size": 7683406,
+          "minOSVersion": "26.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.ipaside.escapeos\n• Size: 8 MB\n──────────\nEscapeOS browses, edits, backs up and restores another app's Data container on device, with file copy, archive support, SQLite viewing and SHA-256…"
+        }
+      ],
+      "version": "0.3.2",
+      "versionDate": "2026-11-11",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.ipaside.escapeos\n• Size: 8 MB\n──────────\nEscapeOS browses, edits, backs up and restores another app's Data container on device, with file copy, archive support, SQLite viewing and SHA-256…",
+      "downloadURL": "https://github.com/pwnapplehat/EscapeOS/releases/download/v0.3.2/EscapeOS-0.3.2.ipa",
+      "size": 7683406,
+      "minOSVersion": "26.0",
+      "fullDate": "20261111000000",
+      "type": 1
+    }
+  ]
+}

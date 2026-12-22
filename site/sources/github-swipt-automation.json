@@ -1,0 +1,45 @@
+{
+  "name": "nekohasekai (swipt-automation)",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-swipt-automation",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-swipt-automation.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-swipt-automation.png",
+  "website": "https://github.com/swipt-automation",
+  "META": {
+    "repoName": "nekohasekai (swipt-automation)",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-swipt-automation.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Swipt",
+      "bundleIdentifier": "io.nekohasekai.swipt",
+      "bundleID": "io.nekohasekai.swipt",
+      "developerName": "nekohasekai",
+      "subtitle": "Swipt lets you automate your iPhone or iPad with JavaScript swiplets, bundling a TypeScript SDK built on CoreDevice and the accessibility services…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: io.nekohasekai.swipt\n• Size: 66 MB\n──────────\nSwipt lets you automate your iPhone or iPad with JavaScript swiplets, bundling a TypeScript SDK built on CoreDevice and the accessibility services. It also exposes an MCP-compatible API for driving and debugging swiplets from your computer.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "114",
+          "date": "2026-11-13",
+          "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
+          "size": 65666672,
+          "minOSVersion": "16.4",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: io.nekohasekai.swipt\n• Size: 66 MB\n──────────\nSwipt lets you automate your iPhone or iPad with JavaScript swiplets, bundling a TypeScript SDK built on CoreDevice and the accessibility services…"
+        }
+      ],
+      "version": "0.1.0",
+      "versionDate": "2026-11-13",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: io.nekohasekai.swipt\n• Size: 66 MB\n──────────\nSwipt lets you automate your iPhone or iPad with JavaScript swiplets, bundling a TypeScript SDK built on CoreDevice and the accessibility services…",
+      "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
+      "size": 65666672,
+      "minOSVersion": "16.4",
+      "fullDate": "20261113000000",
+      "type": 1
+    }
+  ]
+}

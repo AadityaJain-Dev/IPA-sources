@@ -1,0 +1,54 @@
+{
+  "name": "Mirarr-App",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-mirarr-app",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-mirarr-app.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-mirarr-app.png",
+  "website": "https://github.com/mirarr-app",
+  "META": {
+    "repoName": "Mirarr-App",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-mirarr-app.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Mirarr",
+      "bundleIdentifier": "com.example.Mirarr",
+      "bundleID": "com.example.Mirarr",
+      "developerName": "Mirarr-App",
+      "subtitle": "Mirarr is a movie and TV streaming app that aims to simplify finding and watching films and shows. This build is a refreshed IPA of the app.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.example.Mirarr\n• Size: 26 MB\n──────────\nMirarr is a movie and TV streaming app that aims to simplify finding and watching films and shows. This build is a refreshed IPA of the app.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://github.com/mirarr-app/mirarr/blob/main/assets/images/duckie.png?raw=true",
+      "icon": "https://github.com/mirarr-app/mirarr/blob/main/assets/images/duckie.png?raw=true",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.7.2",
+          "buildVersion": "1.7.2",
+          "date": "2025-01-28",
+          "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/1.7.2/mirarr.ipa",
+          "size": 26246712,
+          "minOSVersion": "12.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.example.Mirarr\n• Size: 26 MB\n──────────\nMirarr is a movie and TV streaming app that aims to simplify finding and watching films and shows. This build is a refreshed IPA of the app."
+        },
+        {
+          "version": "1.7.0",
+          "buildVersion": "1.7.0",
+          "date": "2024-12-21",
+          "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/1.7.0/mirarr.ipa",
+          "size": 25967541,
+          "minOSVersion": "12.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.example.Mirarr\n• Size: 26 MB\n──────────\nMirarr is a movie and TV streaming app that aims to simplify finding and watching films and shows. This build is a refreshed IPA of the app."
+        }
+      ],
+      "version": "1.7.2",
+      "versionDate": "2025-01-28",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.example.Mirarr\n• Size: 26 MB\n──────────\nMirarr is a movie and TV streaming app that aims to simplify finding and watching films and shows. This build is a refreshed IPA of the app.",
+      "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/1.7.2/mirarr.ipa",
+      "size": 26246712,
+      "minOSVersion": "12.0",
+      "fullDate": "20250128000000",
+      "type": 1
+    }
+  ]
+}

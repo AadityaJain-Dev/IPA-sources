@@ -1,0 +1,45 @@
+{
+  "name": "Unofficial iOS port contributors (0xjohnnydev)",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-0xjohnnydev",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-0xjohnnydev.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-0xjohnnydev.jpg",
+  "website": "https://github.com/0xjohnnydev",
+  "META": {
+    "repoName": "Unofficial iOS port contributors (0xjohnnydev)",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-0xjohnnydev.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Applesauce",
+      "bundleIdentifier": "io.github.johnny901901901.applesauce",
+      "bundleID": "io.github.johnny901901901.applesauce",
+      "developerName": "Unofficial iOS port contributors",
+      "subtitle": "Applesauce runs old 32-bit iPhone games on modern devices, bundling the HyperHLE and touchHLE emulator cores so you can choose which one launches…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libSDL2-2.0.0, libhyperhle_core\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: io.github.johnny901901901.applesauce\n• Size: 42 MB\n──────────\nApplesauce runs old 32-bit iPhone games on modern devices, bundling the HyperHLE and touchHLE emulator cores so you can choose which one launches each game. It's an unaffiliated fork, no games are included, and JIT must be enabled for each new app process.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Applesauce/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Applesauce/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.4.2",
+          "buildVersion": "1",
+          "date": "2026-08-15",
+          "downloadURL": "https://github.com/0xjohnnydev/Applesauce/releases/download/ios-v0.4.2/Applesauce-iOS-unsigned.ipa",
+          "size": 41666853,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libSDL2-2.0.0, libhyperhle_core\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: io.github.johnny901901901.applesauce\n• Size: 42 MB\n──────────\nApplesauce runs old 32-bit iPhone games on modern devices, bundling the HyperHLE and touchHLE emulator cores so you can choose which one launches…"
+        }
+      ],
+      "version": "0.4.2",
+      "versionDate": "2026-08-15",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: libSDL2-2.0.0, libhyperhle_core\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: io.github.johnny901901901.applesauce\n• Size: 42 MB\n──────────\nApplesauce runs old 32-bit iPhone games on modern devices, bundling the HyperHLE and touchHLE emulator cores so you can choose which one launches…",
+      "downloadURL": "https://github.com/0xjohnnydev/Applesauce/releases/download/ios-v0.4.2/Applesauce-iOS-unsigned.ipa",
+      "size": 41666853,
+      "minOSVersion": "15.0",
+      "fullDate": "20260815000000",
+      "type": 1
+    }
+  ]
+}
