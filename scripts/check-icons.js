@@ -12,7 +12,7 @@ import { loadSources } from '../src/sources.js';
 const EXTENSIONS = ['png', 'jpg'];
 const MAX_PICTURE_MB = 5;
 /** Catalog files list every app: AppTesters' is over 10 MB. */
-const MAX_CATALOG_MB = 32;
+const MAX_CATALOG_MB = 40;
 const TIMEOUT_MS = 15_000;
 const MAX_REDIRECTS = 5;
 

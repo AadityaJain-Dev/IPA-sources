@@ -157,13 +157,13 @@ test('requests run one at a time, the delay apart, with the bot User-Agent', asy
   assert.deepEqual(agents, ['test-bot', 'test-bot']);
 });
 
-test('a catalog file may be bigger than a picture (AppTesters publishes over 10 MB), up to 32 MB', async () => {
+test('a catalog file may be bigger than a picture (AppTesters publishes over 10 MB), up to 40 MB', async () => {
   const { check } = setup({ 'a.png': picture('A'), 'b.png': picture('A') });
   const catalog = (size) => Buffer.from(`{"iconURL":"${URL_A}"}`.padEnd(size));
   const { lines } = await check(
     [{ slug: 'a', iconFrom: { catalog: 'https://a.example/repo.json' } }, { slug: 'b', iconFrom: { catalog: 'https://b.example/repo.json' } }],
-    { 'https://a.example/repo.json': catalog(12 * 1024 * 1024), 'https://b.example/repo.json': catalog(32 * 1024 * 1024 + 1), [URL_A]: picture('A') },
+    { 'https://a.example/repo.json': catalog(12 * 1024 * 1024), 'https://b.example/repo.json': catalog(40 * 1024 * 1024 + 1), [URL_A]: picture('A') },
   );
   assert.match(line(lines, 'a'), /^same\s/);
-  assert.match(line(lines, 'b'), /^unreachable\s.*32 MB/);
+  assert.match(line(lines, 'b'), /^unreachable\s.*40 MB/);
 });
