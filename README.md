@@ -2,7 +2,7 @@
 
 Splits **Alan's Gigantic Repo** ([fastsign.dev](https://fastsign.dev), `repo.json`) into **one source per upstream Source**: one per Telegram channel, app repository or website. Your sideloading app then shows who really publishes each app, and you add only the Sources you trust. Every build also gets a short **Facts Summary**, read from the IPA itself: its tweaks, extensions, supported devices, minimum iOS, real bundle ID and size.
 
-The files are rebuilt every day by GitHub Actions and published to the `publish` branch, which is served with GitHub Pages.
+The files are rebuilt every day by GitHub Actions and published to the `publish` branch. Cloudflare Pages serves its `site/` folder at <https://ipa-sources.aadityajain.dev>.
 
 > **Status:** running. The first full IPA read finished on 2026-12-22 (18,135 IPAs read), and the workflow updates every Source daily. The design record is [`.scratch/source-splitter/spec.md`](.scratch/source-splitter/spec.md).
 
@@ -10,11 +10,11 @@ The files are rebuilt every day by GitHub Actions and published to the `publish`
 
 ## Using the sources
 
-1. Open the index page: <https://aadityajain-dev.github.io/IPA-sources/>.
+1. Open the index page: <https://ipa-sources.aadityajain.dev>.
 2. Tick the Sources you trust and copy the generated list (one URL per line).
 3. Add them to your Store app. BariStore can bulk-import up to 500 URLs at once. Other apps take one URL at a time.
 
-Each Source File lives at `https://aadityajain-dev.github.io/IPA-sources/sources/<slug>.json`. Its URL and `identifier` never change.
+Each Source File lives at `https://ipa-sources.aadityajain.dev/sources/<slug>.json`. Its URL and `identifier` never change.
 
 ### Reading a Facts Summary
 
@@ -66,7 +66,7 @@ The vocabulary is in [GLOSSARY.md](GLOSSARY.md). The reasons behind the big deci
 | `docs/` | ADRs, Store research, data notes, GitHub limits |
 | `.scratch/` | Design spec, open tickets and parked ideas (local issue tracker) |
 
-The `publish` branch is written only by the workflow, plus by `npm run seed:upload`, which adds a full IPA read to `_state/`. It holds `index.html`, `index.json`, `sources/` and an internal `_state/` folder: the IPA facts store, the Variant registry, and the hosts GitHub Actions couldn't reach (`hosts.json`).
+The `publish` branch is written only by the workflow, plus by `npm run seed:upload`, which adds a full IPA read to `_state/`. It holds the public site in `site/` (`index.html`, `index.json`, `sources/`) and an internal `_state/` folder, which is never served: the IPA facts store, the Variant registry, and the hosts GitHub Actions couldn't reach (`hosts.json`).
 
 ## Running it
 
@@ -103,13 +103,18 @@ The seed results are not in git on `main`, so move them through the `publish` br
 
 `hosts.json` is never moved: hosts that one network blocks are tried again on the other.
 
-### Setting up GitHub Pages
+### Setting up Cloudflare Pages
 
-In the repository settings, go to *Pages* and choose *Deploy from a branch*: `publish`, folder `/ (root)`. Don't add a `.nojekyll` file: the default build keeps the internal `_state/` folder off the site.
+1. In the Cloudflare dashboard, go to *Workers & Pages*, create a Pages project and connect it to this GitHub repository.
+2. Set the production branch to `publish`. Leave the build command empty, and set the build output directory to `site`.
+3. Under *Settings → Build → Branch control*, set preview branches to *None*, so pushes to `main` and other branches don't deploy.
+4. Under *Custom domains*, add `ipa-sources.aadityajain.dev` through the dashboard. Don't add the CNAME record by hand: Cloudflare's docs say a hand-made record can fail with error 522.
+
+Every push to `publish` deploys: the daily workflow, and `npm run seed:upload`. That is about 30 of the free plan's 500 builds a month. Cloudflare Pages allows 20,000 files and 25 MiB per file; the largest Source File is about 11 MB.
 
 ### Custom domain
 
-Set `baseURL` in `config.json`. Changing it changes every Source URL, so anyone who already added a Source has to add it again. Choose it before sharing links. `identifierPrefix` must never change once Sources are published.
+`baseURL` in `config.json` is `https://ipa-sources.aadityajain.dev`. Changing it changes every Source URL, so anyone who already added a Source has to add it again. `identifierPrefix` (`io.github.aadityajain-dev.ipa-sources`) must never change, even though it still names GitHub: Stores link installed apps to it.
 
 ## License
 

@@ -1,5 +1,5 @@
 // The whole run, used by the CLI: fetch → clean → classify → inspect IPAs → Variants → Source Files → index and report.
-import { existsSync, mkdirSync, readFileSync, writeFileSync, readdirSync, statSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync, readdirSync, statSync, rmSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { fetchAggregate, checkSanity, cleanAggregate } from './aggregate.js';
 import { loadSources, classifyEntries } from './sources.js';
@@ -12,6 +12,10 @@ import { buildSourceFile } from './source-file.js';
 import { buildIndex, renderIndexHTML, renderReport } from './site.js';
 
 export const STATE_DIR = '_state';
+/** The public site inside the publish folder; Cloudflare Pages serves only this folder, never `_state/`. */
+export const SITE_DIR = 'site';
+/** What the site used to hold at the publish folder root, before it moved into `site/`. */
+const LEGACY_SITE_FILES = ['index.html', 'index.json', 'sources'];
 export const FACTS_FILE = 'ipa-facts.jsonl';
 export const REGISTRY_FILE = 'variants.json';
 export { HOSTS_FILE };
@@ -105,15 +109,16 @@ export async function runSeed({ config, stateDir, aggregateFile, fetch = globalT
 }
 
 /**
- * The full build into `out` (the publish work folder). Returns { index, report, run }.
+ * The full build into `out` (the publish work folder): the site in `out/site/`, state in `out/_state/`.
+ * Returns { index, report, run }.
  */
 export async function runBuild({ config, out, sourcesFile, aggregateFile, budget = config.ipaReads.maxPerRun, fetch = globalThis.fetch, clock = realClock, stopSignal, hardSignal, log = () => {}, onProgress = () => {}, saveAggregate, recheckHosts = false, now = () => new Date() }) {
   const stateDir = join(out, STATE_DIR);
-  mkdirSync(join(out, 'sources'), { recursive: true });
+  const site = join(out, SITE_DIR);
   mkdirSync(stateDir, { recursive: true });
 
   // 1. The Aggregate Repo, checked against the last run so a broken download never wipes the Sources.
-  const previousIndexPath = join(out, 'index.json');
+  const previousIndexPath = [join(site, 'index.json'), join(out, 'index.json')].find((path) => existsSync(path)) ?? join(site, 'index.json');
   const previousEntryCount = existsSync(previousIndexPath) ? JSON.parse(readFileSync(previousIndexPath, 'utf8')).aggregate?.entries ?? null : null;
   const { data, text } = await loadAggregate({ config, aggregateFile, fetch });
   const { entryCount } = checkSanity(data, { previousEntryCount, minEntryRatio: config.minEntryRatio });
@@ -141,7 +146,9 @@ export async function runBuild({ config, out, sourcesFile, aggregateFile, budget
     return { interrupted: true, inspection };
   }
 
-  // 4. Variants and Source Files.
+  // 4. Variants and Source Files. The site lives in `site/`; copies left at the root by older builds go.
+  for (const name of LEGACY_SITE_FILES) rmSync(join(out, name), { recursive: true, force: true });
+  mkdirSync(join(site, 'sources'), { recursive: true });
   const registryPath = join(stateDir, REGISTRY_FILE);
   const registry = loadRegistry(registryPath);
   const records = [];
@@ -155,7 +162,7 @@ export async function runBuild({ config, out, sourcesFile, aggregateFile, budget
     grouped.unknownLibraries.forEach((name) => unknownLibraries.add(name));
     const { file, stats, dropped: left } = buildSourceFile(source, grouped, { aggregate, config, facts: store.facts });
     dropped.push(...left.map((d) => ({ ...d, source: slug })));
-    writeJSON(join(out, 'sources', `${slug}.json`), file);
+    writeJSON(join(site, 'sources', `${slug}.json`), file);
     records.push({ slug, name: source.name, kind: source.kind, url: file.sourceURL, ...stats });
   }
   saveRegistry(registryPath, registry);
@@ -163,8 +170,8 @@ export async function runBuild({ config, out, sourcesFile, aggregateFile, budget
   // 5. index.json, index.html and the report.
   const generatedAt = now().toISOString();
   const index = buildIndex({ generatedAt, aggregateURL: config.aggregateURL, entryCount, sources: records });
-  writeJSON(join(out, 'index.json'), index);
-  writeFileSync(join(out, 'index.html'), renderIndexHTML(index));
+  writeJSON(join(site, 'index.json'), index);
+  writeFileSync(join(site, 'index.html'), renderIndexHTML(index));
   const run = {
     generatedAt,
     entryCount,

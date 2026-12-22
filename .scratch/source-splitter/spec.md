@@ -232,15 +232,15 @@ At the top of each description:
 ## Outputs on the `publish` branch
 
 ```
-index.html            list of Sources, checkboxes, bulk-import text, Store compatibility notes
-index.json            run summary + one record per Source
-sources/<slug>.json   one Source File per Source (including unclassified.json)
+site/index.html            list of Sources, checkboxes, bulk-import text, Store compatibility notes
+site/index.json            run summary + one record per Source
+site/sources/<slug>.json   one Source File per Source (including unclassified.json)
 _state/ipa-facts.jsonl   facts store, one line per download URL (internal)
 _state/variants.json     Variant registry (internal)
 _state/hosts.json        hosts unreachable from GitHub Actions, with the date of their next check (internal)
 ```
 
-- `_state/` is internal: it is not linked from `index.html`, and GitHub Pages' default Jekyll build skips folders starting with `_`. Do not add `.nojekyll`.
+- Only `site/` is served (Cloudflare Pages build output directory). `_state/` is internal and never deployed. A build removes the `index.html`, `index.json` and `sources/` that builds before the move left at the root; the sanity check reads the old root `index.json` once if `site/index.json` does not exist yet.
 - `index.json` contains `generatedAt`, the **Aggregate Repo** URL and **Entry** count, and per **Source**: `slug`, `name`, `kind`, `url`, `apps` (**Variants**), `entries`, `unverified`.
 - `index.html` (static, no build step):
   - a table of **Sources** with name, kind, app and **Entry** counts, and URL with a copy button
@@ -264,7 +264,7 @@ _state/hosts.json        hosts unreachable from GitHub Actions, with the date of
 - **Feather, Ksign, BariStore**: every **Variant** shows as its own app and installs. Feather and BariStore track updates per **Variant**.
 - **SideStore**: **Variants** with a derived **Variant ID** install only after turning off *Settings → Advanced → Bundle Identifier Check*. The real-ID **Variant** always installs.
 - **AltStore**: only the real-ID **Variant** of each **App** installs. The others fail with "bundle ID does not match", and there is no setting to skip that check.
-- **Variant IDs** never change once published. A **Source**'s URL never changes unless `baseURL` changes (moving to a custom domain changes every URL; existing users must re-add).
+- **Variant IDs** never change once published. A **Source**'s URL never changes unless `baseURL` changes (moving to a custom domain changes every URL; existing users must re-add). `baseURL` moved from `aadityajain-dev.github.io/IPA-sources` to `ipa-sources.aadityajain.dev` on 2026-12-22, the day the Sources first went live. `identifierPrefix` stays `io.github.aadityajain-dev.ipa-sources` for good.
 
 ## Workflow (`.github/workflows/publish.yml`)
 
@@ -279,7 +279,7 @@ _state/hosts.json        hosts unreachable from GitHub Actions, with the date of
   6. upload the raw `repo.json` and the report as artifacts (14-day retention)
   7. commit and push to `publish` if anything changed
 - The repo is public, so Actions minutes are free. A job can run at most 6 h. The per-run IPA budget keeps daily runs to minutes.
-- GitHub Pages is served from the `publish` branch root (set once in the repository settings).
+- Cloudflare Pages deploys the `publish` branch on every push: production branch `publish`, no build command, build output directory `site`, preview branches off. Custom domain `ipa-sources.aadityajain.dev`, added through the Pages dashboard (Cloudflare's docs warn that a hand-made CNAME fails with 522). Free plan: 500 builds a month, 20,000 files, 25 MiB per file.
 
 ## Commands
 

@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, readFileSync, readdirSync, writeFileSync, existsSync } from 'node:fs';
+import { mkdtempSync, readFileSync, readdirSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { execFileSync } from 'node:child_process';
@@ -47,15 +47,15 @@ test('build writes the whole publish tree, and a second run keeps every ID', asy
   const options = { config, out, sourcesFile, fetch, clock: fakeClock(), now: () => new Date('2026-12-22T03:00:00Z') };
   const first = await runBuild(options);
 
-  const files = readdirSync(join(out, 'sources')).sort();
+  const files = readdirSync(join(out, 'site', 'sources')).sort();
   assert.equal(files.length, sourcesFile.sources.length + 1, 'one file per Source plus unclassified.json');
   assert.ok(files.includes('unclassified.json') && files.includes('ipavault.json'));
-  for (const name of ['index.json', 'index.html', '_state/ipa-facts.jsonl', '_state/variants.json']) assert.ok(existsSync(join(out, name)), name);
+  for (const name of ['site/index.json', 'site/index.html', '_state/ipa-facts.jsonl', '_state/variants.json']) assert.ok(existsSync(join(out, name)), name);
 
-  const ipavault = JSON.parse(readFileSync(join(out, 'sources', 'ipavault.json'), 'utf8'));
+  const ipavault = JSON.parse(readFileSync(join(out, 'site', 'sources', 'ipavault.json'), 'utf8'));
   assert.equal(ipavault.identifier, 'io.github.example.ipa-sources.ipavault');
   assert.deepEqual(ipavault.apps.map((a) => a.name).sort(), ['Spotify', 'Spotify (No Plugins)', 'YouTube (YTPlus 6.0.3)']);
-  const identifiers = files.map((f) => JSON.parse(readFileSync(join(out, 'sources', f), 'utf8')).identifier);
+  const identifiers = files.map((f) => JSON.parse(readFileSync(join(out, 'site', 'sources', f), 'utf8')).identifier);
   assert.equal(new Set(identifiers).size, identifiers.length, 'unique identifiers');
 
   assert.equal(first.run.inspection.ok, fixture.apps.length - 1);
@@ -65,7 +65,7 @@ test('build writes the whole publish tree, and a second run keeps every ID', asy
   const facts = readFileSync(join(out, '_state/ipa-facts.jsonl'), 'utf8').trim().split('\n').map((l) => JSON.parse(l).url);
   assert.deepEqual(facts, [...facts].sort(), 'facts store is compacted and sorted');
 
-  const allIDs = () => readdirSync(join(out, 'sources')).flatMap((f) => JSON.parse(readFileSync(join(out, 'sources', f), 'utf8')).apps.map((a) => a.bundleIdentifier)).sort();
+  const allIDs = () => readdirSync(join(out, 'site', 'sources')).flatMap((f) => JSON.parse(readFileSync(join(out, 'site', 'sources', f), 'utf8')).apps.map((a) => a.bundleIdentifier)).sort();
   const before = allIDs();
   const requestsBefore = fetch.requests.length;
   const second = await runBuild(options);
@@ -79,14 +79,25 @@ test('a sudden drop in Entries stops the build before anything is written', asyn
   const out = temp('publish-');
   writeFileSync(join(out, 'index.json'), JSON.stringify({ aggregate: { entries: 1000 } }));
   await assert.rejects(runBuild({ config, out, sourcesFile, fetch: network(), clock: fakeClock() }), /fewer than half/);
-  assert.equal(existsSync(join(out, 'sources', 'ipavault.json')), false);
+  assert.equal(existsSync(join(out, 'site', 'sources', 'ipavault.json')), false);
+});
+
+test('the site moves into site/: copies an older build left at the publish root are removed', async () => {
+  const out = temp('publish-');
+  mkdirSync(join(out, 'sources'), { recursive: true });
+  writeFileSync(join(out, 'sources', 'old.json'), '{}');
+  writeFileSync(join(out, 'index.html'), 'old');
+  writeFileSync(join(out, 'index.json'), JSON.stringify({ aggregate: { entries: fixture.apps.length } }));
+  await runBuild({ config, out, sourcesFile, fetch: network(), clock: fakeClock(), budget: 0 });
+  for (const name of ['index.html', 'index.json', 'sources']) assert.equal(existsSync(join(out, name)), false, name);
+  assert.ok(existsSync(join(out, 'site', 'sources', 'ipavault.json')));
 });
 
 test('budget 0 publishes everything as unverified', async () => {
   const out = temp('publish-');
   const result = await runBuild({ config, out, sourcesFile, fetch: network(), clock: fakeClock(), budget: 0 });
   assert.equal(result.run.inspection.done, 0);
-  const tubevault = JSON.parse(readFileSync(join(out, 'sources', 'tubevault.json'), 'utf8'));
+  const tubevault = JSON.parse(readFileSync(join(out, 'site', 'sources', 'tubevault.json'), 'utf8'));
   assert.ok(tubevault.apps.every((a) => a.localizedDescription.startsWith('⚠ Not yet verified')));
 });
 
