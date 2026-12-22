@@ -4,6 +4,9 @@ export class SourcesError extends Error {}
 
 export const KINDS = ['telegram', 'repository', 'website'];
 
+/** Developer Sources are made by the build, not sources.json; their slugs start with this. */
+export const DEVELOPER_PREFIX = 'github-';
+
 /** The bucket for Entries whose Download Origin matches no Source. Its slug is reserved. */
 export const UNCLASSIFIED = Object.freeze({
   slug: 'unclassified',
@@ -51,12 +54,14 @@ export function loadSources(file) {
   if (!file || !Array.isArray(file.sources)) throw new SourcesError('sources.json needs a "sources" list.');
   const bySlug = new Map();
   const byOrigin = new Map();
+  const byGithubOwner = new Map();
   for (const source of file.sources) {
     const slug = source?.slug;
     if (typeof slug !== 'string' || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug)) {
       throw new SourcesError(`Invalid slug ${JSON.stringify(slug)}: use lowercase letters, digits and single dashes.`);
     }
     if (slug === UNCLASSIFIED.slug) throw new SourcesError(`The slug "${slug}" is reserved.`);
+    if (slug.startsWith(DEVELOPER_PREFIX)) throw new SourcesError(`The slug "${slug}" starts with "${DEVELOPER_PREFIX}", which is reserved for Developer Sources.`);
     if (bySlug.has(slug)) throw new SourcesError(`The slug "${slug}" is used twice.`);
     if (typeof source.name !== 'string' || source.name.trim() === '') {
       throw new SourcesError(`Source "${slug}" needs a name.`);
@@ -72,27 +77,135 @@ export function loadSources(file) {
       const other = byOrigin.get(key);
       if (other) throw new SourcesError(`The rule ${key} matches both "${other.slug}" and "${slug}".`);
       byOrigin.set(key, source);
+      if (key.startsWith('github:')) {
+        // An owner whose repositories belong to exactly one Source; null when two Sources share the owner.
+        const owner = key.slice('github:'.length).split('/')[0];
+        byGithubOwner.set(owner, byGithubOwner.has(owner) && byGithubOwner.get(owner) !== source ? null : source);
+      }
     }
     bySlug.set(slug, source);
   }
   bySlug.set(UNCLASSIFIED.slug, UNCLASSIFIED);
-  return { bySlug, byOrigin, variantOverrides: file.variantOverrides ?? [] };
+  return { bySlug, byOrigin, byGithubOwner, variantOverrides: file.variantOverrides ?? [] };
+}
+
+/** The slug of the Developer Source for a GitHub owner, or null if nothing usable is left. */
+export function developerSlug(owner) {
+  const part = String(owner ?? '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+  return part ? `${DEVELOPER_PREFIX}${part}` : null;
+}
+
+/** The GitHub owner of a github.com download link, in the link's own case, or null. */
+function githubOwner(url) {
+  try {
+    const parsed = new URL(url);
+    const parts = parsed.pathname.split('/').filter(Boolean);
+    return parsed.hostname.toLowerCase() === 'github.com' && parts.length >= 2 ? parts[0] : null;
+  } catch {
+    return null;
+  }
+}
+
+/** The most common developerName among a Developer Source's Entries; ties go to the one seen first. */
+function commonName(names) {
+  const counts = new Map();
+  for (const name of names) counts.set(name, (counts.get(name) ?? 0) + 1);
+  let best = null;
+  for (const [name, n] of counts) if (best === null || n > counts.get(best)) best = name;
+  return best;
 }
 
 /**
- * Groups Entries by Source slug. Entries matching no rule go to Unclassified, and their
- * Download Origins are counted in `unknownOrigins` (origin "invalid" for unreadable links).
+ * Groups Entries by Source slug (spec "Sources"):
+ * 1. a match rule in sources.json wins;
+ * 2. otherwise a link to an app's own GitHub releases goes to the Developer Source of that GitHub owner,
+ *    made here and named after the owner's most common developerName;
+ * 3. anything else goes to Unclassified, and its Download Origin is counted in `unknownOrigins`
+ *    (origin "invalid" for unreadable links).
+ * `knownDevelopers` lists Developer Sources from earlier runs ({ slug, name }); they are kept, even without Entries,
+ * so a published Source File never vanishes. Returns { bySlug, unknownOrigins, developers }, where `developers` maps
+ * slug to Source record.
  */
-export function classifyEntries(entries, sources) {
+export function classifyEntries(entries, sources, { knownDevelopers = [] } = {}) {
   const bySlug = new Map();
   const unknownOrigins = new Map();
+  const owners = new Map();
   for (const entry of entries) {
-    const origin = downloadOrigin(entry.downloadURL ?? entry.versions?.[0]?.downloadURL);
+    const url = entry.downloadURL ?? entry.versions?.[0]?.downloadURL;
+    const origin = downloadOrigin(url);
     const source = origin ? sources.byOrigin.get(origin) : undefined;
-    const slug = source ? source.slug : UNCLASSIFIED.slug;
-    if (!source) unknownOrigins.set(origin ?? 'invalid', (unknownOrigins.get(origin ?? 'invalid') ?? 0) + 1);
+    let slug = source?.slug;
+    if (!slug && origin?.startsWith('github:')) slug = sources.byGithubOwner?.get(origin.slice('github:'.length).split('/')[0])?.slug;
+    if (!slug && origin?.startsWith('github:')) {
+      const owner = githubOwner(url);
+      slug = developerSlug(owner);
+      if (slug) {
+        if (!owners.has(slug)) owners.set(slug, { owner, names: [] });
+        const name = typeof entry.developerName === 'string' ? entry.developerName.trim() : '';
+        if (name) owners.get(slug).names.push(name);
+      }
+    }
+    if (!slug) {
+      slug = UNCLASSIFIED.slug;
+      unknownOrigins.set(origin ?? 'invalid', (unknownOrigins.get(origin ?? 'invalid') ?? 0) + 1);
+    }
     if (!bySlug.has(slug)) bySlug.set(slug, []);
     bySlug.get(slug).push(entry);
   }
-  return { bySlug, unknownOrigins };
+  const developers = new Map();
+  for (const known of knownDevelopers) {
+    if (typeof known?.slug !== 'string' || !known.slug.startsWith(DEVELOPER_PREFIX)) continue;
+    const owner = known.slug.slice(DEVELOPER_PREFIX.length);
+    developers.set(known.slug, developerSource(known.slug, known.owner ?? owner, known.name || owner));
+  }
+  for (const [slug, { owner, names }] of owners) {
+    // A developerName unlike the owner may name the original app's maker ("ByteDance" on a TikTok tweak), so the
+    // owner who really publishes the build is added: "ByteDance (raulsaeed)", "osy (utmapp)".
+    const name = commonName(names);
+    developers.set(slug, developerSource(slug, owner, !name ? owner : resembles(name, owner) ? name : withOwner(name, owner)));
+  }
+  // Two owners can still share a name; a Store would then show two Sources with one name, so both get their owner.
+  const seen = new Map();
+  for (const dev of developers.values()) seen.set(fold(dev.name), (seen.get(fold(dev.name)) ?? 0) + 1);
+  for (const dev of developers.values()) if (seen.get(fold(dev.name)) > 1) dev.name = withOwner(dev.name, dev.owner);
+  return { bySlug, unknownOrigins, developers };
+}
+
+/** Lowercase letters and digits only, accents removed, for comparing names. */
+function fold(value) {
+  return String(value ?? '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
+}
+
+/** Whether a developerName looks like its GitHub owner: one holds the first four characters of the other. */
+function resembles(name, owner) {
+  const a = fold(name);
+  const b = fold(owner);
+  return Boolean(a && b) && (a.includes(b.slice(0, 4)) || b.includes(a.slice(0, 4)));
+}
+
+/** "name (owner)", unless the name already holds the owner (for example a name kept from an earlier run). */
+function withOwner(name, owner) {
+  return fold(name).includes(fold(owner)) ? name : `${name} (${owner})`;
+}
+
+function developerSource(slug, owner, name) {
+  return {
+    slug,
+    name,
+    kind: 'developer',
+    match: [],
+    owner,
+    website: `https://github.com/${owner}`,
+    iconURL: `https://github.com/${owner}.png`,
+  };
+}
+
+/**
+ * Every Source to write, in the order of index.json: sources.json's own, then Developer Sources by name,
+ * then Unclassified.
+ */
+export function orderedSources(sources, developers) {
+  const own = [...sources.bySlug.values()].filter((s) => s.slug !== UNCLASSIFIED.slug);
+  const devs = [...developers.values()].sort((a, b) => a.name.localeCompare(b.name, 'en', { sensitivity: 'base' }) || a.slug.localeCompare(b.slug));
+  return [...own, ...devs, UNCLASSIFIED];
 }

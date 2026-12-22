@@ -48,8 +48,14 @@ test('build writes the whole publish tree, and a second run keeps every ID', asy
   const first = await runBuild(options);
 
   const files = readdirSync(join(out, 'site', 'sources')).sort();
-  assert.equal(files.length, sourcesFile.sources.length + 1, 'one file per Source plus unclassified.json');
-  assert.ok(files.includes('unclassified.json') && files.includes('ipavault.json'));
+  assert.equal(files.length, sourcesFile.sources.length + 2, 'one file per Source, plus UTM\'s Developer Source and unclassified.json');
+  assert.ok(files.includes('unclassified.json') && files.includes('ipavault.json') && files.includes('github-utmapp.json'));
+  const utm = JSON.parse(readFileSync(join(out, 'site', 'sources', 'github-utmapp.json'), 'utf8'));
+  assert.equal(utm.name, 'osy (utmapp)');
+  assert.equal(utm.identifier, 'io.github.example.ipa-sources.github-utmapp');
+  assert.equal(utm.website, 'https://github.com/utmapp');
+  assert.deepEqual(first.index.sources.slice(-2).map((s) => [s.slug, s.kind]), [['github-utmapp', 'developer'], ['unclassified', 'mixed']]);
+  assert.match(first.report, /Developer Sources: 1, new this run: osy \(utmapp\)/);
   for (const name of ['site/index.json', 'site/index.html', '_state/ipa-facts.jsonl', '_state/variants.json']) assert.ok(existsSync(join(out, name)), name);
 
   const ipavault = JSON.parse(readFileSync(join(out, 'site', 'sources', 'ipavault.json'), 'utf8'));
@@ -73,6 +79,22 @@ test('build writes the whole publish tree, and a second run keeps every ID', asy
   assert.equal(second.run.inspection.total, 0, 'nothing re-read: ok URLs skipped, the 404 waits for its retry day');
   assert.equal(fetch.requests.length - requestsBefore, 1, 'only the Aggregate Repo was fetched');
   assert.equal(second.run.newVariants.length, 0);
+  assert.match(second.report, /Developer Sources: 1\n/, 'not new the second time');
+});
+
+test('a Developer Source whose Entries left the Aggregate Repo keeps its Source File, empty', async () => {
+  const out = temp('publish-');
+  const withoutUTM = { ...fixture, apps: fixture.apps.filter((e) => e.name !== 'UTM') };
+  mkdirSync(join(out, 'site'), { recursive: true });
+  writeFileSync(join(out, 'site', 'index.json'), JSON.stringify({
+    aggregate: { entries: withoutUTM.apps.length },
+    sources: [{ slug: 'github-utmapp', name: 'osy', kind: 'developer' }],
+  }));
+  const fetch = async (url, init) => (url === config.aggregateURL ? new Response(JSON.stringify(withoutUTM), { status: 200 }) : network()(url, init));
+  await runBuild({ config, out, sourcesFile, fetch, clock: fakeClock(), budget: 0 });
+  const utm = JSON.parse(readFileSync(join(out, 'site', 'sources', 'github-utmapp.json'), 'utf8'));
+  assert.equal(utm.name, 'osy');
+  assert.deepEqual(utm.apps, []);
 });
 
 test('a sudden drop in Entries stops the build before anything is written', async () => {

@@ -16,3 +16,12 @@ Slugs in `sources.json` are written once and never changed. Anything that matche
 ## Consequences
 
 About 220 **Entries** that link to an app's own GitHub releases (UTM, Provenance…) can't be traced to the **Source** that listed them, so they land in **Unclassified** until someone adds rules.
+
+## Update 2026-12-22: Developer Sources
+
+An **Entry** that matches no rule but links to an app's own GitHub releases now goes to a **Developer Source**: one per GitHub owner, slug `github-<owner>`, named after the owner's most common `developerName`, with the owner added when that name doesn't look like the owner. The download link still decides; it is just read as "this developer published it". An owner already used by exactly one hand-made **Source** goes to that **Source**. Hosts that serve one developer's own builds got hand-written **Sources**, so **Unclassified** keeps only **Entries** on shared hosts (18 of them that day, against 273 before).
+
+- **Fetch the upstream feeds to find which feed listed each Entry** was tried: all 273 were found in 47 feeds, but it needs 50+ fetches a day, pinned choices in `_state/`, and a rule for **Entries** that several feeds list. Rejected as too much machinery for about 1.7% of the **Entries**.
+- **Group by the text of `developerName`** was rejected again: one owner's **Entries** spell it several ways, which would split one developer over several **Sources**. The owner is the key; `developerName` only gives the display name.
+
+This makes about 190 small **Source Files**, most with one app. The index page lists them after the hand-made **Sources**.
