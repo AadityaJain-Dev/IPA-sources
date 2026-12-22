@@ -4,6 +4,8 @@ Status: needs-triage
 
 Drafted 2026-12-22. Vocabulary: [GLOSSARY.md](../../GLOSSARY.md). Facts behind it: [docs/aggregate-repo.md](../../docs/aggregate-repo.md) and [docs/other-sources.md](../../docs/other-sources.md). This spec stands alone: it does not need [direct-sources](../direct-sources/spec.md) or [website-scraping](../website-scraping/spec.md), and they do not need it.
 
+[contributed-sources](../contributed-sources/spec.md) depends on this spec: the kind of upstream this spec reads opens to outside contributors once its **Collector** ships.
+
 ## Goal
 
 Read every **Source** the **Aggregate Repo** reads, ourselves, and build the same **Entries** from them. Then the **Aggregate Repo** becomes optional: if it disappears, changes format or blocks us, every **Source File** keeps updating with the same slugs and **Variant IDs**.

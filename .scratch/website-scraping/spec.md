@@ -4,6 +4,8 @@ Status: needs-triage
 
 Drafted 2026-12-22. Vocabulary: [GLOSSARY.md](../../GLOSSARY.md). The site list comes from [docs/other-sources.md](../../docs/other-sources.md). This spec stands alone: it does not need [own-collection](../own-collection/spec.md) or [direct-sources](../direct-sources/spec.md), and they do not need it.
 
+[contributed-sources](../contributed-sources/spec.md) depends on this spec: the kind of upstream this spec reads opens to outside contributors once its **Collector** ships.
+
 ## Goal
 
 Publish IPAs from websites that offer downloads but no AltStore-format feed: developers' own sites, and IPA libraries. Each site gets a small adapter that turns its pages into **Entries**.

@@ -4,6 +4,8 @@ Status: needs-triage
 
 Drafted 2026-12-22. Vocabulary: [GLOSSARY.md](../../GLOSSARY.md). The numbers come from [docs/other-sources.md](../../docs/other-sources.md), section 3. This spec stands alone: it does not need [own-collection](../own-collection/spec.md) or [website-scraping](../website-scraping/spec.md), and they do not need it.
 
+[contributed-sources](../contributed-sources/spec.md) depends on this spec: the kind of upstream this spec reads opens to outside contributors once its **Collector** ships.
+
 ## Goal
 
 Publish apps that the **Aggregate Repo** does not carry but that are easy to get: their developers publish IPAs on GitHub. Also close the small gaps in feeds it already reads.

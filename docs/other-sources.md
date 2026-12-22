@@ -259,3 +259,5 @@ Three independent specs build on this page. Any of them can be built without the
 - [own-collection](../.scratch/own-collection/spec.md): read every **Source** the **Aggregate Repo** reads (about 60 feeds and 14 Telegram channels) ourselves, keep its history, and switch away from it once coverage matches.
 - [direct-sources](../.scratch/direct-sources/spec.md): read the 17 GitHub apps above, plus the feeds with missing apps and lag.
 - [website-scraping](../.scratch/website-scraping/spec.md): adapters for websites without a feed, starting with the ones that link IPAs directly.
+
+A fourth spec, [contributed-sources](../.scratch/contributed-sources/spec.md), lets outside contributors add **Sources** of each kind once its **Collector** from the three above ships.
