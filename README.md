@@ -10,7 +10,7 @@ The files are rebuilt every day by GitHub Actions and published to the `publish`
 
 ## Using the sources
 
-1. Open the index page: <https://ipa-sources.aadityajain.dev>.
+1. Open the index page: <https://ipa-sources.aadityajain.dev>. Narrow the list by type, Trust Level, unverified downloads, size or name; a filtered view can be shared by its address.
 2. Tick the Sources you trust and copy the generated list (one URL per line).
 3. Add them to your Store app. BariStore can bulk-import up to 500 URLs at once. Other apps take one URL at a time.
 
@@ -51,7 +51,7 @@ Builds whose Source says they need TrollStore or a jailbreak are labelled "(Trol
 3. Assign each **Entry** to its **Source** by where its download link points, using [`sources.json`](sources.json). Entries that link to an app's own GitHub releases go to a **Developer Source**, one per GitHub owner and named after the developer. The rest go to the **Unclassified** Source.
 4. Read each new IPA's file list and `Info.plist` with small partial downloads (about 0.4 MB per IPA). Results are saved, so each IPA is read only once.
 5. Group Entries into **Apps** (by real bundle ID) and **Variants** (by what is injected into the IPA). Give each Variant a permanent **Variant ID**.
-6. Write one Source File per Source, plus `index.html` and `index.json`, and commit them to the `publish` branch.
+6. Write one Source File per Source, plus `index.json` and the index page (`index.html` with its stylesheet and scripts), and commit them to the `publish` branch.
 
 The vocabulary is in [GLOSSARY.md](GLOSSARY.md). The reasons behind the big decisions are in [docs/adr/](docs/adr/). The data facts are in [docs/aggregate-repo.md](docs/aggregate-repo.md).
 
@@ -61,20 +61,22 @@ The vocabulary is in [GLOSSARY.md](GLOSSARY.md). The reasons behind the big deci
 |---|---|
 | `config.json` | Settings: Aggregate Repo URL, `baseURL`, `identifierPrefix`, IPA-reading limits, library ignore list, maker names |
 | `sources.json` | Source mapping, maintained by hand: slug, name, kind, matching rules, Variant overrides |
-| `icons/` | Saved Source pictures, `<slug>.png` or `.jpg`; a Source without one gets a generated tile |
-| `src/`, `test/` | Code and tests (`npm test`) |
+| `trust.json` | Trust Level per Source, maintained by hand: `trusted`, `standard` (also when not listed) or `caution` with a one-line reason |
+| `icons/` | Saved Source pictures, `<slug>.png` or `.jpg`. The build downloads Developer Sources' GitHub avatars itself; a Source without a picture gets a generated tile |
+| `src/`, `test/` | Code and tests (`npm test`). The index page is in `src/page/` |
 | `.github/workflows/publish.yml` | Daily build and publish |
 | `deploy/wrangler.jsonc` | Cloudflare Worker config, copied to the `publish` branch root by every build |
 | `docs/` | ADRs, Store research, data notes, GitHub limits |
 | `.scratch/` | Open specs, tickets and parked ideas, plus `closed.md` (local issue tracker) |
 
-The `publish` branch is written only by the workflow, plus by `npm run seed:upload`, which adds a full IPA read to `_state/`. It holds the public site in `site/` (`index.html`, `index.json`, `sources/`, `icons/`), an internal `_state/` folder, which is never served (the IPA facts store, the Variant registry, and the hosts GitHub Actions couldn't reach in `hosts.json`), and `wrangler.jsonc`, copied from [`deploy/`](deploy/) on `main`, which tells Cloudflare what to serve.
+The `publish` branch is written only by the workflow, plus by `npm run seed:upload`, which adds a full IPA read to `_state/`. It holds the public site in `site/` (`index.html` with `styles.css`, `app.js`, `logic.js` and `favicon.svg`, `index.json`, `sources/`, `icons/`), an internal `_state/` folder, which is never served (the IPA facts store, the Variant registry, cached Developer Source avatars, and the hosts GitHub Actions couldn't reach in `hosts.json`), and `wrangler.jsonc`, copied from [`deploy/`](deploy/) on `main`, which tells Cloudflare what to serve.
 
 ## Running it
 
-Requires **Node.js 22 or newer** (see `.nvmrc`). There are no npm dependencies.
+Requires **Node.js 22 or newer** (see `.nvmrc`). The only packages are development dependencies for the index page: Tailwind CSS (`tailwindcss`, `@tailwindcss/cli`) and the Lucide icons (`lucide-static`). Install them with `npm ci` before testing or building; `seed` and the upload and download commands work without them.
 
 ```sh
+npm ci                 # install the packages from package-lock.json
 npm test               # run the tests
 npm run build          # one full run: fetch, inspect up to the per-run limit, write output
 npm run seed           # read every IPA with no per-run limit (several hours); resumable

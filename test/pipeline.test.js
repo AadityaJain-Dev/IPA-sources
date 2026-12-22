@@ -8,6 +8,7 @@ import { validateConfig } from '../src/config.js';
 import { runBuild, runSeed, mergeFacts, neverAttempted, ipaURLs } from '../src/pipeline.js';
 import { seedUpload, seedDownload, SeedUploadError } from '../src/seed-upload.js';
 import { readFactsFile } from '../src/facts-store.js';
+import { tilePNG } from '../src/icons.js';
 import { fakeFetch, fakeClock, makeIpa } from './helpers/fake-host.js';
 
 const fixtureText = readFileSync(new URL('./fixtures/repo.json', import.meta.url), 'utf8');
@@ -38,6 +39,7 @@ function network() {
       extensions: spotifyNoPlugins ? [] : ['Widget'],
     });
   }
+  files['https://github.com/utmapp.png?size=256'] = tilePNG('U', 'avatar');
   return fakeFetch(files);
 }
 
@@ -57,6 +59,10 @@ test('build writes the whole publish tree, and a second run keeps every ID', asy
   assert.deepEqual(first.index.sources.slice(-2).map((s) => [s.slug, s.kind]), [['github-utmapp', 'developer'], ['unclassified', 'mixed']]);
   assert.match(first.report, /Developer Sources: 1, new this run: osy \(utmapp\)/);
   for (const name of ['site/index.json', 'site/index.html', '_state/ipa-facts.jsonl', '_state/variants.json']) assert.ok(existsSync(join(out, name)), name);
+  for (const name of ['app.js', 'logic.js', 'favicon.svg']) assert.ok(existsSync(join(out, 'site', name)), name);
+  const styles = readFileSync(join(out, 'site', 'styles.css'), 'utf8');
+  assert.match(styles, /\.pill-green/, 'the stylesheet is compiled');
+  assert.doesNotMatch(styles, /@apply|@tailwind|@import|url\(\s*["']?https?:/, 'nothing left to compile or fetch');
 
   const ipavault = JSON.parse(readFileSync(join(out, 'site', 'sources', 'ipavault.json'), 'utf8'));
   assert.equal(ipavault.identifier, 'io.github.example.ipa-sources.ipavault');
@@ -245,4 +251,30 @@ test('seed: a host that never answers is saved as unreachable, skipped next time
   const third = await runSeed({ config, stateDir, fetch: files, clock: fakeClock(), recheckHosts: true });
   assert.equal(third.done, ghCount, 'every github.com URL is read again (UTM is a 404 in the fixture)');
   assert.deepEqual(JSON.parse(readFileSync(join(stateDir, 'hosts.json'), 'utf8')).unreachable, {});
+});
+
+test('index.json gives every Source its Trust Level and published icon; unused trust entries are reported', async () => {
+  const out = temp('publish-');
+  const iconsDir = temp('icons-');
+  writeFileSync(join(iconsDir, 'ipavault.jpg'), 'saved picture');
+  const trustFile = { ipavault: { level: 'trusted' }, tubevault: { level: 'caution', reason: 'Bundles ads' }, 'gone-source': { level: 'trusted' } };
+  const { index, report } = await runBuild({ config, out, sourcesFile, trustFile, fetch: network(), clock: fakeClock(), budget: 0, iconsDir });
+  const written = JSON.parse(readFileSync(join(out, 'site', 'index.json'), 'utf8'));
+  assert.deepEqual(written, index);
+  const fields = (slug) => {
+    const { trust, cautionReason, icon } = written.sources.find((s) => s.slug === slug);
+    return { trust, cautionReason, icon };
+  };
+  assert.deepEqual(fields('ipavault'), { trust: 'trusted', cautionReason: null, icon: 'icons/ipavault.jpg' });
+  assert.deepEqual(fields('tubevault'), { trust: 'caution', cautionReason: 'Bundles ads', icon: 'icons/tubevault.png' });
+  assert.equal(fields('unclassified').trust, 'standard');
+  assert.equal(fields('github-utmapp').trust, 'standard');
+  assert.ok(existsSync(join(out, 'site', fields('unclassified').icon)));
+  assert.match(report, /- gone-source/);
+});
+
+test('a bad trust.json stops the build before anything is written', async () => {
+  const out = temp('publish-');
+  await assert.rejects(runBuild({ config, out, sourcesFile, trustFile: { ipavault: { level: 'great' } }, fetch: network(), clock: fakeClock() }), /great/);
+  assert.equal(existsSync(join(out, 'site', 'sources')), false);
 });

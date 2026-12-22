@@ -54,7 +54,7 @@ It must work in every common **Store**: AltStore, SideStore, Feather, Ksign, Bar
   - `name`: the most common `developerName` among the owner's **Entries** (a tie goes to the one seen first); without one, the owner. The name follows the data; the slug never changes.
     - When that name doesn't look like the owner (neither holds the first four letters of the other, ignoring case, accents and punctuation), the owner is added in brackets: "osy (utmapp)". Some `developerName` values name the maker of the original app, not whoever publishes the build ("ByteDance" on a TikTok tweak by `raulsaeed`), and the owner shows who really does.
     - When two **Developer Sources** still end up with the same name, the owner is added to each name that doesn't already hold it.
-  - `kind`: `developer`; `website` `https://github.com/<owner>`; `iconURL` `https://github.com/<owner>.png` (the owner's GitHub avatar)
+  - `kind`: `developer`; `website` `https://github.com/<owner>`; the icon is a copy of the owner's GitHub avatar (see *Source icons*)
   - a rule in `sources.json` always wins, so a hand-written rule can move an owner's repository into a named **Source**
   - an owner whose repositories appear in the `github` rules of exactly one **Source** goes to that **Source**, not to a **Developer Source** (`quarksources`' PPSSPP joins Quantum Source). An owner shared by two **Sources** (Randomblock1) gets a **Developer Source**.
   - a **Developer Source** listed in the previous `index.json` is written again even when it has no **Entries** left, so a published **Source File** never vanishes
@@ -63,13 +63,26 @@ It must work in every common **Store**: AltStore, SideStore, Feather, Ksign, Bar
 - **Entries** that match no rule and are not on GitHub go to the **Unclassified** **Source File** (slug `unclassified`): on 2026-12-22, 18 **Entries** on shared hosts (catbox, Dropbox, SharePoint, archive.org, ipaspot…), where the host can't tell who uploaded a file and `developerName` often names the original author ("Supercell" on hacked Brawl Stars builds). Their **Download Origins** are listed in the report and do **not** fail the run.
 - **Excluded origins**: `excludedOrigins` in `config.json` lists **Download Origins** that are not published at all, not even as **Unclassified**, and whose IPAs are not read. Today that is `host:fastsign.dev`, the aggregator's own app. It was published as the `fastsign` **Source** until 2026-12-22 and was removed to keep the aggregator's branding out of the output. This is a deliberate, one-off exception to "a published identity never changes" and to "no filtering": anyone who had added `sources/fastsign.json` stops getting updates.
 
+## Trust Levels
+
+- `trust.json` on `main`, maintained by the maintainer: one object keyed by `slug`, for example `{ "ipavault": { "level": "trusted" }, "glesign": { "level": "caution", "reason": "…" } }`.
+- `level` is `trusted`, `standard` or `caution`. `caution` needs a one-line `reason`; the other levels take none.
+- A **Source** not listed is `standard`, so new **Developer Sources** and **Unclassified** start there. Levels are never computed from data.
+- Every **Source** in `sources.json` started as `trusted`; the maintainer reassigns levels later.
+- A missing or unknown level, a `caution` without a reason or a reason on another level stops the build before the site is written. A listed `slug` that matches no **Source** is named in the run report.
+
 ## Source icons
 
 Each **Source File** has its own icon, so none borrows the **Aggregate Repo**'s.
 
 - `icons/<slug>.png` or `icons/<slug>.jpg` on `main` is a saved copy of the **Source**'s public picture (Telegram channel photo, GitHub owner avatar, or its website's or feed's icon), served from `<baseURL>/icons/`. It is refreshed by hand: Telegram's image links expire, so nothing is hotlinked.
-- A **Developer Source** is the exception: it is made by the build, so its `iconURL` is its owner's GitHub avatar (`https://github.com/<owner>.png`), linked rather than copied. Those links are stable.
-- Any other **Source** with no saved picture, including a newly added one and **Unclassified**, gets a generated 256×256 tile: its initial on a colour picked from its slug.
+- A **Developer Source** is made by the build, so the build saves its picture too: its owner's GitHub avatar (`https://github.com/<owner>.png?size=256`). The copy is cached in `_state/avatars/`, with the download dates in `avatars.json` there, published in `site/icons/` as `<slug>.png` or `.jpg`, and its **Source File**'s `iconURL` points at that copy.
+  - A new **Developer Source** gets its avatar on its first run. A copy is downloaded again after 7 days.
+  - A failed download keeps the cached copy and is tried again on the next run.
+  - A redirect is followed only to `github.com` or `*.githubusercontent.com` over HTTPS.
+  - A download is untrusted data: only a whole PNG or JPEG, 16 to 1024 pixels on each side and at most 1 MB, is kept.
+  - Downloads run one at a time, `ipaReads.delayMs` apart, with a 15 s timeout. The rest wait for the next run after a 403, 429 or 503, or after 5 failures in a row (no answer or a server error).
+- Any **Source** with no picture, including a newly added one, **Unclassified** and a **Developer Source** whose avatar was never downloaded, gets a generated 256×256 tile: its initial on a colour picked from its slug.
 - The download links and app icons in a **Source File** still point where the **Aggregate Repo** points, `fastsign.dev` included: this project hosts neither.
 
 ## IPA inspection
@@ -252,25 +265,33 @@ At the top of each description:
 ## Outputs on the `publish` branch
 
 ```
-site/index.html            list of Sources, checkboxes, bulk-import text, Store compatibility notes
+site/index.html            list of Sources, filters, checkboxes, bulk-import text, Store compatibility notes
+site/styles.css, app.js, logic.js, favicon.svg   the page's stylesheet (compiled by Tailwind), scripts and tab icon
 site/index.json            run summary + one record per Source
 site/sources/<slug>.json   one Source File per Source (including github-<owner>.json and unclassified.json)
-site/icons/<slug>.png|jpg  one icon per Source (Developer Sources use their GitHub avatar)
+site/icons/<slug>.png|jpg  one icon per Source (Developer Sources: a copy of their GitHub avatar)
 _state/ipa-facts.jsonl   facts store, one line per download URL (internal)
 _state/variants.json     Variant registry (internal)
+_state/avatars/          cached Developer Source avatars and avatars.json, their download dates (internal)
 _state/hosts.json        hosts unreachable from GitHub Actions, with the date of their next check (internal)
 ```
 
 - Only `site/` is served (the Worker's `assets.directory`). `_state/` is internal and never deployed. A build writes `sources/` and `icons/` from nothing, so a removed **Source** disappears. A build removes the `index.html`, `index.json` and `sources/` that builds before the move left at the root; the sanity check reads the old root `index.json` once if `site/index.json` does not exist yet.
-- `index.json` contains `generatedAt`, the **Aggregate Repo**'s **Entry** count, and per **Source**: `slug`, `name`, `kind`, `url`, `apps` (**Variants**), `entries`, `unverified`.
-- `index.html` (static, no build step):
-  - a table of **Sources** with name, kind, app and **Entry** counts, and URL with a copy button
-  - a checkbox per **Source**, building a one-URL-per-line list for BariStore's bulk import (up to 500 per import)
-  - the **Store** compatibility notes
-  - **Sources** in `index.json` order: `sources.json`'s own, then **Developer Sources** by name, then **Unclassified**
-  - a note on what a **Developer Source** is, and that **Unclassified** mixes **Sources**
-  - the last update time
+- `index.json` contains `generatedAt`, the **Aggregate Repo**'s **Entry** count, and per **Source**: `slug`, `name`, `kind`, `url`, `apps` (**Variants**), `entries`, `unverified`, `trust` (the **Trust Level**), `cautionReason` (`null` unless Caution), `icon` (the published icon's path relative to the site root, such as `icons/ipavault.jpg`; `null` for a **Source** with no published icon).
+- `index.html` (static; every row is written into the HTML, so it needs no data request). Built on 2026-12-22. Light theme, for a first-time visitor:
+  - a short introduction, three steps, and a card defining **Source**, Apps, Versions (the **Entry** count), Unverified, Developer, Mixed and the **Trust Levels**
+  - a table of **Sources**: checkbox, icon and name, **Trust Level** (Trusted green, Caution amber with its reason under the name, Standard unlabelled), type, apps, versions, unverified, URL with a copy button. Below 1024 px each row becomes a card and a "Sort by" list replaces the column headers
+  - the Unverified pill is green at 0, red at the highest count of all **Sources** (filters don't change it), amber between
+  - default order: **Trusted** first, then the rest, each by app count, highest first; **Unclassified** is last under every sort. A header click sorts, the next reverses, the third returns to the default
+  - filters: type (Telegram, Repository, Website, Developer, Mixed; none pressed shows all), "Trusted only", "No unverified only", minimum apps and versions, and a search over name and URL. A search without a `/` looks at the URL's file name only, because every URL starts the same
+  - the filters and the sort are kept in the URL hash
+  - "Select all" ticks the rows shown; rows hidden by a filter stay ticked and the count says how many are hidden. "Clear selection" unticks everything. The ticked URLs form a one-per-line list for BariStore's bulk import (up to 500 per import), with a floating "Copy list" button while the list is out of view
+  - the **Store** compatibility notes, a note on what a **Developer Source** is and that **Unclassified** mixes **Sources**, the **Entry** count and the last update time
+  - subtle hover and fade effects, off under `prefers-reduced-motion`
+  - no request to another site: the Content-Security-Policy is `default-src 'none'` plus `'self'` for the stylesheet, scripts and images, and nothing is inline. Every third-party string is escaped
+- The page's code is in `src/page/`. The build compiles `page.css` with Tailwind into `site/styles.css`, copies `client.js` (as `app.js`) and `logic.js` (filtering, sorting and the hash, also used to write the rows), and writes `favicon.svg`. Icons come from `lucide-static` and are written into the HTML.
 - **Run report**: GitHub step summary plus a workflow artifact. It lists:
+  - slugs in `trust.json` that match no **Source**
   - unknown **Download Origins**
   - the **Unclassified** count
   - the number of **Developer Sources**, and the ones new this run
@@ -297,7 +318,7 @@ _state/hosts.json        hosts unreachable from GitHub Actions, with the date of
   1. check out `main`
   2. check out `publish` into a work folder (create it as an orphan branch if it does not exist)
   3. set up Node 22
-  4. `npm test`
+  4. `npm ci`, then `npm test`
   5. build into the work folder
   6. upload the raw `repo.json` and the report as artifacts (14-day retention)
   7. commit and push to `publish` if anything changed
@@ -326,7 +347,7 @@ _state/hosts.json        hosts unreachable from GitHub Actions, with the date of
 
 ## Code and tests
 
-- Node ≥ 22, ES modules, **no npm dependencies** (built-in `fetch`, `zlib`, `node:test`).
+- Node ≥ 22, ES modules. The pipeline uses built-ins only (`fetch`, `zlib`, `node:test`). The index page adds development dependencies: `tailwindcss` and `@tailwindcss/cli` (the stylesheet) and `lucide-static` (icons), installed with `npm ci` from `package-lock.json`.
 - Modules (`src/`), each testable without the network:
   - aggregate fetch and sanity check
   - **Source** classification
@@ -335,9 +356,11 @@ _state/hosts.json        hosts unreachable from GitHub Actions, with the date of
   - **Fingerprint**
   - **Variant** grouping and **Variant ID** registry
   - **Source File** builder and validation
-  - **Source** icons
+  - **Source** icons and **Developer Source** avatars (cache, refresh, rejected files)
+  - **Trust Levels**
   - **Facts Summary**
   - index and report writers
+  - the index page (its HTML, and filtering, sorting and the URL hash)
   - IPA inspector with backoff (network behind an injectable fetch)
 - Tests run against a small hand-made `repo.json` fixture plus tiny zip and plist fixtures. Together they cover:
   - several **Sources** and an unknown origin

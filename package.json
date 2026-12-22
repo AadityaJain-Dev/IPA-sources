@@ -33,5 +33,10 @@
     "seed": "node src/cli.js seed",
     "seed:upload": "node src/cli.js seed-upload",
     "seed:download": "node src/cli.js seed-download"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "lucide-static": "^1.95.0",
+    "tailwindcss": "^4.3.5"
   }
 }

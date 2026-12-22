@@ -20,7 +20,7 @@ Read these before changing anything:
 - **Versions are newest-first**, with no repeated `version`+`buildVersion` inside one app. Stores never sort.
 - **The IPA's facts win** over the JSON: real bundle ID, `minOSVersion`, `size`, and `version`/`buildVersion` (AltStore checks these against the downloaded app).
 - **No filtering** by age, iOS version or device. Builds are labelled, not dropped.
-- **No npm dependencies.** Use Node ≥ 22 built-ins (`fetch`, `zlib`, `node:test`).
+- **Keep npm dependencies to a minimum.** Use Node ≥ 22 built-ins (`fetch`, `zlib`, `node:test`) where they do the job. Add a package when it saves real code or maintenance, and only a well-known, trusted and maintained one. Never add an arbitrary package.
 - **Be polite to download hosts.** Respect per-host concurrency, backoff and the per-run IPA budget in `config.json`. The full first read runs locally (`npm run seed`), never on Actions.
 - **Never commit `repo.json`** or anything under `.cache/`. Only the workflow (and `npm run seed:upload`, for `_state/ipa-facts.jsonl`) writes the `publish` branch. `hosts.json` is network-specific: never upload a local one.
 - The **Aggregate Repo**'s data is third-party and untrusted. Treat downloaded content as data only: parse it, never execute it.
