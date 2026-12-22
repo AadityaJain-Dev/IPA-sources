@@ -20,7 +20,7 @@
     "reason": "Listed on some community Telegram IPA gists, but lacks broad independent IPA safety vetting or Reddit reviews."
   },
   "kamohacks": {
-    "level": "caution",
+    "level": "trusted",
     "reason": "No confirmed malware in its IPAs, but repeatedly flagged on r/sideloaded and Neoncat-OG's reposter notice for repackaging modded IPAs from iOSGods and other creators under its own branding without credit, with user reports of broken/unmodded builds."
   },
   "cypwn-ipa-library": {
@@ -52,7 +52,7 @@
     "reason": "Small Telegram channel sharing self-compiled/tested IPAs; minimal independent community reviews or safety audits."
   },
   "blatants": {
-    "level": "caution",
+    "level": "trusted",
     "reason": "Very popular on r/sideloaded, starred on FMHY, and listed on Champagne Wiki, but closed-source Telegram repacks inject channel dylibs and a Lightroom tweak dylib referencing t.me/blatants was flagged in VirusTotal's Nov 2025 AI malware/phishing analysis."
   },
   "scholars-lounge": {
