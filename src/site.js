@@ -17,7 +17,7 @@ export function buildIndex({ generatedAt, entryCount, sources }) {
   return {
     generatedAt,
     aggregate: { entries: entryCount },
-    sources: sources.map(({ slug, name, kind, url, apps, entries, unverified }) => ({ slug, name, kind, url, apps, entries, unverified })),
+    sources: sources.map(({ slug, name, kind, url, apps, entries, unverified, trust, cautionReason, icon }) => ({ slug, name, kind, url, apps, entries, unverified, trust, cautionReason, icon })),
   };
 }
 
@@ -186,6 +186,7 @@ export function renderReport(run) {
   const c = run.corrections ?? { minOSVersion: 0, size: 0, bundleID: 0, version: 0 };
   lines.push('## Values corrected by the IPA', '');
   lines.push(`- Minimum iOS: ${c.minOSVersion} · size: ${c.size} · bundle ID: ${c.bundleID} · version: ${c.version}`, '');
+  if (run.unknownTrustSlugs?.length) lines.push('## Slugs in trust.json that match no Source', '', list(run.unknownTrustSlugs, escapeMarkdown));
   lines.push('## Unknown Download Origins', '', list(run.unknownOrigins ?? [], ([origin, n]) => `${escapeMarkdown(origin)}: ${n}`));
   lines.push('## Library names not seen before', '', list(run.unknownLibraries ?? [], (name) => `\`${String(name).replace(/`/g, '')}\``, 100));
   lines.push('## New Variants', '', list(run.newVariants ?? [], (v) => `${escapeMarkdown(v.source)}: ${escapeMarkdown(v.name)} → \`${v.id}\` (Fingerprint \`${String(v.fingerprint).replace(/`/g, '')}\`)`, 100));

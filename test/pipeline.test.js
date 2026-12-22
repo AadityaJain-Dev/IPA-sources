@@ -246,3 +246,29 @@ test('seed: a host that never answers is saved as unreachable, skipped next time
   assert.equal(third.done, ghCount, 'every github.com URL is read again (UTM is a 404 in the fixture)');
   assert.deepEqual(JSON.parse(readFileSync(join(stateDir, 'hosts.json'), 'utf8')).unreachable, {});
 });
+
+test('index.json gives every Source its Trust Level and published icon; unused trust entries are reported', async () => {
+  const out = temp('publish-');
+  const iconsDir = temp('icons-');
+  writeFileSync(join(iconsDir, 'ipavault.jpg'), 'saved picture');
+  const trustFile = { ipavault: { level: 'trusted' }, tubevault: { level: 'caution', reason: 'Bundles ads' }, 'gone-source': { level: 'trusted' } };
+  const { index, report } = await runBuild({ config, out, sourcesFile, trustFile, fetch: network(), clock: fakeClock(), budget: 0, iconsDir });
+  const written = JSON.parse(readFileSync(join(out, 'site', 'index.json'), 'utf8'));
+  assert.deepEqual(written, index);
+  const fields = (slug) => {
+    const { trust, cautionReason, icon } = written.sources.find((s) => s.slug === slug);
+    return { trust, cautionReason, icon };
+  };
+  assert.deepEqual(fields('ipavault'), { trust: 'trusted', cautionReason: null, icon: 'icons/ipavault.jpg' });
+  assert.deepEqual(fields('tubevault'), { trust: 'caution', cautionReason: 'Bundles ads', icon: 'icons/tubevault.png' });
+  assert.equal(fields('unclassified').trust, 'standard');
+  assert.equal(fields('github-utmapp').trust, 'standard');
+  assert.ok(existsSync(join(out, 'site', fields('unclassified').icon)));
+  assert.match(report, /- gone-source/);
+});
+
+test('a bad trust.json stops the build before anything is written', async () => {
+  const out = temp('publish-');
+  await assert.rejects(runBuild({ config, out, sourcesFile, trustFile: { ipavault: { level: 'great' } }, fetch: network(), clock: fakeClock() }), /great/);
+  assert.equal(existsSync(join(out, 'site', 'sources')), false);
+});

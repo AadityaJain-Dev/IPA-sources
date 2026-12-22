@@ -4,6 +4,7 @@ import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { fetchAggregate, checkSanity, cleanAggregate, includedEntries } from './aggregate.js';
 import { publishIcons } from './icons.js';
+import { loadTrust } from './trust.js';
 import { loadSources, classifyEntries, orderedSources } from './sources.js';
 import { openFactsStore, STATUS } from './facts-store.js';
 import { createIpaReader } from './ipa-reader.js';
@@ -117,7 +118,7 @@ export async function runSeed({ config, stateDir, aggregateFile, fetch = globalT
  * the files in `deployDir` (the hosting config, deploy/ on main) copied to the root of `out`.
  * Returns { index, report, run }.
  */
-export async function runBuild({ config, out, sourcesFile, aggregateFile, deployDir = null, iconsDir = ICONS_DIR, budget = config.ipaReads.maxPerRun, fetch = globalThis.fetch, clock = realClock, stopSignal, hardSignal, log = () => {}, onProgress = () => {}, saveAggregate, recheckHosts = false, now = () => new Date() }) {
+export async function runBuild({ config, out, sourcesFile, trustFile = {}, aggregateFile, deployDir = null, iconsDir = ICONS_DIR, budget = config.ipaReads.maxPerRun, fetch = globalThis.fetch, clock = realClock, stopSignal, hardSignal, log = () => {}, onProgress = () => {}, saveAggregate, recheckHosts = false, now = () => new Date() }) {
   const stateDir = join(out, STATE_DIR);
   const site = join(out, SITE_DIR);
   mkdirSync(stateDir, { recursive: true });
@@ -136,6 +137,7 @@ export async function runBuild({ config, out, sourcesFile, aggregateFile, deploy
 
   // 2. Sources.
   const sources = loadSources(sourcesFile);
+  const trust = loadTrust(trustFile);
   const overrides = validateOverrides(sources.variantOverrides);
   // Developer Sources published before are kept, so their Source Files never vanish.
   const knownDevelopers = (previousIndex?.sources ?? []).filter((s) => s.kind === 'developer');
@@ -175,7 +177,7 @@ export async function runBuild({ config, out, sourcesFile, aggregateFile, deploy
     const { file, stats, dropped: left } = buildSourceFile(source, grouped, { config, facts: store.facts, iconURL: icons.get(slug) });
     dropped.push(...left.map((d) => ({ ...d, source: slug })));
     writeJSON(join(site, 'sources', `${slug}.json`), file);
-    records.push({ slug, name: source.name, kind: source.kind, url: file.sourceURL, ...stats });
+    records.push({ slug, name: source.name, kind: source.kind, url: file.sourceURL, ...stats, ...trust.of(slug), icon: icons.get(slug)?.slice(config.baseURL.length + 1) ?? null });
   }
   saveRegistry(registryPath, registry);
 
@@ -202,6 +204,7 @@ export async function runBuild({ config, out, sourcesFile, aggregateFile, deploy
     unknownLibraries: [...unknownLibraries].sort(),
     newVariants,
     dropped,
+    unknownTrustSlugs: trust.unknownSlugs(records.map((r) => r.slug)),
     repoSizeBytes: folderSize(out),
   };
   return { index, report: renderReport(run), run };

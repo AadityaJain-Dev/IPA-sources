@@ -99,11 +99,12 @@ const COMMANDS = {
     const budget = values.budget === undefined ? config.ipaReads.maxPerRun : Number(values.budget);
     if (!Number.isInteger(budget) || budget < 0) throw new Error('--budget must be a whole number.');
     const sourcesFile = JSON.parse(readFileSync(join(ROOT, 'sources.json'), 'utf8'));
+    const trustFile = JSON.parse(readFileSync(join(ROOT, 'trust.json'), 'utf8'));
     const signals = interruptHandling(err);
     const printer = progressPrinter(err);
     try {
       const result = await runBuild({
-        config, out: resolve(values.out), sourcesFile, aggregateFile: values.aggregate, budget, deployDir: join(ROOT, 'deploy'),
+        config, out: resolve(values.out), sourcesFile, trustFile, aggregateFile: values.aggregate, budget, deployDir: join(ROOT, 'deploy'),
         saveAggregate: values['save-aggregate'], recheckHosts: values['recheck-hosts'], stopSignal: signals.graceful, hardSignal: signals.hard,
         log: printer.log, onProgress: printer.onProgress,
       });
