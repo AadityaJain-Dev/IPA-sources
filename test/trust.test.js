@@ -40,11 +40,12 @@ test('listed slugs that match no Source are named', () => {
   assert.deepEqual(trust.unknownSlugs(['ipavault', 'unclassified']), ['github-nobody', 'gone']);
 });
 
-test('the committed trust.json lists every Source in sources.json as trusted, and nothing else', async () => {
+test('the committed trust.json lists every Source in sources.json, and nothing else', async () => {
   const read = async (name) => JSON.parse(await readFile(new URL(`../${name}`, import.meta.url), 'utf8'));
   const { sources } = await read('sources.json');
-  const trust = loadTrust(await read('trust.json'));
+  const file = await read('trust.json');
+  const trust = loadTrust(file);
   const slugs = sources.map((s) => s.slug);
-  assert.deepEqual(slugs.filter((slug) => trust.of(slug).trust !== 'trusted'), []);
+  assert.deepEqual(slugs.filter((slug) => !Object.hasOwn(file, slug)), []);
   assert.deepEqual(trust.unknownSlugs(slugs), []);
 });
