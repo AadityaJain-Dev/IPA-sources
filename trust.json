@@ -113,11 +113,11 @@
   },
   "randomblock1-altstore": {
     "level": "caution",
-    "reason": "Archived read-only on Jan 27, 2025; last IPA releases date from 2020-2022 and are severely outdated."
+    "reason": "Archived read-only on Jan 27, 2025; last IPA releases date from 2020-2022 and are severely outdated. Same repository as the Randomblock1 Source."
   },
   "randomblock1": {
     "level": "caution",
-    "reason": "Legacy companion IPA repo (randomsource) from the same author as the archived AltStore repo; outdated with minimal recent maintenance."
+    "reason": "Same archived repository as Randomblock1 AltStore, under its old name (randomsource); IPAs date from 2020-2022 and are severely outdated."
   },
   "compiledipas": {
     "level": "trusted",
