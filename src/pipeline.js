@@ -1,7 +1,9 @@
 // The whole run, used by the CLI: fetch → clean → classify → inspect IPAs → Variants → Source Files → index and report.
 import { existsSync, mkdirSync, readFileSync, writeFileSync, readdirSync, statSync, rmSync, copyFileSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
-import { fetchAggregate, checkSanity, cleanAggregate } from './aggregate.js';
+import { fileURLToPath } from 'node:url';
+import { fetchAggregate, checkSanity, cleanAggregate, includedEntries } from './aggregate.js';
+import { publishIcons } from './icons.js';
 import { loadSources, classifyEntries, orderedSources } from './sources.js';
 import { openFactsStore, STATUS } from './facts-store.js';
 import { createIpaReader } from './ipa-reader.js';
@@ -19,6 +21,7 @@ const LEGACY_SITE_FILES = ['index.html', 'index.json', 'sources'];
 export const FACTS_FILE = 'ipa-facts.jsonl';
 export const REGISTRY_FILE = 'variants.json';
 export { HOSTS_FILE };
+const ICONS_DIR = fileURLToPath(new URL('../icons', import.meta.url));
 
 /** Runs the inspection with the saved host state; `recheckHosts` forgets it first (e.g. on a new network). */
 async function inspectWithHostState(urls, { stateDir, config, fetch, recheckHosts, ...options }) {
@@ -100,9 +103,10 @@ export async function runSeed({ config, stateDir, aggregateFile, fetch = globalT
   }
   const store = openFactsStore(join(stateDir, FACTS_FILE));
   const readIpa = createIpaReader({ fetch, userAgent: config.ipaReads.userAgent, timeoutMs: config.ipaReads.timeoutMs, signal: hardSignal });
+  const urls = ipaURLs(includedEntries(data.apps, config.excludedOrigins));
   try {
-    const inspection = await inspectWithHostState(ipaURLs(data.apps), { stateDir, config, fetch, recheckHosts, store, readIpa, budget: Infinity, stopSignal, clock, log, onProgress });
-    return { ...inspection, totals: factTotals(store.facts, ipaURLs(data.apps)) };
+    const inspection = await inspectWithHostState(urls, { stateDir, config, fetch, recheckHosts, store, readIpa, budget: Infinity, stopSignal, clock, log, onProgress });
+    return { ...inspection, totals: factTotals(store.facts, urls) };
   } finally {
     store.compact();
   }
@@ -113,7 +117,7 @@ export async function runSeed({ config, stateDir, aggregateFile, fetch = globalT
  * the files in `deployDir` (the hosting config, deploy/ on main) copied to the root of `out`.
  * Returns { index, report, run }.
  */
-export async function runBuild({ config, out, sourcesFile, aggregateFile, deployDir = null, budget = config.ipaReads.maxPerRun, fetch = globalThis.fetch, clock = realClock, stopSignal, hardSignal, log = () => {}, onProgress = () => {}, saveAggregate, recheckHosts = false, now = () => new Date() }) {
+export async function runBuild({ config, out, sourcesFile, aggregateFile, deployDir = null, iconsDir = ICONS_DIR, budget = config.ipaReads.maxPerRun, fetch = globalThis.fetch, clock = realClock, stopSignal, hardSignal, log = () => {}, onProgress = () => {}, saveAggregate, recheckHosts = false, now = () => new Date() }) {
   const stateDir = join(out, STATE_DIR);
   const site = join(out, SITE_DIR);
   mkdirSync(stateDir, { recursive: true });
@@ -152,7 +156,10 @@ export async function runBuild({ config, out, sourcesFile, aggregateFile, deploy
 
   // 4. Variants and Source Files. The site lives in `site/`; copies left at the root by older builds go.
   for (const name of LEGACY_SITE_FILES) rmSync(join(out, name), { recursive: true, force: true });
+  // Rebuilt from nothing, so a Source removed from sources.json stops being published.
+  rmSync(join(site, 'sources'), { recursive: true, force: true });
   mkdirSync(join(site, 'sources'), { recursive: true });
+  const icons = publishIcons(sources.bySlug, { iconsDir, site, baseURL: config.baseURL });
   const registryPath = join(stateDir, REGISTRY_FILE);
   const registry = loadRegistry(registryPath);
   const records = [];
@@ -165,7 +172,7 @@ export async function runBuild({ config, out, sourcesFile, aggregateFile, deploy
     const grouped = groupVariants(slug, entries, { facts: store.facts, registry, config, overrides });
     newVariants.push(...grouped.newVariants);
     grouped.unknownLibraries.forEach((name) => unknownLibraries.add(name));
-    const { file, stats, dropped: left } = buildSourceFile(source, grouped, { aggregate, config, facts: store.facts });
+    const { file, stats, dropped: left } = buildSourceFile(source, grouped, { config, facts: store.facts, iconURL: icons.get(slug) });
     dropped.push(...left.map((d) => ({ ...d, source: slug })));
     writeJSON(join(site, 'sources', `${slug}.json`), file);
     records.push({ slug, name: source.name, kind: source.kind, url: file.sourceURL, ...stats });
@@ -174,7 +181,7 @@ export async function runBuild({ config, out, sourcesFile, aggregateFile, deploy
 
   // 5. index.json, index.html and the report.
   const generatedAt = now().toISOString();
-  const index = buildIndex({ generatedAt, aggregateURL: config.aggregateURL, entryCount, sources: records });
+  const index = buildIndex({ generatedAt, entryCount, sources: records });
   writeJSON(join(site, 'index.json'), index);
   writeFileSync(join(site, 'index.html'), renderIndexHTML(index));
   if (deployDir) {

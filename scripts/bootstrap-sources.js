@@ -7,9 +7,8 @@ import { pathToFileURL } from 'node:url';
 import { downloadOrigin, loadSources } from '../src/sources.js';
 import { slugify } from '../src/text.js';
 
-// Names for origins whose developerName isn't the Source's name (taken from the fastsign.dev Source list).
+// Names for origins whose developerName isn't the Source's name (taken from the Aggregate Repo's Source list).
 const KNOWN_NAMES = {
-  'host:fastsign.dev': 'FastSign',
   'github:neoncat-og/trollstore-ipas': 'Neoncat-OG TrollStore IPAs',
   'github:swaggyp36000/trollstore-ipas': 'swaggyP36000 TrollStore IPAs',
   'host:ipa.cypwn.xyz': 'CyPwn IPA Library',

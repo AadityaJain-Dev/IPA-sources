@@ -28,6 +28,9 @@
     "retryEverySeconds": 60,
     "giveUpAfterMinutes": 15
   },
+  "excludedOrigins": [
+    "host:fastsign.dev"
+  ],
   "ignoredLibraries": [
     "zxpluginsinject",
     "libsubstrate",

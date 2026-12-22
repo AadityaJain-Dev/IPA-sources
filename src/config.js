@@ -15,6 +15,7 @@ const DEFAULTS = {
   },
   hostBackoff: { maxWaitMinutes: 30, giveUpAfterMinutes: 60, unreachableAfterTries: 3, recheckAfterDays: 7 },
   offline: { retryEverySeconds: 60, giveUpAfterMinutes: 15 },
+  excludedOrigins: [],
   ignoredLibraries: [],
   makers: [],
 };
@@ -98,6 +99,7 @@ export function validateConfig(raw) {
   requirePositiveNumber(config.offline.retryEverySeconds, 'offline.retryEverySeconds');
   requirePositiveNumber(config.offline.giveUpAfterMinutes, 'offline.giveUpAfterMinutes');
 
+  requireStringList(config.excludedOrigins, 'excludedOrigins');
   requireStringList(config.ignoredLibraries, 'ignoredLibraries');
   requireStringList(config.makers, 'makers');
   config.ignoredLibraries = config.ignoredLibraries.map((name) => name.toLowerCase());

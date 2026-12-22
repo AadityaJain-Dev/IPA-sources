@@ -37,7 +37,7 @@ const facts = new Map([
 function build(slug) {
   const source = sources.bySlug.get(slug);
   const grouped = groupVariants(slug, bySlug.get(slug), { facts, registry: emptyRegistry(), config });
-  return buildSourceFile(source, grouped, { aggregate, config, facts });
+  return buildSourceFile(source, grouped, { config, facts, iconURL: `${config.baseURL}/icons/${slug}.jpg` });
 }
 
 test('top level of a Source File', () => {
@@ -45,9 +45,9 @@ test('top level of a Source File', () => {
   assert.equal(file.name, '@ipavault');
   assert.equal(file.identifier, 'io.github.example.ipa-sources.ipavault');
   assert.equal(file.sourceURL, 'https://example.github.io/ipa-sources/sources/ipavault.json');
-  assert.equal(file.subtitle, "Telegram channel · split from Alan's Gigantic Repo");
+  assert.equal(file.subtitle, 'Telegram channel');
   assert.equal(file.website, 'https://t.me/ipavault');
-  assert.equal(file.iconURL, 'https://fastsign.dev/icon.png');
+  assert.equal(file.iconURL, 'https://example.github.io/ipa-sources/icons/ipavault.jpg');
   assert.deepEqual(file.news, []);
   assert.deepEqual(JSON.parse(JSON.stringify(file)), file, 'plain JSON');
 });

@@ -47,7 +47,7 @@ Builds whose Source says they need TrollStore or a jailbreak are labelled "(Trol
 ## How it works
 
 1. Download `repo.json`. If it's broken or shrank by more than half, nothing is published that day.
-2. Remove the aggregator's ad and promo line.
+2. Remove the aggregator's ad, promo line and own app.
 3. Assign each **Entry** to its **Source** by where its download link points, using [`sources.json`](sources.json). Entries that link to an app's own GitHub releases go to a **Developer Source**, one per GitHub owner and named after the developer. The rest go to the **Unclassified** Source.
 4. Read each new IPA's file list and `Info.plist` with small partial downloads (about 0.4 MB per IPA). Results are saved, so each IPA is read only once.
 5. Group Entries into **Apps** (by real bundle ID) and **Variants** (by what is injected into the IPA). Give each Variant a permanent **Variant ID**.
@@ -61,13 +61,14 @@ The vocabulary is in [GLOSSARY.md](GLOSSARY.md). The reasons behind the big deci
 |---|---|
 | `config.json` | Settings: Aggregate Repo URL, `baseURL`, `identifierPrefix`, IPA-reading limits, library ignore list, maker names |
 | `sources.json` | Source mapping, maintained by hand: slug, name, kind, matching rules, Variant overrides |
+| `icons/` | Saved Source pictures, `<slug>.png` or `.jpg`; a Source without one gets a generated tile |
 | `src/`, `test/` | Code and tests (`npm test`) |
 | `.github/workflows/publish.yml` | Daily build and publish |
 | `deploy/wrangler.jsonc` | Cloudflare Worker config, copied to the `publish` branch root by every build |
 | `docs/` | ADRs, Store research, data notes, GitHub limits |
 | `.scratch/` | Design spec, open tickets and parked ideas (local issue tracker) |
 
-The `publish` branch is written only by the workflow, plus by `npm run seed:upload`, which adds a full IPA read to `_state/`. It holds the public site in `site/` (`index.html`, `index.json`, `sources/`) an internal `_state/` folder, which is never served (the IPA facts store, the Variant registry, and the hosts GitHub Actions couldn't reach in `hosts.json`), and `wrangler.jsonc`, copied from [`deploy/`](deploy/) on `main`, which tells Cloudflare what to serve.
+The `publish` branch is written only by the workflow, plus by `npm run seed:upload`, which adds a full IPA read to `_state/`. It holds the public site in `site/` (`index.html`, `index.json`, `sources/`, `icons/`), an internal `_state/` folder, which is never served (the IPA facts store, the Variant registry, and the hosts GitHub Actions couldn't reach in `hosts.json`), and `wrangler.jsonc`, copied from [`deploy/`](deploy/) on `main`, which tells Cloudflare what to serve.
 
 ## Running it
 
@@ -113,7 +114,7 @@ The site is a static-assets Worker named `ipa-sources`, built by Cloudflare's Wo
 3. In *Settings → Build → Branch control*, set the production branch to `publish` and turn off preview builds, so pushes to `main` don't build.
 4. In *Settings → Domains & Routes*, add the custom domain `ipa-sources.aadityajain.dev`. A new custom domain can show an error for a few minutes while Cloudflare issues its certificate.
 
-Every push to `publish` deploys: the daily workflow, and `npm run seed:upload`. Workers static assets allow 20,000 files and 25 MiB per file on the free plan; there are 35 files, and the largest Source File is about 11 MB.
+Every push to `publish` deploys: the daily workflow, and `npm run seed:upload`. Workers static assets allow 20,000 files and 25 MiB per file on the free plan; there are about 270 files, and the largest Source File is about 11 MB.
 
 ### Custom domain
 

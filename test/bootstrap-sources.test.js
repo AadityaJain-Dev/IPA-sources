@@ -22,7 +22,7 @@ test('proposeSources drafts Telegram, repository and known Sources, and skips ap
   assert.deepEqual(bySlug['apptesters-ipa-repo'].match, [{ github: 'apptesters-org/AppTesters_Repo' }]);
   assert.equal(bySlug['apptesters-ipa-repo'].website, 'https://github.com/apptesters-org/AppTesters_Repo');
 
-  assert.equal(bySlug.fastsign.name, 'FastSign'); // known name, even with a single Entry
+  assert.equal(bySlug.fastsign, undefined); // left out on purpose: a single Entry is not enough to be a Source
   assert.equal(bySlug['cypwn-ipa-library'].kind, 'repository');
 
   // TubeVault has only 2 Entries for 1 app in the fixture: not enough to count as a Source.

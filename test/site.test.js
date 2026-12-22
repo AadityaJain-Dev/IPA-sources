@@ -4,7 +4,6 @@ import { buildIndex, renderIndexHTML, renderReport, renderSeedReport, escapeHTML
 
 const index = buildIndex({
   generatedAt: '2026-12-22T03:00:00.000Z',
-  aggregateURL: 'https://fastsign.dev/repo.json',
   entryCount: 16135,
   sources: [
     { slug: 'evil', name: '<img src=x onerror=alert(1)> "Evil"', kind: 'telegram', url: 'https://example.github.io/x/sources/evil.json', apps: 3, entries: 5, unverified: 1, extra: 'dropped' },
@@ -13,7 +12,7 @@ const index = buildIndex({
 });
 
 test('index.json has the run summary and one record per Source', () => {
-  assert.deepEqual(index.aggregate, { url: 'https://fastsign.dev/repo.json', entries: 16135 });
+  assert.deepEqual(index.aggregate, { entries: 16135 });
   assert.deepEqual(Object.keys(index.sources[0]), ['slug', 'name', 'kind', 'url', 'apps', 'entries', 'unverified']);
 });
 
@@ -21,6 +20,7 @@ test('index.html escapes Source text and loads nothing external', () => {
   const html = renderIndexHTML(index);
   assert.ok(!html.includes('<img'), 'no injected markup');
   assert.ok(html.includes('&lt;img src=x onerror=alert(1)&gt; &quot;Evil&quot;'));
+  assert.ok(!/fastsign|Gigantic/i.test(html), 'no Aggregate Repo branding');
   assert.ok(!/(?:src|href)=["']?https?:/i.test(html), 'no external assets');
   assert.match(html, /Content-Security-Policy/);
   assert.match(html, /value="https:\/\/example\.github\.io\/x\/sources\/evil\.json"/);
