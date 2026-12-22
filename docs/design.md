@@ -68,7 +68,7 @@ It must work in every common **Store**: AltStore, SideStore, Feather, Ksign, Bar
 - `trust.json` on `main`, maintained by the maintainer: one object keyed by `slug`, for example `{ "ipavault": { "level": "trusted" }, "glesign": { "level": "caution", "reason": "…" } }`.
 - `level` is `trusted`, `standard` or `caution`. `caution` needs a one-line `reason`; the other levels take none.
 - A **Source** not listed is `standard`, so new **Developer Sources** and **Unclassified** start there. Levels are never computed from data.
-- Every **Source** in `sources.json` started as `trusted`; the maintainer reassigns levels later.
+- Every **Source** in `sources.json` started as `trusted`. On 2026-12-22 the maintainer regraded them from community listings (FMHY, AltStore's trusted-sources page, awesome-altstore, project sites): `trusted` for first-party developer hosts and clearly recommended catalogs, `standard` for the rest. Reviewed **Sources** are listed explicitly, even at `standard`.
 - A missing or unknown level, a `caution` without a reason or a reason on another level stops the build before the site is written. A listed `slug` that matches no **Source** is named in the run report.
 
 ## Source icons
