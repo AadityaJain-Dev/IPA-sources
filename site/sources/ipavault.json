@@ -12,6 +12,75 @@
   "news": [],
   "apps": [
     {
+      "name": "Recon Bolt Revived (No Plugins)",
+      "bundleIdentifier": "com.dtl21.Recon-Bolt.revived-no-plugins",
+      "bundleID": "com.dtl21.Recon-Bolt.revived-no-plugins",
+      "developerName": "@ipavault",
+      "subtitle": "Recon Bolt Revived is a utility app that adds 12 interactive widgets for your Home and Lock Screen, giving you quick access to controls and…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.dtl21.Recon-Bolt\n• Size: 120 MB\n──────────\nRecon Bolt Revived is a utility app that adds 12 interactive widgets for your Home and Lock Screen, giving you quick access to controls and information without opening the app.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2072.png",
+      "icon": "https://fastsign.dev/tg-icon/ipavault/2072.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.6.1",
+          "buildVersion": "261",
+          "date": "2026-12-22",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/ipavault/2072-Recon%20Bolt%20Revived%202.6.1%20%28No%20Plugins%29.ipa",
+          "size": 120458351,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.dtl21.Recon-Bolt\n• Size: 120 MB\n──────────\nRecon Bolt Revived is a utility app that adds 12 interactive widgets for your Home and Lock Screen, giving you quick access to controls and…"
+        },
+        {
+          "version": "2.6",
+          "buildVersion": "260",
+          "date": "2026-12-15",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/ipavault/1914-Recon%20Bolt%20Revived%202.6%20No%20Plugins.ipa",
+          "size": 118769055,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.dtl21.Recon-Bolt\n• Size: 119 MB\n──────────\nRecon Bolt Revived is a companion app for Valorant players, offering match stats, MMR history, daily store and Night Market rotations with…"
+        }
+      ],
+      "version": "2.6.1",
+      "versionDate": "2026-12-22",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.dtl21.Recon-Bolt\n• Size: 120 MB\n──────────\nRecon Bolt Revived is a utility app that adds 12 interactive widgets for your Home and Lock Screen, giving you quick access to controls and…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/ipavault/2072-Recon%20Bolt%20Revived%202.6.1%20%28No%20Plugins%29.ipa",
+      "size": 120458351,
+      "minOSVersion": "16.0",
+      "fullDate": "20261222000000",
+      "type": 1
+    },
+    {
+      "name": "GoldenNugget (v10.1.1)",
+      "bundleIdentifier": "com.goldenshq.goldennuggetmobile",
+      "bundleID": "com.goldenshq.goldennuggetmobile",
+      "developerName": "@ipavault",
+      "subtitle": "GoldenNugget is a device customization tool that lets you set animated wallpapers and disable background daemons. On Windows or Linux, install the…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (GoldenNuggetRunWidget)\n• Devices: iPhone · Minimum iOS 26.0\n• Installs as: com.goldenshq.goldennuggetmobile\n• Size: 10 MB\n──────────\nGoldenNugget is a device customization tool that lets you set animated wallpapers and disable background daemons. On Windows or Linux, install the required dependencies first before using it.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2068.png",
+      "icon": "https://fastsign.dev/tg-icon/ipavault/2068.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "10.1",
+          "buildVersion": "15",
+          "date": "2026-12-22",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/ipavault/2068-GoldenNuggetMobile%2010.1.1.ipa",
+          "size": 10095765,
+          "minOSVersion": "26.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (GoldenNuggetRunWidget)\n• Devices: iPhone · Minimum iOS 26.0\n• Installs as: com.goldenshq.goldennuggetmobile\n• Size: 10 MB\n──────────\nGoldenNugget is a device customization tool that lets you set animated wallpapers and disable background daemons. On Windows or Linux, install the…"
+        }
+      ],
+      "version": "10.1",
+      "versionDate": "2026-12-22",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (GoldenNuggetRunWidget)\n• Devices: iPhone · Minimum iOS 26.0\n• Installs as: com.goldenshq.goldennuggetmobile\n• Size: 10 MB\n──────────\nGoldenNugget is a device customization tool that lets you set animated wallpapers and disable background daemons. On Windows or Linux, install the…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/ipavault/2068-GoldenNuggetMobile%2010.1.1.ipa",
+      "size": 10095765,
+      "minOSVersion": "26.0",
+      "fullDate": "20261222000000",
+      "type": 1
+    },
+    {
       "name": "Renovate AI",
       "bundleIdentifier": "app.renovateai",
       "bundleID": "app.renovateai",
@@ -867,36 +936,6 @@
       "type": 1
     },
     {
-      "name": "GoldenNugget",
-      "bundleIdentifier": "com.goldenshq.goldennuggetmobile",
-      "bundleID": "com.goldenshq.goldennuggetmobile",
-      "developerName": "@ipavault",
-      "subtitle": "GoldenNugget is a device customization tool that lets you set animated wallpapers and disable background daemons. On Windows or Linux, install the…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (GoldenNuggetRunWidget)\n• Devices: iPhone · Minimum iOS 26.0\n• Installs as: com.goldenshq.goldennuggetmobile\n• Size: 10 MB\n──────────\nGoldenNugget is a device customization tool that lets you set animated wallpapers and disable background daemons. On Windows or Linux, install the required dependencies first before using it.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2019.png",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/2019.png",
-      "tintColor": "000000",
-      "versions": [
-        {
-          "version": "10.1",
-          "buildVersion": "15",
-          "date": "2026-12-20",
-          "downloadURL": "https://fastsign.dev/d/pjdn5amu/ipavault/2019-GoldenNuggetMobile%2010.1.ipa",
-          "size": 10044632,
-          "minOSVersion": "26.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (GoldenNuggetRunWidget)\n• Devices: iPhone · Minimum iOS 26.0\n• Installs as: com.goldenshq.goldennuggetmobile\n• Size: 10 MB\n──────────\nGoldenNugget is a device customization tool that lets you set animated wallpapers and disable background daemons. On Windows or Linux, install the…"
-        }
-      ],
-      "version": "10.1",
-      "versionDate": "2026-12-20",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (GoldenNuggetRunWidget)\n• Devices: iPhone · Minimum iOS 26.0\n• Installs as: com.goldenshq.goldennuggetmobile\n• Size: 10 MB\n──────────\nGoldenNugget is a device customization tool that lets you set animated wallpapers and disable background daemons. On Windows or Linux, install the…",
-      "downloadURL": "https://fastsign.dev/d/pjdn5amu/ipavault/2019-GoldenNuggetMobile%2010.1.ipa",
-      "size": 10044632,
-      "minOSVersion": "26.0",
-      "fullDate": "20261220000000",
-      "type": 1
-    },
-    {
       "name": "Spotify (Vitrine 1.0.0)",
       "bundleIdentifier": "com.spotify.client",
       "bundleID": "com.spotify.client",
@@ -1368,7 +1407,7 @@
       "type": 1
     },
     {
-      "name": "GoldenNugget (No Plugins)",
+      "name": "GoldenNugget (goldennugget)",
       "bundleIdentifier": "com.goldenshq.goldennuggetmobile.goldennugget",
       "bundleID": "com.goldenshq.goldennuggetmobile.goldennugget",
       "developerName": "@ipavault",
@@ -1941,36 +1980,6 @@
       "type": 1
     },
     {
-      "name": "Recon Bolt Revived (no plugins)",
-      "bundleIdentifier": "com.dtl21.Recon-Bolt.revived-no-plugins",
-      "bundleID": "com.dtl21.Recon-Bolt.revived-no-plugins",
-      "developerName": "@ipavault",
-      "subtitle": "Recon Bolt Revived is a companion app for Valorant players, offering match stats, MMR history, daily store and Night Market rotations with…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.dtl21.Recon-Bolt\n• Size: 119 MB\n──────────\nRecon Bolt Revived is a companion app for Valorant players, offering match stats, MMR history, daily store and Night Market rotations with notifications, loadout presets, crosshairs, and live match tracking. This build ships without plugins.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/1914.png",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/1914.png",
-      "tintColor": "000000",
-      "versions": [
-        {
-          "version": "2.6",
-          "buildVersion": "260",
-          "date": "2026-12-15",
-          "downloadURL": "https://fastsign.dev/d/pjdn5amu/ipavault/1914-Recon%20Bolt%20Revived%202.6%20No%20Plugins.ipa",
-          "size": 118769055,
-          "minOSVersion": "16.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.dtl21.Recon-Bolt\n• Size: 119 MB\n──────────\nRecon Bolt Revived is a companion app for Valorant players, offering match stats, MMR history, daily store and Night Market rotations with…"
-        }
-      ],
-      "version": "2.6",
-      "versionDate": "2026-12-15",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.dtl21.Recon-Bolt\n• Size: 119 MB\n──────────\nRecon Bolt Revived is a companion app for Valorant players, offering match stats, MMR history, daily store and Night Market rotations with…",
-      "downloadURL": "https://fastsign.dev/d/pjdn5amu/ipavault/1914-Recon%20Bolt%20Revived%202.6%20No%20Plugins.ipa",
-      "size": 118769055,
-      "minOSVersion": "16.0",
-      "fullDate": "20261215000000",
-      "type": 1
-    },
-    {
       "name": "TikTok (Infinitok 1.1.0)",
       "bundleIdentifier": "com.zhiliaoapp.musically",
       "bundleID": "com.zhiliaoapp.musically",
@@ -2310,7 +2319,7 @@
       "type": 1
     },
     {
-      "name": "GoldenNugget (No Plugins) 2",
+      "name": "GoldenNugget",
       "bundleIdentifier": "com.awesomenull.goldennugget",
       "bundleID": "com.awesomenull.goldennugget",
       "developerName": "@ipavault",

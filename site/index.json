@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-22T06:54:17.309Z",
+  "generatedAt": "2026-12-22T07:11:49.175Z",
   "aggregate": {
     "url": "https://fastsign.dev/repo.json",
-    "entries": 16156
+    "entries": 16157
   },
   "sources": [
     {
@@ -83,7 +83,7 @@
       "kind": "telegram",
       "url": "https://ipa-sources.aadityajain.dev/sources/ipavault.json",
       "apps": 60,
-      "entries": 205,
+      "entries": 207,
       "unverified": 0
     },
     {
@@ -299,7 +299,7 @@
       "kind": "mixed",
       "url": "https://ipa-sources.aadityajain.dev/sources/unclassified.json",
       "apps": 249,
-      "entries": 273,
+      "entries": 272,
       "unverified": 9
     }
   ]

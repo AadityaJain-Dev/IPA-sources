@@ -34733,7 +34733,8 @@
           },
           "none|noext": {
             "entries": [
-              "https://fastsign.dev/d/pjdn5amu/ipavault/1914-Recon%20Bolt%20Revived%202.6%20No%20Plugins.ipa"
+              "https://fastsign.dev/d/pjdn5amu/ipavault/1914-Recon%20Bolt%20Revived%202.6%20No%20Plugins.ipa",
+              "https://fastsign.dev/d/pjdn5amu/ipavault/2072-Recon%20Bolt%20Revived%202.6.1%20%28No%20Plugins%29.ipa"
             ],
             "id": "com.dtl21.Recon-Bolt.revived-no-plugins"
           }
@@ -34774,7 +34775,7 @@
         "variants": {
           "none|ext": {
             "entries": [
-              "https://fastsign.dev/d/pjdn5amu/ipavault/2019-GoldenNuggetMobile%2010.1.ipa"
+              "https://fastsign.dev/d/pjdn5amu/ipavault/2068-GoldenNuggetMobile%2010.1.1.ipa"
             ],
             "id": "com.goldenshq.goldennuggetmobile"
           },
@@ -55733,7 +55734,7 @@
           },
           "enmity|ext": {
             "entries": [
-              "https://github.com/enmity-mod/tweak/releases/download/v2.2.6/Enmity.ipa"
+              "https://github.com/enmity-mod/tweak/releases/latest/download/Enmity.ipa"
             ],
             "id": "com.hammerandchisel.discord"
           }

@@ -2644,8 +2644,8 @@
       "developerName": "XITRIX",
       "subtitle": "iTorrent is a torrent client for iOS with Files app support, background downloads, magnet link and Share menu adding, and Live Activity progress in…",
       "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ProgressWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.xitrix.iTorrent2\n• Size: 25 MB\n──────────\niTorrent is a torrent client for iOS with Files app support, background downloads, magnet link and Share menu adding, and Live Activity progress in the Dynamic Island. It also offers sequential downloads for streaming in VLC, RSS feeds, and a built-in WebDAV server.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iTorrent/icon.webp",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iTorrent/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/icon.png",
+      "icon": "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/icon.png",
       "tintColor": "000000",
       "versions": [
         {
@@ -5523,15 +5523,15 @@
       "developerName": "Enmity Team",
       "subtitle": "A modified Discord client built on Vencord that adds a plugin system for customizing the app, with many Enmity plugins also available. Enmity themes…",
       "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Enmity\n• Extensions: 4 (BroadcastUpload, LockscreenWidget, NotificationService…)\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: com.hammerandchisel.discord\n• Size: 101 MB\n──────────\nA modified Discord client built on Vencord that adds a plugin system for customizing the app, with many Enmity plugins also available. Enmity themes can be imported, though expect some interface glitches when doing so.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
-      "iconURL": "https://files.enmity.app/icon-altstore.png",
-      "icon": "https://files.enmity.app/icon-altstore.png",
+      "iconURL": "https://enmity-mod.github.io/repo/CydiaIcon@3x.png",
+      "icon": "https://enmity-mod.github.io/repo/CydiaIcon@3x.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "261.0",
           "buildVersion": "69368",
           "date": "2025-01-08",
-          "downloadURL": "https://github.com/enmity-mod/tweak/releases/download/v2.2.6/Enmity.ipa",
+          "downloadURL": "https://github.com/enmity-mod/tweak/releases/latest/download/Enmity.ipa",
           "size": 101315549,
           "minOSVersion": "15.1",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Enmity\n• Extensions: 4 (BroadcastUpload, LockscreenWidget, NotificationService…)\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: com.hammerandchisel.discord\n• Size: 101 MB\n──────────\nA modified Discord client built on Vencord that adds a plugin system for customizing the app, with many Enmity plugins also available. Enmity themes…"
@@ -5540,7 +5540,7 @@
       "version": "261.0",
       "versionDate": "2025-01-08",
       "versionDescription": "✔ Verified from the IPA\n• Tweaks: Enmity\n• Extensions: 4 (BroadcastUpload, LockscreenWidget, NotificationService…)\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: com.hammerandchisel.discord\n• Size: 101 MB\n──────────\nA modified Discord client built on Vencord that adds a plugin system for customizing the app, with many Enmity plugins also available. Enmity themes…",
-      "downloadURL": "https://github.com/enmity-mod/tweak/releases/download/v2.2.6/Enmity.ipa",
+      "downloadURL": "https://github.com/enmity-mod/tweak/releases/latest/download/Enmity.ipa",
       "size": 101315549,
       "minOSVersion": "15.1",
       "fullDate": "20250108000000",
