@@ -13,7 +13,8 @@ import { inspect, realClock, hostKey } from './inspector.js';
 import { loadHostState, saveHostState, internetCheck, HOSTS_FILE } from './host-state.js';
 import { loadRegistry, saveRegistry, groupVariants, validateOverrides, resolveEntry } from './variants.js';
 import { buildSourceFile } from './source-file.js';
-import { buildIndex, renderIndexHTML, renderReport } from './site.js';
+import { buildIndex, renderReport } from './site.js';
+import { writePage } from './page/write.js';
 
 export const STATE_DIR = '_state';
 /** The public site inside the publish folder; Cloudflare serves only this folder, never `_state/`. */
@@ -187,7 +188,7 @@ export async function runBuild({ config, out, sourcesFile, trustFile = {}, aggre
   const generatedAt = now().toISOString();
   const index = buildIndex({ generatedAt, entryCount, sources: records });
   writeJSON(join(site, 'index.json'), index);
-  writeFileSync(join(site, 'index.html'), renderIndexHTML(index));
+  await writePage(site, index);
   if (deployDir) {
     for (const name of readdirSync(deployDir)) copyFileSync(join(deployDir, name), join(out, name));
   }

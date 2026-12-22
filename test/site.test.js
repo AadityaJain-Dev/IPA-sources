@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { buildIndex, renderIndexHTML, renderReport, renderSeedReport, escapeHTML, escapeMarkdown } from '../src/site.js';
+import { buildIndex, renderReport, renderSeedReport, escapeHTML, escapeMarkdown } from '../src/site.js';
 
 const index = buildIndex({
   generatedAt: '2026-12-22T03:00:00.000Z',
@@ -14,21 +14,6 @@ const index = buildIndex({
 test('index.json has the run summary and one record per Source', () => {
   assert.deepEqual(index.aggregate, { entries: 16135 });
   assert.deepEqual(Object.keys(index.sources[0]), ['slug', 'name', 'kind', 'url', 'apps', 'entries', 'unverified', 'trust', 'cautionReason', 'icon']);
-});
-
-test('index.html escapes Source text and loads nothing external', () => {
-  const html = renderIndexHTML(index);
-  assert.ok(!html.includes('<img'), 'no injected markup');
-  assert.ok(html.includes('&lt;img src=x onerror=alert(1)&gt; &quot;Evil&quot;'));
-  assert.ok(!/fastsign|Gigantic/i.test(html), 'no Aggregate Repo branding');
-  assert.ok(!/(?:src|href)=["']?https?:/i.test(html), 'no external assets');
-  assert.match(html, /Content-Security-Policy/);
-  assert.match(html, /value="https:\/\/example\.github\.io\/x\/sources\/evil\.json"/);
-  assert.match(html, /Bundle Identifier Check/);
-  assert.match(html, /Unclassified<\/strong> mixes/);
-  assert.match(html, /<strong>Developer<\/strong> Source/);
-  assert.match(html, /2026-12-22 03:00 UTC/);
-  assert.match(html, /urls\.join\('\\n'\)/, 'the newline survives into the page script');
 });
 
 test('the report lists what needs attention, escaped', () => {

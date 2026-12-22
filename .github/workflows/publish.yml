@@ -28,6 +28,9 @@ jobs:
         with:
           node-version-file: .nvmrc
 
+      - name: Install the packages (Tailwind and the icons)
+        run: npm ci
+
       - name: Test
         run: npm test
 

@@ -266,7 +266,8 @@ At the top of each description:
 ## Outputs on the `publish` branch
 
 ```
-site/index.html            list of Sources, checkboxes, bulk-import text, Store compatibility notes
+site/index.html            list of Sources, filters, checkboxes, bulk-import text, Store compatibility notes
+site/styles.css, app.js, logic.js, favicon.svg   the page's stylesheet (compiled by Tailwind), scripts and tab icon
 site/index.json            run summary + one record per Source
 site/sources/<slug>.json   one Source File per Source (including github-<owner>.json and unclassified.json)
 site/icons/<slug>.png|jpg  one icon per Source (Developer Sources: a copy of their GitHub avatar)
@@ -278,13 +279,18 @@ _state/hosts.json        hosts unreachable from GitHub Actions, with the date of
 
 - Only `site/` is served (the Worker's `assets.directory`). `_state/` is internal and never deployed. A build writes `sources/` and `icons/` from nothing, so a removed **Source** disappears. A build removes the `index.html`, `index.json` and `sources/` that builds before the move left at the root; the sanity check reads the old root `index.json` once if `site/index.json` does not exist yet.
 - `index.json` contains `generatedAt`, the **Aggregate Repo**'s **Entry** count, and per **Source**: `slug`, `name`, `kind`, `url`, `apps` (**Variants**), `entries`, `unverified`, `trust` (the **Trust Level**), `cautionReason` (`null` unless Caution), `icon` (the published icon's path relative to the site root, such as `icons/ipavault.jpg`; `null` for a **Source** with no published icon).
-- `index.html` (static, no build step):
-  - a table of **Sources** with name, kind, app and **Entry** counts, and URL with a copy button
-  - a checkbox per **Source**, building a one-URL-per-line list for BariStore's bulk import (up to 500 per import)
-  - the **Store** compatibility notes
-  - **Sources** in `index.json` order: `sources.json`'s own, then **Developer Sources** by name, then **Unclassified**
-  - a note on what a **Developer Source** is, and that **Unclassified** mixes **Sources**
-  - the last update time
+- `index.html` (static; every row is written into the HTML, so it needs no data request). Decided in [index-redesign](../index-redesign/spec.md). Light theme, for a first-time visitor:
+  - a short introduction, three steps, and a card defining **Source**, Apps, Versions (the **Entry** count), Unverified, Developer, Mixed and the **Trust Levels**
+  - a table of **Sources**: checkbox, icon and name, **Trust Level** (Trusted green, Caution amber with its reason under the name, Standard unlabelled), type, apps, versions, unverified, URL with a copy button. Below 1024 px each row becomes a card and a "Sort by" list replaces the column headers
+  - the Unverified pill is green at 0, red at the highest count of all **Sources** (filters don't change it), amber between
+  - default order: **Trusted** first, then the rest, each by app count, highest first; **Unclassified** is last under every sort. A header click sorts, the next reverses, the third returns to the default
+  - filters: type (Telegram, Repository, Website, Developer, Mixed; none pressed shows all), "Trusted only", "No unverified only", minimum apps and versions, and a search over name and URL. A search without a `/` looks at the URL's file name only, because every URL starts the same
+  - the filters and the sort are kept in the URL hash
+  - "Select all" ticks the rows shown; rows hidden by a filter stay ticked and the count says how many are hidden. "Clear selection" unticks everything. The ticked URLs form a one-per-line list for BariStore's bulk import (up to 500 per import), with a floating "Copy list" button while the list is out of view
+  - the **Store** compatibility notes, a note on what a **Developer Source** is and that **Unclassified** mixes **Sources**, the **Entry** count and the last update time
+  - subtle hover and fade effects, off under `prefers-reduced-motion`
+  - no request to another site: the Content-Security-Policy is `default-src 'none'` plus `'self'` for the stylesheet, scripts and images, and nothing is inline. Every third-party string is escaped
+- The page's code is in `src/page/`. The build compiles `page.css` with Tailwind into `site/styles.css`, copies `client.js` (as `app.js`) and `logic.js` (filtering, sorting and the hash, also used to write the rows), and writes `favicon.svg`. Icons come from `lucide-static` and are written into the HTML.
 - **Run report**: GitHub step summary plus a workflow artifact. It lists:
   - slugs in `trust.json` that match no **Source**
   - unknown **Download Origins**
@@ -313,7 +319,7 @@ _state/hosts.json        hosts unreachable from GitHub Actions, with the date of
   1. check out `main`
   2. check out `publish` into a work folder (create it as an orphan branch if it does not exist)
   3. set up Node 22
-  4. `npm test`
+  4. `npm ci`, then `npm test`
   5. build into the work folder
   6. upload the raw `repo.json` and the report as artifacts (14-day retention)
   7. commit and push to `publish` if anything changed
@@ -342,7 +348,7 @@ _state/hosts.json        hosts unreachable from GitHub Actions, with the date of
 
 ## Code and tests
 
-- Node ≥ 22, ES modules, **no npm dependencies** (built-in `fetch`, `zlib`, `node:test`).
+- Node ≥ 22, ES modules. The pipeline uses built-ins only (`fetch`, `zlib`, `node:test`). The index page adds development dependencies: `tailwindcss` and `@tailwindcss/cli` (the stylesheet) and `lucide-static` (icons), installed with `npm ci` from `package-lock.json`.
 - Modules (`src/`), each testable without the network:
   - aggregate fetch and sanity check
   - **Source** classification
@@ -355,6 +361,7 @@ _state/hosts.json        hosts unreachable from GitHub Actions, with the date of
   - **Trust Levels**
   - **Facts Summary**
   - index and report writers
+  - the index page (its HTML, and filtering, sorting and the URL hash)
   - IPA inspector with backoff (network behind an injectable fetch)
 - Tests run against a small hand-made `repo.json` fixture plus tiny zip and plist fixtures. Together they cover:
   - several **Sources** and an unknown origin
