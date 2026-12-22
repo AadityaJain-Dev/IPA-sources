@@ -17,8 +17,16 @@ The person or team named in an **Entry**'s `developerName`; sometimes the **Sour
 _Avoid_: source, author
 
 **Entry**:
-One item in the **Aggregate Repo**'s app list; it describes exactly one version of one app.
+One item in the **Aggregate Repo**'s app list; it describes exactly one version of one app. Visitors to the public page see **Entries** counted as "versions".
 _Avoid_: app (one app can have many **Entries**), IPA
+
+**Unverified**:
+Said of an **Entry** whose IPA, or the details file inside it, has not been read, so its facts are only what the **Source** says.
+_Avoid_: not checked, unsafe
+
+**Trust Level**:
+The maintainer's hand-given rating of a **Source**: Trusted, Standard or Caution. Never worked out from data.
+_Avoid_: popularity, safety score
 
 **App**:
 All **Entries** in one **Source** that share a bundle identifier; a **Store** treats them as a single app with a list of versions.
