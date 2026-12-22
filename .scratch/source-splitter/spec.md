@@ -240,7 +240,7 @@ _state/variants.json     Variant registry (internal)
 _state/hosts.json        hosts unreachable from GitHub Actions, with the date of their next check (internal)
 ```
 
-- Only `site/` is served (Cloudflare Pages build output directory). `_state/` is internal and never deployed. A build removes the `index.html`, `index.json` and `sources/` that builds before the move left at the root; the sanity check reads the old root `index.json` once if `site/index.json` does not exist yet.
+- Only `site/` is served (the Worker's `assets.directory`). `_state/` is internal and never deployed. A build removes the `index.html`, `index.json` and `sources/` that builds before the move left at the root; the sanity check reads the old root `index.json` once if `site/index.json` does not exist yet.
 - `index.json` contains `generatedAt`, the **Aggregate Repo** URL and **Entry** count, and per **Source**: `slug`, `name`, `kind`, `url`, `apps` (**Variants**), `entries`, `unverified`.
 - `index.html` (static, no build step):
   - a table of **Sources** with name, kind, app and **Entry** counts, and URL with a copy button
@@ -279,7 +279,7 @@ _state/hosts.json        hosts unreachable from GitHub Actions, with the date of
   6. upload the raw `repo.json` and the report as artifacts (14-day retention)
   7. commit and push to `publish` if anything changed
 - The repo is public, so Actions minutes are free. A job can run at most 6 h. The per-run IPA budget keeps daily runs to minutes.
-- Cloudflare Pages deploys the `publish` branch on every push: production branch `publish`, no build command, build output directory `site`, preview branches off. Custom domain `ipa-sources.aadityajain.dev`, added through the Pages dashboard (Cloudflare's docs warn that a hand-made CNAME fails with 522). Free plan: 500 builds a month, 20,000 files, 25 MiB per file.
+- Cloudflare serves the site as a static-assets Worker named `ipa-sources` (Cloudflare recommends Workers over Pages for new Git-connected sites). Workers Builds deploys the `publish` branch on every push: production branch `publish`, preview builds off, no build command, deploy command `npx wrangler deploy`. `deploy/wrangler.jsonc` on `main` (`name`, `compatibility_date`, `assets.directory: ./site`, no `main` script) is copied to the root of `publish` by every build; `name` must match the Worker's name. Custom domain `ipa-sources.aadityajain.dev`. Free plan: 20,000 files, 25 MiB per file.
 
 ## Commands
 

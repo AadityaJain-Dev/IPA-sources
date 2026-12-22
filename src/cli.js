@@ -103,7 +103,7 @@ const COMMANDS = {
     const printer = progressPrinter(err);
     try {
       const result = await runBuild({
-        config, out: resolve(values.out), sourcesFile, aggregateFile: values.aggregate, budget,
+        config, out: resolve(values.out), sourcesFile, aggregateFile: values.aggregate, budget, deployDir: join(ROOT, 'deploy'),
         saveAggregate: values['save-aggregate'], recheckHosts: values['recheck-hosts'], stopSignal: signals.graceful, hardSignal: signals.hard,
         log: printer.log, onProgress: printer.onProgress,
       });

@@ -2,7 +2,7 @@
 
 Splits **Alan's Gigantic Repo** ([fastsign.dev](https://fastsign.dev), `repo.json`) into **one source per upstream Source**: one per Telegram channel, app repository or website. Your sideloading app then shows who really publishes each app, and you add only the Sources you trust. Every build also gets a short **Facts Summary**, read from the IPA itself: its tweaks, extensions, supported devices, minimum iOS, real bundle ID and size.
 
-The files are rebuilt every day by GitHub Actions and published to the `publish` branch. Cloudflare Pages serves its `site/` folder at <https://ipa-sources.aadityajain.dev>.
+The files are rebuilt every day by GitHub Actions and published to the `publish` branch. A Cloudflare Worker serves its `site/` folder as static files at <https://ipa-sources.aadityajain.dev>.
 
 > **Status:** running. The first full IPA read finished on 2026-12-22 (18,135 IPAs read), and the workflow updates every Source daily. The design record is [`.scratch/source-splitter/spec.md`](.scratch/source-splitter/spec.md).
 
@@ -63,10 +63,11 @@ The vocabulary is in [GLOSSARY.md](GLOSSARY.md). The reasons behind the big deci
 | `sources.json` | Source mapping, maintained by hand: slug, name, kind, matching rules, Variant overrides |
 | `src/`, `test/` | Code and tests (`npm test`) |
 | `.github/workflows/publish.yml` | Daily build and publish |
+| `deploy/wrangler.jsonc` | Cloudflare Worker config, copied to the `publish` branch root by every build |
 | `docs/` | ADRs, Store research, data notes, GitHub limits |
 | `.scratch/` | Design spec, open tickets and parked ideas (local issue tracker) |
 
-The `publish` branch is written only by the workflow, plus by `npm run seed:upload`, which adds a full IPA read to `_state/`. It holds the public site in `site/` (`index.html`, `index.json`, `sources/`) and an internal `_state/` folder, which is never served: the IPA facts store, the Variant registry, and the hosts GitHub Actions couldn't reach (`hosts.json`).
+The `publish` branch is written only by the workflow, plus by `npm run seed:upload`, which adds a full IPA read to `_state/`. It holds the public site in `site/` (`index.html`, `index.json`, `sources/`) an internal `_state/` folder, which is never served (the IPA facts store, the Variant registry, and the hosts GitHub Actions couldn't reach in `hosts.json`), and `wrangler.jsonc`, copied from [`deploy/`](deploy/) on `main`, which tells Cloudflare what to serve.
 
 ## Running it
 
@@ -103,14 +104,16 @@ The seed results are not in git on `main`, so move them through the `publish` br
 
 `hosts.json` is never moved: hosts that one network blocks are tried again on the other.
 
-### Setting up Cloudflare Pages
+### Setting up Cloudflare
 
-1. In the Cloudflare dashboard, go to *Workers & Pages*, create a Pages project and connect it to this GitHub repository.
-2. Set the production branch to `publish`. Leave the build command empty, and set the build output directory to `site`.
-3. Under *Settings → Build → Branch control*, set preview branches to *None*, so pushes to `main` and other branches don't deploy.
-4. Under *Custom domains*, add `ipa-sources.aadityajain.dev` through the dashboard. Don't add the CNAME record by hand: Cloudflare's docs say a hand-made record can fail with error 522.
+The site is a static-assets Worker named `ipa-sources`, built by Cloudflare's Workers Builds from the `publish` branch. [`deploy/wrangler.jsonc`](deploy/wrangler.jsonc) is copied to that branch's root on every build and tells Cloudflare to upload only `site/`.
 
-Every push to `publish` deploys: the daily workflow, and `npm run seed:upload`. That is about 30 of the free plan's 500 builds a month. Cloudflare Pages allows 20,000 files and 25 MiB per file; the largest Source File is about 11 MB.
+1. In the Cloudflare dashboard, go to *Workers & Pages* and create a Worker named `ipa-sources` connected to this GitHub repository. The name must match `name` in `deploy/wrangler.jsonc`, or the build fails.
+2. In the Worker's *Settings → Build*: leave the build command empty and keep the deploy command `npx wrangler deploy`.
+3. In *Settings → Build → Branch control*, set the production branch to `publish` and turn off preview builds, so pushes to `main` don't build.
+4. In *Settings → Domains & Routes*, add the custom domain `ipa-sources.aadityajain.dev`.
+
+Every push to `publish` deploys: the daily workflow, and `npm run seed:upload`. Workers static assets allow 20,000 files and 25 MiB per file on the free plan; there are 35 files, and the largest Source File is about 11 MB.
 
 ### Custom domain
 
