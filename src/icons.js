@@ -113,20 +113,22 @@ export function tilePNG(name, slug) {
 
 /**
  * Writes one icon per Source into `<site>/icons/`, replacing what was there: `<iconsDir>/<slug>.png|jpg`
- * when saved, else the file `avatars` holds for the slug, otherwise a tile. Returns a map of slug to published URL.
+ * when saved, else the file `avatars` holds for the slug, otherwise a tile. Returns a map of slug to
+ * { url, path }: the published URL, and the path relative to the site root.
  */
 export function publishIcons(sources, { iconsDir, site, baseURL, avatars = new Map() }) {
   const out = join(site, 'icons');
   rmSync(out, { recursive: true, force: true });
   mkdirSync(out, { recursive: true });
-  const urls = new Map();
+  const published = new Map();
   for (const [slug, source] of sources) {
     const saved = EXTENSIONS.map((ext) => `${slug}.${ext}`).find((name) => existsSync(join(iconsDir, name)));
     const from = saved ? join(iconsDir, saved) : avatars.get(slug);
     const file = saved ?? `${slug}${from ? extname(from) : '.png'}`;
     if (from) copyFileSync(from, join(out, file));
     else writeFileSync(join(out, file), tilePNG(source.name, slug));
-    urls.set(slug, `${baseURL}/icons/${file}`);
+    const path = `icons/${file}`;
+    published.set(slug, { url: `${baseURL}/${path}`, path });
   }
-  return urls;
+  return published;
 }

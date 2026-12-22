@@ -18,6 +18,10 @@ const html = renderIndexHTML(index);
 /** One Source's table row. */
 const row = (slug) => html.match(new RegExp(`<tr[^>]* data-slug="${slug}"[\\s\\S]*?</tr>`))[0];
 
+test('a second render gives the same page', () => {
+  assert.equal(renderIndexHTML(index), html);
+});
+
 test('the page escapes Source text and loads nothing external', () => {
   assert.ok(!html.includes('<img src=x'), 'no injected markup');
   assert.ok(!html.includes('<b>ads'), 'the caution reason is escaped');

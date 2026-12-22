@@ -96,6 +96,23 @@ test('only a real PNG or JPEG of a sensible size is accepted', async () => {
   for (const owner of owners) assert.deepEqual(icon(`github-${owner}.png`), tilePNG(owner, `github-${owner}`), owner);
 });
 
+test('redirects are followed to GitHub hosts only', async () => {
+  const { build, icon } = setup(['ok', 'away', 'plain']);
+  const to = (location) => () => new Response(null, { status: 302, headers: { location } });
+  const hosted = 'https://avatars.githubusercontent.com/u/1.png';
+  const elsewhere = 'https://evilgithubusercontent.com/u/2.png';
+  const insecure = 'http://avatars.githubusercontent.com/u/3.png';
+  const asked = await build({
+    [avatarURL('ok')]: to(hosted), [hosted]: picture('A'),
+    [avatarURL('away')]: to(elsewhere), [elsewhere]: picture('B'),
+    [avatarURL('plain')]: to(insecure), [insecure]: picture('C'),
+  });
+  assert.deepEqual(icon('github-ok.png'), picture('A'));
+  assert.deepEqual(icon('github-away.png'), tilePNG('away', 'github-away'));
+  assert.deepEqual(icon('github-plain.png'), tilePNG('plain', 'github-plain'));
+  assert.ok(asked.includes(hosted) && !asked.includes(elsewhere) && !asked.includes(insecure));
+});
+
 test('a host that asks to slow down is left alone for the rest of the run', async () => {
   const { build } = setup(['a1', 'b2', 'c3']);
   const limited = () => new Response('slow down', { status: 429 });

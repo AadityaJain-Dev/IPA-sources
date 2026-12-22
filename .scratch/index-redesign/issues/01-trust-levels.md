@@ -1,6 +1,6 @@
 # 01 Trust levels and page data
 
-Status: ready-for-agent
+Status: resolved
 Type: task
 Blocked by: none
 
@@ -14,3 +14,7 @@ Spec: [../spec.md](../spec.md), "Trust levels" and "Build" (the `index.json` fie
 ## Done when
 - `npm test` passes, with tests for the defaults, the rejected cases and the new fields.
 - The page itself is unchanged (ticket 03 redesigns it).
+
+## Comments
+
+`trust.json` lists the hand-picked Sources as `trusted`; `src/trust.js` loads and validates it, and `index.json` carries `trust`, `cautionReason` and `icon`. The Trust Level names, order and badges are declared in `src/page/logic.js`.

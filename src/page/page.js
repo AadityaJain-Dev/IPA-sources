@@ -2,13 +2,12 @@
 // without a data request; app.js only filters, sorts and selects them.
 // Source names and other text come from third parties: everything is escaped, and the page loads nothing external.
 import { escapeHTML } from '../site.js';
-import { DEFAULT_STATE, KIND_LABELS, sortSources, unverifiedTone } from './logic.js';
-import { icon, sprite } from './lucide.js';
+import { COLUMNS, DEFAULT_STATE, KIND_LABELS, TRUST_LEVELS, sortSources, unverifiedTone } from './logic.js';
+import { sprite } from './lucide.js';
 
 const POLICY = "default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'";
 
 const KIND_ICONS = { telegram: 'send', repository: 'package', website: 'globe', developer: 'code-xml', mixed: 'shuffle' };
-const TRUST = { trusted: { label: 'Trusted', icon: 'shield-check' }, caution: { label: 'Caution', icon: 'triangle-alert' } };
 
 /** The words shown to visitors. */
 const DEFINITIONS = [
@@ -27,12 +26,6 @@ const STORE_NOTES = [
   ['AltStore', 'Only the Variant that keeps the real bundle ID installs. The others fail with “bundle ID does not match”, and AltStore has no setting to skip that check.'],
 ];
 
-/** The sortable columns after the checkbox. */
-const COLUMNS = [
-  ['name', 'Source'], ['trust', 'Trust'], ['kind', 'Type'], ['apps', 'Apps'], ['entries', 'Versions'], ['unverified', 'Unverified'], ['url', 'Source URL'],
-];
-const NUMERIC = new Set(['apps', 'entries', 'unverified']);
-
 const count = (value) => Number(value).toLocaleString('en-US');
 
 function sourceIcon(source) {
@@ -40,16 +33,16 @@ function sourceIcon(source) {
   return `<span class="avatar initial" aria-hidden="true">${escapeHTML([...String(source.name)][0] ?? '?')}</span>`;
 }
 
-function row(source, highest) {
+function row(source, highest, icon) {
   const name = escapeHTML(source.name);
   const url = escapeHTML(source.url);
   // In two parts, so a narrow column shortens the host and keeps the file name, the part that differs.
   const file = source.url.slice(source.url.lastIndexOf('/'));
   const shortened = `<span>${escapeHTML(source.url.slice(0, -file.length))}</span><span>${escapeHTML(file)}</span>`;
   const kind = escapeHTML(KIND_LABELS[source.kind] ?? source.kind);
-  const trust = TRUST[source.trust];
+  const trust = TRUST_LEVELS[source.trust];
   const reason = source.trust === 'caution' && source.cautionReason ? `<span class="reason">${escapeHTML(source.cautionReason)}</span>` : '';
-  const badge = trust ? `<span class="badge badge-${source.trust}">${icon(trust.icon)}${trust.label}</span>` : '';
+  const badge = trust?.label ? `<span class="badge badge-${source.trust}">${icon(trust.icon)}${trust.label}</span>` : '';
   return `
         <tr data-slug="${escapeHTML(source.slug)}" data-name="${name}" data-kind="${escapeHTML(source.kind)}" data-trust="${escapeHTML(source.trust ?? 'standard')}" data-apps="${Number(source.apps)}" data-entries="${Number(source.entries)}" data-unverified="${Number(source.unverified)}">
           <td class="c-pick"><input type="checkbox" class="pick" value="${url}" aria-label="Select ${name}"></td>
@@ -68,8 +61,10 @@ export function renderIndexHTML(index, { title = 'IPA Sources' } = {}) {
   const sources = sortSources(index.sources, DEFAULT_STATE);
   const highest = Math.max(0, ...sources.map((s) => Number(s.unverified)));
 
-  const headers = COLUMNS.map(([key, label]) => `<th scope="col" class="h-${key}${NUMERIC.has(key) ? ' numeric' : ''}" data-column="${key}"><button type="button" class="sort" data-sort="${key}">${label}<span class="arrow" aria-hidden="true"></span></button></th>`).join('\n            ');
-  const sortOptions = COLUMNS.map(([key, label]) => `<option value="${key}">${label}</option>`).join('');
+  const badges = Object.values(TRUST_LEVELS).flatMap((level) => level.icon ?? []);
+  const { symbols, icon } = sprite([...badges, 'copy', ...Object.values(KIND_ICONS)]);
+  const headers = Object.entries(COLUMNS).map(([key, { label, numeric }]) => `<th scope="col" class="h-${key}${numeric ? ' numeric' : ''}" data-column="${key}"><button type="button" class="sort" data-sort="${key}">${label}<span class="arrow" aria-hidden="true"></span></button></th>`).join('\n            ');
+  const sortOptions = Object.entries(COLUMNS).map(([key, { label }]) => `<option value="${key}">${label}</option>`).join('');
   const kinds = Object.entries(KIND_LABELS).map(([kind, label]) => `<button type="button" class="chip" data-type="${kind}" aria-pressed="false">${icon(KIND_ICONS[kind])}${label}</button>`).join('\n          ');
   const definitions = DEFINITIONS.map(([symbol, term, meaning]) => `
         <div class="term"><span class="term-icon">${icon(symbol)}</span><div><dt>${escapeHTML(term)}</dt><dd>${escapeHTML(meaning)}</dd></div></div>`).join('');
@@ -89,7 +84,7 @@ export function renderIndexHTML(index, { title = 'IPA Sources' } = {}) {
 <script type="module" src="app.js"></script>
 </head>
 <body>
-${sprite(['shield-check', 'triangle-alert', 'copy', ...Object.values(KIND_ICONS)])}
+${symbols}
 <div class="wrap">
   <header class="hero fade-in">
     <span class="logo">${icon('package-open')}</span>
@@ -142,7 +137,7 @@ ${sprite(['shield-check', 'triangle-alert', 'copy', ...Object.values(KIND_ICONS)
             ${headers}
           </tr>
       </thead>
-      <tbody id="rows">${sources.map((source) => row(source, highest)).join('')}
+      <tbody id="rows">${sources.map((source) => row(source, highest, icon)).join('')}
       </tbody>
     </table>
     <p class="empty" id="empty" hidden>No source matches these filters.</p>

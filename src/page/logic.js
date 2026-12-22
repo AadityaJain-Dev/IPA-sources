@@ -1,19 +1,32 @@
 // Filtering, sorting and the URL hash of the index page. Pure: the build and the browser both load this file.
 
 export const KIND_LABELS = { telegram: 'Telegram', repository: 'Repository', website: 'Website', developer: 'Developer', mixed: 'Mixed' };
-const TRUST_RANK = { trusted: 0, standard: 1, caution: 2 };
-/** Each sortable column: its value in a Source, and the direction the first click gives. */
-const COLUMNS = {
-  name: { of: (s) => s.name, first: 'asc' },
-  trust: { of: (s) => TRUST_RANK[s.trust] ?? TRUST_RANK.standard, first: 'asc' },
-  kind: { of: (s) => KIND_LABELS[s.kind] ?? s.kind, first: 'asc' },
-  apps: { of: (s) => s.apps, first: 'desc' },
-  entries: { of: (s) => s.entries, first: 'desc' },
-  unverified: { of: (s) => s.unverified, first: 'desc' },
-  url: { of: (s) => s.url, first: 'asc' },
+/** The Trust Levels, best first. One with a label gets a badge. */
+export const TRUST_LEVELS = {
+  trusted: { label: 'Trusted', icon: 'shield-check' },
+  standard: {},
+  caution: { label: 'Caution', icon: 'triangle-alert' },
+};
+const trustRank = (level) => Object.keys(TRUST_LEVELS).indexOf(level);
+
+/**
+ * The sortable columns in table order: the header, the value in a Source, the direction the first click gives, and
+ * whether it holds a number.
+ */
+export const COLUMNS = {
+  name: { label: 'Source', of: (s) => s.name, first: 'asc' },
+  trust: { label: 'Trust', of: (s) => trustRank(Object.hasOwn(TRUST_LEVELS, s.trust) ? s.trust : 'standard'), first: 'asc' },
+  kind: { label: 'Type', of: (s) => KIND_LABELS[s.kind] ?? s.kind, first: 'asc' },
+  apps: { label: 'Apps', of: (s) => s.apps, first: 'desc', numeric: true },
+  entries: { label: 'Versions', of: (s) => s.entries, first: 'desc', numeric: true },
+  unverified: { label: 'Unverified', of: (s) => s.unverified, first: 'desc', numeric: true },
+  url: { label: 'Source URL', of: (s) => s.url, first: 'asc' },
 };
 
-export const DEFAULT_STATE = Object.freeze({ q: '', types: Object.freeze([]), trusted: false, verified: false, apps: 0, versions: 0, sort: null, dir: null });
+/** The default order: no column sorted. */
+export const NO_SORT = Object.freeze({ sort: null, dir: null });
+
+export const DEFAULT_STATE = Object.freeze({ q: '', types: Object.freeze([]), trusted: false, verified: false, apps: 0, versions: 0, ...NO_SORT });
 
 const compare = (a, b) => (typeof a === 'string' ? a.localeCompare(b, 'en', { sensitivity: 'base' }) : a - b);
 const unclassifiedLast = (a, b) => (a.slug === 'unclassified') - (b.slug === 'unclassified');
@@ -31,7 +44,7 @@ export function nextSort({ sort, dir }, column) {
   const { first } = COLUMNS[column];
   if (sort !== column) return { sort: column, dir: first };
   if (dir === first) return { sort: column, dir: first === 'asc' ? 'desc' : 'asc' };
-  return { sort: null, dir: null };
+  return NO_SORT;
 }
 
 export function matches(source, state) {

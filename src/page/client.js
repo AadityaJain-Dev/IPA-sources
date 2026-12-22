@@ -1,5 +1,5 @@
 // The index page's behaviour (published as app.js): filtering, sorting, the URL hash, selection and copying.
-import { DEFAULT_STATE, fromHash, matches, nextSort, sortSources, toHash, wholeNumber } from './logic.js';
+import { DEFAULT_STATE, NO_SORT, fromHash, matches, nextSort, sortSources, toHash, wholeNumber } from './logic.js';
 
 const $ = (selector) => document.querySelector(selector);
 const $$ = (selector) => [...document.querySelectorAll(selector)];
@@ -40,7 +40,7 @@ function showFilters() {
   for (const chip of chips) chip.setAttribute('aria-pressed', String(state.types.includes(chip.dataset.type)));
   $('#shown').textContent = `${number(visible)} of ${number(sources.length)} sources`;
   $('#empty').hidden = visible > 0;
-  $('#reset').hidden = toHash({ ...state, sort: null, dir: null }) === '';
+  $('#reset').hidden = toHash({ ...state, ...NO_SORT }) === '';
 }
 
 function showSort() {
@@ -74,6 +74,7 @@ function update(change) {
 
 async function copy(text, button, fallback) {
   const label = button.querySelector('span');
+  button.label ??= label.textContent; // before the first change, so a second click cannot save "Copied"
   try {
     await navigator.clipboard.writeText(text);
     label.textContent = 'Copied';
@@ -84,7 +85,7 @@ async function copy(text, button, fallback) {
   }
   clearTimeout(button.timer);
   button.timer = setTimeout(() => {
-    label.textContent = button === $('#copyall') || button === $('#dock-copy') ? 'Copy list' : 'Copy';
+    label.textContent = button.label;
     button.classList.remove('copied');
   }, 1600);
 }
@@ -107,7 +108,7 @@ $('#reset').addEventListener('click', () => {
   fillForm();
 });
 for (const button of $$('.sort')) button.addEventListener('click', () => update(nextSort(state, button.dataset.sort)));
-sortBy.addEventListener('change', () => update(sortBy.value ? nextSort({ sort: null, dir: null }, sortBy.value) : { sort: null, dir: null }));
+sortBy.addEventListener('change', () => update(sortBy.value ? nextSort(NO_SORT, sortBy.value) : NO_SORT));
 
 body.addEventListener('change', showSelection);
 body.addEventListener('click', (event) => {

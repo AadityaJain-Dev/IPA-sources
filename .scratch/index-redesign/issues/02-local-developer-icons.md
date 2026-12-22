@@ -1,6 +1,6 @@
 # 02 Publish Developer Source icons locally
 
-Status: ready-for-agent
+Status: resolved
 Type: task
 Blocked by: none
 
@@ -14,3 +14,7 @@ Spec: [../spec.md](../spec.md), "Icons".
 
 ## Done when
 - `npm test` passes, with tests that use a fake `fetch` (no network in tests).
+
+## Comments
+
+`src/avatars.js` caches avatars under `_state/avatars/` for a week and follows redirects to GitHub hosts only. After a slow-down answer no more are asked for in that run; `Retry-After` is not stored.

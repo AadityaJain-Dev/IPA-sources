@@ -1,8 +1,9 @@
 // Trust Levels: the maintainer's hand-given rating per Source, from trust.json (never worked out from data).
+import { TRUST_LEVELS } from './page/logic.js';
 
 export class TrustError extends Error {}
 
-const LEVELS = ['trusted', 'standard', 'caution'];
+const LEVELS = Object.keys(TRUST_LEVELS);
 const isObject = (value) => value !== null && typeof value === 'object' && !Array.isArray(value);
 
 /** Validates the parsed trust.json: { "<slug>": { "level": ..., "reason": ... } }. A reason goes with Caution only. */

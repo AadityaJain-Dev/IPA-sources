@@ -10,6 +10,7 @@ const MAX_BYTES = 1024 * 1024;
 const MIN_SIDE = 16;
 const MAX_SIDE = 1024;
 const TIMEOUT_MS = 15_000;
+const MAX_REDIRECTS = 3;
 const SLOW_DOWN = [403, 429, 503];
 /** After this many requests in a row with no usable answer, the rest wait for the next run. */
 const MAX_FAILURES_IN_A_ROW = 5;
@@ -43,6 +44,21 @@ function pictureType(data) {
     return whole && sensible(frame.width, frame.height) ? 'jpg' : null;
   }
   return null;
+}
+
+const onGitHub = ({ protocol, hostname }) => protocol === 'https:' && (hostname === 'github.com' || hostname.endsWith('.githubusercontent.com'));
+
+/** A GET that follows redirects to GitHub's own hosts only; any other redirect is returned as it came. */
+async function fetchFromGitHub(address, { fetch, headers, signal }) {
+  let url = new URL(address);
+  for (let hop = 0; ; hop += 1) {
+    const response = await fetch(url.href, { headers, signal, redirect: 'manual' });
+    const location = response.status >= 300 && response.status < 400 ? response.headers.get('location') : null;
+    const next = location && new URL(location, url);
+    if (!next || !onGitHub(next) || hop === MAX_REDIRECTS) return response;
+    await response.body?.cancel();
+    url = next;
+  }
 }
 
 /** The response body, or null when it is bigger than an avatar should be. */
@@ -88,7 +104,8 @@ export async function refreshAvatars(developers, { dir, fetch, userAgent, delayM
     if (asked) await clock.sleep(delayMs);
     asked = true;
     try {
-      const response = await fetch(`https://github.com/${encodeURIComponent(owner)}.png?size=256`, {
+      const response = await fetchFromGitHub(`https://github.com/${encodeURIComponent(owner)}.png?size=256`, {
+        fetch,
         headers: { 'user-agent': userAgent },
         signal: AbortSignal.timeout(TIMEOUT_MS),
       });

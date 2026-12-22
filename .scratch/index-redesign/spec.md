@@ -41,9 +41,17 @@ A small definitions card sits above the table, in plain language:
 - "Trusted only".
 - "No unverified only".
 - Minimum apps and minimum versions.
-- Search over **Source** name and URL. **Developers** credited on apps inside another **Source** are not searched.
+- Search over **Source** name and URL. A search without a `/` matches the **Source** name and the URL's file name only, because every URL starts the same; with a `/` it matches the whole URL. **Developers** credited on apps inside another **Source** are not searched.
 - The filter state is kept in the URL hash, so a filtered view can be shared.
 - "Select all" picks the rows shown. Rows hidden by a filter stay selected, and the count says how many are selected.
+
+### Small additions
+
+- A short introduction with three steps: find, tick and copy, paste into the **Store**.
+- A floating "Copy list" button while something is selected and the list is out of view.
+- "Reset filters", shown when a filter is set.
+- A "Sort by" control on narrow screens, where there are no column headers.
+- A favicon, served from `site/`.
 
 ### Kept
 

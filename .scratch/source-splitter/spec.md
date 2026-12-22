@@ -81,6 +81,7 @@ Each **Source File** has its own icon, so none borrows the **Aggregate Repo**'s.
 - A **Developer Source** is made by the build, so the build saves its picture too: its owner's GitHub avatar (`https://github.com/<owner>.png?size=256`). The copy is cached in `_state/avatars/`, with the download dates in `avatars.json` there, published in `site/icons/` as `<slug>.png` or `.jpg`, and its **Source File**'s `iconURL` points at that copy.
   - A new **Developer Source** gets its avatar on its first run. A copy is downloaded again after 7 days.
   - A failed download keeps the cached copy and is tried again on the next run.
+  - A redirect is followed only to `github.com` or `*.githubusercontent.com` over HTTPS.
   - A download is untrusted data: only a whole PNG or JPEG, 16 to 1024 pixels on each side and at most 1 MB, is kept.
   - Downloads run one at a time, `ipaReads.delayMs` apart, with a 15 s timeout. The rest wait for the next run after a 403, 429 or 503, or after 5 failures in a row (no answer or a server error).
 - Any **Source** with no picture, including a newly added one, **Unclassified** and a **Developer Source** whose avatar was never downloaded, gets a generated 256×256 tile: its initial on a colour picked from its slug.

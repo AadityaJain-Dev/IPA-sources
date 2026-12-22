@@ -177,10 +177,10 @@ export async function runBuild({ config, out, sourcesFile, trustFile = {}, aggre
     const grouped = groupVariants(slug, entries, { facts: store.facts, registry, config, overrides });
     newVariants.push(...grouped.newVariants);
     grouped.unknownLibraries.forEach((name) => unknownLibraries.add(name));
-    const { file, stats, dropped: left } = buildSourceFile(source, grouped, { config, facts: store.facts, iconURL: icons.get(slug) });
+    const { file, stats, dropped: left } = buildSourceFile(source, grouped, { config, facts: store.facts, iconURL: icons.get(slug)?.url });
     dropped.push(...left.map((d) => ({ ...d, source: slug })));
     writeJSON(join(site, 'sources', `${slug}.json`), file);
-    records.push({ slug, name: source.name, kind: source.kind, url: file.sourceURL, ...stats, ...trust.of(slug), icon: icons.get(slug)?.slice(config.baseURL.length + 1) ?? null });
+    records.push({ slug, name: source.name, kind: source.kind, url: file.sourceURL, ...stats, ...trust.of(slug), icon: icons.get(slug)?.path ?? null });
   }
   saveRegistry(registryPath, registry);
 
