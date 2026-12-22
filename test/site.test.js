@@ -6,14 +6,14 @@ const index = buildIndex({
   generatedAt: '2026-12-22T03:00:00.000Z',
   entryCount: 16135,
   sources: [
-    { slug: 'evil', name: '<img src=x onerror=alert(1)> "Evil"', kind: 'telegram', url: 'https://example.github.io/x/sources/evil.json', apps: 3, entries: 5, unverified: 1, extra: 'dropped' },
+    { slug: 'evil', name: '<img src=x onerror=alert(1)> "Evil"', kind: 'telegram', url: 'https://example.github.io/x/sources/evil.json', apps: 3, entries: 5, unverified: 1, trust: 'caution', cautionReason: 'Bundles ads', icon: 'icons/evil.png', extra: 'dropped' },
     { slug: 'unclassified', name: 'Unclassified', kind: 'mixed', url: 'https://example.github.io/x/sources/unclassified.json', apps: 9, entries: 12, unverified: 0 },
   ],
 });
 
 test('index.json has the run summary and one record per Source', () => {
   assert.deepEqual(index.aggregate, { entries: 16135 });
-  assert.deepEqual(Object.keys(index.sources[0]), ['slug', 'name', 'kind', 'url', 'apps', 'entries', 'unverified']);
+  assert.deepEqual(Object.keys(index.sources[0]), ['slug', 'name', 'kind', 'url', 'apps', 'entries', 'unverified', 'trust', 'cautionReason', 'icon']);
 });
 
 test('index.html escapes Source text and loads nothing external', () => {
@@ -36,6 +36,7 @@ test('the report lists what needs attention, escaped', () => {
     generatedAt: '2026-12-22T03:00:00.000Z',
     entryCount: 10,
     unclassified: 2,
+    unknownTrustSlugs: ['gone-source'],
     sources: [{ apps: 3, unverified: 1 }],
     inspection: { total: 4, done: 3, ok: 2, failed: 1, unreadable: 0, failures: [{ status: 'failed', tries: 1, reason: 'HTTP 404', url: 'https://h/a|b.ipa' }], skippedHosts: [{ host: 'slow.example', notRead: 1, reason: 'HTTP 503' }], stoppedReason: null },
     corrections: { minOSVersion: 2, size: 3, bundleID: 1, version: 0 },
@@ -50,6 +51,7 @@ test('the report lists what needs attention, escaped', () => {
   assert.match(report, /host:new\.example: 4/);
   assert.match(report, /com\.google\.ios\.youtube\.ytkace/);
   assert.match(report, /Broken Icon: iconURL is not a valid URL/);
+  assert.match(report, /trust\.json[^\n]*\n\n- gone-source/);
   assert.match(report, /Minimum iOS: 2 · size: 3 · bundle ID: 1/);
 });
 

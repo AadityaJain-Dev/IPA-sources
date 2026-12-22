@@ -65,6 +65,14 @@ It must work in every common **Store**: AltStore, SideStore, Feather, Ksign, Bar
 - **Entries** that match no rule and are not on GitHub go to the **Unclassified** **Source File** (slug `unclassified`): on 2026-12-22, 18 **Entries** on shared hosts (catbox, Dropbox, SharePoint, archive.org, ipaspot…), where the host can't tell who uploaded a file and `developerName` often names the original author ("Supercell" on hacked Brawl Stars builds). Their **Download Origins** are listed in the report and do **not** fail the run.
 - **Excluded origins**: `excludedOrigins` in `config.json` lists **Download Origins** that are not published at all, not even as **Unclassified**, and whose IPAs are not read. Today that is `host:fastsign.dev`, the aggregator's own app. It was published as the `fastsign` **Source** until 2026-12-22 and was removed to keep the aggregator's branding out of the output. This is a deliberate, one-off exception to "a published identity never changes" and to "no filtering": anyone who had added `sources/fastsign.json` stops getting updates.
 
+## Trust Levels
+
+- `trust.json` on `main`, maintained by the maintainer: one object keyed by `slug`, for example `{ "ipavault": { "level": "trusted" }, "glesign": { "level": "caution", "reason": "…" } }`.
+- `level` is `trusted`, `standard` or `caution`. `caution` needs a one-line `reason`; the other levels take none.
+- A **Source** not listed is `standard`, so new **Developer Sources** and **Unclassified** start there. Levels are never computed from data.
+- Every **Source** in `sources.json` started as `trusted`; the maintainer reassigns levels later.
+- A missing or unknown level, a `caution` without a reason or a reason on another level stops the build before the site is written. A listed `slug` that matches no **Source** is named in the run report.
+
 ## Source icons
 
 Each **Source File** has its own icon, so none borrows the **Aggregate Repo**'s.
@@ -264,7 +272,7 @@ _state/hosts.json        hosts unreachable from GitHub Actions, with the date of
 ```
 
 - Only `site/` is served (the Worker's `assets.directory`). `_state/` is internal and never deployed. A build writes `sources/` and `icons/` from nothing, so a removed **Source** disappears. A build removes the `index.html`, `index.json` and `sources/` that builds before the move left at the root; the sanity check reads the old root `index.json` once if `site/index.json` does not exist yet.
-- `index.json` contains `generatedAt`, the **Aggregate Repo**'s **Entry** count, and per **Source**: `slug`, `name`, `kind`, `url`, `apps` (**Variants**), `entries`, `unverified`.
+- `index.json` contains `generatedAt`, the **Aggregate Repo**'s **Entry** count, and per **Source**: `slug`, `name`, `kind`, `url`, `apps` (**Variants**), `entries`, `unverified`, `trust` (the **Trust Level**), `cautionReason` (`null` unless Caution), `icon` (the published icon's path relative to the site root, such as `icons/ipavault.jpg`; `null` for a **Source** with no published icon).
 - `index.html` (static, no build step):
   - a table of **Sources** with name, kind, app and **Entry** counts, and URL with a copy button
   - a checkbox per **Source**, building a one-URL-per-line list for BariStore's bulk import (up to 500 per import)
@@ -273,6 +281,7 @@ _state/hosts.json        hosts unreachable from GitHub Actions, with the date of
   - a note on what a **Developer Source** is, and that **Unclassified** mixes **Sources**
   - the last update time
 - **Run report**: GitHub step summary plus a workflow artifact. It lists:
+  - slugs in `trust.json` that match no **Source**
   - unknown **Download Origins**
   - the **Unclassified** count
   - the number of **Developer Sources**, and the ones new this run
@@ -338,6 +347,7 @@ _state/hosts.json        hosts unreachable from GitHub Actions, with the date of
   - **Variant** grouping and **Variant ID** registry
   - **Source File** builder and validation
   - **Source** icons
+  - **Trust Levels**
   - **Facts Summary**
   - index and report writers
   - IPA inspector with backoff (network behind an injectable fetch)

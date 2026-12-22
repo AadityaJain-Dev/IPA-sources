@@ -61,6 +61,7 @@ The vocabulary is in [GLOSSARY.md](GLOSSARY.md). The reasons behind the big deci
 |---|---|
 | `config.json` | Settings: Aggregate Repo URL, `baseURL`, `identifierPrefix`, IPA-reading limits, library ignore list, maker names |
 | `sources.json` | Source mapping, maintained by hand: slug, name, kind, matching rules, Variant overrides |
+| `trust.json` | Trust Level per Source, maintained by hand: `trusted`, `standard` (also when not listed) or `caution` with a one-line reason |
 | `icons/` | Saved Source pictures, `<slug>.png` or `.jpg`; a Source without one gets a generated tile |
 | `src/`, `test/` | Code and tests (`npm test`) |
 | `.github/workflows/publish.yml` | Daily build and publish |
