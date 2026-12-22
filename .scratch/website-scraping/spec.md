@@ -144,6 +144,6 @@ None of these sites has an **Entry** in the **Aggregate Repo** today, so no publ
 
 - The Tier 1 and Tier 2 sites appear as published **Source Files** with verified facts, and update daily.
 - Every Tier 3 site has an investigation ticket with a decision.
-- [source-splitter](../source-splitter/spec.md) describes the Website Collector, `sourceSlug`, and the stricter politeness rules.
+- [the design record](../../docs/design.md) describes the Website Collector, `sourceSlug`, and the stricter politeness rules.
 
 ## Comments
