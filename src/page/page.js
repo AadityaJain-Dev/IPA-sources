@@ -17,7 +17,7 @@ const DEFINITIONS = [
   ['eye-off', 'Unverified', 'Downloads we haven\'t been able to open and look inside yet. 0 means all were checked.'],
   ['code-xml', 'Developer', 'A source holding one person\'s or team\'s own releases from GitHub.'],
   ['shuffle', 'Mixed', 'Downloads from file-sharing sites where we don\'t know who made them.'],
-  ['shield-check', 'Trusted / Caution', 'The maintainer\'s own rating. Trusted is recommended; Caution says why next to the name.'],
+  ['shield-check', 'Verified / Trusted / Unverified / Caution', 'The maintainer\'s own rating of a source. Verified is the developer\'s own; Trusted is well regarded; Unverified is little reviewed; Caution has known problems. Hover or tap a rating to see why.'],
 ];
 
 const STORE_NOTES = [
@@ -41,8 +41,14 @@ function row(source, highest, icon) {
   const shortened = `<span>${escapeHTML(source.url.slice(0, -file.length))}</span><span>${escapeHTML(file)}</span>`;
   const kind = escapeHTML(KIND_LABELS[source.kind] ?? source.kind);
   const trust = TRUST_LEVELS[source.trust];
-  const reason = source.trust === 'caution' && source.cautionReason ? `<span class="reason">${escapeHTML(source.cautionReason)}</span>` : '';
-  const badge = trust?.label ? `<span class="badge badge-${source.trust}">${icon(trust.icon)}${trust.label}</span>` : '';
+  const why = source.trustReason ?? source.cautionReason ?? null;
+  const reason = source.trust === 'caution' && why ? `<span class="reason">${escapeHTML(why)}</span>` : '';
+  // A badge with a reason is a button that opens the reason in a popover: on hover with a mouse (app.js), on a tap or click.
+  const tip = `why-${escapeHTML(source.slug)}`;
+  const label = trust?.label ? `${icon(trust.icon)}${trust.label}` : '';
+  const badge = !label ? ''
+    : why ? `<button type="button" class="badge badge-${source.trust}" popovertarget="${tip}" aria-describedby="${tip}">${label}</button><div popover id="${tip}" role="tooltip" class="why">${escapeHTML(why)}</div>`
+      : `<span class="badge badge-${source.trust}">${label}</span>`;
   return `
         <tr data-slug="${escapeHTML(source.slug)}" data-name="${name}" data-kind="${escapeHTML(source.kind)}" data-trust="${escapeHTML(source.trust ?? 'standard')}" data-apps="${Number(source.apps)}" data-entries="${Number(source.entries)}" data-unverified="${Number(source.unverified)}">
           <td class="c-pick"><input type="checkbox" class="pick" value="${url}" aria-label="Select ${name}"></td>
@@ -112,7 +118,7 @@ ${symbols}
           ${kinds}
     </div>
     <div class="row">
-      <label class="check"><input type="checkbox" id="f-trusted">Trusted only</label>
+      <label class="check"><input type="checkbox" id="f-trusted">Verified or Trusted only</label>
       <label class="check"><input type="checkbox" id="f-verified">No unverified only</label>
       <label class="min">At least <input type="number" id="f-apps" min="0" step="1" inputmode="numeric" placeholder="0"> apps</label>
       <label class="min">At least <input type="number" id="f-versions" min="0" step="1" inputmode="numeric" placeholder="0"> versions</label>

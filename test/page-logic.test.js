@@ -13,8 +13,22 @@ const all = [
 const slugs = (list) => list.map((s) => s.slug);
 const shown = (state) => slugs(all.filter((s) => matches(s, { ...DEFAULT_STATE, ...state })));
 
-test('by default: Trusted first, then the rest, each by app count, Unclassified last', () => {
-  assert.deepEqual(slugs(sortSources(all, DEFAULT_STATE)), ['big-trusted', 'small-trusted', 'caution', 'big-standard', 'unclassified']);
+test('by default: by Trust Level, best first, then by app count, Unclassified last', () => {
+  assert.deepEqual(slugs(sortSources(all, DEFAULT_STATE)), ['big-trusted', 'small-trusted', 'big-standard', 'caution', 'unclassified']);
+});
+
+test('Verified ranks above Trusted and Unverified below Standard; "trusted only" keeps Verified too', () => {
+  const levels = [
+    source('u', { trust: 'unverified', apps: 90 }),
+    source('c', { trust: 'caution', apps: 99 }),
+    source('s', { apps: 5 }),
+    source('t', { trust: 'trusted', apps: 1 }),
+    source('v', { trust: 'verified', apps: 1 }),
+    source('odd', { trust: 'nonsense', apps: 4 }),
+  ];
+  assert.deepEqual(slugs(sortSources(levels, DEFAULT_STATE)), ['v', 't', 's', 'odd', 'u', 'c']);
+  assert.deepEqual(slugs(sortSources(levels, { sort: 'trust', dir: 'desc' })), ['c', 'u', 's', 'odd', 't', 'v']);
+  assert.deepEqual(slugs(levels.filter((s) => matches(s, { ...DEFAULT_STATE, trusted: true }))), ['t', 'v']);
 });
 
 test('sorting by a column keeps Unclassified last in both directions', () => {

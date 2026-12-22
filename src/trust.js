@@ -6,7 +6,7 @@ export class TrustError extends Error {}
 const LEVELS = Object.keys(TRUST_LEVELS);
 const isObject = (value) => value !== null && typeof value === 'object' && !Array.isArray(value);
 
-/** Validates the parsed trust.json: { "<slug>": { "level": ..., "reason": ... } }. A reason goes with Caution only. */
+/** Validates the parsed trust.json: { "<slug>": { "level": ..., "reason": ... } }. Any level may give a one-line reason; Caution must. */
 export function loadTrust(file) {
   if (!isObject(file)) throw new TrustError('trust.json needs one object keyed by slug.');
   const bySlug = new Map();
@@ -15,14 +15,14 @@ export function loadTrust(file) {
       throw new TrustError(`trust.json: "${slug}" has level ${JSON.stringify(record?.level)}; use one of ${LEVELS.join(', ')}.`);
     }
     const { level, reason } = record;
-    if (level === 'caution' && (typeof reason !== 'string' || !reason.trim() || /[\r\n]/.test(reason.trim()))) {
-      throw new TrustError(`trust.json: "${slug}" is caution, so it needs a one-line reason.`);
-    }
-    if (level !== 'caution' && reason !== undefined) throw new TrustError(`trust.json: "${slug}" has a reason, which only caution takes.`);
-    bySlug.set(slug, { trust: level, cautionReason: level === 'caution' ? reason.trim() : null });
+    const oneLine = typeof reason === 'string' && reason.trim() !== '' && !/[\r\n]/.test(reason.trim());
+    if (level === 'caution' && !oneLine) throw new TrustError(`trust.json: "${slug}" is caution, so it needs a one-line reason.`);
+    if (reason !== undefined && !oneLine) throw new TrustError(`trust.json: "${slug}" has a reason that is not one line of text.`);
+    const why = oneLine ? reason.trim() : null;
+    bySlug.set(slug, { trust: level, trustReason: why, cautionReason: level === 'caution' ? why : null });
   }
   return {
-    of: (slug) => ({ ...(bySlug.get(slug) ?? { trust: 'standard', cautionReason: null }) }),
+    of: (slug) => ({ ...(bySlug.get(slug) ?? { trust: 'standard', trustReason: null, cautionReason: null }) }),
     /** Listed slugs that are none of `known`, sorted. */
     unknownSlugs(known) {
       const have = new Set(known);
