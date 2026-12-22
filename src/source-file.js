@@ -5,7 +5,7 @@ import { STATUS } from './facts-store.js';
 
 const SEPARATOR = '──────────';
 const INT32_MAX = 2147483647;
-const KIND_LABELS = { telegram: 'Telegram channel', repository: 'Repository', website: 'Website', mixed: 'Mixed Sources' };
+const KIND_LABELS = { telegram: 'Telegram channel', repository: 'Repository', website: 'Website', developer: 'Developer’s own releases', mixed: 'Mixed Sources' };
 const DEVICE_NAMES = { iphone: 'iPhone', ipad: 'iPad', appletv: 'Apple TV', watch: 'Apple Watch', mac: 'Mac' };
 
 // ---- Small helpers -----------------------------------------------------------

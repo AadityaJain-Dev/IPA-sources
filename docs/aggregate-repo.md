@@ -62,7 +62,7 @@ A snapshot of `https://fastsign.dev/repo.json` as of 2026-12-21 (about 20 MB). T
     - `cdn.altstore.io` 10
     - `source.ryuksign.com` 9
     - …
-  - About 220 **Entries** point at an app's own GitHub releases (`utmapp/UTM`, `Provenance-Emu/Provenance`, …), and their **Source** can't be told from the URL.
+  - About 220 **Entries** point at an app's own GitHub releases (`utmapp/UTM`, `Provenance-Emu/Provenance`, …), and their **Source** can't be told from the URL. Since 2026-12-22 they go to one **Developer Source** per GitHub owner (239 **Entries** from 190 owners that day).
 
 ## Apps, Variants and repeats
 

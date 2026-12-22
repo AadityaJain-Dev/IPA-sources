@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { downloadOrigin, loadSources, classifyEntries, SourcesError, UNCLASSIFIED } from '../src/sources.js';
+import { downloadOrigin, loadSources, classifyEntries, orderedSources, developerSlug, SourcesError, UNCLASSIFIED } from '../src/sources.js';
 import { slugify } from '../src/text.js';
 
 const fixture = JSON.parse(await readFile(new URL('./fixtures/repo.json', import.meta.url), 'utf8'));
@@ -47,6 +47,7 @@ for (const [label, mutate, message] of [
   ['duplicate slugs', (f) => f.sources.push({ ...f.sources[0], match: [{ host: 'a.example' }] }), /used twice/],
   ['a bad slug', (f) => (f.sources[0].slug = 'Bad Slug'), /slug/],
   ['the reserved slug', (f) => (f.sources[0].slug = 'unclassified'), /reserved/],
+  ['a slug in the Developer Source space', (f) => (f.sources[0].slug = 'github-someone'), /reserved for Developer Sources/],
   ['an unknown kind', (f) => (f.sources[0].kind = 'forum'), /kind/],
   ['a rule shared by two Sources', (f) => f.sources[1].match.push({ telegram: 'IPAVAULT' }), /matches both/],
   ['a rule with two keys', (f) => (f.sources[0].match = [{ telegram: 'a', host: 'b' }]), /exactly one/],
@@ -60,19 +61,80 @@ for (const [label, mutate, message] of [
   });
 }
 
-test('classifyEntries assigns Entries to Sources and the rest to Unclassified', () => {
-  const { bySlug, unknownOrigins } = classifyEntries(fixture.apps, loadSources(sourcesFile));
+test('classifyEntries assigns Entries to Sources, own GitHub releases to Developer Sources, and the rest to Unclassified', () => {
+  const { bySlug, unknownOrigins, developers } = classifyEntries(fixture.apps, loadSources(sourcesFile));
   assert.equal(bySlug.get('ipavault').length, 4);
   assert.equal(bySlug.get('apptesters').length, 3);
   assert.equal(bySlug.get('tubevault').length, 2);
-  // FastSign, kamohacks (2), cypwn and UTM match no rule in this small mapping.
-  assert.equal(bySlug.get('unclassified').length, 5);
+  // UTM links to its own GitHub releases, so it gets the Developer Source of utmapp.
+  assert.equal(bySlug.get('github-utmapp').length, 1);
+  assert.deepEqual(developers.get('github-utmapp'), {
+    slug: 'github-utmapp',
+    name: 'osy',
+    kind: 'developer',
+    match: [],
+    owner: 'utmapp',
+    website: 'https://github.com/utmapp',
+    iconURL: 'https://github.com/utmapp.png',
+  });
+  // FastSign, kamohacks (2) and cypwn match no rule in this small mapping.
+  assert.equal(bySlug.get('unclassified').length, 4);
   assert.deepEqual(Object.fromEntries(unknownOrigins), {
     'host:fastsign.dev': 1,
     'telegram:kamohacks': 2,
     'host:ipa.cypwn.xyz': 1,
-    'github:utmapp/utm': 1,
   });
+});
+
+const gh = (owner, repo, developerName) => ({ downloadURL: `https://github.com/${owner}/${repo}/releases/download/v1/a.ipa`, developerName });
+
+test('a Developer Source is one per GitHub owner, named by its most common developerName', () => {
+  const { bySlug, developers } = classifyEntries([
+    gh('LiveContainer', 'LiveContainer', 'LiveContainer Team'),
+    gh('livecontainer', 'SideStore-fork', 'khanhduytran0'),
+    gh('LiveContainer', 'LiveContainer', 'LiveContainer Team'),
+    gh('Provenance-Emu', 'Provenance', 'Provenance Emu'),
+    gh('Provenance-Emu', 'iCube', 'Joe Mattiello'),
+    gh('nobody', 'app', '  '),
+  ], loadSources(sourcesFile));
+  assert.equal(bySlug.get('github-livecontainer').length, 3, 'owner case does not matter');
+  assert.equal(developers.get('github-livecontainer').name, 'LiveContainer Team');
+  assert.equal(developers.get('github-provenance-emu').name, 'Provenance Emu', 'a tie goes to the name seen first');
+  assert.equal(developers.get('github-nobody').name, 'nobody', 'no developerName: the owner');
+  assert.equal(bySlug.get('unclassified'), undefined);
+});
+
+test('Developer Sources that share a name get their GitHub owner added', () => {
+  const { developers } = classifyEntries([
+    gh('hrydgard', 'ppsspp', 'Henrik Rydgård'),
+    gh('quarksources', 'ppsspp', 'Henrik Rydgård'),
+    gh('hugeBlack', 'GetMoreRam', 'hugeBlack'),
+    gh('nearframe', 'OpenParsec', 'hugeblack'),
+  ], loadSources(sourcesFile));
+  assert.deepEqual([...developers.values()].map((d) => d.name), ['Henrik Rydgård (hrydgard)', 'Henrik Rydgård (quarksources)', 'hugeBlack', 'hugeblack (nearframe)']);
+});
+
+test('a match rule in sources.json wins over the Developer Source', () => {
+  const { bySlug, developers } = classifyEntries([gh('apptesters-org', 'AppTesters_Repo', 'Someone')], loadSources(sourcesFile));
+  assert.equal(bySlug.get('apptesters').length, 1);
+  assert.equal(developers.size, 0);
+});
+
+test('Developer Sources from earlier runs are kept, even with no Entries left', () => {
+  const { developers } = classifyEntries([gh('utmapp', 'UTM', 'osy')], loadSources(sourcesFile), {
+    knownDevelopers: [{ slug: 'github-gone', name: 'Gone Dev', kind: 'developer' }, { slug: 'github-utmapp', name: 'old name' }, { slug: 'ipavault', name: 'not a developer' }],
+  });
+  assert.deepEqual([...developers.keys()].sort(), ['github-gone', 'github-utmapp']);
+  assert.equal(developers.get('github-gone').name, 'Gone Dev');
+  assert.equal(developers.get('github-utmapp').name, 'osy', 'a name from today\'s Entries wins');
+});
+
+test('developerSlug and orderedSources', () => {
+  assert.equal(developerSlug('Some_Owner'), 'github-some-owner');
+  assert.equal(developerSlug('--'), null);
+  const sources = loadSources(sourcesFile);
+  const { developers } = classifyEntries([gh('zeta', 'a', 'zeta'), gh('alpha', 'a', 'Alpha')], sources);
+  assert.deepEqual(orderedSources(sources, developers).map((s) => s.slug), ['ipavault', 'apptesters', 'tubevault', 'github-alpha', 'github-zeta', 'unclassified']);
 });
 
 test('Entries with an unreadable download link go to Unclassified under origin "invalid"', () => {

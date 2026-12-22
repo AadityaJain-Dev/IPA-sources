@@ -49,7 +49,15 @@ It must work in every common **Store**: AltStore, SideStore, Feather, Ksign, Bar
   - optional `iconURL`
   - optional `website`; without it, a Telegram **Source** links to `t.me/<handle>` and a GitHub one to its repository
 - **Bootstrap**: a one-time script builds a first `sources.json` from today's data and from the **Source** list on the fastsign.dev homepage. That is the 14 Telegram handles plus the repository and host origins with ≥3 **Entries**. A human reviews it.
-- **Entries** that match no rule go to the **Unclassified** **Source File** (slug `unclassified`). On 2026-12-22 that was 273 **Entries** from 230 origins, mostly linking to apps' own GitHub releases (UTM, Provenance, LiveContainer…). New, unknown **Download Origins** are listed in the report and do **not** fail the run.
+- **Developer Sources**: an **Entry** that matches no rule but links to an app's own GitHub releases (`github.com/<owner>/<repo>/…`) goes to the **Developer Source** of that GitHub owner. The build makes these; they are not in `sources.json`.
+  - one per GitHub owner, compared case-insensitively, whatever the repository
+  - `slug`: `github-<owner>`, lowercase, anything not `a–z`/`0–9` turned into `-`. The prefix `github-` is reserved: `sources.json` may not use it.
+  - `name`: the most common `developerName` among the owner's **Entries** (a tie goes to the one seen first); without one, the owner. When two **Developer Sources** end up with the same name, the owner is added in brackets to each one whose name isn't its owner ("Henrik Rydgård (hrydgard)"). The name follows the data; the slug never changes.
+  - `kind`: `developer`; `website` `https://github.com/<owner>`; `iconURL` `https://github.com/<owner>.png` (the owner's GitHub avatar)
+  - a rule in `sources.json` always wins, so a hand-written rule can move an owner's repository into a named **Source**
+  - a **Developer Source** listed in the previous `index.json` is written again even when it has no **Entries** left, so a published **Source File** never vanishes
+  - On 2026-12-22 this took 239 of 273 unmatched **Entries**, from 190 owners (163 with a single **Entry**). The text of `developerName` was not used as the key, because one owner's **Entries** spell it several ways (LiveContainer: "LiveContainer Team", "LiveContainer", "khanhduytran0"…).
+- **Entries** that match no rule and are not on GitHub go to the **Unclassified** **Source File** (slug `unclassified`): on 2026-12-22, 34 **Entries** on shared hosts (catbox, Dropbox, SharePoint, archive.org…), where `developerName` names the original author rather than whoever uploaded the file. Their **Download Origins** are listed in the report and do **not** fail the run.
 - FastSign's own app (`fastsign.dev/ios/builds/…`) is an ordinary **Source** ("FastSign") that nobody has to add.
 
 ## IPA inspection
@@ -234,7 +242,7 @@ At the top of each description:
 ```
 site/index.html            list of Sources, checkboxes, bulk-import text, Store compatibility notes
 site/index.json            run summary + one record per Source
-site/sources/<slug>.json   one Source File per Source (including unclassified.json)
+site/sources/<slug>.json   one Source File per Source (including github-<owner>.json and unclassified.json)
 _state/ipa-facts.jsonl   facts store, one line per download URL (internal)
 _state/variants.json     Variant registry (internal)
 _state/hosts.json        hosts unreachable from GitHub Actions, with the date of their next check (internal)
@@ -246,11 +254,13 @@ _state/hosts.json        hosts unreachable from GitHub Actions, with the date of
   - a table of **Sources** with name, kind, app and **Entry** counts, and URL with a copy button
   - a checkbox per **Source**, building a one-URL-per-line list for BariStore's bulk import (up to 500 per import)
   - the **Store** compatibility notes
-  - a note that **Unclassified** mixes **Sources**
+  - **Sources** in `index.json` order: `sources.json`'s own, then **Developer Sources** by name, then **Unclassified**
+  - a note on what a **Developer Source** is, and that **Unclassified** mixes **Sources**
   - the last update time
 - **Run report**: GitHub step summary plus a workflow artifact. It lists:
   - unknown **Download Origins**
   - the **Unclassified** count
+  - the number of **Developer Sources**, and the ones new this run
   - IPAs failed or unreadable, retries and weekly rechecks due or waiting
   - unreachable hosts and their next check
   - values corrected by the IPA (min iOS, size, bundle ID, version)

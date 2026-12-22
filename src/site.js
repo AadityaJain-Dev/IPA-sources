@@ -1,7 +1,7 @@
 // index.json, index.html and the run report (spec "Outputs on the publish branch").
 // Source names and other text come from third parties: everything is escaped, and the page loads nothing external.
 
-const KIND_LABELS = { telegram: 'Telegram', repository: 'Repository', website: 'Website', mixed: 'Mixed' };
+const KIND_LABELS = { telegram: 'Telegram', repository: 'Repository', website: 'Website', developer: 'Developer', mixed: 'Mixed' };
 
 export function escapeHTML(value) {
   return String(value ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -93,7 +93,8 @@ export function renderIndexHTML(index, { title = 'IPA Sources' } = {}) {
         ${notes}
 </ul>
 <p>Some Sources publish several tweaks of one app. Each tweak (Variant) is its own app here, with its own bundle ID that never changes once published. Each description starts with what the IPA itself contains.</p>
-<p><strong>Unclassified</strong> mixes builds from many small Sources, mostly apps’ own GitHub releases. Add it only if you trust all of them.</p>
+<p>A <strong>Developer</strong> Source holds the builds one developer publishes on their own GitHub releases, named after that developer.</p>
+<p><strong>Unclassified</strong> mixes builds on shared file hosts whose Source is not known. Add it only if you trust all of them.</p>
 
 <script>
   const picks = [...document.querySelectorAll('.pick')];
@@ -167,6 +168,10 @@ export function renderReport(run) {
   lines.push(`- Aggregate Repo: ${run.entryCount} Entries`);
   lines.push(`- Source Files written: ${run.sources.length}, with ${run.sources.reduce((s, x) => s + x.apps, 0)} apps`);
   lines.push(`- Unclassified Entries: ${run.unclassified}`);
+  if (run.developerSources) {
+    const { total, added } = run.developerSources;
+    lines.push(`- Developer Sources: ${total}${added.length ? `, new this run: ${added.map(escapeMarkdown).join(', ')}` : ''}`);
+  }
   if (run.repoSizeBytes !== undefined) lines.push(`- Publish folder size: ${(run.repoSizeBytes / 1e6).toFixed(1)} MB`);
   lines.push('');
   lines.push('## IPA reads', '');

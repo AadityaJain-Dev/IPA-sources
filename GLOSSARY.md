@@ -48,8 +48,12 @@ _Avoid_: tag, flavor
 Where an **Entry**'s download link points (a Telegram channel handle, a repository, or a host); the evidence used to decide which **Source** an **Entry** came from.
 _Avoid_: URL, host
 
+**Developer Source**:
+A **Source** made for one **Developer** from the **Entries** that link to that **Developer**'s own GitHub releases, and named after them.
+_Avoid_: GitHub source, author source
+
 **Unclassified**:
-The bucket for **Entries** whose **Download Origin** does not match any known **Source**.
+The bucket for **Entries** whose **Download Origin** matches no known **Source** and is not a **Developer**'s own GitHub releases.
 _Avoid_: misc, other, unknown source
 
 **Source File**:

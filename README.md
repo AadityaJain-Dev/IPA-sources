@@ -48,7 +48,7 @@ Builds whose Source says they need TrollStore or a jailbreak are labelled "(Trol
 
 1. Download `repo.json`. If it's broken or shrank by more than half, nothing is published that day.
 2. Remove the aggregator's ad and promo line.
-3. Assign each **Entry** to its **Source** by where its download link points, using [`sources.json`](sources.json). Entries that match nothing go to the **Unclassified** Source.
+3. Assign each **Entry** to its **Source** by where its download link points, using [`sources.json`](sources.json). Entries that link to an app's own GitHub releases go to a **Developer Source**, one per GitHub owner and named after the developer. The rest go to the **Unclassified** Source.
 4. Read each new IPA's file list and `Info.plist` with small partial downloads (about 0.4 MB per IPA). Results are saved, so each IPA is read only once.
 5. Group Entries into **Apps** (by real bundle ID) and **Variants** (by what is injected into the IPA). Give each Variant a permanent **Variant ID**.
 6. Write one Source File per Source, plus `index.html` and `index.json`, and commit them to the `publish` branch.
