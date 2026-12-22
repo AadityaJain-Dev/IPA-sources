@@ -66,11 +66,16 @@
   .initial { @apply grid place-items-center font-semibold text-slate-500 uppercase; }
   .who { @apply flex items-center gap-3; }
   .name { @apply block font-semibold break-words text-slate-900; }
-  .reason { @apply block text-xs text-amber-800; }
+  .reason { @apply line-clamp-2 text-xs text-amber-800; }
   .kind { @apply inline-flex items-center gap-1.5 whitespace-nowrap text-slate-600; }
   .badge { @apply inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-xs font-semibold whitespace-nowrap ring-1 ring-inset; }
+  button.badge { @apply cursor-help underline decoration-dotted decoration-1 underline-offset-2 transition hover:brightness-95; }
+  .badge-verified { @apply bg-sky-50 text-sky-800 ring-sky-200; }
   .badge-trusted { @apply bg-emerald-50 text-emerald-800 ring-emerald-200; }
+  .badge-unverified { @apply bg-slate-100 text-slate-700 ring-slate-300; }
   .badge-caution { @apply bg-amber-50 text-amber-800 ring-amber-200; }
+  /* A Trust Level's reason. app.js places it under its badge; without app.js the browser centres it. */
+  .why { @apply m-auto w-max max-w-[min(20rem,calc(100vw-1rem))] rounded-lg border-0 bg-slate-900 px-3 py-2 text-xs leading-relaxed text-white shadow-lg; }
   .pill { @apply inline-block min-w-8 rounded-full px-2 py-0.5 text-center text-xs font-semibold tabular-nums; }
   .pill-green { @apply bg-emerald-100 text-emerald-800; }
   .pill-amber { @apply bg-amber-100 text-amber-800; }

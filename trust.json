@@ -1,42 +1,162 @@
 {
-  "apptesters-ipa-repo": { "level": "standard" },
-  "neoncat-og-trollstore-ipas": { "level": "standard" },
-  "iosdecrypted": { "level": "standard" },
-  "swaggyp36000-trollstore-ipas": { "level": "standard" },
-  "sa1y0miii": { "level": "standard" },
-  "kamohacks": { "level": "standard" },
-  "cypwn-ipa-library": { "level": "standard" },
-  "tubevault": { "level": "standard" },
-  "ipavault": { "level": "standard" },
-  "owo-source": { "level": "standard" },
-  "ipa-dark": { "level": "standard" },
-  "riftysipalibrary": { "level": "standard" },
-  "tdmbest-ipas": { "level": "standard" },
-  "blatants": { "level": "trusted" },
-  "scholars-lounge": { "level": "standard" },
-  "glesign": { "level": "standard" },
-  "wuxu-s-library": { "level": "standard" },
-  "quantum-source": { "level": "trusted" },
-  "dvntm": { "level": "trusted" },
-  "bunduuk": { "level": "standard" },
-  "altstore": { "level": "trusted" },
-  "ryuksign": { "level": "trusted" },
-  "ciesipas": { "level": "standard" },
-  "spyg-vault": { "level": "standard" },
-  "fouad-raheb": { "level": "trusted" },
-  "binnichtaktivsipas": { "level": "standard" },
-  "nexsideloading": { "level": "standard" },
-  "ramramzz": { "level": "standard" },
-  "randomblock1-altstore": { "level": "standard" },
-  "randomblock1": { "level": "standard" },
-  "compiledipas": { "level": "standard" },
-  "sidestore-connect": { "level": "trusted" },
-  "pokemmo": { "level": "trusted" },
-  "hot-tub": { "level": "trusted" },
-  "madari-media": { "level": "trusted" },
-  "libretro": { "level": "trusted" },
-  "scummvm": { "level": "trusted" },
-  "unc0ver": { "level": "trusted" },
-  "crystall1ne": { "level": "trusted" },
-  "melonx": { "level": "trusted" }
+  "apptesters-ipa-repo": {
+    "level": "trusted",
+    "reason": "Widely used and recommended on r/sideloaded specifically for its IPA library with no confirmed malware reports; aggregates and re-hosts tweaked IPAs (often mirrored from Blatant's and other Telegram channels) under its own filenames."
+  },
+  "neoncat-og-trollstore-ipas": {
+    "level": "trusted",
+    "reason": "Well-maintained GitHub continuation of TrollStore-IPAs; transparently credits original tweak authors and documents unauthorized reposters."
+  },
+  "iosdecrypted": {
+    "level": "trusted",
+    "reason": "Consistently recommended on r/sideloaded and curated community source lists for decrypted and tweaked IPAs."
+  },
+  "swaggyp36000-trollstore-ipas": {
+    "level": "caution",
+    "reason": "Historically well-regarded IPA library, but the official GitHub repo was taken down and declared EOL in Sep 2024; remaining mirrors and builds are unmaintained and outdated."
+  },
+  "sa1y0miii": {
+    "level": "unverified",
+    "reason": "Listed on some community Telegram IPA gists, but lacks broad independent IPA safety vetting or Reddit reviews."
+  },
+  "kamohacks": {
+    "level": "caution",
+    "reason": "No confirmed malware in its IPAs, but repeatedly flagged on r/sideloaded and Neoncat-OG's reposter notice for repackaging modded IPAs from iOSGods and other creators under its own branding without credit, with user reports of broken/unmodded builds."
+  },
+  "cypwn-ipa-library": {
+    "level": "trusted",
+    "reason": "Listed on FMHY and consistently vouched for as malware-free on r/Piracy and r/jailbreak_; piracy-focused aggregator that occasionally reposts without credit."
+  },
+  "tubevault": {
+    "level": "trusted",
+    "reason": "Transparent community-curated YouTube IPA repo run by u/ballermc123 on r/YoutubePlusSideloaded; collaborates directly with tweak developers and credits sources."
+  },
+  "ipavault": {
+    "level": "trusted",
+    "reason": "Regularly recommended on r/sideloaded (late 2026) for updated social media tweaks and directly mirrored/credited by trusted community repos like TubeVault on r/YoutubePlusSideloaded."
+  },
+  "owo-source": {
+    "level": "trusted",
+    "reason": "Transparent GPL-3.0 GitHub IPA repo (OwO-Network/Repo) with strict naming rules for injected plugins and an explicit ban on ad-injected IPAs."
+  },
+  "ipa-dark": {
+    "level": "unverified",
+    "reason": "Russian-language Telegram IPA channel listed on some community gists; limited independent IPA auditing on English sideloading forums."
+  },
+  "riftysipalibrary": {
+    "level": "trusted",
+    "reason": "Frequently recommended on r/sideloaded as a clean Telegram IPA library with no malware reports."
+  },
+  "tdmbest-ipas": {
+    "level": "unverified",
+    "reason": "Small Telegram channel sharing self-compiled/tested IPAs; minimal independent community reviews or safety audits."
+  },
+  "blatants": {
+    "level": "caution",
+    "reason": "Very popular on r/sideloaded, starred on FMHY, and listed on Champagne Wiki, but closed-source Telegram repacks inject channel dylibs and a Lightroom tweak dylib referencing t.me/blatants was flagged in VirusTotal's Nov 2025 AI malware/phishing analysis."
+  },
+  "scholars-lounge": {
+    "level": "trusted",
+    "reason": "Listed on Champagne Wiki and recommended on r/sideloaded for clean tweaked IPAs (e.g., ad-free vanilla Reddit builds)."
+  },
+  "glesign": {
+    "level": "trusted",
+    "reason": "Regularly recommended alongside binnichtaktiv and riftys on r/sideloaded and curated community IPA lists."
+  },
+  "wuxu-s-library": {
+    "level": "trusted",
+    "reason": "Actively maintained, transparent GitHub AltStore IPA source with frequent updates and strong positive reputation across r/AltStore and r/sideloaded."
+  },
+  "quantum-source": {
+    "level": "caution",
+    "reason": "Historically reputable QuarkSources IPA repo, but officially archived read-only by its owner on Jan 16, 2026; hosted IPAs are no longer updated."
+  },
+  "dvntm": {
+    "level": "verified",
+    "reason": "Official AltStore repo of dvntm0 (dayanch96), respected first-party developer of YTLite / YouTubePlus tweaks."
+  },
+  "bunduuk": {
+    "level": "unverified",
+    "reason": "Small personal AltStore IPA repo updated only at the owner's convenience; minimal independent community review."
+  },
+  "altstore": {
+    "level": "verified",
+    "reason": "Official AltStore CDN and first-party app distribution infrastructure."
+  },
+  "ryuksign": {
+    "level": "trusted",
+    "reason": "Active, well-reviewed IPA repo (source.ryuksign.com) recommended on r/sideloaded in late 2026, notably hosting RyukGram builds including no-plugins variants."
+  },
+  "ciesipas": {
+    "level": "unverified",
+    "reason": "Small Telegram IPA channel (@VAXMG, who also contributes tweaks to WuXu's Library), but the standalone channel has limited independent forum vetting."
+  },
+  "spyg-vault": {
+    "level": "unverified",
+    "reason": "Small Telegram IPA channel (Spy_G's vault) with virtually no independent community vetting on Reddit or sideloading forums."
+  },
+  "fouad-raheb": {
+    "level": "verified",
+    "reason": "Official repository of Fouad Raheb, long-standing first-party iOS tweak developer since 2014 (Watusi, Rocket)."
+  },
+  "binnichtaktivsipas": {
+    "level": "trusted",
+    "reason": "Listed on Champagne Wiki and consistently cited among the safest Telegram IPA channels on r/sideloaded; maintainer actively engages on Reddit to troubleshoot builds."
+  },
+  "nexsideloading": {
+    "level": "unverified",
+    "reason": "Active GitHub AltStore-format IPA repo (NexSideloading/app-source, hosting NexStore and community IPAs) with no malware reports, but minimal independent IPA vetting on Reddit or FMHY."
+  },
+  "ramramzz": {
+    "level": "unverified",
+    "reason": "Obscure GitHub IPA repository (ramramzz/descfsr) with virtually no public community reviews or independent audits."
+  },
+  "randomblock1-altstore": {
+    "level": "caution",
+    "reason": "Archived read-only on Jan 27, 2025; last IPA releases date from 2020-2022 and are severely outdated."
+  },
+  "randomblock1": {
+    "level": "caution",
+    "reason": "Legacy companion IPA repo (randomsource) from the same author as the archived AltStore repo; outdated with minimal recent maintenance."
+  },
+  "compiledipas": {
+    "level": "trusted",
+    "reason": "Listed on Champagne Wiki (as Random IPAs), stickied by r/eeveespotifyipa moderators in Dec 2026 as an official EeveeSpotify distribution channel, and recommended on r/sideloaded for updated social/media IPAs."
+  },
+  "sidestore-connect": {
+    "level": "verified",
+    "reason": "Official SideStore infrastructure and first-party domain."
+  },
+  "pokemmo": {
+    "level": "verified",
+    "reason": "Official first-party PokeMMO IPA download host."
+  },
+  "hot-tub": {
+    "level": "verified",
+    "reason": "Official first-party developer source by c1d3r (distributed via AltStore PAL & Classic); NSFW adult video browser, not malware."
+  },
+  "madari-media": {
+    "level": "verified",
+    "reason": "Official first-party open-source media manager (github.com/madari-media) with transparent CI IPA builds."
+  },
+  "libretro": {
+    "level": "verified",
+    "reason": "Official first-party Libretro / RetroArch buildbot."
+  },
+  "scummvm": {
+    "level": "verified",
+    "reason": "Official first-party ScummVM download server."
+  },
+  "unc0ver": {
+    "level": "verified",
+    "reason": "Official first-party unc0ver site (legacy/inactive for modern iOS, but authentic official domain)."
+  },
+  "crystall1ne": {
+    "level": "verified",
+    "reason": "Official PojavLauncher source; explicitly listed in AltStore's official Trusted Sources directory."
+  },
+  "melonx": {
+    "level": "verified",
+    "reason": "Official first-party MeloNX (iOS Switch emulator) project repository."
+  }
 }

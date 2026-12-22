@@ -15,7 +15,7 @@ export function buildIndex({ generatedAt, entryCount, sources }) {
   return {
     generatedAt,
     aggregate: { entries: entryCount },
-    sources: sources.map(({ slug, name, kind, url, apps, entries, unverified, trust, cautionReason, icon }) => ({ slug, name, kind, url, apps, entries, unverified, trust, cautionReason, icon })),
+    sources: sources.map(({ slug, name, kind, url, apps, entries, unverified, trust, trustReason = null, cautionReason, icon }) => ({ slug, name, kind, url, apps, entries, unverified, trust, trustReason, cautionReason, icon })),
   };
 }
 

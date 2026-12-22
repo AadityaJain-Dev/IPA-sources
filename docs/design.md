@@ -66,10 +66,10 @@ It must work in every common **Store**: AltStore, SideStore, Feather, Ksign, Bar
 ## Trust Levels
 
 - `trust.json` on `main`, maintained by the maintainer: one object keyed by `slug`, for example `{ "ipavault": { "level": "trusted" }, "glesign": { "level": "caution", "reason": "…" } }`.
-- `level` is `trusted`, `standard` or `caution`. `caution` needs a one-line `reason`; the other levels take none.
+- `level` is, best first, `verified` (the developer's own host), `trusted` (well regarded), `standard`, `unverified` (little reviewed) or `caution` (known problems). Any level may give a one-line `reason`; `caution` must.
 - A **Source** not listed is `standard`, so new **Developer Sources** and **Unclassified** start there. Levels are never computed from data.
-- Every **Source** in `sources.json` started as `trusted`. On 2026-12-22 the maintainer regraded them from community listings (FMHY, AltStore's trusted-sources page, awesome-altstore, project sites): `trusted` for first-party developer hosts and clearly recommended catalogs, `standard` for the rest. Reviewed **Sources** are listed explicitly, even at `standard`.
-- A missing or unknown level, a `caution` without a reason or a reason on another level stops the build before the site is written. A listed `slug` that matches no **Source** is named in the run report.
+- Every **Source** in `sources.json` started as `trusted`. On 2026-12-22 the maintainer regraded them from community listings (FMHY, AltStore's trusted-sources page, awesome-altstore, project sites): `trusted` for first-party developer hosts and clearly recommended catalogs, `standard` for the rest. Reviewed **Sources** are listed explicitly, even at `standard`. Later the same day the maintainer added `verified` and `unverified`, regraded every **Source** again and gave each a reason.
+- A missing or unknown level, a `caution` without a reason, or a reason that is not one non-blank line of text stops the build before the site is written. A listed `slug` that matches no **Source** is named in the run report.
 
 ## Source icons
 
@@ -277,13 +277,13 @@ _state/hosts.json        hosts unreachable from GitHub Actions, with the date of
 ```
 
 - Only `site/` is served (the Worker's `assets.directory`). `_state/` is internal and never deployed. A build writes `sources/` and `icons/` from nothing, so a removed **Source** disappears. A build removes the `index.html`, `index.json` and `sources/` that builds before the move left at the root; the sanity check reads the old root `index.json` once if `site/index.json` does not exist yet.
-- `index.json` contains `generatedAt`, the **Aggregate Repo**'s **Entry** count, and per **Source**: `slug`, `name`, `kind`, `url`, `apps` (**Variants**), `entries`, `unverified`, `trust` (the **Trust Level**), `cautionReason` (`null` unless Caution), `icon` (the published icon's path relative to the site root, such as `icons/ipavault.jpg`; `null` for a **Source** with no published icon).
+- `index.json` contains `generatedAt`, the **Aggregate Repo**'s **Entry** count, and per **Source**: `slug`, `name`, `kind`, `url`, `apps` (**Variants**), `entries`, `unverified`, `trust` (the **Trust Level**), `trustReason` (its reason, `null` when none), `cautionReason` (`null` unless Caution; kept for older readers), `icon` (the published icon's path relative to the site root, such as `icons/ipavault.jpg`; `null` for a **Source** with no published icon).
 - `index.html` (static; every row is written into the HTML, so it needs no data request). Built on 2026-12-22. Light theme, for a first-time visitor:
   - a short introduction, three steps, and a card defining **Source**, Apps, Versions (the **Entry** count), Unverified, Developer, Mixed and the **Trust Levels**
-  - a table of **Sources**: checkbox, icon and name, **Trust Level** (Trusted green, Caution amber with its reason under the name, Standard unlabelled), type, apps, versions, unverified, URL with a copy button. Below 1024 px each row becomes a card and a "Sort by" list replaces the column headers
+  - a table of **Sources**: checkbox, icon and name, **Trust Level** (Verified blue, Trusted green, Unverified grey, Caution amber with its reason under the name, cut to two lines; Standard unlabelled). A badge with a reason is a button: a mouse hover, a tap or a click opens the reason in a popover under it, which closes on scroll, type, apps, versions, unverified, URL with a copy button. Below 1024 px each row becomes a card and a "Sort by" list replaces the column headers
   - the Unverified pill is green at 0, red at the highest count of all **Sources** (filters don't change it), amber between
-  - default order: **Trusted** first, then the rest, each by app count, highest first; **Unclassified** is last under every sort. A header click sorts, the next reverses, the third returns to the default
-  - filters: type (Telegram, Repository, Website, Developer, Mixed; none pressed shows all), "Trusted only", "No unverified only", minimum apps and versions, and a search over name and URL. A search without a `/` looks at the URL's file name only, because every URL starts the same
+  - default order: by **Trust Level**, best first, then by app count, highest first; **Unclassified** is last under every sort. A header click sorts, the next reverses, the third returns to the default
+  - filters: type (Telegram, Repository, Website, Developer, Mixed; none pressed shows all), "Verified or Trusted only", "No unverified only", minimum apps and versions, and a search over name and URL. A search without a `/` looks at the URL's file name only, because every URL starts the same
   - the filters and the sort are kept in the URL hash
   - "Select all" ticks the rows shown; rows hidden by a filter stay ticked and the count says how many are hidden. "Clear selection" unticks everything. The ticked URLs form a one-per-line list for BariStore's bulk import (up to 500 per import), with a floating "Copy list" button while the list is out of view
   - the **Store** compatibility notes, a note on what a **Developer Source** is and that **Unclassified** mixes **Sources**, the **Entry** count and the last update time

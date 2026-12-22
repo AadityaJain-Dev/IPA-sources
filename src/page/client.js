@@ -128,6 +128,47 @@ $('#none').addEventListener('click', () => {
   for (const source of sources) source.pick.checked = false;
   showSelection();
 });
+// Trust reasons. A badge's popovertarget opens its reason on a tap or click; a mouse also opens it on hover. A click
+// on a badge whose reason a hover opened keeps it open instead of closing it.
+const GAP = 6;
+const MARGIN = 8;
+for (const badge of $$('.badge[popovertarget]')) {
+  const tip = document.getElementById(badge.getAttribute('popovertarget'));
+  let byHover = false;
+  badge.addEventListener('pointerenter', (event) => {
+    if (event.pointerType !== 'mouse' || tip.matches(':popover-open')) return;
+    byHover = true;
+    tip.showPopover();
+  });
+  badge.addEventListener('pointerleave', (event) => {
+    if (event.pointerType === 'mouse' && byHover && tip.matches(':popover-open')) tip.hidePopover();
+  });
+  badge.addEventListener('click', (event) => {
+    if (!byHover || !tip.matches(':popover-open')) return;
+    event.preventDefault();
+    byHover = false;
+  });
+  tip.addEventListener('beforetoggle', (event) => {
+    if (event.newState === 'open') tip.style.visibility = 'hidden';
+    else byHover = false;
+  });
+  tip.addEventListener('toggle', (event) => {
+    if (event.newState !== 'open') return;
+    const at = badge.getBoundingClientRect();
+    const { width, height } = tip.getBoundingClientRect();
+    const below = at.bottom + GAP;
+    tip.style.inset = 'auto';
+    tip.style.margin = '0';
+    tip.style.left = `${Math.max(MARGIN, Math.min(at.left, innerWidth - width - MARGIN))}px`;
+    tip.style.top = `${below + height <= innerHeight - MARGIN ? below : Math.max(MARGIN, at.top - GAP - height)}px`;
+    tip.style.visibility = '';
+  });
+}
+// A placed reason would drift from its badge when anything scrolls, so it closes instead.
+addEventListener('scroll', () => {
+  for (const tip of $$('.why:popover-open')) tip.hidePopover();
+}, { capture: true, passive: true });
+
 $('#copyall').addEventListener('click', copyList);
 $('#dock-copy').addEventListener('click', copyList);
 new IntersectionObserver(([entry]) => {

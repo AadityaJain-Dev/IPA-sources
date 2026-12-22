@@ -257,16 +257,16 @@ test('index.json gives every Source its Trust Level and published icon; unused t
   const out = temp('publish-');
   const iconsDir = temp('icons-');
   writeFileSync(join(iconsDir, 'ipavault.jpg'), 'saved picture');
-  const trustFile = { ipavault: { level: 'trusted' }, tubevault: { level: 'caution', reason: 'Bundles ads' }, 'gone-source': { level: 'trusted' } };
+  const trustFile = { ipavault: { level: 'verified', reason: 'Official' }, tubevault: { level: 'caution', reason: 'Bundles ads' }, 'gone-source': { level: 'trusted' } };
   const { index, report } = await runBuild({ config, out, sourcesFile, trustFile, fetch: network(), clock: fakeClock(), budget: 0, iconsDir });
   const written = JSON.parse(readFileSync(join(out, 'site', 'index.json'), 'utf8'));
   assert.deepEqual(written, index);
   const fields = (slug) => {
-    const { trust, cautionReason, icon } = written.sources.find((s) => s.slug === slug);
-    return { trust, cautionReason, icon };
+    const { trust, trustReason, cautionReason, icon } = written.sources.find((s) => s.slug === slug);
+    return { trust, trustReason, cautionReason, icon };
   };
-  assert.deepEqual(fields('ipavault'), { trust: 'trusted', cautionReason: null, icon: 'icons/ipavault.jpg' });
-  assert.deepEqual(fields('tubevault'), { trust: 'caution', cautionReason: 'Bundles ads', icon: 'icons/tubevault.png' });
+  assert.deepEqual(fields('ipavault'), { trust: 'verified', trustReason: 'Official', cautionReason: null, icon: 'icons/ipavault.jpg' });
+  assert.deepEqual(fields('tubevault'), { trust: 'caution', trustReason: 'Bundles ads', cautionReason: 'Bundles ads', icon: 'icons/tubevault.png' });
   assert.equal(fields('unclassified').trust, 'standard');
   assert.equal(fields('github-utmapp').trust, 'standard');
   assert.ok(existsSync(join(out, 'site', fields('unclassified').icon)));

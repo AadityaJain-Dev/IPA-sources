@@ -13,7 +13,8 @@ const index = buildIndex({
 
 test('index.json has the run summary and one record per Source', () => {
   assert.deepEqual(index.aggregate, { entries: 16135 });
-  assert.deepEqual(Object.keys(index.sources[0]), ['slug', 'name', 'kind', 'url', 'apps', 'entries', 'unverified', 'trust', 'cautionReason', 'icon']);
+  assert.deepEqual(Object.keys(index.sources[0]), ['slug', 'name', 'kind', 'url', 'apps', 'entries', 'unverified', 'trust', 'trustReason', 'cautionReason', 'icon']);
+  assert.equal(index.sources[1].trustReason, null, 'a Source with no reason gets null');
 });
 
 test('the report lists what needs attention, escaped', () => {
