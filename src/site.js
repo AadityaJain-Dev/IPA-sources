@@ -136,7 +136,7 @@ export function renderSeedReport(summary, { generatedAt }) {
   lines.push('');
   lines.push('## All IPAs', '');
   lines.push(`- URLs in the Aggregate Repo: ${t.urls}`);
-  lines.push(`- ok: ${t.ok} (damaged zips among them: ${t.damaged.length})`);
+  lines.push(`- ok: ${t.ok} (damaged zips among them: ${t.damaged.length}; unchecked: ${t.unchecked?.length ?? 0})`);
   lines.push(`- failed, retried later: ${t.failed}`);
   lines.push(`- unreadable, rechecked weekly: ${t.unreadable}`);
   lines.push(`- never tried: ${t.neverTried}`, '');
@@ -155,6 +155,7 @@ export function renderSeedReport(summary, { generatedAt }) {
   if (summary.skippedHosts?.length) lines.push('## Hosts skipped this run', '', list(summary.skippedHosts, (h) => `${escapeMarkdown(h.host)}: ${h.notRead} not read (${escapeMarkdown(h.reason)})`));
   lines.push('## Failed or unreadable IPAs', '', list(t.problems, (f) => `${f.status} (try ${f.tries}${f.nextTryAt ? `, next ${day(f.nextTryAt)}` : ''}): ${escapeMarkdown(f.reason)} · ${escapeMarkdown(f.url)}`, 1000));
   lines.push('## Damaged zips (published with a note)', '', list(t.damaged, (d) => `${escapeMarkdown(d.damaged)} · ${escapeMarkdown(d.url)}`, 1000));
+  lines.push('## Unchecked IPAs (Info.plist not read; published as unchecked)', '', list(t.unchecked ?? [], (d) => `${escapeMarkdown(d.unchecked)} · ${escapeMarkdown(d.url)}`, 1000));
   return `${lines.join('\n').replace(/\n{3,}/g, '\n\n')}\n`;
 }
 

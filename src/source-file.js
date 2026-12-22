@@ -89,7 +89,8 @@ export function factsSummary(build, { record = null, trollStoreOnly = false, ign
   const facts = build.facts;
   if (facts) {
     const partial = !facts.bundleID;
-    lines.push(partial ? '✔ Partly verified from the IPA (file list only)' : '✔ Verified from the IPA');
+    if (facts.unchecked) lines.push(`⚠ Unchecked: ${facts.unchecked}; details marked "Source says" are not from the IPA`);
+    else lines.push(partial ? '✔ Partly verified from the IPA (file list only)' : '✔ Verified from the IPA');
     if (facts.damaged) lines.push(`⚠ Damaged zip: ${facts.damaged}. It may not install.`);
     const tweaks = tweakNames(facts.libraries, ignoredLibraries);
     lines.push(`• Tweaks: ${tweaks.length ? tweaks.join(', ') : 'none (unmodified app)'}`);

@@ -64,7 +64,8 @@ export function resolveEntry(entry, factsByURL, order = 0) {
     url,
     facts,
     status: record?.status ?? 'unread',
-    verified: facts !== null,
+    // Only an IPA whose Info.plist was read is verified: Variant IDs are pinned from verified builds alone.
+    verified: Boolean(facts?.bundleID),
     jsonBundleID: asText(entry.bundleIdentifier ?? entry.bundleID),
     bundleID: facts?.bundleID ?? asText(entry.bundleIdentifier ?? entry.bundleID),
     name: String(entry.name ?? '').trim(),

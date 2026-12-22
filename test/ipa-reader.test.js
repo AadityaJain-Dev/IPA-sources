@@ -134,3 +134,19 @@ test('parses Retry-After as seconds or a date', () => {
   assert.equal(parseRetryAfter('Tue, 22 Dec 2026 00:01:00 GMT', Date.parse('2026-12-22T00:00:00Z')), 60_000);
   assert.equal(parseRetryAfter(null), null);
 });
+
+test('an Info.plist packed with LZMA is not read: the file list is kept and the IPA is marked unchecked', async () => {
+  const zip = makeIpa({ libraries: ['Tweak.dylib'], extensions: ['Widget'] });
+  const local = findLocalHeader(zip, PLIST);
+  zip.writeUInt16LE(14, local + 8);
+  for (let i = zip.indexOf(Buffer.from('504b0102', 'hex')); i !== -1; i = zip.indexOf(Buffer.from('504b0102', 'hex'), i + 1)) {
+    if (zip.subarray(i + 46, i + 46 + zip.readUInt16LE(i + 28)).toString() === PLIST) zip.writeUInt16LE(14, i + 10);
+  }
+  const fetch = fakeFetch({ [URL_A]: zip });
+  const facts = await createIpaReader({ fetch })(URL_A);
+  assert.equal(facts.unchecked, 'Info.plist is packed with LZMA, which is not read here');
+  assert.equal(facts.damaged, undefined);
+  assert.equal(facts.bundleID, null);
+  assert.deepEqual(facts.libraries, ['Tweak.dylib']);
+  assert.equal(facts.size, zip.length);
+});

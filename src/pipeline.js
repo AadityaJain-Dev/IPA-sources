@@ -182,16 +182,17 @@ export async function runBuild({ config, out, sourcesFile, aggregateFile, budget
 }
 
 /**
- * Where every IPA URL stands in the facts store: ok (with the damaged zips listed), failed (waiting
+ * Where every IPA URL stands in the facts store: ok (with the damaged zips and unchecked IPAs listed), failed (waiting
  * for a retry), unreadable (waiting for the weekly recheck) and never tried, overall and per host.
  */
 export function factTotals(facts, urls) {
-  const totals = { urls: urls.length, ok: 0, damaged: [], failed: 0, unreadable: 0, neverTried: 0, problems: [], byHost: {} };
+  const totals = { urls: urls.length, ok: 0, damaged: [], unchecked: [], failed: 0, unreadable: 0, neverTried: 0, problems: [], byHost: {} };
   for (const url of urls) {
     const record = facts.get(url);
     const status = record?.status ?? 'neverTried';
     totals[status] += 1;
     if (record?.damaged) totals.damaged.push({ url, damaged: record.damaged });
+    if (record?.unchecked) totals.unchecked.push({ url, unchecked: record.unchecked });
     if (record && status !== STATUS.OK) totals.problems.push({ url, status, reason: record.reason, tries: record.tries, nextTryAt: record.nextTryAt ?? null });
     const row = (totals.byHost[hostKey(url)] ??= { ok: 0, failed: 0, unreadable: 0, neverTried: 0 });
     row[status] += 1;

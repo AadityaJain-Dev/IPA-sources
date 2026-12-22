@@ -76,6 +76,10 @@ Per download URL:
 - An Info.plist whose local header is not at its recorded offset is looked for in the bytes already fetched. If it is found, the build is read in full. If not, the record keeps only the file list facts (size, extensions, libraries) and leaves bundle ID, minimum iOS, devices and version empty, so those come from the JSON.
 - The record is `ok` with a `damaged` note, and the **Facts Summary** shows it (see *Facts Summary*). A valid header for a different file is never taken for Info.plist.
 
+**Unchecked IPAs.** An Info.plist packed with a compression other than stored or deflate (LZMA, method 14: all 44 seen so far come from one TrollStore **Source**) is not read. The record is `ok` with an `unchecked` note and only the file list facts. It is not called damaged, and it is not retried.
+
+A build counts as verified only when its Info.plist was read (the IPA gave a bundle ID). Damaged-zip builds without Info.plist and unchecked builds stay unverified for grouping, so no **Variant ID** is pinned from the JSON's bundle ID.
+
 ### Budget and politeness
 
 - `ipaReads.maxPerRun`: 1,000 on GitHub Actions; no limit for the local seed run.
@@ -122,7 +126,7 @@ Consequences, all deliberate:
 - A tweak that adds or renames a library becomes a new **Variant**. This errs towards splitting, on purpose: a wrong merge could hand someone a different tweak as an "update".
 - Library names the run has not seen before are listed in the report, so `ignoredLibraries` can grow.
 
-**Unverified Entries** (IPA not read yet) are grouped by their **exact** name within the **App**, and their **Variant IDs** are provisional (not pinned). When the IPA is read later, the **Entry** joins its **Fingerprint**'s **Variant**.
+**Unverified Entries** (IPA not read yet, or its Info.plist not read) are grouped by their **exact** name within the **App**, and their **Variant IDs** are provisional (not pinned). When the IPA is read later, the **Entry** joins its **Fingerprint**'s **Variant**.
 
 Manual overrides in `sources.json` (`variantOverrides`) can merge or split **Variants** for the rare cases the rule gets wrong:
 
@@ -222,6 +226,7 @@ At the top of each description:
 - An unmodified app shows `• Tweaks: none (unmodified app)`; an IPA without extensions shows `• Extensions: none`.
 - An unverified build starts with `⚠ Not yet verified; details below are the Source's` and shows only what the JSON says (minimum iOS, bundle ID, size). An IPA marked `unreadable` starts with `⚠ Could not be verified (<reason>; rechecked weekly)` instead.
 - A damaged zip adds `⚠ Damaged zip: <what is wrong>. It may not install.` under the first line. When its Info.plist could not be read, the first line is `✔ Partly verified from the IPA (file list only)`, devices are `unknown`, and minimum iOS and `Installs as` come from the JSON, marked `(Source says)`.
+- An unchecked IPA starts with `⚠ Unchecked: Info.plist is packed with LZMA, which is not read here; details marked "Source says" are not from the IPA`, then the same lines as a partly verified one (tweaks, extensions and size from the file list).
 - Warning lines appear only when they apply: `⚠ Source says: TrollStore/Jailbreak only`, and `⚠ Not made for iPhone` when `UIDeviceFamily` lacks iPhone.
 
 ## Outputs on the `publish` branch

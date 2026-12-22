@@ -178,3 +178,13 @@ test('normalization examples', () => {
   assert.equal(variantSuffix({ name: '1.0', realBundleID: 'a.b' }), 'variant');
   assert.equal(variantSuffix({ name: 'x'.repeat(60), realBundleID: 'a.b' }).length, 40);
 });
+
+test('a build whose Info.plist was not read is not verified, so no Variant ID is pinned from it', () => {
+  const url = 'https://example.com/a.ipa';
+  const entry = { name: 'App', bundleIdentifier: 'a.b', version: '1.0', versionDate: '2026-12-01', downloadURL: url };
+  const partial = { url, status: 'ok', size: 1, libraries: [], extensions: [], bundleID: null, minOSVersion: null, deviceFamilies: null, version: null, buildVersion: null, unchecked: 'x' };
+  const build = resolveEntry(entry, new Map([[url, partial]]));
+  assert.equal(build.verified, false);
+  assert.equal(build.bundleID, 'a.b');
+  assert.equal(resolveEntry(entry, new Map([[url, { ...partial, bundleID: 'a.b', unchecked: undefined }]])).verified, true);
+});

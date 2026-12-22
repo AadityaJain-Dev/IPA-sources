@@ -148,7 +148,7 @@ const COMMANDS = {
       if (summary.skippedHosts.length) out(`Skipped hosts: ${summary.skippedHosts.map((h) => `${h.host} (${h.notRead} left)`).join(', ')}. Run seed again later to read them.`);
       if (summary.unreachableHosts.length) out(`Unreachable hosts: ${summary.unreachableHosts.map((h) => `${h.host} (${h.notRead} left, next check ${String(h.nextCheckAt).slice(0, 10)})`).join(', ')}. On another network, add --recheck-hosts.`);
       const t = summary.totals;
-      out(`All IPAs: ${t.ok} ok (${t.damaged.length} damaged zips), ${t.failed} failed, ${t.unreadable} unreadable, ${t.neverTried} never tried.`);
+      out(`All IPAs: ${t.ok} ok (${t.damaged.length} damaged zips, ${t.unchecked.length} unchecked), ${t.failed} failed, ${t.unreadable} unreadable, ${t.neverTried} never tried.`);
       const reportPath = join(CACHE, 'seed-report.md');
       writeFileSync(reportPath, renderSeedReport(summary, { generatedAt: new Date().toISOString() }));
       out(`Report: ${reportPath}`);

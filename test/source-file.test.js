@@ -159,3 +159,11 @@ test('a damaged zip read only as far as its file list says so, and falls back to
     '• Size: 5 MB',
   ].join('\n'));
 });
+
+test('an unchecked IPA says so, and is not called verified or damaged', () => {
+  const facts = { size: 5_000_000, libraries: [], extensions: [], bundleID: null, minOSVersion: null, deviceFamilies: null, version: null, buildVersion: null, unchecked: 'Info.plist is packed with LZMA, which is not read here' };
+  const summary = factsSummary({ facts, entry: { minOSVersion: '15.0' }, jsonBundleID: 'a.b' });
+  assert.equal(summary.split('\n')[0], '⚠ Unchecked: Info.plist is packed with LZMA, which is not read here; details marked "Source says" are not from the IPA');
+  assert.doesNotMatch(summary, /Verified|Damaged/);
+  assert.match(summary, /Installs as: a\.b \(Source says\)/);
+});

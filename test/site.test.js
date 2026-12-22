@@ -68,7 +68,7 @@ test('the seed report shows where every IPA stands, per host', () => {
       byHost: { 'github.com': { ok: 5, failed: 1, unreadable: 0, neverTried: 1 }, 'x.com': { ok: 3, failed: 0, unreadable: 0, neverTried: 0 } },
     },
   }, { generatedAt: '2026-12-22T00:00:00Z' });
-  assert.match(report, /- ok: 8 \(damaged zips among them: 1\)/);
+  assert.match(report, /- ok: 8 \(damaged zips among them: 1; unchecked: 0\)/);
   assert.match(report, /\| github\.com \| 5 \| 1 \| 0 \| 1 \|/);
   assert.doesNotMatch(report, /\| x\.com/, 'finished hosts are left out of the table');
   assert.match(report, /github\.com: 5 not read, next check 2026-12-29/);

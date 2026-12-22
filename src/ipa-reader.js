@@ -3,6 +3,7 @@
 import { findCentralDirectory, parseCentralDirectoryLenient, findLocalHeader, localFileRange, readLocalFile, TAIL_BYTES, ZipNeedMoreError } from './zip.js';
 
 const LOCAL_HEADER = 0x04034b50;
+const COMPRESSION_NAMES = { 12: 'bzip2', 14: 'LZMA', 93: 'Zstandard', 95: 'XZ', 98: 'PPMd' };
 
 /** Is there a local header for `name` at the start of `buffer`? (A header for another file does not count.) */
 function isHeaderFor(buffer, name) {
@@ -174,14 +175,17 @@ export function createIpaReader({ fetch = globalThis.fetch, userAgent, timeoutMs
       throw new FileError(error.message);
     }
     const listFacts = { size: totalLength, extensions: contents.extensions, libraries: contents.libraries };
-    const partial = (reason) => ({
-      ...listFacts, bundleID: null, minOSVersion: null, deviceFamilies: null, version: null, buildVersion: null,
-      damaged: [...damage, reason].join('; '),
-    });
+    const noPlist = { ...listFacts, bundleID: null, minOSVersion: null, deviceFamilies: null, version: null, buildVersion: null };
+    const partial = (reason) => ({ ...noPlist, damaged: [...damage, reason].join('; ') });
 
     const entry = contents.infoPlist;
     if (entry.compressedSize > MAX_INFO_PLIST || entry.uncompressedSize > MAX_INFO_PLIST) {
       throw new FileError('Info.plist is implausibly large.');
+    }
+    // A compression this tool cannot unpack (LZMA in one TrollStore Source): keep the file list, mark it `unchecked`.
+    if (entry.method !== 0 && entry.method !== 8) {
+      const method = COMPRESSION_NAMES[entry.method] ?? `compression method ${entry.method}`;
+      return { ...noPlist, unchecked: `Info.plist is packed with ${method}, which is not read here`, ...(damage.length ? { damaged: damage.join('; ') } : {}) };
     }
 
     let { start, end } = localFileRange(entry);
