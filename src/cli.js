@@ -1,0 +1,205 @@
+#!/usr/bin/env node
+// Entry point for `npm run build`, `npm run seed` and `npm run seed:upload`.
+import { pathToFileURL, fileURLToPath } from 'node:url';
+import { parseArgs } from 'node:util';
+import { writeFileSync, readFileSync, mkdirSync, existsSync } from 'node:fs';
+import { join, resolve, dirname } from 'node:path';
+import { loadConfig } from './config.js';
+import { runBuild, runSeed, progressLine, FACTS_FILE } from './pipeline.js';
+import { renderSeedReport } from './site.js';
+import { seedUpload, seedDownload } from './seed-upload.js';
+
+const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const CACHE = join(ROOT, '.cache');
+
+export const HELP = `ipa-sources: split Alan's Gigantic Repo into one source per Source
+
+Usage: node src/cli.js <command> [options]
+
+Commands:
+  build         Fetch the Aggregate Repo, inspect new IPAs (up to the per-run limit)
+                and write every Source File, index.html and index.json.
+  seed          First-time run: inspect every IPA with no per-run limit. Resumable:
+                run it again after any interruption and it continues.
+  seed-upload   Push the seed results to the publish branch's _state/ folder.
+  seed-download Merge the publish branch's seed results into .cache/_state/, to continue
+                a seed on another computer. "seed" does this by itself on a fresh clone.
+
+build options:
+  --out <dir>             Publish work folder (default: publish)
+  --budget <n>            Most IPAs to read this run (default: config ipaReads.maxPerRun)
+  --aggregate <file>      Use a saved repo.json instead of downloading it
+  --save-aggregate <file> Save the downloaded repo.json here (for the run artifact)
+  --report <file>         Write the run report (Markdown) here
+  --recheck-hosts         Try hosts marked unreachable now instead of waiting a week
+
+seed options:
+  --aggregate <file>      Use a saved repo.json instead of downloading it
+  --recheck-hosts         Try hosts marked unreachable now (e.g. on another network or a VPN)
+
+The seed writes its report to .cache/seed-report.md and its state to .cache/_state/.
+
+seed-upload options:
+  --force                 Upload even though some IPAs were never attempted
+
+Ctrl+C once: finish the reads in progress, save and stop. Twice: stop at once.
+
+  -h, --help    Show this help.
+`;
+
+/** First Ctrl+C asks for a graceful stop; a second one aborts at once. */
+function interruptHandling(err) {
+  const graceful = new AbortController();
+  const hard = new AbortController();
+  const onSignal = () => {
+    if (!graceful.signal.aborted) {
+      err('\nStopping: finishing the reads in progress. Press Ctrl+C again to stop at once.');
+      graceful.abort();
+    } else {
+      hard.abort();
+      process.exit(130);
+    }
+  };
+  process.on('SIGINT', onSignal);
+  process.on('SIGTERM', onSignal);
+  return { graceful: graceful.signal, hard: hard.signal, dispose: () => { process.off('SIGINT', onSignal); process.off('SIGTERM', onSignal); } };
+}
+
+function progressPrinter(err) {
+  const tty = process.stderr.isTTY;
+  let last = 0;
+  return {
+    onProgress: (p) => {
+      const now = Date.now();
+      if (tty) process.stderr.write(`\r${progressLine(p)}\x1b[K`);
+      else if (now - last > 30_000 || p.done === p.total) { last = now; err(progressLine(p)); }
+    },
+    log: (message) => { if (tty) process.stderr.write('\r\x1b[K'); err(message); },
+    end: () => { if (tty) process.stderr.write('\n'); },
+  };
+}
+
+function stoppedMessage(summary) {
+  if (summary.stoppedReason === 'offline') return 'Stopped: no internet. Run the same command to resume.';
+  if (summary.stoppedReason === 'interrupted') return 'Stopped. Progress is saved; run the same command to resume.';
+  return null;
+}
+
+const COMMANDS = {
+  async build(args, { out, err }) {
+    const { values } = parseArgs({ args, options: {
+      out: { type: 'string', default: 'publish' },
+      budget: { type: 'string' },
+      aggregate: { type: 'string' },
+      'save-aggregate': { type: 'string' },
+      report: { type: 'string' },
+      'recheck-hosts': { type: 'boolean', default: false },
+    } });
+    const config = await loadConfig();
+    const budget = values.budget === undefined ? config.ipaReads.maxPerRun : Number(values.budget);
+    if (!Number.isInteger(budget) || budget < 0) throw new Error('--budget must be a whole number.');
+    const sourcesFile = JSON.parse(readFileSync(join(ROOT, 'sources.json'), 'utf8'));
+    const signals = interruptHandling(err);
+    const printer = progressPrinter(err);
+    try {
+      const result = await runBuild({
+        config, out: resolve(values.out), sourcesFile, aggregateFile: values.aggregate, budget,
+        saveAggregate: values['save-aggregate'], recheckHosts: values['recheck-hosts'], stopSignal: signals.graceful, hardSignal: signals.hard,
+        log: printer.log, onProgress: printer.onProgress,
+      });
+      printer.end();
+      if (result.interrupted) {
+        err(stoppedMessage(result.inspection));
+        return 130;
+      }
+      if (values.report) writeFileSync(values.report, result.report);
+      const message = stoppedMessage(result.run.inspection);
+      if (message) err(message);
+      out(`Wrote ${result.index.sources.length} Source Files to ${values.out}/ (${result.run.inspection.ok} IPAs read this run).`);
+      return 0;
+    } finally {
+      signals.dispose();
+    }
+  },
+
+  async seed(args, { out, err }) {
+    const { values } = parseArgs({ args, options: { aggregate: { type: 'string' }, 'recheck-hosts': { type: 'boolean', default: false } } });
+    const config = await loadConfig();
+    mkdirSync(CACHE, { recursive: true });
+    const stateDir = join(CACHE, '_state');
+    if (!existsSync(join(stateDir, FACTS_FILE))) {
+      try {
+        const { downloaded } = seedDownload({ repoDir: ROOT, stateDir, log: (m) => err(m) });
+        if (downloaded) out(`Continuing from the seed results on the publish branch (${downloaded} IPAs).`);
+      } catch (error) {
+        err(`Could not get the seed results from the publish branch (${error.message}); starting from scratch.`);
+      }
+    }
+    const signals = interruptHandling(err);
+    const printer = progressPrinter(err);
+    try {
+      const summary = await runSeed({
+        config, stateDir, aggregateFile: values.aggregate,
+        saveAggregate: values.aggregate ? undefined : join(CACHE, 'repo.json'), recheckHosts: values['recheck-hosts'],
+        stopSignal: signals.graceful, hardSignal: signals.hard, log: printer.log, onProgress: printer.onProgress,
+      });
+      printer.end();
+      out(`Read ${summary.done} IPAs this run: ${summary.ok} ok, ${summary.failed} failed (retried later), ${summary.unreadable} unreadable.`);
+      if (summary.skippedHosts.length) out(`Skipped hosts: ${summary.skippedHosts.map((h) => `${h.host} (${h.notRead} left)`).join(', ')}. Run seed again later to read them.`);
+      if (summary.unreachableHosts.length) out(`Unreachable hosts: ${summary.unreachableHosts.map((h) => `${h.host} (${h.notRead} left, next check ${String(h.nextCheckAt).slice(0, 10)})`).join(', ')}. On another network, add --recheck-hosts.`);
+      const t = summary.totals;
+      out(`All IPAs: ${t.ok} ok (${t.damaged.length} damaged zips, ${t.unchecked.length} unchecked), ${t.failed} failed, ${t.unreadable} unreadable, ${t.neverTried} never tried.`);
+      const reportPath = join(CACHE, 'seed-report.md');
+      writeFileSync(reportPath, renderSeedReport(summary, { generatedAt: new Date().toISOString() }));
+      out(`Report: ${reportPath}`);
+      const message = stoppedMessage(summary);
+      if (message) {
+        err(message);
+        return summary.stoppedReason === 'interrupted' ? 130 : 1;
+      }
+      out('Done. When nothing is left, run "npm run seed:upload".');
+      return 0;
+    } finally {
+      signals.dispose();
+    }
+  },
+
+  async 'seed-download'(args, { out, err }) {
+    parseArgs({ args, options: {} });
+    const { downloaded, records } = seedDownload({ repoDir: ROOT, stateDir: join(CACHE, '_state'), log: (m) => err(m) });
+    out(downloaded ? `Local seed results now hold ${records} IPAs.` : 'The publish branch has no seed results yet.');
+    return 0;
+  },
+
+  async 'seed-upload'(args, { out, err }) {
+    const { values } = parseArgs({ args, options: { force: { type: 'boolean', default: false } } });
+    seedUpload({ repoDir: ROOT, stateDir: join(CACHE, '_state'), aggregateFile: join(CACHE, 'repo.json'), force: values.force, log: (m) => err(m) });
+    out('Seed facts uploaded.');
+    return 0;
+  },
+};
+
+/** Runs the CLI and returns the exit code. */
+export async function main(argv, { out = console.log, err = console.error } = {}) {
+  const [command, ...rest] = argv;
+  if (!command || command === '-h' || command === '--help' || rest.includes('--help')) {
+    out(HELP);
+    return command ? 0 : 1;
+  }
+  const run = COMMANDS[command];
+  if (!run) {
+    err(`Unknown command "${command}".\n`);
+    err(HELP);
+    return 1;
+  }
+  try {
+    return await run(rest, { out, err });
+  } catch (error) {
+    err(`Error: ${error.message}`);
+    return 1;
+  }
+}
+
+if (import.meta.url === pathToFileURL(process.argv[1]).href) {
+  process.exitCode = await main(process.argv.slice(2));
+}

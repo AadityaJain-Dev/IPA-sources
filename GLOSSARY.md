@@ -1,0 +1,61 @@
+# IPA Sources
+
+Splits one large aggregated sideloading catalog into one catalog per upstream **Source**, so each can be trusted, added or left out on its own in a **Store**.
+
+## Language
+
+**Aggregate Repo**:
+Alan's Gigantic Repo (`https://fastsign.dev/repo.json`): one catalog that combines the **Entries** of many **Sources**.
+_Avoid_: gigantic repo, fastsign repo, the JSON
+
+**Source**:
+An upstream feed the **Aggregate Repo** collects **Entries** from: an app repository, a Telegram channel or a website.
+_Avoid_: repo (ambiguous with **Aggregate Repo**), developer, maintainer
+
+**Developer**:
+The person or team named in an **Entry**'s `developerName`; sometimes the **Source**'s name, sometimes a list of names, and never a reliable way to identify the **Source**.
+_Avoid_: source, author
+
+**Entry**:
+One item in the **Aggregate Repo**'s app list; it describes exactly one version of one app.
+_Avoid_: app (one app can have many **Entries**), IPA
+
+**App**:
+All **Entries** in one **Source** that share a bundle identifier; a **Store** treats them as a single app with a list of versions.
+_Avoid_: listing, item
+
+**Variant**:
+An **Entry** whose name differs from the other **Entries** of the same **App**: a different tweak of the same original app, not a newer release of it.
+_Avoid_: duplicate, fork
+
+**Fingerprint**:
+What an **Entry**'s IPA actually contains that identifies its tweak: the injected tweak libraries and whether it has app extensions. **Entries** of one **App** with the same **Fingerprint** belong to the same **Variant**.
+_Avoid_: hash, signature
+
+**Variant ID**:
+The bundle identifier a **Source File** gives a **Variant**: the real one for one **Variant** per **App**, a derived one for the others. Once given, it never changes.
+_Avoid_: fake bundle ID, alias
+
+**Facts Summary**:
+The verified facts about a build (tweaks, extensions, devices, minimum iOS, real bundle ID, size, warnings) placed at the top of its description in a **Source File**.
+_Avoid_: header, metadata block
+
+**Build Marker**:
+A label saying how an **Entry**'s build differs from others of the same tweak (for example "No Plugins", "Not Patched", "iOS 15+", "TrollStore only"); it may appear in the name, the file name, the subtitle or the description.
+_Avoid_: tag, flavor
+
+**Download Origin**:
+Where an **Entry**'s download link points (a Telegram channel handle, a repository, or a host); the evidence used to decide which **Source** an **Entry** came from.
+_Avoid_: URL, host
+
+**Unclassified**:
+The bucket for **Entries** whose **Download Origin** does not match any known **Source**.
+_Avoid_: misc, other, unknown source
+
+**Source File**:
+The published catalog holding the **Entries** of one **Source**, which a **Store** can add on its own.
+_Avoid_: split file, output JSON
+
+**Store**:
+The sideloading app on the iPhone that reads **Source Files** (BariStore).
+_Avoid_: signer, client

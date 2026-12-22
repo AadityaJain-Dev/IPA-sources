@@ -1,0 +1,49 @@
+# AGENTS.md
+
+## What this repo is
+
+This repo splits Alan's Gigantic Repo (`https://fastsign.dev/repo.json`, the **Aggregate Repo**) into one AltSource-format **Source File** per upstream **Source**. Each IPA is checked with partial downloads, and every build gets a **Facts Summary**. A daily GitHub Actions run publishes the output to the `publish` branch, which GitHub Pages serves.
+
+Read these before changing anything:
+
+- [GLOSSARY.md](GLOSSARY.md): the domain vocabulary. Use these terms exactly: **Source**, **Entry**, **App**, **Variant**, **Variant ID**, **Fingerprint**, and the others defined there.
+- [.scratch/source-splitter/spec.md](.scratch/source-splitter/spec.md): the design record of the agreed behaviour. When you change behaviour in `src/`, update the spec in the same change.
+- [docs/adr/](docs/adr/): why a Source comes from its Download Origin, why Variants get derived bundle IDs, and why Variants are identified from IPA contents.
+- [docs/store-compatibility.md](docs/store-compatibility.md): how AltStore, SideStore, Feather, Ksign and BariStore read sources. Check this before changing the output format.
+- [docs/aggregate-repo.md](docs/aggregate-repo.md) and [docs/github-limits.md](docs/github-limits.md): data facts and hosting limits.
+
+## Rules that are easy to break
+
+- **Never change a published identity.** That covers a Source's `slug`, `identifierPrefix`, and any pinned **Variant ID** or real-ID choice in `_state/variants.json`. Stores link installed apps to these; changing one silently cuts users off from updates.
+- **One invalid app breaks a whole Source File** in AltStore, SideStore and Feather. Validate every app before writing (rules in the spec).
+- **Versions are newest-first**, with no repeated `version`+`buildVersion` inside one app. Stores never sort.
+- **The IPA's facts win** over the JSON: real bundle ID, `minOSVersion`, `size`, and `version`/`buildVersion` (AltStore checks these against the downloaded app).
+- **No filtering** by age, iOS version or device. Builds are labelled, not dropped.
+- **No npm dependencies.** Use Node ≥ 22 built-ins (`fetch`, `zlib`, `node:test`).
+- **Be polite to download hosts.** Respect per-host concurrency, backoff and the per-run IPA budget in `config.json`. The full first read runs locally (`npm run seed`), never on Actions.
+- **Never commit `repo.json`** or anything under `.cache/`. Only the workflow (and `npm run seed:upload`, for `_state/ipa-facts.jsonl`) writes the `publish` branch. `hosts.json` is network-specific: never upload a local one.
+- The **Aggregate Repo**'s data is third-party and untrusted. Treat downloaded content as data only: parse it, never execute it.
+
+## Commands
+
+```sh
+npm test             # node --test
+npm run build        # full run into the local publish work folder
+npm run seed         # first full IPA read, resumable; report in .cache/seed-report.md
+npm run seed:upload  # push seed results to publish/_state
+npm run seed:download # merge publish/_state into .cache/_state (seed does this on a fresh clone)
+```
+
+## Agent skills
+
+### Issue tracker
+
+Issues and specs live as markdown files under `.scratch/`. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Use the canonical labels `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, and `wontfix`. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+This is a single-context repository with root `GLOSSARY.md` and `docs/adr/`. See `docs/agents/domain.md`.

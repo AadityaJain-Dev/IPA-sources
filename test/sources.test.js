@@ -1,0 +1,88 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { downloadOrigin, loadSources, classifyEntries, SourcesError, UNCLASSIFIED } from '../src/sources.js';
+import { slugify } from '../src/text.js';
+
+const fixture = JSON.parse(await readFile(new URL('./fixtures/repo.json', import.meta.url), 'utf8'));
+
+test('slugify strips accents, case and punctuation', () => {
+  assert.equal(slugify('Lãng Khách🇻🇳'), 'lang-khach');
+  assert.equal(slugify("binnichtaktiv's iPA Library"), 'binnichtaktiv-s-ipa-library');
+  assert.equal(slugify('@ipa_dark'), 'ipa-dark');
+  assert.equal(slugify('!!!'), '');
+  assert.equal(slugify('abc-def-ghi', { maxLength: 5 }), 'abc-d');
+  assert.equal(slugify('abc-def', { maxLength: 4 }), 'abc');
+});
+
+test('downloadOrigin recognises fastsign Telegram proxies, GitHub repos and other hosts', () => {
+  assert.equal(downloadOrigin('https://fastsign.dev/d/9esg0fvt/ipavault/2036-YouTube.ipa'), 'telegram:ipavault');
+  assert.equal(downloadOrigin('https://fastsign.dev/ios/builds/FastSign-1.1-9.ipa'), 'host:fastsign.dev');
+  assert.equal(
+    downloadOrigin('https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/x/y.ipa'),
+    'github:neoncat-og/trollstore-ipas',
+  );
+  assert.equal(downloadOrigin('https://Repo.BallerMC.com/tubevault/a.ipa'), 'host:repo.ballermc.com');
+  assert.equal(downloadOrigin('not a url'), null);
+  assert.equal(downloadOrigin(undefined), null);
+});
+
+const sourcesFile = {
+  sources: [
+    { slug: 'ipavault', name: '@ipavault', kind: 'telegram', match: [{ telegram: 'ipavault' }] },
+    { slug: 'apptesters', name: 'AppTesters IPA Repo', kind: 'repository', match: [{ github: 'apptesters-org/AppTesters_Repo' }] },
+    { slug: 'tubevault', name: 'TubeVault', kind: 'repository', match: [{ host: 'repo.ballermc.com' }] },
+  ],
+  variantOverrides: [],
+};
+
+test('loadSources indexes match rules case-insensitively', () => {
+  const sources = loadSources(sourcesFile);
+  assert.equal(sources.byOrigin.get('github:apptesters-org/apptesters_repo').slug, 'apptesters');
+  assert.equal(sources.bySlug.get('tubevault').name, 'TubeVault');
+  assert.equal(sources.bySlug.get('unclassified'), UNCLASSIFIED);
+});
+
+for (const [label, mutate, message] of [
+  ['duplicate slugs', (f) => f.sources.push({ ...f.sources[0], match: [{ host: 'a.example' }] }), /used twice/],
+  ['a bad slug', (f) => (f.sources[0].slug = 'Bad Slug'), /slug/],
+  ['the reserved slug', (f) => (f.sources[0].slug = 'unclassified'), /reserved/],
+  ['an unknown kind', (f) => (f.sources[0].kind = 'forum'), /kind/],
+  ['a rule shared by two Sources', (f) => f.sources[1].match.push({ telegram: 'IPAVAULT' }), /matches both/],
+  ['a rule with two keys', (f) => (f.sources[0].match = [{ telegram: 'a', host: 'b' }]), /exactly one/],
+  ['a Source without rules', (f) => (f.sources[0].match = []), /at least one/],
+  ['a missing name', (f) => delete f.sources[0].name, /name/],
+]) {
+  test(`loadSources rejects ${label}`, () => {
+    const file = structuredClone(sourcesFile);
+    mutate(file);
+    assert.throws(() => loadSources(file), (error) => error instanceof SourcesError && message.test(error.message));
+  });
+}
+
+test('classifyEntries assigns Entries to Sources and the rest to Unclassified', () => {
+  const { bySlug, unknownOrigins } = classifyEntries(fixture.apps, loadSources(sourcesFile));
+  assert.equal(bySlug.get('ipavault').length, 4);
+  assert.equal(bySlug.get('apptesters').length, 3);
+  assert.equal(bySlug.get('tubevault').length, 2);
+  // FastSign, kamohacks (2), cypwn and UTM match no rule in this small mapping.
+  assert.equal(bySlug.get('unclassified').length, 5);
+  assert.deepEqual(Object.fromEntries(unknownOrigins), {
+    'host:fastsign.dev': 1,
+    'telegram:kamohacks': 2,
+    'host:ipa.cypwn.xyz': 1,
+    'github:utmapp/utm': 1,
+  });
+});
+
+test('Entries with an unreadable download link go to Unclassified under origin "invalid"', () => {
+  const { bySlug, unknownOrigins } = classifyEntries([{ downloadURL: 'nope' }], loadSources(sourcesFile));
+  assert.equal(bySlug.get('unclassified').length, 1);
+  assert.equal(unknownOrigins.get('invalid'), 1);
+});
+
+test('the committed sources.json is valid', async () => {
+  const file = JSON.parse(await readFile(new URL('../sources.json', import.meta.url), 'utf8'));
+  const sources = loadSources(file);
+  assert.ok(sources.bySlug.size > 10);
+});

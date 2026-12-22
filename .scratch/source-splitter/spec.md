@@ -1,0 +1,330 @@
+# Source splitter: one Source File per Source, published daily
+
+Status: resolved
+
+Agreed in a design session on 2026-12-21/22 and built on 2026-12-22. This is the design record: keep it in step with the code when behaviour changes. Vocabulary: [GLOSSARY.md](../../GLOSSARY.md). Why the big decisions went the way they did: [docs/adr/](../../docs/adr/). Facts behind them: [docs/aggregate-repo.md](../../docs/aggregate-repo.md) and [docs/store-compatibility.md](../../docs/store-compatibility.md).
+
+## Goal
+
+Split the **Aggregate Repo** (`https://fastsign.dev/repo.json`, Alan's Gigantic Repo) into one **Source File** per **Source**. Each **Store** then shows the real **Source** name, and a person can add only the **Sources** they trust. Each build also gets verified facts from its IPA, so its description becomes useful.
+
+It must work in every common **Store**: AltStore, SideStore, Feather, Ksign, BariStore, and stay harmless for ESign/Scarlet-style readers.
+
+## Non-goals (decided)
+
+- No filtering by age, by iOS version (no floor and no ceiling) or by device. Everything is kept.
+- No per-device **Source Files** for now: parked in [per-device-source-files](../per-device-source-files/spec.md).
+- No change to BariStore: parked in [baristore-version-history](../baristore-version-history/spec.md).
+- No minified output. JSON is pretty-printed with a 2-space indent: about 6% more after gzip, not noticeable.
+
+## Pipeline (one run)
+
+1. **Fetch** the **Aggregate Repo**. Keep the raw file only as a workflow artifact (14 days), never in git.
+2. **Sanity check.** Stop without publishing if any of these hold:
+   - the download fails
+   - the JSON is invalid
+   - `apps` is missing
+   - the **Entry** count is below `minEntryRatio` (0.5) of the previous run's count, taken from the published `index.json`
+
+   Yesterday's published files then stay live.
+3. **Clean** each **Entry**:
+   - Drop the aggregator's appended promo line (`stripDescriptionPatterns` in `config.json`). Today that is the "Get pinged … discord.gg/mnJjP5qJRC" trailer, on 16,117 of 16,118 **Entries**. Each **Source**'s own text stays.
+   - Drop the top-level `news` (a cert-seller ad).
+4. **Classify** each **Entry** into a **Source** by its **Download Origin** (see *Sources*).
+5. **Inspect IPAs** that have no saved facts yet, within this run's budget (see *IPA inspection*).
+6. **Group** each **Source**'s **Entries** into **Apps** (by real bundle ID), then into **Variants** (by **Fingerprint**), and give each **Variant** its **Variant ID** (see *Variants*).
+7. **Build** each **Source File** (see *Source File format*), plus `index.json`, `index.html` and the run report.
+8. **Publish** to the `publish` branch: commit only if something changed, keeping history.
+
+## Sources
+
+- Mapping file **`sources.json`** on `main`, maintained by a human. One record per **Source**:
+  - `slug`: written once by hand and **never changed**, because it is part of the published URL and `identifier`
+  - `name`: the display name shown in **Stores**, for example `@kamohacks`, `AppTesters IPA Repo`, `TubeVault`
+  - `kind`: `telegram`, `repository` or `website`
+  - `match`: a list of **Download Origin** rules:
+    - `{ "telegram": "<handle>" }` matches `fastsign.dev/d/<id>/<handle>/…`
+    - `{ "github": "<owner>/<repo>" }` matches `github.com/<owner>/<repo>/…`
+    - `{ "host": "<host>" }` matches any other host
+  - optional `iconURL`
+  - optional `website`; without it, a Telegram **Source** links to `t.me/<handle>` and a GitHub one to its repository
+- **Bootstrap**: a one-time script builds a first `sources.json` from today's data and from the **Source** list on the fastsign.dev homepage. That is the 14 Telegram handles plus the repository and host origins with ≥3 **Entries**. A human reviews it.
+- **Entries** that match no rule go to the **Unclassified** **Source File** (slug `unclassified`). On 2026-12-22 that was 273 **Entries** from 230 origins, mostly linking to apps' own GitHub releases (UTM, Provenance, LiveContainer…). New, unknown **Download Origins** are listed in the report and do **not** fail the run.
+- FastSign's own app (`fastsign.dev/ios/builds/…`) is an ordinary **Source** ("FastSign") that nobody has to add.
+
+## IPA inspection
+
+The IPA itself is the only trustworthy record of what a build is. An IPA is a zip, and a zip keeps its file list at the end. That list is read with HTTP range requests (tested on 40 random **Entries** across all major hosts: 40/40 worked, averaging 0.4 MB and 2 s each).
+
+Per download URL:
+
+1. `HEAD` gives the real size (`Content-Length`). GitHub needs explicit ranges (`bytes=a-b`); it rejects suffix ranges with 501. A host that ignores ranges (fastsign.dev's own builds) is read in full when the file is at most 100 MB, otherwise the IPA is recorded as failed.
+2. Read the last 128 KB, find the end-of-central-directory record (and the ZIP64 records when sizes or offsets overflow), then read the central directory.
+3. From the file list:
+   - **Extensions**: `Payload/*.app/PlugIns/*.appex` and `Payload/*.app/Extensions/*.appex`. Record the count and names.
+   - **Injected libraries**: `Payload/*.app/*.dylib` and `Payload/*.app/Frameworks/*.dylib`, excluding `libswift*`.
+4. Read `Payload/*.app/Info.plist` (4–11 KB) through its local file header, inflate it (raw deflate), and parse it as either XML or binary plist with no dependencies. Take:
+   - `CFBundleIdentifier` (the real bundle ID)
+   - `MinimumOSVersion`
+   - `UIDeviceFamily` (1 iPhone, 2 iPad, 3 Apple TV, 4 Apple Watch, 6 Mac)
+   - `CFBundleShortVersionString` and `CFBundleVersion`
+5. Save one record per download URL in the **facts store** (`_state/ipa-facts.jsonl`, see *Outputs on the `publish` branch*).
+
+**Damaged zips.** Some patched IPAs have wrong offsets in their zip index (seen on AppTesters builds that carry an injected dylib: Python's zipfile and `unzip -t` reject them too). They are read as far as possible instead of failing:
+
+- A file list that starts a little later than the end record says is found by scanning for the next `PK\1\2` record that yields the expected number of entries.
+- An Info.plist whose local header is not at its recorded offset is looked for in the bytes already fetched. If it is found, the build is read in full. If not, the record keeps only the file list facts (size, extensions, libraries) and leaves bundle ID, minimum iOS, devices and version empty, so those come from the JSON.
+- The record is `ok` with a `damaged` note, and the **Facts Summary** shows it (see *Facts Summary*). A valid header for a different file is never taken for Info.plist.
+
+**Unchecked IPAs.** An Info.plist packed with a compression other than stored or deflate (LZMA, method 14: all 44 seen so far come from one TrollStore **Source**) is not read. The record is `ok` with an `unchecked` note and only the file list facts. It is not called damaged, and it is not retried.
+
+A build counts as verified only when its Info.plist was read (the IPA gave a bundle ID). Damaged-zip builds without Info.plist and unchecked builds stay unverified for grouping, so no **Variant ID** is pinned from the JSON's bundle ID.
+
+### Budget and politeness
+
+- `ipaReads.maxPerRun`: 1,000 on GitHub Actions; no limit for the local seed run.
+- Concurrency per host: 6 for `github.com` release assets, 2 for everything else, plus a short delay between requests (`ipaReads.delayMs`).
+- A generic User-Agent (`ipa-sources-bot`) that carries nothing personal.
+- An **Entry** whose IPA has not been read yet is published as **unverified** (see *Variants*).
+
+### Failure handling (local seed run and Actions alike)
+
+| Situation | Behaviour |
+|---|---|
+| Every host failing at once (no internet) | Retry every 60 s for up to 15 min, then stop cleanly: "Stopped: no internet. Run the same command to resume." |
+| One host returns 429/403/503 | Back off **that host only**: honour `Retry-After`, otherwise wait 1, 2, 4… minutes up to 30. Other hosts continue. Still blocked after about 60 min: skip that host for the rest of the run and report it. A rate limit never marks a host unreachable. |
+| One host gives no answer (connection refused or timed out) while the internet works | After `hostBackoff.unreachableAfterTries` (3) tries, spaced by the backoff above, mark the host **unreachable** in `hosts.json` and skip its URLs for `hostBackoff.recheckAfterDays` (7) days. "The internet works" means another host answered in the last 5 minutes, or a `HEAD` to `aggregateURL` gets any answer. Its files get no record, so they are not blamed. The first answer from the host clears it. `--recheck-hosts` forgets the saved state (for example on another network or a VPN). |
+| One file is broken (404, not a zip, no Info.plist) | Record `failed` with the reason and the try count. Retry after 1, then 2 days. After `ipaReads.maxTries` (3) mark it `unreadable` and recheck it every `ipaReads.recheckAfterDays` (7) days, forever; a failed recheck stays `unreadable`, a good one makes it `ok`. That **Entry** stays unverified meanwhile and is listed in the report. |
+| Ctrl+C or sleep | First Ctrl+C: finish in-flight reads, save, exit. Second Ctrl+C: exit at once. |
+| Crash mid-write | During a run the facts store is append-only: one JSON line per result, written right away. An unparseable last line is ignored on the next start. At the end of each run (and before `seed:upload`) it is compacted: the latest record per URL is kept and lines are sorted by URL, so git stores only small daily differences. |
+
+Re-running the same command resumes: URLs already `ok`, and `unreadable` ones not yet due for their weekly recheck, are skipped. Work order: never-tried URLs, then due retries, then due rechecks. A live progress line shows: done / total · failed · paused hosts · estimated time left.
+
+### Local seed run
+
+- `npm run seed`: inspects every IPA with no per-run limit. The first one (2026-12-21/22) took about 9 hours across two computers, at about 100 GitHub reads a minute; its results are in [docs/aggregate-repo.md](../../docs/aggregate-repo.md). It writes the facts store and `hosts.json` under `.cache/_state/` (gitignored), and at the end of every run `.cache/seed-report.md`: this run's counts, where every IPA stands (ok, damaged, failed, unreadable, never tried), a per-host table of what is left, unreachable hosts, and every failed or unreadable IPA with its reason.
+- `npm run seed:upload`: commits the facts store into `_state/` on the `publish` branch (creating the branch if it does not exist) and pushes. It never uploads `hosts.json`: reachability depends on the network. It refuses while some IPAs were never attempted, and says how many remain; `--force` overrides. Failed IPAs still waiting for a retry do not block it, because the daily runs retry them.
+- `npm run seed:download`: merges the facts store from `_state/` on the `publish` branch into the local one (an `ok` record wins, otherwise the newer attempt) and pushes nothing. `npm run seed` does this by itself when there is no local facts store, so a seed continues on another computer after a fresh clone. If the branch cannot be reached, the seed starts from scratch and says so.
+
+## Variants
+
+### App
+
+Within one **Source**, **Entries** that share a bundle ID form an **App**. The bundle ID used is the **real** one from the IPA's Info.plist when known (the IPA wins over the JSON), otherwise the JSON's `bundleIdentifier`.
+
+### Fingerprint
+
+Within one **App**, **Entries** with the same **Fingerprint** are the same **Variant**. The **Fingerprint** is made of two things:
+
+- the set of injected library names, normalized: basename, lowercase, `.dylib`, digits and punctuation removed (`NXTikTok-1.0.dylib` → `nxtiktok`). Libraries on the `ignoredLibraries` list in `config.json` (generic sideload helpers such as `zxpluginsinject`, `libsubstrate`, `sideloadkeychainfix`, `cachefixpatch`, `sideloadbypass`, `filepickerfix`, `stopreviews`, `fixcrash`) are left out.
+- whether the IPA has any extensions (yes or no; the count and names are not used).
+
+Consequences, all deliberate:
+
+- A "No Plugins" build is its own **Variant**, even when only its file name says so.
+- Builds of one tweak made for older iOS ("YTKACE … iOS 15+") have the same libraries, so they become **versions of the same Variant**. AltStore and SideStore then pick the right one per device through `minOSVersion`.
+- A tweak that adds or renames a library becomes a new **Variant**. This errs towards splitting, on purpose: a wrong merge could hand someone a different tweak as an "update".
+- Library names the run has not seen before are listed in the report, so `ignoredLibraries` can grow.
+
+**Unverified Entries** (IPA not read yet, or its Info.plist not read) are grouped by their **exact** name within the **App**, and their **Variant IDs** are provisional (not pinned). When the IPA is read later, the **Entry** joins its **Fingerprint**'s **Variant**.
+
+Manual overrides in `sources.json` (`variantOverrides`) can merge or split **Variants** for the rare cases the rule gets wrong:
+
+- `{ "source": "<slug>", "bundleID": "<real ID>", "merge": ["<Fingerprint>", "<Fingerprint>"] }`: these **Fingerprints** become one **Variant** (it takes the first one's ID).
+- `{ "source": "<slug>", "split": ["<download URL>", …], "as": "<label>" }`: these **Entries** form their own **Variant**.
+
+A **Fingerprint** is written as the sorted library names joined by `+` (or `none`), then `|ext` or `|noext`, for example `ytabconfig+ytkace|ext`. The report shows it for every new **Variant**.
+
+### Variant ID
+
+- **Real-ID keeper**: per **App**, one **Variant** keeps the real bundle ID unchanged, so AltStore can install it (AltStore rejects an IPA whose bundle ID differs from the source's). It is the **Variant** with the most **Entries** when the **App** first has a verified **Variant**, and it is **pinned forever**. An **App** with one **Variant** always uses the real ID.
+- Every other **Variant** gets `<real ID>.<tweak>[-<maker>]`, for example `com.burbn.instagram.instarocketcracked-nowesr1`:
+  - `<tweak>` comes from the name of the newest **Entry** of the **Variant** when it is first seen. Words that only repeat the bundle ID are dropped ("YouTube (YTPlus 6.0.3)" on `com.google.ios.youtube` gives `ytplus`), and so are repeated words.
+  - When nothing is left, `<tweak>` comes from the **Fingerprint**: the library names, or `no-extensions` / `unmodified` when there are none.
+  - `<maker>` is added only when a name from the `makers` list in `config.json` is found in the library names or the **Entry** name (for example `blatants`, `nowesr1`, `ipavault`, `sa1y0miii`, `mrdrvt99`). It is never guessed, and never repeated if `<tweak>` already contains it.
+- Normalization:
+  1. NFKD, strip accents
+  2. lowercase
+  3. remove version-like tokens (`1.2.2`, `v9.51.1`, `b24`, `beta 24`, `build 10`)
+  4. anything not `a–z`/`0–9` becomes `-`; collapse and trim `-`
+  5. at most 40 characters for the suffix
+  6. still empty → `variant`
+  7. a clash inside the same **App** → `-2`, `-3`…
+
+  Lowercase output also avoids the `Beta` suffix checks in Feather, Ksign and BariStore.
+- **Pinned**: the **Variant** registry (`_state/variants.json`) maps (Source slug, real bundle ID, **Fingerprint**) to its **Variant ID**, records which **Variant** keeps the real ID, and lists each **Variant**'s current **Entry** download URLs. A **Variant** that disappears from the **Aggregate Repo** stays in the registry, so its ID is never reused. A **Variant ID** is computed once, then always looked up. If the **Fingerprint** rules change (for example `ignoredLibraries` grows), existing **Variants** carry their **Variant ID** over through **Entry** membership: the new group inherits the ID of the old, now-absent **Variant** that holds most of its **Entries**.
+- **Provisional IDs**: before any build of an **App** is verified, its largest name group borrows the real ID; other unverified groups get a derived ID computed from their name. Neither is stored.
+
+### Versions inside a Variant
+
+- Sorted newest first by `versionDate`; ties keep the **Aggregate Repo**'s order. Every **Store** treats the first version as the latest.
+- When a version repeats (same `version` and `buildVersion`), only the first after sorting is kept. AltStore rejects a source with duplicate versions inside one app.
+
+## Source File format
+
+`sources/<slug>.json`, pretty-printed. It keeps the **Aggregate Repo**'s hybrid AltStore + ESign shape, so every reader keeps working.
+
+Top level:
+
+- `name`: the **Source** name
+- `identifier`: `<identifierPrefix>.<slug>`. It must be unique per file: Feather and BariStore treat a repeated `identifier` as the same source.
+- `subtitle`: for example "Telegram channel · split from Alan's Gigantic Repo"
+- `sourceURL`: `<baseURL>/sources/<slug>.json`
+- `iconURL`: the **Source**'s icon if `sources.json` has one, otherwise the **Aggregate Repo**'s
+- `website`: the **Source**'s homepage or channel link if known
+- `META`: `{ repoName, repoIcon }`
+- `news`: `[]`
+- `apps`: one entry per **Variant**, in the order of each **Variant**'s newest date, newest first
+
+Each app (**Variant**):
+
+- `name`: from the newest **Entry**. Name clashes inside one **Source File** are resolved by appending the first differing fact: "(No Plugins)", a tweak library name, or the maker.
+  - Small labels are added: "(TrollStore)" when the **Source**'s text says TrollStore or jailbreak only (in the name, subtitle, description or file name, for example `_TS`), and "(iPad)" or "(Apple TV)" when `UIDeviceFamily` lacks iPhone.
+  - Names are otherwise left as the **Source** wrote them.
+- `bundleIdentifier` and `bundleID`: the **Variant ID**
+- `developerName`, `subtitle`, `iconURL`, `icon`, `tintColor`, `category`, `screenshots`, `screenshotURLs`: from the newest **Entry**, unchanged
+- `localizedDescription`: the **Facts Summary** of the newest version, then the newest **Entry**'s cleaned description
+- `versions[]`, newest first, each with:
+  - `version` and `buildVersion`: from the IPA's Info.plist when known (AltStore refuses an install whose version differs from the source's), otherwise from the JSON; `buildVersion` only when known
+  - `date`
+  - `downloadURL`
+  - `size`: the real `Content-Length` when known
+  - `minOSVersion`: from the real Info.plist when known
+  - `localizedDescription`: that build's **Facts Summary** followed by its own cleaned description
+- legacy top-level fields filled from the newest version: `version`, `versionDate`, `versionDescription`, `downloadURL`, `size`, `minOSVersion`, `fullDate`, `type`
+
+### Validation (one bad app must not break a whole Source File)
+
+AltStore, SideStore and Feather fail the **entire** source if any one app is invalid. So every app is checked before writing:
+
+- required non-empty strings: `name`, `bundleIdentifier`, `developerName`, `localizedDescription`
+- `iconURL` must be a valid URL
+- each version needs a string `version`, a `date` in ISO 8601 or `YYYY-MM-DD`, a valid `downloadURL` and an integer `size`
+- `minOSVersion` must be a string
+- `tintColor`, when present, must be valid hex
+- no `marketplaceID`
+- at least one version
+
+Safe repairs are made first (percent-encode URLs, turn numeric versions into strings). An app that still fails is left out and listed in the report.
+
+### Facts Summary
+
+At the top of each description:
+
+```
+✔ Verified from the IPA
+• Tweaks: YTKACE, YTABConfig
+• Extensions: 6 (IntentsExtension, OpenInYTKACE, NotificationContentExtension…)
+• Devices: iPhone, iPad · Minimum iOS 15.0
+• Installs as: com.google.ios.youtube
+• Size: 128 MB
+⚠ Source says: TrollStore/Jailbreak only
+──────────
+<the Source's original description>
+```
+
+- An unmodified app shows `• Tweaks: none (unmodified app)`; an IPA without extensions shows `• Extensions: none`.
+- An unverified build starts with `⚠ Not yet verified; details below are the Source's` and shows only what the JSON says (minimum iOS, bundle ID, size). An IPA marked `unreadable` starts with `⚠ Could not be verified (<reason>; rechecked weekly)` instead.
+- A damaged zip adds `⚠ Damaged zip: <what is wrong>. It may not install.` under the first line. When its Info.plist could not be read, the first line is `✔ Partly verified from the IPA (file list only)`, devices are `unknown`, and minimum iOS and `Installs as` come from the JSON, marked `(Source says)`.
+- An unchecked IPA starts with `⚠ Unchecked: Info.plist is packed with LZMA, which is not read here; details marked "Source says" are not from the IPA`, then the same lines as a partly verified one (tweaks, extensions and size from the file list).
+- Warning lines appear only when they apply: `⚠ Source says: TrollStore/Jailbreak only`, and `⚠ Not made for iPhone` when `UIDeviceFamily` lacks iPhone.
+
+## Outputs on the `publish` branch
+
+```
+index.html            list of Sources, checkboxes, bulk-import text, Store compatibility notes
+index.json            run summary + one record per Source
+sources/<slug>.json   one Source File per Source (including unclassified.json)
+_state/ipa-facts.jsonl   facts store, one line per download URL (internal)
+_state/variants.json     Variant registry (internal)
+_state/hosts.json        hosts unreachable from GitHub Actions, with the date of their next check (internal)
+```
+
+- `_state/` is internal: it is not linked from `index.html`, and GitHub Pages' default Jekyll build skips folders starting with `_`. Do not add `.nojekyll`.
+- `index.json` contains `generatedAt`, the **Aggregate Repo** URL and **Entry** count, and per **Source**: `slug`, `name`, `kind`, `url`, `apps` (**Variants**), `entries`, `unverified`.
+- `index.html` (static, no build step):
+  - a table of **Sources** with name, kind, app and **Entry** counts, and URL with a copy button
+  - a checkbox per **Source**, building a one-URL-per-line list for BariStore's bulk import (up to 500 per import)
+  - the **Store** compatibility notes
+  - a note that **Unclassified** mixes **Sources**
+  - the last update time
+- **Run report**: GitHub step summary plus a workflow artifact. It lists:
+  - unknown **Download Origins**
+  - the **Unclassified** count
+  - IPAs failed or unreadable, retries and weekly rechecks due or waiting
+  - unreachable hosts and their next check
+  - values corrected by the IPA (min iOS, size, bundle ID, version)
+  - unknown libraries
+  - new **Variants** and **Variant IDs**
+  - apps dropped by validation
+  - repo size
+
+## Store compatibility notes (for index.html and README)
+
+- **Feather, Ksign, BariStore**: every **Variant** shows as its own app and installs. Feather and BariStore track updates per **Variant**.
+- **SideStore**: **Variants** with a derived **Variant ID** install only after turning off *Settings → Advanced → Bundle Identifier Check*. The real-ID **Variant** always installs.
+- **AltStore**: only the real-ID **Variant** of each **App** installs. The others fail with "bundle ID does not match", and there is no setting to skip that check.
+- **Variant IDs** never change once published. A **Source**'s URL never changes unless `baseURL` changes (moving to a custom domain changes every URL; existing users must re-add).
+
+## Workflow (`.github/workflows/publish.yml`)
+
+- Triggers: `schedule` daily at 03:00 UTC, and `workflow_dispatch`.
+- `permissions: contents: write`; a `concurrency` group so runs never overlap.
+- Steps:
+  1. check out `main`
+  2. check out `publish` into a work folder (create it as an orphan branch if it does not exist)
+  3. set up Node 22
+  4. `npm test`
+  5. build into the work folder
+  6. upload the raw `repo.json` and the report as artifacts (14-day retention)
+  7. commit and push to `publish` if anything changed
+- The repo is public, so Actions minutes are free. A job can run at most 6 h. The per-run IPA budget keeps daily runs to minutes.
+- GitHub Pages is served from the `publish` branch root (set once in the repository settings).
+
+## Commands
+
+`node src/cli.js <command>` (also `npm run build`, `npm run seed`, `npm run seed:upload`):
+
+- `build`: `--out <dir>` (default `publish`), `--budget <n>` (default `ipaReads.maxPerRun`), `--aggregate <file>` (use a saved repo.json), `--save-aggregate <file>` (keep the download, for the artifact), `--report <file>` (Markdown run report), `--recheck-hosts`
+- `seed`: `--aggregate <file>`, `--recheck-hosts`; state, the downloaded repo.json and `seed-report.md` go under `.cache/`
+- `seed-upload`: `--force` uploads even when some IPAs were never attempted
+- `seed-download`: no options
+
+## Config (`config.json` on `main`)
+
+- `aggregateURL`, `baseURL`, `identifierPrefix`
+- `minEntryRatio`
+- `stripDescriptionPatterns`
+- `ipaReads`: `maxPerRun`, `concurrency` per host plus a default, `delayMs`, `timeoutMs`, `maxTries` (3), `recheckAfterDays` (7)
+- `hostBackoff`: `maxWaitMinutes`, `giveUpAfterMinutes`, `unreachableAfterTries` (3), `recheckAfterDays` (7)
+- `offline`
+- `ignoredLibraries`, `makers`
+
+## Code and tests
+
+- Node ≥ 22, ES modules, **no npm dependencies** (built-in `fetch`, `zlib`, `node:test`).
+- Modules (`src/`), each testable without the network:
+  - aggregate fetch and sanity check
+  - **Source** classification
+  - zip central-directory reader
+  - plist reader (XML and binary)
+  - **Fingerprint**
+  - **Variant** grouping and **Variant ID** registry
+  - **Source File** builder and validation
+  - **Facts Summary**
+  - index and report writers
+  - IPA inspector with backoff (network behind an injectable fetch)
+- Tests run against a small hand-made `repo.json` fixture plus tiny zip and plist fixtures. Together they cover:
+  - several **Sources** and an unknown origin
+  - a **Variant** with a hidden "No Plugins" build
+  - an **App** with several **Variants**
+  - a repeated version
+  - an invalid app
+  - an unverified **Entry**
+  - ZIP64
+  - a binary plist
+  - resume after a partial facts store
+  - host backoff and the offline stop
+- CI runs `npm test` before building, and nothing is published if tests fail.
+
+## Comments

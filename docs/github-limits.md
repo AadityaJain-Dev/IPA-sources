@@ -1,0 +1,21 @@
+# GitHub limits that apply here
+
+Read from docs.github.com on 2026-12-22. The repository is public.
+
+- **Actions minutes**: "GitHub Actions usage is free for standard GitHub-hosted runners in public repositories". No minute cap is stated for public repos.
+- **Job time**: at most 6 hours per job; a job that hits the limit is cancelled.
+- **Actions terms**:
+  - Not allowed: activity that places a burden on GitHub's servers that is "disproportionate to the benefits provided to users", and using Actions as a CDN.
+  - Use must relate to the "production, testing, deployment, or publication of the software project".
+  - "Excessive usage may result in the restriction of access to GitHub-hosted runners". No number is given.
+  - **That is why the first full IPA read runs locally, and daily runs are capped at 1,000 IPA reads.**
+- **Release assets**: "There is no limit on the total size of a release, nor bandwidth usage". No anonymous download rate limit is documented.
+- **Pages**:
+  - published site at most 1 GB
+  - soft bandwidth limit of 100 GB/month
+  - deployments time out after 10 minutes
+  - a soft limit of 10 builds/hour for branch builds
+- **Repository size**: "ideally less than 1 GB, and less than 5 GB is strongly recommended". Files over 50 MiB give a warning, and files over 100 MiB are blocked.
+  - The `publish` branch keeps history, so each run's report prints the repository size. If it nears 1 GB, squash the `publish` history.
+  - The facts store (`_state/ipa-facts.jsonl`, 8.8 MB for 18,215 IPAs after the seed) is written in a stable sorted order so git stores only small daily differences.
+  - A full build's publish folder was 33 MB (33 Source Files, 4,478 apps), well under the limits.

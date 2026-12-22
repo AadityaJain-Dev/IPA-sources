@@ -1,0 +1,37 @@
+{
+  "name": "ipa-sources",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Splits Alan's Gigantic Repo (fastsign.dev) into one AltStore-compatible source per upstream Source, with facts verified from each IPA, published daily to GitHub Pages.",
+  "keywords": [
+    "altstore",
+    "sidestore",
+    "feather",
+    "baristore",
+    "altsource",
+    "ipa",
+    "sideloading",
+    "ios"
+  ],
+  "homepage": "https://aadityajain-dev.github.io/IPA-sources/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AadityaJain-Dev/IPA-sources.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AadityaJain-Dev/IPA-sources/issues"
+  },
+  "license": "GPL-3.0-only",
+  "author": "Aditya Jain",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test \"test/**/*.test.js\"",
+    "build": "node src/cli.js build",
+    "seed": "node src/cli.js seed",
+    "seed:upload": "node src/cli.js seed-upload",
+    "seed:download": "node src/cli.js seed-download"
+  }
+}

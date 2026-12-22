@@ -1,0 +1,55 @@
+{
+  "aggregateURL": "https://fastsign.dev/repo.json",
+  "baseURL": "https://aadityajain-dev.github.io/IPA-sources",
+  "identifierPrefix": "io.github.aadityajain-dev.ipa-sources",
+  "minEntryRatio": 0.5,
+  "stripDescriptionPatterns": [
+    "\\s*Get pinged when any of your tweaks update\\. Free on Discord:\\s*https://discord\\.gg/mnJjP5qJRC\\s*$"
+  ],
+  "ipaReads": {
+    "maxPerRun": 1000,
+    "concurrency": {
+      "github.com": 6,
+      "default": 2
+    },
+    "delayMs": 250,
+    "timeoutMs": 60000,
+    "maxTries": 3,
+    "recheckAfterDays": 7,
+    "userAgent": "ipa-sources-bot"
+  },
+  "hostBackoff": {
+    "maxWaitMinutes": 30,
+    "giveUpAfterMinutes": 60,
+    "unreachableAfterTries": 3,
+    "recheckAfterDays": 7
+  },
+  "offline": {
+    "retryEverySeconds": 60,
+    "giveUpAfterMinutes": 15
+  },
+  "ignoredLibraries": [
+    "zxpluginsinject",
+    "libsubstrate",
+    "cydiasubstrate",
+    "ellekit",
+    "sideloadkeychainfix",
+    "cachefixpatch",
+    "sideloadbypass",
+    "filepickerfix",
+    "stopreviews",
+    "fixcrash",
+    "anticrash"
+  ],
+  "makers": [
+    "blatants",
+    "nowesr1",
+    "ipavault",
+    "sa1y0miii",
+    "kamohacks",
+    "mrdrvt99",
+    "spy-g",
+    "iosdecrypted",
+    "thisismanpreets"
+  ]
+}
