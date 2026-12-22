@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFile } from 'node:fs/promises';
+import { readdir, readFile } from 'node:fs/promises';
 import { downloadOrigin, loadSources, classifyEntries, orderedSources, developerSlug, SourcesError, UNCLASSIFIED } from '../src/sources.js';
 import { slugify } from '../src/text.js';
 
@@ -187,4 +187,14 @@ test('the committed sources.json is valid', async () => {
   const file = JSON.parse(await readFile(new URL('../sources.json', import.meta.url), 'utf8'));
   const sources = loadSources(file);
   assert.ok(sources.bySlug.size > 10);
+});
+
+test('every saved icon belongs to a Source with an iconFrom, and every iconFrom has one saved icon', async () => {
+  const { sources } = JSON.parse(await readFile(new URL('../sources.json', import.meta.url), 'utf8'));
+  const saved = await readdir(new URL('../icons/', import.meta.url));
+  // Only <slug>.png and <slug>.jpg are published, so any other file name is left over in this comparison.
+  assert.deepEqual(
+    saved.map((file) => file.replace(/\.(png|jpg)$/, '')).sort(),
+    sources.filter((source) => source.iconFrom).map((source) => source.slug).sort(),
+  );
 });
