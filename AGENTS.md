@@ -7,7 +7,8 @@ This repo splits Alan's Gigantic Repo (`https://fastsign.dev/repo.json`, the **A
 Read these before changing anything:
 
 - [GLOSSARY.md](GLOSSARY.md): the domain vocabulary. Use these terms exactly: **Source**, **Entry**, **App**, **Variant**, **Variant ID**, **Fingerprint**, and the others defined there.
-- [.scratch/source-splitter/spec.md](.scratch/source-splitter/spec.md): the design record of the agreed behaviour. When you change behaviour in `src/`, update the spec in the same change.
+- [docs/design.md](docs/design.md): the design record of the agreed behaviour (the spec). When you change behaviour in `src/`, update it in the same change.
+- [.scratch/closed.md](.scratch/closed.md): features already built or rejected, and why. Check it before proposing one.
 - [docs/adr/](docs/adr/): why a Source comes from its Download Origin, why Variants get derived bundle IDs, and why Variants are identified from IPA contents.
 - [docs/store-compatibility.md](docs/store-compatibility.md): how AltStore, SideStore, Feather, Ksign and BariStore read sources. Check this before changing the output format.
 - [docs/aggregate-repo.md](docs/aggregate-repo.md) and [docs/github-limits.md](docs/github-limits.md): data facts and hosting limits.

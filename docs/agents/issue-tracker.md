@@ -4,6 +4,7 @@ Issues and specs for this repo live as markdown files in `.scratch/`.
 
 ## Conventions
 
+- A built or rejected spec or ticket is deleted, with a short entry in `.scratch/closed.md` saying why
 - One feature per directory: `.scratch/<feature-slug>/`
 - The spec is `.scratch/<feature-slug>/spec.md`
 - Implementation issues are one file per ticket at `.scratch/<feature-slug>/issues/<NN>-<slug>.md`, numbered from `01`, never a single combined tickets file

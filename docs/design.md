@@ -1,8 +1,6 @@
 # Source splitter: one Source File per Source, published daily
 
-Status: resolved
-
-Agreed in a design session on 2026-12-21/22 and built on 2026-12-22. This is the design record: keep it in step with the code when behaviour changes. Vocabulary: [GLOSSARY.md](../../GLOSSARY.md). Why the big decisions went the way they did: [docs/adr/](../../docs/adr/). Facts behind them: [docs/aggregate-repo.md](../../docs/aggregate-repo.md) and [docs/store-compatibility.md](../../docs/store-compatibility.md).
+Agreed in a design session on 2026-12-21/22 and built on 2026-12-22. This is the design record: keep it in step with the code when behaviour changes. Vocabulary: [GLOSSARY.md](../GLOSSARY.md). Why the big decisions went the way they did: [docs/adr/](adr/). Facts behind them: [docs/aggregate-repo.md](aggregate-repo.md) and [docs/store-compatibility.md](store-compatibility.md).
 
 ## Goal
 
@@ -13,8 +11,8 @@ It must work in every common **Store**: AltStore, SideStore, Feather, Ksign, Bar
 ## Non-goals (decided)
 
 - No filtering by age, by iOS version (no floor and no ceiling) or by device. Everything is kept.
-- No per-device **Source Files** for now: parked in [per-device-source-files](../per-device-source-files/spec.md).
-- No change to BariStore: parked in [baristore-version-history](../baristore-version-history/spec.md).
+- No per-device **Source Files** for now: rejected, see [closed](../.scratch/closed.md).
+- No change to BariStore: rejected, see [closed](../.scratch/closed.md).
 - No minified output. JSON is pretty-printed with a 2-space indent: about 6% more after gzip, not noticeable.
 
 ## Pipeline (one run)
@@ -137,7 +135,7 @@ Re-running the same command resumes: URLs already `ok`, and `unreadable` ones no
 
 ### Local seed run
 
-- `npm run seed`: inspects every IPA with no per-run limit. The first one (2026-12-21/22) took about 9 hours across two computers, at about 100 GitHub reads a minute; its results are in [docs/aggregate-repo.md](../../docs/aggregate-repo.md). It writes the facts store and `hosts.json` under `.cache/_state/` (gitignored), and at the end of every run `.cache/seed-report.md`: this run's counts, where every IPA stands (ok, damaged, failed, unreadable, never tried), a per-host table of what is left, unreachable hosts, and every failed or unreadable IPA with its reason.
+- `npm run seed`: inspects every IPA with no per-run limit. The first one (2026-12-21/22) took about 9 hours across two computers, at about 100 GitHub reads a minute; its results are in [docs/aggregate-repo.md](aggregate-repo.md). It writes the facts store and `hosts.json` under `.cache/_state/` (gitignored), and at the end of every run `.cache/seed-report.md`: this run's counts, where every IPA stands (ok, damaged, failed, unreadable, never tried), a per-host table of what is left, unreachable hosts, and every failed or unreadable IPA with its reason.
 - `npm run seed:upload`: commits the facts store into `_state/` on the `publish` branch (creating the branch if it does not exist) and pushes. It never uploads `hosts.json`: reachability depends on the network. It refuses while some IPAs were never attempted, and says how many remain; `--force` overrides. Failed IPAs still waiting for a retry do not block it, because the daily runs retry them.
 - `npm run seed:download`: merges the facts store from `_state/` on the `publish` branch into the local one (an `ok` record wins, otherwise the newer attempt) and pushes nothing. `npm run seed` does this by itself when there is no local facts store, so a seed continues on another computer after a fresh clone. If the branch cannot be reached, the seed starts from scratch and says so.
 

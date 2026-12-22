@@ -4,7 +4,7 @@ Splits **Alan's Gigantic Repo** ([fastsign.dev](https://fastsign.dev), `repo.jso
 
 The files are rebuilt every day by GitHub Actions and published to the `publish` branch. A Cloudflare Worker serves its `site/` folder as static files at <https://ipa-sources.aadityajain.dev>.
 
-> **Status:** running. The first full IPA read finished on 2026-12-22 (18,135 IPAs read), the workflow updates every Source daily, and the site has been live at <https://ipa-sources.aadityajain.dev> since 2026-12-22. The design record is [`.scratch/source-splitter/spec.md`](.scratch/source-splitter/spec.md).
+> **Status:** running. The first full IPA read finished on 2026-12-22 (18,135 IPAs read), the workflow updates every Source daily, and the site has been live at <https://ipa-sources.aadityajain.dev> since 2026-12-22. The design record is [`docs/design.md`](docs/design.md).
 
 > **Disclaimer:** every app and download link comes from third-party Sources through the Aggregate Repo. This project doesn't host IPAs and doesn't vouch for any Source. Which Sources to trust is your decision.
 
@@ -67,7 +67,7 @@ The vocabulary is in [GLOSSARY.md](GLOSSARY.md). The reasons behind the big deci
 | `.github/workflows/publish.yml` | Daily build and publish |
 | `deploy/wrangler.jsonc` | Cloudflare Worker config, copied to the `publish` branch root by every build |
 | `docs/` | ADRs, Store research, data notes, GitHub limits |
-| `.scratch/` | Design spec, open tickets and parked ideas (local issue tracker) |
+| `.scratch/` | Open specs, tickets and parked ideas, plus `closed.md` (local issue tracker) |
 
 The `publish` branch is written only by the workflow, plus by `npm run seed:upload`, which adds a full IPA read to `_state/`. It holds the public site in `site/` (`index.html` with `styles.css`, `app.js`, `logic.js` and `favicon.svg`, `index.json`, `sources/`, `icons/`), an internal `_state/` folder, which is never served (the IPA facts store, the Variant registry, cached Developer Source avatars, and the hosts GitHub Actions couldn't reach in `hosts.json`), and `wrangler.jsonc`, copied from [`deploy/`](deploy/) on `main`, which tells Cloudflare what to serve.
 
