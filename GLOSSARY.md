@@ -68,6 +68,10 @@ _Avoid_: misc, other, unknown source
 The published catalog holding the **Entries** of one **Source**, which a **Store** can add on its own.
 _Avoid_: split file, output JSON
 
+**Source Icon**:
+The picture shown for a **Source** and its **Source File**; it must be the picture the **Source** itself shows, so people can tell it is the same **Source**.
+_Avoid_: logo, avatar (an avatar is one place the picture can come from)
+
 **Store**:
 The sideloading app on the iPhone that reads **Source Files** (BariStore).
 _Avoid_: signer, client
