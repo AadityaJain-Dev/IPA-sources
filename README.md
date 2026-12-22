@@ -62,7 +62,7 @@ The vocabulary is in [GLOSSARY.md](GLOSSARY.md). The reasons behind the big deci
 | `config.json` | Settings: Aggregate Repo URL, `baseURL`, `identifierPrefix`, IPA-reading limits, library ignore list, maker names |
 | `sources.json` | Source mapping, maintained by hand: slug, name, kind, matching rules, Variant overrides |
 | `trust.json` | Trust Level per Source, maintained by hand: `trusted`, `standard` (also when not listed) or `caution` with a one-line reason |
-| `icons/` | Saved Source pictures, `<slug>.png` or `.jpg`. The build downloads Developer Sources' GitHub avatars itself; a Source without a picture gets a generated tile |
+| `icons/` | Saved Source pictures, `<slug>.png` or `.jpg`. The build downloads Developer Sources' GitHub avatars itself; a Source without a picture gets a generated tile. Each saved file's origin is in `sources.json` (`iconFrom`) |
 | `src/`, `test/` | Code and tests (`npm test`). The index page is in `src/page/` |
 | `.github/workflows/publish.yml` | Daily build and publish |
 | `deploy/wrangler.jsonc` | Cloudflare Worker config, copied to the `publish` branch root by every build |
@@ -78,6 +78,7 @@ Requires **Node.js 22 or newer** (see `.nvmrc`). The only packages are developme
 ```sh
 npm ci                 # install the packages from package-lock.json
 npm test               # run the tests
+npm run icons:check    # compare each saved Source Icon with the Source's current picture (report only)
 npm run build          # one full run: fetch, inspect up to the per-run limit, write output
 npm run seed           # read every IPA with no per-run limit (several hours); resumable
 npm run seed:upload    # push the seed results to the publish branch's _state/
