@@ -1,0 +1,165 @@
+{
+  "name": "ramramzz",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.ramramzz",
+  "subtitle": "Repository · split from Alan's Gigantic Repo",
+  "sourceURL": "https://aadityajain-dev.github.io/IPA-sources/sources/ramramzz.json",
+  "iconURL": "https://fastsign.dev/icon.png",
+  "website": "https://github.com/ramramzz/descfsr",
+  "META": {
+    "repoName": "ramramzz",
+    "repoIcon": "https://fastsign.dev/icon.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Instagram (RyukGram)",
+      "bundleIdentifier": "com.burbn.instagram",
+      "bundleID": "com.burbn.instagram",
+      "developerName": "Ryuk",
+      "subtitle": "Tweaks: RyukGram",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: NoPluginsPatch, RyukGram\n• Extensions: none\n• Devices: iPad, iPhone · Minimum iOS 15.0\n• Installs as: com.burbn.instagram\n• Size: 336 MB\n──────────\nRyukGram enhances Instagram with HD downloads for posts, reels and stories, ad and suggested content blocking, feed filters, a grid feed, anonymous live viewing, and a private media library.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/refs/heads/master/AltStore/assets/Instagram_logo_2022.svg.png",
+      "icon": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/refs/heads/master/AltStore/assets/Instagram_logo_2022.svg.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "458.0.0",
+          "buildVersion": "1131889781",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.40/ebdc0f97-bde6-42a0-8e35-84abebf587R2.ipa",
+          "size": 335597455,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: NoPluginsPatch, RyukGram\n• Extensions: none\n• Devices: iPad, iPhone · Minimum iOS 15.0\n• Installs as: com.burbn.instagram\n• Size: 336 MB\n──────────\nRyukGram enhances Instagram with HD downloads for posts, reels and stories, ad and suggested content blocking, feed filters, a grid feed, anonymous…"
+        }
+      ],
+      "version": "458.0.0",
+      "versionDate": "2026-12-11",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: NoPluginsPatch, RyukGram\n• Extensions: none\n• Devices: iPad, iPhone · Minimum iOS 15.0\n• Installs as: com.burbn.instagram\n• Size: 336 MB\n──────────\nRyukGram enhances Instagram with HD downloads for posts, reels and stories, ad and suggested content blocking, feed filters, a grid feed, anonymous…",
+      "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.40/ebdc0f97-bde6-42a0-8e35-84abebf587R2.ipa",
+      "size": 335597455,
+      "minOSVersion": "15.0",
+      "fullDate": "20261211000000",
+      "type": 1
+    },
+    {
+      "name": "YouMod + Tweaks (driftywinds)",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "bundleID": "com.google.ios.youtube",
+      "developerName": "Tonwalter888",
+      "subtitle": "Tweaks: Alderis, DontEatMyContent, Gonerino +11",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: DontEatMyContent, Gonerino, UncappedAVPlayer, VolumeBoostYT, YTABConfig, YTVideoOverlay, YTweaks, YouGroupSettings, YouMod, YouPiP, YouSlider, YouTubeDislikesReturn, YouTubeNativeShare, libcolorpicker\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.google.ios.youtube\n• Size: 136 MB\n──────────\nA modded YouTube build that adds downloads for video, audio and subtitles, built-in SponsorBlock, an OLED theme, and layout controls. It also bundles tweaks for Picture in Picture, dislike counts, channel and keyword blocking, playback above 2x, and volume boost up to 2000%.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/YTLitePlus/YTLitePlus-Altstore/main/Youtube_logo-512.png",
+      "icon": "https://raw.githubusercontent.com/YTLitePlus/YTLitePlus-Altstore/main/Youtube_logo-512.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "21.47.6",
+          "buildVersion": "21.47.6",
+          "date": "2026-11-24",
+          "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.40/70141015-6cd5-4c7e-90ad-7911d1cfd0YM.ipa",
+          "size": 136285843,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: DontEatMyContent, Gonerino, UncappedAVPlayer, VolumeBoostYT, YTABConfig, YTVideoOverlay, YTweaks, YouGroupSettings, YouMod, YouPiP, YouSlider, YouTubeDislikesReturn, YouTubeNativeShare, libcolorpicker\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.google.ios.youtube\n• Size: 136 MB\n──────────\nA modded YouTube build that adds downloads for video, audio and subtitles, built-in SponsorBlock, an OLED theme, and layout controls. It also…"
+        }
+      ],
+      "version": "21.47.6",
+      "versionDate": "2026-11-24",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: DontEatMyContent, Gonerino, UncappedAVPlayer, VolumeBoostYT, YTABConfig, YTVideoOverlay, YTweaks, YouGroupSettings, YouMod, YouPiP, YouSlider, YouTubeDislikesReturn, YouTubeNativeShare, libcolorpicker\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.google.ios.youtube\n• Size: 136 MB\n──────────\nA modded YouTube build that adds downloads for video, audio and subtitles, built-in SponsorBlock, an OLED theme, and layout controls. It also…",
+      "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.40/70141015-6cd5-4c7e-90ad-7911d1cfd0YM.ipa",
+      "size": 136285843,
+      "minOSVersion": "17.0",
+      "fullDate": "20261124000000",
+      "type": 1
+    },
+    {
+      "name": "YT Music Ultimate",
+      "bundleIdentifier": "com.google.ios.youtubemusic",
+      "bundleID": "com.google.ios.youtubemusic",
+      "developerName": "Ginsu / dayanch96",
+      "subtitle": "Tweaks: YTMusicUltimate",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: YTMusicUltimate\n• Extensions: 4 (NotificationServiceExtension, YouTubeMusicIntentsExtension, YouTubeMusicTodayExtensionSkylark…)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.google.ios.youtubemusic\n• Size: 101 MB\n──────────\nA modified YouTube Music build with YTMusicUltimate, which unlocks background playback, audio and cover art downloads, ad removal, and SponsorBlock skipping.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Youtube_Music_icon.svg/2048px-Youtube_Music_icon.svg.png",
+      "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Youtube_Music_icon.svg/2048px-Youtube_Music_icon.svg.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "9.22.2",
+          "buildVersion": "9.22.2",
+          "date": "2026-06-02",
+          "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.20/15473241-184d-498c-b486-f317f81558TM.ipa",
+          "size": 101201973,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: YTMusicUltimate\n• Extensions: 4 (NotificationServiceExtension, YouTubeMusicIntentsExtension, YouTubeMusicTodayExtensionSkylark…)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.google.ios.youtubemusic\n• Size: 101 MB\n──────────\nA modified YouTube Music build with YTMusicUltimate, which unlocks background playback, audio and cover art downloads, ad removal, and SponsorBlock…"
+        }
+      ],
+      "version": "9.22.2",
+      "versionDate": "2026-06-02",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: YTMusicUltimate\n• Extensions: 4 (NotificationServiceExtension, YouTubeMusicIntentsExtension, YouTubeMusicTodayExtensionSkylark…)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.google.ios.youtubemusic\n• Size: 101 MB\n──────────\nA modified YouTube Music build with YTMusicUltimate, which unlocks background playback, audio and cover art downloads, ad removal, and SponsorBlock…",
+      "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.20/15473241-184d-498c-b486-f317f81558TM.ipa",
+      "size": 101201973,
+      "minOSVersion": "16.0",
+      "fullDate": "20260602000000",
+      "type": 1
+    },
+    {
+      "name": "Instagram (Nyx)",
+      "bundleIdentifier": "com.burbn.instagram.nyx",
+      "bundleID": "com.burbn.instagram.nyx",
+      "developerName": "Moe",
+      "subtitle": "Tweaks: Nyx",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MadeByMohkg, Nyx, sideloadFixerLol\n• Extensions: 9 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramNotificationContentExtension…)\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.burbn.instagram\n• Size: 295 MB\n──────────\nInstagramNyx adds a Nyx tweak to Instagram with photo and video downloads in any quality, private browsing with adaptive activity status, hidden suggested posts, and a profile tracker with growth stats. Open the Nyx menu by shaking your device or holding the Home Button.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/qnblackcat/AltStore/main/ScreenShot/800px-Instagram_logo_2016.svg.png",
+      "icon": "https://raw.githubusercontent.com/qnblackcat/AltStore/main/ScreenShot/800px-Instagram_logo_2016.svg.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "420.0.0",
+          "buildVersion": "904620799",
+          "date": "2026-03-14",
+          "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.10/c9f0ce63-f581-4faf-b580-af98574f2f5N.ipa",
+          "size": 294791176,
+          "minOSVersion": "16.3",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MadeByMohkg, Nyx, sideloadFixerLol\n• Extensions: 9 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramNotificationContentExtension…)\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.burbn.instagram\n• Size: 295 MB\n──────────\nInstagramNyx adds a Nyx tweak to Instagram with photo and video downloads in any quality, private browsing with adaptive activity status, hidden…"
+        }
+      ],
+      "version": "420.0.0",
+      "versionDate": "2026-03-14",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: MadeByMohkg, Nyx, sideloadFixerLol\n• Extensions: 9 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramNotificationContentExtension…)\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.burbn.instagram\n• Size: 295 MB\n──────────\nInstagramNyx adds a Nyx tweak to Instagram with photo and video downloads in any quality, private browsing with adaptive activity status, hidden…",
+      "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.10/c9f0ce63-f581-4faf-b580-af98574f2f5N.ipa",
+      "size": 294791176,
+      "minOSVersion": "16.3",
+      "fullDate": "20260314000000",
+      "type": 1
+    },
+    {
+      "name": "Instagram (Theta)",
+      "bundleIdentifier": "com.burbn.instagram.theta",
+      "bundleID": "com.burbn.instagram.theta",
+      "developerName": "Moe",
+      "subtitle": "Tweaks: Theta, ffmpeg",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MadeByMohkg, Theta, sideloadFixerLol\n• Extensions: 9 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramNotificationContentExtension…)\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.burbn.instagram\n• Size: 300 MB\n──────────\nInstagram with Theta adds media downloads for posts, reels, profile pictures and audio, plus ad hiding, privacy controls for stories and messages, and confirmation prompts. To open the tweak's settings, restart the app and then hold down the home button.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/qnblackcat/AltStore/main/ScreenShot/800px-Instagram_logo_2016.svg.png",
+      "icon": "https://raw.githubusercontent.com/qnblackcat/AltStore/main/ScreenShot/800px-Instagram_logo_2016.svg.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "420.0.0",
+          "buildVersion": "904620799",
+          "date": "2026-03-14",
+          "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.10/670ef2c4-4a08-47fa-9203-cfb132b0644T.ipa",
+          "size": 299927006,
+          "minOSVersion": "16.3",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MadeByMohkg, Theta, sideloadFixerLol\n• Extensions: 9 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramNotificationContentExtension…)\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.burbn.instagram\n• Size: 300 MB\n──────────\nInstagram with Theta adds media downloads for posts, reels, profile pictures and audio, plus ad hiding, privacy controls for stories and messages…"
+        }
+      ],
+      "version": "420.0.0",
+      "versionDate": "2026-03-14",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: MadeByMohkg, Theta, sideloadFixerLol\n• Extensions: 9 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramNotificationContentExtension…)\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.burbn.instagram\n• Size: 300 MB\n──────────\nInstagram with Theta adds media downloads for posts, reels, profile pictures and audio, plus ad hiding, privacy controls for stories and messages…",
+      "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.10/670ef2c4-4a08-47fa-9203-cfb132b0644T.ipa",
+      "size": 299927006,
+      "minOSVersion": "16.3",
+      "fullDate": "20260314000000",
+      "type": 1
+    }
+  ]
+}

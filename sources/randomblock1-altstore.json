@@ -1,0 +1,105 @@
+{
+  "name": "Randomblock1 AltStore",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.randomblock1-altstore",
+  "subtitle": "Repository · split from Alan's Gigantic Repo",
+  "sourceURL": "https://aadityajain-dev.github.io/IPA-sources/sources/randomblock1-altstore.json",
+  "iconURL": "https://fastsign.dev/icon.png",
+  "website": "https://github.com/Randomblock1/altstore",
+  "META": {
+    "repoName": "Randomblock1 AltStore",
+    "repoIcon": "https://fastsign.dev/icon.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "PPSSPP Stable",
+      "bundleIdentifier": "org.ppsspp.ppsspp",
+      "bundleID": "org.ppsspp.ppsspp",
+      "developerName": "PPSSPP Team",
+      "subtitle": "PPSSPP is a PSP emulator that runs your PSP games on iPhone and iPad in full HD, and can even upscale textures that were made for the original PSP's…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libMoltenVK\n• Extensions: none\n• Devices: iPhone, iPad\n• Installs as: org.ppsspp.ppsspp\n• Size: 33 MB\n──────────\nPPSSPP is a PSP emulator that runs your PSP games on iPhone and iPad in full HD, and can even upscale textures that were made for the original PSP's small screen. Many games run at double the original resolution on modern devices.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://www.ppsspp.org/img/ppsspp-icon.png",
+      "icon": "https://www.ppsspp.org/img/ppsspp-icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.12.3-340",
+          "buildVersion": "1.12.3-340-g2a9300698",
+          "date": "2022-01-25",
+          "downloadURL": "https://github.com/Randomblock1/altstore/releases/download/assets/PPSSPP_v1.12.3-759-g5a6bf8b43.ipa",
+          "size": 33258309,
+          "minOSVersion": "14.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libMoltenVK\n• Extensions: none\n• Devices: iPhone, iPad\n• Installs as: org.ppsspp.ppsspp\n• Size: 33 MB\n──────────\nPPSSPP is a PSP emulator that runs your PSP games on iPhone and iPad in full HD, and can even upscale textures that were made for the original PSP's…"
+        }
+      ],
+      "version": "1.12.3-340",
+      "versionDate": "2022-01-25",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: libMoltenVK\n• Extensions: none\n• Devices: iPhone, iPad\n• Installs as: org.ppsspp.ppsspp\n• Size: 33 MB\n──────────\nPPSSPP is a PSP emulator that runs your PSP games on iPhone and iPad in full HD, and can even upscale textures that were made for the original PSP's…",
+      "downloadURL": "https://github.com/Randomblock1/altstore/releases/download/assets/PPSSPP_v1.12.3-759-g5a6bf8b43.ipa",
+      "size": 33258309,
+      "minOSVersion": "14.0",
+      "fullDate": "20220125000000",
+      "type": 1
+    },
+    {
+      "name": "YouTube Reborn",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "bundleID": "com.google.ios.youtube",
+      "developerName": "Ryan H & SarahH12099",
+      "subtitle": "YouTube Reborn strips ads from videos and the home feed, adds background playback, Picture-in-Picture, and video or audio downloads to the Camera…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: YouTubeReborn, YouTubeReborn13, YouTubeReborn14, Youtube, libsubstitute.0, libsubstitute\n• Extensions: 4 (BroadcastUIExtension, BroadcastUploadExtension, MessagesExtension…)\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.google.ios.youtube\n• Size: 77 MB\n──────────\nYouTube Reborn strips ads from videos and the home feed, adds background playback, Picture-in-Picture, and video or audio downloads to the Camera Roll, and unlocks UHD quality plus HD over cellular. You can also hide tabs, comments, and other interface elements.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://is3-ssl.mzstatic.com/image/thumb/Purple125/v4/a7/b6/b7/a7b6b7e9-7542-6fd9-9423-4cbb7db548a6/source/512x512bb.jpg",
+      "icon": "https://is3-ssl.mzstatic.com/image/thumb/Purple125/v4/a7/b6/b7/a7b6b7e9-7542-6fd9-9423-4cbb7db548a6/source/512x512bb.jpg",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "16.19.6",
+          "buildVersion": "16.19.6",
+          "date": "2021-05-19",
+          "downloadURL": "https://github.com/Randomblock1/altstore/releases/download/assets/YouTube_v16.19.6_Reborn_v2.1.2.7.ipa",
+          "size": 76558550,
+          "minOSVersion": "13.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: YouTubeReborn, YouTubeReborn13, YouTubeReborn14, Youtube, libsubstitute.0, libsubstitute\n• Extensions: 4 (BroadcastUIExtension, BroadcastUploadExtension, MessagesExtension…)\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.google.ios.youtube\n• Size: 77 MB\n──────────\nYouTube Reborn strips ads from videos and the home feed, adds background playback, Picture-in-Picture, and video or audio downloads to the Camera…"
+        }
+      ],
+      "version": "16.19.6",
+      "versionDate": "2021-05-19",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: YouTubeReborn, YouTubeReborn13, YouTubeReborn14, Youtube, libsubstitute.0, libsubstitute\n• Extensions: 4 (BroadcastUIExtension, BroadcastUploadExtension, MessagesExtension…)\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.google.ios.youtube\n• Size: 77 MB\n──────────\nYouTube Reborn strips ads from videos and the home feed, adds background playback, Picture-in-Picture, and video or audio downloads to the Camera…",
+      "downloadURL": "https://github.com/Randomblock1/altstore/releases/download/assets/YouTube_v16.19.6_Reborn_v2.1.2.7.ipa",
+      "size": 76558550,
+      "minOSVersion": "13.0",
+      "fullDate": "20210519000000",
+      "type": 1
+    },
+    {
+      "name": "Instagram++",
+      "bundleIdentifier": "com.burbn.instagram",
+      "bundleID": "com.burbn.instagram",
+      "developerName": "Majd Alfhaily",
+      "subtitle": "Instagram++ is a modified build of Instagram that adds Rocket, a tweak for browsing anonymously. It lets you view stories and messages without…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Rocket, RocketLoader\n• Extensions: 2 (InstagramNotificationExtension, InstagramShareExtension)\n• Devices: iPhone · Minimum iOS 13.0\n• Installs as: com.burbn.instagram\n• Size: 71 MB\n──────────\nInstagram++ is a modified build of Instagram that adds Rocket, a tweak for browsing anonymously. It lets you view stories and messages without notifying the other person, brings back a grid layout for the home feed, saves photos and videos to your gallery, and shows whether someone follows you back.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/Randomblock1/randomsource/master/assets/rocket.jpg",
+      "icon": "https://raw.githubusercontent.com/Randomblock1/randomsource/master/assets/rocket.jpg",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "177.0",
+          "buildVersion": "275424340",
+          "date": "2021-03-01",
+          "downloadURL": "https://github.com/Randomblock1/altstore/releases/download/assets/Instagram_v177.0_Rocket_v3.7.18.ipa",
+          "size": 71036797,
+          "minOSVersion": "13.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Rocket, RocketLoader\n• Extensions: 2 (InstagramNotificationExtension, InstagramShareExtension)\n• Devices: iPhone · Minimum iOS 13.0\n• Installs as: com.burbn.instagram\n• Size: 71 MB\n──────────\nInstagram++ is a modified build of Instagram that adds Rocket, a tweak for browsing anonymously. It lets you view stories and messages without…"
+        }
+      ],
+      "version": "177.0",
+      "versionDate": "2021-03-01",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Rocket, RocketLoader\n• Extensions: 2 (InstagramNotificationExtension, InstagramShareExtension)\n• Devices: iPhone · Minimum iOS 13.0\n• Installs as: com.burbn.instagram\n• Size: 71 MB\n──────────\nInstagram++ is a modified build of Instagram that adds Rocket, a tweak for browsing anonymously. It lets you view stories and messages without…",
+      "downloadURL": "https://github.com/Randomblock1/altstore/releases/download/assets/Instagram_v177.0_Rocket_v3.7.18.ipa",
+      "size": 71036797,
+      "minOSVersion": "13.0",
+      "fullDate": "20210301000000",
+      "type": 1
+    }
+  ]
+}

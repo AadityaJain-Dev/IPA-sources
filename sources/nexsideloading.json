@@ -1,0 +1,165 @@
+{
+  "name": "NexSideloading",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.nexsideloading",
+  "subtitle": "Repository · split from Alan's Gigantic Repo",
+  "sourceURL": "https://aadityajain-dev.github.io/IPA-sources/sources/nexsideloading.json",
+  "iconURL": "https://fastsign.dev/icon.png",
+  "website": "https://github.com/NexSideloading/app-source",
+  "META": {
+    "repoName": "NexSideloading",
+    "repoIcon": "https://fastsign.dev/icon.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "SideInstaller",
+      "bundleIdentifier": "com.frizzlem.sideinstaller",
+      "bundleID": "com.frizzlem.sideinstaller",
+      "developerName": "FrizzleM",
+      "subtitle": "SideInstaller installs SideStore and LiveContainer directly on your iPhone, entirely on-device with no computer needed. It targets iOS 27, so it…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (SideInstallerLiveActivity)\n• Devices: iPhone, iPad · Minimum iOS 17.4\n• Installs as: com.frizzlem.sideinstaller\n• Size: 12 MB\n──────────\nSideInstaller installs SideStore and LiveContainer directly on your iPhone, entirely on-device with no computer needed. It targets iOS 27, so it won't help on older firmware.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/SideInstaller.png",
+      "icon": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/SideInstaller.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.5.0",
+          "buildVersion": "1",
+          "date": "2026-12-10",
+          "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/SideInstaller.ipa",
+          "size": 12088921,
+          "minOSVersion": "17.4",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (SideInstallerLiveActivity)\n• Devices: iPhone, iPad · Minimum iOS 17.4\n• Installs as: com.frizzlem.sideinstaller\n• Size: 12 MB\n──────────\nSideInstaller installs SideStore and LiveContainer directly on your iPhone, entirely on-device with no computer needed. It targets iOS 27, so it…"
+        }
+      ],
+      "version": "2.5.0",
+      "versionDate": "2026-12-10",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (SideInstallerLiveActivity)\n• Devices: iPhone, iPad · Minimum iOS 17.4\n• Installs as: com.frizzlem.sideinstaller\n• Size: 12 MB\n──────────\nSideInstaller installs SideStore and LiveContainer directly on your iPhone, entirely on-device with no computer needed. It targets iOS 27, so it…",
+      "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/SideInstaller.ipa",
+      "size": 12088921,
+      "minOSVersion": "17.4",
+      "fullDate": "20261210000000",
+      "type": 1
+    },
+    {
+      "name": "NexStore",
+      "bundleIdentifier": "nexsideloading.nexstore",
+      "bundleID": "nexsideloading.nexstore",
+      "developerName": "NovaDev404",
+      "subtitle": "NexStore is a sideloading app for iOS that installs and manages other apps on your device using certificate pairs and multiple installation…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: nexsideloading.nexstore\n• Size: 15 MB\n──────────\nNexStore is a sideloading app for iOS that installs and manages other apps on your device using certificate pairs and multiple installation techniques. It bundles everything into a single app, so you can add, sign, and install IPAs without a computer.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/NexStore.png",
+      "icon": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/NexStore.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "buildVersion": "1",
+          "date": "2026-10-31",
+          "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/NexStore.ipa",
+          "size": 14975240,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: nexsideloading.nexstore\n• Size: 15 MB\n──────────\nNexStore is a sideloading app for iOS that installs and manages other apps on your device using certificate pairs and multiple installation…"
+        }
+      ],
+      "version": "1.2.0",
+      "versionDate": "2026-10-31",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: nexsideloading.nexstore\n• Size: 15 MB\n──────────\nNexStore is a sideloading app for iOS that installs and manages other apps on your device using certificate pairs and multiple installation…",
+      "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/NexStore.ipa",
+      "size": 14975240,
+      "minOSVersion": "16.0",
+      "fullDate": "20261031000000",
+      "type": 1
+    },
+    {
+      "name": "MeloNX",
+      "bundleIdentifier": "com.stossy11.MeloNX",
+      "bundleID": "com.stossy11.MeloNX",
+      "developerName": "Stossy11",
+      "subtitle": "MeloNX is an open-source Nintendo Switch emulator for iPhone and iPad, letting you run Switch games on your device without a jailbreak.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Ryujinx.Library, libMoltenVK, libavcodec, libavutil\n• Extensions: 1 (MeloNXRamDonor)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.stossy11.MeloNX\n• Size: 49 MB\n──────────\nMeloNX is an open-source Nintendo Switch emulator for iPhone and iPad, letting you run Switch games on your device without a jailbreak.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/MeloNX.png",
+      "icon": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/MeloNX.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.7",
+          "buildVersion": "1",
+          "date": "2026-10-11",
+          "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/MeloNX.ipa",
+          "size": 49196463,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Ryujinx.Library, libMoltenVK, libavcodec, libavutil\n• Extensions: 1 (MeloNXRamDonor)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.stossy11.MeloNX\n• Size: 49 MB\n──────────\nMeloNX is an open-source Nintendo Switch emulator for iPhone and iPad, letting you run Switch games on your device without a jailbreak."
+        }
+      ],
+      "version": "2.7",
+      "versionDate": "2026-10-11",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Ryujinx.Library, libMoltenVK, libavcodec, libavutil\n• Extensions: 1 (MeloNXRamDonor)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.stossy11.MeloNX\n• Size: 49 MB\n──────────\nMeloNX is an open-source Nintendo Switch emulator for iPhone and iPad, letting you run Switch games on your device without a jailbreak.",
+      "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/MeloNX.ipa",
+      "size": 49196463,
+      "minOSVersion": "15.0",
+      "fullDate": "20261011000000",
+      "type": 1
+    },
+    {
+      "name": "Angel Aura Amethyst",
+      "bundleIdentifier": "org.angelauramc.amethyst",
+      "bundleID": "org.angelauramc.amethyst",
+      "developerName": "AngelAuraMC",
+      "subtitle": "Angel Aura Amethyst is an iOS launcher for Minecraft: Java Edition, built on PojavLauncher, running versions from early betas to recent snapshots…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libAFNetworking, libAmethystAccountJNI, libMoltenVK, libOSMesa.8, libawt_xawt, libfreetype, libgl4es_114, libglapi.0, liblwjgl, liblwjgl_nanovg, liblwjgl_opengl, liblwjgl_stb, liblwjgl_tinyfd, liblwjgl_vma, libmobileglues, libopenal, libshaderc, libspirv-cross-c-shared.0, libtinygl4angle, libvirgl_test_server\n• Extensions: none\n• Devices: iPhone, iPad, Apple TV · Minimum iOS 14.0\n• Installs as: org.angelauramc.amethyst\n• Size: 192 MB\n──────────\nAngel Aura Amethyst is an iOS launcher for Minecraft: Java Edition, built on PojavLauncher, running versions from early betas to recent snapshots with mods, resource packs, shaders, multiple instances, and online servers. It needs JIT, auto-enabled via AltServer, TrollStore, or jailbreak.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/Amethyst.png",
+      "icon": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/Amethyst.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1.0",
+          "date": "2026-10-05",
+          "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/org.angelauramc.amethyst-1.0-ios.ipa",
+          "size": 191972732,
+          "minOSVersion": "14.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libAFNetworking, libAmethystAccountJNI, libMoltenVK, libOSMesa.8, libawt_xawt, libfreetype, libgl4es_114, libglapi.0, liblwjgl, liblwjgl_nanovg, liblwjgl_opengl, liblwjgl_stb, liblwjgl_tinyfd, liblwjgl_vma, libmobileglues, libopenal, libshaderc, libspirv-cross-c-shared.0, libtinygl4angle, libvirgl_test_server\n• Extensions: none\n• Devices: iPhone, iPad, Apple TV · Minimum iOS 14.0\n• Installs as: org.angelauramc.amethyst\n• Size: 192 MB\n──────────\nAngel Aura Amethyst is an iOS launcher for Minecraft: Java Edition, built on PojavLauncher, running versions from early betas to recent snapshots…"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-10-05",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: libAFNetworking, libAmethystAccountJNI, libMoltenVK, libOSMesa.8, libawt_xawt, libfreetype, libgl4es_114, libglapi.0, liblwjgl, liblwjgl_nanovg, liblwjgl_opengl, liblwjgl_stb, liblwjgl_tinyfd, liblwjgl_vma, libmobileglues, libopenal, libshaderc, libspirv-cross-c-shared.0, libtinygl4angle, libvirgl_test_server\n• Extensions: none\n• Devices: iPhone, iPad, Apple TV · Minimum iOS 14.0\n• Installs as: org.angelauramc.amethyst\n• Size: 192 MB\n──────────\nAngel Aura Amethyst is an iOS launcher for Minecraft: Java Edition, built on PojavLauncher, running versions from early betas to recent snapshots…",
+      "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/org.angelauramc.amethyst-1.0-ios.ipa",
+      "size": 191972732,
+      "minOSVersion": "14.0",
+      "fullDate": "20261005000000",
+      "type": 1
+    },
+    {
+      "name": "The Blockheads",
+      "bundleIdentifier": "com.majicjungle.blockheads",
+      "bundleID": "com.majicjungle.blockheads",
+      "developerName": "Majic Jungle Software",
+      "subtitle": "The Blockheads is a 2D side-scrolling sandbox where you explore huge simulated worlds, mine and craft, and build with advanced technology like steam…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.majicjungle.blockheads\n• Size: 85 MB\n──────────\nThe Blockheads is a 2D side-scrolling sandbox where you explore huge simulated worlds, mine and craft, and build with advanced technology like steam trains and electricity. This build is the standard release with no tweaks or changes documented.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/Blockheads.png",
+      "icon": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/Blockheads.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.7.4",
+          "buildVersion": "25920",
+          "date": "2019-06-14",
+          "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/Blockheads_1.7.4.ipa",
+          "size": 85208920,
+          "minOSVersion": "13.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.majicjungle.blockheads\n• Size: 85 MB\n──────────\nThe Blockheads is a 2D side-scrolling sandbox where you explore huge simulated worlds, mine and craft, and build with advanced technology like steam…"
+        }
+      ],
+      "version": "1.7.4",
+      "versionDate": "2019-06-14",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.majicjungle.blockheads\n• Size: 85 MB\n──────────\nThe Blockheads is a 2D side-scrolling sandbox where you explore huge simulated worlds, mine and craft, and build with advanced technology like steam…",
+      "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/Blockheads_1.7.4.ipa",
+      "size": 85208920,
+      "minOSVersion": "13.0",
+      "fullDate": "20190614000000",
+      "type": 1
+    }
+  ]
+}

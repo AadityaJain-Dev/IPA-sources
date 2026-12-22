@@ -1,0 +1,195 @@
+{
+  "name": "Fouad Raheb",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.fouad-raheb",
+  "subtitle": "Repository · split from Alan's Gigantic Repo",
+  "sourceURL": "https://aadityajain-dev.github.io/IPA-sources/sources/fouad-raheb.json",
+  "iconURL": "https://fastsign.dev/icon.png",
+  "website": "https://fouadraheb.com",
+  "META": {
+    "repoName": "Fouad Raheb",
+    "repoIcon": "https://fastsign.dev/icon.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Watusi · Duplicate",
+      "bundleIdentifier": "com.fouadraheb.watusi",
+      "bundleID": "com.fouadraheb.watusi",
+      "developerName": "Fouad Raheb",
+      "subtitle": "A duplicate WhatsApp build that installs alongside the original, so you can run a second account on the same device. Watusi adds its own tweaks to…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Watusi, WatusiExt\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.5\n• Installs as: com.fouadraheb.watusi\n• Size: 211 MB\n──────────\nA duplicate WhatsApp build that installs alongside the original, so you can run a second account on the same device. Watusi adds its own tweaks to the app, and this copy keeps your main WhatsApp untouched.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/FouadRaheb/Watusi-for-WhatsApp/master/altstore/watusi/wa.png",
+      "icon": "https://raw.githubusercontent.com/FouadRaheb/Watusi-for-WhatsApp/master/altstore/watusi/wa.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "26.49.75",
+          "buildVersion": "1141576722",
+          "date": "2026-12-20",
+          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1797786272724-90193/com.fouadraheb.watusi_26.49.75_watusi_2.0_sl.ipa",
+          "size": 210883135,
+          "minOSVersion": "15.5",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Watusi, WatusiExt\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.5\n• Installs as: com.fouadraheb.watusi\n• Size: 211 MB\n──────────\nA duplicate WhatsApp build that installs alongside the original, so you can run a second account on the same device. Watusi adds its own tweaks to…"
+        }
+      ],
+      "version": "26.49.75",
+      "versionDate": "2026-12-20",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Watusi, WatusiExt\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.5\n• Installs as: com.fouadraheb.watusi\n• Size: 211 MB\n──────────\nA duplicate WhatsApp build that installs alongside the original, so you can run a second account on the same device. Watusi adds its own tweaks to…",
+      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1797786272724-90193/com.fouadraheb.watusi_26.49.75_watusi_2.0_sl.ipa",
+      "size": 210883135,
+      "minOSVersion": "15.5",
+      "fullDate": "20261220000000",
+      "type": 1
+    },
+    {
+      "name": "Watusi Business · Duplicate",
+      "bundleIdentifier": "com.fouadraheb.watusiSMB",
+      "bundleID": "com.fouadraheb.watusiSMB",
+      "developerName": "Fouad Raheb",
+      "subtitle": "A duplicate build of WhatsApp Business with the Watusi tweak suite built in, so you can run it alongside your original WhatsApp Business install. It…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Watusi, WatusiExt\n• Extensions: none\n• Devices: iPhone · Minimum iOS 15.5\n• Installs as: com.fouadraheb.watusiSMB\n• Size: 221 MB\n──────────\nA duplicate build of WhatsApp Business with the Watusi tweak suite built in, so you can run it alongside your original WhatsApp Business install. It adds Watusi's usual customization and privacy features to the business app.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/FouadRaheb/Watusi-for-WhatsApp/master/altstore/watusi/business.png",
+      "icon": "https://raw.githubusercontent.com/FouadRaheb/Watusi-for-WhatsApp/master/altstore/watusi/business.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "26.49.75",
+          "buildVersion": "1141576839",
+          "date": "2026-12-20",
+          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1797786272724-6o6on/com.fouadraheb.watusiSMB_26.49.75_watusi_2.0_sl.ipa",
+          "size": 220791240,
+          "minOSVersion": "15.5",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Watusi, WatusiExt\n• Extensions: none\n• Devices: iPhone · Minimum iOS 15.5\n• Installs as: com.fouadraheb.watusiSMB\n• Size: 221 MB\n──────────\nA duplicate build of WhatsApp Business with the Watusi tweak suite built in, so you can run it alongside your original WhatsApp Business install. It…"
+        }
+      ],
+      "version": "26.49.75",
+      "versionDate": "2026-12-20",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Watusi, WatusiExt\n• Extensions: none\n• Devices: iPhone · Minimum iOS 15.5\n• Installs as: com.fouadraheb.watusiSMB\n• Size: 221 MB\n──────────\nA duplicate build of WhatsApp Business with the Watusi tweak suite built in, so you can run it alongside your original WhatsApp Business install. It…",
+      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1797786272724-6o6on/com.fouadraheb.watusiSMB_26.49.75_watusi_2.0_sl.ipa",
+      "size": 220791240,
+      "minOSVersion": "15.5",
+      "fullDate": "20261220000000",
+      "type": 1
+    },
+    {
+      "name": "Watusi",
+      "bundleIdentifier": "net.whatsapp.WhatsApp",
+      "bundleID": "net.whatsapp.WhatsApp",
+      "developerName": "Fouad Raheb",
+      "subtitle": "Tweaks: Watusi",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Watusi, WatusiExt\n• Extensions: 6 (BroadcastUploadExtension, Intents, NotificationExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.5\n• Installs as: net.whatsapp.WhatsApp\n• Size: 214 MB\n──────────\nWatusi adds privacy controls to WhatsApp, letting you freeze your last seen, turn off read receipts, and hide typing and recording indicators. It also saves statuses and view-once media, plus adds sticker tools and auto replies. Delete the original WhatsApp before installing this build.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/FouadRaheb/Watusi-for-WhatsApp/master/altstore/watusi/wa.png",
+      "icon": "https://raw.githubusercontent.com/FouadRaheb/Watusi-for-WhatsApp/master/altstore/watusi/wa.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "26.49.75",
+          "buildVersion": "1141576722",
+          "date": "2026-12-20",
+          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1797786272724-ca58r/net.whatsapp.WhatsApp_26.49.75_watusi_2.0_sl.ipa",
+          "size": 213952719,
+          "minOSVersion": "15.5",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Watusi, WatusiExt\n• Extensions: 6 (BroadcastUploadExtension, Intents, NotificationExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.5\n• Installs as: net.whatsapp.WhatsApp\n• Size: 214 MB\n──────────\nWatusi adds privacy controls to WhatsApp, letting you freeze your last seen, turn off read receipts, and hide typing and recording indicators. It…"
+        }
+      ],
+      "version": "26.49.75",
+      "versionDate": "2026-12-20",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Watusi, WatusiExt\n• Extensions: 6 (BroadcastUploadExtension, Intents, NotificationExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.5\n• Installs as: net.whatsapp.WhatsApp\n• Size: 214 MB\n──────────\nWatusi adds privacy controls to WhatsApp, letting you freeze your last seen, turn off read receipts, and hide typing and recording indicators. It…",
+      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1797786272724-ca58r/net.whatsapp.WhatsApp_26.49.75_watusi_2.0_sl.ipa",
+      "size": 213952719,
+      "minOSVersion": "15.5",
+      "fullDate": "20261220000000",
+      "type": 1
+    },
+    {
+      "name": "Watusi Business",
+      "bundleIdentifier": "net.whatsapp.WhatsAppSMB",
+      "bundleID": "net.whatsapp.WhatsAppSMB",
+      "developerName": "Fouad Raheb",
+      "subtitle": "Tweaks: Watusi",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Watusi, WatusiExt\n• Extensions: 6 (BroadcastUploadExtension, Intents, NotificationExtension…)\n• Devices: iPhone · Minimum iOS 15.5\n• Installs as: net.whatsapp.WhatsAppSMB\n• Size: 224 MB\n──────────\nA modified WhatsApp Business build with Watusi baked in, adding privacy controls like freezing your last seen, disabling read receipts, and hiding typing and recording indicators, plus status saving and view-once media saving. It keeps the original WhatsApp Business bundle ID.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/FouadRaheb/Watusi-for-WhatsApp/master/altstore/watusi/business.png",
+      "icon": "https://raw.githubusercontent.com/FouadRaheb/Watusi-for-WhatsApp/master/altstore/watusi/business.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "26.49.75",
+          "buildVersion": "1141576839",
+          "date": "2026-12-20",
+          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1797786272724-ga0fu/net.whatsapp.WhatsAppSMB_26.49.75_watusi_2.0_sl.ipa",
+          "size": 223900218,
+          "minOSVersion": "15.5",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Watusi, WatusiExt\n• Extensions: 6 (BroadcastUploadExtension, Intents, NotificationExtension…)\n• Devices: iPhone · Minimum iOS 15.5\n• Installs as: net.whatsapp.WhatsAppSMB\n• Size: 224 MB\n──────────\nA modified WhatsApp Business build with Watusi baked in, adding privacy controls like freezing your last seen, disabling read receipts, and hiding…"
+        }
+      ],
+      "version": "26.49.75",
+      "versionDate": "2026-12-20",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Watusi, WatusiExt\n• Extensions: 6 (BroadcastUploadExtension, Intents, NotificationExtension…)\n• Devices: iPhone · Minimum iOS 15.5\n• Installs as: net.whatsapp.WhatsAppSMB\n• Size: 224 MB\n──────────\nA modified WhatsApp Business build with Watusi baked in, adding privacy controls like freezing your last seen, disabling read receipts, and hiding…",
+      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1797786272724-ga0fu/net.whatsapp.WhatsAppSMB_26.49.75_watusi_2.0_sl.ipa",
+      "size": 223900218,
+      "minOSVersion": "15.5",
+      "fullDate": "20261220000000",
+      "type": 1
+    },
+    {
+      "name": "Regram (No Plugins)",
+      "bundleIdentifier": "com.burbn.instagram",
+      "bundleID": "com.burbn.instagram",
+      "developerName": "Fouad Raheb",
+      "subtitle": "Tweaks: Regram",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Regram, RegramExtension\n• Extensions: 1 (OpenInRegramExtension)\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.burbn.instagram\n• Size: 348 MB\n──────────\nA modified Instagram build with Regram built in, adding media saving for posts, stories, reels and audio, anonymous story viewing and message reading, follower insights, and a cleaner grid feed. Plugins are stripped so it can be signed with free certificates, and you must delete the original Instagram first.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/FouadRaheb/Watusi-for-WhatsApp/master/altstore/regram/ig.png",
+      "icon": "https://raw.githubusercontent.com/FouadRaheb/Watusi-for-WhatsApp/master/altstore/regram/ig.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "458.0.0",
+          "buildVersion": "1131889781",
+          "date": "2026-12-11",
+          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1797013022430-hvzjo/com.burbn.instagram_458.0.0_regram_7.4.1_sl_noplugs.ipa",
+          "size": 347995303,
+          "minOSVersion": "16.3",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Regram, RegramExtension\n• Extensions: 1 (OpenInRegramExtension)\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.burbn.instagram\n• Size: 348 MB\n──────────\nA modified Instagram build with Regram built in, adding media saving for posts, stories, reels and audio, anonymous story viewing and message…"
+        }
+      ],
+      "version": "458.0.0",
+      "versionDate": "2026-12-11",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Regram, RegramExtension\n• Extensions: 1 (OpenInRegramExtension)\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.burbn.instagram\n• Size: 348 MB\n──────────\nA modified Instagram build with Regram built in, adding media saving for posts, stories, reels and audio, anonymous story viewing and message…",
+      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1797013022430-hvzjo/com.burbn.instagram_458.0.0_regram_7.4.1_sl_noplugs.ipa",
+      "size": 347995303,
+      "minOSVersion": "16.3",
+      "fullDate": "20261211000000",
+      "type": 1
+    },
+    {
+      "name": "Regram (Duplicate)",
+      "bundleIdentifier": "com.fouadraheb.regram",
+      "bundleID": "com.fouadraheb.regram",
+      "developerName": "Fouad Raheb",
+      "subtitle": "Regram is a tweaked Instagram build that installs alongside the original app, letting you run two accounts side by side. Sign in or create an…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Regram, RegramExtension\n• Extensions: 1 (OpenInRegramExtension)\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.fouadraheb.regram\n• Size: 345 MB\n──────────\nRegram is a tweaked Instagram build that installs alongside the original app, letting you run two accounts side by side. Sign in or create an account from Regram Settings and activate your license to unlock all features. Open the settings by long-pressing the Home tab bar button or via Instagram settings.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://raw.githubusercontent.com/FouadRaheb/Watusi-for-WhatsApp/master/altstore/regram/ig.png",
+      "icon": "https://raw.githubusercontent.com/FouadRaheb/Watusi-for-WhatsApp/master/altstore/regram/ig.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "458.0.0",
+          "buildVersion": "1131889781",
+          "date": "2026-12-11",
+          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1797013022429-afd1d/com.fouadraheb.regram_458.0.0_regram_7.4.1_sl.ipa",
+          "size": 344646764,
+          "minOSVersion": "16.3",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Regram, RegramExtension\n• Extensions: 1 (OpenInRegramExtension)\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.fouadraheb.regram\n• Size: 345 MB\n──────────\nRegram is a tweaked Instagram build that installs alongside the original app, letting you run two accounts side by side. Sign in or create an…"
+        }
+      ],
+      "version": "458.0.0",
+      "versionDate": "2026-12-11",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Regram, RegramExtension\n• Extensions: 1 (OpenInRegramExtension)\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.fouadraheb.regram\n• Size: 345 MB\n──────────\nRegram is a tweaked Instagram build that installs alongside the original app, letting you run two accounts side by side. Sign in or create an…",
+      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1797013022429-afd1d/com.fouadraheb.regram_458.0.0_regram_7.4.1_sl.ipa",
+      "size": 344646764,
+      "minOSVersion": "16.3",
+      "fullDate": "20261211000000",
+      "type": 1
+    }
+  ]
+}

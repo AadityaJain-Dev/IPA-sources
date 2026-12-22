@@ -1,0 +1,1290 @@
+{
+  "name": "@tdmbest_ipas",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.tdmbest-ipas",
+  "subtitle": "Telegram channel · split from Alan's Gigantic Repo",
+  "sourceURL": "https://aadityajain-dev.github.io/IPA-sources/sources/tdmbest-ipas.json",
+  "iconURL": "https://fastsign.dev/icon.png",
+  "website": "https://t.me/tdmbest_ipas",
+  "META": {
+    "repoName": "@tdmbest_ipas",
+    "repoIcon": "https://fastsign.dev/icon.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "DT2",
+      "bundleIdentifier": "com.TDMbest.DT2",
+      "bundleID": "com.TDMbest.DT2",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "DT2 is a fan-made Digimon-style monster raising game where you train, battle, and evolve your creatures. This updated port adds file sharing…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: com.TDMbest.DT2\n• Size: 356 MB\n──────────\nDT2 is a fan-made Digimon-style monster raising game where you train, battle, and evolve your creatures. This updated port adds file sharing support, so you can transfer your save data directly through the Files app instead of backing up and reimporting.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/161.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/161.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.1.3",
+          "buildVersion": "0",
+          "date": "2025-12-16",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/161-DT2-TDMbest%E2%80%99d%201.1.3.ipa",
+          "size": 356004697,
+          "minOSVersion": "15.6",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: com.TDMbest.DT2\n• Size: 356 MB\n──────────\nDT2 is a fan-made Digimon-style monster raising game where you train, battle, and evolve your creatures. This updated port adds file sharing…"
+        },
+        {
+          "version": "1.1.1",
+          "buildVersion": "0",
+          "date": "2025-10-26",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/157-DT2%201.1.1-TDMbest%E2%80%99d.ipa",
+          "size": 334933038,
+          "minOSVersion": "15.6",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: com.TDMbest.DT2\n• Size: 335 MB\n──────────\nDT2 is a fan-made Digimon-style monster raising game where you train, battle, and evolve your creatures. This updated port adds file sharing…"
+        },
+        {
+          "version": "1.0.9",
+          "buildVersion": "0",
+          "date": "2025-07-26",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/154-DT2%201.9-TDMbest%E2%80%99d.ipa",
+          "size": 279611384,
+          "minOSVersion": "15.6",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: com.TDMbest.DT2\n• Size: 280 MB\n──────────\nDT2 is a fan-made Digimon-style monster raising game where you train, battle, and evolve your creatures. This updated port adds file sharing…"
+        },
+        {
+          "version": "1.0.6",
+          "buildVersion": "1.0.6",
+          "date": "2025-03-15",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/127-DT2%201.6-TDMbest%E2%80%99d.ipa",
+          "size": 322791826,
+          "minOSVersion": "13.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.TDMbest.DT2\n• Size: 323 MB\n──────────\nDT2 is a fan-made Digimon-style monster raising game where you train, battle, and evolve your creatures. This updated port adds file sharing…"
+        },
+        {
+          "version": "1.0.5",
+          "buildVersion": "1.0.5",
+          "date": "2025-03-08",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/124-DT2%201.5-TDMbest%E2%80%99d.ipa",
+          "size": 320966315,
+          "minOSVersion": "13.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.TDMbest.DT2\n• Size: 321 MB\n──────────\nDT2 is a fan-made Digimon-style monster raising game where you train, battle, and evolve your creatures. This updated port adds file sharing…"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1.0.0",
+          "date": "2024-12-05",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/104-DT2%201.4-TDMbest%E2%80%99d.ipa",
+          "size": 234871300,
+          "minOSVersion": "13.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.TDMbest.DT2\n• Size: 235 MB\n──────────\nDT2 is a fan-made Digimon-style monster raising game where you train, battle, and evolve your creatures. This updated port adds file sharing…"
+        }
+      ],
+      "version": "1.1.3",
+      "versionDate": "2025-12-16",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: com.TDMbest.DT2\n• Size: 356 MB\n──────────\nDT2 is a fan-made Digimon-style monster raising game where you train, battle, and evolve your creatures. This updated port adds file sharing…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/161-DT2-TDMbest%E2%80%99d%201.1.3.ipa",
+      "size": 356004697,
+      "minOSVersion": "15.6",
+      "fullDate": "20251216000000",
+      "type": 1
+    },
+    {
+      "name": "Balls?",
+      "bundleIdentifier": "com.TDMbest.balls",
+      "bundleID": "com.TDMbest.balls",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "Balls? is a small Unity game ported to iOS, where you guide a ball through levels. This is the only iOS port of the game, so expect a rough…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.0\n• Installs as: com.TDMbest.balls\n• Size: 27 MB\n──────────\nBalls? is a small Unity game ported to iOS, where you guide a ball through levels. This is the only iOS port of the game, so expect a rough, fan-made build rather than a polished release.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/141.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/141.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.13",
+          "buildVersion": "0",
+          "date": "2025-05-26",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/141-Balls%3F-TDMbest.ipa",
+          "size": 27483272,
+          "minOSVersion": "9.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.0\n• Installs as: com.TDMbest.balls\n• Size: 27 MB\n──────────\nBalls? is a small Unity game ported to iOS, where you guide a ball through levels. This is the only iOS port of the game, so expect a rough…"
+        }
+      ],
+      "version": "1.13",
+      "versionDate": "2025-05-26",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.0\n• Installs as: com.TDMbest.balls\n• Size: 27 MB\n──────────\nBalls? is a small Unity game ported to iOS, where you guide a ball through levels. This is the only iOS port of the game, so expect a rough…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/141-Balls%3F-TDMbest.ipa",
+      "size": 27483272,
+      "minOSVersion": "9.0",
+      "fullDate": "20250526000000",
+      "type": 1
+    },
+    {
+      "name": "DOOM",
+      "bundleIdentifier": "com.TDMbest.doom1",
+      "bundleID": "com.TDMbest.doom1",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "DOOM is the classic first-person shooter where you fight through demon-infested levels with a shotgun and a chainsaw. This build is a community…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.TDMbest.doom1\n• Size: 24 MB\n──────────\nDOOM is the classic first-person shooter where you fight through demon-infested levels with a shotgun and a chainsaw. This build is a community compile of the game ported to iOS, so expect the original 1993 campaign rather than a modern remaster.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/144.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/144.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.7",
+          "buildVersion": "2.7",
+          "date": "2025-05-26",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/144-DOOM-tomkidd.ipa",
+          "size": 23832368,
+          "minOSVersion": "12.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.TDMbest.doom1\n• Size: 24 MB\n──────────\nDOOM is the classic first-person shooter where you fight through demon-infested levels with a shotgun and a chainsaw. This build is a community…"
+        }
+      ],
+      "version": "2.7",
+      "versionDate": "2025-05-26",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.TDMbest.doom1\n• Size: 24 MB\n──────────\nDOOM is the classic first-person shooter where you fight through demon-infested levels with a shotgun and a chainsaw. This build is a community…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/144-DOOM-tomkidd.ipa",
+      "size": 23832368,
+      "minOSVersion": "12.0",
+      "fullDate": "20250526000000",
+      "type": 1
+    },
+    {
+      "name": "DOOM II",
+      "bundleIdentifier": "com.TDMbest.doom2",
+      "bundleID": "com.TDMbest.doom2",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "DOOM II is the classic first-person shooter where you fight through demon-filled levels with a shotgun and a chainsaw. This build is a community…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.TDMbest.doom2\n• Size: 26 MB\n──────────\nDOOM II is the classic first-person shooter where you fight through demon-filled levels with a shotgun and a chainsaw. This build is a community compile of an iOS port, so expect the original 1994 campaign rather than any modern remaster.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/145.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/145.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.7",
+          "buildVersion": "2.7",
+          "date": "2025-05-26",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/145-DOOM%20II-tomkidd.ipa",
+          "size": 26178597,
+          "minOSVersion": "12.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.TDMbest.doom2\n• Size: 26 MB\n──────────\nDOOM II is the classic first-person shooter where you fight through demon-filled levels with a shotgun and a chainsaw. This build is a community…"
+        }
+      ],
+      "version": "2.7",
+      "versionDate": "2025-05-26",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.TDMbest.doom2\n• Size: 26 MB\n──────────\nDOOM II is the classic first-person shooter where you fight through demon-filled levels with a shotgun and a chainsaw. This build is a community…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/145-DOOM%20II-tomkidd.ipa",
+      "size": 26178597,
+      "minOSVersion": "12.0",
+      "fullDate": "20250526000000",
+      "type": 1
+    },
+    {
+      "name": "FInal DOOM",
+      "bundleIdentifier": "com.TDMbest.doomfinal",
+      "bundleID": "com.TDMbest.doomfinal",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "Final DOOM is a port of the classic first-person shooter to iOS, letting you play the original game on your phone. This build is simply a compiled…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.TDMbest.doomfinal\n• Size: 37 MB\n──────────\nFinal DOOM is a port of the classic first-person shooter to iOS, letting you play the original game on your phone. This build is simply a compiled version of the existing source, with no extra tweaks or changes.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/146.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/146.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.7",
+          "buildVersion": "2.7",
+          "date": "2025-05-26",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/146-Final%20DOOM-tomkidd.ipa",
+          "size": 37058684,
+          "minOSVersion": "12.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.TDMbest.doomfinal\n• Size: 37 MB\n──────────\nFinal DOOM is a port of the classic first-person shooter to iOS, letting you play the original game on your phone. This build is simply a compiled…"
+        }
+      ],
+      "version": "2.7",
+      "versionDate": "2025-05-26",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.TDMbest.doomfinal\n• Size: 37 MB\n──────────\nFinal DOOM is a port of the classic first-person shooter to iOS, letting you play the original game on your phone. This build is simply a compiled…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/146-Final%20DOOM-tomkidd.ipa",
+      "size": 37058684,
+      "minOSVersion": "12.0",
+      "fullDate": "20250526000000",
+      "type": 1
+    },
+    {
+      "name": "Endoparasitc",
+      "bundleIdentifier": "com.TDMbest.endoparasitic",
+      "bundleID": "com.TDMbest.endoparasitic",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "Endoparasitic is a top-down survival horror game where you drag your body through a research facility after losing your limbs. This iOS port…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: sideloadFixerLol\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.TDMbest.endoparasitic\n• Size: 110 MB\n──────────\nEndoparasitic is a top-down survival horror game where you drag your body through a research facility after losing your limbs. This iOS port supports save files you can view in the Files app and transfer to and from the PC version.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/132.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/132.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1.0",
+          "date": "2025-05-26",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/132-Endoparasitic-TDMbest%E2%80%99d.ipa",
+          "size": 110084797,
+          "minOSVersion": "12.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: sideloadFixerLol\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.TDMbest.endoparasitic\n• Size: 110 MB\n──────────\nEndoparasitic is a top-down survival horror game where you drag your body through a research facility after losing your limbs. This iOS port…"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2025-05-26",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: sideloadFixerLol\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.TDMbest.endoparasitic\n• Size: 110 MB\n──────────\nEndoparasitic is a top-down survival horror game where you drag your body through a research facility after losing your limbs. This iOS port…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/132-Endoparasitic-TDMbest%E2%80%99d.ipa",
+      "size": 110084797,
+      "minOSVersion": "12.0",
+      "fullDate": "20250526000000",
+      "type": 1
+    },
+    {
+      "name": "FREEDOOM1",
+      "bundleIdentifier": "com.TDMbest.freedoom",
+      "bundleID": "com.TDMbest.freedoom",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "A port of the classic DOOM engine for iOS, bundled with the free Freedoom Phase 1 game data so it runs without any commercial WAD files. It includes…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.TDMbest.freedoom\n• Size: 27 MB\n──────────\nA port of the classic DOOM engine for iOS, bundled with the free Freedoom Phase 1 game data so it runs without any commercial WAD files. It includes touch controls and basic MFi controller support, and only the first Freedoom episode set is included.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/147.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/147.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.7",
+          "buildVersion": "2.7",
+          "date": "2025-05-26",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/147-FREEDOOM1-TDMbest.ipa",
+          "size": 26637033,
+          "minOSVersion": "12.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.TDMbest.freedoom\n• Size: 27 MB\n──────────\nA port of the classic DOOM engine for iOS, bundled with the free Freedoom Phase 1 game data so it runs without any commercial WAD files. It includes…"
+        }
+      ],
+      "version": "2.7",
+      "versionDate": "2025-05-26",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.TDMbest.freedoom\n• Size: 27 MB\n──────────\nA port of the classic DOOM engine for iOS, bundled with the free Freedoom Phase 1 game data so it runs without any commercial WAD files. It includes…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/147-FREEDOOM1-TDMbest.ipa",
+      "size": 26637033,
+      "minOSVersion": "12.0",
+      "fullDate": "20250526000000",
+      "type": 1
+    },
+    {
+      "name": "FREEDOOM2",
+      "bundleIdentifier": "com.TDMbest.freedoom2",
+      "bundleID": "com.TDMbest.freedoom2",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "FREEDOOM2 is an iOS port of the classic Doom engine running the free Freedoom Phase 2 WAD, so you get a full retro first-person shooter without…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.TDMbest.freedoom2\n• Size: 27 MB\n──────────\nFREEDOOM2 is an iOS port of the classic Doom engine running the free Freedoom Phase 2 WAD, so you get a full retro first-person shooter without needing to supply your own game files. It is the only Freedoom port available for iOS, though note this build uses freedoom2.wad rather than the Phase 1 data.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/148.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/148.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.7",
+          "buildVersion": "2.7",
+          "date": "2025-05-26",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/148-FREEDOOM2-TDMbest.ipa",
+          "size": 27302983,
+          "minOSVersion": "12.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.TDMbest.freedoom2\n• Size: 27 MB\n──────────\nFREEDOOM2 is an iOS port of the classic Doom engine running the free Freedoom Phase 2 WAD, so you get a full retro first-person shooter without…"
+        }
+      ],
+      "version": "2.7",
+      "versionDate": "2025-05-26",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.TDMbest.freedoom2\n• Size: 27 MB\n──────────\nFREEDOOM2 is an iOS port of the classic Doom engine running the free Freedoom Phase 2 WAD, so you get a full retro first-person shooter without…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/148-FREEDOOM2-TDMbest.ipa",
+      "size": 27302983,
+      "minOSVersion": "12.0",
+      "fullDate": "20250526000000",
+      "type": 1
+    },
+    {
+      "name": "OLD throne",
+      "bundleIdentifier": "com.TDMbest.nucleaurthrone",
+      "bundleID": "com.TDMbest.nucleaurthrone",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "Nuclear Throne is a fast-paced top-down roguelike shooter where you fight through procedurally generated wastelands. This iOS port of the Android…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.0\n• Installs as: com.TDMbest.nucleaurthrone\n• Size: 119 MB\n──────────\nNuclear Throne is a fast-paced top-down roguelike shooter where you fight through procedurally generated wastelands. This iOS port of the Android version includes local network multiplayer in the older build, while the newer build drops it.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/137.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/137.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1.0.0",
+          "date": "2025-05-26",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/137-%28fixed%29%20OLD%20Nuclear%20throne%20-%20TDMbest%20%28toncho_%29.ipa",
+          "size": 118968041,
+          "minOSVersion": "9.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.0\n• Installs as: com.TDMbest.nucleaurthrone\n• Size: 119 MB\n──────────\nNuclear Throne is a fast-paced top-down roguelike shooter where you fight through procedurally generated wastelands. This iOS port of the Android…"
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2025-05-26",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.0\n• Installs as: com.TDMbest.nucleaurthrone\n• Size: 119 MB\n──────────\nNuclear Throne is a fast-paced top-down roguelike shooter where you fight through procedurally generated wastelands. This iOS port of the Android…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/137-%28fixed%29%20OLD%20Nuclear%20throne%20-%20TDMbest%20%28toncho_%29.ipa",
+      "size": 118968041,
+      "minOSVersion": "9.0",
+      "fullDate": "20250526000000",
+      "type": 1
+    },
+    {
+      "name": "SexyHikingModernized (sexyhikingmodernized)",
+      "bundleIdentifier": "com.tdmbest.sexyhikingmodern.sexyhikingmodernized",
+      "bundleID": "com.tdmbest.sexyhikingmodern.sexyhikingmodernized",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "SexyHikingModernized is an iOS port of the physics-based climbing game where you drag a ragdoll hiker up a mountain. This build adds on-screen…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.tdmbest.sexyhikingmodern\n• Size: 164 MB\n──────────\nSexyHikingModernized is an iOS port of the physics-based climbing game where you drag a ragdoll hiker up a mountain. This build adds on-screen buttons for movement and now saves your settings, though the walk animation is currently broken.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/140.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/140.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1.0.0",
+          "date": "2025-05-26",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/140-SexyHikingModernized-TDMbest.ipa",
+          "size": 164094116,
+          "minOSVersion": "13.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.tdmbest.sexyhikingmodern\n• Size: 164 MB\n──────────\nSexyHikingModernized is an iOS port of the physics-based climbing game where you drag a ragdoll hiker up a mountain. This build adds on-screen…"
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2025-05-26",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.tdmbest.sexyhikingmodern\n• Size: 164 MB\n──────────\nSexyHikingModernized is an iOS port of the physics-based climbing game where you drag a ragdoll hiker up a mountain. This build adds on-screen…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/140-SexyHikingModernized-TDMbest.ipa",
+      "size": 164094116,
+      "minOSVersion": "13.0",
+      "fullDate": "20250526000000",
+      "type": 1
+    },
+    {
+      "name": "Uncanny Cat Golf (UCG TDMbest’d updated)",
+      "bundleIdentifier": "con.TDMbest.UCG",
+      "bundleID": "con.TDMbest.UCG",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "Uncanny Cat Golf is a quirky indie golf game featuring an unsettling cat, originally made by slappyhappy2000 and ported to iOS by fog waves. This…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.5\n• Installs as: con.TDMbest.UCG\n• Size: 69 MB\n──────────\nUncanny Cat Golf is a quirky indie golf game featuring an unsettling cat, originally made by slappyhappy2000 and ported to iOS by fog waves. This build brings the Godot-based game to mobile.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/126.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/126.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1.0.0",
+          "date": "2025-03-15",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/126-UCG-TDMbest%E2%80%99d%20updated.ipa",
+          "size": 69052733,
+          "minOSVersion": "14.5",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.5\n• Installs as: con.TDMbest.UCG\n• Size: 69 MB\n──────────\nUncanny Cat Golf is a quirky indie golf game featuring an unsettling cat, originally made by slappyhappy2000 and ported to iOS by fog waves. This…"
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2025-03-15",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.5\n• Installs as: con.TDMbest.UCG\n• Size: 69 MB\n──────────\nUncanny Cat Golf is a quirky indie golf game featuring an unsettling cat, originally made by slappyhappy2000 and ported to iOS by fog waves. This…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/126-UCG-TDMbest%E2%80%99d%20updated.ipa",
+      "size": 69052733,
+      "minOSVersion": "14.5",
+      "fullDate": "20250315000000",
+      "type": 1
+    },
+    {
+      "name": "DeeeerSimulatorFuture",
+      "bundleIdentifier": "com.gibiergames.deeeersimulator2",
+      "bundleID": "com.gibiergames.deeeersimulator2",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "Tweaks: Satella Jailed, Adblock",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Adblock 1, Satella Jailed, sideloadFixerLol\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 10.0\n• Installs as: com.gibiergames.deeeersimulator2\n• Size: 215 MB\n──────────\nA chaotic sandbox game where you play as a deer causing mayhem, now set in a future world. This build adds Satella to unlock the premium and DLC purchases for free, and it is not available in most App Store regions.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/123.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/123.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "6.5.0",
+          "buildVersion": "28",
+          "date": "2025-03-03",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/123-DEEEERSimulator-TDMbest%E2%80%99d.ipa",
+          "size": 215065699,
+          "minOSVersion": "10.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Adblock 1, Satella Jailed, sideloadFixerLol\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 10.0\n• Installs as: com.gibiergames.deeeersimulator2\n• Size: 215 MB\n──────────\nA chaotic sandbox game where you play as a deer causing mayhem, now set in a future world. This build adds Satella to unlock the premium and DLC…"
+        }
+      ],
+      "version": "6.5.0",
+      "versionDate": "2025-03-03",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Adblock 1, Satella Jailed, sideloadFixerLol\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 10.0\n• Installs as: com.gibiergames.deeeersimulator2\n• Size: 215 MB\n──────────\nA chaotic sandbox game where you play as a deer causing mayhem, now set in a future world. This build adds Satella to unlock the premium and DLC…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/123-DEEEERSimulator-TDMbest%E2%80%99d.ipa",
+      "size": 215065699,
+      "minOSVersion": "10.0",
+      "fullDate": "20250303000000",
+      "type": 1
+    },
+    {
+      "name": "I.RULE",
+      "bundleIdentifier": "com.TDMbest(toncho_).Irule",
+      "bundleID": "com.TDMbest(toncho_).Irule",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "I.RULE is a small indie game ported from Android to iOS by toncho_. This build supports transferring save data from the PC version.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.TDMbest(toncho_).Irule\n• Size: 23 MB\n──────────\nI.RULE is a small indie game ported from Android to iOS by toncho_. This build supports transferring save data from the PC version.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/121.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/121.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.0.77",
+          "buildVersion": "1.0.0",
+          "date": "2025-02-05",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/121-I.RULE-toncho_TDMbest%E2%80%99d.ipa",
+          "size": 22526443,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.TDMbest(toncho_).Irule\n• Size: 23 MB\n──────────\nI.RULE is a small indie game ported from Android to iOS by toncho_. This build supports transferring save data from the PC version."
+        }
+      ],
+      "version": "2.0.77",
+      "versionDate": "2025-02-05",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.TDMbest(toncho_).Irule\n• Size: 23 MB\n──────────\nI.RULE is a small indie game ported from Android to iOS by toncho_. This build supports transferring save data from the PC version.",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/121-I.RULE-toncho_TDMbest%E2%80%99d.ipa",
+      "size": 22526443,
+      "minOSVersion": "15.0",
+      "fullDate": "20250205000000",
+      "type": 1
+    },
+    {
+      "name": "FAITH",
+      "bundleIdentifier": "com.TDMbest.faith",
+      "bundleID": "com.TDMbest.faith",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "FAITH: The Unholy Trinity is a retro-styled horror adventure game where you play as a priest investigating demonic events. This iOS port brings the…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: sideloadFixerLol\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.0\n• Installs as: com.TDMbest.faith\n• Size: 140 MB\n──────────\nFAITH: The Unholy Trinity is a retro-styled horror adventure game where you play as a priest investigating demonic events. This iOS port brings the full game over, though it needs a 3 to 4GB+ device and will crash if other apps are open.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/116.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/116.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1.0.0",
+          "date": "2025-01-11",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/116-FAITH-TDMbest%E2%80%99d&spriter.ipa",
+          "size": 139584496,
+          "minOSVersion": "9.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: sideloadFixerLol\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.0\n• Installs as: com.TDMbest.faith\n• Size: 140 MB\n──────────\nFAITH: The Unholy Trinity is a retro-styled horror adventure game where you play as a priest investigating demonic events. This iOS port brings the…"
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2025-01-11",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: sideloadFixerLol\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.0\n• Installs as: com.TDMbest.faith\n• Size: 140 MB\n──────────\nFAITH: The Unholy Trinity is a retro-styled horror adventure game where you play as a priest investigating demonic events. This iOS port brings the…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/116-FAITH-TDMbest%E2%80%99d&spriter.ipa",
+      "size": 139584496,
+      "minOSVersion": "9.0",
+      "fullDate": "20250111000000",
+      "type": 1
+    },
+    {
+      "name": "NEW throne",
+      "bundleIdentifier": "com.TDMbest.NEWthrone",
+      "bundleID": "com.TDMbest.NEWthrone",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "NEW throne is an iOS port of the roguelike shooter Nuclear Throne, based on Toncho's Android port. It exposes its data and mods in the Files app…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.0\n• Installs as: com.TDMbest.NEWthrone\n• Size: 123 MB\n──────────\nNEW throne is an iOS port of the roguelike shooter Nuclear Throne, based on Toncho's Android port. It exposes its data and mods in the Files app, and the older build keeps local network multiplayer while the newer one drops it.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/108.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/108.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1.0.0",
+          "date": "2024-12-07",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/108-%28fixed%29%20NEW%20Nuclear%20throne%20-%20TDMbest%20%28toncho_%29.ipa",
+          "size": 123179560,
+          "minOSVersion": "9.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.0\n• Installs as: com.TDMbest.NEWthrone\n• Size: 123 MB\n──────────\nNEW throne is an iOS port of the roguelike shooter Nuclear Throne, based on Toncho's Android port. It exposes its data and mods in the Files app…"
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2024-12-07",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.0\n• Installs as: com.TDMbest.NEWthrone\n• Size: 123 MB\n──────────\nNEW throne is an iOS port of the roguelike shooter Nuclear Throne, based on Toncho's Android port. It exposes its data and mods in the Files app…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/108-%28fixed%29%20NEW%20Nuclear%20throne%20-%20TDMbest%20%28toncho_%29.ipa",
+      "size": 123179560,
+      "minOSVersion": "9.0",
+      "fullDate": "20241207000000",
+      "type": 1
+    },
+    {
+      "name": "DT1",
+      "bundleIdentifier": "com.tdmbest.DT1",
+      "bundleID": "com.tdmbest.DT1",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "DT1 is a fan-made Digimon virtual pet game where you raise and battle your own digital monster. This port of the original adds a DT2-style update…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.tdmbest.DT1\n• Size: 217 MB\n──────────\nDT1 is a fan-made Digimon virtual pet game where you raise and battle your own digital monster. This port of the original adds a DT2-style update, and your save data now shows up in the Files app so you can transfer it without backing up and importing.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/103.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/103.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1.0.0",
+          "date": "2024-12-05",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/103-DT1-TDMbest%E2%80%99d.ipa",
+          "size": 217267197,
+          "minOSVersion": "13.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.tdmbest.DT1\n• Size: 217 MB\n──────────\nDT1 is a fan-made Digimon virtual pet game where you raise and battle your own digital monster. This port of the original adds a DT2-style update…"
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2024-12-05",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.tdmbest.DT1\n• Size: 217 MB\n──────────\nDT1 is a fan-made Digimon virtual pet game where you raise and battle your own digital monster. This port of the original adds a DT2-style update…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/103-DT1-TDMbest%E2%80%99d.ipa",
+      "size": 217267197,
+      "minOSVersion": "13.0",
+      "fullDate": "20241205000000",
+      "type": 1
+    },
+    {
+      "name": "Risk Of Rain",
+      "bundleIdentifier": "com.tdmbest.ROR1",
+      "bundleID": "com.tdmbest.ROR1",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "Risk of Rain is a roguelike action platformer where you fight through alien worlds, collect items, and survive as long as you can. This is an iOS…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.tdmbest.ROR1\n• Size: 26 MB\n──────────\nRisk of Rain is a roguelike action platformer where you fight through alien worlds, collect items, and survive as long as you can. This is an iOS port of the Android port, with online play working, though controller support is unconfirmed and the build is not fully tested.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/99.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/99.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1.0.0",
+          "date": "2024-10-08",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/99-Risk%20of%20Rain%201-TDMbest%E2%80%99d.ipa",
+          "size": 26372128,
+          "minOSVersion": "13.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.tdmbest.ROR1\n• Size: 26 MB\n──────────\nRisk of Rain is a roguelike action platformer where you fight through alien worlds, collect items, and survive as long as you can. This is an iOS…"
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2024-10-08",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.tdmbest.ROR1\n• Size: 26 MB\n──────────\nRisk of Rain is a roguelike action platformer where you fight through alien worlds, collect items, and survive as long as you can. This is an iOS…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/99-Risk%20of%20Rain%201-TDMbest%E2%80%99d.ipa",
+      "size": 26372128,
+      "minOSVersion": "13.0",
+      "fullDate": "20241008000000",
+      "type": 1
+    },
+    {
+      "name": "SexyHikingModernized (libXCTestBundleInject)",
+      "bundleIdentifier": "com.tdmbest.sexyhikingmodern",
+      "bundleID": "com.tdmbest.sexyhikingmodern",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "SexyHikingModernized is an iOS port of the physics-based climbing game where you drag a ragdoll hiker up a mountain. This build adds on-screen…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libXCTestBundleInject, libXCTestSwiftSupport\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.tdmbest.sexyhikingmodern\n• Size: 168 MB\n──────────\nSexyHikingModernized is an iOS port of the physics-based climbing game where you drag a ragdoll hiker up a mountain. This build adds on-screen buttons for movement and now saves your settings, though the walk animation is currently broken.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/97.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/97.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1.0.0",
+          "date": "2024-10-05",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/97-SexyHikingModernized-TDMbest.ipa",
+          "size": 168033016,
+          "minOSVersion": "13.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libXCTestBundleInject, libXCTestSwiftSupport\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.tdmbest.sexyhikingmodern\n• Size: 168 MB\n──────────\nSexyHikingModernized is an iOS port of the physics-based climbing game where you drag a ragdoll hiker up a mountain. This build adds on-screen…"
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2024-10-05",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: libXCTestBundleInject, libXCTestSwiftSupport\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.tdmbest.sexyhikingmodern\n• Size: 168 MB\n──────────\nSexyHikingModernized is an iOS port of the physics-based climbing game where you drag a ragdoll hiker up a mountain. This build adds on-screen…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/97-SexyHikingModernized-TDMbest.ipa",
+      "size": 168033016,
+      "minOSVersion": "13.0",
+      "fullDate": "20241005000000",
+      "type": 1
+    },
+    {
+      "name": "IdleBreakout",
+      "bundleIdentifier": "com.tdmbest.Idlebreakout",
+      "bundleID": "com.tdmbest.Idlebreakout",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "IdleBreakout is a brick-breaker idle game where your ball keeps smashing blocks and earning currency while you're away. This iOS port brings the…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libXCTestBundleInject, libXCTestSwiftSupport\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 8.0\n• Installs as: com.tdmbest.Idlebreakout\n• Size: 10 MB\n──────────\nIdleBreakout is a brick-breaker idle game where your ball keeps smashing blocks and earning currency while you're away. This iOS port brings the game to iPhone, and skipping your system clock forward also advances progress in the game.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/88.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/88.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1.0.0",
+          "date": "2024-10-03",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/88-IdleBreakout-TDMbest.ipa",
+          "size": 9769219,
+          "minOSVersion": "8.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libXCTestBundleInject, libXCTestSwiftSupport\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 8.0\n• Installs as: com.tdmbest.Idlebreakout\n• Size: 10 MB\n──────────\nIdleBreakout is a brick-breaker idle game where your ball keeps smashing blocks and earning currency while you're away. This iOS port brings the…"
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2024-10-03",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: libXCTestBundleInject, libXCTestSwiftSupport\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 8.0\n• Installs as: com.tdmbest.Idlebreakout\n• Size: 10 MB\n──────────\nIdleBreakout is a brick-breaker idle game where your ball keeps smashing blocks and earning currency while you're away. This iOS port brings the…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/88-IdleBreakout-TDMbest.ipa",
+      "size": 9769219,
+      "minOSVersion": "8.0",
+      "fullDate": "20241003000000",
+      "type": 1
+    },
+    {
+      "name": "UNDERTALE YELLOW",
+      "bundleIdentifier": "com.atesquik.uty",
+      "bundleID": "com.atesquik.uty",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "UNDERTALE YELLOW is a fan-made prequel to UNDERTALE, following Clover's journey through the Wild East in a retro pixel-art RPG. This iOS port brings…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.atesquik.uty\n• Size: 248 MB\n──────────\nUNDERTALE YELLOW is a fan-made prequel to UNDERTALE, following Clover's journey through the Wild East in a retro pixel-art RPG. This iOS port brings the full game to mobile, credited to Atesquik.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/79.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/79.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1.0.0",
+          "date": "2024-09-13",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/79-undertale-yellow-port-1.2-atesquik.ipa",
+          "size": 247907713,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.atesquik.uty\n• Size: 248 MB\n──────────\nUNDERTALE YELLOW is a fan-made prequel to UNDERTALE, following Clover's journey through the Wild East in a retro pixel-art RPG. This iOS port brings…"
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2024-09-13",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.atesquik.uty\n• Size: 248 MB\n──────────\nUNDERTALE YELLOW is a fan-made prequel to UNDERTALE, following Clover's journey through the Wild East in a retro pixel-art RPG. This iOS port brings…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/79-undertale-yellow-port-1.2-atesquik.ipa",
+      "size": 247907713,
+      "minOSVersion": "15.0",
+      "fullDate": "20240913000000",
+      "type": 1
+    },
+    {
+      "name": "PokeRogue",
+      "bundleIdentifier": "com.pokerogue",
+      "bundleID": "com.pokerogue",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "PokeRogue is a browser-based roguelike Pokémon fan game, packaged here as a native iOS app so it runs smoother than the laggy website version. No…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: PokeRogue.debug, __preview\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: com.pokerogue\n• Size: 5 MB\n──────────\nPokeRogue is a browser-based roguelike Pokémon fan game, packaged here as a native iOS app so it runs smoother than the laggy website version. No tweaks are included, just the app wrapper.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/78.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/78.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2024-09-13",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/78-PokeRogue_v1.2.1.ipa",
+          "size": 5025019,
+          "minOSVersion": "15.6",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: PokeRogue.debug, __preview\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: com.pokerogue\n• Size: 5 MB\n──────────\nPokeRogue is a browser-based roguelike Pokémon fan game, packaged here as a native iOS app so it runs smoother than the laggy website version. No…"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2024-09-13",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: PokeRogue.debug, __preview\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: com.pokerogue\n• Size: 5 MB\n──────────\nPokeRogue is a browser-based roguelike Pokémon fan game, packaged here as a native iOS app so it runs smoother than the laggy website version. No…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/78-PokeRogue_v1.2.1.ipa",
+      "size": 5025019,
+      "minOSVersion": "15.6",
+      "fullDate": "20240913000000",
+      "type": 1
+    },
+    {
+      "name": "GenZD",
+      "bundleIdentifier": "com.yoshisuga.genZD",
+      "bundleID": "com.yoshisuga.genZD",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "GenZD is a Doom engine for iOS that runs WAD game files and community mods, rendered natively. This build lets you load any Doom WAD, PK3, or mod…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.yoshisuga.genZD\n• Size: 27 MB\n──────────\nGenZD is a Doom engine for iOS that runs WAD game files and community mods, rendered natively. This build lets you load any Doom WAD, PK3, or mod you supply yourself.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/72.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/72.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2024.8.11",
+          "buildVersion": "18",
+          "date": "2024-09-05",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/72-GenZD-TDMbest.ipa",
+          "size": 27267873,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.yoshisuga.genZD\n• Size: 27 MB\n──────────\nGenZD is a Doom engine for iOS that runs WAD game files and community mods, rendered natively. This build lets you load any Doom WAD, PK3, or mod…"
+        }
+      ],
+      "version": "2024.8.11",
+      "versionDate": "2024-09-05",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.yoshisuga.genZD\n• Size: 27 MB\n──────────\nGenZD is a Doom engine for iOS that runs WAD game files and community mods, rendered natively. This build lets you load any Doom WAD, PK3, or mod…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/72-GenZD-TDMbest.ipa",
+      "size": 27267873,
+      "minOSVersion": "15.0",
+      "fullDate": "20240905000000",
+      "type": 1
+    },
+    {
+      "name": "Dungeon Warfare",
+      "bundleIdentifier": "valsar.dungeonwarfare",
+      "bundleID": "valsar.dungeonwarfare",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "Dungeon Warfare is a tower defense game where you play as a dungeon lord, setting traps and utilities to stop waves of greedy adventurers. This is a…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: valsar.dungeonwarfare\n• Size: 51 MB\n──────────\nDungeon Warfare is a tower defense game where you play as a dungeon lord, setting traps and utilities to stop waves of greedy adventurers. This is a decrypted copy of the paid game, kept up to date with the latest release.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/73.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/73.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.04",
+          "buildVersion": "10",
+          "date": "2024-09-05",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/73-Dungeon%20Warfare1.04-TDMbest.ipa",
+          "size": 51298583,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: valsar.dungeonwarfare\n• Size: 51 MB\n──────────\nDungeon Warfare is a tower defense game where you play as a dungeon lord, setting traps and utilities to stop waves of greedy adventurers. This is a…"
+        }
+      ],
+      "version": "1.04",
+      "versionDate": "2024-09-05",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: valsar.dungeonwarfare\n• Size: 51 MB\n──────────\nDungeon Warfare is a tower defense game where you play as a dungeon lord, setting traps and utilities to stop waves of greedy adventurers. This is a…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/73-Dungeon%20Warfare1.04-TDMbest.ipa",
+      "size": 51298583,
+      "minOSVersion": "15.0",
+      "fullDate": "20240905000000",
+      "type": 1
+    },
+    {
+      "name": "DW2",
+      "bundleIdentifier": "valsar.dungeonwarfare2",
+      "bundleID": "valsar.dungeonwarfare2",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "Dungeon Warfare 2 is a tower defense strategy game where you play a dungeon lord, building deadly traps and contraptions to stop greedy adventurers…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: valsar.dungeonwarfare2\n• Size: 90 MB\n──────────\nDungeon Warfare 2 is a tower defense strategy game where you play a dungeon lord, building deadly traps and contraptions to stop greedy adventurers and wannabe heroes. This build is a decrypted copy of the game.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/74.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/74.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "buildVersion": "23",
+          "date": "2024-09-05",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/74-DW2_1.0.2-TDMbest.ipa",
+          "size": 89859123,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: valsar.dungeonwarfare2\n• Size: 90 MB\n──────────\nDungeon Warfare 2 is a tower defense strategy game where you play a dungeon lord, building deadly traps and contraptions to stop greedy adventurers…"
+        }
+      ],
+      "version": "1.0.2",
+      "versionDate": "2024-09-05",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: valsar.dungeonwarfare2\n• Size: 90 MB\n──────────\nDungeon Warfare 2 is a tower defense strategy game where you play a dungeon lord, building deadly traps and contraptions to stop greedy adventurers…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/74-DW2_1.0.2-TDMbest.ipa",
+      "size": 89859123,
+      "minOSVersion": "15.0",
+      "fullDate": "20240905000000",
+      "type": 1
+    },
+    {
+      "name": "Jelly Drift",
+      "bundleIdentifier": "com.Terrain.JellyDrift",
+      "bundleID": "com.Terrain.JellyDrift",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "Jelly Drift is a 2D platformer where you bounce and drift a jelly blob through obstacle-filled levels. This iOS port brings the game over from PC…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 10.0\n• Installs as: com.Terrain.JellyDrift\n• Size: 229 MB\n──────────\nJelly Drift is a 2D platformer where you bounce and drift a jelly blob through obstacle-filled levels. This iOS port brings the game over from PC, though some parts are buggy, including the first respawn checkpoint in Pink Plains.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/58.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/58.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "0",
+          "date": "2024-08-28",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/58-JellyDrift-sodiboo.ipa",
+          "size": 228999108,
+          "minOSVersion": "10.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 10.0\n• Installs as: com.Terrain.JellyDrift\n• Size: 229 MB\n──────────\nJelly Drift is a 2D platformer where you bounce and drift a jelly blob through obstacle-filled levels. This iOS port brings the game over from PC…"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2024-08-28",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 10.0\n• Installs as: com.Terrain.JellyDrift\n• Size: 229 MB\n──────────\nJelly Drift is a 2D platformer where you bounce and drift a jelly blob through obstacle-filled levels. This iOS port brings the game over from PC…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/58-JellyDrift-sodiboo.ipa",
+      "size": 228999108,
+      "minOSVersion": "10.0",
+      "fullDate": "20240828000000",
+      "type": 1
+    },
+    {
+      "name": "Pocket Whip",
+      "bundleIdentifier": "com.appcity.Whiplash",
+      "bundleID": "com.appcity.Whiplash",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "Tweaks: SatellaJailed",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 10.0\n• Installs as: com.appcity.Whiplash\n• Size: 31 MB\n──────────\nPocket Whip turns your iPhone into a virtual whip, using motion-activated sound effects so a side-to-side swing gives a WOOSH and a wrist flick delivers a CRACK. This build adds Satella to unlock the paid whip packs, so tap Buy then Cancel when prompted.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/55.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/55.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "840",
+          "buildVersion": "1",
+          "date": "2024-08-25",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/55-Pocket%20Whip-TDMbest.ipa",
+          "size": 30727624,
+          "minOSVersion": "10.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 10.0\n• Installs as: com.appcity.Whiplash\n• Size: 31 MB\n──────────\nPocket Whip turns your iPhone into a virtual whip, using motion-activated sound effects so a side-to-side swing gives a WOOSH and a wrist flick…"
+        }
+      ],
+      "version": "840",
+      "versionDate": "2024-08-25",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 10.0\n• Installs as: com.appcity.Whiplash\n• Size: 31 MB\n──────────\nPocket Whip turns your iPhone into a virtual whip, using motion-activated sound effects so a side-to-side swing gives a WOOSH and a wrist flick…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/55-Pocket%20Whip-TDMbest.ipa",
+      "size": 30727624,
+      "minOSVersion": "10.0",
+      "fullDate": "20240825000000",
+      "type": 1
+    },
+    {
+      "name": "iSH-AOK",
+      "bundleIdentifier": "app.ish.iSH-AOK",
+      "bundleID": "app.ish.iSH-AOK",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "iSH-AOK is a Unix-style command line for iPhone and iPad, bundling a shell and around 140 everyday commands like ssh, git, curl and coreutils so…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (iSH-AOK.FileProvider)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: app.ish.iSH-AOK\n• Size: 8 MB\n──────────\niSH-AOK is a Unix-style command line for iPhone and iPad, bundling a shell and around 140 everyday commands like ssh, git, curl and coreutils so they run locally with nothing to download. This build is technically an x86_64 Linux virtual machine.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/54.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/54.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.3",
+          "buildVersion": "510",
+          "date": "2024-08-24",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/54-ISH-AOK_1.3-TDMbest.ipa",
+          "size": 8387650,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (iSH-AOK.FileProvider)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: app.ish.iSH-AOK\n• Size: 8 MB\n──────────\niSH-AOK is a Unix-style command line for iPhone and iPad, bundling a shell and around 140 everyday commands like ssh, git, curl and coreutils so…"
+        }
+      ],
+      "version": "1.3",
+      "versionDate": "2024-08-24",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (iSH-AOK.FileProvider)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: app.ish.iSH-AOK\n• Size: 8 MB\n──────────\niSH-AOK is a Unix-style command line for iPhone and iPad, bundling a shell and around 140 everyday commands like ssh, git, curl and coreutils so…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/54-ISH-AOK_1.3-TDMbest.ipa",
+      "size": 8387650,
+      "minOSVersion": "15.0",
+      "fullDate": "20240824000000",
+      "type": 1
+    },
+    {
+      "name": "Calisteniapp",
+      "bundleIdentifier": "com.inakitajes.Calisthenial",
+      "bundleID": "com.inakitajes.Calisthenial",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "Calisteniapp is a calisthenics training app that adapts workouts to your level and tracks your progress. This build adds Satella and AutoRevenueCat…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.inakitajes.Calisthenial\n• Size: 75 MB\n──────────\nCalisteniapp is a calisthenics training app that adapts workouts to your level and tracks your progress. This build adds Satella and AutoRevenueCat, so just log in and disable Satella permanently to unlock Pro automatically.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/49.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/49.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "24.4.1",
+          "buildVersion": "1",
+          "date": "2024-08-23",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/49-Calisteniapp_24.4.1-TDMbest.ipa",
+          "size": 75485659,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.inakitajes.Calisthenial\n• Size: 75 MB\n──────────\nCalisteniapp is a calisthenics training app that adapts workouts to your level and tracks your progress. This build adds Satella and AutoRevenueCat…"
+        }
+      ],
+      "version": "24.4.1",
+      "versionDate": "2024-08-23",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.inakitajes.Calisthenial\n• Size: 75 MB\n──────────\nCalisteniapp is a calisthenics training app that adapts workouts to your level and tracks your progress. This build adds Satella and AutoRevenueCat…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/49-Calisteniapp_24.4.1-TDMbest.ipa",
+      "size": 75485659,
+      "minOSVersion": "15.0",
+      "fullDate": "20240823000000",
+      "type": 1
+    },
+    {
+      "name": "Drifto",
+      "bundleIdentifier": "com.UnluckyDuck.Drifto",
+      "bundleID": "com.UnluckyDuck.Drifto",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "Tweaks: SatellaJailed",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 10.0\n• Installs as: com.UnluckyDuck.Drifto\n• Size: 100 MB\n──────────\nDrifto is a minimalist drifting game where you steer a range of cars down endless roads with one finger, chasing distance and tyre smoke. This build adds Satella to unlock in-app purchases, though the uploader notes extra coins couldn't be hacked.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/48.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/48.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "4.19.5",
+          "buildVersion": "0",
+          "date": "2024-08-23",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/48-Drifto_4.19.5-TDMbest.ipa",
+          "size": 99602710,
+          "minOSVersion": "10.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 10.0\n• Installs as: com.UnluckyDuck.Drifto\n• Size: 100 MB\n──────────\nDrifto is a minimalist drifting game where you steer a range of cars down endless roads with one finger, chasing distance and tyre smoke. This build…"
+        }
+      ],
+      "version": "4.19.5",
+      "versionDate": "2024-08-23",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 10.0\n• Installs as: com.UnluckyDuck.Drifto\n• Size: 100 MB\n──────────\nDrifto is a minimalist drifting game where you steer a range of cars down endless roads with one finger, chasing distance and tyre smoke. This build…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/48-Drifto_4.19.5-TDMbest.ipa",
+      "size": 99602710,
+      "minOSVersion": "10.0",
+      "fullDate": "20240823000000",
+      "type": 1
+    },
+    {
+      "name": "Banana Kong",
+      "bundleIdentifier": "com.FDGEntertainment.BananaKong",
+      "bundleID": "com.FDGEntertainment.BananaKong",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "Tweaks: SatellaJailed",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 10.0\n• Installs as: com.FDGEntertainment.BananaKong\n• Size: 75 MB\n──────────\nBanana Kong is a one-finger endless runner where you help Kong outrun a banana avalanche through jungle, beach, caves and underwater stages. This build adds Satella Jailed to unlock the in-app purchases, including bananas, hearts and premium.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/43.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/43.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.9.15",
+          "buildVersion": "1091500",
+          "date": "2024-08-22",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/43-Banana%20Kong_1.9.15-TDMbest.ipa",
+          "size": 75124958,
+          "minOSVersion": "10.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 10.0\n• Installs as: com.FDGEntertainment.BananaKong\n• Size: 75 MB\n──────────\nBanana Kong is a one-finger endless runner where you help Kong outrun a banana avalanche through jungle, beach, caves and underwater stages. This…"
+        }
+      ],
+      "version": "1.9.15",
+      "versionDate": "2024-08-22",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 10.0\n• Installs as: com.FDGEntertainment.BananaKong\n• Size: 75 MB\n──────────\nBanana Kong is a one-finger endless runner where you help Kong outrun a banana avalanche through jungle, beach, caves and underwater stages. This…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/43-Banana%20Kong_1.9.15-TDMbest.ipa",
+      "size": 75124958,
+      "minOSVersion": "10.0",
+      "fullDate": "20240822000000",
+      "type": 1
+    },
+    {
+      "name": "Niantic Wayfarer",
+      "bundleIdentifier": "com.nianticlabs.argeo.niamapapp",
+      "bundleID": "com.nianticlabs.argeo.niamapapp",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "Niantic Wayfarer is a TestFlight-only app for reviewing and submitting Wayspot nominations for Niantic games. This build is distributed through…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.nianticlabs.argeo.niamapapp\n• Size: 129 MB\n──────────\nNiantic Wayfarer is a TestFlight-only app for reviewing and submitting Wayspot nominations for Niantic games. This build is distributed through TestFlight, so it only works while the beta remains active and may need a reinstall if it stops launching.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/45.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/45.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "3.2.0",
+          "buildVersion": "3.2.0.1",
+          "date": "2024-08-22",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/45-Niantic%20Wayfarer_3.2.0-TDMbest.ipa",
+          "size": 128561820,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.nianticlabs.argeo.niamapapp\n• Size: 129 MB\n──────────\nNiantic Wayfarer is a TestFlight-only app for reviewing and submitting Wayspot nominations for Niantic games. This build is distributed through…"
+        }
+      ],
+      "version": "3.2.0",
+      "versionDate": "2024-08-22",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.nianticlabs.argeo.niamapapp\n• Size: 129 MB\n──────────\nNiantic Wayfarer is a TestFlight-only app for reviewing and submitting Wayspot nominations for Niantic games. This build is distributed through…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/45-Niantic%20Wayfarer_3.2.0-TDMbest.ipa",
+      "size": 128561820,
+      "minOSVersion": "15.0",
+      "fullDate": "20240822000000",
+      "type": 1
+    },
+    {
+      "name": "My Friend Pedro",
+      "bundleIdentifier": "com.devolverdigital.myfriendpedro",
+      "bundleID": "com.devolverdigital.myfriendpedro",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "Tweaks: SatellaJailed",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: com.devolverdigital.myfriendpedro\n• Size: 85 MB\n──────────\nMy Friend Pedro is a side-scrolling action shooter where you guide a man and his talking banana through stylish, slow-motion gunfights to rescue his kidnapped family. This build includes Satella Jailed to unlock in-app purchases, and you may need to tap Buy then Cancel to trigger it.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/36.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/36.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.12",
+          "buildVersion": "1",
+          "date": "2024-08-21",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/36-Pedro_1.12-TDMbest.ipa",
+          "size": 85284768,
+          "minOSVersion": "11.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: com.devolverdigital.myfriendpedro\n• Size: 85 MB\n──────────\nMy Friend Pedro is a side-scrolling action shooter where you guide a man and his talking banana through stylish, slow-motion gunfights to rescue his…"
+        }
+      ],
+      "version": "1.12",
+      "versionDate": "2024-08-21",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: com.devolverdigital.myfriendpedro\n• Size: 85 MB\n──────────\nMy Friend Pedro is a side-scrolling action shooter where you guide a man and his talking banana through stylish, slow-motion gunfights to rescue his…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/36-Pedro_1.12-TDMbest.ipa",
+      "size": 85284768,
+      "minOSVersion": "11.0",
+      "fullDate": "20240821000000",
+      "type": 1
+    },
+    {
+      "name": "Gravl",
+      "bundleIdentifier": "com.liteup.getgains",
+      "bundleID": "com.liteup.getgains",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "Tweaks: SatellaJailed",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed, autoRevenuecat 3\n• Extensions: 1 (GravlWidgets)\n• Devices: iPhone · Minimum iOS 10.0\n• Installs as: com.liteup.getgains\n• Size: 44 MB\n──────────\nGravl is an AI personal trainer that builds your strength training plan and coaches you through each set. This build includes Satella Jailed to unlock in-app purchases, and you may need to tap Buy then Cancel to trigger it.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/35.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/35.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.12.5",
+          "buildVersion": "309",
+          "date": "2024-08-21",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/35-Gravl_1.12.5-TDMbest.ipa",
+          "size": 44389602,
+          "minOSVersion": "10.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed, autoRevenuecat 3\n• Extensions: 1 (GravlWidgets)\n• Devices: iPhone · Minimum iOS 10.0\n• Installs as: com.liteup.getgains\n• Size: 44 MB\n──────────\nGravl is an AI personal trainer that builds your strength training plan and coaches you through each set. This build includes Satella Jailed to…"
+        }
+      ],
+      "version": "1.12.5",
+      "versionDate": "2024-08-21",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed, autoRevenuecat 3\n• Extensions: 1 (GravlWidgets)\n• Devices: iPhone · Minimum iOS 10.0\n• Installs as: com.liteup.getgains\n• Size: 44 MB\n──────────\nGravl is an AI personal trainer that builds your strength training plan and coaches you through each set. This build includes Satella Jailed to…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/35-Gravl_1.12.5-TDMbest.ipa",
+      "size": 44389602,
+      "minOSVersion": "10.0",
+      "fullDate": "20240821000000",
+      "type": 1
+    },
+    {
+      "name": "Superliminal",
+      "bundleIdentifier": "com.noodlecake.superliminal",
+      "bundleID": "com.noodlecake.superliminal",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "Superliminal is a first-person puzzle game where you solve problems by manipulating perspective, since objects change size depending on how you look…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.noodlecake.superliminal\n• Size: 1.7 GB\n──────────\nSuperliminal is a first-person puzzle game where you solve problems by manipulating perspective, since objects change size depending on how you look at them. This build is a decrypted copy of the game.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/30.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/30.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.14",
+          "buildVersion": "2024730866",
+          "date": "2024-08-20",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/30-Superliminal_1.14_decrypted.ipa",
+          "size": 1745041576,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.noodlecake.superliminal\n• Size: 1.7 GB\n──────────\nSuperliminal is a first-person puzzle game where you solve problems by manipulating perspective, since objects change size depending on how you look…"
+        }
+      ],
+      "version": "1.14",
+      "versionDate": "2024-08-20",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.noodlecake.superliminal\n• Size: 1.7 GB\n──────────\nSuperliminal is a first-person puzzle game where you solve problems by manipulating perspective, since objects change size depending on how you look…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/30-Superliminal_1.14_decrypted.ipa",
+      "size": 1745041576,
+      "minOSVersion": "15.0",
+      "fullDate": "20240820000000",
+      "type": 1
+    },
+    {
+      "name": "My Love",
+      "bundleIdentifier": "com.bjoernbartels.MyLove",
+      "bundleID": "com.bjoernbartels.MyLove",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "Tweaks: SatellaJailed",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed\n• Extensions: 1 (WidgetExtension)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.bjoernbartels.MyLove\n• Size: 2 MB\n──────────\nMy Love tracks how long you and your partner have been together and creates milestone anniversaries like the 333rd day or 50th month. This build includes Satella to unlock the premium purchase, and the uploader notes that tapping Buy and then Cancel is the way to get it working.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/22.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/22.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.3.2",
+          "buildVersion": "2.3.2.0",
+          "date": "2024-08-19",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/22-My%20Love_2.3.2-TDMbest.ipa",
+          "size": 2475254,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed\n• Extensions: 1 (WidgetExtension)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.bjoernbartels.MyLove\n• Size: 2 MB\n──────────\nMy Love tracks how long you and your partner have been together and creates milestone anniversaries like the 333rd day or 50th month. This build…"
+        }
+      ],
+      "version": "2.3.2",
+      "versionDate": "2024-08-19",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed\n• Extensions: 1 (WidgetExtension)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.bjoernbartels.MyLove\n• Size: 2 MB\n──────────\nMy Love tracks how long you and your partner have been together and creates milestone anniversaries like the 333rd day or 50th month. This build…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/22-My%20Love_2.3.2-TDMbest.ipa",
+      "size": 2475254,
+      "minOSVersion": "15.0",
+      "fullDate": "20240819000000",
+      "type": 1
+    },
+    {
+      "name": "Electronics Store Simulator 3D",
+      "bundleIdentifier": "com.dmg.electonicsstoresimulator",
+      "bundleID": "com.dmg.electonicsstoresimulator",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "Tweaks: SatellaJailed",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.dmg.electonicsstoresimulator\n• Size: 117 MB\n──────────\nElectronics Store Simulator 3D is a shop management game where you build a small electronics store into a tech retail empire and drive around the city. This build adds Satella to unlock in-app purchases, so tap Buy then Cancel when prompted.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/10.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/10.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.10",
+          "buildVersion": "21",
+          "date": "2024-08-19",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/10-Electronics%20Store%20Simulator%203D_1.10-TDMbest.ipa",
+          "size": 117485726,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.dmg.electonicsstoresimulator\n• Size: 117 MB\n──────────\nElectronics Store Simulator 3D is a shop management game where you build a small electronics store into a tech retail empire and drive around the…"
+        }
+      ],
+      "version": "1.10",
+      "versionDate": "2024-08-19",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.dmg.electonicsstoresimulator\n• Size: 117 MB\n──────────\nElectronics Store Simulator 3D is a shop management game where you build a small electronics store into a tech retail empire and drive around the…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/10-Electronics%20Store%20Simulator%203D_1.10-TDMbest.ipa",
+      "size": 117485726,
+      "minOSVersion": "15.0",
+      "fullDate": "20240819000000",
+      "type": 1
+    },
+    {
+      "name": "Alien Invasion",
+      "bundleIdentifier": "com.multicastgames.venomSurvive",
+      "bundleID": "com.multicastgames.venomSurvive",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "Tweaks: SatellaJailed",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.multicastgames.venomSurvive\n• Size: 119 MB\n──────────\nAlien Invasion is an idle RPG where you play as an alien that eats humans to grow its army and evolve, fighting bosses along the way. This build adds Satella Jailed to unlock in-app purchases, so tap Buy then Cancel when prompted.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/28.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/28.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "3.2.0",
+          "buildVersion": "1229",
+          "date": "2024-08-19",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/28-Alien%20Invasion_3.2.0-TDMbest.ipa",
+          "size": 119207907,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.multicastgames.venomSurvive\n• Size: 119 MB\n──────────\nAlien Invasion is an idle RPG where you play as an alien that eats humans to grow its army and evolve, fighting bosses along the way. This build…"
+        }
+      ],
+      "version": "3.2.0",
+      "versionDate": "2024-08-19",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.multicastgames.venomSurvive\n• Size: 119 MB\n──────────\nAlien Invasion is an idle RPG where you play as an alien that eats humans to grow its army and evolve, fighting bosses along the way. This build…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/28-Alien%20Invasion_3.2.0-TDMbest.ipa",
+      "size": 119207907,
+      "minOSVersion": "15.0",
+      "fullDate": "20240819000000",
+      "type": 1
+    },
+    {
+      "name": "[untitled]",
+      "bundleIdentifier": "com.untitledinbrackets.untitled-ios",
+      "bundleID": "com.untitledinbrackets.untitled-ios",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "A music app for listening to, sharing, and organizing work-in-progress tracks with collaborators. This build adds automatic RevenueCat handling, and…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (OneSignalNotificationServiceExtension)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.untitledinbrackets.untitled-ios\n• Size: 52 MB\n──────────\nA music app for listening to, sharing, and organizing work-in-progress tracks with collaborators. This build adds automatic RevenueCat handling, and although it sits one version behind the latest release, it runs reliably.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/20.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/20.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.6.7",
+          "buildVersion": "101",
+          "date": "2024-08-19",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/20-%5Buntitled%5D_1.6.7-TDMbest.ipa",
+          "size": 52433054,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (OneSignalNotificationServiceExtension)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.untitledinbrackets.untitled-ios\n• Size: 52 MB\n──────────\nA music app for listening to, sharing, and organizing work-in-progress tracks with collaborators. This build adds automatic RevenueCat handling, and…"
+        }
+      ],
+      "version": "1.6.7",
+      "versionDate": "2024-08-19",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (OneSignalNotificationServiceExtension)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.untitledinbrackets.untitled-ios\n• Size: 52 MB\n──────────\nA music app for listening to, sharing, and organizing work-in-progress tracks with collaborators. This build adds automatic RevenueCat handling, and…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/20-%5Buntitled%5D_1.6.7-TDMbest.ipa",
+      "size": 52433054,
+      "minOSVersion": "15.0",
+      "fullDate": "20240819000000",
+      "type": 1
+    },
+    {
+      "name": "Alien Invasion (NoAds)",
+      "bundleIdentifier": "com.multicastgames.venomSurvive.alien-invasion",
+      "bundleID": "com.multicastgames.venomSurvive.alien-invasion",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "Tweaks: SatellaJailed, NoAds",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: NoAds\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.multicastgames.venomSurvive\n• Size: 125 MB\n──────────\nAn idle RPG where you play as an alien that eats humans to grow its army and evolve, battling powerful bosses along the way. This build adds Satella Jailed to unlock in-app purchases without paying, plus an ad-blocking tweak.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/8.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/8.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "3.0.69",
+          "buildVersion": "1216",
+          "date": "2024-07-01",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/8-Alien%20Invasion_3.0.69-TDMbest.ipa",
+          "size": 124883895,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: NoAds\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.multicastgames.venomSurvive\n• Size: 125 MB\n──────────\nAn idle RPG where you play as an alien that eats humans to grow its army and evolve, battling powerful bosses along the way. This build adds Satella…"
+        }
+      ],
+      "version": "3.0.69",
+      "versionDate": "2024-07-01",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: NoAds\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.multicastgames.venomSurvive\n• Size: 125 MB\n──────────\nAn idle RPG where you play as an alien that eats humans to grow its army and evolve, battling powerful bosses along the way. This build adds Satella…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/8-Alien%20Invasion_3.0.69-TDMbest.ipa",
+      "size": 124883895,
+      "minOSVersion": "15.0",
+      "fullDate": "20240701000000",
+      "type": 1
+    },
+    {
+      "name": "Tiny Decisions",
+      "bundleIdentifier": "com.nixwang.decision",
+      "bundleID": "com.nixwang.decision",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "Tiny Decisions is a playful decision maker that spins a wheel, generates a random number, or flips a coin to settle everyday choices. This build has…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc\n• Extensions: 3 (DecisionIntents, DecisionIntentsUI, DecisionWidget)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.nixwang.decision\n• Size: 33 MB\n──────────\nTiny Decisions is a playful decision maker that spins a wheel, generates a random number, or flips a coin to settle everyday choices. This build has premium unlocked automatically and predates the alphabetical order update.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/5.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/5.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.28.2",
+          "buildVersion": "216",
+          "date": "2024-07-01",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/5-TinyDecisions-v2.28.2-TDMbest.ipa",
+          "size": 33193116,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc\n• Extensions: 3 (DecisionIntents, DecisionIntentsUI, DecisionWidget)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.nixwang.decision\n• Size: 33 MB\n──────────\nTiny Decisions is a playful decision maker that spins a wheel, generates a random number, or flips a coin to settle everyday choices. This build has…"
+        }
+      ],
+      "version": "2.28.2",
+      "versionDate": "2024-07-01",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: chocorc\n• Extensions: 3 (DecisionIntents, DecisionIntentsUI, DecisionWidget)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.nixwang.decision\n• Size: 33 MB\n──────────\nTiny Decisions is a playful decision maker that spins a wheel, generates a random number, or flips a coin to settle everyday choices. This build has…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/5-TinyDecisions-v2.28.2-TDMbest.ipa",
+      "size": 33193116,
+      "minOSVersion": "15.0",
+      "fullDate": "20240701000000",
+      "type": 1
+    },
+    {
+      "name": "City Rail Map",
+      "bundleIdentifier": "com.urban-map.WorldRSMap",
+      "bundleID": "com.urban-map.WorldRSMap",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "City Rail Map is an offline guide to rail and metro maps for New York, Paris, London, Tokyo, Sydney and many other cities worldwide. This build adds…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.urban-map.WorldRSMap\n• Size: 19 MB\n──────────\nCity Rail Map is an offline guide to rail and metro maps for New York, Paris, London, Tokyo, Sydney and many other cities worldwide. This build adds RevenueCat support, though it is only reported to work on iOS 15.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/7.png",
+      "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/7.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "7.0.1",
+          "buildVersion": "1",
+          "date": "2024-07-01",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/7-CityRailMap-v7.0.1-TDMbest%20rc.ipa",
+          "size": 18621176,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.urban-map.WorldRSMap\n• Size: 19 MB\n──────────\nCity Rail Map is an offline guide to rail and metro maps for New York, Paris, London, Tokyo, Sydney and many other cities worldwide. This build adds…"
+        }
+      ],
+      "version": "7.0.1",
+      "versionDate": "2024-07-01",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: chocorc\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.urban-map.WorldRSMap\n• Size: 19 MB\n──────────\nCity Rail Map is an offline guide to rail and metro maps for New York, Paris, London, Tokyo, Sydney and many other cities worldwide. This build adds…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/tdmbest-ipas/7-CityRailMap-v7.0.1-TDMbest%20rc.ipa",
+      "size": 18621176,
+      "minOSVersion": "16.0",
+      "fullDate": "20240701000000",
+      "type": 1
+    }
+  ]
+}
