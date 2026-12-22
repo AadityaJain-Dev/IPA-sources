@@ -119,6 +119,6 @@ _Decide (3): is that acceptable?_ If not, this part is dropped, and the 14 Teleg
 
 - `input: own` publishes the same **Source Files** as `input: aggregate` (99% or more of **Entries** per **Source**), with the same slugs and **Variant IDs**.
 - The archive holds the **Aggregate Repo**'s history, so turning it off loses no build.
-- The spec in [source-splitter](../source-splitter/spec.md) and ADR-0001 are updated to describe Collectors and `sourceSlug`.
+- The spec in [the design record](../../docs/design.md) and ADR-0001 are updated to describe Collectors and `sourceSlug`.
 
 ## Comments

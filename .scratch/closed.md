@@ -1,0 +1,16 @@
+# Closed: built or rejected
+
+Check here before proposing a feature. When a spec or ticket is built or rejected, delete it and add an entry: what it was, the date, the outcome and the reason. The full text stays in git history.
+
+## Built
+
+- **Source splitter** (spec and tickets 01–10), 2026-12-22. One **Source File** per **Source**, IPA facts, **Variants**, the daily workflow and hosting at `ipa-sources.aadityajain.dev`. The spec is now the design record, [docs/design.md](../docs/design.md). Tickets 01–09 were removed in commit `df70d85`; ticket 10 (workflow and first deploy) on 2026-12-22.
+
+## Rejected
+
+Decisions made while building, with details in [docs/design.md](../docs/design.md):
+
+- **Filtering by age, iOS version or device.** Builds are labelled, not dropped.
+- **Minified Source Files.** Pretty-printed JSON is only about 6% larger after gzip.
+- **Per-device Source Files** (separate iPhone-only or iPad files), 2026-12-22. Only 28 of 18,151 read builds (0.15%) lack iPhone support, and those are already labelled "(iPad)" or "(Apple TV)" and marked "Not made for iPhone". Too few to justify extra files.
+- **BariStore version history** (a pull request to [barismd/BariStore](https://github.com/barismd/BariStore) to show older versions), 2026-12-22. It is a change to another project, and we will not send it. The known limit stays: BariStore reads only the first entry of `versions[]`, so older builds in one **Variant** cannot be installed from it.

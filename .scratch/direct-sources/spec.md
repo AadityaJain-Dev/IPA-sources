@@ -96,7 +96,7 @@ _This section is the same in all three specs. Whichever spec is built first adds
 | `downloadURL` | the asset's `browser_download_url`, or the raw URL at the commit |
 | `iconURL` | `iconURL` override, else `https://github.com/{owner}.png` (always a valid URL, so validation passes) |
 
-**Sources.** There is nothing to configure. An **Entry** that links to `github.com/<owner>/…` and matches no rule already goes to that owner's **Developer Source** (`github-<owner>`; see [source-splitter](../source-splitter/spec.md) and the 2026-12-22 update to ADR-0001).
+**Sources.** There is nothing to configure. An **Entry** that links to `github.com/<owner>/…` and matches no rule already goes to that owner's **Developer Source** (`github-<owner>`; see [the design record](../../docs/design.md) and the 2026-12-22 update to ADR-0001).
 
 - The 17 apps have 17 owners, and none of them is in `sources.json`.
 - 16 of those owners have no **Entry** in the **Aggregate Repo**, so each gets a new **Developer Source**.
@@ -134,6 +134,6 @@ _This section is the same in all three specs. Whichever spec is built first adds
 
 - The 17 apps appear in a published **Source File** with verified facts, and update on the next daily run after a new release.
 - The 9 missing feed apps appear in their existing **Sources**, and the lag report shows no newest-build gap for the four feeds.
-- [source-splitter](../source-splitter/spec.md) describes the GitHub Collector and the new `sources.json` fields.
+- [the design record](../../docs/design.md) describes the GitHub Collector and the new `sources.json` fields.
 
 ## Comments

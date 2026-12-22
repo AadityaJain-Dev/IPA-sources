@@ -1,6 +1,6 @@
 # Daily: fetch Alan's Gigantic Repo, read new IPAs (up to the per-run limit), rebuild every Source File
 # and push the result to the `publish` branch. Cloudflare Workers Builds deploys its `site/` folder on every push to it.
-# See .scratch/source-splitter/spec.md "Workflow".
+# See docs/design.md "Workflow".
 name: Publish sources
 
 on:
