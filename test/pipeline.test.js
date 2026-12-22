@@ -82,6 +82,23 @@ test('a sudden drop in Entries stops the build before anything is written', asyn
   assert.equal(existsSync(join(out, 'site', 'sources', 'ipavault.json')), false);
 });
 
+test('the hosting config in deploy/ is copied to the publish root, next to site/ and _state/', async () => {
+  const out = temp('publish-');
+  const deployDir = temp('deploy-');
+  writeFileSync(join(deployDir, 'wrangler.jsonc'), '{ "assets": { "directory": "./site" } }');
+  await runBuild({ config, out, sourcesFile, fetch: network(), clock: fakeClock(), budget: 0, deployDir });
+  assert.equal(readFileSync(join(out, 'wrangler.jsonc'), 'utf8'), '{ "assets": { "directory": "./site" } }');
+  assert.deepEqual(readdirSync(out).sort(), ['_state', 'site', 'wrangler.jsonc']);
+});
+
+test('the real deploy/wrangler.jsonc serves only site/ under the Worker name ipa-sources', () => {
+  const text = readFileSync(new URL('../deploy/wrangler.jsonc', import.meta.url), 'utf8').replace(/^\s*\/\/.*$/gm, '');
+  const wrangler = JSON.parse(text);
+  assert.equal(wrangler.name, 'ipa-sources');
+  assert.equal(wrangler.assets.directory, './site');
+  assert.equal(wrangler.main, undefined, 'assets only: no Worker script');
+});
+
 test('the site moves into site/: copies an older build left at the publish root are removed', async () => {
   const out = temp('publish-');
   mkdirSync(join(out, 'sources'), { recursive: true });

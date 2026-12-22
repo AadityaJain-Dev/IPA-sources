@@ -1,5 +1,5 @@
 // The whole run, used by the CLI: fetch → clean → classify → inspect IPAs → Variants → Source Files → index and report.
-import { existsSync, mkdirSync, readFileSync, writeFileSync, readdirSync, statSync, rmSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync, readdirSync, statSync, rmSync, copyFileSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { fetchAggregate, checkSanity, cleanAggregate } from './aggregate.js';
 import { loadSources, classifyEntries } from './sources.js';
@@ -12,7 +12,7 @@ import { buildSourceFile } from './source-file.js';
 import { buildIndex, renderIndexHTML, renderReport } from './site.js';
 
 export const STATE_DIR = '_state';
-/** The public site inside the publish folder; Cloudflare Pages serves only this folder, never `_state/`. */
+/** The public site inside the publish folder; Cloudflare serves only this folder, never `_state/`. */
 export const SITE_DIR = 'site';
 /** What the site used to hold at the publish folder root, before it moved into `site/`. */
 const LEGACY_SITE_FILES = ['index.html', 'index.json', 'sources'];
@@ -109,10 +109,11 @@ export async function runSeed({ config, stateDir, aggregateFile, fetch = globalT
 }
 
 /**
- * The full build into `out` (the publish work folder): the site in `out/site/`, state in `out/_state/`.
+ * The full build into `out` (the publish work folder): the site in `out/site/`, state in `out/_state/`, and
+ * the files in `deployDir` (the hosting config, deploy/ on main) copied to the root of `out`.
  * Returns { index, report, run }.
  */
-export async function runBuild({ config, out, sourcesFile, aggregateFile, budget = config.ipaReads.maxPerRun, fetch = globalThis.fetch, clock = realClock, stopSignal, hardSignal, log = () => {}, onProgress = () => {}, saveAggregate, recheckHosts = false, now = () => new Date() }) {
+export async function runBuild({ config, out, sourcesFile, aggregateFile, deployDir = null, budget = config.ipaReads.maxPerRun, fetch = globalThis.fetch, clock = realClock, stopSignal, hardSignal, log = () => {}, onProgress = () => {}, saveAggregate, recheckHosts = false, now = () => new Date() }) {
   const stateDir = join(out, STATE_DIR);
   const site = join(out, SITE_DIR);
   mkdirSync(stateDir, { recursive: true });
@@ -172,6 +173,9 @@ export async function runBuild({ config, out, sourcesFile, aggregateFile, budget
   const index = buildIndex({ generatedAt, aggregateURL: config.aggregateURL, entryCount, sources: records });
   writeJSON(join(site, 'index.json'), index);
   writeFileSync(join(site, 'index.html'), renderIndexHTML(index));
+  if (deployDir) {
+    for (const name of readdirSync(deployDir)) copyFileSync(join(deployDir, name), join(out, name));
+  }
   const run = {
     generatedAt,
     entryCount,

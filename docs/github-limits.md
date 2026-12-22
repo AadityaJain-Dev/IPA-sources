@@ -10,7 +10,7 @@ Read from docs.github.com on 2026-12-22. The repository is public.
   - "Excessive usage may result in the restriction of access to GitHub-hosted runners". No number is given.
   - **That is why the first full IPA read runs locally, and daily runs are capped at 1,000 IPA reads.**
 - **Release assets**: "There is no limit on the total size of a release, nor bandwidth usage". No anonymous download rate limit is documented.
-- **Pages**: no longer used. The site is served by Cloudflare Pages (limits in the README, "Setting up Cloudflare Pages").
+- **Pages**: no longer used. The site is served by a Cloudflare Worker (limits in the README, "Setting up Cloudflare").
 - **Repository size**: "ideally less than 1 GB, and less than 5 GB is strongly recommended". Files over 50 MiB give a warning, and files over 100 MiB are blocked.
   - The `publish` branch keeps history, so each run's report prints the repository size. If it nears 1 GB, squash the `publish` history.
   - The facts store (`_state/ipa-facts.jsonl`, 8.8 MB for 18,215 IPAs after the seed) is written in a stable sorted order so git stores only small daily differences.
