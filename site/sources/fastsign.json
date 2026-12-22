@@ -1,0 +1,61 @@
+{
+  "name": "FastSign",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.fastsign",
+  "subtitle": "Repository · split from Alan's Gigantic Repo",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/fastsign.json",
+  "iconURL": "https://fastsign.dev/icon.png",
+  "website": "https://fastsign.dev",
+  "META": {
+    "repoName": "FastSign",
+    "repoIcon": "https://fastsign.dev/icon.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "FastSign",
+      "bundleIdentifier": "dev.fastsign.app",
+      "bundleID": "dev.fastsign.app",
+      "developerName": "FastSign",
+      "subtitle": "The smoothest sideloading experience yet.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: dev.fastsign.app\n• Size: 6 MB\n──────────\nIt's free. Come see what a signer should feel like.\n\n• Tap Get. Done. Fast, seamless installs.\n• A full app store with proper categories.\n• Updates itself in one tap.\n• Your apps update in one tap too.\n• Import any cert in one tap. It figures out the rest.\n• All your certs at a glance: days left, revoked or fine.\n\nIdeas or bugs? Join our Discord: fastsign.dev/discord. We add features and fix things fast.",
+      "iconURL": "https://fastsign.dev/news/fastsign-app-icon-2026-12.png",
+      "icon": "https://fastsign.dev/news/fastsign-app-icon-2026-12.png",
+      "tintColor": "000000",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          "https://fastsign.dev/news/fastsign-app-1-2026-12-v11.jpg",
+          "https://fastsign.dev/news/fastsign-app-2-2026-12-v11.jpg",
+          "https://fastsign.dev/news/fastsign-app-3-2026-12.jpg",
+          "https://fastsign.dev/news/fastsign-app-4-2026-12.jpg"
+        ],
+        "ipad": []
+      },
+      "screenshotURLs": [
+        "https://fastsign.dev/news/fastsign-app-1-2026-12-v11.jpg",
+        "https://fastsign.dev/news/fastsign-app-2-2026-12-v11.jpg",
+        "https://fastsign.dev/news/fastsign-app-3-2026-12.jpg",
+        "https://fastsign.dev/news/fastsign-app-4-2026-12.jpg"
+      ],
+      "versions": [
+        {
+          "version": "1.2",
+          "buildVersion": "10",
+          "date": "2026-12-21",
+          "downloadURL": "https://fastsign.dev/ios/builds/FastSign-1.2-10.ipa",
+          "size": 5894909,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: dev.fastsign.app\n• Size: 6 MB\n──────────\nBeta updates: turn them on in Settings to get new features early. Fixes search on iPad and a crash on opening for iOS 18. Live Activities are gone."
+        }
+      ],
+      "version": "1.2",
+      "versionDate": "2026-12-21",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: dev.fastsign.app\n• Size: 6 MB\n──────────\nBeta updates: turn them on in Settings to get new features early. Fixes search on iPad and a crash on opening for iOS 18. Live Activities are gone.",
+      "downloadURL": "https://fastsign.dev/ios/builds/FastSign-1.2-10.ipa",
+      "size": 5894909,
+      "minOSVersion": "17.0",
+      "fullDate": "20261221000000",
+      "type": 1
+    }
+  ]
+}

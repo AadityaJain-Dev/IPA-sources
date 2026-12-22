@@ -1,0 +1,939 @@
+{
+  "name": "@blatants",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.blatants",
+  "subtitle": "Telegram channel · split from Alan's Gigantic Repo",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/blatants.json",
+  "iconURL": "https://fastsign.dev/icon.png",
+  "website": "https://t.me/blatants",
+  "META": {
+    "repoName": "@blatants",
+    "repoIcon": "https://fastsign.dev/icon.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Darkroom",
+      "bundleIdentifier": "co.bergen.Darkroom",
+      "bundleID": "co.bergen.Darkroom",
+      "developerName": "@blatants",
+      "subtitle": "Darkroom is a photo and video editor for iPhone and iPad with pro-grade tools for color, curves, and presets. This patched build unlocks the…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: AutoRcSideload, blatantsPatch\n• Extensions: 4 (ActionWidgetExtension, CopyHashtagsIntent, OneSignalNotificationServiceExtension…)\n• Devices: iPhone, iPad · Minimum iOS 18.4\n• Installs as: co.bergen.Darkroom\n• Size: 201 MB\n──────────\nDarkroom is a photo and video editor for iPhone and iPad with pro-grade tools for color, curves, and presets. This patched build unlocks the subscription features, and it is intended for TrollStore installs, though certificates may work without any guarantee.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/blatants/14340.png",
+      "icon": "https://fastsign.dev/tg-icon/blatants/14340.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "7.8",
+          "buildVersion": "78005",
+          "date": "2026-12-21",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14340-Darkroom_Photo_&_Video_Editor_v7_8_Subscription_Unlocked_blatant.ipa",
+          "size": 200701586,
+          "minOSVersion": "18.4",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: AutoRcSideload, blatantsPatch\n• Extensions: 4 (ActionWidgetExtension, CopyHashtagsIntent, OneSignalNotificationServiceExtension…)\n• Devices: iPhone, iPad · Minimum iOS 18.4\n• Installs as: co.bergen.Darkroom\n• Size: 201 MB\n──────────\nDarkroom is a photo and video editor for iPhone and iPad with pro-grade tools for color, curves, and presets. This patched build unlocks the…"
+        }
+      ],
+      "version": "7.8",
+      "versionDate": "2026-12-21",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: AutoRcSideload, blatantsPatch\n• Extensions: 4 (ActionWidgetExtension, CopyHashtagsIntent, OneSignalNotificationServiceExtension…)\n• Devices: iPhone, iPad · Minimum iOS 18.4\n• Installs as: co.bergen.Darkroom\n• Size: 201 MB\n──────────\nDarkroom is a photo and video editor for iPhone and iPad with pro-grade tools for color, curves, and presets. This patched build unlocks the…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14340-Darkroom_Photo_&_Video_Editor_v7_8_Subscription_Unlocked_blatant.ipa",
+      "size": 200701586,
+      "minOSVersion": "18.4",
+      "fullDate": "20261221000000",
+      "type": 1
+    },
+    {
+      "name": "扫描全能王",
+      "bundleIdentifier": "com.intsig.CamScannerLite",
+      "bundleID": "com.intsig.CamScannerLite",
+      "developerName": "@blatants",
+      "subtitle": "CamScanner turns your iPhone into a portable scanner, handling document capture, OCR text recognition, and PDF export. This build unlocks VIP…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: CamScanner, blatantsPatch\n• Extensions: 17 (CSLitePushNotification, CSScreenShot, CamScanner Lite Archive Extension…)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.intsig.CamScannerLite\n• Size: 225 MB\n──────────\nCamScanner turns your iPhone into a portable scanner, handling document capture, OCR text recognition, and PDF export. This build unlocks VIP features, though some functionality is server-sided and stays locked, and it may not work reliably on iOS 18 or 26.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/blatants/14321.png",
+      "icon": "https://fastsign.dev/tg-icon/blatants/14321.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "7.32.0",
+          "buildVersion": "7.32.0.2612172122",
+          "date": "2026-12-21",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14321-CamScanner_PDF_Scanner_App_v7_32_0_VIP_Unlocked_blatant_Patched.ipa",
+          "size": 225311301,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: CamScanner, blatantsPatch\n• Extensions: 17 (CSLitePushNotification, CSScreenShot, CamScanner Lite Archive Extension…)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.intsig.CamScannerLite\n• Size: 225 MB\n──────────\nCamScanner turns your iPhone into a portable scanner, handling document capture, OCR text recognition, and PDF export. This build unlocks VIP…"
+        },
+        {
+          "version": "7.31.5",
+          "buildVersion": "7.31.5.2612102051",
+          "date": "2026-12-14",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14140-CamScanner_PDF_Scanner_App_v7_31_5_VIP_Unlocked_blatant_Patched.ipa",
+          "size": 223253762,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: CamScanner, blatantsPatch\n• Extensions: 17 (CSLitePushNotification, CSScreenShot, CamScanner Lite Archive Extension…)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.intsig.CamScannerLite\n• Size: 223 MB\n──────────\nCamScanner turns your iPhone into a portable scanner, handling document capture, OCR text recognition, and PDF export. This build unlocks VIP…"
+        }
+      ],
+      "version": "7.32.0",
+      "versionDate": "2026-12-21",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: CamScanner, blatantsPatch\n• Extensions: 17 (CSLitePushNotification, CSScreenShot, CamScanner Lite Archive Extension…)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.intsig.CamScannerLite\n• Size: 225 MB\n──────────\nCamScanner turns your iPhone into a portable scanner, handling document capture, OCR text recognition, and PDF export. This build unlocks VIP…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14321-CamScanner_PDF_Scanner_App_v7_32_0_VIP_Unlocked_blatant_Patched.ipa",
+      "size": 225311301,
+      "minOSVersion": "15.0",
+      "fullDate": "20261221000000",
+      "type": 1
+    },
+    {
+      "name": "MD_Widgets_Live_Wallpaper_v4_4_5_Pro_Unlocked_blatant_Patched",
+      "bundleIdentifier": "tech.miidii.MDBlank",
+      "bundleID": "tech.miidii.MDBlank",
+      "developerName": "@blatants",
+      "subtitle": "Tweaks: MDWidgets",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MDWidgets, blatantsPatch\n• Extensions: 3 (WallpaperFocusFilter, WidgetHandler, WidgetsExtension)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: tech.miidii.MDBlank\n• Size: 230 MB\n──────────\nMD Widgets lets you design live wallpapers and custom widgets that blend with your home and lock screen. This patched build unlocks the Pro features, so the paid customization options are available without a purchase.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/blatants/14277.png",
+      "icon": "https://fastsign.dev/tg-icon/blatants/14277.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "4.4.5",
+          "buildVersion": "522",
+          "date": "2026-12-18",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14277-MD_Widgets_Live_Wallpaper_v4_4_5_Pro_Unlocked_blatant_Patched.ipa",
+          "size": 230162902,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MDWidgets, blatantsPatch\n• Extensions: 3 (WallpaperFocusFilter, WidgetHandler, WidgetsExtension)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: tech.miidii.MDBlank\n• Size: 230 MB\n──────────\nMD Widgets lets you design live wallpapers and custom widgets that blend with your home and lock screen. This patched build unlocks the Pro…"
+        }
+      ],
+      "version": "4.4.5",
+      "versionDate": "2026-12-18",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: MDWidgets, blatantsPatch\n• Extensions: 3 (WallpaperFocusFilter, WidgetHandler, WidgetsExtension)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: tech.miidii.MDBlank\n• Size: 230 MB\n──────────\nMD Widgets lets you design live wallpapers and custom widgets that blend with your home and lock screen. This patched build unlocks the Pro…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14277-MD_Widgets_Live_Wallpaper_v4_4_5_Pro_Unlocked_blatant_Patched.ipa",
+      "size": 230162902,
+      "minOSVersion": "17.0",
+      "fullDate": "20261218000000",
+      "type": 1
+    },
+    {
+      "name": "Lightroom (iPad)",
+      "bundleIdentifier": "com.adobe.lrmobile",
+      "bundleID": "com.adobe.lrmobile",
+      "developerName": "@blatants",
+      "subtitle": "Adobe Lightroom is a photo and video editor for adjusting, retouching, and organizing your shots. This iPad build has the subscription unlocked, so…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: LightroomiPad, blatantsPatch\n• Extensions: 5 (ActionThio, HomeScreenWidget, ImportIntents…)\n• Devices: iPad · Minimum iOS 18.0\n• Installs as: com.adobe.lrmobile\n• Size: 229 MB\n⚠ Not made for iPhone\n──────────\nAdobe Lightroom is a photo and video editor for adjusting, retouching, and organizing your shots. This iPad build has the subscription unlocked, so just log in and restart the app to activate premium features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/blatants/14238.png",
+      "icon": "https://fastsign.dev/tg-icon/blatants/14238.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "12.1.2",
+          "buildVersion": "12.1.2.271",
+          "date": "2026-12-17",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14238-Adobe_Lightroom_for_iPad_v12_1_2_Subscription_Unlocked_blatant_Patched.ipa",
+          "size": 228538185,
+          "minOSVersion": "18.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: LightroomiPad, blatantsPatch\n• Extensions: 5 (ActionThio, HomeScreenWidget, ImportIntents…)\n• Devices: iPad · Minimum iOS 18.0\n• Installs as: com.adobe.lrmobile\n• Size: 229 MB\n⚠ Not made for iPhone\n──────────\nAdobe Lightroom is a photo and video editor for adjusting, retouching, and organizing your shots. This iPad build has the subscription unlocked, so…"
+        },
+        {
+          "version": "12.1.1",
+          "buildVersion": "12.1.1.270",
+          "date": "2026-12-15",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14200-Adobe_Lightroom_for_iPad_v12_1_1_Subscription_Unlocked_blatant_Patched.ipa",
+          "size": 228512515,
+          "minOSVersion": "18.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: LightroomiPad, blatantsPatch\n• Extensions: 5 (ActionThio, HomeScreenWidget, ImportIntents…)\n• Devices: iPad · Minimum iOS 18.0\n• Installs as: com.adobe.lrmobile\n• Size: 229 MB\n⚠ Not made for iPhone\n──────────\nAdobe Lightroom is a photo and video editor for adjusting, retouching, and organizing your shots. This iPad build has the subscription unlocked, so…"
+        },
+        {
+          "version": "12.1.0",
+          "buildVersion": "12.1.0.269",
+          "date": "2026-12-14",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14179-Adobe_Lightroom_for_iPad_v12_1_Subscription_Unlocked_blatant_Patched.ipa",
+          "size": 228492470,
+          "minOSVersion": "18.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: LightroomiPad, blatantsPatch\n• Extensions: 5 (ActionThio, HomeScreenWidget, ImportIntents…)\n• Devices: iPad · Minimum iOS 18.0\n• Installs as: com.adobe.lrmobile\n• Size: 228 MB\n⚠ Not made for iPhone\n──────────\nAdobe Lightroom is a photo and video editor for adjusting, retouching, and organizing your shots. This iPad build has the subscription unlocked, so…"
+        }
+      ],
+      "version": "12.1.2",
+      "versionDate": "2026-12-17",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: LightroomiPad, blatantsPatch\n• Extensions: 5 (ActionThio, HomeScreenWidget, ImportIntents…)\n• Devices: iPad · Minimum iOS 18.0\n• Installs as: com.adobe.lrmobile\n• Size: 229 MB\n⚠ Not made for iPhone\n──────────\nAdobe Lightroom is a photo and video editor for adjusting, retouching, and organizing your shots. This iPad build has the subscription unlocked, so…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14238-Adobe_Lightroom_for_iPad_v12_1_2_Subscription_Unlocked_blatant_Patched.ipa",
+      "size": 228538185,
+      "minOSVersion": "18.0",
+      "fullDate": "20261217000000",
+      "type": 1
+    },
+    {
+      "name": "Wallpapers",
+      "bundleIdentifier": "com.ispazio.Wallpapers-Central",
+      "bundleID": "com.ispazio.Wallpapers-Central",
+      "developerName": "@blatants",
+      "subtitle": "Wallpapers Central is a wallpaper and ringtone app offering standard, Live, Depth Effect, and 3D Spatial Scene wallpapers. This build unlocks the…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: WallpapersCentral, blatantsPatch\n• Extensions: 2 (NotificationServiceExtension, WallpapersCentral WidgetsExtension)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.ispazio.Wallpapers-Central\n• Size: 48 MB\n──────────\nWallpapers Central is a wallpaper and ringtone app offering standard, Live, Depth Effect, and 3D Spatial Scene wallpapers. This build unlocks the premium subscription features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/blatants/14222.png",
+      "icon": "https://fastsign.dev/tg-icon/blatants/14222.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.8.8",
+          "buildVersion": "1",
+          "date": "2026-12-16",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14222-Wallpapers_Central_Live_4K_v2_8_8_Subscription_Unlocked_blatant.ipa",
+          "size": 48288229,
+          "minOSVersion": "18.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: WallpapersCentral, blatantsPatch\n• Extensions: 2 (NotificationServiceExtension, WallpapersCentral WidgetsExtension)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.ispazio.Wallpapers-Central\n• Size: 48 MB\n──────────\nWallpapers Central is a wallpaper and ringtone app offering standard, Live, Depth Effect, and 3D Spatial Scene wallpapers. This build unlocks the…"
+        },
+        {
+          "version": "2.8.7",
+          "buildVersion": "1",
+          "date": "2026-12-13",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14131-Wallpapers_Central_Live_4K_v2_8_7_Subscription_Unlocked_blatant.ipa",
+          "size": 48279286,
+          "minOSVersion": "18.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: WallpapersCentral, blatantsPatch\n• Extensions: 2 (NotificationServiceExtension, WallpapersCentral WidgetsExtension)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.ispazio.Wallpapers-Central\n• Size: 48 MB\n──────────\nWallpapers Central is a wallpaper and ringtone app offering standard, Live, Depth Effect, and 3D Spatial Scene wallpapers. This build unlocks the…"
+        },
+        {
+          "version": "2.8.6",
+          "buildVersion": "2",
+          "date": "2026-12-11",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14099-Wallpapers_Central_Live_4K_v2_8_6_Subscription_Unlocked_blatant.ipa",
+          "size": 48142371,
+          "minOSVersion": "18.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: WallpapersCentral, blatantsPatch\n• Extensions: 2 (NotificationServiceExtension, WallpapersCentral WidgetsExtension)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.ispazio.Wallpapers-Central\n• Size: 48 MB\n──────────\nWallpapers Central is a wallpaper and ringtone app offering standard, Live, Depth Effect, and 3D Spatial Scene wallpapers. This build unlocks the…"
+        }
+      ],
+      "version": "2.8.8",
+      "versionDate": "2026-12-16",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: WallpapersCentral, blatantsPatch\n• Extensions: 2 (NotificationServiceExtension, WallpapersCentral WidgetsExtension)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.ispazio.Wallpapers-Central\n• Size: 48 MB\n──────────\nWallpapers Central is a wallpaper and ringtone app offering standard, Live, Depth Effect, and 3D Spatial Scene wallpapers. This build unlocks the…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14222-Wallpapers_Central_Live_4K_v2_8_8_Subscription_Unlocked_blatant.ipa",
+      "size": 48288229,
+      "minOSVersion": "18.0",
+      "fullDate": "20261216000000",
+      "type": 1
+    },
+    {
+      "name": "Lake (TrollStore)",
+      "bundleIdentifier": "com.lake.coloring",
+      "bundleID": "com.lake.coloring",
+      "developerName": "@blatants",
+      "subtitle": "Lake is a coloring book app with hand-drawn illustrations from independent artists, made for relaxing and creative sessions on iPhone and iPad. This…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: AutoRcSideload, blatantsPatch\n• Extensions: 3 (IntentsExtension, NotificationService, iMessageStickerPack)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.lake.coloring\n• Size: 202 MB\n⚠ Source says: TrollStore/Jailbreak only\n──────────\nLake is a coloring book app with hand-drawn illustrations from independent artists, made for relaxing and creative sessions on iPhone and iPad. This build unlocks the subscription, and it requires TrollStore or a jailbreak to install.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/blatants/14225.png",
+      "icon": "https://fastsign.dev/tg-icon/blatants/14225.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "5.1.1",
+          "buildVersion": "1",
+          "date": "2026-12-16",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14225-Lake_Coloring_Book_for_Adults_v5_1_1_Subscription_Unlocked_blatant.ipa",
+          "size": 201772481,
+          "minOSVersion": "18.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: AutoRcSideload, blatantsPatch\n• Extensions: 3 (IntentsExtension, NotificationService, iMessageStickerPack)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.lake.coloring\n• Size: 202 MB\n⚠ Source says: TrollStore/Jailbreak only\n──────────\nLake is a coloring book app with hand-drawn illustrations from independent artists, made for relaxing and creative sessions on iPhone and iPad. This…"
+        },
+        {
+          "version": "5.1.0",
+          "buildVersion": "6",
+          "date": "2026-12-12",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14119-Lake_Coloring_Book_for_Adults_v5_1_0_Subscription_Unlocked_blatant.ipa",
+          "size": 201772870,
+          "minOSVersion": "18.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: AutoRcSideload, blatantsPatch\n• Extensions: 3 (IntentsExtension, NotificationService, iMessageStickerPack)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.lake.coloring\n• Size: 202 MB\n⚠ Source says: TrollStore/Jailbreak only\n──────────\nLake is a coloring book app with hand-drawn illustrations from independent artists, made for relaxing and creative sessions on iPhone and iPad. This…"
+        }
+      ],
+      "version": "5.1.1",
+      "versionDate": "2026-12-16",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: AutoRcSideload, blatantsPatch\n• Extensions: 3 (IntentsExtension, NotificationService, iMessageStickerPack)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.lake.coloring\n• Size: 202 MB\n⚠ Source says: TrollStore/Jailbreak only\n──────────\nLake is a coloring book app with hand-drawn illustrations from independent artists, made for relaxing and creative sessions on iPhone and iPad. This…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14225-Lake_Coloring_Book_for_Adults_v5_1_1_Subscription_Unlocked_blatant.ipa",
+      "size": 201772481,
+      "minOSVersion": "18.0",
+      "fullDate": "20261216000000",
+      "type": 1
+    },
+    {
+      "name": "Structured",
+      "bundleIdentifier": "com.leomehlig.today",
+      "bundleID": "com.leomehlig.today",
+      "developerName": "@blatants",
+      "subtitle": "Structured is a visual daily planner that lays out your tasks and events on a timeline so you can see your whole day at a glance. This build unlocks…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: AutoRcSideload, blatantsPatch\n• Extensions: 2 (NotificationService, Widget)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.leomehlig.today\n• Size: 159 MB\n──────────\nStructured is a visual daily planner that lays out your tasks and events on a timeline so you can see your whole day at a glance. This build unlocks the premium subscription features. It is for TrollStore or jailbroken devices only, so install the App Store version first, then force-install this IPA over it.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/blatants/14188.png",
+      "icon": "https://fastsign.dev/tg-icon/blatants/14188.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "5.0.2",
+          "buildVersion": "2078",
+          "date": "2026-12-15",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14188-Structured_Daily_Planner_Todo_v5_0_2_Subscription_Unlocked_blatant.ipa",
+          "size": 159269956,
+          "minOSVersion": "18.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: AutoRcSideload, blatantsPatch\n• Extensions: 2 (NotificationService, Widget)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.leomehlig.today\n• Size: 159 MB\n──────────\nStructured is a visual daily planner that lays out your tasks and events on a timeline so you can see your whole day at a glance. This build unlocks…"
+        }
+      ],
+      "version": "5.0.2",
+      "versionDate": "2026-12-15",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: AutoRcSideload, blatantsPatch\n• Extensions: 2 (NotificationService, Widget)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.leomehlig.today\n• Size: 159 MB\n──────────\nStructured is a visual daily planner that lays out your tasks and events on a timeline so you can see your whole day at a glance. This build unlocks…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14188-Structured_Daily_Planner_Todo_v5_0_2_Subscription_Unlocked_blatant.ipa",
+      "size": 159269956,
+      "minOSVersion": "18.0",
+      "fullDate": "20261215000000",
+      "type": 1
+    },
+    {
+      "name": "Lightroom (Photo Editor & Video)",
+      "bundleIdentifier": "com.adobe.lrmobilephone",
+      "bundleID": "com.adobe.lrmobilephone",
+      "developerName": "@blatants",
+      "subtitle": "Adobe Lightroom is a photo and video editor with AI-powered tools for adjusting color, light, and detail in your shots. This build has the premium…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: LightroomMobile, blatantsPatch\n• Extensions: 5 (ActionThioPhone, HomeScreenWidgetPhone, ImportIntentsPhone…)\n• Devices: iPhone · Minimum iOS 18.0\n• Installs as: com.adobe.lrmobilephone\n• Size: 228 MB\n──────────\nAdobe Lightroom is a photo and video editor with AI-powered tools for adjusting color, light, and detail in your shots. This build has the premium subscription unlocked, so just sign in and restart the app to activate it.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/blatants/14178.png",
+      "icon": "https://fastsign.dev/tg-icon/blatants/14178.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "12.1.0",
+          "buildVersion": "12.1.0.269",
+          "date": "2026-12-14",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14178-Lightroom_Photo_Editor_&_Video_v12_1_Subscription_Unlocked_blatant.ipa",
+          "size": 228322258,
+          "minOSVersion": "18.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: LightroomMobile, blatantsPatch\n• Extensions: 5 (ActionThioPhone, HomeScreenWidgetPhone, ImportIntentsPhone…)\n• Devices: iPhone · Minimum iOS 18.0\n• Installs as: com.adobe.lrmobilephone\n• Size: 228 MB\n──────────\nAdobe Lightroom is a photo and video editor with AI-powered tools for adjusting color, light, and detail in your shots. This build has the premium…"
+        }
+      ],
+      "version": "12.1.0",
+      "versionDate": "2026-12-14",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: LightroomMobile, blatantsPatch\n• Extensions: 5 (ActionThioPhone, HomeScreenWidgetPhone, ImportIntentsPhone…)\n• Devices: iPhone · Minimum iOS 18.0\n• Installs as: com.adobe.lrmobilephone\n• Size: 228 MB\n──────────\nAdobe Lightroom is a photo and video editor with AI-powered tools for adjusting color, light, and detail in your shots. This build has the premium…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14178-Lightroom_Photo_Editor_&_Video_v12_1_Subscription_Unlocked_blatant.ipa",
+      "size": 228322258,
+      "minOSVersion": "18.0",
+      "fullDate": "20261214000000",
+      "type": 1
+    },
+    {
+      "name": "The Calculator",
+      "bundleIdentifier": "com.itwcalculator.calculatorforipadfree",
+      "bundleID": "com.itwcalculator.calculatorforipadfree",
+      "developerName": "@blatants",
+      "subtitle": "A calculator app for everyday math, with a subscription unlock applied in this build. It is for TrollStore or jailbroken devices only, so install…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Calculator+, blatantsPatch\n• Extensions: 3 (The Calculator Notification Service, The Calculator Widget New, TheCalculatorFreeWidget)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.itwcalculator.calculatorforipadfree\n• Size: 151 MB\n──────────\nA calculator app for everyday math, with a subscription unlock applied in this build. It is for TrollStore or jailbroken devices only, so install the App Store version first and then force-install this IPA over it with TrollStore.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/blatants/14160.png",
+      "icon": "https://fastsign.dev/tg-icon/blatants/14160.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "9.28.4",
+          "buildVersion": "15764",
+          "date": "2026-12-14",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14160-Calculator%E2%82%8A%20v9.28.4%20Subscription%20Unlocked%20blatant%20Patched.ipa",
+          "size": 150515048,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Calculator+, blatantsPatch\n• Extensions: 3 (The Calculator Notification Service, The Calculator Widget New, TheCalculatorFreeWidget)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.itwcalculator.calculatorforipadfree\n• Size: 151 MB\n──────────\nA calculator app for everyday math, with a subscription unlock applied in this build. It is for TrollStore or jailbroken devices only, so install…"
+        }
+      ],
+      "version": "9.28.4",
+      "versionDate": "2026-12-14",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Calculator+, blatantsPatch\n• Extensions: 3 (The Calculator Notification Service, The Calculator Widget New, TheCalculatorFreeWidget)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.itwcalculator.calculatorforipadfree\n• Size: 151 MB\n──────────\nA calculator app for everyday math, with a subscription unlock applied in this build. It is for TrollStore or jailbroken devices only, so install…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14160-Calculator%E2%82%8A%20v9.28.4%20Subscription%20Unlocked%20blatant%20Patched.ipa",
+      "size": 150515048,
+      "minOSVersion": "15.0",
+      "fullDate": "20261214000000",
+      "type": 1
+    },
+    {
+      "name": "Video Music",
+      "bundleIdentifier": "com.muntaha.tasVideoMergerJune",
+      "bundleID": "com.muntaha.tasVideoMergerJune",
+      "developerName": "@blatants",
+      "subtitle": "Video Music is a simple editor for adding music to your videos and making quick music videos. This build unlocks the premium subscription features…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: VideoMaker, blatantsPatch\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.muntaha.tasVideoMergerJune\n• Size: 50 MB\n──────────\nVideo Music is a simple editor for adding music to your videos and making quick music videos. This build unlocks the premium subscription features, and you may need to restart the app if they don't activate right away.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/blatants/14149.png",
+      "icon": "https://fastsign.dev/tg-icon/blatants/14149.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "3.7.24",
+          "buildVersion": "391",
+          "date": "2026-12-14",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14149-Video_Maker_with_Music_Editor_v3_7_24_Subscription_Unlocked_blatant.ipa",
+          "size": 50221343,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: VideoMaker, blatantsPatch\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.muntaha.tasVideoMergerJune\n• Size: 50 MB\n──────────\nVideo Music is a simple editor for adding music to your videos and making quick music videos. This build unlocks the premium subscription features…"
+        }
+      ],
+      "version": "3.7.24",
+      "versionDate": "2026-12-14",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: VideoMaker, blatantsPatch\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.muntaha.tasVideoMergerJune\n• Size: 50 MB\n──────────\nVideo Music is a simple editor for adding music to your videos and making quick music videos. This build unlocks the premium subscription features…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14149-Video_Maker_with_Music_Editor_v3_7_24_Subscription_Unlocked_blatant.ipa",
+      "size": 50221343,
+      "minOSVersion": "15.0",
+      "fullDate": "20261214000000",
+      "type": 1
+    },
+    {
+      "name": "Tiny Decisions (TrollStore)",
+      "bundleIdentifier": "com.nixwang.decision",
+      "bundleID": "com.nixwang.decision",
+      "developerName": "@blatants",
+      "subtitle": "Tiny Decisions is a playful decision maker that spins a wheel, generates random numbers, or flips a coin to settle everyday choices. This build…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: TinyDecisions, blatantsPatch\n• Extensions: 3 (DecisionAppIntents, DecisionMessages, DecisionWidget)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.nixwang.decision\n• Size: 152 MB\n⚠ Source says: TrollStore/Jailbreak only\n──────────\nTiny Decisions is a playful decision maker that spins a wheel, generates random numbers, or flips a coin to settle everyday choices. This build unlocks the subscription, and it requires TrollStore or a jailbreak to install.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/blatants/14161.png",
+      "icon": "https://fastsign.dev/tg-icon/blatants/14161.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "26.16",
+          "buildVersion": "606",
+          "date": "2026-12-14",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14161-Tiny_Decisions_Spin_Wheel_v26_16_Subscription_Unlocked_blatant_Patched.ipa",
+          "size": 152208588,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: TinyDecisions, blatantsPatch\n• Extensions: 3 (DecisionAppIntents, DecisionMessages, DecisionWidget)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.nixwang.decision\n• Size: 152 MB\n⚠ Source says: TrollStore/Jailbreak only\n──────────\nTiny Decisions is a playful decision maker that spins a wheel, generates random numbers, or flips a coin to settle everyday choices. This build…"
+        }
+      ],
+      "version": "26.16",
+      "versionDate": "2026-12-14",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: TinyDecisions, blatantsPatch\n• Extensions: 3 (DecisionAppIntents, DecisionMessages, DecisionWidget)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.nixwang.decision\n• Size: 152 MB\n⚠ Source says: TrollStore/Jailbreak only\n──────────\nTiny Decisions is a playful decision maker that spins a wheel, generates random numbers, or flips a coin to settle everyday choices. This build…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14161-Tiny_Decisions_Spin_Wheel_v26_16_Subscription_Unlocked_blatant_Patched.ipa",
+      "size": 152208588,
+      "minOSVersion": "17.0",
+      "fullDate": "20261214000000",
+      "type": 1
+    },
+    {
+      "name": "Osmosis",
+      "bundleIdentifier": "com.osmose-it.nursing",
+      "bundleID": "com.osmose-it.nursing",
+      "developerName": "@blatants",
+      "subtitle": "Nursing Exam Prep by Osmosis offers hundreds of short, illustrated videos covering nursing and essential sciences for NCLEX prep. This build has the…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: OsmosisNursing, blatantsPatch\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.6\n• Installs as: com.osmose-it.nursing\n• Size: 37 MB\n──────────\nNursing Exam Prep by Osmosis offers hundreds of short, illustrated videos covering nursing and essential sciences for NCLEX prep. This build has the subscription unlocked, so the paid content is available without a purchase.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/blatants/14152.png",
+      "icon": "https://fastsign.dev/tg-icon/blatants/14152.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "6.0.11",
+          "buildVersion": "25",
+          "date": "2026-12-14",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14152-Osmosis_Nursing_Exam_Prep_v6_0_11_Subscription_Unlocked_blatant.ipa",
+          "size": 37416331,
+          "minOSVersion": "16.6",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: OsmosisNursing, blatantsPatch\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.6\n• Installs as: com.osmose-it.nursing\n• Size: 37 MB\n──────────\nNursing Exam Prep by Osmosis offers hundreds of short, illustrated videos covering nursing and essential sciences for NCLEX prep. This build has the…"
+        }
+      ],
+      "version": "6.0.11",
+      "versionDate": "2026-12-14",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: OsmosisNursing, blatantsPatch\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.6\n• Installs as: com.osmose-it.nursing\n• Size: 37 MB\n──────────\nNursing Exam Prep by Osmosis offers hundreds of short, illustrated videos covering nursing and essential sciences for NCLEX prep. This build has the…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14152-Osmosis_Nursing_Exam_Prep_v6_0_11_Subscription_Unlocked_blatant.ipa",
+      "size": 37416331,
+      "minOSVersion": "16.6",
+      "fullDate": "20261214000000",
+      "type": 1
+    },
+    {
+      "name": "Facetune",
+      "bundleIdentifier": "com.lightricks.Facetune2",
+      "bundleID": "com.lightricks.Facetune2",
+      "developerName": "@blatants",
+      "subtitle": "Facetune is a photo editor for retouching selfies and portraits, with tools for smoothing skin, reshaping features, and applying filters. This…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Facetune, blatantsPatch\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.lightricks.Facetune2\n• Size: 419 MB\n──────────\nFacetune is a photo editor for retouching selfies and portraits, with tools for smoothing skin, reshaping features, and applying filters. This patched build unlocks the premium subscription features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/blatants/14129.png",
+      "icon": "https://fastsign.dev/tg-icon/blatants/14129.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "26.42",
+          "buildVersion": "10462",
+          "date": "2026-12-13",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14129-Facetune_Photo_&_Video_Editor_v26_42_Subscription_Unlocked_blatant.ipa",
+          "size": 419179249,
+          "minOSVersion": "18.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Facetune, blatantsPatch\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.lightricks.Facetune2\n• Size: 419 MB\n──────────\nFacetune is a photo editor for retouching selfies and portraits, with tools for smoothing skin, reshaping features, and applying filters. This…"
+        }
+      ],
+      "version": "26.42",
+      "versionDate": "2026-12-13",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Facetune, blatantsPatch\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.lightricks.Facetune2\n• Size: 419 MB\n──────────\nFacetune is a photo editor for retouching selfies and portraits, with tools for smoothing skin, reshaping features, and applying filters. This…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14129-Facetune_Photo_&_Video_Editor_v26_42_Subscription_Unlocked_blatant.ipa",
+      "size": 419179249,
+      "minOSVersion": "18.0",
+      "fullDate": "20261213000000",
+      "type": 1
+    },
+    {
+      "name": "CARROT",
+      "bundleIdentifier": "com.grailr.CARROTweather",
+      "bundleID": "com.grailr.CARROTweather",
+      "developerName": "@blatants",
+      "subtitle": "CARROT Weather delivers forecasts with a sarcastic, snarky personality, plus radar, alerts, and customizable widgets. This build unlocks the premium…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Carrot, blatantsPatch\n• Extensions: 11 (CurrentForecastIntent, CurrentForecastIntentUI, InteractionIntent…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.grailr.CARROTweather\n• Size: 313 MB\n──────────\nCARROT Weather delivers forecasts with a sarcastic, snarky personality, plus radar, alerts, and customizable widgets. This build unlocks the premium features, though widgets only work when signed with a paid certificate that has app groups configured.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/blatants/14116.png",
+      "icon": "https://fastsign.dev/tg-icon/blatants/14116.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "6.10",
+          "buildVersion": "6.10.1",
+          "date": "2026-12-12",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14116-CARROT_Weather_Alerts_&_Radar_v6_10_1_Premium_Unlocked_blatant_Patched.ipa",
+          "size": 312561274,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Carrot, blatantsPatch\n• Extensions: 11 (CurrentForecastIntent, CurrentForecastIntentUI, InteractionIntent…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.grailr.CARROTweather\n• Size: 313 MB\n──────────\nCARROT Weather delivers forecasts with a sarcastic, snarky personality, plus radar, alerts, and customizable widgets. This build unlocks the premium…"
+        }
+      ],
+      "version": "6.10",
+      "versionDate": "2026-12-12",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Carrot, blatantsPatch\n• Extensions: 11 (CurrentForecastIntent, CurrentForecastIntentUI, InteractionIntent…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.grailr.CARROTweather\n• Size: 313 MB\n──────────\nCARROT Weather delivers forecasts with a sarcastic, snarky personality, plus radar, alerts, and customizable widgets. This build unlocks the premium…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14116-CARROT_Weather_Alerts_&_Radar_v6_10_1_Premium_Unlocked_blatant_Patched.ipa",
+      "size": 312561274,
+      "minOSVersion": "15.0",
+      "fullDate": "20261212000000",
+      "type": 1
+    },
+    {
+      "name": "swipewipe",
+      "bundleIdentifier": "com.aoklab.fewerphotos",
+      "bundleID": "com.aoklab.fewerphotos",
+      "developerName": "@blatants",
+      "subtitle": "Swipewipe turns photo cleanup into a swipe-based game, letting you sort through your camera roll to free up storage and rediscover old memories…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SwipeWipe, blatantsPatch\n• Extensions: 3 (InteractiveWidgetExtension, ScreenshotActionsShareExtension, SwipewipeWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.aoklab.fewerphotos\n• Size: 116 MB\n──────────\nSwipewipe turns photo cleanup into a swipe-based game, letting you sort through your camera roll to free up storage and rediscover old memories. This build unlocks Pro features, and you may need to dismiss the purchase popup and restart the app to activate them.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/blatants/14088.png",
+      "icon": "https://fastsign.dev/tg-icon/blatants/14088.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "3.5.8",
+          "buildVersion": "2",
+          "date": "2026-12-11",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14088-Swipewipe%20%20Photo%20Cleaner%20v3.5.9%20Pro%20Unlocked%20blatant%20Patched.ipa",
+          "size": 115862481,
+          "minOSVersion": "18.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SwipeWipe, blatantsPatch\n• Extensions: 3 (InteractiveWidgetExtension, ScreenshotActionsShareExtension, SwipewipeWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.aoklab.fewerphotos\n• Size: 116 MB\n──────────\nSwipewipe turns photo cleanup into a swipe-based game, letting you sort through your camera roll to free up storage and rediscover old memories…"
+        }
+      ],
+      "version": "3.5.8",
+      "versionDate": "2026-12-11",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: SwipeWipe, blatantsPatch\n• Extensions: 3 (InteractiveWidgetExtension, ScreenshotActionsShareExtension, SwipewipeWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.aoklab.fewerphotos\n• Size: 116 MB\n──────────\nSwipewipe turns photo cleanup into a swipe-based game, letting you sort through your camera roll to free up storage and rediscover old memories…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14088-Swipewipe%20%20Photo%20Cleaner%20v3.5.9%20Pro%20Unlocked%20blatant%20Patched.ipa",
+      "size": 115862481,
+      "minOSVersion": "18.0",
+      "fullDate": "20261211000000",
+      "type": 1
+    },
+    {
+      "name": "Elevate",
+      "bundleIdentifier": "com.elevateapp.elevate",
+      "bundleID": "com.elevateapp.elevate",
+      "developerName": "@blatants",
+      "subtitle": "Elevate is a brain training app with personalized workouts for focus, memory, math, and processing speed. This build unlocks the premium…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: AutoRcSideload, blatantsPatch\n• Extensions: 2 (Notification Service, Widgets)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.elevateapp.elevate\n• Size: 486 MB\n──────────\nElevate is a brain training app with personalized workouts for focus, memory, math, and processing speed. This build unlocks the premium subscription, giving you full access to the complete training program and its games.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/blatants/14086.png",
+      "icon": "https://fastsign.dev/tg-icon/blatants/14086.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "5.269.0",
+          "buildVersion": "4789",
+          "date": "2026-12-11",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14086-Elevate_Brain_Training_Games_v5_269_0_Subscription_Unlocked_blatant.ipa",
+          "size": 485653351,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: AutoRcSideload, blatantsPatch\n• Extensions: 2 (Notification Service, Widgets)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.elevateapp.elevate\n• Size: 486 MB\n──────────\nElevate is a brain training app with personalized workouts for focus, memory, math, and processing speed. This build unlocks the premium…"
+        }
+      ],
+      "version": "5.269.0",
+      "versionDate": "2026-12-11",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: AutoRcSideload, blatantsPatch\n• Extensions: 2 (Notification Service, Widgets)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.elevateapp.elevate\n• Size: 486 MB\n──────────\nElevate is a brain training app with personalized workouts for focus, memory, math, and processing speed. This build unlocks the premium…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14086-Elevate_Brain_Training_Games_v5_269_0_Subscription_Unlocked_blatant.ipa",
+      "size": 485653351,
+      "minOSVersion": "17.0",
+      "fullDate": "20261211000000",
+      "type": 1
+    },
+    {
+      "name": "SnapEdit",
+      "bundleIdentifier": "com.sfun.snapedit",
+      "bundleID": "com.sfun.snapedit",
+      "developerName": "@blatants",
+      "subtitle": "SnapEdit is an AI photo editor for removing unwanted objects, cleaning up images, and enhancing quality. This build unlocks the Pro features.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SnapEdit, blatantsPatch\n• Extensions: 4 (SnapEditNotificationServiceExtension, SnapEditOpenActionExtension, SnapEditShareExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.sfun.snapedit\n• Size: 138 MB\n──────────\nSnapEdit is an AI photo editor for removing unwanted objects, cleaning up images, and enhancing quality. This build unlocks the Pro features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/blatants/14087.png",
+      "icon": "https://fastsign.dev/tg-icon/blatants/14087.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "6.33",
+          "buildVersion": "2546",
+          "date": "2026-12-11",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14087-SnapEdit%20%20Photo%20Editor%20AI%20v6.33%20Pro%20Unlocked%20blatant%20Patched.ipa",
+          "size": 137785450,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SnapEdit, blatantsPatch\n• Extensions: 4 (SnapEditNotificationServiceExtension, SnapEditOpenActionExtension, SnapEditShareExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.sfun.snapedit\n• Size: 138 MB\n──────────\nSnapEdit is an AI photo editor for removing unwanted objects, cleaning up images, and enhancing quality. This build unlocks the Pro features."
+        }
+      ],
+      "version": "6.33",
+      "versionDate": "2026-12-11",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: SnapEdit, blatantsPatch\n• Extensions: 4 (SnapEditNotificationServiceExtension, SnapEditOpenActionExtension, SnapEditShareExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.sfun.snapedit\n• Size: 138 MB\n──────────\nSnapEdit is an AI photo editor for removing unwanted objects, cleaning up images, and enhancing quality. This build unlocks the Pro features.",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14087-SnapEdit%20%20Photo%20Editor%20AI%20v6.33%20Pro%20Unlocked%20blatant%20Patched.ipa",
+      "size": 137785450,
+      "minOSVersion": "15.0",
+      "fullDate": "20261211000000",
+      "type": 1
+    },
+    {
+      "name": "!Habits",
+      "bundleIdentifier": "com.andyworks.streaks",
+      "bundleID": "com.andyworks.streaks",
+      "developerName": "@blatants",
+      "subtitle": "!Habits is a habit tracker that focuses on building routines without streak pressure or guilt. This build unlocks the premium subscription features.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: NotBoringCrack, blatantsPatch\n• Extensions: 2 (widget-mainExtension, widgetintent)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.andyworks.streaks\n• Size: 252 MB\n──────────\n!Habits is a habit tracker that focuses on building routines without streak pressure or guilt. This build unlocks the premium subscription features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/blatants/14078.png",
+      "icon": "https://fastsign.dev/tg-icon/blatants/14078.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "3.39",
+          "buildVersion": "0",
+          "date": "2026-12-10",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14078-Not_Boring_Habits_v3_39_Subscription_Unlocked_blatant_Patched.ipa",
+          "size": 252328867,
+          "minOSVersion": "18.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: NotBoringCrack, blatantsPatch\n• Extensions: 2 (widget-mainExtension, widgetintent)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.andyworks.streaks\n• Size: 252 MB\n──────────\n!Habits is a habit tracker that focuses on building routines without streak pressure or guilt. This build unlocks the premium subscription features."
+        }
+      ],
+      "version": "3.39",
+      "versionDate": "2026-12-10",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: NotBoringCrack, blatantsPatch\n• Extensions: 2 (widget-mainExtension, widgetintent)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.andyworks.streaks\n• Size: 252 MB\n──────────\n!Habits is a habit tracker that focuses on building routines without streak pressure or guilt. This build unlocks the premium subscription features.",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14078-Not_Boring_Habits_v3_39_Subscription_Unlocked_blatant_Patched.ipa",
+      "size": 252328867,
+      "minOSVersion": "18.0",
+      "fullDate": "20261210000000",
+      "type": 1
+    },
+    {
+      "name": "Scanner",
+      "bundleIdentifier": "scannerapp.free",
+      "bundleID": "scannerapp.free",
+      "developerName": "@blatants",
+      "subtitle": "Scanner is a document scanning app that turns photos of papers, IDs, and receipts into PDFs. This build unlocks the premium features, so the paid…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: ScannerApp, blatantsPatch\n• Extensions: 3 (OneSignalNotificationServiceExtension, ScannerActionExtension, ScannerShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: scannerapp.free\n• Size: 130 MB\n──────────\nScanner is a document scanning app that turns photos of papers, IDs, and receipts into PDFs. This build unlocks the premium features, so the paid tools are available without a subscription.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/blatants/14054.png",
+      "icon": "https://fastsign.dev/tg-icon/blatants/14054.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.12.14",
+          "buildVersion": "450",
+          "date": "2026-12-10",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14054-Scanner_%E2%80%93_Scan_PDF,_ID_&_Docs_v2_12_14_Premium_Unlocked_blatant.ipa",
+          "size": 130358583,
+          "minOSVersion": "16.4",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: ScannerApp, blatantsPatch\n• Extensions: 3 (OneSignalNotificationServiceExtension, ScannerActionExtension, ScannerShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: scannerapp.free\n• Size: 130 MB\n──────────\nScanner is a document scanning app that turns photos of papers, IDs, and receipts into PDFs. This build unlocks the premium features, so the paid…"
+        }
+      ],
+      "version": "2.12.14",
+      "versionDate": "2026-12-10",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: ScannerApp, blatantsPatch\n• Extensions: 3 (OneSignalNotificationServiceExtension, ScannerActionExtension, ScannerShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: scannerapp.free\n• Size: 130 MB\n──────────\nScanner is a document scanning app that turns photos of papers, IDs, and receipts into PDFs. This build unlocks the premium features, so the paid…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14054-Scanner_%E2%80%93_Scan_PDF,_ID_&_Docs_v2_12_14_Premium_Unlocked_blatant.ipa",
+      "size": 130358583,
+      "minOSVersion": "16.4",
+      "fullDate": "20261210000000",
+      "type": 1
+    },
+    {
+      "name": "Coloring Book",
+      "bundleIdentifier": "com.impalastudios.drawingcoloringbook",
+      "bundleID": "com.impalastudios.drawingcoloringbook",
+      "developerName": "@blatants",
+      "subtitle": "Coloring Book is a calm coloring app for adults and kids, where you pick a picture, choose colors and fill it in stroke by stroke. This build…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: ColoringBook, blatantsPatch\n• Extensions: 2 (Coloringbook Notification Content, Coloringbook Notification Service)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.impalastudios.drawingcoloringbook\n• Size: 182 MB\n──────────\nColoring Book is a calm coloring app for adults and kids, where you pick a picture, choose colors and fill it in stroke by stroke. This build unlocks the subscription, so ignore the purchase popups and restart the app if premium features don't appear right away.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/blatants/14026.png",
+      "icon": "https://fastsign.dev/tg-icon/blatants/14026.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.5.10",
+          "buildVersion": "3480",
+          "date": "2026-12-08",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14026-Coloring_Book%E2%88%98_Color_Party_v1_5_10_Subscription_Unlocked_blatant.ipa",
+          "size": 182108802,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: ColoringBook, blatantsPatch\n• Extensions: 2 (Coloringbook Notification Content, Coloringbook Notification Service)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.impalastudios.drawingcoloringbook\n• Size: 182 MB\n──────────\nColoring Book is a calm coloring app for adults and kids, where you pick a picture, choose colors and fill it in stroke by stroke. This build…"
+        }
+      ],
+      "version": "1.5.10",
+      "versionDate": "2026-12-08",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: ColoringBook, blatantsPatch\n• Extensions: 2 (Coloringbook Notification Content, Coloringbook Notification Service)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.impalastudios.drawingcoloringbook\n• Size: 182 MB\n──────────\nColoring Book is a calm coloring app for adults and kids, where you pick a picture, choose colors and fill it in stroke by stroke. This build…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14026-Coloring_Book%E2%88%98_Color_Party_v1_5_10_Subscription_Unlocked_blatant.ipa",
+      "size": 182108802,
+      "minOSVersion": "17.0",
+      "fullDate": "20261208000000",
+      "type": 1
+    },
+    {
+      "name": "رشاقة",
+      "bundleIdentifier": "com.madarsoft.fitness",
+      "bundleID": "com.madarsoft.fitness",
+      "developerName": "@blatants",
+      "subtitle": "Tweaks: Rashaqa",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Rashaqa, blatantsPatch\n• Extensions: 5 (CaloriesWidgetExtension, ChartWidgetLargeExtension, MainWidgetExtension…)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.madarsoft.fitness\n• Size: 259 MB\n──────────\nRashaqa is an Arabic health and fitness app for tracking calories, steps and workouts, with a calorie scanner for managing your diet. This patched build unlocks the Pro features, so everything should work even though the Premium button is still shown.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/blatants/14020.png",
+      "icon": "https://fastsign.dev/tg-icon/blatants/14020.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "23.3",
+          "buildVersion": "9.0",
+          "date": "2026-12-08",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14020-%D8%B1%D8%B4%D8%A7%D9%82%D8%A9_%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%D8%A7%D8%AA_%D8%AE%D8%B7%D9%88%D8%A7%D8%AA_%D8%AA%D9%85%D8%A7%D8%B1%D9%8A%D9%86_v23_3_Pro_Unlocked_blatant_Patched.ipa",
+          "size": 259349724,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Rashaqa, blatantsPatch\n• Extensions: 5 (CaloriesWidgetExtension, ChartWidgetLargeExtension, MainWidgetExtension…)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.madarsoft.fitness\n• Size: 259 MB\n──────────\nRashaqa is an Arabic health and fitness app for tracking calories, steps and workouts, with a calorie scanner for managing your diet. This patched…"
+        }
+      ],
+      "version": "23.3",
+      "versionDate": "2026-12-08",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Rashaqa, blatantsPatch\n• Extensions: 5 (CaloriesWidgetExtension, ChartWidgetLargeExtension, MainWidgetExtension…)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.madarsoft.fitness\n• Size: 259 MB\n──────────\nRashaqa is an Arabic health and fitness app for tracking calories, steps and workouts, with a calorie scanner for managing your diet. This patched…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/14020-%D8%B1%D8%B4%D8%A7%D9%82%D8%A9_%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%D8%A7%D8%AA_%D8%AE%D8%B7%D9%88%D8%A7%D8%AA_%D8%AA%D9%85%D8%A7%D8%B1%D9%8A%D9%86_v23_3_Pro_Unlocked_blatant_Patched.ipa",
+      "size": 259349724,
+      "minOSVersion": "15.0",
+      "fullDate": "20261208000000",
+      "type": 1
+    },
+    {
+      "name": "M3U8 Mpjex (TrollStore)",
+      "bundleIdentifier": "com.yima.MpjexM3U8",
+      "bundleID": "com.yima.MpjexM3U8",
+      "developerName": "@blatants",
+      "subtitle": "M3U8 Mpjex is a utility for managing M3U8 playlists on iPhone and iPad. This patched build unlocks the Pro features, but it requires TrollStore or a…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: M3U8_Mpjex, blatantsPatch\n• Extensions: 3 (MpjexM3U8 Extension, Open, Safari18M3U8)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.yima.MpjexM3U8\n• Size: 31 MB\n⚠ Source says: TrollStore/Jailbreak only\n──────────\nM3U8 Mpjex is a utility for managing M3U8 playlists on iPhone and iPad. This patched build unlocks the Pro features, but it requires TrollStore or a jailbreak to install.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/blatants/13952.png",
+      "icon": "https://fastsign.dev/tg-icon/blatants/13952.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.0.8",
+          "buildVersion": "261204.1",
+          "date": "2026-12-04",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/13952-M3U8%20Mpjex%20v2.0.8%20Pro%20Unlocked%20blatant%20Patched.ipa",
+          "size": 30982087,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: M3U8_Mpjex, blatantsPatch\n• Extensions: 3 (MpjexM3U8 Extension, Open, Safari18M3U8)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.yima.MpjexM3U8\n• Size: 31 MB\n⚠ Source says: TrollStore/Jailbreak only\n──────────\nM3U8 Mpjex is a utility for managing M3U8 playlists on iPhone and iPad. This patched build unlocks the Pro features, but it requires TrollStore or a…"
+        }
+      ],
+      "version": "2.0.8",
+      "versionDate": "2026-12-04",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: M3U8_Mpjex, blatantsPatch\n• Extensions: 3 (MpjexM3U8 Extension, Open, Safari18M3U8)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.yima.MpjexM3U8\n• Size: 31 MB\n⚠ Source says: TrollStore/Jailbreak only\n──────────\nM3U8 Mpjex is a utility for managing M3U8 playlists on iPhone and iPad. This patched build unlocks the Pro features, but it requires TrollStore or a…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/13952-M3U8%20Mpjex%20v2.0.8%20Pro%20Unlocked%20blatant%20Patched.ipa",
+      "size": 30982087,
+      "minOSVersion": "15.0",
+      "fullDate": "20261204000000",
+      "type": 1
+    },
+    {
+      "name": "Weather+",
+      "bundleIdentifier": "com.itwcalculator.weatherplusfree",
+      "bundleID": "com.itwcalculator.weatherplusfree",
+      "developerName": "@blatants",
+      "subtitle": "Weather+ shows local forecasts with animated video backgrounds that match current conditions. This build has the subscription unlocked, so premium…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Weather+, blatantsPatch\n• Extensions: 2 (Weather Plus Notification Service, WeatherPlus Widget)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.itwcalculator.weatherplusfree\n• Size: 102 MB\n──────────\nWeather+ shows local forecasts with animated video backgrounds that match current conditions. This build has the subscription unlocked, so premium features are available without paying. If the subscription doesn't activate, ignore the purchase popup and restart the app.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/blatants/13681.png",
+      "icon": "https://fastsign.dev/tg-icon/blatants/13681.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "4.18.23",
+          "buildVersion": "4188",
+          "date": "2026-11-23",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/13681-Weather%E2%81%BA%20v4.18.23%20Subscription%20Unlocked%20blatant%20Patched.ipa",
+          "size": 101637443,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Weather+, blatantsPatch\n• Extensions: 2 (Weather Plus Notification Service, WeatherPlus Widget)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.itwcalculator.weatherplusfree\n• Size: 102 MB\n──────────\nWeather+ shows local forecasts with animated video backgrounds that match current conditions. This build has the subscription unlocked, so premium…"
+        }
+      ],
+      "version": "4.18.23",
+      "versionDate": "2026-11-23",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Weather+, blatantsPatch\n• Extensions: 2 (Weather Plus Notification Service, WeatherPlus Widget)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.itwcalculator.weatherplusfree\n• Size: 102 MB\n──────────\nWeather+ shows local forecasts with animated video backgrounds that match current conditions. This build has the subscription unlocked, so premium…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/13681-Weather%E2%81%BA%20v4.18.23%20Subscription%20Unlocked%20blatant%20Patched.ipa",
+      "size": 101637443,
+      "minOSVersion": "15.0",
+      "fullDate": "20261123000000",
+      "type": 1
+    },
+    {
+      "name": "Facelab",
+      "bundleIdentifier": "com.photo.beautytuneapp",
+      "bundleID": "com.photo.beautytuneapp",
+      "developerName": "@blatants",
+      "subtitle": "Facelab is a photo editor for retouching faces and bodies, with tools for smoothing skin, reshaping features, and applying beauty filters. This…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Facelab, blatantsPatch\n• Extensions: 4 (ActionExtension, LiveActivityExtension, RemoteNotificationExtension…)\n• Devices: iPhone, iPad · Minimum iOS 18\n• Installs as: com.photo.beautytuneapp\n• Size: 391 MB\n──────────\nFacelab is a photo editor for retouching faces and bodies, with tools for smoothing skin, reshaping features, and applying beauty filters. This build has the subscription unlocked, so the paid editing tools are available without a purchase.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/blatants/12686.png",
+      "icon": "https://fastsign.dev/tg-icon/blatants/12686.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.96",
+          "buildVersion": "548",
+          "date": "2026-10-07",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/12686-Facelab_Face_&_Body_Editor_v2_96_Subscription_Unlocked_blatant_Patched.ipa",
+          "size": 390663178,
+          "minOSVersion": "18",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Facelab, blatantsPatch\n• Extensions: 4 (ActionExtension, LiveActivityExtension, RemoteNotificationExtension…)\n• Devices: iPhone, iPad · Minimum iOS 18\n• Installs as: com.photo.beautytuneapp\n• Size: 391 MB\n──────────\nFacelab is a photo editor for retouching faces and bodies, with tools for smoothing skin, reshaping features, and applying beauty filters. This…"
+        }
+      ],
+      "version": "2.96",
+      "versionDate": "2026-10-07",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Facelab, blatantsPatch\n• Extensions: 4 (ActionExtension, LiveActivityExtension, RemoteNotificationExtension…)\n• Devices: iPhone, iPad · Minimum iOS 18\n• Installs as: com.photo.beautytuneapp\n• Size: 391 MB\n──────────\nFacelab is a photo editor for retouching faces and bodies, with tools for smoothing skin, reshaping features, and applying beauty filters. This…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/12686-Facelab_Face_&_Body_Editor_v2_96_Subscription_Unlocked_blatant_Patched.ipa",
+      "size": 390663178,
+      "minOSVersion": "18",
+      "fullDate": "20261007000000",
+      "type": 1
+    },
+    {
+      "name": "Widgy",
+      "bundleIdentifier": "com.woodsign.Widgy",
+      "bundleID": "com.woodsign.Widgy",
+      "developerName": "@blatants",
+      "subtitle": "Widgy lets you build custom widgets for your Home Screen, Lock Screen and Apple Watch. This build unlocks the Pro features, but it needs a paid…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: WidgySideload, blatantsPatch\n• Extensions: 1 (Home WidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.woodsign.Widgy\n• Size: 70 MB\n──────────\nWidgy lets you build custom widgets for your Home Screen, Lock Screen and Apple Watch. This build unlocks the Pro features, but it needs a paid certificate with App Groups configured to work properly.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/blatants/12296.png",
+      "icon": "https://fastsign.dev/tg-icon/blatants/12296.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "27.0.1",
+          "buildVersion": "356",
+          "date": "2026-09-17",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/12296-Widgy_Widgets_Home_Lock_Watch_v27_0_1_Pro_Unlocked_blatant_Patched.ipa",
+          "size": 70440185,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: WidgySideload, blatantsPatch\n• Extensions: 1 (Home WidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.woodsign.Widgy\n• Size: 70 MB\n──────────\nWidgy lets you build custom widgets for your Home Screen, Lock Screen and Apple Watch. This build unlocks the Pro features, but it needs a paid…"
+        }
+      ],
+      "version": "27.0.1",
+      "versionDate": "2026-09-17",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: WidgySideload, blatantsPatch\n• Extensions: 1 (Home WidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.woodsign.Widgy\n• Size: 70 MB\n──────────\nWidgy lets you build custom widgets for your Home Screen, Lock Screen and Apple Watch. This build unlocks the Pro features, but it needs a paid…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/12296-Widgy_Widgets_Home_Lock_Watch_v27_0_1_Pro_Unlocked_blatant_Patched.ipa",
+      "size": 70440185,
+      "minOSVersion": "17.0",
+      "fullDate": "20260917000000",
+      "type": 1
+    },
+    {
+      "name": "Weather ·",
+      "bundleIdentifier": "com.yoyoapps.weather",
+      "bundleID": "com.yoyoapps.weather",
+      "developerName": "@blatants",
+      "subtitle": "Weather Pro is a weather app that pairs forecasts with radar and alert features to help you plan your day. This build has the subscription unlocked…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Weather, blatantsPatch\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: com.yoyoapps.weather\n• Size: 170 MB\n──────────\nWeather Pro is a weather app that pairs forecasts with radar and alert features to help you plan your day. This build has the subscription unlocked, so premium features are available without paying.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/blatants/12293.png",
+      "icon": "https://fastsign.dev/tg-icon/blatants/12293.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "4.1.13",
+          "buildVersion": "40011303",
+          "date": "2026-09-17",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/12293-Weather_Pro_%C2%B7_Radar_Alerts_v4_1_13_Subscription_Unlocked_blatant.ipa",
+          "size": 170498811,
+          "minOSVersion": "15.6",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Weather, blatantsPatch\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: com.yoyoapps.weather\n• Size: 170 MB\n──────────\nWeather Pro is a weather app that pairs forecasts with radar and alert features to help you plan your day. This build has the subscription unlocked…"
+        }
+      ],
+      "version": "4.1.13",
+      "versionDate": "2026-09-17",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Weather, blatantsPatch\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: com.yoyoapps.weather\n• Size: 170 MB\n──────────\nWeather Pro is a weather app that pairs forecasts with radar and alert features to help you plan your day. This build has the subscription unlocked…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/12293-Weather_Pro_%C2%B7_Radar_Alerts_v4_1_13_Subscription_Unlocked_blatant.ipa",
+      "size": 170498811,
+      "minOSVersion": "15.6",
+      "fullDate": "20260917000000",
+      "type": 1
+    },
+    {
+      "name": "Clean Day",
+      "bundleIdentifier": "com.cleandayapp.cleanday",
+      "bundleID": "com.cleandayapp.cleanday",
+      "developerName": "@blatants",
+      "subtitle": "Clean Day is a sobriety counter for people in recovery, tracking your clean days and milestones in multiple languages. This build unlocks the…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: CleanDay, blatantsPatch\n• Extensions: 1 (CleanDayWidgetExtension)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.cleandayapp.cleanday\n• Size: 106 MB\n──────────\nClean Day is a sobriety counter for people in recovery, tracking your clean days and milestones in multiple languages. This build unlocks the premium features, though it may only work when installed via TrollStore or a jailbreak.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/blatants/10624.png",
+      "icon": "https://fastsign.dev/tg-icon/blatants/10624.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "4.3.18",
+          "buildVersion": "0",
+          "date": "2026-06-18",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/10624-Clean_Day_%E2%80%94_Sobriety_Counter_v4_3_18_Premium_Unlocked_blatant_Patched.ipa",
+          "size": 106364964,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: CleanDay, blatantsPatch\n• Extensions: 1 (CleanDayWidgetExtension)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.cleandayapp.cleanday\n• Size: 106 MB\n──────────\nClean Day is a sobriety counter for people in recovery, tracking your clean days and milestones in multiple languages. This build unlocks the…"
+        }
+      ],
+      "version": "4.3.18",
+      "versionDate": "2026-06-18",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: CleanDay, blatantsPatch\n• Extensions: 1 (CleanDayWidgetExtension)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.cleandayapp.cleanday\n• Size: 106 MB\n──────────\nClean Day is a sobriety counter for people in recovery, tracking your clean days and milestones in multiple languages. This build unlocks the…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/10624-Clean_Day_%E2%80%94_Sobriety_Counter_v4_3_18_Premium_Unlocked_blatant_Patched.ipa",
+      "size": 106364964,
+      "minOSVersion": "15.0",
+      "fullDate": "20260618000000",
+      "type": 1
+    },
+    {
+      "name": "Compress",
+      "bundleIdentifier": "com.newmarketinglab.CompressVideos",
+      "bundleID": "com.newmarketinglab.CompressVideos",
+      "developerName": "@blatants",
+      "subtitle": "Compress shrinks your iPhone or iPad videos to free up storage space while keeping their quality intact. This build unlocks the premium subscription…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Compress, blatantsPatch\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.newmarketinglab.CompressVideos\n• Size: 12 MB\n──────────\nCompress shrinks your iPhone or iPad videos to free up storage space while keeping their quality intact. This build unlocks the premium subscription features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/blatants/9641.png",
+      "icon": "https://fastsign.dev/tg-icon/blatants/9641.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.16",
+          "buildVersion": "1",
+          "date": "2026-04-28",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/9641-Compress_Videos_&_Resize_Video_v2_16_Subscription_Unlocked_blatant.ipa",
+          "size": 11981255,
+          "minOSVersion": "13.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Compress, blatantsPatch\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.newmarketinglab.CompressVideos\n• Size: 12 MB\n──────────\nCompress shrinks your iPhone or iPad videos to free up storage space while keeping their quality intact. This build unlocks the premium subscription…"
+        }
+      ],
+      "version": "2.16",
+      "versionDate": "2026-04-28",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Compress, blatantsPatch\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.newmarketinglab.CompressVideos\n• Size: 12 MB\n──────────\nCompress shrinks your iPhone or iPad videos to free up storage space while keeping their quality intact. This build unlocks the premium subscription…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/9641-Compress_Videos_&_Resize_Video_v2_16_Subscription_Unlocked_blatant.ipa",
+      "size": 11981255,
+      "minOSVersion": "13.0",
+      "fullDate": "20260428000000",
+      "type": 1
+    },
+    {
+      "name": "Scanner+",
+      "bundleIdentifier": "com.codeway.scannerplus",
+      "bundleID": "com.codeway.scannerplus",
+      "developerName": "@blatants",
+      "subtitle": "Scanner+ turns your iPhone into a document scanner, capturing pages with the camera and converting them to PDFs. This build unlocks the premium…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Scanner+, blatantsPatch\n• Extensions: 3 (OneSignalNotificationServiceExtension, Scanner Action Extension Sign, Scanner Share Extension)\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.codeway.scannerplus\n• Size: 128 MB\n──────────\nScanner+ turns your iPhone into a document scanner, capturing pages with the camera and converting them to PDFs. This build unlocks the premium subscription features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/blatants/7663.png",
+      "icon": "https://fastsign.dev/tg-icon/blatants/7663.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "3.7.2",
+          "buildVersion": "12",
+          "date": "2026-01-13",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/7663-PDF_Scanner_App_Scanner+_Docs_v3_7_2_Subscription_Unlocked_blatant.ipa",
+          "size": 127968338,
+          "minOSVersion": "13.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Scanner+, blatantsPatch\n• Extensions: 3 (OneSignalNotificationServiceExtension, Scanner Action Extension Sign, Scanner Share Extension)\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.codeway.scannerplus\n• Size: 128 MB\n──────────\nScanner+ turns your iPhone into a document scanner, capturing pages with the camera and converting them to PDFs. This build unlocks the premium…"
+        }
+      ],
+      "version": "3.7.2",
+      "versionDate": "2026-01-13",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Scanner+, blatantsPatch\n• Extensions: 3 (OneSignalNotificationServiceExtension, Scanner Action Extension Sign, Scanner Share Extension)\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.codeway.scannerplus\n• Size: 128 MB\n──────────\nScanner+ turns your iPhone into a document scanner, capturing pages with the camera and converting them to PDFs. This build unlocks the premium…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/blatants/7663-PDF_Scanner_App_Scanner+_Docs_v3_7_2_Subscription_Unlocked_blatant.ipa",
+      "size": 127968338,
+      "minOSVersion": "13.0",
+      "fullDate": "20260113000000",
+      "type": 1
+    }
+  ]
+}

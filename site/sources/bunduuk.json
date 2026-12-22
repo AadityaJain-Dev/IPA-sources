@@ -1,0 +1,345 @@
+{
+  "name": "bunduuk",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.bunduuk",
+  "subtitle": "Repository · split from Alan's Gigantic Repo",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/bunduuk.json",
+  "iconURL": "https://fastsign.dev/icon.png",
+  "website": "https://bunduuk.github.io",
+  "META": {
+    "repoName": "bunduuk",
+    "repoIcon": "https://fastsign.dev/icon.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "unc0ver",
+      "bundleIdentifier": "science.xnu.undecimus",
+      "bundleID": "science.xnu.undecimus",
+      "developerName": "Pwn20wnd & Sam Bingner",
+      "subtitle": "unc0ver is a jailbreaking tool that unlocks root access on iOS, letting you customize the system, install tweaks, and reach hidden features. It…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: science.xnu.undecimus\n• Size: 43 MB\n──────────\nunc0ver is a jailbreaking tool that unlocks root access on iOS, letting you customize the system, install tweaks, and reach hidden features. It supports iOS 11.0 through 14.3, excluding 13.5.1 and 13.3.1.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://bunduuk.github.io/altstore-source/img/unc0ver/icon.png",
+      "icon": "https://bunduuk.github.io/altstore-source/img/unc0ver/icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "5.2.0",
+          "buildVersion": "1",
+          "date": "2020-06-09",
+          "downloadURL": "https://bunduuk.github.io/altstore-source/ipa/unc0ver/unc0ver.ipa?raw=true",
+          "size": 43235739,
+          "minOSVersion": "11.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: science.xnu.undecimus\n• Size: 43 MB\n──────────\nunc0ver is a jailbreaking tool that unlocks root access on iOS, letting you customize the system, install tweaks, and reach hidden features. It…"
+        }
+      ],
+      "version": "5.2.0",
+      "versionDate": "2020-06-09",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: science.xnu.undecimus\n• Size: 43 MB\n──────────\nunc0ver is a jailbreaking tool that unlocks root access on iOS, letting you customize the system, install tweaks, and reach hidden features. It…",
+      "downloadURL": "https://bunduuk.github.io/altstore-source/ipa/unc0ver/unc0ver.ipa?raw=true",
+      "size": 43235739,
+      "minOSVersion": "11.0",
+      "fullDate": "20200609000000",
+      "type": 1
+    },
+    {
+      "name": "FilzaEscaped 13.4.1",
+      "bundleIdentifier": "com.dry05.filzaescaped11-12",
+      "bundleID": "com.dry05.filzaescaped11-12",
+      "developerName": "@AppleDry05",
+      "subtitle": "FilzaEscaped is a file manager for non-jailbroken devices, letting you browse and edit the iOS file system without a jailbreak. This build is…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: FilzaEscaped\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 7.0\n• Installs as: com.dry05.filzaescaped11-12\n• Size: 15 MB\n──────────\nFilzaEscaped is a file manager for non-jailbroken devices, letting you browse and edit the iOS file system without a jailbreak. This build is confirmed working on iOS 13.4.1, though older iOS versions remain untested.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://bunduuk.github.io/altstore-source/img/FilzaEscaped/icon.png",
+      "icon": "https://bunduuk.github.io/altstore-source/img/FilzaEscaped/icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "3.7",
+          "buildVersion": "4",
+          "date": "2020-05-02",
+          "downloadURL": "https://bunduuk.github.io/altstore-source/ipa/FilzaEscaped/FilzaEscaped13.4.1.ipa?raw=true",
+          "size": 14580670,
+          "minOSVersion": "7.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: FilzaEscaped\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 7.0\n• Installs as: com.dry05.filzaescaped11-12\n• Size: 15 MB\n──────────\nFilzaEscaped is a file manager for non-jailbroken devices, letting you browse and edit the iOS file system without a jailbreak. This build is…"
+        }
+      ],
+      "version": "3.7",
+      "versionDate": "2020-05-02",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: FilzaEscaped\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 7.0\n• Installs as: com.dry05.filzaescaped11-12\n• Size: 15 MB\n──────────\nFilzaEscaped is a file manager for non-jailbroken devices, letting you browse and edit the iOS file system without a jailbreak. This build is…",
+      "downloadURL": "https://bunduuk.github.io/altstore-source/ipa/FilzaEscaped/FilzaEscaped13.4.1.ipa?raw=true",
+      "size": 14580670,
+      "minOSVersion": "7.0",
+      "fullDate": "20200502000000",
+      "type": 1
+    },
+    {
+      "name": "Lensa: Photo Editor",
+      "bundleIdentifier": "com.prisma-ai.lensa-app",
+      "bundleID": "com.prisma-ai.lensa-app",
+      "developerName": "Prisma Labs, Inc.",
+      "subtitle": "Lensa is a selfie editor that uses AI to retouch and enhance your photos, offering magic avatars and one-tap fixes instead of manual filters. To…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Cycript, Lensa\n• Extensions: 1 (LensaImportExtension)\n• Devices: iPhone · Minimum iOS 9.0\n• Installs as: com.prisma-ai.lensa-app\n• Size: 50 MB\n──────────\nLensa is a selfie editor that uses AI to retouch and enhance your photos, offering magic avatars and one-tap fixes instead of manual filters. To unlock unlimited photos, tap purchase and then cancel.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://bunduuk.github.io/altstore-source/img/Lensa/icon.png",
+      "icon": "https://bunduuk.github.io/altstore-source/img/Lensa/icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.0.7",
+          "buildVersion": "1988",
+          "date": "2020-05-02",
+          "downloadURL": "https://bunduuk.github.io/altstore-source/ipa/Lensa/Lensa2.0.7.ipa?raw=true",
+          "size": 50388385,
+          "minOSVersion": "9.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Cycript, Lensa\n• Extensions: 1 (LensaImportExtension)\n• Devices: iPhone · Minimum iOS 9.0\n• Installs as: com.prisma-ai.lensa-app\n• Size: 50 MB\n──────────\nLensa is a selfie editor that uses AI to retouch and enhance your photos, offering magic avatars and one-tap fixes instead of manual filters. To…"
+        }
+      ],
+      "version": "2.0.7",
+      "versionDate": "2020-05-02",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Cycript, Lensa\n• Extensions: 1 (LensaImportExtension)\n• Devices: iPhone · Minimum iOS 9.0\n• Installs as: com.prisma-ai.lensa-app\n• Size: 50 MB\n──────────\nLensa is a selfie editor that uses AI to retouch and enhance your photos, offering magic avatars and one-tap fixes instead of manual filters. To…",
+      "downloadURL": "https://bunduuk.github.io/altstore-source/ipa/Lensa/Lensa2.0.7.ipa?raw=true",
+      "size": 50388385,
+      "minOSVersion": "9.0",
+      "fullDate": "20200502000000",
+      "type": 1
+    },
+    {
+      "name": "Flappy Bird",
+      "bundleIdentifier": "com.brandon.flappybird",
+      "bundleID": "com.brandon.flappybird",
+      "developerName": "unknown",
+      "subtitle": "Flappy Bird is a simple arcade game where you tap to keep a bird flying and dodge pipes to beat your own record. This build offers the classic…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 10.0\n• Installs as: com.brandon.flappybird\n• Size: 66 MB\n──────────\nFlappy Bird is a simple arcade game where you tap to keep a bird flying and dodge pipes to beat your own record. This build offers the classic tap-to-flap challenge with no documented changes.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://bunduuk.github.io/altstore-source/img/FlappyBird/icon.png",
+      "icon": "https://bunduuk.github.io/altstore-source/img/FlappyBird/icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2020-03-24",
+          "downloadURL": "https://bunduuk.github.io/altstore-source/ipa/FlappyBird/FlappyBird.ipa?raw=true",
+          "size": 66408813,
+          "minOSVersion": "10.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 10.0\n• Installs as: com.brandon.flappybird\n• Size: 66 MB\n──────────\nFlappy Bird is a simple arcade game where you tap to keep a bird flying and dodge pipes to beat your own record. This build offers the classic…"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2020-03-24",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 10.0\n• Installs as: com.brandon.flappybird\n• Size: 66 MB\n──────────\nFlappy Bird is a simple arcade game where you tap to keep a bird flying and dodge pipes to beat your own record. This build offers the classic…",
+      "downloadURL": "https://bunduuk.github.io/altstore-source/ipa/FlappyBird/FlappyBird.ipa?raw=true",
+      "size": 66408813,
+      "minOSVersion": "10.0",
+      "fullDate": "20200324000000",
+      "type": 1
+    },
+    {
+      "name": "Chimera",
+      "bundleIdentifier": "com.electrateam.chimera",
+      "bundleID": "com.electrateam.chimera",
+      "developerName": "Electra Team",
+      "subtitle": "Chimera is a jailbreak tool for iOS 12 devices. Support varies by version: all devices are covered on 12.0 to 12.1.2, while 12.1.3 to 12.5.1 works…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.electrateam.chimera\n• Size: 91 MB\n──────────\nChimera is a jailbreak tool for iOS 12 devices. Support varies by version: all devices are covered on 12.0 to 12.1.2, while 12.1.3 to 12.5.1 works only on A7 to A11 hardware, and 12.1.2 to 12.3 plus 12.4 on A12 get a nonce setter only.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://bunduuk.github.io/altstore-source/img/Chimera/icon.png",
+      "icon": "https://bunduuk.github.io/altstore-source/img/Chimera/icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.4.0",
+          "buildVersion": "1",
+          "date": "2020-03-24",
+          "downloadURL": "https://bunduuk.github.io/altstore-source/ipa/Chimera/Chimera.ipa?raw=true",
+          "size": 91350280,
+          "minOSVersion": "12.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.electrateam.chimera\n• Size: 91 MB\n──────────\nChimera is a jailbreak tool for iOS 12 devices. Support varies by version: all devices are covered on 12.0 to 12.1.2, while 12.1.3 to 12.5.1 works…"
+        }
+      ],
+      "version": "1.4.0",
+      "versionDate": "2020-03-24",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.electrateam.chimera\n• Size: 91 MB\n──────────\nChimera is a jailbreak tool for iOS 12 devices. Support varies by version: all devices are covered on 12.0 to 12.1.2, while 12.1.3 to 12.5.1 works…",
+      "downloadURL": "https://bunduuk.github.io/altstore-source/ipa/Chimera/Chimera.ipa?raw=true",
+      "size": 91350280,
+      "minOSVersion": "12.0",
+      "fullDate": "20200324000000",
+      "type": 1
+    },
+    {
+      "name": "Watusi for WhatsApp Duplicate",
+      "bundleIdentifier": "com.fouadraheb.watusi",
+      "bundleID": "com.fouadraheb.watusi",
+      "developerName": "Fouad Raheb",
+      "subtitle": "Watusi is a modified WhatsApp build that adds privacy and convenience features, including disabling read receipts, freezing your last seen status…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Watusi, libWatusiToolsSL\n• Extensions: 6 (Intents, IntentsUI, NotificationExtension…)\n• Devices: iPhone · Minimum iOS 9.0\n• Installs as: com.fouadraheb.watusi\n• Size: 90 MB\n──────────\nWatusi is a modified WhatsApp build that adds privacy and convenience features, including disabling read receipts, freezing your last seen status, hiding typing and delivery indicators, locking chats, password protection, a call recorder, and unlimited photo selection.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://bunduuk.github.io/altstore-source/img/WhatsApp/icon.png",
+      "icon": "https://bunduuk.github.io/altstore-source/img/WhatsApp/icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.20.51",
+          "buildVersion": "2.20.51.4",
+          "date": "2020-03-24",
+          "downloadURL": "https://bunduuk.github.io/altstore-source/ipa/WhatsAppDuplicate/WhatsAppDuplicate.ipa?raw=true",
+          "size": 89695550,
+          "minOSVersion": "9.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Watusi, libWatusiToolsSL\n• Extensions: 6 (Intents, IntentsUI, NotificationExtension…)\n• Devices: iPhone · Minimum iOS 9.0\n• Installs as: com.fouadraheb.watusi\n• Size: 90 MB\n──────────\nWatusi is a modified WhatsApp build that adds privacy and convenience features, including disabling read receipts, freezing your last seen status…"
+        }
+      ],
+      "version": "2.20.51",
+      "versionDate": "2020-03-24",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Watusi, libWatusiToolsSL\n• Extensions: 6 (Intents, IntentsUI, NotificationExtension…)\n• Devices: iPhone · Minimum iOS 9.0\n• Installs as: com.fouadraheb.watusi\n• Size: 90 MB\n──────────\nWatusi is a modified WhatsApp build that adds privacy and convenience features, including disabling read receipts, freezing your last seen status…",
+      "downloadURL": "https://bunduuk.github.io/altstore-source/ipa/WhatsAppDuplicate/WhatsAppDuplicate.ipa?raw=true",
+      "size": 89695550,
+      "minOSVersion": "9.0",
+      "fullDate": "20200324000000",
+      "type": 1
+    },
+    {
+      "name": "YouTube++",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "bundleID": "com.google.ios.youtube",
+      "developerName": "Unlimapps",
+      "subtitle": "A modified YouTube build that unlocks Premium features at no cost, including ad-free viewing and background playback.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MobileSubstrate, libuasharedanaltyics, libuasharedanaltyicsflurry, libuasharedtools, libuasharedtoolsgoogle\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.0\n• Installs as: com.google.ios.youtube\n• Size: 97 MB\n──────────\nA modified YouTube build that unlocks Premium features at no cost, including ad-free viewing and background playback.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://bunduuk.github.io/altstore-source/img/youtube/icon.png",
+      "icon": "https://bunduuk.github.io/altstore-source/img/youtube/icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "13.02.9",
+          "buildVersion": "13.02.9",
+          "date": "2020-03-24",
+          "downloadURL": "https://bunduuk.github.io/altstore-source/ipa/youtube/youtube.ipa?raw=true",
+          "size": 96887732,
+          "minOSVersion": "9.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MobileSubstrate, libuasharedanaltyics, libuasharedanaltyicsflurry, libuasharedtools, libuasharedtoolsgoogle\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.0\n• Installs as: com.google.ios.youtube\n• Size: 97 MB\n──────────\nA modified YouTube build that unlocks Premium features at no cost, including ad-free viewing and background playback."
+        }
+      ],
+      "version": "13.02.9",
+      "versionDate": "2020-03-24",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: MobileSubstrate, libuasharedanaltyics, libuasharedanaltyicsflurry, libuasharedtools, libuasharedtoolsgoogle\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.0\n• Installs as: com.google.ios.youtube\n• Size: 97 MB\n──────────\nA modified YouTube build that unlocks Premium features at no cost, including ad-free viewing and background playback.",
+      "downloadURL": "https://bunduuk.github.io/altstore-source/ipa/youtube/youtube.ipa?raw=true",
+      "size": 96887732,
+      "minOSVersion": "9.0",
+      "fullDate": "20200324000000",
+      "type": 1
+    },
+    {
+      "name": "Spotify++",
+      "bundleIdentifier": "com.spotify.client",
+      "bundleID": "com.spotify.client",
+      "developerName": "@iJulioverne",
+      "subtitle": "Spotify++ unlocks premium features in Spotify without a subscription, removing ads and enabling unlimited skips, on-demand playback, extreme…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Sys\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.0\n• Installs as: com.spotify.client\n• Size: 62 MB\n──────────\nSpotify++ unlocks premium features in Spotify without a subscription, removing ads and enabling unlimited skips, on-demand playback, extreme streaming quality, and no forced shuffle. Downloads are the one exception and remain unavailable.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://bunduuk.github.io/altstore-source/img/Spotify/icon.png",
+      "icon": "https://bunduuk.github.io/altstore-source/img/Spotify/icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "8.4.43",
+          "buildVersion": "844300908",
+          "date": "2020-03-24",
+          "downloadURL": "https://bunduuk.github.io/altstore-source/ipa/Spotify/Spotify.ipa?raw=true",
+          "size": 62287760,
+          "minOSVersion": "9.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Sys\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.0\n• Installs as: com.spotify.client\n• Size: 62 MB\n──────────\nSpotify++ unlocks premium features in Spotify without a subscription, removing ads and enabling unlimited skips, on-demand playback, extreme…"
+        }
+      ],
+      "version": "8.4.43",
+      "versionDate": "2020-03-24",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Sys\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.0\n• Installs as: com.spotify.client\n• Size: 62 MB\n──────────\nSpotify++ unlocks premium features in Spotify without a subscription, removing ads and enabling unlimited skips, on-demand playback, extreme…",
+      "downloadURL": "https://bunduuk.github.io/altstore-source/ipa/Spotify/Spotify.ipa?raw=true",
+      "size": 62287760,
+      "minOSVersion": "9.0",
+      "fullDate": "20200324000000",
+      "type": 1
+    },
+    {
+      "name": "Watusi for WhatsApp",
+      "bundleIdentifier": "net.whatsapp.WhatsApp",
+      "bundleID": "net.whatsapp.WhatsApp",
+      "developerName": "Fouad Raheb",
+      "subtitle": "Watusi adds privacy and convenience features to WhatsApp: hide read receipts, freeze last seen, disable typing and delivery indicators, lock chats…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Stalky, Watusi, libWatusiToolsSL\n• Extensions: 6 (Intents, IntentsUI, NotificationExtension…)\n• Devices: iPhone · Minimum iOS 9.0\n• Installs as: net.whatsapp.WhatsApp\n• Size: 95 MB\n──────────\nWatusi adds privacy and convenience features to WhatsApp: hide read receipts, freeze last seen, disable typing and delivery indicators, lock chats, password-protect the app, record calls, send unlimited photos, and customize the interface.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://bunduuk.github.io/altstore-source/img/WhatsApp/icon.png",
+      "icon": "https://bunduuk.github.io/altstore-source/img/WhatsApp/icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.20.51",
+          "buildVersion": "2.20.51.4",
+          "date": "2020-03-24",
+          "downloadURL": "https://bunduuk.github.io/altstore-source/ipa/WhatsApp/WhatsApp.ipa?raw=true",
+          "size": 95082496,
+          "minOSVersion": "9.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Stalky, Watusi, libWatusiToolsSL\n• Extensions: 6 (Intents, IntentsUI, NotificationExtension…)\n• Devices: iPhone · Minimum iOS 9.0\n• Installs as: net.whatsapp.WhatsApp\n• Size: 95 MB\n──────────\nWatusi adds privacy and convenience features to WhatsApp: hide read receipts, freeze last seen, disable typing and delivery indicators, lock chats…"
+        }
+      ],
+      "version": "2.20.51",
+      "versionDate": "2020-03-24",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Stalky, Watusi, libWatusiToolsSL\n• Extensions: 6 (Intents, IntentsUI, NotificationExtension…)\n• Devices: iPhone · Minimum iOS 9.0\n• Installs as: net.whatsapp.WhatsApp\n• Size: 95 MB\n──────────\nWatusi adds privacy and convenience features to WhatsApp: hide read receipts, freeze last seen, disable typing and delivery indicators, lock chats…",
+      "downloadURL": "https://bunduuk.github.io/altstore-source/ipa/WhatsApp/WhatsApp.ipa?raw=true",
+      "size": 95082496,
+      "minOSVersion": "9.0",
+      "fullDate": "20200324000000",
+      "type": 1
+    },
+    {
+      "name": "iTorrent",
+      "bundleIdentifier": "ru.nonamedude.iTorrent",
+      "bundleID": "ru.nonamedude.iTorrent",
+      "developerName": "XITRIX",
+      "subtitle": "iTorrent is a BitTorrent client for iOS that lets you download and manage torrents directly on your device. This build is noted as a solid choice…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.3\n• Installs as: ru.nonamedude.iTorrent\n• Size: 21 MB\n──────────\niTorrent is a BitTorrent client for iOS that lets you download and manage torrents directly on your device. This build is noted as a solid choice for iOS 9.3 and later.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://bunduuk.github.io/altstore-source/img/iTorrent/icon.png",
+      "icon": "https://bunduuk.github.io/altstore-source/img/iTorrent/icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.8",
+          "buildVersion": "17.0",
+          "date": "2020-03-24",
+          "downloadURL": "https://bunduuk.github.io/altstore-source/ipa/iTorrent/iTorrent.ipa?raw=true",
+          "size": 20945778,
+          "minOSVersion": "9.3",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.3\n• Installs as: ru.nonamedude.iTorrent\n• Size: 21 MB\n──────────\niTorrent is a BitTorrent client for iOS that lets you download and manage torrents directly on your device. This build is noted as a solid choice…"
+        }
+      ],
+      "version": "1.8",
+      "versionDate": "2020-03-24",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.3\n• Installs as: ru.nonamedude.iTorrent\n• Size: 21 MB\n──────────\niTorrent is a BitTorrent client for iOS that lets you download and manage torrents directly on your device. This build is noted as a solid choice…",
+      "downloadURL": "https://bunduuk.github.io/altstore-source/ipa/iTorrent/iTorrent.ipa?raw=true",
+      "size": 20945778,
+      "minOSVersion": "9.3",
+      "fullDate": "20200324000000",
+      "type": 1
+    },
+    {
+      "name": "iNDS",
+      "bundleIdentifier": "net.nerd.iNDS-true",
+      "bundleID": "net.nerd.iNDS-true",
+      "developerName": "iNDS-Team",
+      "subtitle": "iNDS is a Nintendo DS emulator for iOS, built on the DeSmuME threaded ARM interpreter and running at nearly full speed on iPhone 5 and newer…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.0\n• Installs as: net.nerd.iNDS-true\n• Size: 9 MB\n──────────\niNDS is a Nintendo DS emulator for iOS, built on the DeSmuME threaded ARM interpreter and running at nearly full speed on iPhone 5 and newer. Devices with only 256MB of RAM, such as the iPhone 3GS, iPad 1, and iPod Touch 4, are not supported.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://bunduuk.github.io/altstore-source/img/iNDS/icon.png",
+      "icon": "https://bunduuk.github.io/altstore-source/img/iNDS/icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.10.7",
+          "buildVersion": "168",
+          "date": "2020-02-10",
+          "downloadURL": "https://bunduuk.github.io/altstore-source/ipa/iNDS/iNDS.ipa?raw=true",
+          "size": 8576690,
+          "minOSVersion": "9.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.0\n• Installs as: net.nerd.iNDS-true\n• Size: 9 MB\n──────────\niNDS is a Nintendo DS emulator for iOS, built on the DeSmuME threaded ARM interpreter and running at nearly full speed on iPhone 5 and newer…"
+        }
+      ],
+      "version": "1.10.7",
+      "versionDate": "2020-02-10",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.0\n• Installs as: net.nerd.iNDS-true\n• Size: 9 MB\n──────────\niNDS is a Nintendo DS emulator for iOS, built on the DeSmuME threaded ARM interpreter and running at nearly full speed on iPhone 5 and newer…",
+      "downloadURL": "https://bunduuk.github.io/altstore-source/ipa/iNDS/iNDS.ipa?raw=true",
+      "size": 8576690,
+      "minOSVersion": "9.0",
+      "fullDate": "20200210000000",
+      "type": 1
+    }
+  ]
+}

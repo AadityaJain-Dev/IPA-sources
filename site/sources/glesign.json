@@ -1,0 +1,675 @@
+{
+  "name": "@glesign",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.glesign",
+  "subtitle": "Telegram channel · split from Alan's Gigantic Repo",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/glesign.json",
+  "iconURL": "https://fastsign.dev/icon.png",
+  "website": "https://t.me/glesign",
+  "META": {
+    "repoName": "@glesign",
+    "repoIcon": "https://fastsign.dev/icon.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Resident Evil 2",
+      "bundleIdentifier": "jp.co.capcom.RE2US",
+      "bundleID": "jp.co.capcom.RE2US",
+      "developerName": "@glesign",
+      "subtitle": "Resident Evil 2 is Capcom's survival horror classic in which a virus outbreak turns Raccoon City's residents into flesh eating zombies. This build…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: RE\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: jp.co.capcom.RE2US\n• Size: 583 MB\n──────────\nResident Evil 2 is Capcom's survival horror classic in which a virus outbreak turns Raccoon City's residents into flesh eating zombies. This build is a repackaged release of the game with no documented changes.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/glesign/1938.png",
+      "icon": "https://fastsign.dev/tg-icon/glesign/1938.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "buildVersion": "25022100.0",
+          "date": "2026-12-14",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1938-Resident%20Evil%202%20v1.0.2%5Btg@glesign%5D.ipa",
+          "size": 583205204,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: RE\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: jp.co.capcom.RE2US\n• Size: 583 MB\n──────────\nResident Evil 2 is Capcom's survival horror classic in which a virus outbreak turns Raccoon City's residents into flesh eating zombies. This build…"
+        }
+      ],
+      "version": "1.0.2",
+      "versionDate": "2026-12-14",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: RE\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: jp.co.capcom.RE2US\n• Size: 583 MB\n──────────\nResident Evil 2 is Capcom's survival horror classic in which a virus outbreak turns Raccoon City's residents into flesh eating zombies. This build…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1938-Resident%20Evil%202%20v1.0.2%5Btg@glesign%5D.ipa",
+      "size": 583205204,
+      "minOSVersion": "17.0",
+      "fullDate": "20261214000000",
+      "type": 1
+    },
+    {
+      "name": "Resident Evil 3",
+      "bundleIdentifier": "jp.co.capcom.RE3US",
+      "bundleID": "jp.co.capcom.RE3US",
+      "developerName": "@glesign",
+      "subtitle": "Resident Evil 3 is Capcom's survival horror game following Jill Valentine as she escapes Raccoon City while hunted by Umbrella's Nemesis. This build…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: RE\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: jp.co.capcom.RE3US\n• Size: 534 MB\n──────────\nResident Evil 3 is Capcom's survival horror game following Jill Valentine as she escapes Raccoon City while hunted by Umbrella's Nemesis. This build is a repackaged version of the game.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/glesign/1939.png",
+      "icon": "https://fastsign.dev/tg-icon/glesign/1939.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "25021300.0",
+          "date": "2026-12-14",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1939-Resident%20Evil%203%20v1.0.0%5Btg@glesign%5D.ipa",
+          "size": 534258024,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: RE\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: jp.co.capcom.RE3US\n• Size: 534 MB\n──────────\nResident Evil 3 is Capcom's survival horror game following Jill Valentine as she escapes Raccoon City while hunted by Umbrella's Nemesis. This build…"
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-14",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: RE\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: jp.co.capcom.RE3US\n• Size: 534 MB\n──────────\nResident Evil 3 is Capcom's survival horror game following Jill Valentine as she escapes Raccoon City while hunted by Umbrella's Nemesis. This build…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1939-Resident%20Evil%203%20v1.0.0%5Btg@glesign%5D.ipa",
+      "size": 534258024,
+      "minOSVersion": "17.0",
+      "fullDate": "20261214000000",
+      "type": 1
+    },
+    {
+      "name": "Resident Evil 4",
+      "bundleIdentifier": "jp.co.capcom.RE4US",
+      "bundleID": "jp.co.capcom.RE4US",
+      "developerName": "@glesign",
+      "subtitle": "Resident Evil 4 is Capcom's survival horror shooter in which agent Leon S. Kennedy fights through a rural European village to rescue the president's…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: RE\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: jp.co.capcom.RE4US\n• Size: 465 MB\n──────────\nResident Evil 4 is Capcom's survival horror shooter in which agent Leon S. Kennedy fights through a rural European village to rescue the president's daughter. This is the original iOS release, with no tweaks or changes documented.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/glesign/1940.png",
+      "icon": "https://fastsign.dev/tg-icon/glesign/1940.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0.7",
+          "buildVersion": "26011300.17.0",
+          "date": "2026-12-14",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1940-Resident%20Evil%204%20v1.0.7%5Btg@glesign%5D.ipa",
+          "size": 464999162,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: RE\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: jp.co.capcom.RE4US\n• Size: 465 MB\n──────────\nResident Evil 4 is Capcom's survival horror shooter in which agent Leon S. Kennedy fights through a rural European village to rescue the president's…"
+        }
+      ],
+      "version": "1.0.7",
+      "versionDate": "2026-12-14",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: RE\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: jp.co.capcom.RE4US\n• Size: 465 MB\n──────────\nResident Evil 4 is Capcom's survival horror shooter in which agent Leon S. Kennedy fights through a rural European village to rescue the president's…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1940-Resident%20Evil%204%20v1.0.7%5Btg@glesign%5D.ipa",
+      "size": 464999162,
+      "minOSVersion": "17.0",
+      "fullDate": "20261214000000",
+      "type": 1
+    },
+    {
+      "name": "RESIDENT EVIL 7 biohazard",
+      "bundleIdentifier": "jp.co.capcom.RE7US",
+      "bundleID": "jp.co.capcom.RE7US",
+      "developerName": "@glesign",
+      "subtitle": "Resident Evil 7 is a first-person survival horror game in which you explore a derelict southern farmhouse and fight to escape the Baker family. This…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: RE\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: jp.co.capcom.RE7US\n• Size: 1.1 GB\n──────────\nResident Evil 7 is a first-person survival horror game in which you explore a derelict southern farmhouse and fight to escape the Baker family. This build is the US release of the game.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/glesign/1941.png",
+      "icon": "https://fastsign.dev/tg-icon/glesign/1941.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0.4",
+          "buildVersion": "25030100.00",
+          "date": "2026-12-14",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1941-RESIDENT%20EVIL%207%20biohazard%20v1.0.4%5Btg@glesign%5D.ipa",
+          "size": 1059547974,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: RE\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: jp.co.capcom.RE7US\n• Size: 1.1 GB\n──────────\nResident Evil 7 is a first-person survival horror game in which you explore a derelict southern farmhouse and fight to escape the Baker family. This…"
+        }
+      ],
+      "version": "1.0.4",
+      "versionDate": "2026-12-14",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: RE\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: jp.co.capcom.RE7US\n• Size: 1.1 GB\n──────────\nResident Evil 7 is a first-person survival horror game in which you explore a derelict southern farmhouse and fight to escape the Baker family. This…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1941-RESIDENT%20EVIL%207%20biohazard%20v1.0.4%5Btg@glesign%5D.ipa",
+      "size": 1059547974,
+      "minOSVersion": "17.0",
+      "fullDate": "20261214000000",
+      "type": 1
+    },
+    {
+      "name": "Resident Evil Village",
+      "bundleIdentifier": "jp.co.capcom.VillageUSios",
+      "bundleID": "jp.co.capcom.VillageUSios",
+      "developerName": "@glesign",
+      "subtitle": "Resident Evil Village is a first-person survival horror game where you explore a remote European village, fight off mutated enemies, and uncover the…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: RE\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: jp.co.capcom.VillageUSios\n• Size: 1.2 GB\n──────────\nResident Evil Village is a first-person survival horror game where you explore a remote European village, fight off mutated enemies, and uncover the mystery behind a kidnapped child. This iOS build brings the full console horror experience to mobile.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/glesign/1942.png",
+      "icon": "https://fastsign.dev/tg-icon/glesign/1942.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.1.8",
+          "buildVersion": "26011300.17.0",
+          "date": "2026-12-14",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1942-Resident%20Evil%20Village%20for%20iOS%20v1.1.8%5Btg@glesign%5D.ipa",
+          "size": 1166345404,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: RE\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: jp.co.capcom.VillageUSios\n• Size: 1.2 GB\n──────────\nResident Evil Village is a first-person survival horror game where you explore a remote European village, fight off mutated enemies, and uncover the…"
+        }
+      ],
+      "version": "1.1.8",
+      "versionDate": "2026-12-14",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: RE\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: jp.co.capcom.VillageUSios\n• Size: 1.2 GB\n──────────\nResident Evil Village is a first-person survival horror game where you explore a remote European village, fight off mutated enemies, and uncover the…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1942-Resident%20Evil%20Village%20for%20iOS%20v1.1.8%5Btg@glesign%5D.ipa",
+      "size": 1166345404,
+      "minOSVersion": "17.0",
+      "fullDate": "20261214000000",
+      "type": 1
+    },
+    {
+      "name": "Быстро к Столу",
+      "bundleIdentifier": "com.dchernenko.fasttothetable",
+      "bundleID": "com.dchernenko.fasttothetable",
+      "developerName": "@glesign",
+      "subtitle": "A Russian banking app from BKS Bank that was pulled from TestFlight. This build preserves the app after its removal, so it can still be installed…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (FastToTheTablePushExtension)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.dchernenko.fasttothetable\n• Size: 105 MB\n──────────\nA Russian banking app from BKS Bank that was pulled from TestFlight. This build preserves the app after its removal, so it can still be installed and used.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/glesign/1716.png",
+      "icon": "https://fastsign.dev/tg-icon/glesign/1716.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "buildVersion": "2",
+          "date": "2026-05-16",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1716-%D0%91%D1%8B%D1%81%D1%82%D1%80%D0%BE%20%D0%BA%20%D0%A1%D1%82%D0%BE%D0%BB%D1%83%20v1.0.2%5Btg@glesign%5D.ipa",
+          "size": 105168436,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (FastToTheTablePushExtension)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.dchernenko.fasttothetable\n• Size: 105 MB\n──────────\nA Russian banking app from BKS Bank that was pulled from TestFlight. This build preserves the app after its removal, so it can still be installed…"
+        }
+      ],
+      "version": "1.0.2",
+      "versionDate": "2026-05-16",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (FastToTheTablePushExtension)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.dchernenko.fasttothetable\n• Size: 105 MB\n──────────\nA Russian banking app from BKS Bank that was pulled from TestFlight. This build preserves the app after its removal, so it can still be installed…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1716-%D0%91%D1%8B%D1%81%D1%82%D1%80%D0%BE%20%D0%BA%20%D0%A1%D1%82%D0%BE%D0%BB%D1%83%20v1.0.2%5Btg@glesign%5D.ipa",
+      "size": 105168436,
+      "minOSVersion": "15.0",
+      "fullDate": "20260516000000",
+      "type": 1
+    },
+    {
+      "name": "Еаптечка",
+      "bundleIdentifier": "com.eaptechka.ios",
+      "bundleID": "com.eaptechka.ios",
+      "developerName": "@glesign",
+      "subtitle": "Еаптечка is the iOS app for Sber's Eapteka online pharmacy, used to order medicines and health products for delivery or pickup. This build preserves…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: blatantsPatch\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.eaptechka.ios\n• Size: 77 MB\n──────────\nЕаптечка is the iOS app for Sber's Eapteka online pharmacy, used to order medicines and health products for delivery or pickup. This build preserves the app after it was pulled from the App Store.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/glesign/1715.png",
+      "icon": "https://fastsign.dev/tg-icon/glesign/1715.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "26.5.1",
+          "buildVersion": "1",
+          "date": "2026-05-16",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1715-%D0%95%D0%B0%D0%BF%D1%82%D0%B5%D1%87%D0%BA%D0%B0%20v26.5.1%5Btg@glesign%5D.ipa",
+          "size": 77447366,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: blatantsPatch\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.eaptechka.ios\n• Size: 77 MB\n──────────\nЕаптечка is the iOS app for Sber's Eapteka online pharmacy, used to order medicines and health products for delivery or pickup. This build preserves…"
+        }
+      ],
+      "version": "26.5.1",
+      "versionDate": "2026-05-16",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: blatantsPatch\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.eaptechka.ios\n• Size: 77 MB\n──────────\nЕаптечка is the iOS app for Sber's Eapteka online pharmacy, used to order medicines and health products for delivery or pickup. This build preserves…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1715-%D0%95%D0%B0%D0%BF%D1%82%D0%B5%D1%87%D0%BA%D0%B0%20v26.5.1%5Btg@glesign%5D.ipa",
+      "size": 77447366,
+      "minOSVersion": "16.0",
+      "fullDate": "20260516000000",
+      "type": 1
+    },
+    {
+      "name": "OTJ",
+      "bundleIdentifier": "com.one.tap.journal.en.ios",
+      "bundleID": "com.one.tap.journal.en.ios",
+      "developerName": "@glesign",
+      "subtitle": "OTJ is the Sovcom Investments app, a Russian brokerage client for managing investment accounts and trading. It has since been removed from the App…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (NotificationService)\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.one.tap.journal.en.ios\n• Size: 27 MB\n──────────\nOTJ is the Sovcom Investments app, a Russian brokerage client for managing investment accounts and trading. It has since been removed from the App Store, so this build is the way to keep it installed.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/glesign/1717.png",
+      "icon": "https://fastsign.dev/tg-icon/glesign/1717.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.5.0",
+          "buildVersion": "2",
+          "date": "2026-05-16",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1717-OTJ%20v1.5.0%5Btg@glesign%5D.ipa",
+          "size": 26501790,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (NotificationService)\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.one.tap.journal.en.ios\n• Size: 27 MB\n──────────\nOTJ is the Sovcom Investments app, a Russian brokerage client for managing investment accounts and trading. It has since been removed from the App…"
+        }
+      ],
+      "version": "1.5.0",
+      "versionDate": "2026-05-16",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (NotificationService)\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.one.tap.journal.en.ios\n• Size: 27 MB\n──────────\nOTJ is the Sovcom Investments app, a Russian brokerage client for managing investment accounts and trading. It has since been removed from the App…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1717-OTJ%20v1.5.0%5Btg@glesign%5D.ipa",
+      "size": 26501790,
+      "minOSVersion": "16.0",
+      "fullDate": "20260516000000",
+      "type": 1
+    },
+    {
+      "name": "Помощник",
+      "bundleIdentifier": "ru.darmoros.EcoTracker",
+      "bundleID": "ru.darmoros.EcoTracker",
+      "developerName": "@glesign",
+      "subtitle": "A Russian business banking app for PSB Business customers, pulled from TestFlight and shared as a standalone build. No tweaks or modifications are…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ShareExtension)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: ru.darmoros.EcoTracker\n• Size: 95 MB\n──────────\nA Russian business banking app for PSB Business customers, pulled from TestFlight and shared as a standalone build. No tweaks or modifications are documented for this version.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/glesign/1722.png",
+      "icon": "https://fastsign.dev/tg-icon/glesign/1722.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.5",
+          "buildVersion": "10",
+          "date": "2026-05-16",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1722-%D0%9E%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD%20%D0%9F%D0%BE%D0%BC%D0%BE%D1%89%D0%BD%D0%B8%D0%BA%20v1.5%5Btg@glesign%5D.ipa",
+          "size": 94509275,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ShareExtension)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: ru.darmoros.EcoTracker\n• Size: 95 MB\n──────────\nA Russian business banking app for PSB Business customers, pulled from TestFlight and shared as a standalone build. No tweaks or modifications are…"
+        }
+      ],
+      "version": "1.5",
+      "versionDate": "2026-05-16",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ShareExtension)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: ru.darmoros.EcoTracker\n• Size: 95 MB\n──────────\nA Russian business banking app for PSB Business customers, pulled from TestFlight and shared as a standalone build. No tweaks or modifications are…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1722-%D0%9E%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD%20%D0%9F%D0%BE%D0%BC%D0%BE%D1%89%D0%BD%D0%B8%D0%BA%20v1.5%5Btg@glesign%5D.ipa",
+      "size": 94509275,
+      "minOSVersion": "15.0",
+      "fullDate": "20260516000000",
+      "type": 1
+    },
+    {
+      "name": "Digital Detox Timer",
+      "bundleIdentifier": "ru.digitdetox.app",
+      "bundleID": "ru.digitdetox.app",
+      "developerName": "@glesign",
+      "subtitle": "Digital Detox Timer is a focus timer app from Sber Mobile that has since been pulled from the App Store. This build preserves the app for…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: ru.digitdetox.app\n• Size: 83 MB\n──────────\nDigital Detox Timer is a focus timer app from Sber Mobile that has since been pulled from the App Store. This build preserves the app for sideloading, with no tweaks or modifications documented.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/glesign/1723.png",
+      "icon": "https://fastsign.dev/tg-icon/glesign/1723.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "buildVersion": "4",
+          "date": "2026-05-16",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1723-%D0%A4%D0%BE%D0%BA%D1%83%D1%81%20v1.0.1%5Btg@glesign%5D.ipa",
+          "size": 83038265,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: ru.digitdetox.app\n• Size: 83 MB\n──────────\nDigital Detox Timer is a focus timer app from Sber Mobile that has since been pulled from the App Store. This build preserves the app for…"
+        }
+      ],
+      "version": "1.0.1",
+      "versionDate": "2026-05-16",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: ru.digitdetox.app\n• Size: 83 MB\n──────────\nDigital Detox Timer is a focus timer app from Sber Mobile that has since been pulled from the App Store. This build preserves the app for…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1723-%D0%A4%D0%BE%D0%BA%D1%83%D1%81%20v1.0.1%5Btg@glesign%5D.ipa",
+      "size": 83038265,
+      "minOSVersion": "16.0",
+      "fullDate": "20260516000000",
+      "type": 1
+    },
+    {
+      "name": "Купер",
+      "bundleIdentifier": "ru.insttek.kuperapp",
+      "bundleID": "ru.insttek.kuperapp",
+      "developerName": "@glesign",
+      "subtitle": "Kuper is a Russian grocery delivery app for ordering food and household goods from local stores. This build is a copy of the app after it was…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: blatantsPatch\n• Extensions: 3 (KuperAppLiveExtension, MindboxNotificationContentExtension, MindboxNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: ru.insttek.kuperapp\n• Size: 81 MB\n──────────\nKuper is a Russian grocery delivery app for ordering food and household goods from local stores. This build is a copy of the app after it was removed from the App Store, so it can still be installed on devices where it is no longer available.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/glesign/1721.png",
+      "icon": "https://fastsign.dev/tg-icon/glesign/1721.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "17.0.515",
+          "buildVersion": "30680092",
+          "date": "2026-05-16",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1721-%D0%9A%D1%83%D0%BF%D0%B5%D1%80%20v17.0%5Btg@glesign%5D.ipa",
+          "size": 81105723,
+          "minOSVersion": "15.1",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: blatantsPatch\n• Extensions: 3 (KuperAppLiveExtension, MindboxNotificationContentExtension, MindboxNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: ru.insttek.kuperapp\n• Size: 81 MB\n──────────\nKuper is a Russian grocery delivery app for ordering food and household goods from local stores. This build is a copy of the app after it was…"
+        }
+      ],
+      "version": "17.0.515",
+      "versionDate": "2026-05-16",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: blatantsPatch\n• Extensions: 3 (KuperAppLiveExtension, MindboxNotificationContentExtension, MindboxNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: ru.insttek.kuperapp\n• Size: 81 MB\n──────────\nKuper is a Russian grocery delivery app for ordering food and household goods from local stores. This build is a copy of the app after it was…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1721-%D0%9A%D1%83%D0%BF%D0%B5%D1%80%20v17.0%5Btg@glesign%5D.ipa",
+      "size": 81105723,
+      "minOSVersion": "15.1",
+      "fullDate": "20260516000000",
+      "type": 1
+    },
+    {
+      "name": "Coffee Mood",
+      "bundleIdentifier": "COFFEE.MOOD",
+      "bundleID": "COFFEE.MOOD",
+      "developerName": "@glesign",
+      "subtitle": "Coffee Mood is the Modulbank mobile banking app, which has since been pulled from the App Store. This build preserves the app for existing Modulbank…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (MindboxNotificationContentExtension, Notifications)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: COFFEE.MOOD\n• Size: 55 MB\n──────────\nCoffee Mood is the Modulbank mobile banking app, which has since been pulled from the App Store. This build preserves the app for existing Modulbank customers.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/glesign/1704.png",
+      "icon": "https://fastsign.dev/tg-icon/glesign/1704.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.19.0",
+          "buildVersion": "1583",
+          "date": "2026-05-06",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1704-Coffee%20Mood%20v1.19.0%5Btg@glesign%5D.ipa",
+          "size": 54701629,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (MindboxNotificationContentExtension, Notifications)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: COFFEE.MOOD\n• Size: 55 MB\n──────────\nCoffee Mood is the Modulbank mobile banking app, which has since been pulled from the App Store. This build preserves the app for existing Modulbank…"
+        }
+      ],
+      "version": "1.19.0",
+      "versionDate": "2026-05-06",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (MindboxNotificationContentExtension, Notifications)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: COFFEE.MOOD\n• Size: 55 MB\n──────────\nCoffee Mood is the Modulbank mobile banking app, which has since been pulled from the App Store. This build preserves the app for existing Modulbank…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1704-Coffee%20Mood%20v1.19.0%5Btg@glesign%5D.ipa",
+      "size": 54701629,
+      "minOSVersion": "15.0",
+      "fullDate": "20260506000000",
+      "type": 1
+    },
+    {
+      "name": "ImportDrive",
+      "bundleIdentifier": "com.alfa-cabling.importdrive",
+      "bundleID": "com.alfa-cabling.importdrive",
+      "developerName": "@glesign",
+      "subtitle": "ImportDrive is a BKS Bank app build that was pulled from TestFlight. No tweaks or changes are documented for this build, so it appears to be the…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ImportCalculatorPushExtension)\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.alfa-cabling.importdrive\n• Size: 106 MB\n──────────\nImportDrive is a BKS Bank app build that was pulled from TestFlight. No tweaks or changes are documented for this build, so it appears to be the bank app as it was distributed.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/glesign/1703.png",
+      "icon": "https://fastsign.dev/tg-icon/glesign/1703.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "13",
+          "date": "2026-05-06",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1703-ImportDrive%20v1.0.0%5Btg@glesign%5D.ipa",
+          "size": 106076874,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ImportCalculatorPushExtension)\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.alfa-cabling.importdrive\n• Size: 106 MB\n──────────\nImportDrive is a BKS Bank app build that was pulled from TestFlight. No tweaks or changes are documented for this build, so it appears to be the…"
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-05-06",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ImportCalculatorPushExtension)\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.alfa-cabling.importdrive\n• Size: 106 MB\n──────────\nImportDrive is a BKS Bank app build that was pulled from TestFlight. No tweaks or changes are documented for this build, so it appears to be the…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1703-ImportDrive%20v1.0.0%5Btg@glesign%5D.ipa",
+      "size": 106076874,
+      "minOSVersion": "16.0",
+      "fullDate": "20260506000000",
+      "type": 1
+    },
+    {
+      "name": "M Habit",
+      "bundleIdentifier": "com.habittracker.josephine.app",
+      "bundleID": "com.habittracker.josephine.app",
+      "developerName": "@glesign",
+      "subtitle": "M Habit is a habit tracking app from MKB Bank that was pulled from TestFlight. This build is a preserved copy of that removed release, with no…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (PushService)\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.habittracker.josephine.app\n• Size: 248 MB\n──────────\nM Habit is a habit tracking app from MKB Bank that was pulled from TestFlight. This build is a preserved copy of that removed release, with no modifications documented.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/glesign/1702.png",
+      "icon": "https://fastsign.dev/tg-icon/glesign/1702.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "3",
+          "date": "2026-05-06",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1702-M%20Habit%20v1.0.0%5Btg@glesign%5D.ipa",
+          "size": 247786652,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (PushService)\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.habittracker.josephine.app\n• Size: 248 MB\n──────────\nM Habit is a habit tracking app from MKB Bank that was pulled from TestFlight. This build is a preserved copy of that removed release, with no…"
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-05-06",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (PushService)\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.habittracker.josephine.app\n• Size: 248 MB\n──────────\nM Habit is a habit tracking app from MKB Bank that was pulled from TestFlight. This build is a preserved copy of that removed release, with no…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1702-M%20Habit%20v1.0.0%5Btg@glesign%5D.ipa",
+      "size": 247786652,
+      "minOSVersion": "16.0",
+      "fullDate": "20260506000000",
+      "type": 1
+    },
+    {
+      "name": "ФинГрам",
+      "bundleIdentifier": "ru.fingram",
+      "bundleID": "ru.fingram",
+      "developerName": "@glesign",
+      "subtitle": "FinGram is Sovcombank's mobile banking app, which has since been pulled from the App Store. This build preserves access to the app for existing users.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (NotificationService)\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: ru.fingram\n• Size: 45 MB\n──────────\nFinGram is Sovcombank's mobile banking app, which has since been pulled from the App Store. This build preserves access to the app for existing users.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/glesign/1701.png",
+      "icon": "https://fastsign.dev/tg-icon/glesign/1701.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.1",
+          "buildVersion": "1",
+          "date": "2026-05-06",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1701-%D0%A4%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%BC%20v1.1.0%5Btg@glesign%5D.ipa",
+          "size": 44574459,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (NotificationService)\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: ru.fingram\n• Size: 45 MB\n──────────\nFinGram is Sovcombank's mobile banking app, which has since been pulled from the App Store. This build preserves access to the app for existing users."
+        }
+      ],
+      "version": "1.1",
+      "versionDate": "2026-05-06",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (NotificationService)\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: ru.fingram\n• Size: 45 MB\n──────────\nFinGram is Sovcombank's mobile banking app, which has since been pulled from the App Store. This build preserves access to the app for existing users.",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1701-%D0%A4%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%BC%20v1.1.0%5Btg@glesign%5D.ipa",
+      "size": 44574459,
+      "minOSVersion": "16.0",
+      "fullDate": "20260506000000",
+      "type": 1
+    },
+    {
+      "name": "MKB-Online",
+      "bundleIdentifier": "com.sleeptracker.mateusz.app",
+      "bundleID": "com.sleeptracker.mateusz.app",
+      "developerName": "@glesign",
+      "subtitle": "MKB-Online is a mobile banking app for MKB Bank, offering account access and everyday banking services. This build was pulled from TestFlight, so it…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (PushService)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.sleeptracker.mateusz.app\n• Size: 187 MB\n──────────\nMKB-Online is a mobile banking app for MKB Bank, offering account access and everyday banking services. This build was pulled from TestFlight, so it is no longer available through Apple's testing program.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/glesign/1692.png",
+      "icon": "https://fastsign.dev/tg-icon/glesign/1692.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "6",
+          "date": "2026-04-29",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1692-MKB%20Online%20v1.0.0%5Btg@glesign%5D.ipa",
+          "size": 186715299,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (PushService)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.sleeptracker.mateusz.app\n• Size: 187 MB\n──────────\nMKB-Online is a mobile banking app for MKB Bank, offering account access and everyday banking services. This build was pulled from TestFlight, so it…"
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-04-29",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (PushService)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.sleeptracker.mateusz.app\n• Size: 187 MB\n──────────\nMKB-Online is a mobile banking app for MKB Bank, offering account access and everyday banking services. This build was pulled from TestFlight, so it…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1692-MKB%20Online%20v1.0.0%5Btg@glesign%5D.ipa",
+      "size": 186715299,
+      "minOSVersion": "16.0",
+      "fullDate": "20260429000000",
+      "type": 1
+    },
+    {
+      "name": "Hotline Miami",
+      "bundleIdentifier": "com.gleports.hotlinemiami",
+      "bundleID": "com.gleports.hotlinemiami",
+      "developerName": "@glesign",
+      "subtitle": "Hotline Miami is a brutal top-down shooter set in a neon-soaked 80s underworld, where fast combat and a pulsing retro soundtrack drive the action…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.gleports.hotlinemiami\n• Size: 175 MB\n──────────\nHotline Miami is a brutal top-down shooter set in a neon-soaked 80s underworld, where fast combat and a pulsing retro soundtrack drive the action. This iOS port brings the full game to mobile with gamepad support, and it requires iOS 14.0 or later.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/glesign/1690.png",
+      "icon": "https://fastsign.dev/tg-icon/glesign/1690.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.6.0",
+          "buildVersion": "0",
+          "date": "2026-04-28",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1690-Hotline%20Miami%20v0.6.0%5Btg@glesign%5D.ipa",
+          "size": 175052277,
+          "minOSVersion": "14.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.gleports.hotlinemiami\n• Size: 175 MB\n──────────\nHotline Miami is a brutal top-down shooter set in a neon-soaked 80s underworld, where fast combat and a pulsing retro soundtrack drive the action…"
+        }
+      ],
+      "version": "0.6.0",
+      "versionDate": "2026-04-28",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.gleports.hotlinemiami\n• Size: 175 MB\n──────────\nHotline Miami is a brutal top-down shooter set in a neon-soaked 80s underworld, where fast combat and a pulsing retro soundtrack drive the action…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1690-Hotline%20Miami%20v0.6.0%5Btg@glesign%5D.ipa",
+      "size": 175052277,
+      "minOSVersion": "14.0",
+      "fullDate": "20260428000000",
+      "type": 1
+    },
+    {
+      "name": "Home Ключи",
+      "bundleIdentifier": "com.yuriynikitin.homekeys",
+      "bundleID": "com.yuriynikitin.homekeys",
+      "developerName": "@glesign",
+      "subtitle": "Home Ключи is the Dom.RF Bank app that has since been pulled from the App Store. This build preserves access to the bank's services for existing…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.yuriynikitin.homekeys\n• Size: 86 MB\n──────────\nHome Ключи is the Dom.RF Bank app that has since been pulled from the App Store. This build preserves access to the bank's services for existing users.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/glesign/1683.png",
+      "icon": "https://fastsign.dev/tg-icon/glesign/1683.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.2.1",
+          "buildVersion": "5",
+          "date": "2026-04-24",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1683-Home%20%D0%9A%D0%BB%D1%8E%D1%87%D0%B8%20v1.2.1%5Btg@glesign%5D.ipa",
+          "size": 85849523,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.yuriynikitin.homekeys\n• Size: 86 MB\n──────────\nHome Ключи is the Dom.RF Bank app that has since been pulled from the App Store. This build preserves access to the bank's services for existing…"
+        }
+      ],
+      "version": "1.2.1",
+      "versionDate": "2026-04-24",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.yuriynikitin.homekeys\n• Size: 86 MB\n──────────\nHome Ключи is the Dom.RF Bank app that has since been pulled from the App Store. This build preserves access to the bank's services for existing…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1683-Home%20%D0%9A%D0%BB%D1%8E%D1%87%D0%B8%20v1.2.1%5Btg@glesign%5D.ipa",
+      "size": 85849523,
+      "minOSVersion": "16.0",
+      "fullDate": "20260424000000",
+      "type": 1
+    },
+    {
+      "name": "KirovVestnikMainTarget",
+      "bundleIdentifier": "ru.kirovvestnik",
+      "bundleID": "ru.kirovvestnik",
+      "developerName": "@glesign",
+      "subtitle": "A Russian banking app from Kirov that was pulled from TestFlight, preserved here as a sideloadable build. No tweaks or modifications are documented…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (KirovVestnikNotificationServiceExtension, KirovVestnikWidgetExtension)\n• Devices: iPhone · Minimum iOS 15.8\n• Installs as: ru.kirovvestnik\n• Size: 30 MB\n──────────\nA Russian banking app from Kirov that was pulled from TestFlight, preserved here as a sideloadable build. No tweaks or modifications are documented, so expect the app as its developers last shipped it.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/glesign/1664.png",
+      "icon": "https://fastsign.dev/tg-icon/glesign/1664.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "196",
+          "date": "2026-04-18",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1664-NewsFloww%20v1.0.0%5Btg@glesign%5D.ipa",
+          "size": 29718119,
+          "minOSVersion": "15.8",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (KirovVestnikNotificationServiceExtension, KirovVestnikWidgetExtension)\n• Devices: iPhone · Minimum iOS 15.8\n• Installs as: ru.kirovvestnik\n• Size: 30 MB\n──────────\nA Russian banking app from Kirov that was pulled from TestFlight, preserved here as a sideloadable build. No tweaks or modifications are documented…"
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-04-18",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (KirovVestnikNotificationServiceExtension, KirovVestnikWidgetExtension)\n• Devices: iPhone · Minimum iOS 15.8\n• Installs as: ru.kirovvestnik\n• Size: 30 MB\n──────────\nA Russian banking app from Kirov that was pulled from TestFlight, preserved here as a sideloadable build. No tweaks or modifications are documented…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1664-NewsFloww%20v1.0.0%5Btg@glesign%5D.ipa",
+      "size": 29718119,
+      "minOSVersion": "15.8",
+      "fullDate": "20260418000000",
+      "type": 1
+    },
+    {
+      "name": "PRO Зерно",
+      "bundleIdentifier": "ru.scanner.coffeebean",
+      "bundleID": "ru.scanner.coffeebean",
+      "developerName": "@glesign",
+      "subtitle": "PRO Зерно is a Russian-language grain inspection tool from Rosselkhozbank that was pulled from the App Store. This build preserves the app for…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (NotificationsService)\n• Devices: iPhone, iPad · Minimum iOS 10.0\n• Installs as: ru.scanner.coffeebean\n• Size: 31 MB\n──────────\nPRO Зерно is a Russian-language grain inspection tool from Rosselkhozbank that was pulled from the App Store. This build preserves the app for sideloading, with no tweaks or modifications documented.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/glesign/1650.png",
+      "icon": "https://fastsign.dev/tg-icon/glesign/1650.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "buildVersion": "1.1.1",
+          "date": "2026-04-15",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1650-Pro%20%D0%B7%D0%B5%D1%80%D0%BD%D0%BE%20v1.1%5Btg@glesign%5D.ipa",
+          "size": 30921162,
+          "minOSVersion": "10.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (NotificationsService)\n• Devices: iPhone, iPad · Minimum iOS 10.0\n• Installs as: ru.scanner.coffeebean\n• Size: 31 MB\n──────────\nPRO Зерно is a Russian-language grain inspection tool from Rosselkhozbank that was pulled from the App Store. This build preserves the app for…"
+        }
+      ],
+      "version": "1.1.1",
+      "versionDate": "2026-04-15",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (NotificationsService)\n• Devices: iPhone, iPad · Minimum iOS 10.0\n• Installs as: ru.scanner.coffeebean\n• Size: 31 MB\n──────────\nPRO Зерно is a Russian-language grain inspection tool from Rosselkhozbank that was pulled from the App Store. This build preserves the app for…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1650-Pro%20%D0%B7%D0%B5%D1%80%D0%BD%D0%BE%20v1.1%5Btg@glesign%5D.ipa",
+      "size": 30921162,
+      "minOSVersion": "10.0",
+      "fullDate": "20260415000000",
+      "type": 1
+    },
+    {
+      "name": "Smart Quiz",
+      "bundleIdentifier": "smquiz.smquiz.smquiz",
+      "bundleID": "smquiz.smquiz.smquiz",
+      "developerName": "@glesign",
+      "subtitle": "Smart Quiz is a SberKids learning app for children, built around quizzes and educational activities. It has since been removed from the App Store…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (KidsNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: smquiz.smquiz.smquiz\n• Size: 98 MB\n──────────\nSmart Quiz is a SberKids learning app for children, built around quizzes and educational activities. It has since been removed from the App Store, so this build is the way to keep using it on your device.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/glesign/1649.png",
+      "icon": "https://fastsign.dev/tg-icon/glesign/1649.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "5.10.1",
+          "buildVersion": "3",
+          "date": "2026-04-15",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1649-SmartQuiz%20v5.10.1%5Btg@glesign%5D.ipa",
+          "size": 98307189,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (KidsNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: smquiz.smquiz.smquiz\n• Size: 98 MB\n──────────\nSmart Quiz is a SberKids learning app for children, built around quizzes and educational activities. It has since been removed from the App Store…"
+        }
+      ],
+      "version": "5.10.1",
+      "versionDate": "2026-04-15",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (KidsNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: smquiz.smquiz.smquiz\n• Size: 98 MB\n──────────\nSmart Quiz is a SberKids learning app for children, built around quizzes and educational activities. It has since been removed from the App Store…",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1649-SmartQuiz%20v5.10.1%5Btg@glesign%5D.ipa",
+      "size": 98307189,
+      "minOSVersion": "15.0",
+      "fullDate": "20260415000000",
+      "type": 1
+    },
+    {
+      "name": "Hentasis",
+      "bundleIdentifier": "com.hentasis.app",
+      "bundleID": "com.hentasis.app",
+      "developerName": "@glesign",
+      "subtitle": "Hentasis is an app for browsing 18+ content from the Hentasis website on iPhone and iPad. This build requires iOS 15.0 or later.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.hentasis.app\n• Size: 4 MB\n──────────\nHentasis is an app for browsing 18+ content from the Hentasis website on iPhone and iPad. This build requires iOS 15.0 or later.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "iconURL": "https://fastsign.dev/tg-icon/glesign/1518.png",
+      "icon": "https://fastsign.dev/tg-icon/glesign/1518.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2025-12-24",
+          "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1518-Hentasis%20v1.0.0%5Btg@glesign%5D.ipa",
+          "size": 3711554,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.hentasis.app\n• Size: 4 MB\n──────────\nHentasis is an app for browsing 18+ content from the Hentasis website on iPhone and iPad. This build requires iOS 15.0 or later."
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2025-12-24",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.hentasis.app\n• Size: 4 MB\n──────────\nHentasis is an app for browsing 18+ content from the Hentasis website on iPhone and iPad. This build requires iOS 15.0 or later.",
+      "downloadURL": "https://fastsign.dev/d/pjdn5amu/glesign/1518-Hentasis%20v1.0.0%5Btg@glesign%5D.ipa",
+      "size": 3711554,
+      "minOSVersion": "15.0",
+      "fullDate": "20251224000000",
+      "type": 1
+    }
+  ]
+}

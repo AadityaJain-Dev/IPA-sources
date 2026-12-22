@@ -1,0 +1,306 @@
+{
+  "generatedAt": "2026-12-22T06:52:00.090Z",
+  "aggregate": {
+    "url": "https://fastsign.dev/repo.json",
+    "entries": 16156
+  },
+  "sources": [
+    {
+      "slug": "apptesters-ipa-repo",
+      "name": "AppTesters IPA Repo",
+      "kind": "repository",
+      "url": "https://ipa-sources.aadityajain.dev/sources/apptesters-ipa-repo.json",
+      "apps": 1110,
+      "entries": 10754,
+      "unverified": 11
+    },
+    {
+      "slug": "neoncat-og-trollstore-ipas",
+      "name": "Neoncat-OG TrollStore IPAs",
+      "kind": "repository",
+      "url": "https://ipa-sources.aadityajain.dev/sources/neoncat-og-trollstore-ipas.json",
+      "apps": 570,
+      "entries": 1803,
+      "unverified": 58
+    },
+    {
+      "slug": "iosdecrypted",
+      "name": "iOSDecrypted",
+      "kind": "telegram",
+      "url": "https://ipa-sources.aadityajain.dev/sources/iosdecrypted.json",
+      "apps": 597,
+      "entries": 597,
+      "unverified": 1
+    },
+    {
+      "slug": "swaggyp36000-trollstore-ipas",
+      "name": "swaggyP36000 TrollStore IPAs",
+      "kind": "repository",
+      "url": "https://ipa-sources.aadityajain.dev/sources/swaggyp36000-trollstore-ipas.json",
+      "apps": 249,
+      "entries": 491,
+      "unverified": 0
+    },
+    {
+      "slug": "sa1y0miii",
+      "name": "@Sa1y0miii",
+      "kind": "telegram",
+      "url": "https://ipa-sources.aadityajain.dev/sources/sa1y0miii.json",
+      "apps": 332,
+      "entries": 417,
+      "unverified": 0
+    },
+    {
+      "slug": "kamohacks",
+      "name": "@kamohacks",
+      "kind": "telegram",
+      "url": "https://ipa-sources.aadityajain.dev/sources/kamohacks.json",
+      "apps": 368,
+      "entries": 374,
+      "unverified": 0
+    },
+    {
+      "slug": "cypwn-ipa-library",
+      "name": "CyPwn IPA Library",
+      "kind": "repository",
+      "url": "https://ipa-sources.aadityajain.dev/sources/cypwn-ipa-library.json",
+      "apps": 277,
+      "entries": 302,
+      "unverified": 5
+    },
+    {
+      "slug": "tubevault",
+      "name": "TubeVault",
+      "kind": "repository",
+      "url": "https://ipa-sources.aadityajain.dev/sources/tubevault.json",
+      "apps": 88,
+      "entries": 196,
+      "unverified": 0
+    },
+    {
+      "slug": "ipavault",
+      "name": "@ipavault",
+      "kind": "telegram",
+      "url": "https://ipa-sources.aadityajain.dev/sources/ipavault.json",
+      "apps": 60,
+      "entries": 205,
+      "unverified": 0
+    },
+    {
+      "slug": "owo-source",
+      "name": "OwO Source",
+      "kind": "repository",
+      "url": "https://ipa-sources.aadityajain.dev/sources/owo-source.json",
+      "apps": 65,
+      "entries": 180,
+      "unverified": 0
+    },
+    {
+      "slug": "ipa-dark",
+      "name": "@ipa_dark",
+      "kind": "telegram",
+      "url": "https://ipa-sources.aadityajain.dev/sources/ipa-dark.json",
+      "apps": 163,
+      "entries": 163,
+      "unverified": 0
+    },
+    {
+      "slug": "riftysipalibrary",
+      "name": "@riftysIPAlibrary",
+      "kind": "telegram",
+      "url": "https://ipa-sources.aadityajain.dev/sources/riftysipalibrary.json",
+      "apps": 127,
+      "entries": 127,
+      "unverified": 0
+    },
+    {
+      "slug": "tdmbest-ipas",
+      "name": "@tdmbest_ipas",
+      "kind": "telegram",
+      "url": "https://ipa-sources.aadityajain.dev/sources/tdmbest-ipas.json",
+      "apps": 41,
+      "entries": 54,
+      "unverified": 0
+    },
+    {
+      "slug": "blatants",
+      "name": "@blatants",
+      "kind": "telegram",
+      "url": "https://ipa-sources.aadityajain.dev/sources/blatants.json",
+      "apps": 29,
+      "entries": 35,
+      "unverified": 0
+    },
+    {
+      "slug": "scholars-lounge",
+      "name": "scholars lounge",
+      "kind": "telegram",
+      "url": "https://ipa-sources.aadityajain.dev/sources/scholars-lounge.json",
+      "apps": 27,
+      "entries": 39,
+      "unverified": 0
+    },
+    {
+      "slug": "glesign",
+      "name": "@glesign",
+      "kind": "telegram",
+      "url": "https://ipa-sources.aadityajain.dev/sources/glesign.json",
+      "apps": 22,
+      "entries": 22,
+      "unverified": 0
+    },
+    {
+      "slug": "wuxu-s-library",
+      "name": "WuXu's Library",
+      "kind": "repository",
+      "url": "https://ipa-sources.aadityajain.dev/sources/wuxu-s-library.json",
+      "apps": 18,
+      "entries": 18,
+      "unverified": 0
+    },
+    {
+      "slug": "quantum-source",
+      "name": "Quantum Source",
+      "kind": "repository",
+      "url": "https://ipa-sources.aadityajain.dev/sources/quantum-source.json",
+      "apps": 14,
+      "entries": 14,
+      "unverified": 0
+    },
+    {
+      "slug": "dvntm",
+      "name": "dvntm",
+      "kind": "repository",
+      "url": "https://ipa-sources.aadityajain.dev/sources/dvntm.json",
+      "apps": 7,
+      "entries": 13,
+      "unverified": 0
+    },
+    {
+      "slug": "bunduuk",
+      "name": "bunduuk",
+      "kind": "repository",
+      "url": "https://ipa-sources.aadityajain.dev/sources/bunduuk.json",
+      "apps": 11,
+      "entries": 11,
+      "unverified": 0
+    },
+    {
+      "slug": "altstore",
+      "name": "AltStore",
+      "kind": "repository",
+      "url": "https://ipa-sources.aadityajain.dev/sources/altstore.json",
+      "apps": 7,
+      "entries": 10,
+      "unverified": 0
+    },
+    {
+      "slug": "ryuksign",
+      "name": "RyukSign",
+      "kind": "repository",
+      "url": "https://ipa-sources.aadityajain.dev/sources/ryuksign.json",
+      "apps": 6,
+      "entries": 9,
+      "unverified": 0
+    },
+    {
+      "slug": "ciesipas",
+      "name": "@ciesIPAs",
+      "kind": "telegram",
+      "url": "https://ipa-sources.aadityajain.dev/sources/ciesipas.json",
+      "apps": 7,
+      "entries": 7,
+      "unverified": 0
+    },
+    {
+      "slug": "spyg-vault",
+      "name": "@spyg_vault",
+      "kind": "telegram",
+      "url": "https://ipa-sources.aadityajain.dev/sources/spyg-vault.json",
+      "apps": 7,
+      "entries": 11,
+      "unverified": 0
+    },
+    {
+      "slug": "fouad-raheb",
+      "name": "Fouad Raheb",
+      "kind": "repository",
+      "url": "https://ipa-sources.aadityajain.dev/sources/fouad-raheb.json",
+      "apps": 6,
+      "entries": 6,
+      "unverified": 0
+    },
+    {
+      "slug": "binnichtaktivsipas",
+      "name": "@binnichtaktivsipas",
+      "kind": "telegram",
+      "url": "https://ipa-sources.aadityajain.dev/sources/binnichtaktivsipas.json",
+      "apps": 6,
+      "entries": 6,
+      "unverified": 0
+    },
+    {
+      "slug": "nexsideloading",
+      "name": "NexSideloading",
+      "kind": "repository",
+      "url": "https://ipa-sources.aadityajain.dev/sources/nexsideloading.json",
+      "apps": 5,
+      "entries": 5,
+      "unverified": 0
+    },
+    {
+      "slug": "ramramzz",
+      "name": "ramramzz",
+      "kind": "repository",
+      "url": "https://ipa-sources.aadityajain.dev/sources/ramramzz.json",
+      "apps": 5,
+      "entries": 5,
+      "unverified": 0
+    },
+    {
+      "slug": "randomblock1-altstore",
+      "name": "Randomblock1 AltStore",
+      "kind": "repository",
+      "url": "https://ipa-sources.aadityajain.dev/sources/randomblock1-altstore.json",
+      "apps": 3,
+      "entries": 3,
+      "unverified": 0
+    },
+    {
+      "slug": "randomblock1",
+      "name": "Randomblock1",
+      "kind": "repository",
+      "url": "https://ipa-sources.aadityajain.dev/sources/randomblock1.json",
+      "apps": 3,
+      "entries": 3,
+      "unverified": 0
+    },
+    {
+      "slug": "compiledipas",
+      "name": "@compiledipas",
+      "kind": "telegram",
+      "url": "https://ipa-sources.aadityajain.dev/sources/compiledipas.json",
+      "apps": 2,
+      "entries": 2,
+      "unverified": 0
+    },
+    {
+      "slug": "fastsign",
+      "name": "FastSign",
+      "kind": "repository",
+      "url": "https://ipa-sources.aadityajain.dev/sources/fastsign.json",
+      "apps": 1,
+      "entries": 1,
+      "unverified": 0
+    },
+    {
+      "slug": "unclassified",
+      "name": "Unclassified",
+      "kind": "mixed",
+      "url": "https://ipa-sources.aadityajain.dev/sources/unclassified.json",
+      "apps": 249,
+      "entries": 273,
+      "unverified": 9
+    }
+  ]
+}
