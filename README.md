@@ -4,7 +4,7 @@ Splits **Alan's Gigantic Repo** ([fastsign.dev](https://fastsign.dev), `repo.jso
 
 The files are rebuilt every day by GitHub Actions and published to the `publish` branch. A Cloudflare Worker serves its `site/` folder as static files at <https://ipa-sources.aadityajain.dev>.
 
-> **Status:** running. The first full IPA read finished on 2026-12-22 (18,135 IPAs read), and the workflow updates every Source daily. The design record is [`.scratch/source-splitter/spec.md`](.scratch/source-splitter/spec.md).
+> **Status:** running. The first full IPA read finished on 2026-12-22 (18,135 IPAs read), the workflow updates every Source daily, and the site has been live at <https://ipa-sources.aadityajain.dev> since 2026-12-22. The design record is [`.scratch/source-splitter/spec.md`](.scratch/source-splitter/spec.md).
 
 > **Disclaimer:** every app and download link comes from third-party Sources through the Aggregate Repo. This project doesn't host IPAs and doesn't vouch for any Source. Which Sources to trust is your decision.
 
@@ -111,7 +111,7 @@ The site is a static-assets Worker named `ipa-sources`, built by Cloudflare's Wo
 1. In the Cloudflare dashboard, go to *Workers & Pages* and create a Worker named `ipa-sources` connected to this GitHub repository. The name must match `name` in `deploy/wrangler.jsonc`, or the build fails.
 2. In the Worker's *Settings → Build*: leave the build command empty and keep the deploy command `npx wrangler deploy`.
 3. In *Settings → Build → Branch control*, set the production branch to `publish` and turn off preview builds, so pushes to `main` don't build.
-4. In *Settings → Domains & Routes*, add the custom domain `ipa-sources.aadityajain.dev`.
+4. In *Settings → Domains & Routes*, add the custom domain `ipa-sources.aadityajain.dev`. A new custom domain can show an error for a few minutes while Cloudflare issues its certificate.
 
 Every push to `publish` deploys: the daily workflow, and `npm run seed:upload`. Workers static assets allow 20,000 files and 25 MiB per file on the free plan; there are 35 files, and the largest Source File is about 11 MB.
 
