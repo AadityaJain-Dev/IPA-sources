@@ -49,6 +49,28 @@ function ruleKey(rule, slug) {
   return `${keys[0]}:${rule[keys[0]].trim().toLowerCase()}`;
 }
 
+function isHttpsURL(value) {
+  return typeof value === 'string' && URL.canParse(value) && new URL(value).protocol === 'https:';
+}
+
+const HTTPS_URL = [isHttpsURL, 'an https URL'];
+const NAME = [(value) => typeof value === 'string' && value.trim() !== '', 'a non-empty name'];
+/**
+ * The forms of a Source's `iconFrom` (where its saved Source Icon came from), each with what its value must be.
+ * Information only; the build never reads it.
+ */
+const ICON_FORMS = { catalog: HTTPS_URL, telegram: NAME, image: HTTPS_URL, github: NAME };
+
+function checkIconFrom(iconFrom, slug) {
+  const keys = Object.keys(iconFrom ?? {});
+  const [form] = keys;
+  if (keys.length !== 1 || !Object.hasOwn(ICON_FORMS, form)) {
+    throw new SourcesError(`Source "${slug}": iconFrom needs exactly one of ${Object.keys(ICON_FORMS).map((f) => `"${f}"`).join(', ')}.`);
+  }
+  const [valid, expected] = ICON_FORMS[form];
+  if (!valid(iconFrom[form])) throw new SourcesError(`Source "${slug}": iconFrom.${form} must be ${expected}.`);
+}
+
 /** Validates the parsed sources.json and indexes it by slug and by Download Origin. */
 export function loadSources(file) {
   if (!file || !Array.isArray(file.sources)) throw new SourcesError('sources.json needs a "sources" list.');
@@ -83,6 +105,7 @@ export function loadSources(file) {
         byGithubOwner.set(owner, byGithubOwner.has(owner) && byGithubOwner.get(owner) !== source ? null : source);
       }
     }
+    if (source.iconFrom !== undefined) checkIconFrom(source.iconFrom, slug);
     bySlug.set(slug, source);
   }
   bySlug.set(UNCLASSIFIED.slug, UNCLASSIFIED);

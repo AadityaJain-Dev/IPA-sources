@@ -46,6 +46,7 @@ It must work in every common **Store**: AltStore, SideStore, Feather, Ksign, Bar
     - `{ "github": "<owner>/<repo>" }` matches `github.com/<owner>/<repo>/…`
     - `{ "host": "<host>" }` matches any other host
   - optional `iconURL`, which replaces the published icon (see *Source icons*)
+  - optional `iconFrom`, where the saved icon in `icons/` came from (see *Source icons*)
   - optional `website`; without it, a Telegram **Source** links to `t.me/<handle>` and a GitHub one to its repository
 - **Bootstrap**: a one-time script builds a first `sources.json` from today's data and from the **Source** list on the **Aggregate Repo**'s homepage. That is the 14 Telegram handles plus the repository and host origins with ≥3 **Entries**. A human reviews it.
 - **Developer Sources**: an **Entry** that matches no rule but links to an app's own GitHub releases (`github.com/<owner>/<repo>/…`) goes to the **Developer Source** of that GitHub owner. The build makes these; they are not in `sources.json`.
@@ -75,7 +76,24 @@ It must work in every common **Store**: AltStore, SideStore, Feather, Ksign, Bar
 
 Each **Source File** has its own icon, so none borrows the **Aggregate Repo**'s.
 
-- `icons/<slug>.png` or `icons/<slug>.jpg` on `main` is a saved copy of the **Source**'s public picture (Telegram channel photo, GitHub owner avatar, or its website's or feed's icon), served from `<baseURL>/icons/`. It is refreshed by hand: Telegram's image links expire, so nothing is hotlinked.
+- `icons/<slug>.png` or `icons/<slug>.jpg` on `main` is a saved copy of the picture the **Source** shows itself, so people can tell it is the same **Source**. It is served from `<baseURL>/icons/` and replaced only by hand: a changed picture might be a rebrand or a channel taken over. Nothing is hotlinked.
+- The picture is the first of these that exists. It must be PNG or JPEG; one offered only as SVG or ICO counts as not existing.
+  1. The icon the **Source** sets in its own catalog file: its top-level `iconURL`, else `META.repoIcon`. It counts even when it is the icon of the **Source**'s main app.
+  2. The picture where people meet it: the Telegram channel's photo, or the project's own logo or app icon (the largest size offered; a website's touch icon when there is nothing better).
+  3. The GitHub owner's avatar, unless it is GitHub's default generated pattern.
+  4. A generated tile.
+- Each **Source** in `sources.json` with a saved icon records where it came from in `iconFrom`, exactly one of:
+  - `{ "catalog": "<https URL>" }`: the `iconURL`, else `META.repoIcon`, of that catalog JSON (rule 1)
+  - `{ "telegram": "<handle>" }`: the `og:image` of `https://t.me/<handle>`; the image links themselves expire (rule 2)
+  - `{ "image": "<https URL>" }`: that file (rule 2)
+  - `{ "github": "<owner>" }`: `https://github.com/<owner>.png?size=256` (rule 3)
+- `iconFrom` is for people and `icons:check`; the build downloads nothing because of it. A malformed one is a config error like any other in `sources.json`. A test checks that every file in `icons/` belongs to a **Source** and has an `iconFrom`, and that every `iconFrom` has a saved icon.
+- `npm run icons:check` (`scripts/check-icons.js`) notices a **Source** that changed its picture. It runs locally, never on GitHub Actions, and changes nothing in `icons/`.
+  - For each **Source** with `iconFrom` it downloads the current picture and compares its SHA-256 with the saved file's. It prints one line per **Source**: `same`, `changed`, `unreachable` (with the reason) or `no iconFrom` (a saved icon without one), then the counts.
+  - A changed picture is written to `.cache/icons-check/<slug>.<ext>` (`.bin` if it is neither PNG nor JPEG) for the maintainer to look at and copy over by hand. Each run first empties that folder.
+  - It exits with code 1 when anything is `changed` or `no iconFrom`. `unreachable` alone is not a failure: hosts go down.
+  - Requests run one at a time, `ipaReads.delayMs` apart, with the bot User-Agent and a 15 s timeout, over HTTPS only (redirects included, at most 5). A picture or t.me page may be at most 5 MB, a catalog file 40 MB (the AppTesters catalog is 11 MB). Downloads are untrusted data: hashed and saved, never decoded or run.
+  - A host that answers 403, 429 or 503 is not requested again in that run. The other **Sources** that need it are `unreachable`, with the host and status as the reason.
 - A **Developer Source** is made by the build, so the build saves its picture too: its owner's GitHub avatar (`https://github.com/<owner>.png?size=256`). The copy is cached in `_state/avatars/`, with the download dates in `avatars.json` there, published in `site/icons/` as `<slug>.png` or `.jpg`, and its **Source File**'s `iconURL` points at that copy.
   - A new **Developer Source** gets its avatar on its first run. A copy is downloaded again after 7 days.
   - A failed download keeps the cached copy and is tried again on the next run.

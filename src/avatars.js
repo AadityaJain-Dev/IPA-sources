@@ -2,6 +2,7 @@
 // The downloads are untrusted: only the bytes of a PNG or JPEG of a sensible size are kept, and nothing decodes them.
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { limitedFetch, SLOW_DOWN } from './limited-fetch.js';
 
 export const AVATARS_DIR = 'avatars';
 const MANIFEST = 'avatars.json';
@@ -11,7 +12,6 @@ const MIN_SIDE = 16;
 const MAX_SIDE = 1024;
 const TIMEOUT_MS = 15_000;
 const MAX_REDIRECTS = 3;
-const SLOW_DOWN = [403, 429, 503];
 /** After this many requests in a row with no usable answer, the rest wait for the next run. */
 const MAX_FAILURES_IN_A_ROW = 5;
 
@@ -33,12 +33,22 @@ function jpegFrame(data) {
   return null;
 }
 
+/** Where an owner's avatar is. */
+export const avatarURL = (owner) => `https://github.com/${encodeURIComponent(owner)}.png?size=256`;
+
+/** 'png' or 'jpg' from the first bytes of a file, otherwise null. It says nothing about the rest. */
+export function signatureOf(data) {
+  if (data.subarray(0, 4).equals(PNG_START.subarray(0, 4))) return 'png';
+  return data[0] === 0xff && data[1] === 0xd8 ? 'jpg' : null;
+}
+
 /** 'png' or 'jpg' for a whole picture of a sensible size, otherwise null. */
 function pictureType(data) {
-  if (data.length >= 45 && data.subarray(0, 16).equals(PNG_START) && data.subarray(-12).equals(PNG_END)) {
+  const signature = signatureOf(data);
+  if (signature === 'png' && data.length >= 45 && data.subarray(0, 16).equals(PNG_START) && data.subarray(-12).equals(PNG_END)) {
     return sensible(data.readUInt32BE(16), data.readUInt32BE(20)) ? 'png' : null;
   }
-  if (data[0] === 0xff && data[1] === 0xd8) {
+  if (signature === 'jpg') {
     const frame = jpegFrame(data);
     const whole = frame && data.lastIndexOf(Buffer.from([0xff, 0xd9])) > frame.at;
     return whole && sensible(frame.width, frame.height) ? 'jpg' : null;
@@ -47,31 +57,6 @@ function pictureType(data) {
 }
 
 const onGitHub = ({ protocol, hostname }) => protocol === 'https:' && (hostname === 'github.com' || hostname.endsWith('.githubusercontent.com'));
-
-/** A GET that follows redirects to GitHub's own hosts only; any other redirect is returned as it came. */
-async function fetchFromGitHub(address, { fetch, headers, signal }) {
-  let url = new URL(address);
-  for (let hop = 0; ; hop += 1) {
-    const response = await fetch(url.href, { headers, signal, redirect: 'manual' });
-    const location = response.status >= 300 && response.status < 400 ? response.headers.get('location') : null;
-    const next = location && new URL(location, url);
-    if (!next || !onGitHub(next) || hop === MAX_REDIRECTS) return response;
-    await response.body?.cancel();
-    url = next;
-  }
-}
-
-/** The response body, or null when it is bigger than an avatar should be. */
-async function readLimited(response) {
-  const chunks = [];
-  let size = 0;
-  for await (const chunk of response.body ?? []) {
-    size += chunk.length;
-    if (size > MAX_BYTES) return null;
-    chunks.push(chunk);
-  }
-  return Buffer.concat(chunks);
-}
 
 /** slug → { file, fetchedAt }. A missing or broken manifest is an empty cache. */
 function loadManifest(path) {
@@ -104,17 +89,19 @@ export async function refreshAvatars(developers, { dir, fetch, userAgent, delayM
     if (asked) await clock.sleep(delayMs);
     asked = true;
     try {
-      const response = await fetchFromGitHub(`https://github.com/${encodeURIComponent(owner)}.png?size=256`, {
+      const signal = AbortSignal.timeout(TIMEOUT_MS); // one time limit for all the hops
+      const { response, data } = await limitedFetch(avatarURL(owner), {
         fetch,
         headers: { 'user-agent': userAgent },
-        signal: AbortSignal.timeout(TIMEOUT_MS),
+        signal: () => signal,
+        follow: onGitHub,
+        maxHops: MAX_REDIRECTS,
+        maxBytes: MAX_BYTES,
       });
       if (!response.ok) {
-        await response.body?.cancel();
         failures = response.status >= 500 ? failures + 1 : 0;
         gaveUp = SLOW_DOWN.includes(response.status);
       } else {
-        const data = await readLimited(response);
         const type = data && pictureType(data);
         failures = 0;
         if (type) {

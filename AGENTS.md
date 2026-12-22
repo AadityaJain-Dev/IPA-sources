@@ -29,6 +29,7 @@ Read these before changing anything:
 
 ```sh
 npm test             # node --test
+npm run icons:check  # compare saved Source Icons with the Sources' current pictures (report only)
 npm run build        # full run into the local publish work folder
 npm run seed         # first full IPA read, resumable; report in .cache/seed-report.md
 npm run seed:upload  # push seed results to publish/_state

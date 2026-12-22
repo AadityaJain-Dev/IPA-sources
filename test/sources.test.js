@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFile } from 'node:fs/promises';
+import { readdir, readFile } from 'node:fs/promises';
 import { downloadOrigin, loadSources, classifyEntries, orderedSources, developerSlug, SourcesError, UNCLASSIFIED } from '../src/sources.js';
 import { slugify } from '../src/text.js';
 
@@ -53,6 +53,12 @@ for (const [label, mutate, message] of [
   ['a rule with two keys', (f) => (f.sources[0].match = [{ telegram: 'a', host: 'b' }]), /exactly one/],
   ['a Source without rules', (f) => (f.sources[0].match = []), /at least one/],
   ['a missing name', (f) => delete f.sources[0].name, /name/],
+  ['an iconFrom of an unknown form', (f) => (f.sources[0].iconFrom = { favicon: 'https://a.example/i.png' }), /iconFrom/],
+  ['an iconFrom with two forms', (f) => (f.sources[0].iconFrom = { telegram: 'a', github: 'b' }), /iconFrom/],
+  ['an iconFrom image that is not https', (f) => (f.sources[0].iconFrom = { image: 'http://a.example/i.png' }), /https/],
+  ['an iconFrom catalog that is not a URL', (f) => (f.sources[0].iconFrom = { catalog: 'repo.json' }), /https/],
+  ['an iconFrom with an empty Telegram handle', (f) => (f.sources[0].iconFrom = { telegram: '  ' }), /non-empty/],
+  ['an iconFrom whose GitHub owner is not text', (f) => (f.sources[0].iconFrom = { github: 7 }), /non-empty/],
 ]) {
   test(`loadSources rejects ${label}`, () => {
     const file = structuredClone(sourcesFile);
@@ -60,6 +66,19 @@ for (const [label, mutate, message] of [
     assert.throws(() => loadSources(file), (error) => error instanceof SourcesError && message.test(error.message));
   });
 }
+
+test('loadSources accepts each form of iconFrom', () => {
+  for (const iconFrom of [
+    { catalog: 'https://a.example/repo.json' },
+    { telegram: 'ipavault' },
+    { image: 'https://a.example/icon.png' },
+    { github: 'Randomblock1' },
+  ]) {
+    const file = structuredClone(sourcesFile);
+    file.sources[0].iconFrom = iconFrom;
+    assert.deepEqual(loadSources(file).bySlug.get('ipavault').iconFrom, iconFrom);
+  }
+});
 
 test('classifyEntries assigns Entries to Sources, own GitHub releases to Developer Sources, and the rest to Unclassified', () => {
   const { bySlug, unknownOrigins, developers } = classifyEntries(fixture.apps, loadSources(sourcesFile));
@@ -168,4 +187,14 @@ test('the committed sources.json is valid', async () => {
   const file = JSON.parse(await readFile(new URL('../sources.json', import.meta.url), 'utf8'));
   const sources = loadSources(file);
   assert.ok(sources.bySlug.size > 10);
+});
+
+test('every saved icon belongs to a Source with an iconFrom, and every iconFrom has one saved icon', async () => {
+  const { sources } = JSON.parse(await readFile(new URL('../sources.json', import.meta.url), 'utf8'));
+  const saved = await readdir(new URL('../icons/', import.meta.url));
+  // Only <slug>.png and <slug>.jpg are published, so any other file name is left over in this comparison.
+  assert.deepEqual(
+    saved.map((file) => file.replace(/\.(png|jpg)$/, '')).sort(),
+    sources.filter((source) => source.iconFrom).map((source) => source.slug).sort(),
+  );
 });

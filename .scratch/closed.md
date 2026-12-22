@@ -6,6 +6,7 @@ Check here before proposing a feature. When a spec or ticket is built or rejecte
 
 - **Source splitter** (spec and tickets 01–10), 2026-12-22. One **Source File** per **Source**, IPA facts, **Variants**, the daily workflow and hosting at `ipa-sources.aadityajain.dev`. The spec is now the design record, [docs/design.md](../docs/design.md). Tickets 01–09 were removed in commit `df70d85`; ticket 10 (workflow and first deploy) on 2026-12-22.
 - **Index page redesign** (spec and tickets 01–03), 2026-12-22. Light-theme page with filters, sorting, hand-set **Trust Levels** and self-hosted **Developer Source** icons. The behaviour is in [docs/design.md](../docs/design.md).
+- **Source icons** (spec and tickets 01–04), 2026-12-22. Each **Source** shows its own current picture, `iconFrom` in `sources.json` records where it came from, and `npm run icons:check` reports upstream changes. The behaviour is in [docs/design.md](../docs/design.md).
 
 ## Rejected
 
