@@ -49,25 +49,26 @@ function ruleKey(rule, slug) {
   return `${keys[0]}:${rule[keys[0]].trim().toLowerCase()}`;
 }
 
-/** The forms of a Source's `iconFrom`: where its saved Source Icon came from. Information only; the build never reads it. */
-const ICON_FORMS = ['catalog', 'telegram', 'image', 'github'];
-
 function isHttpsURL(value) {
   return typeof value === 'string' && URL.canParse(value) && new URL(value).protocol === 'https:';
 }
 
+const HTTPS_URL = [isHttpsURL, 'an https URL'];
+const NAME = [(value) => typeof value === 'string' && value.trim() !== '', 'a non-empty name'];
+/**
+ * The forms of a Source's `iconFrom` (where its saved Source Icon came from), each with what its value must be.
+ * Information only; the build never reads it.
+ */
+const ICON_FORMS = { catalog: HTTPS_URL, telegram: NAME, image: HTTPS_URL, github: NAME };
+
 function checkIconFrom(iconFrom, slug) {
   const keys = Object.keys(iconFrom ?? {});
   const [form] = keys;
-  if (keys.length !== 1 || !ICON_FORMS.includes(form)) {
-    throw new SourcesError(`Source "${slug}": iconFrom needs exactly one of ${ICON_FORMS.map((f) => `"${f}"`).join(', ')}.`);
+  if (keys.length !== 1 || !Object.hasOwn(ICON_FORMS, form)) {
+    throw new SourcesError(`Source "${slug}": iconFrom needs exactly one of ${Object.keys(ICON_FORMS).map((f) => `"${f}"`).join(', ')}.`);
   }
-  if ((form === 'catalog' || form === 'image') && !isHttpsURL(iconFrom[form])) {
-    throw new SourcesError(`Source "${slug}": iconFrom.${form} must be an https URL.`);
-  }
-  if ((form === 'telegram' || form === 'github') && (typeof iconFrom[form] !== 'string' || iconFrom[form].trim() === '')) {
-    throw new SourcesError(`Source "${slug}": iconFrom.${form} must be a non-empty name.`);
-  }
+  const [valid, expected] = ICON_FORMS[form];
+  if (!valid(iconFrom[form])) throw new SourcesError(`Source "${slug}": iconFrom.${form} must be ${expected}.`);
 }
 
 /** Validates the parsed sources.json and indexes it by slug and by Download Origin. */

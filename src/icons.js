@@ -50,6 +50,11 @@ const GLYPHS = {
   9: ['1,6 3,6 4,5 4,1 3,0 1,0 0,1 0,2 1,3 4,3'],
 };
 
+/** The file name of a Source's saved picture in `iconsDir`, or undefined. */
+export function savedIcon(iconsDir, slug) {
+  return EXTENSIONS.map((ext) => `${slug}.${ext}`).find((name) => existsSync(join(iconsDir, name)));
+}
+
 /** The first letter or digit of a name that has a glyph ("@ipavault" gives "I"), or null. */
 export function initialOf(name) {
   return [...String(name).normalize('NFKD').toUpperCase()].find((c) => Object.hasOwn(GLYPHS, c)) ?? null;
@@ -122,7 +127,7 @@ export function publishIcons(sources, { iconsDir, site, baseURL, avatars = new M
   mkdirSync(out, { recursive: true });
   const published = new Map();
   for (const [slug, source] of sources) {
-    const saved = EXTENSIONS.map((ext) => `${slug}.${ext}`).find((name) => existsSync(join(iconsDir, name)));
+    const saved = savedIcon(iconsDir, slug);
     const from = saved ? join(iconsDir, saved) : avatars.get(slug);
     const file = saved ?? `${slug}${from ? extname(from) : '.png'}`;
     if (from) copyFileSync(from, join(out, file));

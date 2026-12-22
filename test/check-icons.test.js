@@ -167,3 +167,25 @@ test('a catalog file may be bigger than a picture (AppTesters publishes over 10 
   assert.match(line(lines, 'a'), /^same\s/);
   assert.match(line(lines, 'b'), /^unreachable\s.*40 MB/);
 });
+
+test('a host that asks to slow down is not asked again in the run; its other Sources are "unreachable"', async () => {
+  const statuses = [403, 429, 503];
+  for (const status of statuses) {
+    const { check } = setup({ 'a.png': picture('A'), 'b.png': picture('A'), 'c.png': picture('A'), 'd.png': picture('A') });
+    const moved = () => new Response(null, { status: 302, headers: { location: 'https://busy.example/c.png' } });
+    const { code, lines, requests } = await check(
+      [
+        fromImage('a', 'https://busy.example/a.png'),
+        fromImage('b', 'https://busy.example/b.png'),
+        fromImage('c', 'https://other.example/c.png'),
+        fromImage('d', URL_A),
+      ],
+      { 'https://busy.example/a.png': () => new Response('slow down', { status }), 'https://other.example/c.png': moved, [URL_A]: picture('A') },
+    );
+    assert.deepEqual(requests, ['https://busy.example/a.png', 'https://other.example/c.png', URL_A]);
+    assert.match(line(lines, 'a'), new RegExp(`^unreachable\\s+a: HTTP ${status}$`));
+    for (const slug of ['b', 'c']) assert.match(line(lines, slug), new RegExp(`^unreachable.*busy\\.example answered HTTP ${status}`));
+    assert.match(line(lines, 'd'), /^same\s/);
+    assert.equal(code, 0);
+  }
+});

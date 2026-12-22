@@ -93,6 +93,7 @@ Each **Source File** has its own icon, so none borrows the **Aggregate Repo**'s.
   - A changed picture is written to `.cache/icons-check/<slug>.<ext>` (`.bin` if it is neither PNG nor JPEG) for the maintainer to look at and copy over by hand. Each run first empties that folder.
   - It exits with code 1 when anything is `changed` or `no iconFrom`. `unreachable` alone is not a failure: hosts go down.
   - Requests run one at a time, `ipaReads.delayMs` apart, with the bot User-Agent and a 15 s timeout, over HTTPS only (redirects included, at most 5). A picture or t.me page may be at most 5 MB, a catalog file 40 MB (the AppTesters catalog is 11 MB). Downloads are untrusted data: hashed and saved, never decoded or run.
+  - A host that answers 403, 429 or 503 is not requested again in that run. The other **Sources** that need it are `unreachable`, with the host and status as the reason.
 - A **Developer Source** is made by the build, so the build saves its picture too: its owner's GitHub avatar (`https://github.com/<owner>.png?size=256`). The copy is cached in `_state/avatars/`, with the download dates in `avatars.json` there, published in `site/icons/` as `<slug>.png` or `.jpg`, and its **Source File**'s `iconURL` points at that copy.
   - A new **Developer Source** gets its avatar on its first run. A copy is downloaded again after 7 days.
   - A failed download keeps the cached copy and is tried again on the next run.
