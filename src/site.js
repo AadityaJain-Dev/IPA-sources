@@ -13,10 +13,10 @@ export function escapeMarkdown(value) {
 }
 
 /** index.json: run summary plus one record per Source. */
-export function buildIndex({ generatedAt, aggregateURL, entryCount, sources }) {
+export function buildIndex({ generatedAt, entryCount, sources }) {
   return {
     generatedAt,
-    aggregate: { url: aggregateURL, entries: entryCount },
+    aggregate: { entries: entryCount },
     sources: sources.map(({ slug, name, kind, url, apps, entries, unverified }) => ({ slug, name, kind, url, apps, entries, unverified })),
   };
 }
@@ -71,7 +71,7 @@ export function renderIndexHTML(index, { title = 'IPA Sources' } = {}) {
 </head>
 <body>
 <h1>${escapeHTML(title)}</h1>
-<p class="muted">One source per original Source, split from <code>${escapeHTML(index.aggregate.url)}</code> (${Number(index.aggregate.entries)} builds). Last updated <time datetime="${escapeHTML(index.generatedAt)}">${escapeHTML(updated.toISOString().replace('T', ' ').slice(0, 16))} UTC</time>.</p>
+<p class="muted">One source per original Source (${Number(index.aggregate.entries)} builds). Last updated <time datetime="${escapeHTML(index.generatedAt)}">${escapeHTML(updated.toISOString().replace('T', ' ').slice(0, 16))} UTC</time>.</p>
 
 <h2>Sources</h2>
 <p class="muted">Tick the Sources you trust, then copy the list below into your store’s bulk import (BariStore takes up to 500 at once). “Unverified” counts builds whose IPA, or its Info.plist, has not been read.</p>

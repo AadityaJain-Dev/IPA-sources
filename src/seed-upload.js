@@ -7,6 +7,7 @@ import { join, resolve } from 'node:path';
 import { tmpdir } from 'node:os';
 import { readFactsFile, compactFactsFile } from './facts-store.js';
 import { neverAttempted, mergeFacts, STATE_DIR, FACTS_FILE } from './pipeline.js';
+import { includedEntries } from './aggregate.js';
 
 export class SeedUploadError extends Error {}
 
@@ -26,11 +27,11 @@ function gitRunner(cwd, env) {
  * the seed saved), force, remote, branch, log, env (extra git environment, for tests).
  * Returns { records, pushed }.
  */
-export function seedUpload({ repoDir, stateDir, aggregateFile, force = false, remote = 'origin', branch = 'publish', log = () => {}, env = {} }) {
+export function seedUpload({ repoDir, stateDir, aggregateFile, excludedOrigins = [], force = false, remote = 'origin', branch = 'publish', log = () => {}, env = {} }) {
   const seedFacts = readFactsFile(join(stateDir, FACTS_FILE));
   if (seedFacts.size === 0) throw new SeedUploadError(`Nothing to upload: ${join(stateDir, FACTS_FILE)} is empty or missing. Run "npm run seed" first.`);
   if (!existsSync(aggregateFile)) throw new SeedUploadError(`${aggregateFile} is missing. Run "npm run seed" first.`);
-  const entries = JSON.parse(readFileSync(aggregateFile, 'utf8')).apps ?? [];
+  const entries = includedEntries(JSON.parse(readFileSync(aggregateFile, 'utf8')).apps ?? [], excludedOrigins);
   const missing = neverAttempted(entries, seedFacts).length;
   if (missing > 0 && !force) {
     throw new SeedUploadError(`${missing} IPAs were never attempted. Run "npm run seed" again to finish, or pass --force to upload anyway.`);

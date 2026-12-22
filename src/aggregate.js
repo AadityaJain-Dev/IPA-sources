@@ -1,4 +1,5 @@
 // Fetching, checking and cleaning the Aggregate Repo (spec: "Pipeline" steps 1-3).
+import { downloadOrigin } from './sources.js';
 
 export class AggregateError extends Error {}
 
@@ -52,10 +53,16 @@ function stripText(text, patterns) {
   return patterns.reduce((current, pattern) => current.replace(pattern, ''), text);
 }
 
-/** Returns a cleaned copy: no news, aggregator promo lines removed. The Source's own text is kept. */
-export function cleanAggregate(data, { stripDescriptionPatterns = [] }) {
+/** Drops the Entries whose Download Origin is left out on purpose (`excludedOrigins` in config.json). */
+export function includedEntries(entries, excludedOrigins = []) {
+  const excluded = new Set(excludedOrigins.map((origin) => origin.toLowerCase()));
+  return entries.filter((entry) => !excluded.has(downloadOrigin(entry.downloadURL ?? entry.versions?.[0]?.downloadURL)));
+}
+
+/** Returns a cleaned copy: no news, no excluded Entries, aggregator promo lines removed. The Source's own text is kept. */
+export function cleanAggregate(data, { stripDescriptionPatterns = [], excludedOrigins = [] }) {
   const patterns = stripDescriptionPatterns.map((pattern) => new RegExp(pattern));
-  const apps = data.apps.map((entry) => ({
+  const apps = includedEntries(data.apps, excludedOrigins).map((entry) => ({
     ...entry,
     localizedDescription: stripText(entry.localizedDescription, patterns),
     ...(entry.versionDescription !== undefined && {

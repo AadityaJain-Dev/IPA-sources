@@ -30,6 +30,7 @@ It must work in every common **Store**: AltStore, SideStore, Feather, Ksign, Bar
 3. **Clean** each **Entry**:
    - Drop the aggregator's appended promo line (`stripDescriptionPatterns` in `config.json`). Today that is the "Get pinged … discord.gg/mnJjP5qJRC" trailer, on 16,117 of 16,118 **Entries**. Each **Source**'s own text stays.
    - Drop the top-level `news` (a cert-seller ad).
+   - Drop **Entries** whose **Download Origin** is in `excludedOrigins` (see *Sources*).
 4. **Classify** each **Entry** into a **Source** by its **Download Origin** (see *Sources*).
 5. **Inspect IPAs** that have no saved facts yet, within this run's budget (see *IPA inspection*).
 6. **Group** each **Source**'s **Entries** into **Apps** (by real bundle ID), then into **Variants** (by **Fingerprint**), and give each **Variant** its **Variant ID** (see *Variants*).
@@ -46,11 +47,19 @@ It must work in every common **Store**: AltStore, SideStore, Feather, Ksign, Bar
     - `{ "telegram": "<handle>" }` matches `fastsign.dev/d/<id>/<handle>/…`
     - `{ "github": "<owner>/<repo>" }` matches `github.com/<owner>/<repo>/…`
     - `{ "host": "<host>" }` matches any other host
-  - optional `iconURL`
+  - optional `iconURL`, which replaces the published icon (see *Source icons*)
   - optional `website`; without it, a Telegram **Source** links to `t.me/<handle>` and a GitHub one to its repository
-- **Bootstrap**: a one-time script builds a first `sources.json` from today's data and from the **Source** list on the fastsign.dev homepage. That is the 14 Telegram handles plus the repository and host origins with ≥3 **Entries**. A human reviews it.
+- **Bootstrap**: a one-time script builds a first `sources.json` from today's data and from the **Source** list on the **Aggregate Repo**'s homepage. That is the 14 Telegram handles plus the repository and host origins with ≥3 **Entries**. A human reviews it.
 - **Entries** that match no rule go to the **Unclassified** **Source File** (slug `unclassified`). On 2026-12-22 that was 273 **Entries** from 230 origins, mostly linking to apps' own GitHub releases (UTM, Provenance, LiveContainer…). New, unknown **Download Origins** are listed in the report and do **not** fail the run.
-- FastSign's own app (`fastsign.dev/ios/builds/…`) is an ordinary **Source** ("FastSign") that nobody has to add.
+- **Excluded origins**: `excludedOrigins` in `config.json` lists **Download Origins** that are not published at all, not even as **Unclassified**, and whose IPAs are not read. Today that is `host:fastsign.dev`, the aggregator's own app. It was published as the `fastsign` **Source** until 2026-12-22 and was removed to keep the aggregator's branding out of the output. This is a deliberate, one-off exception to "a published identity never changes" and to "no filtering": anyone who had added `sources/fastsign.json` stops getting updates.
+
+## Source icons
+
+Each **Source File** has its own icon, served from `<baseURL>/icons/`, so none borrows the **Aggregate Repo**'s.
+
+- `icons/<slug>.png` or `icons/<slug>.jpg` on `main` is a saved copy of the **Source**'s public picture (Telegram channel photo, GitHub owner avatar, or its website's or feed's icon). It is refreshed by hand: Telegram's image links expire, so nothing is hotlinked.
+- A **Source** with no saved picture, including a newly added one and **Unclassified**, gets a generated 256×256 tile: its initial on a colour picked from its slug.
+- The download links and app icons in a **Source File** still point where the **Aggregate Repo** points, `fastsign.dev` included: this project hosts neither.
 
 ## IPA inspection
 
@@ -168,9 +177,9 @@ Top level:
 
 - `name`: the **Source** name
 - `identifier`: `<identifierPrefix>.<slug>`. It must be unique per file: Feather and BariStore treat a repeated `identifier` as the same source.
-- `subtitle`: for example "Telegram channel · split from Alan's Gigantic Repo"
+- `subtitle`: the kind of **Source**, for example "Telegram channel"
 - `sourceURL`: `<baseURL>/sources/<slug>.json`
-- `iconURL`: the **Source**'s icon if `sources.json` has one, otherwise the **Aggregate Repo**'s
+- `iconURL`: `sources.json`'s `iconURL` if set, otherwise the **Source**'s published icon (see *Source icons*)
 - `website`: the **Source**'s homepage or channel link if known
 - `META`: `{ repoName, repoIcon }`
 - `news`: `[]`
@@ -235,13 +244,14 @@ At the top of each description:
 site/index.html            list of Sources, checkboxes, bulk-import text, Store compatibility notes
 site/index.json            run summary + one record per Source
 site/sources/<slug>.json   one Source File per Source (including unclassified.json)
+site/icons/<slug>.png|jpg  one icon per Source
 _state/ipa-facts.jsonl   facts store, one line per download URL (internal)
 _state/variants.json     Variant registry (internal)
 _state/hosts.json        hosts unreachable from GitHub Actions, with the date of their next check (internal)
 ```
 
-- Only `site/` is served (the Worker's `assets.directory`). `_state/` is internal and never deployed. A build removes the `index.html`, `index.json` and `sources/` that builds before the move left at the root; the sanity check reads the old root `index.json` once if `site/index.json` does not exist yet.
-- `index.json` contains `generatedAt`, the **Aggregate Repo** URL and **Entry** count, and per **Source**: `slug`, `name`, `kind`, `url`, `apps` (**Variants**), `entries`, `unverified`.
+- Only `site/` is served (the Worker's `assets.directory`). `_state/` is internal and never deployed. A build writes `sources/` and `icons/` from nothing, so a removed **Source** disappears. A build removes the `index.html`, `index.json` and `sources/` that builds before the move left at the root; the sanity check reads the old root `index.json` once if `site/index.json` does not exist yet.
+- `index.json` contains `generatedAt`, the **Aggregate Repo**'s **Entry** count, and per **Source**: `slug`, `name`, `kind`, `url`, `apps` (**Variants**), `entries`, `unverified`.
 - `index.html` (static, no build step):
   - a table of **Sources** with name, kind, app and **Entry** counts, and URL with a copy button
   - a checkbox per **Source**, building a one-URL-per-line list for BariStore's bulk import (up to 500 per import)
@@ -298,6 +308,7 @@ _state/hosts.json        hosts unreachable from GitHub Actions, with the date of
 - `ipaReads`: `maxPerRun`, `concurrency` per host plus a default, `delayMs`, `timeoutMs`, `maxTries` (3), `recheckAfterDays` (7)
 - `hostBackoff`: `maxWaitMinutes`, `giveUpAfterMinutes`, `unreachableAfterTries` (3), `recheckAfterDays` (7)
 - `offline`
+- `excludedOrigins`
 - `ignoredLibraries`, `makers`
 
 ## Code and tests
@@ -311,6 +322,7 @@ _state/hosts.json        hosts unreachable from GitHub Actions, with the date of
   - **Fingerprint**
   - **Variant** grouping and **Variant ID** registry
   - **Source File** builder and validation
+  - **Source** icons
   - **Facts Summary**
   - index and report writers
   - IPA inspector with backoff (network behind an injectable fetch)

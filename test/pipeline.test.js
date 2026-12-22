@@ -118,6 +118,30 @@ test('budget 0 publishes everything as unverified', async () => {
   assert.ok(tubevault.apps.every((a) => a.localizedDescription.startsWith('⚠ Not yet verified')));
 });
 
+test('every Source File gets its own icon: a saved picture, or else a generated tile', async () => {
+  const out = temp('publish-');
+  const iconsDir = temp('icons-');
+  writeFileSync(join(iconsDir, 'ipavault.jpg'), 'saved picture');
+  await runBuild({ config, out, sourcesFile, fetch: network(), clock: fakeClock(), budget: 0, iconsDir });
+  const read = (slug) => JSON.parse(readFileSync(join(out, 'site', 'sources', `${slug}.json`), 'utf8'));
+  assert.equal(read('ipavault').iconURL, `${config.baseURL}/icons/ipavault.jpg`);
+  assert.equal(read('ipavault').META.repoIcon, read('ipavault').iconURL);
+  assert.equal(readFileSync(join(out, 'site', 'icons', 'ipavault.jpg'), 'utf8'), 'saved picture');
+  assert.equal(read('tubevault').iconURL, `${config.baseURL}/icons/tubevault.png`);
+  assert.equal(readFileSync(join(out, 'site', 'icons', 'tubevault.png')).subarray(1, 4).toString(), 'PNG');
+});
+
+test('excluded origins publish nothing, and a Source File from an earlier build is removed', async () => {
+  const out = temp('publish-');
+  mkdirSync(join(out, 'site', 'sources'), { recursive: true });
+  writeFileSync(join(out, 'site', 'sources', 'fastsign.json'), '{}');
+  const excluding = validateConfig({ ...structuredClone(config), excludedOrigins: ['host:fastsign.dev'] });
+  await runBuild({ config: excluding, out, sourcesFile, fetch: network(), clock: fakeClock(), budget: 0 });
+  assert.equal(existsSync(join(out, 'site', 'sources', 'fastsign.json')), false);
+  const unclassified = readFileSync(join(out, 'site', 'sources', 'unclassified.json'), 'utf8');
+  assert.ok(!unclassified.includes('dev.fastsign.app'), 'not moved to Unclassified either');
+});
+
 test('ipaURLs puts the newest Entries first', () => {
   const urls = ipaURLs(fixture.apps);
   assert.equal(urls.length, new Set(fixture.apps.map((a) => a.downloadURL)).size);

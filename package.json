@@ -2,7 +2,7 @@
   "name": "ipa-sources",
   "version": "0.1.0",
   "private": true,
-  "description": "Splits Alan's Gigantic Repo (fastsign.dev) into one AltStore-compatible source per upstream Source, with facts verified from each IPA, published daily to GitHub Pages.",
+  "description": "Splits a large aggregated sideloading catalog into one AltStore-compatible source per upstream Source, with facts verified from each IPA, published daily.",
   "keywords": [
     "altstore",
     "sidestore",

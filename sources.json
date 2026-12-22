@@ -339,17 +339,6 @@
         }
       ],
       "website": "https://t.me/compiledipas"
-    },
-    {
-      "slug": "fastsign",
-      "name": "FastSign",
-      "kind": "repository",
-      "match": [
-        {
-          "host": "fastsign.dev"
-        }
-      ],
-      "website": "https://fastsign.dev"
     }
   ],
   "variantOverrides": []

@@ -284,10 +284,10 @@ function defaultWebsite(source) {
 }
 
 /**
- * Builds a Source File. `grouped` comes from groupVariants. Returns { file, stats, dropped }.
+ * Builds a Source File. `grouped` comes from groupVariants, `iconURL` from publishIcons. Returns { file, stats, dropped }.
  * `dropped` lists apps and versions left out by validation, for the report.
  */
-export function buildSourceFile(source, grouped, { aggregate, config, facts }) {
+export function buildSourceFile(source, grouped, { config, facts, iconURL: published }) {
   const context = { source, facts, ignoredLibraries: config.ignoredLibraries ?? [] };
   const items = [];
   const dropped = [];
@@ -320,12 +320,12 @@ export function buildSourceFile(source, grouped, { aggregate, config, facts }) {
   }
   finishNames(items, context.ignoredLibraries);
 
-  const iconURL = cleanURL(source.iconURL) ?? cleanURL(aggregate.iconURL);
+  const iconURL = cleanURL(source.iconURL) ?? cleanURL(published);
   const website = defaultWebsite(source);
   const file = {
     name: source.name,
     identifier: `${config.identifierPrefix}.${source.slug}`,
-    subtitle: `${KIND_LABELS[source.kind] ?? 'Source'} · split from ${text(aggregate.name) || 'the Aggregate Repo'}`,
+    subtitle: KIND_LABELS[source.kind] ?? 'Source',
     sourceURL: `${config.baseURL}/sources/${source.slug}.json`,
     ...(iconURL ? { iconURL } : {}),
     ...(website ? { website } : {}),

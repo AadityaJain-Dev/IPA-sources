@@ -173,7 +173,8 @@ const COMMANDS = {
 
   async 'seed-upload'(args, { out, err }) {
     const { values } = parseArgs({ args, options: { force: { type: 'boolean', default: false } } });
-    seedUpload({ repoDir: ROOT, stateDir: join(CACHE, '_state'), aggregateFile: join(CACHE, 'repo.json'), force: values.force, log: (m) => err(m) });
+    const { excludedOrigins } = await loadConfig();
+    seedUpload({ excludedOrigins, repoDir: ROOT, stateDir: join(CACHE, '_state'), aggregateFile: join(CACHE, 'repo.json'), force: values.force, log: (m) => err(m) });
     out('Seed facts uploaded.');
     return 0;
   },
