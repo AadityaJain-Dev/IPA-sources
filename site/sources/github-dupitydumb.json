@@ -1,0 +1,45 @@
+{
+  "name": "dupitydumb",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-dupitydumb",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-dupitydumb.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-dupitydumb.jpg",
+  "website": "https://github.com/dupitydumb",
+  "META": {
+    "repoName": "dupitydumb",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-dupitydumb.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Audion",
+      "bundleIdentifier": "com.audionplayer.audion",
+      "bundleID": "com.audionplayer.audion",
+      "developerName": "dupitydumb",
+      "subtitle": "Audion is a music player for your own library, with synced lyrics, themes and self-hosted streaming. This build is unmodified.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.audionplayer.audion\n• Size: 14 MB\n──────────\nAudion is a music player for your own library, with synced lyrics, themes and self-hosted streaming. This build is unmodified.",
+      "iconURL": "https://raw.githubusercontent.com/dupitydumb/Audion/8a0d1155a3add7946d6abf97f206e4b39ee53f58/src-tauri/AudionLogo.png",
+      "icon": "https://raw.githubusercontent.com/dupitydumb/Audion/8a0d1155a3add7946d6abf97f206e4b39ee53f58/src-tauri/AudionLogo.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.6.3",
+          "buildVersion": "1.6.3",
+          "date": "2026-12-14",
+          "downloadURL": "https://github.com/dupitydumb/Audion/releases/download/v1.6.3-9/Audion-1.6.3-9-ios-unsigned.ipa",
+          "size": 13501925,
+          "minOSVersion": "14.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.audionplayer.audion\n• Size: 14 MB\n──────────\nAudion is a music player for your own library, with synced lyrics, themes and self-hosted streaming. This build is unmodified."
+        }
+      ],
+      "version": "1.6.3",
+      "versionDate": "2026-12-14",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.audionplayer.audion\n• Size: 14 MB\n──────────\nAudion is a music player for your own library, with synced lyrics, themes and self-hosted streaming. This build is unmodified.",
+      "downloadURL": "https://github.com/dupitydumb/Audion/releases/download/v1.6.3-9/Audion-1.6.3-9-ios-unsigned.ipa",
+      "size": 13501925,
+      "minOSVersion": "14.0",
+      "fullDate": "20261214000000",
+      "type": 1
+    }
+  ]
+}

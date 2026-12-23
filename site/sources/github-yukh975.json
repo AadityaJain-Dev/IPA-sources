@@ -1,0 +1,45 @@
+{
+  "name": "yukh975",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-yukh975",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-yukh975.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-yukh975.jpg",
+  "website": "https://github.com/yukh975",
+  "META": {
+    "repoName": "yukh975",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-yukh975.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "3X-UI Manager",
+      "bundleIdentifier": "net.yukh.xui.ios",
+      "bundleID": "net.yukh.xui.ios",
+      "developerName": "yukh975",
+      "subtitle": "An iOS client for managing 3x-ui proxy server panels, covering inbounds, clients and nodes from your phone.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: net.yukh.xui.ios\n• Size: 15 MB\n──────────\nAn iOS client for managing 3x-ui proxy server panels, covering inbounds, clients and nodes from your phone.",
+      "iconURL": "https://raw.githubusercontent.com/yukh975/3X-UI-Manager/0929f7ea7a529ca15dab429e7f298505c9687d9c/fastlane/metadata/android/en-US/images/icon.png",
+      "icon": "https://raw.githubusercontent.com/yukh975/3X-UI-Manager/0929f7ea7a529ca15dab429e7f298505c9687d9c/fastlane/metadata/android/en-US/images/icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "26.12.7",
+          "buildVersion": "87",
+          "date": "2026-12-07",
+          "downloadURL": "https://github.com/yukh975/3X-UI-Manager/releases/download/v26.12.7.87/3x-ui-manager-26.12.7.87.ipa",
+          "size": 14684738,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: net.yukh.xui.ios\n• Size: 15 MB\n──────────\nAn iOS client for managing 3x-ui proxy server panels, covering inbounds, clients and nodes from your phone."
+        }
+      ],
+      "version": "26.12.7",
+      "versionDate": "2026-12-07",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: net.yukh.xui.ios\n• Size: 15 MB\n──────────\nAn iOS client for managing 3x-ui proxy server panels, covering inbounds, clients and nodes from your phone.",
+      "downloadURL": "https://github.com/yukh975/3X-UI-Manager/releases/download/v26.12.7.87/3x-ui-manager-26.12.7.87.ipa",
+      "size": 14684738,
+      "minOSVersion": "15.0",
+      "fullDate": "20261207000000",
+      "type": 1
+    }
+  ]
+}

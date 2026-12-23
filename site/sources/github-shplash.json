@@ -1,0 +1,45 @@
+{
+  "name": "shplash",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-shplash",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-shplash.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-shplash.jpg",
+  "website": "https://github.com/shplash",
+  "META": {
+    "repoName": "shplash",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-shplash.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "IPAID",
+      "bundleIdentifier": "com.shplash.ipaid",
+      "bundleID": "com.shplash.ipaid",
+      "developerName": "shplash",
+      "subtitle": "IPAID lets you edit an IPA file directly on your device, changing the bundle ID, app name, icon, URL schemes and extensions, then exporting a fresh…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.shplash.ipaid\n• Size: 5 MB\n──────────\nIPAID lets you edit an IPA file directly on your device, changing the bundle ID, app name, icon, URL schemes and extensions, then exporting a fresh copy.",
+      "iconURL": "https://raw.githubusercontent.com/shplash/IPAID/8701816a1d6e19c465a52c4b7e2877e0572109ff/App/Assets.xcassets/AppIcon.appiconset/AppIconSource.png",
+      "icon": "https://raw.githubusercontent.com/shplash/IPAID/8701816a1d6e19c465a52c4b7e2877e0572109ff/App/Assets.xcassets/AppIcon.appiconset/AppIconSource.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.0",
+          "buildVersion": "112",
+          "date": "2026-11-15",
+          "downloadURL": "https://github.com/shplash/IPAID/releases/download/v2.0/IPAID-2.0.ipa",
+          "size": 4845812,
+          "minOSVersion": "14.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.shplash.ipaid\n• Size: 5 MB\n──────────\nIPAID lets you edit an IPA file directly on your device, changing the bundle ID, app name, icon, URL schemes and extensions, then exporting a fresh…"
+        }
+      ],
+      "version": "2.0",
+      "versionDate": "2026-11-15",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.shplash.ipaid\n• Size: 5 MB\n──────────\nIPAID lets you edit an IPA file directly on your device, changing the bundle ID, app name, icon, URL schemes and extensions, then exporting a fresh…",
+      "downloadURL": "https://github.com/shplash/IPAID/releases/download/v2.0/IPAID-2.0.ipa",
+      "size": 4845812,
+      "minOSVersion": "14.0",
+      "fullDate": "20261115000000",
+      "type": 1
+    }
+  ]
+}

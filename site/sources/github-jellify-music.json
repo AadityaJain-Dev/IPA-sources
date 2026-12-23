@@ -1,0 +1,45 @@
+{
+  "name": "Jellify-Music",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-jellify-music",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-jellify-music.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-jellify-music.png",
+  "website": "https://github.com/Jellify-Music",
+  "META": {
+    "repoName": "Jellify-Music",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-jellify-music.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Jellify",
+      "bundleIdentifier": "com.cosmonautical.jellify",
+      "bundleID": "com.cosmonautical.jellify",
+      "developerName": "Jellify-Music",
+      "subtitle": "Jellify is a music player for your Jellyfin server, with mixes and suggestions built from your own library.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (JellifyStickers)\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: com.cosmonautical.jellify\n• Size: 56 MB\n──────────\nJellify is a music player for your Jellyfin server, with mixes and suggestions built from your own library.",
+      "iconURL": "https://raw.githubusercontent.com/Jellify-Music/App/5432505cb73463410e763c4f4eaa529c26846daf/android/fastlane/metadata/android/en-US/images/icon.png",
+      "icon": "https://raw.githubusercontent.com/Jellify-Music/App/5432505cb73463410e763c4f4eaa529c26846daf/android/fastlane/metadata/android/en-US/images/icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "buildVersion": "331",
+          "date": "2026-12-21",
+          "downloadURL": "https://github.com/Jellify-Music/App/releases/download/2.0.0/Jellify-2.0.0.ipa",
+          "size": 56432004,
+          "minOSVersion": "16.4",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (JellifyStickers)\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: com.cosmonautical.jellify\n• Size: 56 MB\n──────────\nJellify is a music player for your Jellyfin server, with mixes and suggestions built from your own library."
+        }
+      ],
+      "version": "2.0.0",
+      "versionDate": "2026-12-21",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (JellifyStickers)\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: com.cosmonautical.jellify\n• Size: 56 MB\n──────────\nJellify is a music player for your Jellyfin server, with mixes and suggestions built from your own library.",
+      "downloadURL": "https://github.com/Jellify-Music/App/releases/download/2.0.0/Jellify-2.0.0.ipa",
+      "size": 56432004,
+      "minOSVersion": "16.4",
+      "fullDate": "20261221000000",
+      "type": 1
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "TareqAmeer",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-tareqameer",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-tareqameer.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-tareqameer.jpg",
+  "website": "https://github.com/TareqAmeer",
+  "META": {
+    "repoName": "TareqAmeer",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-tareqameer.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Chromasmith",
+      "bundleIdentifier": "com.tareq.chromasmith",
+      "bundleID": "com.tareq.chromasmith",
+      "developerName": "TareqAmeer",
+      "subtitle": "Chromasmith is an offline photo editor offering film looks, grain, RAW development, and masks for local editing.",
+      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.tareq.chromasmith\n• Size: 42 MB\n──────────\nChromasmith is an offline photo editor offering film looks, grain, RAW development, and masks for local editing.",
+      "iconURL": "https://raw.githubusercontent.com/TareqAmeer/Chroma-App/f9970aca78fc5f6e8ad218f7721beed3bb1cf9f2/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
+      "icon": "https://raw.githubusercontent.com/TareqAmeer/Chroma-App/f9970aca78fc5f6e8ad218f7721beed3bb1cf9f2/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.2.10",
+          "date": "2026-10-07",
+          "downloadURL": "https://github.com/TareqAmeer/Chroma-App/releases/download/v1.2.11/Chromasmith.ipa",
+          "size": 41579319,
+          "minOSVersion": "15.0",
+          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.tareq.chromasmith\n• Size: 42 MB\n──────────\nChromasmith is an offline photo editor offering film looks, grain, RAW development, and masks for local editing."
+        }
+      ],
+      "version": "1.2.10",
+      "versionDate": "2026-10-07",
+      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.tareq.chromasmith\n• Size: 42 MB\n──────────\nChromasmith is an offline photo editor offering film looks, grain, RAW development, and masks for local editing.",
+      "downloadURL": "https://github.com/TareqAmeer/Chroma-App/releases/download/v1.2.11/Chromasmith.ipa",
+      "size": 41579319,
+      "minOSVersion": "15.0",
+      "fullDate": "20261007000000",
+      "type": 1
+    }
+  ]
+}

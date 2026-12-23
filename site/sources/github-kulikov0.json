@@ -1,0 +1,45 @@
+{
+  "name": "kulikov0",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-kulikov0",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-kulikov0.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-kulikov0.jpg",
+  "website": "https://github.com/kulikov0",
+  "META": {
+    "repoName": "kulikov0",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-kulikov0.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Whitelist Bypass",
+      "bundleIdentifier": "com.example.whitelist-bypass-proxy",
+      "bundleID": "com.example.whitelist-bypass-proxy",
+      "developerName": "kulikov0",
+      "subtitle": "A proxy tool that tunnels your traffic through video call services to get around whitelist-based censorship, exposing a local SOCKS5 proxy for your…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.example.whitelist-bypass-proxy\n• Size: 12 MB\n──────────\nA proxy tool that tunnels your traffic through video call services to get around whitelist-based censorship, exposing a local SOCKS5 proxy for your apps to use. It requires your own creator server to work.",
+      "iconURL": "https://raw.githubusercontent.com/kulikov0/whitelist-bypass/234f05059389e06395ca486f7183ec51b55520f5/ios-proxy-app/whitelist-bypass-proxy/Assets.xcassets/AppIcon.appiconset/icon.png",
+      "icon": "https://raw.githubusercontent.com/kulikov0/whitelist-bypass/234f05059389e06395ca486f7183ec51b55520f5/ios-proxy-app/whitelist-bypass-proxy/Assets.xcassets/AppIcon.appiconset/icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.5.2",
+          "buildVersion": "1",
+          "date": "2026-12-04",
+          "downloadURL": "https://github.com/kulikov0/whitelist-bypass/releases/download/v0.5.3/whitelist-bypass-proxy.ipa",
+          "size": 12351034,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.example.whitelist-bypass-proxy\n• Size: 12 MB\n──────────\nA proxy tool that tunnels your traffic through video call services to get around whitelist-based censorship, exposing a local SOCKS5 proxy for your…"
+        }
+      ],
+      "version": "0.5.2",
+      "versionDate": "2026-12-04",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.example.whitelist-bypass-proxy\n• Size: 12 MB\n──────────\nA proxy tool that tunnels your traffic through video call services to get around whitelist-based censorship, exposing a local SOCKS5 proxy for your…",
+      "downloadURL": "https://github.com/kulikov0/whitelist-bypass/releases/download/v0.5.3/whitelist-bypass-proxy.ipa",
+      "size": 12351034,
+      "minOSVersion": "16.0",
+      "fullDate": "20261204000000",
+      "type": 1
+    }
+  ]
+}

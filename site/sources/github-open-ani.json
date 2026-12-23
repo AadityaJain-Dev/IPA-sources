@@ -17,7 +17,7 @@
       "bundleID": "org.animeko.animeko",
       "developerName": "open-ani",
       "subtitle": "Animeko is an all-in-one anime app for finding, tracking, and watching shows, with Bangumi watch history sync, multiple video sources including…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: org.animeko.animeko\n• Size: 49 MB\n──────────\nAnimeko is an all-in-one anime app for finding, tracking, and watching shows, with Bangumi watch history sync, multiple video sources including BitTorrent, Jellyfin, and Emby, offline caching, and cloud-filtered danmaku.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: org.animeko.animeko\n• Size: 49 MB\n──────────\nAnimeko is an all-in-one anime app for finding, tracking, and watching shows, with Bangumi watch history sync, multiple video sources including BitTorrent, Jellyfin, and Emby, offline caching, and cloud-filtered danmaku.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Animeko/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Animeko/icon.webp",
       "tintColor": "000000",

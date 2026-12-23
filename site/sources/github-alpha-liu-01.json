@@ -1,0 +1,44 @@
+{
+  "name": "alpha-liu-01",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-alpha-liu-01",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-alpha-liu-01.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-alpha-liu-01.jpg",
+  "website": "https://github.com/alpha-liu-01",
+  "META": {
+    "repoName": "alpha-liu-01",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-alpha-liu-01.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "SpeedyNote",
+      "bundleIdentifier": "org.speedynote.speedynote",
+      "bundleID": "org.speedynote.speedynote",
+      "developerName": "alpha-liu-01",
+      "subtitle": "SpeedyNote is a note-taking app built for stylus users, with fast PDF annotation as its focus.",
+      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: org.speedynote.speedynote\n• Size: 46 MB\n──────────\nSpeedyNote is a note-taking app built for stylus users, with fast PDF annotation as its focus.",
+      "iconURL": "https://raw.githubusercontent.com/alpha-liu-01/SpeedyNote/f2e287e5f3c4b020b4b68603950ca757cc4f6d1d/android/app-resources/res/mipmap-xxxhdpi/ic_launcher.png",
+      "icon": "https://raw.githubusercontent.com/alpha-liu-01/SpeedyNote/f2e287e5f3c4b020b4b68603950ca757cc4f6d1d/android/app-resources/res/mipmap-xxxhdpi/ic_launcher.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.6.3",
+          "date": "2026-09-03",
+          "downloadURL": "https://github.com/alpha-liu-01/SpeedyNote/releases/download/v1.6.3/SpeedyNote_1.6.3.ipa",
+          "size": 45667200,
+          "minOSVersion": "16.0",
+          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: org.speedynote.speedynote\n• Size: 46 MB\n──────────\nSpeedyNote is a note-taking app built for stylus users, with fast PDF annotation as its focus."
+        }
+      ],
+      "version": "1.6.3",
+      "versionDate": "2026-09-03",
+      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: org.speedynote.speedynote\n• Size: 46 MB\n──────────\nSpeedyNote is a note-taking app built for stylus users, with fast PDF annotation as its focus.",
+      "downloadURL": "https://github.com/alpha-liu-01/SpeedyNote/releases/download/v1.6.3/SpeedyNote_1.6.3.ipa",
+      "size": 45667200,
+      "minOSVersion": "16.0",
+      "fullDate": "20260903000000",
+      "type": 1
+    }
+  ]
+}

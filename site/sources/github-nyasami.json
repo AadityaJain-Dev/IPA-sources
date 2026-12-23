@@ -17,7 +17,7 @@
       "bundleID": "nya.asami.ksign",
       "developerName": "Nyasami",
       "subtitle": "Ksign is a sideloading tool for signing and installing IPA files on iOS, positioned as a blend of Feather and ESign. It handles certificate signing…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: nya.asami.ksign\n• Size: 16 MB\n──────────\nKsign is a sideloading tool for signing and installing IPA files on iOS, positioned as a blend of Feather and ESign. It handles certificate signing and app installation in one place.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: nya.asami.ksign\n• Size: 16 MB\n──────────\nKsign is a sideloading tool for signing and installing IPA files on iOS, positioned as a blend of Feather and ESign. It handles certificate signing and app installation in one place.",
       "iconURL": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/nya.asami.ksign.png",
       "icon": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/nya.asami.ksign.png",
       "tintColor": "000000",

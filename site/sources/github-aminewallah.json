@@ -1,0 +1,45 @@
+{
+  "name": "AmineWallah",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-aminewallah",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-aminewallah.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-aminewallah.jpg",
+  "website": "https://github.com/AmineWallah",
+  "META": {
+    "repoName": "AmineWallah",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-aminewallah.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "colon3",
+      "bundleIdentifier": "com.aminewallah.colon3",
+      "bundleID": "com.aminewallah.colon3",
+      "developerName": "AmineWallah",
+      "subtitle": "A Soulseek client and music player that downloads tracks straight to your device and plays your local music library.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (TransfersWidget)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.aminewallah.colon3\n• Size: 6 MB\n──────────\nA Soulseek client and music player that downloads tracks straight to your device and plays your local music library.",
+      "iconURL": "https://raw.githubusercontent.com/AmineWallah/colon3/258a0e660b743f88f700ca971a51c97938aaf788/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "icon": "https://raw.githubusercontent.com/AmineWallah/colon3/258a0e660b743f88f700ca971a51c97938aaf788/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.4.0",
+          "buildVersion": "67",
+          "date": "2026-11-11",
+          "downloadURL": "https://github.com/AmineWallah/colon3/releases/download/v1.4.0/colon3-1.4.0-unsigned.ipa",
+          "size": 6300212,
+          "minOSVersion": "18.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (TransfersWidget)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.aminewallah.colon3\n• Size: 6 MB\n──────────\nA Soulseek client and music player that downloads tracks straight to your device and plays your local music library."
+        }
+      ],
+      "version": "1.4.0",
+      "versionDate": "2026-11-11",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (TransfersWidget)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.aminewallah.colon3\n• Size: 6 MB\n──────────\nA Soulseek client and music player that downloads tracks straight to your device and plays your local music library.",
+      "downloadURL": "https://github.com/AmineWallah/colon3/releases/download/v1.4.0/colon3-1.4.0-unsigned.ipa",
+      "size": 6300212,
+      "minOSVersion": "18.0",
+      "fullDate": "20261111000000",
+      "type": 1
+    }
+  ]
+}

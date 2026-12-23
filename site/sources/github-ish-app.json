@@ -17,7 +17,7 @@
       "bundleID": "app.ish.iSH",
       "developerName": "Theodore Dubois and contributors",
       "subtitle": "iSH runs a Linux shell environment locally on your iOS device through a usermode x86 emulator, so you can edit files with sed and cat, move them…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (iSHFileProvider)\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: app.ish.iSH\n• Size: 5 MB\n──────────\niSH runs a Linux shell environment locally on your iOS device through a usermode x86 emulator, so you can edit files with sed and cat, move them around, and more. This build is the standard release with no tweaks documented.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (iSHFileProvider)\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: app.ish.iSH\n• Size: 5 MB\n──────────\niSH runs a Linux shell environment locally on your iOS device through a usermode x86 emulator, so you can edit files with sed and cat, move them around, and more. This build is the standard release with no tweaks documented.",
       "iconURL": "https://ish.app/assets/icon-full.png",
       "icon": "https://ish.app/assets/icon-full.png",
       "tintColor": "000000",

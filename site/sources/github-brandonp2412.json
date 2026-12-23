@@ -1,0 +1,45 @@
+{
+  "name": "brandonp2412",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-brandonp2412",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-brandonp2412.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-brandonp2412.jpg",
+  "website": "https://github.com/brandonp2412",
+  "META": {
+    "repoName": "brandonp2412",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-brandonp2412.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Block Drop",
+      "bundleIdentifier": "com.blockdrop.game",
+      "bundleID": "com.blockdrop.game",
+      "developerName": "brandonp2412",
+      "subtitle": "Block Drop is a falling-block puzzle game with themes, scores, hold and piece previews. This build has no documented tweaks or changes.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.blockdrop.game\n• Size: 12 MB\n──────────\nBlock Drop is a falling-block puzzle game with themes, scores, hold and piece previews. This build has no documented tweaks or changes.",
+      "iconURL": "https://raw.githubusercontent.com/brandonp2412/BlockDrop/f8d5eb6069494f59f723d8ee4885a2ec5ce4fdae/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "icon": "https://raw.githubusercontent.com/brandonp2412/BlockDrop/f8d5eb6069494f59f723d8ee4885a2ec5ce4fdae/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0.83",
+          "buildVersion": "80",
+          "date": "2026-12-23",
+          "downloadURL": "https://github.com/brandonp2412/BlockDrop/releases/download/v1.0.83/block_drop_ios_1.0.83_unsigned.ipa",
+          "size": 12273809,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.blockdrop.game\n• Size: 12 MB\n──────────\nBlock Drop is a falling-block puzzle game with themes, scores, hold and piece previews. This build has no documented tweaks or changes."
+        }
+      ],
+      "version": "1.0.83",
+      "versionDate": "2026-12-23",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.blockdrop.game\n• Size: 12 MB\n──────────\nBlock Drop is a falling-block puzzle game with themes, scores, hold and piece previews. This build has no documented tweaks or changes.",
+      "downloadURL": "https://github.com/brandonp2412/BlockDrop/releases/download/v1.0.83/block_drop_ios_1.0.83_unsigned.ipa",
+      "size": 12273809,
+      "minOSVersion": "15.0",
+      "fullDate": "20261223000000",
+      "type": 1
+    }
+  ]
+}

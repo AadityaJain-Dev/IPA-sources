@@ -1,0 +1,45 @@
+{
+  "name": "TheVolecitor",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-thevolecitor",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-thevolecitor.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-thevolecitor.png",
+  "website": "https://github.com/TheVolecitor",
+  "META": {
+    "repoName": "TheVolecitor",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-thevolecitor.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "BeatBoss",
+      "bundleIdentifier": "com.beatboss.beatboss",
+      "bundleID": "com.beatboss.beatboss",
+      "developerName": "TheVolecitor",
+      "subtitle": "BeatBoss is a music player with playlists and lyrics, plus add-ons for searching and streaming from extra sources.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.beatboss.beatboss\n• Size: 26 MB\n──────────\nBeatBoss is a music player with playlists and lyrics, plus add-ons for searching and streaming from extra sources.",
+      "iconURL": "https://raw.githubusercontent.com/TheVolecitor/BeatBoss/9e22f88de8ab286c044977f3f9057a77eaca9a73/assets/icon.png",
+      "icon": "https://raw.githubusercontent.com/TheVolecitor/BeatBoss/9e22f88de8ab286c044977f3f9057a77eaca9a73/assets/icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.0.9",
+          "buildVersion": "2.0.9",
+          "date": "2026-12-23",
+          "downloadURL": "https://github.com/TheVolecitor/BeatBoss/releases/download/2.0.9/BeatBoss-iOS-Unsigned-2.0.9.ipa",
+          "size": 25852999,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.beatboss.beatboss\n• Size: 26 MB\n──────────\nBeatBoss is a music player with playlists and lyrics, plus add-ons for searching and streaming from extra sources."
+        }
+      ],
+      "version": "2.0.9",
+      "versionDate": "2026-12-23",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.beatboss.beatboss\n• Size: 26 MB\n──────────\nBeatBoss is a music player with playlists and lyrics, plus add-ons for searching and streaming from extra sources.",
+      "downloadURL": "https://github.com/TheVolecitor/BeatBoss/releases/download/2.0.9/BeatBoss-iOS-Unsigned-2.0.9.ipa",
+      "size": 25852999,
+      "minOSVersion": "15.0",
+      "fullDate": "20261223000000",
+      "type": 1
+    }
+  ]
+}

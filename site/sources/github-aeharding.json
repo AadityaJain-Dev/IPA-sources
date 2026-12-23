@@ -1,0 +1,44 @@
+{
+  "name": "aeharding",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-aeharding",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-aeharding.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-aeharding.jpg",
+  "website": "https://github.com/aeharding",
+  "META": {
+    "repoName": "aeharding",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-aeharding.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Voyager",
+      "bundleIdentifier": "app.vger.voyager",
+      "bundleID": "app.vger.voyager",
+      "developerName": "aeharding",
+      "subtitle": "Voyager is a mobile client for browsing Lemmy and PieFed communities, giving you a native way to read posts, comment, and follow discussions across…",
+      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: app.vger.voyager\n• Size: 8 MB\n──────────\nVoyager is a mobile client for browsing Lemmy and PieFed communities, giving you a native way to read posts, comment, and follow discussions across the fediverse. No tweaks or changes are documented for this build.",
+      "iconURL": "https://raw.githubusercontent.com/aeharding/voyager/197921d7172047f89b6e3d3e872f149ed2feb44b/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-1024@4x.png",
+      "icon": "https://raw.githubusercontent.com/aeharding/voyager/197921d7172047f89b6e3d3e872f149ed2feb44b/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-1024@4x.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.49.1",
+          "date": "2026-09-13",
+          "downloadURL": "https://github.com/aeharding/voyager/releases/download/2.49.1/Voyager-iOS-2.49.1.ipa",
+          "size": 8232319,
+          "minOSVersion": "15.0",
+          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: app.vger.voyager\n• Size: 8 MB\n──────────\nVoyager is a mobile client for browsing Lemmy and PieFed communities, giving you a native way to read posts, comment, and follow discussions across…"
+        }
+      ],
+      "version": "2.49.1",
+      "versionDate": "2026-09-13",
+      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: app.vger.voyager\n• Size: 8 MB\n──────────\nVoyager is a mobile client for browsing Lemmy and PieFed communities, giving you a native way to read posts, comment, and follow discussions across…",
+      "downloadURL": "https://github.com/aeharding/voyager/releases/download/2.49.1/Voyager-iOS-2.49.1.ipa",
+      "size": 8232319,
+      "minOSVersion": "15.0",
+      "fullDate": "20260913000000",
+      "type": 1
+    }
+  ]
+}

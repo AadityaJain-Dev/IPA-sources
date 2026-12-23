@@ -1,0 +1,45 @@
+{
+  "name": "appsono",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-appsono",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-appsono.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-appsono.png",
+  "website": "https://github.com/appsono",
+  "META": {
+    "repoName": "appsono",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-appsono.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Sono",
+      "bundleIdentifier": "wtf.sono",
+      "bundleID": "wtf.sono",
+      "developerName": "appsono",
+      "subtitle": "Sono is a local music player for your own audio files, letting you browse and play music stored on your device without a streaming subscription.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: wtf.sono\n• Size: 16 MB\n──────────\nSono is a local music player for your own audio files, letting you browse and play music stored on your device without a streaming subscription.",
+      "iconURL": "https://raw.githubusercontent.com/appsono/sono-new/b408b69fa82998eb776ce3bab7dc56a520ca9388/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "icon": "https://raw.githubusercontent.com/appsono/sono-new/b408b69fa82998eb776ce3bab7dc56a520ca9388/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.13.3",
+          "buildVersion": "19",
+          "date": "2026-12-19",
+          "downloadURL": "https://github.com/appsono/sono-new/releases/download/v0.13.3+19/sono-unsigned.ipa",
+          "size": 16259124,
+          "minOSVersion": "13.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: wtf.sono\n• Size: 16 MB\n──────────\nSono is a local music player for your own audio files, letting you browse and play music stored on your device without a streaming subscription."
+        }
+      ],
+      "version": "0.13.3",
+      "versionDate": "2026-12-19",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: wtf.sono\n• Size: 16 MB\n──────────\nSono is a local music player for your own audio files, letting you browse and play music stored on your device without a streaming subscription.",
+      "downloadURL": "https://github.com/appsono/sono-new/releases/download/v0.13.3+19/sono-unsigned.ipa",
+      "size": 16259124,
+      "minOSVersion": "13.0",
+      "fullDate": "20261219000000",
+      "type": 1
+    }
+  ]
+}

@@ -17,7 +17,7 @@
       "bundleID": "com.imxieyi.andarium",
       "developerName": "imxieyi",
       "subtitle": "Andarium runs the Android system on iPhone and iPad, built on the Kernarium runtime that runs a real Linux kernel natively and emulates only app…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.imxieyi.andarium\n• Size: 1.3 GB\n──────────\nAndarium runs the Android system on iPhone and iPad, built on the Kernarium runtime that runs a real Linux kernel natively and emulates only app code, with graphics drawn through Metal. It requires iOS 26 or later, and free Apple ID certificates get less memory.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.imxieyi.andarium\n• Size: 1.3 GB\n──────────\nAndarium runs the Android system on iPhone and iPad, built on the Kernarium runtime that runs a real Linux kernel natively and emulates only app code, with graphics drawn through Metal. It requires iOS 26 or later, and free Apple ID certificates get less memory.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Andarium/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Andarium/icon.webp",
       "tintColor": "000000",

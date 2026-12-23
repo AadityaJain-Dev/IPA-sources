@@ -1,0 +1,45 @@
+{
+  "name": "elymsyr",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-elymsyr",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-elymsyr.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-elymsyr.jpg",
+  "website": "https://github.com/elymsyr",
+  "META": {
+    "repoName": "elymsyr",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-elymsyr.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Dungeon Master Tool",
+      "bundleIdentifier": "com.elymsyr.dungeonMasterTool",
+      "bundleID": "com.elymsyr.dungeonMasterTool",
+      "developerName": "elymsyr",
+      "subtitle": "A tabletop game master's toolkit for building worlds, running sessions, and displaying battle maps. No tweaks or changes are documented for this…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.elymsyr.dungeonMasterTool\n• Size: 88 MB\n──────────\nA tabletop game master's toolkit for building worlds, running sessions, and displaying battle maps. No tweaks or changes are documented for this build.",
+      "iconURL": "https://raw.githubusercontent.com/elymsyr/dungeon-master-tool/28a715a5669eb9f5c9bf98cc0e9241ca86b45e8c/flutter_app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "icon": "https://raw.githubusercontent.com/elymsyr/dungeon-master-tool/28a715a5669eb9f5c9bf98cc0e9241ca86b45e8c/flutter_app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "20.0.1",
+          "buildVersion": "20.0.1",
+          "date": "2026-12-16",
+          "downloadURL": "https://github.com/elymsyr/dungeon-master-tool/releases/download/stable-v20.0.1/DungeonMasterTool-iOS.ipa",
+          "size": 88371171,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.elymsyr.dungeonMasterTool\n• Size: 88 MB\n──────────\nA tabletop game master's toolkit for building worlds, running sessions, and displaying battle maps. No tweaks or changes are documented for this…"
+        }
+      ],
+      "version": "20.0.1",
+      "versionDate": "2026-12-16",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.elymsyr.dungeonMasterTool\n• Size: 88 MB\n──────────\nA tabletop game master's toolkit for building worlds, running sessions, and displaying battle maps. No tweaks or changes are documented for this…",
+      "downloadURL": "https://github.com/elymsyr/dungeon-master-tool/releases/download/stable-v20.0.1/DungeonMasterTool-iOS.ipa",
+      "size": 88371171,
+      "minOSVersion": "15.0",
+      "fullDate": "20261216000000",
+      "type": 1
+    }
+  ]
+}

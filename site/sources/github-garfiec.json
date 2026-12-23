@@ -1,0 +1,45 @@
+{
+  "name": "garfiec",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-garfiec",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-garfiec.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-garfiec.png",
+  "website": "https://github.com/garfiec",
+  "META": {
+    "repoName": "garfiec",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-garfiec.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Switchboard",
+      "bundleIdentifier": "com.garfiec.librechat.ios",
+      "bundleID": "com.garfiec.librechat.ios",
+      "developerName": "garfiec",
+      "subtitle": "Switchboard is a native iOS client for your self-hosted LibreChat server, letting you chat with your own AI setup on the go. It supports offline…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.garfiec.librechat.ios\n• Size: 47 MB\n──────────\nSwitchboard is a native iOS client for your self-hosted LibreChat server, letting you chat with your own AI setup on the go. It supports offline chats and widgets for quick access.",
+      "iconURL": "https://raw.githubusercontent.com/garfiec/Librechat-Mobile/b1877d50a077df631b2a483c09a0997fcc9ba190/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/Icon-iOS-Default-1024@1x.png",
+      "icon": "https://raw.githubusercontent.com/garfiec/Librechat-Mobile/b1877d50a077df631b2a483c09a0997fcc9ba190/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/Icon-iOS-Default-1024@1x.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2026.12.0",
+          "buildVersion": "20261200",
+          "date": "2026-12-15",
+          "downloadURL": "https://github.com/garfiec/Librechat-Mobile/releases/download/v2026.12.0/switchboard-v2026.12.0.ipa",
+          "size": 46797793,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.garfiec.librechat.ios\n• Size: 47 MB\n──────────\nSwitchboard is a native iOS client for your self-hosted LibreChat server, letting you chat with your own AI setup on the go. It supports offline…"
+        }
+      ],
+      "version": "2026.12.0",
+      "versionDate": "2026-12-15",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.garfiec.librechat.ios\n• Size: 47 MB\n──────────\nSwitchboard is a native iOS client for your self-hosted LibreChat server, letting you chat with your own AI setup on the go. It supports offline…",
+      "downloadURL": "https://github.com/garfiec/Librechat-Mobile/releases/download/v2026.12.0/switchboard-v2026.12.0.ipa",
+      "size": 46797793,
+      "minOSVersion": "16.0",
+      "fullDate": "20261215000000",
+      "type": 1
+    }
+  ]
+}

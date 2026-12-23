@@ -1,0 +1,45 @@
+{
+  "name": "darriousliu",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-darriousliu",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-darriousliu.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-darriousliu.jpg",
+  "website": "https://github.com/darriousliu",
+  "META": {
+    "repoName": "darriousliu",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-darriousliu.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "PiPixiv",
+      "bundleIdentifier": "com.mrl.pixiv.PiPixiv",
+      "bundleID": "com.mrl.pixiv.PiPixiv",
+      "developerName": "darriousliu",
+      "subtitle": "PiPixiv is a third-party client for browsing illustrations, manga and novels on Pixiv, with built-in downloads and novel translation. No tweaks are…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.mrl.pixiv.PiPixiv\n• Size: 25 MB\n──────────\nPiPixiv is a third-party client for browsing illustrations, manga and novels on Pixiv, with built-in downloads and novel translation. No tweaks are bundled, so it is simply the app as its developer ships it.",
+      "iconURL": "https://raw.githubusercontent.com/darriousliu/PiPixiv/173ba25d043a79df6293de8b6a44acca2938de49/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/app-icon-1024.png",
+      "icon": "https://raw.githubusercontent.com/darriousliu/PiPixiv/173ba25d043a79df6293de8b6a44acca2938de49/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/app-icon-1024.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.9.2",
+          "buildVersion": "20902",
+          "date": "2026-12-20",
+          "downloadURL": "https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-ios.ipa",
+          "size": 24707986,
+          "minOSVersion": "18.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.mrl.pixiv.PiPixiv\n• Size: 25 MB\n──────────\nPiPixiv is a third-party client for browsing illustrations, manga and novels on Pixiv, with built-in downloads and novel translation. No tweaks are…"
+        }
+      ],
+      "version": "2.9.2",
+      "versionDate": "2026-12-20",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.mrl.pixiv.PiPixiv\n• Size: 25 MB\n──────────\nPiPixiv is a third-party client for browsing illustrations, manga and novels on Pixiv, with built-in downloads and novel translation. No tweaks are…",
+      "downloadURL": "https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-ios.ipa",
+      "size": 24707986,
+      "minOSVersion": "18.0",
+      "fullDate": "20261220000000",
+      "type": 1
+    }
+  ]
+}

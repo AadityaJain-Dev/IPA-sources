@@ -1,0 +1,45 @@
+{
+  "name": "OpenD2K",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-opend2k",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-opend2k.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-opend2k.png",
+  "website": "https://github.com/OpenD2K",
+  "META": {
+    "repoName": "OpenD2K",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-opend2k.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "OpenD2K",
+      "bundleIdentifier": "com.opend2k.app",
+      "bundleID": "com.opend2k.app",
+      "developerName": "OpenD2K",
+      "subtitle": "OpenD2K is a rebuild of the 1998 real-time strategy game Dune 2000, adapted for touch controls on iOS. You need to supply your own copy of the…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.opend2k.app\n• Size: 96 MB\n──────────\nOpenD2K is a rebuild of the 1998 real-time strategy game Dune 2000, adapted for touch controls on iOS. You need to supply your own copy of the original game files to play.",
+      "iconURL": "https://raw.githubusercontent.com/OpenD2K/opend2k/abfeca74cee3a70d7a42b7d7687619dccb7aa3c6/cmake/ios/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "icon": "https://raw.githubusercontent.com/OpenD2K/opend2k/abfeca74cee3a70d7a42b7d7687619dccb7aa3c6/cmake/ios/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.0.7",
+          "buildVersion": "1",
+          "date": "2026-12-19",
+          "downloadURL": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-0.0.7-ios-unsigned.ipa",
+          "size": 95911580,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.opend2k.app\n• Size: 96 MB\n──────────\nOpenD2K is a rebuild of the 1998 real-time strategy game Dune 2000, adapted for touch controls on iOS. You need to supply your own copy of the…"
+        }
+      ],
+      "version": "0.0.7",
+      "versionDate": "2026-12-19",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.opend2k.app\n• Size: 96 MB\n──────────\nOpenD2K is a rebuild of the 1998 real-time strategy game Dune 2000, adapted for touch controls on iOS. You need to supply your own copy of the…",
+      "downloadURL": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-0.0.7-ios-unsigned.ipa",
+      "size": 95911580,
+      "minOSVersion": "17.0",
+      "fullDate": "20261219000000",
+      "type": 1
+    }
+  ]
+}

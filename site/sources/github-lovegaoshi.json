@@ -1,0 +1,45 @@
+{
+  "name": "lovegaoshi",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-lovegaoshi",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-lovegaoshi.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-lovegaoshi.jpg",
+  "website": "https://github.com/lovegaoshi",
+  "META": {
+    "repoName": "lovegaoshi",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-lovegaoshi.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Azusa Player",
+      "bundleIdentifier": "com.noxplay.noxplayer",
+      "bundleID": "com.noxplay.noxplayer",
+      "developerName": "lovegaoshi",
+      "subtitle": "Azusa Player is a music player that streams audio from Bilibili and other sources, with playlist support and synced lyrics. This build has no…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (APMShare)\n• Devices: iPhone, iPad · Minimum iOS 16.6\n• Installs as: com.noxplay.noxplayer\n• Size: 39 MB\n──────────\nAzusa Player is a music player that streams audio from Bilibili and other sources, with playlist support and synced lyrics. This build has no documented tweaks or changes.",
+      "iconURL": "https://raw.githubusercontent.com/lovegaoshi/azusa-player-mobile/f691eedc56c35a61991ae9138cbbb2b6e781ff84/docs/static/img/apm-logo.png",
+      "icon": "https://raw.githubusercontent.com/lovegaoshi/azusa-player-mobile/f691eedc56c35a61991ae9138cbbb2b6e781ff84/docs/static/img/apm-logo.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "4.4.3",
+          "buildVersion": "630",
+          "date": "2026-12-21",
+          "downloadURL": "https://github.com/lovegaoshi/azusa-player-mobile/releases/download/master-build-2026-12-21/APM.ipa",
+          "size": 39030933,
+          "minOSVersion": "16.6",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (APMShare)\n• Devices: iPhone, iPad · Minimum iOS 16.6\n• Installs as: com.noxplay.noxplayer\n• Size: 39 MB\n──────────\nAzusa Player is a music player that streams audio from Bilibili and other sources, with playlist support and synced lyrics. This build has no…"
+        }
+      ],
+      "version": "4.4.3",
+      "versionDate": "2026-12-21",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (APMShare)\n• Devices: iPhone, iPad · Minimum iOS 16.6\n• Installs as: com.noxplay.noxplayer\n• Size: 39 MB\n──────────\nAzusa Player is a music player that streams audio from Bilibili and other sources, with playlist support and synced lyrics. This build has no…",
+      "downloadURL": "https://github.com/lovegaoshi/azusa-player-mobile/releases/download/master-build-2026-12-21/APM.ipa",
+      "size": 39030933,
+      "minOSVersion": "16.6",
+      "fullDate": "20261221000000",
+      "type": 1
+    }
+  ]
+}

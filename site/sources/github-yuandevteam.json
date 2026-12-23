@@ -1,0 +1,45 @@
+{
+  "name": "YuanDevTeam",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-yuandevteam",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-yuandevteam.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-yuandevteam.png",
+  "website": "https://github.com/YuanDevTeam",
+  "META": {
+    "repoName": "YuanDevTeam",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-yuandevteam.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "OneXray",
+      "bundleIdentifier": "net.yuandev.onexray",
+      "bundleID": "net.yuandev.onexray",
+      "developerName": "YuanDevTeam",
+      "subtitle": "OneXray is a proxy client built on Xray-core, with routing rules and subscription support for managing your own servers. It does not include any…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (tunnel, widgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: net.yuandev.onexray\n• Size: 93 MB\n──────────\nOneXray is a proxy client built on Xray-core, with routing rules and subscription support for managing your own servers. It does not include any servers, so you bring your own configuration.",
+      "iconURL": "https://raw.githubusercontent.com/YuanDevTeam/OneXray/febf6ddca8b6f5e2566386d6822b76bdf7437930/assets/logo.png",
+      "icon": "https://raw.githubusercontent.com/YuanDevTeam/OneXray/febf6ddca8b6f5e2566386d6822b76bdf7437930/assets/logo.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "26.12.3",
+          "buildVersion": "504",
+          "date": "2026-12-18",
+          "downloadURL": "https://github.com/YuanDevTeam/OneXray/releases/download/v26.12.3/OneXray-ios.ipa",
+          "size": 92512933,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (tunnel, widgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: net.yuandev.onexray\n• Size: 93 MB\n──────────\nOneXray is a proxy client built on Xray-core, with routing rules and subscription support for managing your own servers. It does not include any…"
+        }
+      ],
+      "version": "26.12.3",
+      "versionDate": "2026-12-18",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (tunnel, widgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: net.yuandev.onexray\n• Size: 93 MB\n──────────\nOneXray is a proxy client built on Xray-core, with routing rules and subscription support for managing your own servers. It does not include any…",
+      "downloadURL": "https://github.com/YuanDevTeam/OneXray/releases/download/v26.12.3/OneXray-ios.ipa",
+      "size": 92512933,
+      "minOSVersion": "16.0",
+      "fullDate": "20261218000000",
+      "type": 1
+    }
+  ]
+}

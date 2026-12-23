@@ -1,0 +1,45 @@
+{
+  "name": "cstaelen",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-cstaelen",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-cstaelen.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-cstaelen.png",
+  "website": "https://github.com/cstaelen",
+  "META": {
+    "repoName": "cstaelen",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-cstaelen.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Shazarr",
+      "bundleIdentifier": "com.shazarr.app",
+      "bundleID": "com.shazarr.app",
+      "developerName": "cstaelen",
+      "subtitle": "Shazarr identifies songs using your device's microphone and can send the results to Lidarr, Tidarr, or Soulsync for further handling.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.shazarr.app\n• Size: 2 MB\n──────────\nShazarr identifies songs using your device's microphone and can send the results to Lidarr, Tidarr, or Soulsync for further handling.",
+      "iconURL": "https://raw.githubusercontent.com/cstaelen/shazarr/b32192b5a430f8ea7b23fbf13e38c47cc72bfae2/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
+      "icon": "https://raw.githubusercontent.com/cstaelen/shazarr/b32192b5a430f8ea7b23fbf13e38c47cc72bfae2/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.3.10",
+          "buildVersion": "310",
+          "date": "2026-12-01",
+          "downloadURL": "https://github.com/cstaelen/shazarr/releases/download/v0.3.10/shazarr-unsigned.ipa",
+          "size": 1529091,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.shazarr.app\n• Size: 2 MB\n──────────\nShazarr identifies songs using your device's microphone and can send the results to Lidarr, Tidarr, or Soulsync for further handling."
+        }
+      ],
+      "version": "0.3.10",
+      "versionDate": "2026-12-01",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.shazarr.app\n• Size: 2 MB\n──────────\nShazarr identifies songs using your device's microphone and can send the results to Lidarr, Tidarr, or Soulsync for further handling.",
+      "downloadURL": "https://github.com/cstaelen/shazarr/releases/download/v0.3.10/shazarr-unsigned.ipa",
+      "size": 1529091,
+      "minOSVersion": "16.0",
+      "fullDate": "20261201000000",
+      "type": 1
+    }
+  ]
+}

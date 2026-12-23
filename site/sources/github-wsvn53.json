@@ -1,0 +1,44 @@
+{
+  "name": "wsvn53",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-wsvn53",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-wsvn53.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-wsvn53.png",
+  "website": "https://github.com/wsvn53",
+  "META": {
+    "repoName": "wsvn53",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-wsvn53.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Scrcpy Remote",
+      "bundleIdentifier": "com.mobile.scrcpy-ios",
+      "bundleID": "com.mobile.scrcpy-ios",
+      "developerName": "wsvn53",
+      "subtitle": "Scrcpy Remote lets you control Linux, Windows, or macOS desktops from your iPhone or iPad, with built-in VNC server support for remote work and…",
+      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.mobile.scrcpy-ios\n• Size: 30 MB\n──────────\nScrcpy Remote lets you control Linux, Windows, or macOS desktops from your iPhone or iPad, with built-in VNC server support for remote work and device management. This build brings scrcpy to iOS.",
+      "iconURL": "https://raw.githubusercontent.com/wsvn53/scrcpy-mobile/cdbc6ac7d9d2eca1d1cada5281a8f46d800d5b09/scrcpy-ios/scrcpy-ios/Assets.xcassets/AppIcon.appiconset/1024.png",
+      "icon": "https://raw.githubusercontent.com/wsvn53/scrcpy-mobile/cdbc6ac7d9d2eca1d1cada5281a8f46d800d5b09/scrcpy-ios/scrcpy-ios/Assets.xcassets/AppIcon.appiconset/1024.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "4.6.0",
+          "date": "2026-09-08",
+          "downloadURL": "https://github.com/wsvn53/scrcpy-mobile/releases/download/v4.6.0/Scrcpy-Remote-v4.6.0.ipa",
+          "size": 30037601,
+          "minOSVersion": "15.0",
+          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.mobile.scrcpy-ios\n• Size: 30 MB\n──────────\nScrcpy Remote lets you control Linux, Windows, or macOS desktops from your iPhone or iPad, with built-in VNC server support for remote work and…"
+        }
+      ],
+      "version": "4.6.0",
+      "versionDate": "2026-09-08",
+      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.mobile.scrcpy-ios\n• Size: 30 MB\n──────────\nScrcpy Remote lets you control Linux, Windows, or macOS desktops from your iPhone or iPad, with built-in VNC server support for remote work and…",
+      "downloadURL": "https://github.com/wsvn53/scrcpy-mobile/releases/download/v4.6.0/Scrcpy-Remote-v4.6.0.ipa",
+      "size": 30037601,
+      "minOSVersion": "15.0",
+      "fullDate": "20260908000000",
+      "type": 1
+    }
+  ]
+}

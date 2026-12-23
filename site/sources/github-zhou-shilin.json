@@ -1,0 +1,44 @@
+{
+  "name": "Zhou-Shilin",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-zhou-shilin",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-zhou-shilin.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-zhou-shilin.jpg",
+  "website": "https://github.com/Zhou-Shilin",
+  "META": {
+    "repoName": "Zhou-Shilin",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-zhou-shilin.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Aether",
+      "bundleIdentifier": "com.baimoqilin.aether",
+      "bundleID": "com.baimoqilin.aether",
+      "developerName": "Zhou-Shilin",
+      "subtitle": "Aether is a general-purpose AI agent that runs on your phone, with tool use and extensions.",
+      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 17.0\n• Bundle ID: com.baimoqilin.aether\n• Size: 68 MB\n──────────\nAether is a general-purpose AI agent that runs on your phone, with tool use and extensions.",
+      "iconURL": "https://raw.githubusercontent.com/Zhou-Shilin/Aether/734b4e8b3ce5e8bd40cfa8e548046270ea5832d9/iosApp/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "icon": "https://raw.githubusercontent.com/Zhou-Shilin/Aether/734b4e8b3ce5e8bd40cfa8e548046270ea5832d9/iosApp/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.1.7",
+          "date": "2026-10-11",
+          "downloadURL": "https://github.com/Zhou-Shilin/Aether/releases/download/2.1.7/Aether-2.1.7.ipa",
+          "size": 68172193,
+          "minOSVersion": "17.0",
+          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 17.0\n• Bundle ID: com.baimoqilin.aether\n• Size: 68 MB\n──────────\nAether is a general-purpose AI agent that runs on your phone, with tool use and extensions."
+        }
+      ],
+      "version": "2.1.7",
+      "versionDate": "2026-10-11",
+      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 17.0\n• Bundle ID: com.baimoqilin.aether\n• Size: 68 MB\n──────────\nAether is a general-purpose AI agent that runs on your phone, with tool use and extensions.",
+      "downloadURL": "https://github.com/Zhou-Shilin/Aether/releases/download/2.1.7/Aether-2.1.7.ipa",
+      "size": 68172193,
+      "minOSVersion": "17.0",
+      "fullDate": "20261011000000",
+      "type": 1
+    }
+  ]
+}

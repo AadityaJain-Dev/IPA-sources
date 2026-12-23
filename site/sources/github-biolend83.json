@@ -1,0 +1,45 @@
+{
+  "name": "biolend83",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-biolend83",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-biolend83.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-biolend83.jpg",
+  "website": "https://github.com/biolend83",
+  "META": {
+    "repoName": "biolend83",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-biolend83.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "TubeHaus",
+      "bundleIdentifier": "io.github.biolend83.tubehaus",
+      "bundleID": "io.github.biolend83.tubehaus",
+      "developerName": "biolend83",
+      "subtitle": "TubeHaus is a privacy-focused YouTube client that works without a Google account and blocks adverts. Subscriptions and watch history stay on your…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (TubeHausShare)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: io.github.biolend83.tubehaus\n• Size: 26 MB\n──────────\nTubeHaus is a privacy-focused YouTube client that works without a Google account and blocks adverts. Subscriptions and watch history stay on your device or sync to your own server.",
+      "iconURL": "https://raw.githubusercontent.com/biolend83/tubehaus/fb5f5c77fc169259deed488634e334353c898375/web/y/icon-512.png",
+      "icon": "https://raw.githubusercontent.com/biolend83/tubehaus/fb5f5c77fc169259deed488634e334353c898375/web/y/icon-512.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "3.0.1",
+          "buildVersion": "69",
+          "date": "2026-12-20",
+          "downloadURL": "https://github.com/biolend83/tubehaus/releases/download/app-v3.0.1/TubeHaus-3.0.1-ipad.ipa",
+          "size": 26369738,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (TubeHausShare)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: io.github.biolend83.tubehaus\n• Size: 26 MB\n──────────\nTubeHaus is a privacy-focused YouTube client that works without a Google account and blocks adverts. Subscriptions and watch history stay on your…"
+        }
+      ],
+      "version": "3.0.1",
+      "versionDate": "2026-12-20",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (TubeHausShare)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: io.github.biolend83.tubehaus\n• Size: 26 MB\n──────────\nTubeHaus is a privacy-focused YouTube client that works without a Google account and blocks adverts. Subscriptions and watch history stay on your…",
+      "downloadURL": "https://github.com/biolend83/tubehaus/releases/download/app-v3.0.1/TubeHaus-3.0.1-ipad.ipa",
+      "size": 26369738,
+      "minOSVersion": "16.0",
+      "fullDate": "20261220000000",
+      "type": 1
+    }
+  ]
+}

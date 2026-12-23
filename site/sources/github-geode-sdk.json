@@ -1,0 +1,45 @@
+{
+  "name": "geode-sdk",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-geode-sdk",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-geode-sdk.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-geode-sdk.png",
+  "website": "https://github.com/geode-sdk",
+  "META": {
+    "repoName": "geode-sdk",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-geode-sdk.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Geode",
+      "bundleIdentifier": "com.geode.launcher",
+      "bundleID": "com.geode.launcher",
+      "developerName": "geode-sdk",
+      "subtitle": "Geode is a mod loader for Geometry Dash that installs and launches its modding framework. You need the full game installed for it to work.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: CAHighFPS, EnterpriseLoader, PlatformConsole, TestJITLess, TweakLoader, WebServer, ZSign, libTulipHook\n• Extensions: none\n• Devices: iPhone, iPad\n• Installs as: com.geode.launcher\n• Size: 13 MB\n──────────\nGeode is a mod loader for Geometry Dash that installs and launches its modding framework. You need the full game installed for it to work.",
+      "iconURL": "https://raw.githubusercontent.com/geode-sdk/ios-launcher/36178eb954ff909e57a422cb80d7d59222e809be/Resources/AppIcon60x60@3x.png",
+      "icon": "https://raw.githubusercontent.com/geode-sdk/ios-launcher/36178eb954ff909e57a422cb80d7d59222e809be/Resources/AppIcon60x60@3x.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.6.1",
+          "buildVersion": "1.6.1",
+          "date": "2026-11-24",
+          "downloadURL": "https://github.com/geode-sdk/ios-launcher/releases/download/v1.6.1/com.geode.launcher_1.6.1.ipa",
+          "size": 13257515,
+          "minOSVersion": "14.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: CAHighFPS, EnterpriseLoader, PlatformConsole, TestJITLess, TweakLoader, WebServer, ZSign, libTulipHook\n• Extensions: none\n• Devices: iPhone, iPad\n• Installs as: com.geode.launcher\n• Size: 13 MB\n──────────\nGeode is a mod loader for Geometry Dash that installs and launches its modding framework. You need the full game installed for it to work."
+        }
+      ],
+      "version": "1.6.1",
+      "versionDate": "2026-11-24",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: CAHighFPS, EnterpriseLoader, PlatformConsole, TestJITLess, TweakLoader, WebServer, ZSign, libTulipHook\n• Extensions: none\n• Devices: iPhone, iPad\n• Installs as: com.geode.launcher\n• Size: 13 MB\n──────────\nGeode is a mod loader for Geometry Dash that installs and launches its modding framework. You need the full game installed for it to work.",
+      "downloadURL": "https://github.com/geode-sdk/ios-launcher/releases/download/v1.6.1/com.geode.launcher_1.6.1.ipa",
+      "size": 13257515,
+      "minOSVersion": "14.0",
+      "fullDate": "20261124000000",
+      "type": 1
+    }
+  ]
+}

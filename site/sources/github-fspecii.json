@@ -1,0 +1,44 @@
+{
+  "name": "fspecii",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-fspecii",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-fspecii.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-fspecii.jpg",
+  "website": "https://github.com/fspecii",
+  "META": {
+    "repoName": "fspecii",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-fspecii.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "LinPad",
+      "bundleIdentifier": "com.valentinneagu.ish.arm64",
+      "bundleID": "com.valentinneagu.ish.arm64",
+      "developerName": "fspecii",
+      "subtitle": "LinPad brings a Linux desktop to iPad, with windowed apps, tiling and workspaces running locally on the device.",
+      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 17.0\n• Bundle ID: com.valentinneagu.ish.arm64\n• Size: 637 MB\n──────────\nLinPad brings a Linux desktop to iPad, with windowed apps, tiling and workspaces running locally on the device.",
+      "iconURL": "https://raw.githubusercontent.com/fspecii/LinPad/8fea7b4f0f12b3109df40525beb572385cc6f813/app/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "icon": "https://raw.githubusercontent.com/fspecii/LinPad/8fea7b4f0f12b3109df40525beb572385cc6f813/app/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.5.0",
+          "date": "2026-10-03",
+          "downloadURL": "https://github.com/fspecii/LinPad/releases/download/v1.5.0/LinPad-1.5.0.ipa",
+          "size": 637006026,
+          "minOSVersion": "17.0",
+          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 17.0\n• Bundle ID: com.valentinneagu.ish.arm64\n• Size: 637 MB\n──────────\nLinPad brings a Linux desktop to iPad, with windowed apps, tiling and workspaces running locally on the device."
+        }
+      ],
+      "version": "1.5.0",
+      "versionDate": "2026-10-03",
+      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 17.0\n• Bundle ID: com.valentinneagu.ish.arm64\n• Size: 637 MB\n──────────\nLinPad brings a Linux desktop to iPad, with windowed apps, tiling and workspaces running locally on the device.",
+      "downloadURL": "https://github.com/fspecii/LinPad/releases/download/v1.5.0/LinPad-1.5.0.ipa",
+      "size": 637006026,
+      "minOSVersion": "17.0",
+      "fullDate": "20261003000000",
+      "type": 1
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "tfourj",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-tfourj",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-tfourj.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-tfourj.png",
+  "website": "https://github.com/tfourj",
+  "META": {
+    "repoName": "tfourj",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-tfourj.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Palladium",
+      "bundleIdentifier": "com.tfourj.Palladium",
+      "bundleID": "com.tfourj.Palladium",
+      "developerName": "tfourj",
+      "subtitle": "Palladium is a downloader that pulls video, audio, and images from websites right on your device, powered by yt-dlp, gallery-dl, and ffmpeg. It is a…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.tfourj.Palladium\n• Size: 44 MB\n──────────\nPalladium is a downloader that pulls video, audio, and images from websites right on your device, powered by yt-dlp, gallery-dl, and ffmpeg. It is a straightforward utility for saving media from the web without needing a computer.",
+      "iconURL": "https://raw.githubusercontent.com/tfourj/Palladium/65fc9a9761312687734603933acf861b41090f50/Palladium/Resources/Assets.xcassets/palladium_light.imageset/palladium_light.png",
+      "icon": "https://raw.githubusercontent.com/tfourj/Palladium/65fc9a9761312687734603933acf861b41090f50/Palladium/Resources/Assets.xcassets/palladium_light.imageset/palladium_light.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.5.2",
+          "buildVersion": "0",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/tfourj/Palladium/releases/download/v1.5.2/Palladium-v1.5.2.ipa",
+          "size": 44121380,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.tfourj.Palladium\n• Size: 44 MB\n──────────\nPalladium is a downloader that pulls video, audio, and images from websites right on your device, powered by yt-dlp, gallery-dl, and ffmpeg. It is a…"
+        }
+      ],
+      "version": "1.5.2",
+      "versionDate": "2026-12-08",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.tfourj.Palladium\n• Size: 44 MB\n──────────\nPalladium is a downloader that pulls video, audio, and images from websites right on your device, powered by yt-dlp, gallery-dl, and ffmpeg. It is a…",
+      "downloadURL": "https://github.com/tfourj/Palladium/releases/download/v1.5.2/Palladium-v1.5.2.ipa",
+      "size": 44121380,
+      "minOSVersion": "17.0",
+      "fullDate": "20261208000000",
+      "type": 1
+    }
+  ]
+}

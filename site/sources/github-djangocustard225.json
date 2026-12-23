@@ -1,0 +1,45 @@
+{
+  "name": "DjangoCustard225",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-djangocustard225",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-djangocustard225.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-djangocustard225.png",
+  "website": "https://github.com/DjangoCustard225",
+  "META": {
+    "repoName": "DjangoCustard225",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-djangocustard225.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Wrath",
+      "bundleIdentifier": "app.wrath.downloader",
+      "bundleID": "app.wrath.downloader",
+      "developerName": "DjangoCustard225",
+      "subtitle": "Wrath downloads media from links using yt-dlp, FFmpeg, and gallery-dl, so you can save video and images from supported sites straight to your device.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (WrathLiveActivity, WrathShare)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: app.wrath.downloader\n• Size: 25 MB\n──────────\nWrath downloads media from links using yt-dlp, FFmpeg, and gallery-dl, so you can save video and images from supported sites straight to your device.",
+      "iconURL": "https://raw.githubusercontent.com/DjangoCustard225/Wrath/867b09fb82919f6637d12b79541fda1cae55b118/docs/app-icon.png",
+      "icon": "https://raw.githubusercontent.com/DjangoCustard225/Wrath/867b09fb82919f6637d12b79541fda1cae55b118/docs/app-icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.1.5",
+          "buildVersion": "87",
+          "date": "2026-12-17",
+          "downloadURL": "https://github.com/DjangoCustard225/Wrath/releases/download/v0.1.5/Wrath-0.1.5-ios17+.ipa",
+          "size": 25296276,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (WrathLiveActivity, WrathShare)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: app.wrath.downloader\n• Size: 25 MB\n──────────\nWrath downloads media from links using yt-dlp, FFmpeg, and gallery-dl, so you can save video and images from supported sites straight to your device."
+        }
+      ],
+      "version": "0.1.5",
+      "versionDate": "2026-12-17",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (WrathLiveActivity, WrathShare)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: app.wrath.downloader\n• Size: 25 MB\n──────────\nWrath downloads media from links using yt-dlp, FFmpeg, and gallery-dl, so you can save video and images from supported sites straight to your device.",
+      "downloadURL": "https://github.com/DjangoCustard225/Wrath/releases/download/v0.1.5/Wrath-0.1.5-ios17+.ipa",
+      "size": 25296276,
+      "minOSVersion": "17.0",
+      "fullDate": "20261217000000",
+      "type": 1
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "MatteoFX1",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-matteofx1",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-matteofx1.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-matteofx1.png",
+  "website": "https://github.com/MatteoFX1",
+  "META": {
+    "repoName": "MatteoFX1",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-matteofx1.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Kite",
+      "bundleIdentifier": "app.kitemaps.ios",
+      "bundleID": "app.kitemaps.ios",
+      "developerName": "MatteoFX1",
+      "subtitle": "Kite is a satellite navigation app with live traffic, speed camera warnings and offline maps. It works without an account.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (KiteWidget)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: app.kitemaps.ios\n• Size: 26 MB\n──────────\nKite is a satellite navigation app with live traffic, speed camera warnings and offline maps. It works without an account.",
+      "iconURL": "https://raw.githubusercontent.com/MatteoFX1/kite-maps/23e8907313e746d2d32c8d3e45a97684f74a2e9f/App/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "icon": "https://raw.githubusercontent.com/MatteoFX1/kite-maps/23e8907313e746d2d32c8d3e45a97684f74a2e9f/App/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.9.1",
+          "buildVersion": "645",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/MatteoFX1/kite-maps/releases/download/v0.9.1/Kite.ipa",
+          "size": 26047998,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (KiteWidget)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: app.kitemaps.ios\n• Size: 26 MB\n──────────\nKite is a satellite navigation app with live traffic, speed camera warnings and offline maps. It works without an account."
+        }
+      ],
+      "version": "0.9.1",
+      "versionDate": "2026-12-22",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (KiteWidget)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: app.kitemaps.ios\n• Size: 26 MB\n──────────\nKite is a satellite navigation app with live traffic, speed camera warnings and offline maps. It works without an account.",
+      "downloadURL": "https://github.com/MatteoFX1/kite-maps/releases/download/v0.9.1/Kite.ipa",
+      "size": 26047998,
+      "minOSVersion": "16.0",
+      "fullDate": "20261222000000",
+      "type": 1
+    }
+  ]
+}

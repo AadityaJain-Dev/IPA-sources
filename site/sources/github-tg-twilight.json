@@ -1,0 +1,45 @@
+{
+  "name": "TG-Twilight",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-tg-twilight",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-tg-twilight.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-tg-twilight.jpg",
+  "website": "https://github.com/TG-Twilight",
+  "META": {
+    "repoName": "TG-Twilight",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-tg-twilight.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "c001apk",
+      "bundleIdentifier": "com.example.c001apk.flutter",
+      "bundleID": "com.example.c001apk.flutter",
+      "developerName": "TG-Twilight",
+      "subtitle": "A lightweight unofficial client for the Coolapk community, a Chinese tech and gadget discussion forum. The interface is in Chinese, so it suits…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.example.c001apk.flutter\n• Size: 14 MB\n──────────\nA lightweight unofficial client for the Coolapk community, a Chinese tech and gadget discussion forum. The interface is in Chinese, so it suits users comfortable reading that language.",
+      "iconURL": "https://raw.githubusercontent.com/TG-Twilight/c001apk/c91fb88f18184f96219179043185acac197004ee/apps/flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "icon": "https://raw.githubusercontent.com/TG-Twilight/c001apk/c91fb88f18184f96219179043185acac197004ee/apps/flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.5.9",
+          "buildVersion": "20261217",
+          "date": "2026-12-17",
+          "downloadURL": "https://github.com/TG-Twilight/c001apk/releases/download/1.5.9-release/c001apk-1.5.9+20261217-ios-arm64-unsigned.ipa",
+          "size": 13952208,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.example.c001apk.flutter\n• Size: 14 MB\n──────────\nA lightweight unofficial client for the Coolapk community, a Chinese tech and gadget discussion forum. The interface is in Chinese, so it suits…"
+        }
+      ],
+      "version": "1.5.9",
+      "versionDate": "2026-12-17",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.example.c001apk.flutter\n• Size: 14 MB\n──────────\nA lightweight unofficial client for the Coolapk community, a Chinese tech and gadget discussion forum. The interface is in Chinese, so it suits…",
+      "downloadURL": "https://github.com/TG-Twilight/c001apk/releases/download/1.5.9-release/c001apk-1.5.9+20261217-ios-arm64-unsigned.ipa",
+      "size": 13952208,
+      "minOSVersion": "15.0",
+      "fullDate": "20261217000000",
+      "type": 1
+    }
+  ]
+}

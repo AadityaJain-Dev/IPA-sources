@@ -1,0 +1,45 @@
+{
+  "name": "chrissotraidis",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-chrissotraidis",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-chrissotraidis.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-chrissotraidis.png",
+  "website": "https://github.com/chrissotraidis",
+  "META": {
+    "repoName": "chrissotraidis",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-chrissotraidis.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "PeonPad (iPad)",
+      "bundleIdentifier": "org.peonpad.ios",
+      "bundleID": "org.peonpad.ios",
+      "developerName": "chrissotraidis",
+      "subtitle": "PeonPad runs Warcraft II on iPad using your own game data, with touch controls built for the tablet. You supply the game files yourself.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPad · Minimum iOS 16.0\n• Installs as: org.peonpad.ios\n• Size: 4 MB\n⚠ Not made for iPhone\n──────────\nPeonPad runs Warcraft II on iPad using your own game data, with touch controls built for the tablet. You supply the game files yourself.",
+      "iconURL": "https://raw.githubusercontent.com/chrissotraidis/peonpad/e0a08435207a91431186fae776202651d470f5c5/platform/apple/ios/PeonPadAssets.xcassets/AppIcon.appiconset/PeonPadIcon.png",
+      "icon": "https://raw.githubusercontent.com/chrissotraidis/peonpad/e0a08435207a91431186fae776202651d470f5c5/platform/apple/ios/PeonPadAssets.xcassets/AppIcon.appiconset/PeonPadIcon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.1.1",
+          "buildVersion": "8",
+          "date": "2026-11-27",
+          "downloadURL": "https://github.com/chrissotraidis/peonpad/releases/download/v0.1.1-preview.4/PeonPad-0.1.1-preview.4-unsigned.ipa",
+          "size": 3545818,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPad · Minimum iOS 16.0\n• Installs as: org.peonpad.ios\n• Size: 4 MB\n⚠ Not made for iPhone\n──────────\nPeonPad runs Warcraft II on iPad using your own game data, with touch controls built for the tablet. You supply the game files yourself."
+        }
+      ],
+      "version": "0.1.1",
+      "versionDate": "2026-11-27",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPad · Minimum iOS 16.0\n• Installs as: org.peonpad.ios\n• Size: 4 MB\n⚠ Not made for iPhone\n──────────\nPeonPad runs Warcraft II on iPad using your own game data, with touch controls built for the tablet. You supply the game files yourself.",
+      "downloadURL": "https://github.com/chrissotraidis/peonpad/releases/download/v0.1.1-preview.4/PeonPad-0.1.1-preview.4-unsigned.ipa",
+      "size": 3545818,
+      "minOSVersion": "16.0",
+      "fullDate": "20261127000000",
+      "type": 1
+    }
+  ]
+}

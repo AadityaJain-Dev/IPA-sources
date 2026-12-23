@@ -1,0 +1,45 @@
+{
+  "name": "AventurasTeam",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-aventurasteam",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-aventurasteam.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-aventurasteam.png",
+  "website": "https://github.com/AventurasTeam",
+  "META": {
+    "repoName": "AventurasTeam",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-aventurasteam.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Aventuras",
+      "bundleIdentifier": "com.karelian.aventura",
+      "bundleID": "com.karelian.aventura",
+      "developerName": "AventurasTeam",
+      "subtitle": "Aventuras is a text adventure and collaborative fiction app where you pick the AI model and it keeps track of the story and world as you go.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.karelian.aventura\n• Size: 18 MB\n──────────\nAventuras is a text adventure and collaborative fiction app where you pick the AI model and it keeps track of the story and world as you go.",
+      "iconURL": "https://raw.githubusercontent.com/AventurasTeam/Aventuras/7ca49a037ec62b66855c119b28e04763530e3bc5/src-tauri/icons/ios/AppIcon-512@2x.png",
+      "icon": "https://raw.githubusercontent.com/AventurasTeam/Aventuras/7ca49a037ec62b66855c119b28e04763530e3bc5/src-tauri/icons/ios/AppIcon-512@2x.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.7.13",
+          "buildVersion": "0.7.13",
+          "date": "2026-11-16",
+          "downloadURL": "https://github.com/AventurasTeam/Aventuras/releases/download/v0.7.13/Aventuras_v0.7.13_ios-arm64-unsigned.ipa",
+          "size": 17837588,
+          "minOSVersion": "26.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.karelian.aventura\n• Size: 18 MB\n──────────\nAventuras is a text adventure and collaborative fiction app where you pick the AI model and it keeps track of the story and world as you go."
+        }
+      ],
+      "version": "0.7.13",
+      "versionDate": "2026-11-16",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.karelian.aventura\n• Size: 18 MB\n──────────\nAventuras is a text adventure and collaborative fiction app where you pick the AI model and it keeps track of the story and world as you go.",
+      "downloadURL": "https://github.com/AventurasTeam/Aventuras/releases/download/v0.7.13/Aventuras_v0.7.13_ios-arm64-unsigned.ipa",
+      "size": 17837588,
+      "minOSVersion": "26.0",
+      "fullDate": "20261116000000",
+      "type": 1
+    }
+  ]
+}

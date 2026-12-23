@@ -1,0 +1,45 @@
+{
+  "name": "krmanik",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-krmanik",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-krmanik.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-krmanik.jpg",
+  "website": "https://github.com/krmanik",
+  "META": {
+    "repoName": "krmanik",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-krmanik.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Kioku",
+      "bundleIdentifier": "io.ankidesk.kioku",
+      "bundleID": "io.ankidesk.kioku",
+      "developerName": "krmanik",
+      "subtitle": "Kioku brings the Anki desktop experience to touch screens, including add-ons and the card browser. It is a port of the desktop app rather than a…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: io.ankidesk.kioku\n• Size: 78 MB\n──────────\nKioku brings the Anki desktop experience to touch screens, including add-ons and the card browser. It is a port of the desktop app rather than a mobile-first redesign, so expect a desktop-style interface adapted for touch.",
+      "iconURL": "https://raw.githubusercontent.com/krmanik/kioku/e6467d01072258f801bad7e5bf9f024889c3ce10/ios/res/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "icon": "https://raw.githubusercontent.com/krmanik/kioku/e6467d01072258f801bad7e5bf9f024889c3ce10/ios/res/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.2.15",
+          "buildVersion": "15",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/krmanik/kioku/releases/download/v0.2.15/Kioku-iOS-0.2.15-unsigned.ipa",
+          "size": 78448152,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: io.ankidesk.kioku\n• Size: 78 MB\n──────────\nKioku brings the Anki desktop experience to touch screens, including add-ons and the card browser. It is a port of the desktop app rather than a…"
+        }
+      ],
+      "version": "0.2.15",
+      "versionDate": "2026-12-22",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: io.ankidesk.kioku\n• Size: 78 MB\n──────────\nKioku brings the Anki desktop experience to touch screens, including add-ons and the card browser. It is a port of the desktop app rather than a…",
+      "downloadURL": "https://github.com/krmanik/kioku/releases/download/v0.2.15/Kioku-iOS-0.2.15-unsigned.ipa",
+      "size": 78448152,
+      "minOSVersion": "17.0",
+      "fullDate": "20261222000000",
+      "type": 1
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "funnycups",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-funnycups",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-funnycups.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-funnycups.png",
+  "website": "https://github.com/funnycups",
+  "META": {
+    "repoName": "funnycups",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-funnycups.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Luker",
+      "bundleIdentifier": "com.luker.app",
+      "bundleID": "com.luker.app",
+      "developerName": "funnycups",
+      "subtitle": "Luker is a chat front end for large language models, built on SillyTavern, for character and story chats. This build is unmodified, so it offers the…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.luker.app\n• Size: 163 MB\n──────────\nLuker is a chat front end for large language models, built on SillyTavern, for character and story chats. This build is unmodified, so it offers the standard experience with no added tweaks.",
+      "iconURL": "https://raw.githubusercontent.com/funnycups/Luker/b4628e8b883eece67442aae07573af325931afea/ios-app/Luker/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "icon": "https://raw.githubusercontent.com/funnycups/Luker/b4628e8b883eece67442aae07573af325931afea/ios-app/Luker/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.10.0",
+          "buildVersion": "2010000",
+          "date": "2026-12-01",
+          "downloadURL": "https://github.com/funnycups/Luker/releases/download/v2.10.0/Luker-2.10.0-ios-unsigned.ipa",
+          "size": 162556072,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.luker.app\n• Size: 163 MB\n──────────\nLuker is a chat front end for large language models, built on SillyTavern, for character and story chats. This build is unmodified, so it offers the…"
+        }
+      ],
+      "version": "2.10.0",
+      "versionDate": "2026-12-01",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.luker.app\n• Size: 163 MB\n──────────\nLuker is a chat front end for large language models, built on SillyTavern, for character and story chats. This build is unmodified, so it offers the…",
+      "downloadURL": "https://github.com/funnycups/Luker/releases/download/v2.10.0/Luker-2.10.0-ios-unsigned.ipa",
+      "size": 162556072,
+      "minOSVersion": "16.0",
+      "fullDate": "20261201000000",
+      "type": 1
+    }
+  ]
+}

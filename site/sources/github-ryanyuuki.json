@@ -1,0 +1,45 @@
+{
+  "name": "RyanYuuki",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-ryanyuuki",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-ryanyuuki.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-ryanyuuki.jpg",
+  "website": "https://github.com/RyanYuuki",
+  "META": {
+    "repoName": "RyanYuuki",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-ryanyuuki.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "AnymeX",
+      "bundleIdentifier": "com.ryan.anymex",
+      "bundleID": "com.ryan.anymex",
+      "developerName": "RyanYuuki",
+      "subtitle": "AnymeX tracks your anime and manga progress across AniList, MyAnimeList and Simkl in one place, keeping your watch and reading lists in sync between…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.ryan.anymex\n• Size: 91 MB\n──────────\nAnymeX tracks your anime and manga progress across AniList, MyAnimeList and Simkl in one place, keeping your watch and reading lists in sync between the three services.",
+      "iconURL": "https://raw.githubusercontent.com/RyanYuuki/AnymeX/f30ff6368b3dcc4e0715da949f1b773f24f21c09/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "icon": "https://raw.githubusercontent.com/RyanYuuki/AnymeX/f30ff6368b3dcc4e0715da949f1b773f24f21c09/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "3.2.3",
+          "buildVersion": "45",
+          "date": "2026-12-20",
+          "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.3/AnymeX-iOS-v3.2.3.ipa",
+          "size": 91007343,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.ryan.anymex\n• Size: 91 MB\n──────────\nAnymeX tracks your anime and manga progress across AniList, MyAnimeList and Simkl in one place, keeping your watch and reading lists in sync between…"
+        }
+      ],
+      "version": "3.2.3",
+      "versionDate": "2026-12-20",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.ryan.anymex\n• Size: 91 MB\n──────────\nAnymeX tracks your anime and manga progress across AniList, MyAnimeList and Simkl in one place, keeping your watch and reading lists in sync between…",
+      "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.3/AnymeX-iOS-v3.2.3.ipa",
+      "size": 91007343,
+      "minOSVersion": "15.0",
+      "fullDate": "20261220000000",
+      "type": 1
+    }
+  ]
+}

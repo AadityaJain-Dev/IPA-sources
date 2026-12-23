@@ -17,7 +17,7 @@
       "bundleID": "com.llayerlinux.LSX4RuntimeProbe",
       "developerName": "lpfoj",
       "subtitle": "LSX4 is an open-source PlayStation 4 and PlayStation 5 emulator for Android and iOS. This iOS build runs PS4 games and requires iOS 26 or later with…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (LSX4JITHelper)\n• Devices: iPhone, iPad\n• Installs as: com.llayerlinux.LSX4RuntimeProbe\n• Size: 78 MB\n──────────\nLSX4 is an open-source PlayStation 4 and PlayStation 5 emulator for Android and iOS. This iOS build runs PS4 games and requires iOS 26 or later with JIT enabled.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (LSX4JITHelper)\n• Devices: iPhone, iPad\n• Installs as: com.llayerlinux.LSX4RuntimeProbe\n• Size: 78 MB\n──────────\nLSX4 is an open-source PlayStation 4 and PlayStation 5 emulator for Android and iOS. This iOS build runs PS4 games and requires iOS 26 or later with JIT enabled.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LSX4/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LSX4/icon.webp",
       "tintColor": "000000",

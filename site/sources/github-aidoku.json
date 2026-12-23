@@ -1,0 +1,45 @@
+{
+  "name": "Skitty (Aidoku)",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-aidoku",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-aidoku.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-aidoku.png",
+  "website": "https://github.com/Aidoku",
+  "META": {
+    "repoName": "Skitty (Aidoku)",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-aidoku.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Aidoku",
+      "bundleIdentifier": "app.aidoku.Aidoku",
+      "bundleID": "app.aidoku.Aidoku",
+      "developerName": "Skitty",
+      "subtitle": "Aidoku is a free, open source manga reader for iOS and iPadOS, letting you browse and read manga from a range of sources in one place. No tweaks or…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: app.aidoku.Aidoku\n• Size: 15 MB\n──────────\nAidoku is a free, open source manga reader for iOS and iPadOS, letting you browse and read manga from a range of sources in one place. No tweaks or changes are documented for this build.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Aidoku/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Aidoku/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.9.1",
+          "buildVersion": "2",
+          "date": "2026-11-30",
+          "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
+          "size": 15039389,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: app.aidoku.Aidoku\n• Size: 15 MB\n──────────\nAidoku is a free, open source manga reader for iOS and iPadOS, letting you browse and read manga from a range of sources in one place. No tweaks or…"
+        }
+      ],
+      "version": "0.9.1",
+      "versionDate": "2026-11-30",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: app.aidoku.Aidoku\n• Size: 15 MB\n──────────\nAidoku is a free, open source manga reader for iOS and iPadOS, letting you browse and read manga from a range of sources in one place. No tweaks or…",
+      "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
+      "size": 15039389,
+      "minOSVersion": "15.0",
+      "fullDate": "20261130000000",
+      "type": 1
+    }
+  ]
+}

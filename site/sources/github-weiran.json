@@ -17,7 +17,7 @@
       "bundleID": "com.weiranzhang.Hackers",
       "developerName": "Weiran Zhang",
       "subtitle": "Hackers is a native Hacker News reader for iPhone and iPad built with SwiftUI, focused on fast feed browsing and readable comment threads. It adds…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (HackersActionExtension)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.weiranzhang.Hackers\n• Size: 11 MB\n──────────\nHackers is a native Hacker News reader for iPhone and iPad built with SwiftUI, focused on fast feed browsing and readable comment threads. It adds voting, bookmarks, and search, and tapping a quoted line jumps straight to that spot in the article.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (HackersActionExtension)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.weiranzhang.Hackers\n• Size: 11 MB\n──────────\nHackers is a native Hacker News reader for iPhone and iPad built with SwiftUI, focused on fast feed browsing and readable comment threads. It adds voting, bookmarks, and search, and tapping a quoted line jumps straight to that spot in the article.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hackers/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hackers/icon.webp",
       "tintColor": "000000",

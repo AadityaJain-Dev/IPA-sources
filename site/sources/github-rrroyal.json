@@ -1,0 +1,44 @@
+{
+  "name": "rrroyal",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-rrroyal",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-rrroyal.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-rrroyal.jpg",
+  "website": "https://github.com/rrroyal",
+  "META": {
+    "repoName": "rrroyal",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-rrroyal.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Harbour",
+      "bundleIdentifier": "xyz.shameful.Harbour",
+      "bundleID": "xyz.shameful.Harbour",
+      "developerName": "rrroyal",
+      "subtitle": "Harbour lets you manage Docker containers and stacks on your Portainer server from your phone. This build has no documented tweaks, so it behaves…",
+      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 18.0\n• Bundle ID: xyz.shameful.Harbour\n• Size: 9 MB\n──────────\nHarbour lets you manage Docker containers and stacks on your Portainer server from your phone. This build has no documented tweaks, so it behaves like the standard app.",
+      "iconURL": "https://raw.githubusercontent.com/rrroyal/Harbour/e56c10cb376baaa3ada49b29b8396e1ab9293942/Harbour/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "icon": "https://raw.githubusercontent.com/rrroyal/Harbour/e56c10cb376baaa3ada49b29b8396e1ab9293942/Harbour/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "4.2.9",
+          "date": "2026-05-02",
+          "downloadURL": "https://github.com/rrroyal/Harbour/releases/download/v4.2.9/Harbour-v4.2.9-63.ipa",
+          "size": 8552473,
+          "minOSVersion": "18.0",
+          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 18.0\n• Bundle ID: xyz.shameful.Harbour\n• Size: 9 MB\n──────────\nHarbour lets you manage Docker containers and stacks on your Portainer server from your phone. This build has no documented tweaks, so it behaves…"
+        }
+      ],
+      "version": "4.2.9",
+      "versionDate": "2026-05-02",
+      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 18.0\n• Bundle ID: xyz.shameful.Harbour\n• Size: 9 MB\n──────────\nHarbour lets you manage Docker containers and stacks on your Portainer server from your phone. This build has no documented tweaks, so it behaves…",
+      "downloadURL": "https://github.com/rrroyal/Harbour/releases/download/v4.2.9/Harbour-v4.2.9-63.ipa",
+      "size": 8552473,
+      "minOSVersion": "18.0",
+      "fullDate": "20260502000000",
+      "type": 1
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "saber-notes",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-saber-notes",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-saber-notes.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-saber-notes.png",
+  "website": "https://github.com/saber-notes",
+  "META": {
+    "repoName": "saber-notes",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-saber-notes.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Saber",
+      "bundleIdentifier": "com.adilhanney.saber",
+      "bundleID": "com.adilhanney.saber",
+      "developerName": "saber-notes",
+      "subtitle": "Saber is a handwriting notes app with PDF annotation, dark-mode inversion and syncing between devices. No tweaks are documented for this build.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.adilhanney.saber\n• Size: 41 MB\n──────────\nSaber is a handwriting notes app with PDF annotation, dark-mode inversion and syncing between devices. No tweaks are documented for this build.",
+      "iconURL": "https://raw.githubusercontent.com/saber-notes/saber/1dd4da6b92f423112669c820e3e1d0395f15722c/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "icon": "https://raw.githubusercontent.com/saber-notes/saber/1dd4da6b92f423112669c820e3e1d0395f15722c/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.38.0",
+          "buildVersion": "138000",
+          "date": "2026-11-21",
+          "downloadURL": "https://github.com/saber-notes/saber/releases/download/v1.38.0/Saber_v1.38.0.ipa",
+          "size": 41255445,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.adilhanney.saber\n• Size: 41 MB\n──────────\nSaber is a handwriting notes app with PDF annotation, dark-mode inversion and syncing between devices. No tweaks are documented for this build."
+        }
+      ],
+      "version": "1.38.0",
+      "versionDate": "2026-11-21",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.adilhanney.saber\n• Size: 41 MB\n──────────\nSaber is a handwriting notes app with PDF annotation, dark-mode inversion and syncing between devices. No tweaks are documented for this build.",
+      "downloadURL": "https://github.com/saber-notes/saber/releases/download/v1.38.0/Saber_v1.38.0.ipa",
+      "size": 41255445,
+      "minOSVersion": "15.0",
+      "fullDate": "20261121000000",
+      "type": 1
+    }
+  ]
+}

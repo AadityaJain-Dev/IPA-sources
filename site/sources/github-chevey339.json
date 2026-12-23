@@ -1,0 +1,45 @@
+{
+  "name": "Chevey339",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-chevey339",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-chevey339.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-chevey339.jpg",
+  "website": "https://github.com/Chevey339",
+  "META": {
+    "repoName": "Chevey339",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-chevey339.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Kelivo",
+      "bundleIdentifier": "psyche.kelivo",
+      "bundleID": "psyche.kelivo",
+      "developerName": "Chevey339",
+      "subtitle": "Kelivo is a chat app that connects to many AI models using your own API keys or supported subscriptions, with web search, MCP tools and workspaces…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (GenerationActivityExtension, ShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: psyche.kelivo\n• Size: 56 MB\n──────────\nKelivo is a chat app that connects to many AI models using your own API keys or supported subscriptions, with web search, MCP tools and workspaces built in. No tweaks are included in this build.",
+      "iconURL": "https://raw.githubusercontent.com/Chevey339/kelivo/561fcd0f13367fb0a9dd82b4465106a18c0bf495/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "icon": "https://raw.githubusercontent.com/Chevey339/kelivo/561fcd0f13367fb0a9dd82b4465106a18c0bf495/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.3.10",
+          "buildVersion": "95",
+          "date": "2026-12-14",
+          "downloadURL": "https://github.com/Chevey339/kelivo/releases/download/v1.3.10/Kelivo_ios_1.3.10+95.ipa",
+          "size": 55740946,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (GenerationActivityExtension, ShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: psyche.kelivo\n• Size: 56 MB\n──────────\nKelivo is a chat app that connects to many AI models using your own API keys or supported subscriptions, with web search, MCP tools and workspaces…"
+        }
+      ],
+      "version": "1.3.10",
+      "versionDate": "2026-12-14",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (GenerationActivityExtension, ShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: psyche.kelivo\n• Size: 56 MB\n──────────\nKelivo is a chat app that connects to many AI models using your own API keys or supported subscriptions, with web search, MCP tools and workspaces…",
+      "downloadURL": "https://github.com/Chevey339/kelivo/releases/download/v1.3.10/Kelivo_ios_1.3.10+95.ipa",
+      "size": 55740946,
+      "minOSVersion": "15.0",
+      "fullDate": "20261214000000",
+      "type": 1
+    }
+  ]
+}

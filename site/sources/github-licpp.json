@@ -1,0 +1,45 @@
+{
+  "name": "licpp",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-licpp",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-licpp.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-licpp.jpg",
+  "website": "https://github.com/licpp",
+  "META": {
+    "repoName": "licpp",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-licpp.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "BiliMusic",
+      "bundleIdentifier": "app.bilimusic.ios",
+      "bundleID": "app.bilimusic.ios",
+      "developerName": "licpp",
+      "subtitle": "BiliMusic is a Chinese-language music player that turns Bilibili audio into your own personal library, with optional cloud sync to keep it across…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: app.bilimusic.ios\n• Size: 14 MB\n──────────\nBiliMusic is a Chinese-language music player that turns Bilibili audio into your own personal library, with optional cloud sync to keep it across devices.",
+      "iconURL": "https://raw.githubusercontent.com/licpp/BiliMusic-Desktop/048de4aea1493846f37600ab9c45e5dee88dccd2/public/app-icon.png",
+      "icon": "https://raw.githubusercontent.com/licpp/BiliMusic-Desktop/048de4aea1493846f37600ab9c45e5dee88dccd2/public/app-icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.6.3",
+          "buildVersion": "1006.3.50",
+          "date": "2026-12-20",
+          "downloadURL": "https://github.com/licpp/BiliMusic-Desktop/releases/download/v0.6.3/BiliMusic_0.6.3_build1-all_iOS_arm64-unsigned.ipa",
+          "size": 14068035,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: app.bilimusic.ios\n• Size: 14 MB\n──────────\nBiliMusic is a Chinese-language music player that turns Bilibili audio into your own personal library, with optional cloud sync to keep it across…"
+        }
+      ],
+      "version": "0.6.3",
+      "versionDate": "2026-12-20",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: app.bilimusic.ios\n• Size: 14 MB\n──────────\nBiliMusic is a Chinese-language music player that turns Bilibili audio into your own personal library, with optional cloud sync to keep it across…",
+      "downloadURL": "https://github.com/licpp/BiliMusic-Desktop/releases/download/v0.6.3/BiliMusic_0.6.3_build1-all_iOS_arm64-unsigned.ipa",
+      "size": 14068035,
+      "minOSVersion": "15.0",
+      "fullDate": "20261220000000",
+      "type": 1
+    }
+  ]
+}

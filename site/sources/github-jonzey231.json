@@ -1,0 +1,45 @@
+{
+  "name": "jonzey231",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-jonzey231",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-jonzey231.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-jonzey231.png",
+  "website": "https://github.com/jonzey231",
+  "META": {
+    "repoName": "jonzey231",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-jonzey231.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "AerioTV",
+      "bundleIdentifier": "app.molinete.aerio",
+      "bundleID": "app.molinete.aerio",
+      "developerName": "jonzey231",
+      "subtitle": "AerioTV is an IPTV player for your own Dispatcharr, Xtream Codes or M3U playlists, complete with a programme guide. No tweaks or changes are…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: app.molinete.aerio\n• Size: 25 MB\n──────────\nAerioTV is an IPTV player for your own Dispatcharr, Xtream Codes or M3U playlists, complete with a programme guide. No tweaks or changes are documented for this build.",
+      "iconURL": "https://raw.githubusercontent.com/jonzey231/AerioTV/05cca50c936a9414f99f89c56b73dec2539a3ae6/SupportingFiles/Assets.xcassets/AppIcon.appiconset/Icon-1024.png",
+      "icon": "https://raw.githubusercontent.com/jonzey231/AerioTV/05cca50c936a9414f99f89c56b73dec2539a3ae6/SupportingFiles/Assets.xcassets/AppIcon.appiconset/Icon-1024.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.8.45",
+          "buildVersion": "4",
+          "date": "2026-11-16",
+          "downloadURL": "https://github.com/jonzey231/AerioTV/releases/download/v1.8.45/Aerio_iOS_1.8.45.ipa",
+          "size": 24910598,
+          "minOSVersion": "18.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: app.molinete.aerio\n• Size: 25 MB\n──────────\nAerioTV is an IPTV player for your own Dispatcharr, Xtream Codes or M3U playlists, complete with a programme guide. No tweaks or changes are…"
+        }
+      ],
+      "version": "1.8.45",
+      "versionDate": "2026-11-16",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: app.molinete.aerio\n• Size: 25 MB\n──────────\nAerioTV is an IPTV player for your own Dispatcharr, Xtream Codes or M3U playlists, complete with a programme guide. No tweaks or changes are…",
+      "downloadURL": "https://github.com/jonzey231/AerioTV/releases/download/v1.8.45/Aerio_iOS_1.8.45.ipa",
+      "size": 24910598,
+      "minOSVersion": "18.0",
+      "fullDate": "20261116000000",
+      "type": 1
+    }
+  ]
+}

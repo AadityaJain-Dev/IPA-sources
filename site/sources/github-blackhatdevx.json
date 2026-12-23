@@ -1,0 +1,44 @@
+{
+  "name": "BlackHatDevX",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-blackhatdevx",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-blackhatdevx.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-blackhatdevx.jpg",
+  "website": "https://github.com/BlackHatDevX",
+  "META": {
+    "repoName": "BlackHatDevX",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-blackhatdevx.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "OpenSpot",
+      "bundleIdentifier": "com.devx.openspot",
+      "bundleID": "com.devx.openspot",
+      "developerName": "BlackHatDevX",
+      "subtitle": "OpenSpot is a music app for searching, streaming and downloading tracks, with offline playback and Spotify playlist import. This build has no…",
+      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.1\n• Bundle ID: com.devx.openspot\n• Size: 11 MB\n──────────\nOpenSpot is a music app for searching, streaming and downloading tracks, with offline playback and Spotify playlist import. This build has no documented tweaks or changes.",
+      "iconURL": "https://raw.githubusercontent.com/BlackHatDevX/openspot-music-app/640af8290f7deafc147143c12fbb0e12e11ba536/openspot-mobile/assets/images/icon.png",
+      "icon": "https://raw.githubusercontent.com/BlackHatDevX/openspot-music-app/640af8290f7deafc147143c12fbb0e12e11ba536/openspot-mobile/assets/images/icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "3.1.5",
+          "date": "2026-06-02",
+          "downloadURL": "https://github.com/BlackHatDevX/openspot-music-app/releases/download/v3.1.5/OpenSpot-3.1.5-release.ipa",
+          "size": 10881816,
+          "minOSVersion": "15.1",
+          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.1\n• Bundle ID: com.devx.openspot\n• Size: 11 MB\n──────────\nOpenSpot is a music app for searching, streaming and downloading tracks, with offline playback and Spotify playlist import. This build has no…"
+        }
+      ],
+      "version": "3.1.5",
+      "versionDate": "2026-06-02",
+      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.1\n• Bundle ID: com.devx.openspot\n• Size: 11 MB\n──────────\nOpenSpot is a music app for searching, streaming and downloading tracks, with offline playback and Spotify playlist import. This build has no…",
+      "downloadURL": "https://github.com/BlackHatDevX/openspot-music-app/releases/download/v3.1.5/OpenSpot-3.1.5-release.ipa",
+      "size": 10881816,
+      "minOSVersion": "15.1",
+      "fullDate": "20260602000000",
+      "type": 1
+    }
+  ]
+}

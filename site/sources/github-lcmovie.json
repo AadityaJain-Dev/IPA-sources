@@ -17,7 +17,7 @@
       "bundleID": "tv.danmaku.bilianime",
       "developerName": "lcmovie",
       "subtitle": "BiliBiliSponsorBlock adds SponsorBlock to the Bilibili iOS app, flagging sponsored segments, self-promotions, interaction reminders, intros, outros…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: BiliBiliTweak, BiliSponsorBlock-v2.0.0\n• Extensions: 9 (intentextension, intentuiextension, notificationcontentextension_universal…)\n• Devices: iPhone, iPad\n• Installs as: tv.danmaku.bilianime\n• Size: 280 MB\n──────────\nBiliBiliSponsorBlock adds SponsorBlock to the Bilibili iOS app, flagging sponsored segments, self-promotions, interaction reminders, intros, outros, and off-topic sections on the player progress bar in category colors. You can set how each category is handled, including automatic skipping.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: BiliBiliTweak, BiliSponsorBlock-v2.0.0\n• Extensions: 9 (intentextension, intentuiextension, notificationcontentextension_universal…)\n• Devices: iPhone, iPad\n• Installs as: tv.danmaku.bilianime\n• Size: 280 MB\n──────────\nBiliBiliSponsorBlock adds SponsorBlock to the Bilibili iOS app, flagging sponsored segments, self-promotions, interaction reminders, intros, outros, and off-topic sections on the player progress bar in category colors. You can set how each category is handled, including automatic skipping.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSponsorBlock/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSponsorBlock/icon.webp",
       "tintColor": "000000",

@@ -17,7 +17,7 @@
       "bundleID": "com.reddit.Reddit",
       "developerName": "Reddit Development Team",
       "subtitle": "RedditPlus is a modified Reddit build with RedditFilter and RedditSideloadFix injected, adding content filtering and sideload fixes to the app…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: RedditFilter, RedditSideloadFix\n• Extensions: 4 (NotificationServiceExtension, RedditIntents, RedditWidgetsExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.reddit.Reddit\n• Size: 127 MB\n──────────\nRedditPlus is a modified Reddit build with RedditFilter and RedditSideloadFix injected, adding content filtering and sideload fixes to the app. Riskkit is also bundled, though its purpose isn't documented.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: RedditFilter, RedditSideloadFix\n• Extensions: 4 (NotificationServiceExtension, RedditIntents, RedditWidgetsExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.reddit.Reddit\n• Size: 127 MB\n──────────\nRedditPlus is a modified Reddit build with RedditFilter and RedditSideloadFix injected, adding content filtering and sideload fixes to the app. Riskkit is also bundled, though its purpose isn't documented.",
       "iconURL": "https://cdn.omnidev.org/unnamed_7-7v.png",
       "icon": "https://cdn.omnidev.org/unnamed_7-7v.png",
       "tintColor": "000000",

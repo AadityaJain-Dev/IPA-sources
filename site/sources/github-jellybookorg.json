@@ -1,0 +1,44 @@
+{
+  "name": "JellyBookOrg",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-jellybookorg",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-jellybookorg.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-jellybookorg.png",
+  "website": "https://github.com/JellyBookOrg",
+  "META": {
+    "repoName": "JellyBookOrg",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-jellybookorg.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "JellyBook",
+      "bundleIdentifier": "com.KaraWilson.JellyBook",
+      "bundleID": "com.KaraWilson.JellyBook",
+      "developerName": "JellyBookOrg",
+      "subtitle": "JellyBook is a reader and player for your Jellyfin server, letting you browse and read books and comics and listen to audiobooks from your own…",
+      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.KaraWilson.JellyBook\n• Size: 15 MB\n──────────\nJellyBook is a reader and player for your Jellyfin server, letting you browse and read books and comics and listen to audiobooks from your own library.",
+      "iconURL": "https://raw.githubusercontent.com/JellyBookOrg/JellyBook/505684a96fd2529cf17697a97824064b74671297/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "icon": "https://raw.githubusercontent.com/JellyBookOrg/JellyBook/505684a96fd2529cf17697a97824064b74671297/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.4.2",
+          "date": "2026-10-26",
+          "downloadURL": "https://github.com/JellyBookOrg/JellyBook/releases/download/v1.4.2/JellyBook-Release.ipa",
+          "size": 14674453,
+          "minOSVersion": "15.0",
+          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.KaraWilson.JellyBook\n• Size: 15 MB\n──────────\nJellyBook is a reader and player for your Jellyfin server, letting you browse and read books and comics and listen to audiobooks from your own…"
+        }
+      ],
+      "version": "1.4.2",
+      "versionDate": "2026-10-26",
+      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.KaraWilson.JellyBook\n• Size: 15 MB\n──────────\nJellyBook is a reader and player for your Jellyfin server, letting you browse and read books and comics and listen to audiobooks from your own…",
+      "downloadURL": "https://github.com/JellyBookOrg/JellyBook/releases/download/v1.4.2/JellyBook-Release.ipa",
+      "size": 14674453,
+      "minOSVersion": "15.0",
+      "fullDate": "20261026000000",
+      "type": 1
+    }
+  ]
+}

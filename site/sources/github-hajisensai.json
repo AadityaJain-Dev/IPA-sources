@@ -1,0 +1,45 @@
+{
+  "name": "hajisensai",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-hajisensai",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-hajisensai.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-hajisensai.png",
+  "website": "https://github.com/hajisensai",
+  "META": {
+    "repoName": "hajisensai",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-hajisensai.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Fushi",
+      "bundleIdentifier": "app.fushi.reader",
+      "bundleID": "app.fushi.reader",
+      "developerName": "hajisensai",
+      "subtitle": "Fushi is a language learning app that combines an e-book reader, subtitle lookup, audiobook sync, and Anki card creation in one place.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (FushiWidgets)\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: app.fushi.reader\n• Size: 105 MB\n──────────\nFushi is a language learning app that combines an e-book reader, subtitle lookup, audiobook sync, and Anki card creation in one place.",
+      "iconURL": "https://raw.githubusercontent.com/hajisensai/Fushi/47adb9deba26e288ad3d0a231cdd824b1550b0a7/fushi/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "icon": "https://raw.githubusercontent.com/hajisensai/Fushi/47adb9deba26e288ad3d0a231cdd824b1550b0a7/fushi/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "3.4.2",
+          "buildVersion": "33142",
+          "date": "2026-11-28",
+          "downloadURL": "https://github.com/hajisensai/Fushi/releases/download/v3.4.2/fushi-3.4.2-ios.ipa",
+          "size": 104927362,
+          "minOSVersion": "15.1",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (FushiWidgets)\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: app.fushi.reader\n• Size: 105 MB\n──────────\nFushi is a language learning app that combines an e-book reader, subtitle lookup, audiobook sync, and Anki card creation in one place."
+        }
+      ],
+      "version": "3.4.2",
+      "versionDate": "2026-11-28",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (FushiWidgets)\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: app.fushi.reader\n• Size: 105 MB\n──────────\nFushi is a language learning app that combines an e-book reader, subtitle lookup, audiobook sync, and Anki card creation in one place.",
+      "downloadURL": "https://github.com/hajisensai/Fushi/releases/download/v3.4.2/fushi-3.4.2-ios.ipa",
+      "size": 104927362,
+      "minOSVersion": "15.1",
+      "fullDate": "20261128000000",
+      "type": 1
+    }
+  ]
+}

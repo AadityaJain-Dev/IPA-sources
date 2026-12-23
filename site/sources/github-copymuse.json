@@ -17,7 +17,7 @@
       "bundleID": "com.ireloc.ios",
       "developerName": "copymuse",
       "subtitle": "iReloc simulates GPS location directly on your iPhone or iPad by posing as a virtual GPS accessory through the system's CoreAccessories framework…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.ireloc.ios\n• Size: 7 MB\n──────────\niReloc simulates GPS location directly on your iPhone or iPad by posing as a virtual GPS accessory through the system's CoreAccessories framework. It needs no physical hardware, computer, VPN, or Wi-Fi and works over cellular data alone.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.ireloc.ios\n• Size: 7 MB\n──────────\niReloc simulates GPS location directly on your iPhone or iPad by posing as a virtual GPS accessory through the system's CoreAccessories framework. It needs no physical hardware, computer, VPN, or Wi-Fi and works over cellular data alone.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iReloc/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iReloc/icon.webp",
       "tintColor": "000000",

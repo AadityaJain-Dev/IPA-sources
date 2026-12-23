@@ -17,7 +17,7 @@
       "bundleID": "io.github.johnny901901901.applesauce",
       "developerName": "Unofficial iOS port contributors",
       "subtitle": "Applesauce runs old 32-bit iPhone games on modern devices, bundling the HyperHLE and touchHLE emulator cores so you can choose which one launches…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libSDL2-2.0.0, libhyperhle_core\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: io.github.johnny901901901.applesauce\n• Size: 42 MB\n──────────\nApplesauce runs old 32-bit iPhone games on modern devices, bundling the HyperHLE and touchHLE emulator cores so you can choose which one launches each game. It's an unaffiliated fork, no games are included, and JIT must be enabled for each new app process.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libSDL2-2.0.0, libhyperhle_core\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: io.github.johnny901901901.applesauce\n• Size: 42 MB\n──────────\nApplesauce runs old 32-bit iPhone games on modern devices, bundling the HyperHLE and touchHLE emulator cores so you can choose which one launches each game. It's an unaffiliated fork, no games are included, and JIT must be enabled for each new app process.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Applesauce/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Applesauce/icon.webp",
       "tintColor": "000000",

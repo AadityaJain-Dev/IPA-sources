@@ -17,7 +17,7 @@
       "bundleID": "org.zhaohe.MiniWatts",
       "developerName": "ResistanceTo",
       "subtitle": "MiniWatts is an iPhone battery and charging monitor that uses Apple's private APIs to show the charger's real wattage, how much reaches the cell…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (WidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: org.zhaohe.MiniWatts\n• Size: 3 MB\n──────────\nMiniWatts is an iPhone battery and charging monitor that uses Apple's private APIs to show the charger's real wattage, how much reaches the cell, where the rest goes as heat, and every temperature sensor in the phone. It has no network code, so nothing it reads leaves your device.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (WidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: org.zhaohe.MiniWatts\n• Size: 3 MB\n──────────\nMiniWatts is an iPhone battery and charging monitor that uses Apple's private APIs to show the charger's real wattage, how much reaches the cell, where the rest goes as heat, and every temperature sensor in the phone. It has no network code, so nothing it reads leaves your device.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MiniWatts/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MiniWatts/icon.webp",
       "tintColor": "000000",

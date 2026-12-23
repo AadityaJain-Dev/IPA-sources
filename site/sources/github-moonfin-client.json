@@ -1,0 +1,45 @@
+{
+  "name": "Moonfin-Client",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-moonfin-client",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-moonfin-client.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-moonfin-client.png",
+  "website": "https://github.com/Moonfin-Client",
+  "META": {
+    "repoName": "Moonfin-Client",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-moonfin-client.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Moonfin",
+      "bundleIdentifier": "org.moonfin.app",
+      "bundleID": "org.moonfin.app",
+      "developerName": "Moonfin-Client",
+      "subtitle": "Moonfin is a media player that connects to Jellyfin, Emby, Plex and Silo servers so you can browse and stream your own library. No changes or tweaks…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (MoonfinWidgets)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: org.moonfin.app\n• Size: 73 MB\n──────────\nMoonfin is a media player that connects to Jellyfin, Emby, Plex and Silo servers so you can browse and stream your own library. No changes or tweaks are documented for this build.",
+      "iconURL": "https://raw.githubusercontent.com/Moonfin-Client/Moonfin-Core/2658d1c86e355dc82a84acf6a4f7fdf4389410d2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "icon": "https://raw.githubusercontent.com/Moonfin-Client/Moonfin-Core/2658d1c86e355dc82a84acf6a4f7fdf4389410d2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "3.2.0",
+          "buildVersion": "30000170",
+          "date": "2026-12-17",
+          "downloadURL": "https://github.com/Moonfin-Client/Moonfin-Core/releases/download/3.2.0/Moonfin_iOS_v3.2.0.ipa",
+          "size": 73230892,
+          "minOSVersion": "18.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (MoonfinWidgets)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: org.moonfin.app\n• Size: 73 MB\n──────────\nMoonfin is a media player that connects to Jellyfin, Emby, Plex and Silo servers so you can browse and stream your own library. No changes or tweaks…"
+        }
+      ],
+      "version": "3.2.0",
+      "versionDate": "2026-12-17",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (MoonfinWidgets)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: org.moonfin.app\n• Size: 73 MB\n──────────\nMoonfin is a media player that connects to Jellyfin, Emby, Plex and Silo servers so you can browse and stream your own library. No changes or tweaks…",
+      "downloadURL": "https://github.com/Moonfin-Client/Moonfin-Core/releases/download/3.2.0/Moonfin_iOS_v3.2.0.ipa",
+      "size": 73230892,
+      "minOSVersion": "18.0",
+      "fullDate": "20261217000000",
+      "type": 1
+    }
+  ]
+}

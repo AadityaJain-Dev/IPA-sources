@@ -1,0 +1,45 @@
+{
+  "name": "Project-Holon",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-project-holon",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-project-holon.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-project-holon.png",
+  "website": "https://github.com/Project-Holon",
+  "META": {
+    "repoName": "Project-Holon",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-project-holon.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "eidos",
+      "bundleIdentifier": "org.projectholon.eidos",
+      "bundleID": "org.projectholon.eidos",
+      "developerName": "Project-Holon",
+      "subtitle": "A native iOS port of Pokémon Black and White that runs on your device. You need to supply your own game ROM to play.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad\n• Installs as: org.projectholon.eidos\n• Size: 14 MB\n──────────\nA native iOS port of Pokémon Black and White that runs on your device. You need to supply your own game ROM to play.",
+      "iconURL": "https://raw.githubusercontent.com/Project-Holon/eidos/5d16528cd97d16894c371f1d7df535431ad4bb20/ios/icons/AppIcon60x60@3x.png",
+      "icon": "https://raw.githubusercontent.com/Project-Holon/eidos/5d16528cd97d16894c371f1d7df535431ad4bb20/ios/icons/AppIcon60x60@3x.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.3.0",
+          "buildVersion": "0.3.0",
+          "date": "2026-12-23",
+          "downloadURL": "https://github.com/Project-Holon/eidos/releases/download/v0.3.0/eidos-ios.ipa",
+          "size": 13580980,
+          "minOSVersion": "14.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad\n• Installs as: org.projectholon.eidos\n• Size: 14 MB\n──────────\nA native iOS port of Pokémon Black and White that runs on your device. You need to supply your own game ROM to play."
+        }
+      ],
+      "version": "0.3.0",
+      "versionDate": "2026-12-23",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad\n• Installs as: org.projectholon.eidos\n• Size: 14 MB\n──────────\nA native iOS port of Pokémon Black and White that runs on your device. You need to supply your own game ROM to play.",
+      "downloadURL": "https://github.com/Project-Holon/eidos/releases/download/v0.3.0/eidos-ios.ipa",
+      "size": 13580980,
+      "minOSVersion": "14.0",
+      "fullDate": "20261223000000",
+      "type": 1
+    }
+  ]
+}

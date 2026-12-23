@@ -1,0 +1,45 @@
+{
+  "name": "clquwu",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-clquwu",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-clquwu.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-clquwu.png",
+  "website": "https://github.com/clquwu",
+  "META": {
+    "repoName": "clquwu",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-clquwu.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Cosmos",
+      "bundleIdentifier": "dev.clq.Cosmos-Music-Player",
+      "bundleID": "dev.clq.Cosmos-Music-Player",
+      "developerName": "clquwu",
+      "subtitle": "Cosmos is a music player for audio files stored locally on your device or in iCloud Drive. It plays your own library without needing a streaming…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 3 (PlayerWidgetExtension, Share, SiriIntentsExtension)\n• Devices: iPhone, iPad · Minimum iOS 18.5\n• Installs as: dev.clq.Cosmos-Music-Player\n• Size: 9 MB\n──────────\nCosmos is a music player for audio files stored locally on your device or in iCloud Drive. It plays your own library without needing a streaming subscription.",
+      "iconURL": "https://raw.githubusercontent.com/clquwu/Cosmos-Music-Player/ed780306c657af9b7f2f858a5b73ea3085ceb205/Cosmos%20Music%20Player/Assets.xcassets/AppIcon.appiconset/output-onlinepngtools%282%29.png",
+      "icon": "https://raw.githubusercontent.com/clquwu/Cosmos-Music-Player/ed780306c657af9b7f2f858a5b73ea3085ceb205/Cosmos%20Music%20Player/Assets.xcassets/AppIcon.appiconset/output-onlinepngtools%282%29.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.3.2",
+          "buildVersion": "66",
+          "date": "2026-12-20",
+          "downloadURL": "https://github.com/clquwu/Cosmos-Music-Player/releases/download/1.3.2/Cosmos.Music.Player.ipa",
+          "size": 8567235,
+          "minOSVersion": "18.5",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 3 (PlayerWidgetExtension, Share, SiriIntentsExtension)\n• Devices: iPhone, iPad · Minimum iOS 18.5\n• Installs as: dev.clq.Cosmos-Music-Player\n• Size: 9 MB\n──────────\nCosmos is a music player for audio files stored locally on your device or in iCloud Drive. It plays your own library without needing a streaming…"
+        }
+      ],
+      "version": "1.3.2",
+      "versionDate": "2026-12-20",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 3 (PlayerWidgetExtension, Share, SiriIntentsExtension)\n• Devices: iPhone, iPad · Minimum iOS 18.5\n• Installs as: dev.clq.Cosmos-Music-Player\n• Size: 9 MB\n──────────\nCosmos is a music player for audio files stored locally on your device or in iCloud Drive. It plays your own library without needing a streaming…",
+      "downloadURL": "https://github.com/clquwu/Cosmos-Music-Player/releases/download/1.3.2/Cosmos.Music.Player.ipa",
+      "size": 8567235,
+      "minOSVersion": "18.5",
+      "fullDate": "20261220000000",
+      "type": 1
+    }
+  ]
+}

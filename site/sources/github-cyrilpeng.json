@@ -17,7 +17,7 @@
       "bundleID": "com.github.cyrilpeng.veneranext",
       "developerName": "CyrilPeng",
       "subtitle": "VeneraNext is a cross-platform comic reader built with Flutter that handles local comic files, WebDAV libraries, and third-party online comic…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.github.cyrilpeng.veneranext\n• Size: 22 MB\n──────────\nVeneraNext is a cross-platform comic reader built with Flutter that handles local comic files, WebDAV libraries, and third-party online comic sources. It runs on iOS alongside Android, Windows, Linux, and macOS.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.github.cyrilpeng.veneranext\n• Size: 22 MB\n──────────\nVeneraNext is a cross-platform comic reader built with Flutter that handles local comic files, WebDAV libraries, and third-party online comic sources. It runs on iOS alongside Android, Windows, Linux, and macOS.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/icon.webp",
       "tintColor": "000000",

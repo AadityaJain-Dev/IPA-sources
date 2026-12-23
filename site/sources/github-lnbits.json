@@ -1,0 +1,45 @@
+{
+  "name": "lnbits",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-lnbits",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-lnbits.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-lnbits.png",
+  "website": "https://github.com/lnbits",
+  "META": {
+    "repoName": "lnbits",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-lnbits.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Anagram",
+      "bundleIdentifier": "com.nostr.anagram",
+      "bundleID": "com.nostr.anagram",
+      "developerName": "lnbits",
+      "subtitle": "A private messaging app built on Nostr, supporting direct messages, group chats, and audio or video calls.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.nostr.anagram\n• Size: 9 MB\n──────────\nA private messaging app built on Nostr, supporting direct messages, group chats, and audio or video calls.",
+      "iconURL": "https://raw.githubusercontent.com/lnbits/anagram/5ece6cb33d7575685db7989d5ca8b1494b920265/static/pwa/icon-512.png",
+      "icon": "https://raw.githubusercontent.com/lnbits/anagram/5ece6cb33d7575685db7989d5ca8b1494b920265/static/pwa/icon-512.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.13.0",
+          "buildVersion": "144",
+          "date": "2026-12-13",
+          "downloadURL": "https://github.com/lnbits/anagram/releases/download/v0.13.0/anagram-0.13.0-ios-unsigned.ipa",
+          "size": 9081250,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.nostr.anagram\n• Size: 9 MB\n──────────\nA private messaging app built on Nostr, supporting direct messages, group chats, and audio or video calls."
+        }
+      ],
+      "version": "0.13.0",
+      "versionDate": "2026-12-13",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.nostr.anagram\n• Size: 9 MB\n──────────\nA private messaging app built on Nostr, supporting direct messages, group chats, and audio or video calls.",
+      "downloadURL": "https://github.com/lnbits/anagram/releases/download/v0.13.0/anagram-0.13.0-ios-unsigned.ipa",
+      "size": 9081250,
+      "minOSVersion": "15.0",
+      "fullDate": "20261213000000",
+      "type": 1
+    }
+  ]
+}

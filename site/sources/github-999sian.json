@@ -17,7 +17,7 @@
       "bundleID": "dev.melee.melee-pc.KMT3995P5V",
       "developerName": "999sian",
       "subtitle": "A native port of Super Smash Bros. Melee built from the decompilation project, adding modern rendering and quality-of-life options. You must supply…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: dev.melee.melee-pc.KMT3995P5V\n• Size: 10 MB\n──────────\nA native port of Super Smash Bros. Melee built from the decompilation project, adding modern rendering and quality-of-life options. You must supply your own dump of the original game disc to play, as no game data is included.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: dev.melee.melee-pc.KMT3995P5V\n• Size: 10 MB\n──────────\nA native port of Super Smash Bros. Melee built from the decompilation project, adding modern rendering and quality-of-life options. You must supply your own dump of the original game disc to play, as no game data is included.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Melee-PC/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Melee-PC/icon.webp",
       "tintColor": "000000",

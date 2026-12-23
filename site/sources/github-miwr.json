@@ -1,0 +1,45 @@
+{
+  "name": "mIwr",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-miwr",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-miwr.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-miwr.jpg",
+  "website": "https://github.com/mIwr",
+  "META": {
+    "repoName": "mIwr",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-miwr.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "ByeByeDPI",
+      "bundleIdentifier": "com.byedpi.app",
+      "bundleID": "com.byedpi.app",
+      "developerName": "mIwr",
+      "subtitle": "ByeByeDPI runs a local proxy on your device to bypass deep packet inspection blocking. This build is unmodified, so it offers the standard proxy…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ByeByeDPITun)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.byedpi.app\n• Size: 4 MB\n──────────\nByeByeDPI runs a local proxy on your device to bypass deep packet inspection blocking. This build is unmodified, so it offers the standard proxy setup with no added tweaks.",
+      "iconURL": "https://raw.githubusercontent.com/mIwr/SwByeDPI/dd46b1c952f6695070c596b41a6b63a70dcacf74/Example/Sources/ByeByeDPI/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "icon": "https://raw.githubusercontent.com/mIwr/SwByeDPI/dd46b1c952f6695070c596b41a6b63a70dcacf74/Example/Sources/ByeByeDPI/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.9.5",
+          "buildVersion": "11",
+          "date": "2026-11-15",
+          "downloadURL": "https://github.com/mIwr/SwByeDPI/releases/download/0.17.3+1/ByeByeDPI-unsigned.ipa",
+          "size": 3658900,
+          "minOSVersion": "14.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ByeByeDPITun)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.byedpi.app\n• Size: 4 MB\n──────────\nByeByeDPI runs a local proxy on your device to bypass deep packet inspection blocking. This build is unmodified, so it offers the standard proxy…"
+        }
+      ],
+      "version": "0.9.5",
+      "versionDate": "2026-11-15",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ByeByeDPITun)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.byedpi.app\n• Size: 4 MB\n──────────\nByeByeDPI runs a local proxy on your device to bypass deep packet inspection blocking. This build is unmodified, so it offers the standard proxy…",
+      "downloadURL": "https://github.com/mIwr/SwByeDPI/releases/download/0.17.3+1/ByeByeDPI-unsigned.ipa",
+      "size": 3658900,
+      "minOSVersion": "14.0",
+      "fullDate": "20261115000000",
+      "type": 1
+    }
+  ]
+}

@@ -17,7 +17,7 @@
       "bundleID": "mumu.pduola.HDManager",
       "developerName": "hseons",
       "subtitle": "WQManager is an open source tool for iOS 26 and later that backs up and restores individual apps' data folders as verifiable archives, and clears…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (HDManagerShare)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: mumu.pduola.HDManager\n• Size: 2 MB\n──────────\nWQManager is an open source tool for iOS 26 and later that backs up and restores individual apps' data folders as verifiable archives, and clears cache and temporary files for a single app. Everything runs on device with no account, analytics, or cloud.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (HDManagerShare)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: mumu.pduola.HDManager\n• Size: 2 MB\n──────────\nWQManager is an open source tool for iOS 26 and later that backs up and restores individual apps' data folders as verifiable archives, and clears cache and temporary files for a single app. Everything runs on device with no account, analytics, or cloud.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQManager/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQManager/icon.webp",
       "tintColor": "000000",

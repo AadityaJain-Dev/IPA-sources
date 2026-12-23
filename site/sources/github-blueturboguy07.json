@@ -1,0 +1,45 @@
+{
+  "name": "Blueturboguy07",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-blueturboguy07",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-blueturboguy07.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-blueturboguy07.png",
+  "website": "https://github.com/Blueturboguy07",
+  "META": {
+    "repoName": "Blueturboguy07",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-blueturboguy07.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "NoScroll",
+      "bundleIdentifier": "com.publikhq.noscroll",
+      "bundleID": "com.publikhq.noscroll",
+      "developerName": "Blueturboguy07",
+      "subtitle": "NoScroll strips short video feeds and suggested content from Instagram, YouTube and other social sites, so you can browse without the endless…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (NoScrollWidget)\n• Devices: iPhone · Minimum iOS 17.0\n• Installs as: com.publikhq.noscroll\n• Size: 446 KB\n──────────\nNoScroll strips short video feeds and suggested content from Instagram, YouTube and other social sites, so you can browse without the endless scroll. It works across multiple apps at once rather than patching each one separately.",
+      "iconURL": "https://raw.githubusercontent.com/Blueturboguy07/noscroll/9699193acf52bf71acd39057e98651ab41fa5309/ios/NoScroll/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "icon": "https://raw.githubusercontent.com/Blueturboguy07/noscroll/9699193acf52bf71acd39057e98651ab41fa5309/ios/NoScroll/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.1.8",
+          "buildVersion": "107",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/Blueturboguy07/noscroll/releases/download/v0.1.8/NoScroll-0.1.8.ipa",
+          "size": 445764,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (NoScrollWidget)\n• Devices: iPhone · Minimum iOS 17.0\n• Installs as: com.publikhq.noscroll\n• Size: 446 KB\n──────────\nNoScroll strips short video feeds and suggested content from Instagram, YouTube and other social sites, so you can browse without the endless…"
+        }
+      ],
+      "version": "0.1.8",
+      "versionDate": "2026-12-11",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (NoScrollWidget)\n• Devices: iPhone · Minimum iOS 17.0\n• Installs as: com.publikhq.noscroll\n• Size: 446 KB\n──────────\nNoScroll strips short video feeds and suggested content from Instagram, YouTube and other social sites, so you can browse without the endless…",
+      "downloadURL": "https://github.com/Blueturboguy07/noscroll/releases/download/v0.1.8/NoScroll-0.1.8.ipa",
+      "size": 445764,
+      "minOSVersion": "17.0",
+      "fullDate": "20261211000000",
+      "type": 1
+    }
+  ]
+}

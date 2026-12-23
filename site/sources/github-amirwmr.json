@@ -1,0 +1,45 @@
+{
+  "name": "amirwmr",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-amirwmr",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-amirwmr.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-amirwmr.jpg",
+  "website": "https://github.com/amirwmr",
+  "META": {
+    "repoName": "amirwmr",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-amirwmr.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Cellular",
+      "bundleIdentifier": "com.example.tether",
+      "bundleID": "com.example.tether",
+      "developerName": "amirwmr",
+      "subtitle": "Cellular lets your iPhone use an Android phone's calls, texts, and contacts over an encrypted Bluetooth link. It is a companion utility rather than…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.example.tether\n• Size: 3 MB\n──────────\nCellular lets your iPhone use an Android phone's calls, texts, and contacts over an encrypted Bluetooth link. It is a companion utility rather than a standalone phone app, so both devices need to be paired and nearby.",
+      "iconURL": "https://raw.githubusercontent.com/amirwmr/tether/e0a79c1d222fd45b3e3e0d306cc7b4b80487f3e6/ios/Tether/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "icon": "https://raw.githubusercontent.com/amirwmr/tether/e0a79c1d222fd45b3e3e0d306cc7b4b80487f3e6/ios/Tether/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.3.8",
+          "buildVersion": "1030899",
+          "date": "2026-12-09",
+          "downloadURL": "https://github.com/amirwmr/tether/releases/download/v1.3.8/Tether-1.3.8-unsigned.ipa",
+          "size": 2515809,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.example.tether\n• Size: 3 MB\n──────────\nCellular lets your iPhone use an Android phone's calls, texts, and contacts over an encrypted Bluetooth link. It is a companion utility rather than…"
+        }
+      ],
+      "version": "1.3.8",
+      "versionDate": "2026-12-09",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.example.tether\n• Size: 3 MB\n──────────\nCellular lets your iPhone use an Android phone's calls, texts, and contacts over an encrypted Bluetooth link. It is a companion utility rather than…",
+      "downloadURL": "https://github.com/amirwmr/tether/releases/download/v1.3.8/Tether-1.3.8-unsigned.ipa",
+      "size": 2515809,
+      "minOSVersion": "16.0",
+      "fullDate": "20261209000000",
+      "type": 1
+    }
+  ]
+}

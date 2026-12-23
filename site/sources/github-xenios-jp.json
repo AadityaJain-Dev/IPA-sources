@@ -1,0 +1,45 @@
+{
+  "name": "xenios-jp",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-xenios-jp",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-xenios-jp.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-xenios-jp.jpg",
+  "website": "https://github.com/xenios-jp",
+  "META": {
+    "repoName": "xenios-jp",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-xenios-jp.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "XeniOS",
+      "bundleIdentifier": "com.xenios.jp",
+      "bundleID": "com.xenios.jp",
+      "developerName": "xenios-jp",
+      "subtitle": "An experimental Xbox 360 emulator for iOS, ported from Xenia. It requires JIT and your own game dumps to run anything.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (XeniOSJITHelper)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.xenios.jp\n• Size: 47 MB\n──────────\nAn experimental Xbox 360 emulator for iOS, ported from Xenia. It requires JIT and your own game dumps to run anything.",
+      "iconURL": "https://raw.githubusercontent.com/xenios-jp/XeniOS/a743863e5a1d0c773e113d7ac262d81ee1bea1a2/assets/apple/XeniOSAssets.xcassets/AppIconLight.appiconset/Icon1024.png",
+      "icon": "https://raw.githubusercontent.com/xenios-jp/XeniOS/a743863e5a1d0c773e113d7ac262d81ee1bea1a2/assets/apple/XeniOSAssets.xcassets/AppIconLight.appiconset/Icon1024.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.4.7",
+          "buildVersion": "12582",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.7-build-12582/xenios_ios_iphone_ipad.ipa",
+          "size": 46913203,
+          "minOSVersion": "26.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (XeniOSJITHelper)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.xenios.jp\n• Size: 47 MB\n──────────\nAn experimental Xbox 360 emulator for iOS, ported from Xenia. It requires JIT and your own game dumps to run anything."
+        }
+      ],
+      "version": "2.4.7",
+      "versionDate": "2026-12-22",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (XeniOSJITHelper)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.xenios.jp\n• Size: 47 MB\n──────────\nAn experimental Xbox 360 emulator for iOS, ported from Xenia. It requires JIT and your own game dumps to run anything.",
+      "downloadURL": "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.7-build-12582/xenios_ios_iphone_ipad.ipa",
+      "size": 46913203,
+      "minOSVersion": "26.0",
+      "fullDate": "20261222000000",
+      "type": 1
+    }
+  ]
+}

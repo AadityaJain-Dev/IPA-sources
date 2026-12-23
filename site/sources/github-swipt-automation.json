@@ -12,12 +12,42 @@
   "news": [],
   "apps": [
     {
+      "name": "Swipterm",
+      "bundleIdentifier": "io.nekohasekai.swipterm",
+      "bundleID": "io.nekohasekai.swipterm",
+      "developerName": "swipt-automation",
+      "subtitle": "Swipterm runs ARM64 Linux distributions in a terminal on iPhone and iPad, giving you a portable Linux environment.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: io.nekohasekai.swipterm\n• Size: 27 MB\n──────────\nSwipterm runs ARM64 Linux distributions in a terminal on iPhone and iPad, giving you a portable Linux environment.",
+      "iconURL": "https://fastsign.dev/icon.png",
+      "icon": "https://fastsign.dev/icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.1.1",
+          "buildVersion": "40",
+          "date": "2026-12-04",
+          "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.1.1/Swipterm.ipa",
+          "size": 27280850,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: io.nekohasekai.swipterm\n• Size: 27 MB\n──────────\nSwipterm runs ARM64 Linux distributions in a terminal on iPhone and iPad, giving you a portable Linux environment."
+        }
+      ],
+      "version": "0.1.1",
+      "versionDate": "2026-12-04",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: io.nekohasekai.swipterm\n• Size: 27 MB\n──────────\nSwipterm runs ARM64 Linux distributions in a terminal on iPhone and iPad, giving you a portable Linux environment.",
+      "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.1.1/Swipterm.ipa",
+      "size": 27280850,
+      "minOSVersion": "15.0",
+      "fullDate": "20261204000000",
+      "type": 1
+    },
+    {
       "name": "Swipt",
       "bundleIdentifier": "io.nekohasekai.swipt",
       "bundleID": "io.nekohasekai.swipt",
       "developerName": "nekohasekai",
       "subtitle": "Swipt lets you automate your iPhone or iPad with JavaScript swiplets, bundling a TypeScript SDK built on CoreDevice and the accessibility services…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: io.nekohasekai.swipt\n• Size: 66 MB\n──────────\nSwipt lets you automate your iPhone or iPad with JavaScript swiplets, bundling a TypeScript SDK built on CoreDevice and the accessibility services. It also exposes an MCP-compatible API for driving and debugging swiplets from your computer.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: io.nekohasekai.swipt\n• Size: 66 MB\n──────────\nSwipt lets you automate your iPhone or iPad with JavaScript swiplets, bundling a TypeScript SDK built on CoreDevice and the accessibility services. It also exposes an MCP-compatible API for driving and debugging swiplets from your computer.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/icon.webp",
       "tintColor": "000000",

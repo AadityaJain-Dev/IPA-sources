@@ -1,0 +1,45 @@
+{
+  "name": "RocketChat",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-rocketchat",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-rocketchat.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-rocketchat.png",
+  "website": "https://github.com/RocketChat",
+  "META": {
+    "repoName": "RocketChat",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-rocketchat.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Rocket.Chat",
+      "bundleIdentifier": "chat.rocket.ios",
+      "bundleID": "chat.rocket.ios",
+      "developerName": "RocketChat",
+      "subtitle": "Rocket.Chat is a mobile client for connecting to Rocket.Chat team messaging servers, letting you chat with your team from your phone. This build is…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (NotificationService, ShareRocketChatRN)\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: chat.rocket.ios\n• Size: 70 MB\n──────────\nRocket.Chat is a mobile client for connecting to Rocket.Chat team messaging servers, letting you chat with your team from your phone. This build is the standard client with no tweaks or modifications documented.",
+      "iconURL": "https://raw.githubusercontent.com/RocketChat/Rocket.Chat.ReactNative/386d4b729920c80bf01f868ac5b7c71fcc7b25c5/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "icon": "https://raw.githubusercontent.com/RocketChat/Rocket.Chat.ReactNative/386d4b729920c80bf01f868ac5b7c71fcc7b25c5/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "4.78.1",
+          "buildVersion": "110169",
+          "date": "2026-11-09",
+          "downloadURL": "https://github.com/RocketChat/Rocket.Chat.ReactNative/releases/download/4.78.1/ios-release.ipa",
+          "size": 70130828,
+          "minOSVersion": "16.4",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (NotificationService, ShareRocketChatRN)\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: chat.rocket.ios\n• Size: 70 MB\n──────────\nRocket.Chat is a mobile client for connecting to Rocket.Chat team messaging servers, letting you chat with your team from your phone. This build is…"
+        }
+      ],
+      "version": "4.78.1",
+      "versionDate": "2026-11-09",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (NotificationService, ShareRocketChatRN)\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: chat.rocket.ios\n• Size: 70 MB\n──────────\nRocket.Chat is a mobile client for connecting to Rocket.Chat team messaging servers, letting you chat with your team from your phone. This build is…",
+      "downloadURL": "https://github.com/RocketChat/Rocket.Chat.ReactNative/releases/download/4.78.1/ios-release.ipa",
+      "size": 70130828,
+      "minOSVersion": "16.4",
+      "fullDate": "20261109000000",
+      "type": 1
+    }
+  ]
+}

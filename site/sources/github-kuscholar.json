@@ -17,7 +17,7 @@
       "bundleID": "com.kuschqin.madeira.steamui",
       "developerName": "kuscholar",
       "subtitle": "iDeck runs Valve's Steam client in Big Picture mode and compatible Windows PC games locally on iPhone and iPad, using Madeira, Wine, FEX and Metal…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Madeira.debug, __preview\n• Extensions: 1 (MadeiraJITHelper)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.kuschqin.madeira.steamui\n• Size: 174 MB\n──────────\niDeck runs Valve's Steam client in Big Picture mode and compatible Windows PC games locally on iPhone and iPad, using Madeira, Wine, FEX and Metal. It is experimental and requires iOS 26 or later, JIT, and your own Steam files.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Madeira.debug, __preview\n• Extensions: 1 (MadeiraJITHelper)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.kuschqin.madeira.steamui\n• Size: 174 MB\n──────────\niDeck runs Valve's Steam client in Big Picture mode and compatible Windows PC games locally on iPhone and iPad, using Madeira, Wine, FEX and Metal. It is experimental and requires iOS 26 or later, JIT, and your own Steam files.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDeck/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDeck/icon.webp",
       "tintColor": "000000",

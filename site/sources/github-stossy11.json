@@ -1,0 +1,45 @@
+{
+  "name": "stossy11",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-stossy11",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-stossy11.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-stossy11.png",
+  "website": "https://github.com/stossy11",
+  "META": {
+    "repoName": "stossy11",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-stossy11.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "MeloCafe",
+      "bundleIdentifier": "com.stossy11.MeloCafe",
+      "bundleID": "com.stossy11.MeloCafe",
+      "developerName": "stossy11",
+      "subtitle": "MeloCafe is a Wii U emulator for iPhone and iPad built on Cemu, letting you run Wii U games on your device.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (MeloCafeRamDonor)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.stossy11.MeloCafe\n• Size: 24 MB\n──────────\nMeloCafe is a Wii U emulator for iPhone and iPad built on Cemu, letting you run Wii U games on your device.",
+      "iconURL": "https://raw.githubusercontent.com/stossy11/MeloCafe/37ef752d78127ebd67f2ca1c89db9e2f79fac485/MeloCafe/MeloCafe/Assets/Assets.xcassets/PixelCafeAppIcon.appiconset/pixelicon.png",
+      "icon": "https://raw.githubusercontent.com/stossy11/MeloCafe/37ef752d78127ebd67f2ca1c89db9e2f79fac485/MeloCafe/MeloCafe/Assets/Assets.xcassets/PixelCafeAppIcon.appiconset/pixelicon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.1",
+          "buildVersion": "3",
+          "date": "2026-10-31",
+          "downloadURL": "https://github.com/stossy11/MeloCafe/releases/download/1.1/MeloCafe.ipa",
+          "size": 23558287,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (MeloCafeRamDonor)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.stossy11.MeloCafe\n• Size: 24 MB\n──────────\nMeloCafe is a Wii U emulator for iPhone and iPad built on Cemu, letting you run Wii U games on your device."
+        }
+      ],
+      "version": "1.1",
+      "versionDate": "2026-10-31",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (MeloCafeRamDonor)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.stossy11.MeloCafe\n• Size: 24 MB\n──────────\nMeloCafe is a Wii U emulator for iPhone and iPad built on Cemu, letting you run Wii U games on your device.",
+      "downloadURL": "https://github.com/stossy11/MeloCafe/releases/download/1.1/MeloCafe.ipa",
+      "size": 23558287,
+      "minOSVersion": "15.0",
+      "fullDate": "20261031000000",
+      "type": 1
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "nathanatgit",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-nathanatgit",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-nathanatgit.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-nathanatgit.jpg",
+  "website": "https://github.com/nathanatgit",
+  "META": {
+    "repoName": "nathanatgit",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-nathanatgit.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Palettify",
+      "bundleIdentifier": "com.nathanhanapps.styleport",
+      "bundleID": "com.nathanhanapps.styleport",
+      "developerName": "nathanatgit",
+      "subtitle": "Palettify brings newer Photographic Styles controls to HEIC photos shot on older iPhones, letting you adjust the look of images your device could…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (PalettifyShare)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.nathanhanapps.styleport\n• Size: 47 MB\n──────────\nPalettify brings newer Photographic Styles controls to HEIC photos shot on older iPhones, letting you adjust the look of images your device could not style itself. It works on existing HEIC files rather than adding a camera feature.",
+      "iconURL": "https://raw.githubusercontent.com/nathanatgit/Shalielie/657e4ea421034b121dca09b83bd98298f69026c0/swiftPort/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "icon": "https://raw.githubusercontent.com/nathanatgit/Shalielie/657e4ea421034b121dca09b83bd98298f69026c0/swiftPort/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.7.5",
+          "buildVersion": "9",
+          "date": "2026-11-04",
+          "downloadURL": "https://github.com/nathanatgit/Shalielie/releases/download/v0.7.5/Palettify-unsigned.ipa",
+          "size": 47189085,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (PalettifyShare)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.nathanhanapps.styleport\n• Size: 47 MB\n──────────\nPalettify brings newer Photographic Styles controls to HEIC photos shot on older iPhones, letting you adjust the look of images your device could…"
+        }
+      ],
+      "version": "0.7.5",
+      "versionDate": "2026-11-04",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (PalettifyShare)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.nathanhanapps.styleport\n• Size: 47 MB\n──────────\nPalettify brings newer Photographic Styles controls to HEIC photos shot on older iPhones, letting you adjust the look of images your device could…",
+      "downloadURL": "https://github.com/nathanatgit/Shalielie/releases/download/v0.7.5/Palettify-unsigned.ipa",
+      "size": 47189085,
+      "minOSVersion": "17.0",
+      "fullDate": "20261104000000",
+      "type": 1
+    }
+  ]
+}

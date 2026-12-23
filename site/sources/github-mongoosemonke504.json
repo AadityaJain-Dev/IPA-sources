@@ -1,0 +1,45 @@
+{
+  "name": "mongoosemonke504",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-mongoosemonke504",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-mongoosemonke504.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-mongoosemonke504.png",
+  "website": "https://github.com/mongoosemonke504",
+  "META": {
+    "repoName": "mongoosemonke504",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-mongoosemonke504.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Onside TV",
+      "bundleIdentifier": "tv.onside.app",
+      "bundleID": "tv.onside.app",
+      "developerName": "mongoosemonke504",
+      "subtitle": "Onside TV shows live sports scores and includes a TV player that finds the match on channels from your own provider.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (OnsideTVWidget)\n• Devices: iPhone · Minimum iOS 26\n• Installs as: tv.onside.app\n• Size: 55 MB\n──────────\nOnside TV shows live sports scores and includes a TV player that finds the match on channels from your own provider.",
+      "iconURL": "https://raw.githubusercontent.com/mongoosemonke504/OnsideTV/6066e1dd99235861e34e2c56619b258e0553e5fe/OnsideTV/Assets.xcassets/AppIcon-GK3.appiconset/icon.png",
+      "icon": "https://raw.githubusercontent.com/mongoosemonke504/OnsideTV/6066e1dd99235861e34e2c56619b258e0553e5fe/OnsideTV/Assets.xcassets/AppIcon-GK3.appiconset/icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "3.3.0",
+          "buildVersion": "1",
+          "date": "2026-12-18",
+          "downloadURL": "https://github.com/mongoosemonke504/OnsideTV/releases/download/V3.3.0/OnsideTV_V3.3.0.ipa",
+          "size": 54684638,
+          "minOSVersion": "26",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (OnsideTVWidget)\n• Devices: iPhone · Minimum iOS 26\n• Installs as: tv.onside.app\n• Size: 55 MB\n──────────\nOnside TV shows live sports scores and includes a TV player that finds the match on channels from your own provider."
+        }
+      ],
+      "version": "3.3.0",
+      "versionDate": "2026-12-18",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (OnsideTVWidget)\n• Devices: iPhone · Minimum iOS 26\n• Installs as: tv.onside.app\n• Size: 55 MB\n──────────\nOnside TV shows live sports scores and includes a TV player that finds the match on channels from your own provider.",
+      "downloadURL": "https://github.com/mongoosemonke504/OnsideTV/releases/download/V3.3.0/OnsideTV_V3.3.0.ipa",
+      "size": 54684638,
+      "minOSVersion": "26",
+      "fullDate": "20261218000000",
+      "type": 1
+    }
+  ]
+}

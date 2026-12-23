@@ -1,0 +1,45 @@
+{
+  "name": "Apps2Samsung",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-apps2samsung",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-apps2samsung.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-apps2samsung.png",
+  "website": "https://github.com/Apps2Samsung",
+  "META": {
+    "repoName": "Apps2Samsung",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-apps2samsung.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Apps2Samsung",
+      "bundleIdentifier": "nl.madebypatrick.apps2samsung",
+      "bundleID": "nl.madebypatrick.apps2samsung",
+      "developerName": "Apps2Samsung",
+      "subtitle": "Apps2Samsung lets you install apps like Jellyfin onto Samsung Tizen TVs, projectors, and smart monitors straight from your phone.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: nl.madebypatrick.apps2samsung\n• Size: 45 MB\n──────────\nApps2Samsung lets you install apps like Jellyfin onto Samsung Tizen TVs, projectors, and smart monitors straight from your phone.",
+      "iconURL": "https://raw.githubusercontent.com/Apps2Samsung/Apps2Samsung/997b6c8392a320e4b16ef2ae087917dd36e8cc82/Apps2Samsung.Mobile/Resources/AppIcon/appicon.png",
+      "icon": "https://raw.githubusercontent.com/Apps2Samsung/Apps2Samsung/997b6c8392a320e4b16ef2ae087917dd36e8cc82/Apps2Samsung.Mobile/Resources/AppIcon/appicon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "3.3.1",
+          "buildVersion": "11598",
+          "date": "2026-11-17",
+          "downloadURL": "https://github.com/Apps2Samsung/Apps2Samsung/releases/download/v3.3.1/Apps2Samsung-v3.3.1-ios-unsigned.ipa",
+          "size": 44584719,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: nl.madebypatrick.apps2samsung\n• Size: 45 MB\n──────────\nApps2Samsung lets you install apps like Jellyfin onto Samsung Tizen TVs, projectors, and smart monitors straight from your phone."
+        }
+      ],
+      "version": "3.3.1",
+      "versionDate": "2026-11-17",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: nl.madebypatrick.apps2samsung\n• Size: 45 MB\n──────────\nApps2Samsung lets you install apps like Jellyfin onto Samsung Tizen TVs, projectors, and smart monitors straight from your phone.",
+      "downloadURL": "https://github.com/Apps2Samsung/Apps2Samsung/releases/download/v3.3.1/Apps2Samsung-v3.3.1-ios-unsigned.ipa",
+      "size": 44584719,
+      "minOSVersion": "15.0",
+      "fullDate": "20261117000000",
+      "type": 1
+    }
+  ]
+}

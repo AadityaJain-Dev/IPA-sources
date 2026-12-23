@@ -1,0 +1,45 @@
+{
+  "name": "OpenStrap",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-openstrap",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-openstrap.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-openstrap.png",
+  "website": "https://github.com/OpenStrap",
+  "META": {
+    "repoName": "OpenStrap",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-openstrap.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "OpenStrap Edge",
+      "bundleIdentifier": "com.example.openstrapEdge",
+      "bundleID": "com.example.openstrapEdge",
+      "developerName": "OpenStrap",
+      "subtitle": "OpenStrap Edge pulls sleep, recovery, strain and workout data from WHOOP and Polar Loop bands without a subscription.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (OpenStrapWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.example.openstrapEdge\n• Size: 25 MB\n──────────\nOpenStrap Edge pulls sleep, recovery, strain and workout data from WHOOP and Polar Loop bands without a subscription.",
+      "iconURL": "https://raw.githubusercontent.com/OpenStrap/edge/bdcc5e56cf3c34fb665124e820a9fdbddd189668/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "icon": "https://raw.githubusercontent.com/OpenStrap/edge/bdcc5e56cf3c34fb665124e820a9fdbddd189668/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.14.0",
+          "buildVersion": "86",
+          "date": "2026-12-13",
+          "downloadURL": "https://github.com/OpenStrap/edge/releases/download/v0.14.0/openstrap-edge-v0.14.0-unsigned.ipa",
+          "size": 24739895,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (OpenStrapWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.example.openstrapEdge\n• Size: 25 MB\n──────────\nOpenStrap Edge pulls sleep, recovery, strain and workout data from WHOOP and Polar Loop bands without a subscription."
+        }
+      ],
+      "version": "0.14.0",
+      "versionDate": "2026-12-13",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (OpenStrapWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.example.openstrapEdge\n• Size: 25 MB\n──────────\nOpenStrap Edge pulls sleep, recovery, strain and workout data from WHOOP and Polar Loop bands without a subscription.",
+      "downloadURL": "https://github.com/OpenStrap/edge/releases/download/v0.14.0/openstrap-edge-v0.14.0-unsigned.ipa",
+      "size": 24739895,
+      "minOSVersion": "15.0",
+      "fullDate": "20261213000000",
+      "type": 1
+    }
+  ]
+}

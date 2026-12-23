@@ -1,0 +1,45 @@
+{
+  "name": "viktor-svirsky",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-viktor-svirsky",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-viktor-svirsky.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-viktor-svirsky.jpg",
+  "website": "https://github.com/viktor-svirsky",
+  "META": {
+    "repoName": "viktor-svirsky",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-viktor-svirsky.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Tether",
+      "bundleIdentifier": "com.vsvirskyi.phoneshare",
+      "bundleID": "com.vsvirskyi.phoneshare",
+      "developerName": "viktor-svirsky",
+      "subtitle": "Tether shares your iPhone's mobile data with other devices over WireGuard, so their traffic routes through the phone's connection. It's useful for…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (TetherWidgets)\n• Devices: iPhone · Minimum iOS 26.0\n• Installs as: com.vsvirskyi.phoneshare\n• Size: 6 MB\n──────────\nTether shares your iPhone's mobile data with other devices over WireGuard, so their traffic routes through the phone's connection. It's useful for getting a laptop or tablet online through your phone's data plan.",
+      "iconURL": "https://raw.githubusercontent.com/viktor-svirsky/tether/cbb65bd900e7010f35d6ead734f3193dbc1b117f/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "icon": "https://raw.githubusercontent.com/viktor-svirsky/tether/cbb65bd900e7010f35d6ead734f3193dbc1b117f/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.16.1",
+          "buildVersion": "838",
+          "date": "2026-12-19",
+          "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.16.1/Tether.ipa",
+          "size": 5536044,
+          "minOSVersion": "26.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (TetherWidgets)\n• Devices: iPhone · Minimum iOS 26.0\n• Installs as: com.vsvirskyi.phoneshare\n• Size: 6 MB\n──────────\nTether shares your iPhone's mobile data with other devices over WireGuard, so their traffic routes through the phone's connection. It's useful for…"
+        }
+      ],
+      "version": "1.16.1",
+      "versionDate": "2026-12-19",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (TetherWidgets)\n• Devices: iPhone · Minimum iOS 26.0\n• Installs as: com.vsvirskyi.phoneshare\n• Size: 6 MB\n──────────\nTether shares your iPhone's mobile data with other devices over WireGuard, so their traffic routes through the phone's connection. It's useful for…",
+      "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.16.1/Tether.ipa",
+      "size": 5536044,
+      "minOSVersion": "26.0",
+      "fullDate": "20261219000000",
+      "type": 1
+    }
+  ]
+}

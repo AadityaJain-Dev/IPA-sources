@@ -1,0 +1,45 @@
+{
+  "name": "daijro",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-daijro",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-daijro.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-daijro.png",
+  "website": "https://github.com/daijro",
+  "META": {
+    "repoName": "daijro",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-daijro.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Honeydew",
+      "bundleIdentifier": "dev.daijro.honeydew",
+      "bundleID": "dev.daijro.honeydew",
+      "developerName": "daijro",
+      "subtitle": "Honeydew is a music studio app modelled on FL Studio Mobile, with a roughly 740 MB sound library that downloads inside the app.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: dev.daijro.honeydew\n• Size: 14 MB\n──────────\nHoneydew is a music studio app modelled on FL Studio Mobile, with a roughly 740 MB sound library that downloads inside the app.",
+      "iconURL": "https://raw.githubusercontent.com/daijro/honeydew/f2d8aa2abf9f1349e364bde1d5abd749578ed321/assets/linux/icons/hicolor/512x512/apps/honeydew.png",
+      "icon": "https://raw.githubusercontent.com/daijro/honeydew/f2d8aa2abf9f1349e364bde1d5abd749578ed321/assets/linux/icons/hicolor/512x512/apps/honeydew.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.5.6",
+          "buildVersion": "0.5.6",
+          "date": "2026-12-01",
+          "downloadURL": "https://github.com/daijro/honeydew/releases/download/v0.5.6/honeydew-ios-0.5.6-no-sounds.ipa",
+          "size": 14289484,
+          "minOSVersion": "14.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: dev.daijro.honeydew\n• Size: 14 MB\n──────────\nHoneydew is a music studio app modelled on FL Studio Mobile, with a roughly 740 MB sound library that downloads inside the app."
+        }
+      ],
+      "version": "0.5.6",
+      "versionDate": "2026-12-01",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: dev.daijro.honeydew\n• Size: 14 MB\n──────────\nHoneydew is a music studio app modelled on FL Studio Mobile, with a roughly 740 MB sound library that downloads inside the app.",
+      "downloadURL": "https://github.com/daijro/honeydew/releases/download/v0.5.6/honeydew-ios-0.5.6-no-sounds.ipa",
+      "size": 14289484,
+      "minOSVersion": "14.0",
+      "fullDate": "20261201000000",
+      "type": 1
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "eltavine",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-eltavine",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-eltavine.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-eltavine.jpg",
+  "website": "https://github.com/eltavine",
+  "META": {
+    "repoName": "eltavine",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-eltavine.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Zhihu-Hyperion",
+      "bundleIdentifier": "com.eltavine.zhihuhyperion",
+      "bundleID": "com.eltavine.zhihuhyperion",
+      "developerName": "eltavine",
+      "subtitle": "A third-party client for Zhihu, the Chinese question-and-answer platform, that strips out adverts and paid content and can optionally generate AI…",
+      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: com.eltavine.zhihuhyperion\n• Size: 24 MB\n──────────\nA third-party client for Zhihu, the Chinese question-and-answer platform, that strips out adverts and paid content and can optionally generate AI summaries of answers. The interface is in Chinese.",
+      "iconURL": "https://raw.githubusercontent.com/eltavine/Zhihu-Hyperion/1c43582346e4a110ec20ddccfdab24c32e213509/iosApp/ZhihuHyperion/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "icon": "https://raw.githubusercontent.com/eltavine/Zhihu-Hyperion/1c43582346e4a110ec20ddccfdab24c32e213509/iosApp/ZhihuHyperion/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.38",
+          "date": "2026-10-21",
+          "downloadURL": "https://github.com/eltavine/Zhihu-Hyperion/releases/download/v0.38/zhihu-hyperion-ios-arm64-unsigned.ipa",
+          "size": 24025419,
+          "minOSVersion": "16.0",
+          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: com.eltavine.zhihuhyperion\n• Size: 24 MB\n──────────\nA third-party client for Zhihu, the Chinese question-and-answer platform, that strips out adverts and paid content and can optionally generate AI…"
+        }
+      ],
+      "version": "0.38",
+      "versionDate": "2026-10-21",
+      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: com.eltavine.zhihuhyperion\n• Size: 24 MB\n──────────\nA third-party client for Zhihu, the Chinese question-and-answer platform, that strips out adverts and paid content and can optionally generate AI…",
+      "downloadURL": "https://github.com/eltavine/Zhihu-Hyperion/releases/download/v0.38/zhihu-hyperion-ios-arm64-unsigned.ipa",
+      "size": 24025419,
+      "minOSVersion": "16.0",
+      "fullDate": "20261021000000",
+      "type": 1
+    }
+  ]
+}

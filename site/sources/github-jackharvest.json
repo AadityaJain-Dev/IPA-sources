@@ -1,0 +1,45 @@
+{
+  "name": "jackharvest",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-jackharvest",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-jackharvest.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-jackharvest.png",
+  "website": "https://github.com/jackharvest",
+  "META": {
+    "repoName": "jackharvest",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-jackharvest.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "ShapeCraft",
+      "bundleIdentifier": "com.jackharvest.shapecraft",
+      "bundleID": "com.jackharvest.shapecraft",
+      "developerName": "jackharvest",
+      "subtitle": "ShapeCraft is a simple 3D modelling tool for creating parts: sketch a profile, pull it into a solid, and round the edges. The full editor is…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.jackharvest.shapecraft\n• Size: 34 MB\n──────────\nShapeCraft is a simple 3D modelling tool for creating parts: sketch a profile, pull it into a solid, and round the edges. The full editor is available on iPad.",
+      "iconURL": "https://raw.githubusercontent.com/jackharvest/shapecraft/88b65bdf74ff61f64c434a5a5464e8bed01adbb9/website/media/icon-256.png",
+      "icon": "https://raw.githubusercontent.com/jackharvest/shapecraft/88b65bdf74ff61f64c434a5a5464e8bed01adbb9/website/media/icon-256.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.14.30",
+          "buildVersion": "0.14.30",
+          "date": "2026-12-23",
+          "downloadURL": "https://github.com/jackharvest/shapecraft/releases/download/v0.14.30/shapecraft-0.14.30-iphone-ipad-arm64.ipa",
+          "size": 34276029,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.jackharvest.shapecraft\n• Size: 34 MB\n──────────\nShapeCraft is a simple 3D modelling tool for creating parts: sketch a profile, pull it into a solid, and round the edges. The full editor is…"
+        }
+      ],
+      "version": "0.14.30",
+      "versionDate": "2026-12-23",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.jackharvest.shapecraft\n• Size: 34 MB\n──────────\nShapeCraft is a simple 3D modelling tool for creating parts: sketch a profile, pull it into a solid, and round the edges. The full editor is…",
+      "downloadURL": "https://github.com/jackharvest/shapecraft/releases/download/v0.14.30/shapecraft-0.14.30-iphone-ipad-arm64.ipa",
+      "size": 34276029,
+      "minOSVersion": "15.0",
+      "fullDate": "20261223000000",
+      "type": 1
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "simonoppowa",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-simonoppowa",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-simonoppowa.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-simonoppowa.jpg",
+  "website": "https://github.com/simonoppowa",
+  "META": {
+    "repoName": "simonoppowa",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-simonoppowa.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "OpenNutriTracker",
+      "bundleIdentifier": "com.opennutritracker.ont.opennutritracker",
+      "bundleID": "com.opennutritracker.ont.opennutritracker",
+      "developerName": "simonoppowa",
+      "subtitle": "OpenNutriTracker is a calorie and nutrient tracker that keeps your food diary on your phone. This build is a clean version of the app with no tweaks…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (CalorieWidget)\n• Devices: iPhone, iPad · Minimum iOS 15.5\n• Installs as: com.opennutritracker.ont.opennutritracker\n• Size: 33 MB\n──────────\nOpenNutriTracker is a calorie and nutrient tracker that keeps your food diary on your phone. This build is a clean version of the app with no tweaks or changes documented.",
+      "iconURL": "https://raw.githubusercontent.com/simonoppowa/OpenNutriTracker/5048a9b57f4ab08b17699af556c280f7f058e07c/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "icon": "https://raw.githubusercontent.com/simonoppowa/OpenNutriTracker/5048a9b57f4ab08b17699af556c280f7f058e07c/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.7.0",
+          "buildVersion": "69",
+          "date": "2026-11-09",
+          "downloadURL": "https://github.com/simonoppowa/OpenNutriTracker/releases/download/v2.7.0/opennutritracker.ipa",
+          "size": 33314067,
+          "minOSVersion": "15.5",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (CalorieWidget)\n• Devices: iPhone, iPad · Minimum iOS 15.5\n• Installs as: com.opennutritracker.ont.opennutritracker\n• Size: 33 MB\n──────────\nOpenNutriTracker is a calorie and nutrient tracker that keeps your food diary on your phone. This build is a clean version of the app with no tweaks…"
+        }
+      ],
+      "version": "2.7.0",
+      "versionDate": "2026-11-09",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (CalorieWidget)\n• Devices: iPhone, iPad · Minimum iOS 15.5\n• Installs as: com.opennutritracker.ont.opennutritracker\n• Size: 33 MB\n──────────\nOpenNutriTracker is a calorie and nutrient tracker that keeps your food diary on your phone. This build is a clean version of the app with no tweaks…",
+      "downloadURL": "https://github.com/simonoppowa/OpenNutriTracker/releases/download/v2.7.0/opennutritracker.ipa",
+      "size": 33314067,
+      "minOSVersion": "15.5",
+      "fullDate": "20261109000000",
+      "type": 1
+    }
+  ]
+}

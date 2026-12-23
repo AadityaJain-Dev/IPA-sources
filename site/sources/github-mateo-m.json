@@ -1,0 +1,45 @@
+{
+  "name": "mateo-m",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-mateo-m",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-mateo-m.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-mateo-m.jpg",
+  "website": "https://github.com/mateo-m",
+  "META": {
+    "repoName": "mateo-m",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-mateo-m.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Empo",
+      "bundleIdentifier": "sh.mateo.empo",
+      "bundleID": "sh.mateo.empo",
+      "developerName": "mateo-m",
+      "subtitle": "Empo runs RPG Maker and PSDK games that you add yourself, so it works as a player for those titles rather than shipping with any games included.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (FilesProvider)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: sh.mateo.empo\n• Size: 102 MB\n──────────\nEmpo runs RPG Maker and PSDK games that you add yourself, so it works as a player for those titles rather than shipping with any games included.",
+      "iconURL": "https://raw.githubusercontent.com/mateo-m/empo-app/b1514e21a66bf5d8a7fa69d639d552b810d84258/ios/Empo/Assets.xcassets/AppIcon.appiconset/empo-1024.png",
+      "icon": "https://raw.githubusercontent.com/mateo-m/empo-app/b1514e21a66bf5d8a7fa69d639d552b810d84258/ios/Empo/Assets.xcassets/AppIcon.appiconset/empo-1024.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.14.1",
+          "buildVersion": "967",
+          "date": "2026-12-21",
+          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.14.1/Empo-ios.ipa",
+          "size": 102352454,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (FilesProvider)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: sh.mateo.empo\n• Size: 102 MB\n──────────\nEmpo runs RPG Maker and PSDK games that you add yourself, so it works as a player for those titles rather than shipping with any games included."
+        }
+      ],
+      "version": "0.14.1",
+      "versionDate": "2026-12-21",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (FilesProvider)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: sh.mateo.empo\n• Size: 102 MB\n──────────\nEmpo runs RPG Maker and PSDK games that you add yourself, so it works as a player for those titles rather than shipping with any games included.",
+      "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.14.1/Empo-ios.ipa",
+      "size": 102352454,
+      "minOSVersion": "17.0",
+      "fullDate": "20261221000000",
+      "type": 1
+    }
+  ]
+}

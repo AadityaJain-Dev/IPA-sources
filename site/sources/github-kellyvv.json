@@ -1,0 +1,44 @@
+{
+  "name": "kellyvv",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-kellyvv",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-kellyvv.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-kellyvv.jpg",
+  "website": "https://github.com/kellyvv",
+  "META": {
+    "repoName": "kellyvv",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-kellyvv.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "PhoneClaw",
+      "bundleIdentifier": "com.kellyvv.phoneclaw",
+      "bundleID": "com.kellyvv.phoneclaw",
+      "developerName": "kellyvv",
+      "subtitle": "PhoneClaw is a local AI assistant that runs models directly on your phone and connects to your calendar, reminders, contacts, and health data.",
+      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 17.0\n• Bundle ID: com.kellyvv.phoneclaw\n• Size: 43 MB\n──────────\nPhoneClaw is a local AI assistant that runs models directly on your phone and connects to your calendar, reminders, contacts, and health data.",
+      "iconURL": "https://raw.githubusercontent.com/kellyvv/PhoneClaw/848a0cc491f3f38b29fa879fac921471120d6a38/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "icon": "https://raw.githubusercontent.com/kellyvv/PhoneClaw/848a0cc491f3f38b29fa879fac921471120d6a38/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.4.0",
+          "date": "2026-05-12",
+          "downloadURL": "https://github.com/kellyvv/PhoneClaw/releases/download/v1.4.0/PhoneClaw-v1.4.0-unsigned.ipa",
+          "size": 42638169,
+          "minOSVersion": "17.0",
+          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 17.0\n• Bundle ID: com.kellyvv.phoneclaw\n• Size: 43 MB\n──────────\nPhoneClaw is a local AI assistant that runs models directly on your phone and connects to your calendar, reminders, contacts, and health data."
+        }
+      ],
+      "version": "1.4.0",
+      "versionDate": "2026-05-12",
+      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 17.0\n• Bundle ID: com.kellyvv.phoneclaw\n• Size: 43 MB\n──────────\nPhoneClaw is a local AI assistant that runs models directly on your phone and connects to your calendar, reminders, contacts, and health data.",
+      "downloadURL": "https://github.com/kellyvv/PhoneClaw/releases/download/v1.4.0/PhoneClaw-v1.4.0-unsigned.ipa",
+      "size": 42638169,
+      "minOSVersion": "17.0",
+      "fullDate": "20260512000000",
+      "type": 1
+    }
+  ]
+}

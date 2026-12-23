@@ -1,0 +1,45 @@
+{
+  "name": "Wow-CaiCai",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-wow-caicai",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-wow-caicai.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-wow-caicai.jpg",
+  "website": "https://github.com/Wow-CaiCai",
+  "META": {
+    "repoName": "Wow-CaiCai",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-wow-caicai.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Coda",
+      "bundleIdentifier": "wow.caicai.coda",
+      "bundleID": "wow.caicai.coda",
+      "developerName": "Wow-CaiCai",
+      "subtitle": "Coda is a native music player that brings several streaming platforms together in one app, with synced lyrics, downloads and a cloud library.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: wow.caicai.coda\n• Size: 11 MB\n──────────\nCoda is a native music player that brings several streaming platforms together in one app, with synced lyrics, downloads and a cloud library.",
+      "iconURL": "https://raw.githubusercontent.com/Wow-CaiCai/Coda/1e8deb626ff2b2d270bd967a2a9e1c8f674b8c4c/ios/CodaIOS/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "icon": "https://raw.githubusercontent.com/Wow-CaiCai/Coda/1e8deb626ff2b2d270bd967a2a9e1c8f674b8c4c/ios/CodaIOS/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.1.7",
+          "buildVersion": "102",
+          "date": "2026-12-14",
+          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa",
+          "size": 11253583,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: wow.caicai.coda\n• Size: 11 MB\n──────────\nCoda is a native music player that brings several streaming platforms together in one app, with synced lyrics, downloads and a cloud library."
+        }
+      ],
+      "version": "0.1.7",
+      "versionDate": "2026-12-14",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: wow.caicai.coda\n• Size: 11 MB\n──────────\nCoda is a native music player that brings several streaming platforms together in one app, with synced lyrics, downloads and a cloud library.",
+      "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa",
+      "size": 11253583,
+      "minOSVersion": "16.0",
+      "fullDate": "20261214000000",
+      "type": 1
+    }
+  ]
+}

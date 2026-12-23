@@ -1,0 +1,45 @@
+{
+  "name": "Kyosee",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-kyosee",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-kyosee.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-kyosee.jpg",
+  "website": "https://github.com/Kyosee",
+  "META": {
+    "repoName": "Kyosee",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-kyosee.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "VeneraX",
+      "bundleIdentifier": "io.github.kyosee.venera",
+      "bundleID": "io.github.kyosee.venera",
+      "developerName": "Kyosee",
+      "subtitle": "VeneraX is a comic reader for local files and add-on sources, with built-in AI translation for reading comics in other languages.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ReadingWidgets)\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: io.github.kyosee.venera\n• Size: 41 MB\n──────────\nVeneraX is a comic reader for local files and add-on sources, with built-in AI translation for reading comics in other languages.",
+      "iconURL": "https://raw.githubusercontent.com/Kyosee/VeneraX/2fd3668e8dbdf4e5fcb7a239f93341d59fed54d4/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "icon": "https://raw.githubusercontent.com/Kyosee/VeneraX/2fd3668e8dbdf4e5fcb7a239f93341d59fed54d4/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "3.0.6",
+          "buildVersion": "272",
+          "date": "2026-12-18",
+          "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.6/VeneraX-ios-3.0.6+272.ipa",
+          "size": 41394628,
+          "minOSVersion": "15.1",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ReadingWidgets)\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: io.github.kyosee.venera\n• Size: 41 MB\n──────────\nVeneraX is a comic reader for local files and add-on sources, with built-in AI translation for reading comics in other languages."
+        }
+      ],
+      "version": "3.0.6",
+      "versionDate": "2026-12-18",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ReadingWidgets)\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: io.github.kyosee.venera\n• Size: 41 MB\n──────────\nVeneraX is a comic reader for local files and add-on sources, with built-in AI translation for reading comics in other languages.",
+      "downloadURL": "https://github.com/Kyosee/VeneraX/releases/download/v3.0.6/VeneraX-ios-3.0.6+272.ipa",
+      "size": 41394628,
+      "minOSVersion": "15.1",
+      "fullDate": "20261218000000",
+      "type": 1
+    }
+  ]
+}

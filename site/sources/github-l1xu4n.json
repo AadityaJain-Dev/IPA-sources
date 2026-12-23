@@ -1,0 +1,45 @@
+{
+  "name": "L1Xu4n",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-l1xu4n",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-l1xu4n.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-l1xu4n.jpg",
+  "website": "https://github.com/L1Xu4n",
+  "META": {
+    "repoName": "L1Xu4n",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-l1xu4n.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "FocuBili",
+      "bundleIdentifier": "com.focubili.app",
+      "bundleID": "com.focubili.app",
+      "developerName": "L1Xu4n",
+      "subtitle": "A third-party Bilibili client built for studying, stripping out the usual feed distractions so you can watch and browse with fewer interruptions…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.focubili.app\n• Size: 22 MB\n──────────\nA third-party Bilibili client built for studying, stripping out the usual feed distractions so you can watch and browse with fewer interruptions. The interface is in Chinese.",
+      "iconURL": "https://raw.githubusercontent.com/L1Xu4n/FocuBili/5d8bbc05dfe04f7ba8046ff5c9f75eb6593801c4/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "icon": "https://raw.githubusercontent.com/L1Xu4n/FocuBili/5d8bbc05dfe04f7ba8046ff5c9f75eb6593801c4/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.9.1",
+          "buildVersion": "33",
+          "date": "2026-12-03",
+          "downloadURL": "https://github.com/L1Xu4n/FocuBili/releases/download/v1.9.1/FocuBili-v1.9.1-ios-unsigned.ipa",
+          "size": 22012768,
+          "minOSVersion": "13.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.focubili.app\n• Size: 22 MB\n──────────\nA third-party Bilibili client built for studying, stripping out the usual feed distractions so you can watch and browse with fewer interruptions…"
+        }
+      ],
+      "version": "1.9.1",
+      "versionDate": "2026-12-03",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.focubili.app\n• Size: 22 MB\n──────────\nA third-party Bilibili client built for studying, stripping out the usual feed distractions so you can watch and browse with fewer interruptions…",
+      "downloadURL": "https://github.com/L1Xu4n/FocuBili/releases/download/v1.9.1/FocuBili-v1.9.1-ios-unsigned.ipa",
+      "size": 22012768,
+      "minOSVersion": "13.0",
+      "fullDate": "20261203000000",
+      "type": 1
+    }
+  ]
+}

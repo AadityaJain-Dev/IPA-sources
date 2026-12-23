@@ -1,0 +1,45 @@
+{
+  "name": "swisslite",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-swisslite",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-swisslite.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-swisslite.jpg",
+  "website": "https://github.com/swisslite",
+  "META": {
+    "repoName": "swisslite",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-swisslite.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Kryptos",
+      "bundleIdentifier": "com.kryptos.app",
+      "bundleID": "com.kryptos.app",
+      "developerName": "swisslite",
+      "subtitle": "Kryptos encrypts your messages through a custom keyboard, so you can send them over any messenger app. Everything runs fully offline, with no…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (KryptosKeyboard)\n• Devices: iPhone · Minimum iOS 17.0\n• Installs as: com.kryptos.app\n• Size: 31 MB\n──────────\nKryptos encrypts your messages through a custom keyboard, so you can send them over any messenger app. Everything runs fully offline, with no network connection needed to encrypt.",
+      "iconURL": "https://raw.githubusercontent.com/swisslite/Kryptos/887ae22751c753a1347e129453b0890b7f0812a8/fastlane/metadata/android/en-US/images/icon.png",
+      "icon": "https://raw.githubusercontent.com/swisslite/Kryptos/887ae22751c753a1347e129453b0890b7f0812a8/fastlane/metadata/android/en-US/images/icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "3.0",
+          "buildVersion": "13",
+          "date": "2026-12-16",
+          "downloadURL": "https://github.com/swisslite/Kryptos/releases/download/v3.0/Kryptos.ipa",
+          "size": 30767108,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (KryptosKeyboard)\n• Devices: iPhone · Minimum iOS 17.0\n• Installs as: com.kryptos.app\n• Size: 31 MB\n──────────\nKryptos encrypts your messages through a custom keyboard, so you can send them over any messenger app. Everything runs fully offline, with no…"
+        }
+      ],
+      "version": "3.0",
+      "versionDate": "2026-12-16",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (KryptosKeyboard)\n• Devices: iPhone · Minimum iOS 17.0\n• Installs as: com.kryptos.app\n• Size: 31 MB\n──────────\nKryptos encrypts your messages through a custom keyboard, so you can send them over any messenger app. Everything runs fully offline, with no…",
+      "downloadURL": "https://github.com/swisslite/Kryptos/releases/download/v3.0/Kryptos.ipa",
+      "size": 30767108,
+      "minOSVersion": "17.0",
+      "fullDate": "20261216000000",
+      "type": 1
+    }
+  ]
+}

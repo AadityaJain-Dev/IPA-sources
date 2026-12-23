@@ -1,23 +1,53 @@
 {
-  "name": "Leminos (mxhm11cr)",
+  "name": "mxhm11cr",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-mxhm11cr",
   "subtitle": "Developer’s own releases",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-mxhm11cr.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-mxhm11cr.png",
   "website": "https://github.com/mxhm11cr",
   "META": {
-    "repoName": "Leminos (mxhm11cr)",
+    "repoName": "mxhm11cr",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-mxhm11cr.png"
   },
   "news": [],
   "apps": [
     {
-      "name": "LinuxRunner",
+      "name": "LinuxRunner (unmodified)",
+      "bundleIdentifier": "dev.linuxrunner.app.unmodified",
+      "bundleID": "dev.linuxrunner.app.unmodified",
+      "developerName": "mxhm11cr",
+      "subtitle": "LinuxRunner lets you run ARM64 Linux applications and full desktop environments directly on iOS, with no jailbreak, virtual machine, or JIT…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (LinuxRunnerJITHelper)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: dev.linuxrunner.app\n• Size: 32 MB\n──────────\nLinuxRunner lets you run ARM64 Linux applications and full desktop environments directly on iOS, with no jailbreak, virtual machine, or JIT required. It is aimed at users who want a Linux environment on their device without the usual workarounds.",
+      "iconURL": "https://raw.githubusercontent.com/mxhm11cr/LinuxRunner/f97a5264a55344002222c26d5fa8732aac3c6f6c/app/Assets.xcassets/AppIcon.appiconset/App%20Store.png",
+      "icon": "https://raw.githubusercontent.com/mxhm11cr/LinuxRunner/f97a5264a55344002222c26d5fa8732aac3c6f6c/app/Assets.xcassets/AppIcon.appiconset/App%20Store.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.1.3",
+          "buildVersion": "915",
+          "date": "2026-11-29",
+          "downloadURL": "https://github.com/mxhm11cr/LinuxRunner/releases/download/v1.1.3/LinuxRunner-1.1.3-build915.ipa",
+          "size": 31815793,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (LinuxRunnerJITHelper)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: dev.linuxrunner.app\n• Size: 32 MB\n──────────\nLinuxRunner lets you run ARM64 Linux applications and full desktop environments directly on iOS, with no jailbreak, virtual machine, or JIT…"
+        }
+      ],
+      "version": "1.1.3",
+      "versionDate": "2026-11-29",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (LinuxRunnerJITHelper)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: dev.linuxrunner.app\n• Size: 32 MB\n──────────\nLinuxRunner lets you run ARM64 Linux applications and full desktop environments directly on iOS, with no jailbreak, virtual machine, or JIT…",
+      "downloadURL": "https://github.com/mxhm11cr/LinuxRunner/releases/download/v1.1.3/LinuxRunner-1.1.3-build915.ipa",
+      "size": 31815793,
+      "minOSVersion": "15.0",
+      "fullDate": "20261129000000",
+      "type": 1
+    },
+    {
+      "name": "LinuxRunner (No Plugins)",
       "bundleIdentifier": "dev.linuxrunner.app",
       "bundleID": "dev.linuxrunner.app",
       "developerName": "Leminos",
       "subtitle": "LinuxRunner lets you run ARM64 Linux applications and full desktop environments directly on iOS, with no jailbreak, virtual machine, or JIT…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: dev.linuxrunner.app\n• Size: 15 MB\n──────────\nLinuxRunner lets you run ARM64 Linux applications and full desktop environments directly on iOS, with no jailbreak, virtual machine, or JIT required. It is aimed at users who want a Linux environment on their device without the usual workarounds.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: dev.linuxrunner.app\n• Size: 15 MB\n──────────\nLinuxRunner lets you run ARM64 Linux applications and full desktop environments directly on iOS, with no jailbreak, virtual machine, or JIT required. It is aimed at users who want a Linux environment on their device without the usual workarounds.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LinuxRunner/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LinuxRunner/icon.webp",
       "tintColor": "000000",

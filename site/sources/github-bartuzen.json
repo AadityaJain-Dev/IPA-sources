@@ -1,0 +1,45 @@
+{
+  "name": "Bartuzen",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-bartuzen",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-bartuzen.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-bartuzen.png",
+  "website": "https://github.com/Bartuzen",
+  "META": {
+    "repoName": "Bartuzen",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-bartuzen.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "qBitController",
+      "bundleIdentifier": "dev.bartuzen.qbitcontroller",
+      "bundleID": "dev.bartuzen.qbitcontroller",
+      "developerName": "Bartuzen",
+      "subtitle": "qBitController lets you manage a qBittorrent server remotely from your phone or tablet, handling torrents and transfers without sitting at your…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: dev.bartuzen.qbitcontroller\n• Size: 18 MB\n──────────\nqBitController lets you manage a qBittorrent server remotely from your phone or tablet, handling torrents and transfers without sitting at your computer. This build is the standard release with no documented tweaks or changes.",
+      "iconURL": "https://raw.githubusercontent.com/Bartuzen/qBitController/de9157889890d6f45de1553e0542c1c37e31a538/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/app-icon-1024.png",
+      "icon": "https://raw.githubusercontent.com/Bartuzen/qBitController/de9157889890d6f45de1553e0542c1c37e31a538/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/app-icon-1024.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.3.1",
+          "buildVersion": "31",
+          "date": "2026-12-06",
+          "downloadURL": "https://github.com/Bartuzen/qBitController/releases/download/v2.3.1/qbitcontroller-2.3.1-ios.ipa",
+          "size": 18334708,
+          "minOSVersion": "14.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: dev.bartuzen.qbitcontroller\n• Size: 18 MB\n──────────\nqBitController lets you manage a qBittorrent server remotely from your phone or tablet, handling torrents and transfers without sitting at your…"
+        }
+      ],
+      "version": "2.3.1",
+      "versionDate": "2026-12-06",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: dev.bartuzen.qbitcontroller\n• Size: 18 MB\n──────────\nqBitController lets you manage a qBittorrent server remotely from your phone or tablet, handling torrents and transfers without sitting at your…",
+      "downloadURL": "https://github.com/Bartuzen/qBitController/releases/download/v2.3.1/qbitcontroller-2.3.1-ios.ipa",
+      "size": 18334708,
+      "minOSVersion": "14.0",
+      "fullDate": "20261206000000",
+      "type": 1
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "goduni",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-goduni",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-goduni.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-goduni.jpg",
+  "website": "https://github.com/goduni",
+  "META": {
+    "repoName": "goduni",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-goduni.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "UniSSH",
+      "bundleIdentifier": "me.goduni.unissh",
+      "bundleID": "me.goduni.unissh",
+      "developerName": "goduni",
+      "subtitle": "UniSSH is an SSH client that keeps your connection details in end-to-end encrypted vaults, which sync through a server you host yourself.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: me.goduni.unissh\n• Size: 13 MB\n──────────\nUniSSH is an SSH client that keeps your connection details in end-to-end encrypted vaults, which sync through a server you host yourself.",
+      "iconURL": "https://raw.githubusercontent.com/goduni/unissh/93504a1dd16810fc1c24f0cf9347b321034250d9/client/src-tauri/icons/ios/AppIcon-512@2x.png",
+      "icon": "https://raw.githubusercontent.com/goduni/unissh/93504a1dd16810fc1c24f0cf9347b321034250d9/client/src-tauri/icons/ios/AppIcon-512@2x.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.7.1",
+          "buildVersion": "0.7.1",
+          "date": "2026-10-31",
+          "downloadURL": "https://github.com/goduni/unissh/releases/download/v0.7.1/UniSSH_0.7.1_ios-sideload.ipa",
+          "size": 13167392,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: me.goduni.unissh\n• Size: 13 MB\n──────────\nUniSSH is an SSH client that keeps your connection details in end-to-end encrypted vaults, which sync through a server you host yourself."
+        }
+      ],
+      "version": "0.7.1",
+      "versionDate": "2026-10-31",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: me.goduni.unissh\n• Size: 13 MB\n──────────\nUniSSH is an SSH client that keeps your connection details in end-to-end encrypted vaults, which sync through a server you host yourself.",
+      "downloadURL": "https://github.com/goduni/unissh/releases/download/v0.7.1/UniSSH_0.7.1_ios-sideload.ipa",
+      "size": 13167392,
+      "minOSVersion": "16.0",
+      "fullDate": "20261031000000",
+      "type": 1
+    }
+  ]
+}

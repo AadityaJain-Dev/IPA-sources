@@ -1,0 +1,45 @@
+{
+  "name": "KolbyML",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-kolbyml",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-kolbyml.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-kolbyml.jpg",
+  "website": "https://github.com/KolbyML",
+  "META": {
+    "repoName": "KolbyML",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-kolbyml.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Manatan",
+      "bundleIdentifier": "app.mangatan.mangatan",
+      "bundleID": "app.mangatan.mangatan",
+      "developerName": "KolbyML",
+      "subtitle": "Manatan helps you learn languages from anime, manga and novels, with built-in dictionary look-ups and sentence saving as you read or watch.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (ManatanScreenBroadcast, ManatanWordWidget)\n• Devices: iPhone, iPad · Minimum iOS 16.1\n• Installs as: app.mangatan.mangatan\n• Size: 315 MB\n──────────\nManatan helps you learn languages from anime, manga and novels, with built-in dictionary look-ups and sentence saving as you read or watch.",
+      "iconURL": "https://raw.githubusercontent.com/KolbyML/Manatan/22f7acb224cbc6653bb5499ae92f0b41e21c0e51/docs/assets/screenshots/readme/logo.png",
+      "icon": "https://raw.githubusercontent.com/KolbyML/Manatan/22f7acb224cbc6653bb5499ae92f0b41e21c0e51/docs/assets/screenshots/readme/logo.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "6.4.22",
+          "buildVersion": "700017979437339051",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/KolbyML/Manatan/releases/download/v6.4.22/Manatan-v6.4.22-iOS.ipa",
+          "size": 314643928,
+          "minOSVersion": "16.1",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (ManatanScreenBroadcast, ManatanWordWidget)\n• Devices: iPhone, iPad · Minimum iOS 16.1\n• Installs as: app.mangatan.mangatan\n• Size: 315 MB\n──────────\nManatan helps you learn languages from anime, manga and novels, with built-in dictionary look-ups and sentence saving as you read or watch."
+        }
+      ],
+      "version": "6.4.22",
+      "versionDate": "2026-12-22",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (ManatanScreenBroadcast, ManatanWordWidget)\n• Devices: iPhone, iPad · Minimum iOS 16.1\n• Installs as: app.mangatan.mangatan\n• Size: 315 MB\n──────────\nManatan helps you learn languages from anime, manga and novels, with built-in dictionary look-ups and sentence saving as you read or watch.",
+      "downloadURL": "https://github.com/KolbyML/Manatan/releases/download/v6.4.22/Manatan-v6.4.22-iOS.ipa",
+      "size": 314643928,
+      "minOSVersion": "16.1",
+      "fullDate": "20261222000000",
+      "type": 1
+    }
+  ]
+}

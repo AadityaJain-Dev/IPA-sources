@@ -1,0 +1,45 @@
+{
+  "name": "doen1el",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-doen1el",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-doen1el.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-doen1el.png",
+  "website": "https://github.com/doen1el",
+  "META": {
+    "repoName": "doen1el",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-doen1el.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Calibre Web Companion",
+      "bundleIdentifier": "de.doen1el.calibrewebcompanion.app",
+      "bundleID": "de.doen1el.calibrewebcompanion.app",
+      "developerName": "doen1el",
+      "subtitle": "Calibre Web Companion lets you browse and download books from Calibre-Web, Calibre, or OPDS servers, then send them straight to your e-reader.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: de.doen1el.calibrewebcompanion.app\n• Size: 18 MB\n──────────\nCalibre Web Companion lets you browse and download books from Calibre-Web, Calibre, or OPDS servers, then send them straight to your e-reader.",
+      "iconURL": "https://raw.githubusercontent.com/doen1el/calibre-web-companion/d3df59741ddbe197cf3a4517eb8fca77bc3244a3/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
+      "icon": "https://raw.githubusercontent.com/doen1el/calibre-web-companion/d3df59741ddbe197cf3a4517eb8fca77bc3244a3/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.3.15",
+          "buildVersion": "613",
+          "date": "2026-12-17",
+          "downloadURL": "https://github.com/doen1el/calibre-web-companion/releases/download/v2.3.15/calibre_web_companion_unsigned.ipa",
+          "size": 17851031,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: de.doen1el.calibrewebcompanion.app\n• Size: 18 MB\n──────────\nCalibre Web Companion lets you browse and download books from Calibre-Web, Calibre, or OPDS servers, then send them straight to your e-reader."
+        }
+      ],
+      "version": "2.3.15",
+      "versionDate": "2026-12-17",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: de.doen1el.calibrewebcompanion.app\n• Size: 18 MB\n──────────\nCalibre Web Companion lets you browse and download books from Calibre-Web, Calibre, or OPDS servers, then send them straight to your e-reader.",
+      "downloadURL": "https://github.com/doen1el/calibre-web-companion/releases/download/v2.3.15/calibre_web_companion_unsigned.ipa",
+      "size": 17851031,
+      "minOSVersion": "15.0",
+      "fullDate": "20261217000000",
+      "type": 1
+    }
+  ]
+}

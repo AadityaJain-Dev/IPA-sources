@@ -1,0 +1,44 @@
+{
+  "name": "j0shua-SYSON",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-j0shua-syson",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-j0shua-syson.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-j0shua-syson.png",
+  "website": "https://github.com/j0shua-SYSON",
+  "META": {
+    "repoName": "j0shua-SYSON",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-j0shua-syson.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "S5LBox",
+      "bundleIdentifier": "com.j0shua.S5LBox",
+      "bundleID": "com.j0shua.S5LBox",
+      "developerName": "j0shua-SYSON",
+      "subtitle": "S5LBox emulates the original iPhone 3G hardware so you can run iPhone OS 3 inside an app on a modern device.",
+      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.j0shua.S5LBox\n• Size: 3 MB\n──────────\nS5LBox emulates the original iPhone 3G hardware so you can run iPhone OS 3 inside an app on a modern device.",
+      "iconURL": "https://raw.githubusercontent.com/j0shua-SYSON/S5LBox/df6f4a751da1fe99cd1ddc4729850f62b7068117/app/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "icon": "https://raw.githubusercontent.com/j0shua-SYSON/S5LBox/df6f4a751da1fe99cd1ddc4729850f62b7068117/app/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-10-19",
+          "downloadURL": "https://github.com/j0shua-SYSON/S5LBox/releases/download/v1.1.0/S5LBox.ipa",
+          "size": 2531819,
+          "minOSVersion": "13.0",
+          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.j0shua.S5LBox\n• Size: 3 MB\n──────────\nS5LBox emulates the original iPhone 3G hardware so you can run iPhone OS 3 inside an app on a modern device."
+        }
+      ],
+      "version": "1.1.0",
+      "versionDate": "2026-10-19",
+      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.j0shua.S5LBox\n• Size: 3 MB\n──────────\nS5LBox emulates the original iPhone 3G hardware so you can run iPhone OS 3 inside an app on a modern device.",
+      "downloadURL": "https://github.com/j0shua-SYSON/S5LBox/releases/download/v1.1.0/S5LBox.ipa",
+      "size": 2531819,
+      "minOSVersion": "13.0",
+      "fullDate": "20261019000000",
+      "type": 1
+    }
+  ]
+}

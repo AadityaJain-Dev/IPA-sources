@@ -1,0 +1,45 @@
+{
+  "name": "gorlev",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-gorlev",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-gorlev.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-gorlev.jpg",
+  "website": "https://github.com/gorlev",
+  "META": {
+    "repoName": "gorlev",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-gorlev.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Stremio",
+      "bundleIdentifier": "com.stremio.pal",
+      "bundleID": "com.stremio.pal",
+      "developerName": "gorlev",
+      "subtitle": "Stremio is a media hub that pulls together movies, TV series and live channels from add-on sources you choose, with a built-in player and library…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (StremioDownloadsWidget)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.stremio.pal\n• Size: 88 MB\n──────────\nStremio is a media hub that pulls together movies, TV series and live channels from add-on sources you choose, with a built-in player and library. This build is the 2.0.0 iOS release, so you get the current interface and playback engine.",
+      "iconURL": "https://raw.githubusercontent.com/gorlev/stremio-altstore/30e557dc3e1af377ddcd66d085ee0285665e67ed/stremio-icon-512.png",
+      "icon": "https://raw.githubusercontent.com/gorlev/stremio-altstore/30e557dc3e1af377ddcd66d085ee0285665e67ed/stremio-icon-512.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.1.4",
+          "buildVersion": "29",
+          "date": "2026-12-07",
+          "downloadURL": "https://github.com/gorlev/stremio-altstore/releases/download/v2.1.4b29/stremio_iOS.ipa",
+          "size": 88270094,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (StremioDownloadsWidget)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.stremio.pal\n• Size: 88 MB\n──────────\nStremio is a media hub that pulls together movies, TV series and live channels from add-on sources you choose, with a built-in player and library…"
+        }
+      ],
+      "version": "2.1.4",
+      "versionDate": "2026-12-07",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (StremioDownloadsWidget)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.stremio.pal\n• Size: 88 MB\n──────────\nStremio is a media hub that pulls together movies, TV series and live channels from add-on sources you choose, with a built-in player and library…",
+      "downloadURL": "https://github.com/gorlev/stremio-altstore/releases/download/v2.1.4b29/stremio_iOS.ipa",
+      "size": 88270094,
+      "minOSVersion": "15.0",
+      "fullDate": "20261207000000",
+      "type": 1
+    }
+  ]
+}

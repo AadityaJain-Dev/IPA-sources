@@ -1,0 +1,45 @@
+{
+  "name": "kitshn-app",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-kitshn-app",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-kitshn-app.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-kitshn-app.png",
+  "website": "https://github.com/kitshn-app",
+  "META": {
+    "repoName": "kitshn-app",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-kitshn-app.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "kitshn",
+      "bundleIdentifier": "de.kitshn.appleios",
+      "bundleID": "de.kitshn.appleios",
+      "developerName": "kitshn-app",
+      "subtitle": "kitshn is an unofficial client for the self-hosted Tandoor recipe manager, letting you browse and manage your recipes from your own server.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (import)\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: de.kitshn.appleios\n• Size: 48 MB\n──────────\nkitshn is an unofficial client for the self-hosted Tandoor recipe manager, letting you browse and manage your recipes from your own server.",
+      "iconURL": "https://raw.githubusercontent.com/kitshn-app/kitshn/7a0136cc42e6abd0d51ca1586c79b5bf09362690/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/1024.png",
+      "icon": "https://raw.githubusercontent.com/kitshn-app/kitshn/7a0136cc42e6abd0d51ca1586c79b5bf09362690/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/1024.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.2.0",
+          "buildVersion": "20200",
+          "date": "2026-12-23",
+          "downloadURL": "https://github.com/kitshn-app/kitshn/releases/download/v2.2.0/ios-release.ipa",
+          "size": 47637792,
+          "minOSVersion": "15.6",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (import)\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: de.kitshn.appleios\n• Size: 48 MB\n──────────\nkitshn is an unofficial client for the self-hosted Tandoor recipe manager, letting you browse and manage your recipes from your own server."
+        }
+      ],
+      "version": "2.2.0",
+      "versionDate": "2026-12-23",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (import)\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: de.kitshn.appleios\n• Size: 48 MB\n──────────\nkitshn is an unofficial client for the self-hosted Tandoor recipe manager, letting you browse and manage your recipes from your own server.",
+      "downloadURL": "https://github.com/kitshn-app/kitshn/releases/download/v2.2.0/ios-release.ipa",
+      "size": 47637792,
+      "minOSVersion": "15.6",
+      "fullDate": "20261223000000",
+      "type": 1
+    }
+  ]
+}

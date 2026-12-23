@@ -1,0 +1,45 @@
+{
+  "name": "Costben",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-costben",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-costben.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-costben.jpg",
+  "website": "https://github.com/Costben",
+  "META": {
+    "repoName": "Costben",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-costben.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Cobo",
+      "bundleIdentifier": "com.cobo.app",
+      "bundleID": "com.cobo.app",
+      "developerName": "Costben",
+      "subtitle": "A third-party Weibo client with a Chinese-language interface. This build has no documented tweaks or changes, so it is the app as the uploader…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.cobo.app\n• Size: 25 MB\n──────────\nA third-party Weibo client with a Chinese-language interface. This build has no documented tweaks or changes, so it is the app as the uploader provided it.",
+      "iconURL": "https://raw.githubusercontent.com/Costben/COBO/494d6e702c196a6063144350cfeebb2daf2a4711/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "icon": "https://raw.githubusercontent.com/Costben/COBO/494d6e702c196a6063144350cfeebb2daf2a4711/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.4.0",
+          "buildVersion": "10174",
+          "date": "2026-12-19",
+          "downloadURL": "https://github.com/Costben/COBO/releases/download/v1.4.0/Cobo-1.4.0-unsigned.ipa",
+          "size": 24790080,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.cobo.app\n• Size: 25 MB\n──────────\nA third-party Weibo client with a Chinese-language interface. This build has no documented tweaks or changes, so it is the app as the uploader…"
+        }
+      ],
+      "version": "1.4.0",
+      "versionDate": "2026-12-19",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.cobo.app\n• Size: 25 MB\n──────────\nA third-party Weibo client with a Chinese-language interface. This build has no documented tweaks or changes, so it is the app as the uploader…",
+      "downloadURL": "https://github.com/Costben/COBO/releases/download/v1.4.0/Cobo-1.4.0-unsigned.ipa",
+      "size": 24790080,
+      "minOSVersion": "17.0",
+      "fullDate": "20261219000000",
+      "type": 1
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "LIJI32",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-liji32",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-liji32.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-liji32.png",
+  "website": "https://github.com/LIJI32",
+  "META": {
+    "repoName": "LIJI32",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-liji32.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "SameBoy",
+      "bundleIdentifier": "com.github.liji32.sameboy.ios",
+      "bundleID": "com.github.liji32.sameboy.ios",
+      "developerName": "LIJI32",
+      "subtitle": "SameBoy is an accurate Game Boy and Game Boy Color emulator for iOS. It does not include games, so you bring your own ROMs to play.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad\n• Installs as: com.github.liji32.sameboy.ios\n• Size: 3 MB\n──────────\nSameBoy is an accurate Game Boy and Game Boy Color emulator for iOS. It does not include games, so you bring your own ROMs to play.",
+      "iconURL": "https://raw.githubusercontent.com/LIJI32/SameBoy/ea667ad79aa28409f034b1fd6da7304e1844750d/iOS/AppIcon76x76@2x.png",
+      "icon": "https://raw.githubusercontent.com/LIJI32/SameBoy/ea667ad79aa28409f034b1fd6da7304e1844750d/iOS/AppIcon76x76@2x.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0.5",
+          "buildVersion": "1",
+          "date": "2026-11-02",
+          "downloadURL": "https://github.com/LIJI32/SameBoy/releases/download/v1.0.5/sameboy_ios_v1.0.5.ipa",
+          "size": 3179164,
+          "minOSVersion": "14.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad\n• Installs as: com.github.liji32.sameboy.ios\n• Size: 3 MB\n──────────\nSameBoy is an accurate Game Boy and Game Boy Color emulator for iOS. It does not include games, so you bring your own ROMs to play."
+        }
+      ],
+      "version": "1.0.5",
+      "versionDate": "2026-11-02",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad\n• Installs as: com.github.liji32.sameboy.ios\n• Size: 3 MB\n──────────\nSameBoy is an accurate Game Boy and Game Boy Color emulator for iOS. It does not include games, so you bring your own ROMs to play.",
+      "downloadURL": "https://github.com/LIJI32/SameBoy/releases/download/v1.0.5/sameboy_ios_v1.0.5.ipa",
+      "size": 3179164,
+      "minOSVersion": "14.0",
+      "fullDate": "20261102000000",
+      "type": 1
+    }
+  ]
+}

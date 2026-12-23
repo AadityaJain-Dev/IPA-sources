@@ -1,0 +1,45 @@
+{
+  "name": "jotalac",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-jotalac",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-jotalac.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-jotalac.png",
+  "website": "https://github.com/jotalac",
+  "META": {
+    "repoName": "jotalac",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-jotalac.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Git Writer",
+      "bundleIdentifier": "dev.jotalac.git-writer",
+      "bundleID": "dev.jotalac.git-writer",
+      "developerName": "jotalac",
+      "subtitle": "Git Writer is a Markdown notes app that syncs and version-controls your notes through a Git repository. This build has no documented tweaks or…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.2\n• Installs as: dev.jotalac.git-writer\n• Size: 36 MB\n──────────\nGit Writer is a Markdown notes app that syncs and version-controls your notes through a Git repository. This build has no documented tweaks or changes.",
+      "iconURL": "https://raw.githubusercontent.com/jotalac/git-writer/29f26493ca49a2ca85722188d7cb83f9681e4763/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/git-writer-apple-icon-iOS-Default-1024x1024@1x.png",
+      "icon": "https://raw.githubusercontent.com/jotalac/git-writer/29f26493ca49a2ca85722188d7cb83f9681e4763/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/git-writer-apple-icon-iOS-Default-1024x1024@1x.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.2.6",
+          "buildVersion": "1.2.6",
+          "date": "2026-12-19",
+          "downloadURL": "https://github.com/jotalac/git-writer/releases/download/1.2.6/GitWriter-1.2.6-ios.ipa",
+          "size": 35586279,
+          "minOSVersion": "18.2",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.2\n• Installs as: dev.jotalac.git-writer\n• Size: 36 MB\n──────────\nGit Writer is a Markdown notes app that syncs and version-controls your notes through a Git repository. This build has no documented tweaks or…"
+        }
+      ],
+      "version": "1.2.6",
+      "versionDate": "2026-12-19",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.2\n• Installs as: dev.jotalac.git-writer\n• Size: 36 MB\n──────────\nGit Writer is a Markdown notes app that syncs and version-controls your notes through a Git repository. This build has no documented tweaks or…",
+      "downloadURL": "https://github.com/jotalac/git-writer/releases/download/1.2.6/GitWriter-1.2.6-ios.ipa",
+      "size": 35586279,
+      "minOSVersion": "18.2",
+      "fullDate": "20261219000000",
+      "type": 1
+    }
+  ]
+}

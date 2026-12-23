@@ -1,0 +1,44 @@
+{
+  "name": "pixes-app",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-pixes-app",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-pixes-app.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-pixes-app.png",
+  "website": "https://github.com/pixes-app",
+  "META": {
+    "repoName": "pixes-app",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-pixes-app.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Pixes",
+      "bundleIdentifier": "dev.nyne.pixes",
+      "bundleID": "dev.nyne.pixes",
+      "developerName": "pixes-app",
+      "subtitle": "An unofficial client for browsing Pixiv artwork, letting you explore illustrations and artists from your iPhone. No tweaks or changes are documented…",
+      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.6\n• Bundle ID: dev.nyne.pixes\n• Size: 10 MB\n──────────\nAn unofficial client for browsing Pixiv artwork, letting you explore illustrations and artists from your iPhone. No tweaks or changes are documented for this build.",
+      "iconURL": "https://raw.githubusercontent.com/pixes-app/pixes/d838c553d3679b003c53ea456ef53f0f1db882a3/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
+      "icon": "https://raw.githubusercontent.com/pixes-app/pixes/d838c553d3679b003c53ea456ef53f0f1db882a3/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.2.3",
+          "date": "2026-07-12",
+          "downloadURL": "https://github.com/pixes-app/pixes/releases/download/v1.2.3/pixes-ios.ipa",
+          "size": 9594599,
+          "minOSVersion": "16.6",
+          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.6\n• Bundle ID: dev.nyne.pixes\n• Size: 10 MB\n──────────\nAn unofficial client for browsing Pixiv artwork, letting you explore illustrations and artists from your iPhone. No tweaks or changes are documented…"
+        }
+      ],
+      "version": "1.2.3",
+      "versionDate": "2026-07-12",
+      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.6\n• Bundle ID: dev.nyne.pixes\n• Size: 10 MB\n──────────\nAn unofficial client for browsing Pixiv artwork, letting you explore illustrations and artists from your iPhone. No tweaks or changes are documented…",
+      "downloadURL": "https://github.com/pixes-app/pixes/releases/download/v1.2.3/pixes-ios.ipa",
+      "size": 9594599,
+      "minOSVersion": "16.6",
+      "fullDate": "20260712000000",
+      "type": 1
+    }
+  ]
+}

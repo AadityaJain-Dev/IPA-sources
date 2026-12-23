@@ -1,0 +1,45 @@
+{
+  "name": "Termix-SSH",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-termix-ssh",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-termix-ssh.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-termix-ssh.png",
+  "website": "https://github.com/Termix-SSH",
+  "META": {
+    "repoName": "Termix-SSH",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-termix-ssh.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Termix",
+      "bundleIdentifier": "com.karmaa.termix",
+      "bundleID": "com.karmaa.termix",
+      "developerName": "Termix-SSH",
+      "subtitle": "Termix is an SSH client for iOS that can work on its own or sync with a Termix server. This build has no documented tweaks or changes.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (TermixWidgetsExtension, expo-sharing-extension)\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: com.karmaa.termix\n• Size: 57 MB\n──────────\nTermix is an SSH client for iOS that can work on its own or sync with a Termix server. This build has no documented tweaks or changes.",
+      "iconURL": "https://raw.githubusercontent.com/Termix-SSH/Mobile/c6f6c1e0a4230b2d8b27b18c9b93c775b5629491/assets/images/icon.png",
+      "icon": "https://raw.githubusercontent.com/Termix-SSH/Mobile/c6f6c1e0a4230b2d8b27b18c9b93c775b5629491/assets/images/icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.1.0",
+          "buildVersion": "133",
+          "date": "2026-11-21",
+          "downloadURL": "https://github.com/Termix-SSH/Mobile/releases/download/v2.1.0/termix_ios.ipa",
+          "size": 56987981,
+          "minOSVersion": "16.4",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (TermixWidgetsExtension, expo-sharing-extension)\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: com.karmaa.termix\n• Size: 57 MB\n──────────\nTermix is an SSH client for iOS that can work on its own or sync with a Termix server. This build has no documented tweaks or changes."
+        }
+      ],
+      "version": "2.1.0",
+      "versionDate": "2026-11-21",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (TermixWidgetsExtension, expo-sharing-extension)\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: com.karmaa.termix\n• Size: 57 MB\n──────────\nTermix is an SSH client for iOS that can work on its own or sync with a Termix server. This build has no documented tweaks or changes.",
+      "downloadURL": "https://github.com/Termix-SSH/Mobile/releases/download/v2.1.0/termix_ios.ipa",
+      "size": 56987981,
+      "minOSVersion": "16.4",
+      "fullDate": "20261121000000",
+      "type": 1
+    }
+  ]
+}

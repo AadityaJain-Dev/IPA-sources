@@ -1,0 +1,45 @@
+{
+  "name": "GopeedLab",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-gopeedlab",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-gopeedlab.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-gopeedlab.png",
+  "website": "https://github.com/GopeedLab",
+  "META": {
+    "repoName": "GopeedLab",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-gopeedlab.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Gopeed",
+      "bundleIdentifier": "com.gopeed.gopeed",
+      "bundleID": "com.gopeed.gopeed",
+      "developerName": "GopeedLab",
+      "subtitle": "Gopeed is a modern download manager that handles HTTP, BitTorrent and magnet links across platforms. This iOS build brings the same multi-protocol…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (GopeedLiveActivityExtension, ShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.gopeed.gopeed\n• Size: 41 MB\n──────────\nGopeed is a modern download manager that handles HTTP, BitTorrent and magnet links across platforms. This iOS build brings the same multi-protocol downloading to your phone with a clean, lightweight interface.",
+      "iconURL": "https://raw.githubusercontent.com/GopeedLab/gopeed/735e4cd58efe4dc58da7e0aa8596e081bcf9e81e/ui/flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "icon": "https://raw.githubusercontent.com/GopeedLab/gopeed/735e4cd58efe4dc58da7e0aa8596e081bcf9e81e/ui/flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "buildVersion": "5",
+          "date": "2026-11-25",
+          "downloadURL": "https://github.com/GopeedLab/gopeed/releases/download/v2.0.0/Gopeed-v2.0.0-ios.ipa",
+          "size": 41142054,
+          "minOSVersion": "14.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (GopeedLiveActivityExtension, ShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.gopeed.gopeed\n• Size: 41 MB\n──────────\nGopeed is a modern download manager that handles HTTP, BitTorrent and magnet links across platforms. This iOS build brings the same multi-protocol…"
+        }
+      ],
+      "version": "2.0.0",
+      "versionDate": "2026-11-25",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (GopeedLiveActivityExtension, ShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.gopeed.gopeed\n• Size: 41 MB\n──────────\nGopeed is a modern download manager that handles HTTP, BitTorrent and magnet links across platforms. This iOS build brings the same multi-protocol…",
+      "downloadURL": "https://github.com/GopeedLab/gopeed/releases/download/v2.0.0/Gopeed-v2.0.0-ios.ipa",
+      "size": 41142054,
+      "minOSVersion": "14.0",
+      "fullDate": "20261125000000",
+      "type": 1
+    }
+  ]
+}

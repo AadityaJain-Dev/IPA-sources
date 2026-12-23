@@ -1,0 +1,44 @@
+{
+  "name": "monal-im",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-monal-im",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-monal-im.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-monal-im.png",
+  "website": "https://github.com/monal-im",
+  "META": {
+    "repoName": "monal-im",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-monal-im.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Monal",
+      "bundleIdentifier": "G7YU7X7KRJ.SworIM",
+      "bundleID": "G7YU7X7KRJ.SworIM",
+      "developerName": "monal-im",
+      "subtitle": "Monal is an XMPP chat client with end-to-end encryption support, giving you a private messaging option that works with standard XMPP servers.",
+      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: G7YU7X7KRJ.SworIM\n• Size: 40 MB\n──────────\nMonal is an XMPP chat client with end-to-end encryption support, giving you a private messaging option that works with standard XMPP servers.",
+      "iconURL": "https://raw.githubusercontent.com/monal-im/Monal/27f4e04ca9aeec35108ce3b127cce956befdc74f/Monal/Images.xcassets/AppIcon.appiconset/Monal-ios_1024.png",
+      "icon": "https://raw.githubusercontent.com/monal-im/Monal/27f4e04ca9aeec35108ce3b127cce956befdc74f/Monal/Images.xcassets/AppIcon.appiconset/Monal-ios_1024.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "6.4.24",
+          "date": "2026-10-26",
+          "downloadURL": "https://github.com/monal-im/Monal/releases/download/Build_iOS_1102/Monal.ipa",
+          "size": 39970806,
+          "minOSVersion": "14.0",
+          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: G7YU7X7KRJ.SworIM\n• Size: 40 MB\n──────────\nMonal is an XMPP chat client with end-to-end encryption support, giving you a private messaging option that works with standard XMPP servers."
+        }
+      ],
+      "version": "6.4.24",
+      "versionDate": "2026-10-26",
+      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: G7YU7X7KRJ.SworIM\n• Size: 40 MB\n──────────\nMonal is an XMPP chat client with end-to-end encryption support, giving you a private messaging option that works with standard XMPP servers.",
+      "downloadURL": "https://github.com/monal-im/Monal/releases/download/Build_iOS_1102/Monal.ipa",
+      "size": 39970806,
+      "minOSVersion": "14.0",
+      "fullDate": "20261026000000",
+      "type": 1
+    }
+  ]
+}

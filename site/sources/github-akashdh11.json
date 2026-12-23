@@ -1,0 +1,44 @@
+{
+  "name": "akashdh11",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-akashdh11",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-akashdh11.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-akashdh11.jpg",
+  "website": "https://github.com/akashdh11",
+  "META": {
+    "repoName": "akashdh11",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-akashdh11.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "SkyStream",
+      "bundleIdentifier": "dev.akash.skystream",
+      "bundleID": "dev.akash.skystream",
+      "developerName": "akashdh11",
+      "subtitle": "SkyStream is a media player that streams from extensions you install yourself, and it ships with no sources, so you add your own before anything…",
+      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.6\n• Bundle ID: dev.akash.skystream\n• Size: 76 MB\n──────────\nSkyStream is a media player that streams from extensions you install yourself, and it ships with no sources, so you add your own before anything plays.",
+      "iconURL": "https://raw.githubusercontent.com/akashdh11/skystream/f5523ae07d729b579be30976df8783a0b98c4559/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
+      "icon": "https://raw.githubusercontent.com/akashdh11/skystream/f5523ae07d729b579be30976df8783a0b98c4559/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.9.0",
+          "date": "2026-10-17",
+          "downloadURL": "https://github.com/akashdh11/skystream/releases/download/v2.9.0/skystream-ios-unsigned-v2.9.0.ipa",
+          "size": 75949734,
+          "minOSVersion": "15.6",
+          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.6\n• Bundle ID: dev.akash.skystream\n• Size: 76 MB\n──────────\nSkyStream is a media player that streams from extensions you install yourself, and it ships with no sources, so you add your own before anything…"
+        }
+      ],
+      "version": "2.9.0",
+      "versionDate": "2026-10-17",
+      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.6\n• Bundle ID: dev.akash.skystream\n• Size: 76 MB\n──────────\nSkyStream is a media player that streams from extensions you install yourself, and it ships with no sources, so you add your own before anything…",
+      "downloadURL": "https://github.com/akashdh11/skystream/releases/download/v2.9.0/skystream-ios-unsigned-v2.9.0.ipa",
+      "size": 75949734,
+      "minOSVersion": "15.6",
+      "fullDate": "20261017000000",
+      "type": 1
+    }
+  ]
+}

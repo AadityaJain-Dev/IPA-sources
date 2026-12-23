@@ -1,0 +1,45 @@
+{
+  "name": "minh-ton",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-minh-ton",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-minh-ton.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-minh-ton.jpg",
+  "website": "https://github.com/minh-ton",
+  "META": {
+    "repoName": "minh-ton",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-minh-ton.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Reynard",
+      "bundleIdentifier": "com.minh-ton.Reynard",
+      "bundleID": "com.minh-ton.Reynard",
+      "developerName": "minh-ton",
+      "subtitle": "Reynard is a browser app for iOS. This build has been patched with sideload fixers so it installs and runs correctly through sideloading.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libEGL, libGLESv2, libfreebl3, libgkcodecs, liblgpllibs, libmozavcodec, libmozavutil, libmozglue, libmozinference, libnss3, libsoftokn3\n• Extensions: 2 (OpenIn, Reynard Helper)\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.minh-ton.Reynard\n• Size: 111 MB\n──────────\nReynard is a browser app for iOS. This build has been patched with sideload fixers so it installs and runs correctly through sideloading.",
+      "iconURL": "https://raw.githubusercontent.com/minh-ton/reynard-browser/742d8ed4171561c1bce77c068755a58c293adf80/browser/Reynard/Resources/Assets.xcassets/AppIcon.appiconset/icon.png",
+      "icon": "https://raw.githubusercontent.com/minh-ton/reynard-browser/742d8ed4171561c1bce77c068755a58c293adf80/browser/Reynard/Resources/Assets.xcassets/AppIcon.appiconset/icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.26.0",
+          "buildVersion": "a61e151",
+          "date": "2026-12-23",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.0/Reynard.ipa",
+          "size": 111340787,
+          "minOSVersion": "13.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libEGL, libGLESv2, libfreebl3, libgkcodecs, liblgpllibs, libmozavcodec, libmozavutil, libmozglue, libmozinference, libnss3, libsoftokn3\n• Extensions: 2 (OpenIn, Reynard Helper)\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.minh-ton.Reynard\n• Size: 111 MB\n──────────\nReynard is a browser app for iOS. This build has been patched with sideload fixers so it installs and runs correctly through sideloading."
+        }
+      ],
+      "version": "0.26.0",
+      "versionDate": "2026-12-23",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: libEGL, libGLESv2, libfreebl3, libgkcodecs, liblgpllibs, libmozavcodec, libmozavutil, libmozglue, libmozinference, libnss3, libsoftokn3\n• Extensions: 2 (OpenIn, Reynard Helper)\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.minh-ton.Reynard\n• Size: 111 MB\n──────────\nReynard is a browser app for iOS. This build has been patched with sideload fixers so it installs and runs correctly through sideloading.",
+      "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.0/Reynard.ipa",
+      "size": 111340787,
+      "minOSVersion": "13.0",
+      "fullDate": "20261223000000",
+      "type": 1
+    }
+  ]
+}

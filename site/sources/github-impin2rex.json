@@ -1,0 +1,45 @@
+{
+  "name": "impin2rex",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-impin2rex",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-impin2rex.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-impin2rex.png",
+  "website": "https://github.com/impin2rex",
+  "META": {
+    "repoName": "impin2rex",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-impin2rex.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Laya",
+      "bundleIdentifier": "com.music.laya",
+      "bundleID": "com.music.laya",
+      "developerName": "impin2rex",
+      "subtitle": "Laya is a music player that streams lossless audio from several services. This build has no documented tweaks or changes.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (LayaWidgets)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.music.laya\n• Size: 58 MB\n──────────\nLaya is a music player that streams lossless audio from several services. This build has no documented tweaks or changes.",
+      "iconURL": "https://raw.githubusercontent.com/impin2rex/Laya/484b1a97049e5ade05c6c372396e6e482fb1ff4b/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "icon": "https://raw.githubusercontent.com/impin2rex/Laya/484b1a97049e5ade05c6c372396e6e482fb1ff4b/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.10.1",
+          "buildVersion": "41",
+          "date": "2026-12-19",
+          "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.10.1/Laya-1.10.1-ios.ipa",
+          "size": 58150512,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (LayaWidgets)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.music.laya\n• Size: 58 MB\n──────────\nLaya is a music player that streams lossless audio from several services. This build has no documented tweaks or changes."
+        }
+      ],
+      "version": "1.10.1",
+      "versionDate": "2026-12-19",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (LayaWidgets)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.music.laya\n• Size: 58 MB\n──────────\nLaya is a music player that streams lossless audio from several services. This build has no documented tweaks or changes.",
+      "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.10.1/Laya-1.10.1-ios.ipa",
+      "size": 58150512,
+      "minOSVersion": "16.0",
+      "fullDate": "20261219000000",
+      "type": 1
+    }
+  ]
+}

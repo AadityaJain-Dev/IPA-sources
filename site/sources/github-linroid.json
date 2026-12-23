@@ -1,0 +1,45 @@
+{
+  "name": "linroid",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-linroid",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-linroid.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-linroid.jpg",
+  "website": "https://github.com/linroid",
+  "META": {
+    "repoName": "linroid",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-linroid.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Ketch",
+      "bundleIdentifier": "com.linroid.ketch.app",
+      "bundleID": "com.linroid.ketch.app",
+      "developerName": "linroid",
+      "subtitle": "Ketch is a download manager that handles web, FTP, WebDAV and torrent links, and lets you manage downloads running on your other devices from one…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.linroid.ketch.app\n• Size: 30 MB\n──────────\nKetch is a download manager that handles web, FTP, WebDAV and torrent links, and lets you manage downloads running on your other devices from one place.",
+      "iconURL": "https://raw.githubusercontent.com/linroid/Ketch/ca3b6601a137dc35b4e1b2a8c52354042273dc75/app/ios/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "icon": "https://raw.githubusercontent.com/linroid/Ketch/ca3b6601a137dc35b4e1b2a8c52354042273dc75/app/ios/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.10.5",
+          "buildVersion": "66",
+          "date": "2026-11-14",
+          "downloadURL": "https://github.com/linroid/Ketch/releases/download/v0.10.5/ketch-ios-0.10.5.ipa",
+          "size": 29921372,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.linroid.ketch.app\n• Size: 30 MB\n──────────\nKetch is a download manager that handles web, FTP, WebDAV and torrent links, and lets you manage downloads running on your other devices from one…"
+        }
+      ],
+      "version": "0.10.5",
+      "versionDate": "2026-11-14",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.linroid.ketch.app\n• Size: 30 MB\n──────────\nKetch is a download manager that handles web, FTP, WebDAV and torrent links, and lets you manage downloads running on your other devices from one…",
+      "downloadURL": "https://github.com/linroid/Ketch/releases/download/v0.10.5/ketch-ios-0.10.5.ipa",
+      "size": 29921372,
+      "minOSVersion": "15.0",
+      "fullDate": "20261114000000",
+      "type": 1
+    }
+  ]
+}

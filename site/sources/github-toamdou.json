@@ -1,0 +1,44 @@
+{
+  "name": "toamdou",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-toamdou",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-toamdou.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-toamdou.jpg",
+  "website": "https://github.com/toamdou",
+  "META": {
+    "repoName": "toamdou",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-toamdou.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "TiebaLite",
+      "bundleIdentifier": "com.tiebalite.app",
+      "bundleID": "com.tiebalite.app",
+      "developerName": "toamdou",
+      "subtitle": "TiebaLite is a native client for browsing Baidu Tieba forums, with sign-in support and filtering options. It is in Chinese and can browse and read…",
+      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 17.0\n• Bundle ID: com.tiebalite.app\n• Size: 5 MB\n──────────\nTiebaLite is a native client for browsing Baidu Tieba forums, with sign-in support and filtering options. It is in Chinese and can browse and read content but cannot post.",
+      "iconURL": "https://raw.githubusercontent.com/toamdou/TiebaLite-IOS/bc180fc5184a07fad08ce6e9d1c0abfad6a9afdc/TiebaLite/Images.xcassets/AppIcon.appiconset/icon-1024.png",
+      "icon": "https://raw.githubusercontent.com/toamdou/TiebaLite-IOS/bc180fc5184a07fad08ce6e9d1c0abfad6a9afdc/TiebaLite/Images.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.2.0",
+          "date": "2026-10-22",
+          "downloadURL": "https://github.com/toamdou/TiebaLite-IOS/releases/download/v2.2.0/TiebaLite-v2.2.0.ipa",
+          "size": 4560839,
+          "minOSVersion": "17.0",
+          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 17.0\n• Bundle ID: com.tiebalite.app\n• Size: 5 MB\n──────────\nTiebaLite is a native client for browsing Baidu Tieba forums, with sign-in support and filtering options. It is in Chinese and can browse and read…"
+        }
+      ],
+      "version": "2.2.0",
+      "versionDate": "2026-10-22",
+      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 17.0\n• Bundle ID: com.tiebalite.app\n• Size: 5 MB\n──────────\nTiebaLite is a native client for browsing Baidu Tieba forums, with sign-in support and filtering options. It is in Chinese and can browse and read…",
+      "downloadURL": "https://github.com/toamdou/TiebaLite-IOS/releases/download/v2.2.0/TiebaLite-v2.2.0.ipa",
+      "size": 4560839,
+      "minOSVersion": "17.0",
+      "fullDate": "20261022000000",
+      "type": 1
+    }
+  ]
+}

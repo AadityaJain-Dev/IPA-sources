@@ -1,0 +1,45 @@
+{
+  "name": "off-grid-ai",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-off-grid-ai",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-off-grid-ai.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-off-grid-ai.png",
+  "website": "https://github.com/off-grid-ai",
+  "META": {
+    "repoName": "off-grid-ai",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-off-grid-ai.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Off Grid AI",
+      "bundleIdentifier": "ai.offgridmobile",
+      "bundleID": "ai.offgridmobile",
+      "developerName": "off-grid-ai",
+      "subtitle": "Off Grid AI runs chat, speech, vision, and image generation entirely on your device using local AI models, so nothing needs to leave your phone.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 3 (BundledModelDownloader, ImproveShare, OffgridVaultAutofill)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: ai.offgridmobile\n• Size: 134 MB\n──────────\nOff Grid AI runs chat, speech, vision, and image generation entirely on your device using local AI models, so nothing needs to leave your phone.",
+      "iconURL": "https://raw.githubusercontent.com/off-grid-ai/OGAM/8ec6f408f458b7a110522ac5c7639bafaba9c14b/ios/OffgridMobile/Images.xcassets/AppIcon.appiconset/icon-1024.png",
+      "icon": "https://raw.githubusercontent.com/off-grid-ai/OGAM/8ec6f408f458b7a110522ac5c7639bafaba9c14b/ios/OffgridMobile/Images.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.0.136",
+          "buildVersion": "1797798800",
+          "date": "2026-12-20",
+          "downloadURL": "https://github.com/off-grid-ai/OGAM/releases/download/v0.0.136/OffgridMobile-0.0.136-beta.4.ipa",
+          "size": 134086557,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 3 (BundledModelDownloader, ImproveShare, OffgridVaultAutofill)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: ai.offgridmobile\n• Size: 134 MB\n──────────\nOff Grid AI runs chat, speech, vision, and image generation entirely on your device using local AI models, so nothing needs to leave your phone."
+        }
+      ],
+      "version": "0.0.136",
+      "versionDate": "2026-12-20",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 3 (BundledModelDownloader, ImproveShare, OffgridVaultAutofill)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: ai.offgridmobile\n• Size: 134 MB\n──────────\nOff Grid AI runs chat, speech, vision, and image generation entirely on your device using local AI models, so nothing needs to leave your phone.",
+      "downloadURL": "https://github.com/off-grid-ai/OGAM/releases/download/v0.0.136/OffgridMobile-0.0.136-beta.4.ipa",
+      "size": 134086557,
+      "minOSVersion": "17.0",
+      "fullDate": "20261220000000",
+      "type": 1
+    }
+  ]
+}

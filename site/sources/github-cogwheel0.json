@@ -1,0 +1,45 @@
+{
+  "name": "cogwheel0",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-cogwheel0",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-cogwheel0.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-cogwheel0.png",
+  "website": "https://github.com/cogwheel0",
+  "META": {
+    "repoName": "cogwheel0",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-cogwheel0.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Conduit",
+      "bundleIdentifier": "app.cogwheel.conduit",
+      "bundleID": "app.cogwheel.conduit",
+      "developerName": "cogwheel0",
+      "subtitle": "A client for connecting to your own AI chat servers, including Open WebUI, LibreChat, and Ollama. It lets you chat with self-hosted models through…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 3 (ConduitWidgetExtension, NotificationService, ShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: app.cogwheel.conduit\n• Size: 59 MB\n──────────\nA client for connecting to your own AI chat servers, including Open WebUI, LibreChat, and Ollama. It lets you chat with self-hosted models through the server you point it at.",
+      "iconURL": "https://raw.githubusercontent.com/cogwheel0/conduit/213376a386d994d561f856c859eeea4070e62e9d/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
+      "icon": "https://raw.githubusercontent.com/cogwheel0/conduit/213376a386d994d561f856c859eeea4070e62e9d/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "4.3.5",
+          "buildVersion": "160",
+          "date": "2026-12-21",
+          "downloadURL": "https://github.com/cogwheel0/conduit/releases/download/v4.3.5/conduit.ipa",
+          "size": 59348952,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 3 (ConduitWidgetExtension, NotificationService, ShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: app.cogwheel.conduit\n• Size: 59 MB\n──────────\nA client for connecting to your own AI chat servers, including Open WebUI, LibreChat, and Ollama. It lets you chat with self-hosted models through…"
+        }
+      ],
+      "version": "4.3.5",
+      "versionDate": "2026-12-21",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 3 (ConduitWidgetExtension, NotificationService, ShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: app.cogwheel.conduit\n• Size: 59 MB\n──────────\nA client for connecting to your own AI chat servers, including Open WebUI, LibreChat, and Ollama. It lets you chat with self-hosted models through…",
+      "downloadURL": "https://github.com/cogwheel0/conduit/releases/download/v4.3.5/conduit.ipa",
+      "size": 59348952,
+      "minOSVersion": "16.0",
+      "fullDate": "20261221000000",
+      "type": 1
+    }
+  ]
+}

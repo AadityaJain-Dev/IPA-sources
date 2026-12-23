@@ -1,0 +1,45 @@
+{
+  "name": "justshivv",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-justshivv",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-justshivv.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-justshivv.jpg",
+  "website": "https://github.com/justshivv",
+  "META": {
+    "repoName": "justshivv",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-justshivv.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "NepTune",
+      "bundleIdentifier": "com.opentune.ios",
+      "bundleID": "com.opentune.ios",
+      "developerName": "justshivv",
+      "subtitle": "NepTune is a music player that streams from YouTube Music, with synced lyrics, background playback and themes.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.opentune.ios\n• Size: 1 MB\n──────────\nNepTune is a music player that streams from YouTube Music, with synced lyrics, background playback and themes.",
+      "iconURL": "https://raw.githubusercontent.com/justshivv/Opentune/af9ea0b06671903f01df0b51da3c4b432fc756fd/ios/OpenTune/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "icon": "https://raw.githubusercontent.com/justshivv/Opentune/af9ea0b06671903f01df0b51da3c4b432fc756fd/ios/OpenTune/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "buildVersion": "48",
+          "date": "2026-12-09",
+          "downloadURL": "https://github.com/justshivv/Opentune/releases/download/v1.2.0/NepTune-iOS-v1.2.0-unsigned.ipa",
+          "size": 1289204,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.opentune.ios\n• Size: 1 MB\n──────────\nNepTune is a music player that streams from YouTube Music, with synced lyrics, background playback and themes."
+        }
+      ],
+      "version": "1.2.0",
+      "versionDate": "2026-12-09",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.opentune.ios\n• Size: 1 MB\n──────────\nNepTune is a music player that streams from YouTube Music, with synced lyrics, background playback and themes.",
+      "downloadURL": "https://github.com/justshivv/Opentune/releases/download/v1.2.0/NepTune-iOS-v1.2.0-unsigned.ipa",
+      "size": 1289204,
+      "minOSVersion": "16.0",
+      "fullDate": "20261209000000",
+      "type": 1
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "ossappscollective",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-ossappscollective",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-ossappscollective.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-ossappscollective.png",
+  "website": "https://github.com/ossappscollective",
+  "META": {
+    "repoName": "ossappscollective",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-ossappscollective.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "OSS Weather",
+      "bundleIdentifier": "com.akylas.weather",
+      "bundleID": "com.akylas.weather",
+      "developerName": "ossappscollective",
+      "subtitle": "OSS Weather is a weather app offering detailed hourly and daily forecasts pulled from several providers. This build is a clean, unmodified release…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.akylas.weather\n• Size: 28 MB\n──────────\nOSS Weather is a weather app offering detailed hourly and daily forecasts pulled from several providers. This build is a clean, unmodified release with no tweaks or changes.",
+      "iconURL": "https://raw.githubusercontent.com/ossappscollective/oss-weather/a8927f0ca2c7760731101838c62fcd2213242da5/App_Resources/iOS/Assets.xcassets/AppIcon.appiconset/iTunesArtwork@2x.png",
+      "icon": "https://raw.githubusercontent.com/ossappscollective/oss-weather/a8927f0ca2c7760731101838c62fcd2213242da5/App_Resources/iOS/Assets.xcassets/AppIcon.appiconset/iTunesArtwork@2x.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "3.03.1",
+          "buildVersion": "172",
+          "date": "2026-12-14",
+          "downloadURL": "https://github.com/ossappscollective/oss-weather/releases/download/ios/alpha/3.03.1/172/ossweather.ipa",
+          "size": 27575878,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.akylas.weather\n• Size: 28 MB\n──────────\nOSS Weather is a weather app offering detailed hourly and daily forecasts pulled from several providers. This build is a clean, unmodified release…"
+        }
+      ],
+      "version": "3.03.1",
+      "versionDate": "2026-12-14",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.akylas.weather\n• Size: 28 MB\n──────────\nOSS Weather is a weather app offering detailed hourly and daily forecasts pulled from several providers. This build is a clean, unmodified release…",
+      "downloadURL": "https://github.com/ossappscollective/oss-weather/releases/download/ios/alpha/3.03.1/172/ossweather.ipa",
+      "size": 27575878,
+      "minOSVersion": "17.0",
+      "fullDate": "20261214000000",
+      "type": 1
+    }
+  ]
+}

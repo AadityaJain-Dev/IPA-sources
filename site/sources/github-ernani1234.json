@@ -1,0 +1,45 @@
+{
+  "name": "Ernani1234",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-ernani1234",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-ernani1234.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-ernani1234.jpg",
+  "website": "https://github.com/Ernani1234",
+  "META": {
+    "repoName": "Ernani1234",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-ernani1234.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Musike",
+      "bundleIdentifier": "app.musike.ios",
+      "bundleID": "app.musike.ios",
+      "developerName": "Ernani1234",
+      "subtitle": "Musike is a music player that streams from YouTube Music's catalogue, with albums, playlists and background audio, and no account required. This…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: app.musike.ios\n• Size: 1 MB\n──────────\nMusike is a music player that streams from YouTube Music's catalogue, with albums, playlists and background audio, and no account required. This build is unmodified.",
+      "iconURL": "https://raw.githubusercontent.com/Ernani1234/musike/162926c3578b3babbc2944bd2c93f0ae6ecd3e8f/mobile/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
+      "icon": "https://raw.githubusercontent.com/Ernani1234/musike/162926c3578b3babbc2944bd2c93f0ae6ecd3e8f/mobile/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.6.0",
+          "buildVersion": "10600",
+          "date": "2026-12-02",
+          "downloadURL": "https://github.com/Ernani1234/musike/releases/download/v1.6.0/Musike-Setup-1.6.0-iOS.ipa",
+          "size": 1131310,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: app.musike.ios\n• Size: 1 MB\n──────────\nMusike is a music player that streams from YouTube Music's catalogue, with albums, playlists and background audio, and no account required. This…"
+        }
+      ],
+      "version": "1.6.0",
+      "versionDate": "2026-12-02",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: app.musike.ios\n• Size: 1 MB\n──────────\nMusike is a music player that streams from YouTube Music's catalogue, with albums, playlists and background audio, and no account required. This…",
+      "downloadURL": "https://github.com/Ernani1234/musike/releases/download/v1.6.0/Musike-Setup-1.6.0-iOS.ipa",
+      "size": 1131310,
+      "minOSVersion": "15.0",
+      "fullDate": "20261202000000",
+      "type": 1
+    }
+  ]
+}

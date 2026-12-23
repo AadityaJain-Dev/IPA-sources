@@ -1,0 +1,45 @@
+{
+  "name": "OnionBrowser",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-onionbrowser",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-onionbrowser.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-onionbrowser.png",
+  "website": "https://github.com/OnionBrowser",
+  "META": {
+    "repoName": "OnionBrowser",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-onionbrowser.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Onion Browser",
+      "bundleIdentifier": "com.miketigas.OnionBrowser",
+      "bundleID": "com.miketigas.OnionBrowser",
+      "developerName": "OnionBrowser",
+      "subtitle": "Onion Browser is a privacy-focused web browser that routes your traffic through the Tor network via Orbot, helping mask your IP address and bypass…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.miketigas.OnionBrowser\n• Size: 36 MB\n──────────\nOnion Browser is a privacy-focused web browser that routes your traffic through the Tor network via Orbot, helping mask your IP address and bypass censorship. This build is unmodified.",
+      "iconURL": "https://raw.githubusercontent.com/OnionBrowser/OnionBrowser/5d00b3f9ab8fb9f7f49ffb796b418dbb901a8315/misc/appicon.png",
+      "icon": "https://raw.githubusercontent.com/OnionBrowser/OnionBrowser/5d00b3f9ab8fb9f7f49ffb796b418dbb901a8315/misc/appicon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "3.5.0",
+          "buildVersion": "16.508637585",
+          "date": "2026-12-04",
+          "downloadURL": "https://github.com/OnionBrowser/OnionBrowser/releases/download/v3.5.0/OnionBrowser.ipa",
+          "size": 36397930,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.miketigas.OnionBrowser\n• Size: 36 MB\n──────────\nOnion Browser is a privacy-focused web browser that routes your traffic through the Tor network via Orbot, helping mask your IP address and bypass…"
+        }
+      ],
+      "version": "3.5.0",
+      "versionDate": "2026-12-04",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.miketigas.OnionBrowser\n• Size: 36 MB\n──────────\nOnion Browser is a privacy-focused web browser that routes your traffic through the Tor network via Orbot, helping mask your IP address and bypass…",
+      "downloadURL": "https://github.com/OnionBrowser/OnionBrowser/releases/download/v3.5.0/OnionBrowser.ipa",
+      "size": 36397930,
+      "minOSVersion": "15.0",
+      "fullDate": "20261204000000",
+      "type": 1
+    }
+  ]
+}

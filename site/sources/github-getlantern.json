@@ -1,0 +1,45 @@
+{
+  "name": "getlantern",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-getlantern",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-getlantern.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-getlantern.png",
+  "website": "https://github.com/getlantern",
+  "META": {
+    "repoName": "getlantern",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-getlantern.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Lantern",
+      "bundleIdentifier": "org.getlantern.lantern",
+      "bundleID": "org.getlantern.lantern",
+      "developerName": "getlantern",
+      "subtitle": "Lantern is a VPN built for bypassing censorship and keeping your connection private. This build offers the same core functionality with no…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (LanternWidget, Tunnel)\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: org.getlantern.lantern\n• Size: 93 MB\n──────────\nLantern is a VPN built for bypassing censorship and keeping your connection private. This build offers the same core functionality with no documented tweaks or changes.",
+      "iconURL": "https://raw.githubusercontent.com/getlantern/lantern/3a90e59bdfb357ce0861c7395856a627d4b843f7/ios/Runner/Assets.xcassets/AppIcon.appiconset/ItunesArtwork@2x.png",
+      "icon": "https://raw.githubusercontent.com/getlantern/lantern/3a90e59bdfb357ce0861c7395856a627d4b843f7/ios/Runner/Assets.xcassets/AppIcon.appiconset/ItunesArtwork@2x.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "11.0.1",
+          "buildVersion": "1030",
+          "date": "2026-12-17",
+          "downloadURL": "https://github.com/getlantern/lantern/releases/download/v11.0.1/lantern-installer.ipa",
+          "size": 92688162,
+          "minOSVersion": "15.6",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (LanternWidget, Tunnel)\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: org.getlantern.lantern\n• Size: 93 MB\n──────────\nLantern is a VPN built for bypassing censorship and keeping your connection private. This build offers the same core functionality with no…"
+        }
+      ],
+      "version": "11.0.1",
+      "versionDate": "2026-12-17",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (LanternWidget, Tunnel)\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: org.getlantern.lantern\n• Size: 93 MB\n──────────\nLantern is a VPN built for bypassing censorship and keeping your connection private. This build offers the same core functionality with no…",
+      "downloadURL": "https://github.com/getlantern/lantern/releases/download/v11.0.1/lantern-installer.ipa",
+      "size": 92688162,
+      "minOSVersion": "15.6",
+      "fullDate": "20261217000000",
+      "type": 1
+    }
+  ]
+}

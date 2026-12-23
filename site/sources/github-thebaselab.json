@@ -1,0 +1,45 @@
+{
+  "name": "thebaselab",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-thebaselab",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-thebaselab.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-thebaselab.png",
+  "website": "https://github.com/thebaselab",
+  "META": {
+    "repoName": "thebaselab",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-thebaselab.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Code App",
+      "bundleIdentifier": "thebaselab.VS-Code",
+      "bundleID": "thebaselab.VS-Code",
+      "developerName": "thebaselab",
+      "subtitle": "CodeApp is a desktop-class code editor for iPad with support for multiple programming languages and a full editing workspace. This build is the…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (extension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: thebaselab.VS-Code\n• Size: 387 MB\n──────────\nCodeApp is a desktop-class code editor for iPad with support for multiple programming languages and a full editing workspace. This build is the standard release with no documented modifications.",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/thebaselab.VS-Code.png",
+      "icon": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/thebaselab.VS-Code.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.12.4",
+          "buildVersion": "336",
+          "date": "2026-11-23",
+          "downloadURL": "https://github.com/thebaselab/codeapp/releases/download/1.12.4/Code.ipa",
+          "size": 386723038,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (extension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: thebaselab.VS-Code\n• Size: 387 MB\n──────────\nCodeApp is a desktop-class code editor for iPad with support for multiple programming languages and a full editing workspace. This build is the…"
+        }
+      ],
+      "version": "1.12.4",
+      "versionDate": "2026-11-23",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (extension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: thebaselab.VS-Code\n• Size: 387 MB\n──────────\nCodeApp is a desktop-class code editor for iPad with support for multiple programming languages and a full editing workspace. This build is the…",
+      "downloadURL": "https://github.com/thebaselab/codeapp/releases/download/1.12.4/Code.ipa",
+      "size": 386723038,
+      "minOSVersion": "16.0",
+      "fullDate": "20261123000000",
+      "type": 1
+    }
+  ]
+}

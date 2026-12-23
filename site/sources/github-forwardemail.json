@@ -1,0 +1,45 @@
+{
+  "name": "forwardemail",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-forwardemail",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-forwardemail.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-forwardemail.png",
+  "website": "https://github.com/forwardemail",
+  "META": {
+    "repoName": "forwardemail",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-forwardemail.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Forward Email",
+      "bundleIdentifier": "net.forwardemail.mail",
+      "bundleID": "net.forwardemail.mail",
+      "developerName": "forwardemail",
+      "subtitle": "An email, calendar and contacts client built for Forward Email accounts, keeping your mail, events and address book in one place.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: net.forwardemail.mail\n• Size: 13 MB\n──────────\nAn email, calendar and contacts client built for Forward Email accounts, keeping your mail, events and address book in one place.",
+      "iconURL": "https://raw.githubusercontent.com/forwardemail/mail.forwardemail.net/e69b5ab57147f39181705c17b4cfc445cd5b91f5/public/icons/icon-512.png",
+      "icon": "https://raw.githubusercontent.com/forwardemail/mail.forwardemail.net/e69b5ab57147f39181705c17b4cfc445cd5b91f5/public/icons/icon-512.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.2.7",
+          "buildVersion": "246.2",
+          "date": "2026-12-10",
+          "downloadURL": "https://github.com/forwardemail/mail.forwardemail.net/releases/download/v1.2.7/forwardemail-mail_1.2.7_ios.ipa",
+          "size": 13186521,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: net.forwardemail.mail\n• Size: 13 MB\n──────────\nAn email, calendar and contacts client built for Forward Email accounts, keeping your mail, events and address book in one place."
+        }
+      ],
+      "version": "1.2.7",
+      "versionDate": "2026-12-10",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: net.forwardemail.mail\n• Size: 13 MB\n──────────\nAn email, calendar and contacts client built for Forward Email accounts, keeping your mail, events and address book in one place.",
+      "downloadURL": "https://github.com/forwardemail/mail.forwardemail.net/releases/download/v1.2.7/forwardemail-mail_1.2.7_ios.ipa",
+      "size": 13186521,
+      "minOSVersion": "16.0",
+      "fullDate": "20261210000000",
+      "type": 1
+    }
+  ]
+}

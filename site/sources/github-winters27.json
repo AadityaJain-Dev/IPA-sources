@@ -1,0 +1,45 @@
+{
+  "name": "winters27",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-winters27",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-winters27.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-winters27.png",
+  "website": "https://github.com/winters27",
+  "META": {
+    "repoName": "winters27",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-winters27.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Octo",
+      "bundleIdentifier": "app.winters.octo",
+      "bundleID": "app.winters.octo",
+      "developerName": "winters27",
+      "subtitle": "Octo is a music player for your own Octo server, letting you search, stream, and keep songs as files on that server.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (OctoShare, OctoWidgets)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: app.winters.octo\n• Size: 27 MB\n──────────\nOcto is a music player for your own Octo server, letting you search, stream, and keep songs as files on that server.",
+      "iconURL": "https://raw.githubusercontent.com/winters27/octo/76cee2d99be06902e4d90c1bd0e3fe240b9acb40/Assets/octo_logo.png",
+      "icon": "https://raw.githubusercontent.com/winters27/octo/76cee2d99be06902e4d90c1bd0e3fe240b9acb40/Assets/octo_logo.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.18.0",
+          "buildVersion": "21",
+          "date": "2026-12-19",
+          "downloadURL": "https://github.com/winters27/octo/releases/download/ios-v1.18.0/Octo-1.18.0-iPhone.ipa",
+          "size": 26668513,
+          "minOSVersion": "26.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (OctoShare, OctoWidgets)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: app.winters.octo\n• Size: 27 MB\n──────────\nOcto is a music player for your own Octo server, letting you search, stream, and keep songs as files on that server."
+        }
+      ],
+      "version": "1.18.0",
+      "versionDate": "2026-12-19",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (OctoShare, OctoWidgets)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: app.winters.octo\n• Size: 27 MB\n──────────\nOcto is a music player for your own Octo server, letting you search, stream, and keep songs as files on that server.",
+      "downloadURL": "https://github.com/winters27/octo/releases/download/ios-v1.18.0/Octo-1.18.0-iPhone.ipa",
+      "size": 26668513,
+      "minOSVersion": "26.0",
+      "fullDate": "20261219000000",
+      "type": 1
+    }
+  ]
+}

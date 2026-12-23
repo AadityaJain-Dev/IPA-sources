@@ -1,0 +1,45 @@
+{
+  "name": "Vito0912",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-vito0912",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-vito0912.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-vito0912.png",
+  "website": "https://github.com/Vito0912",
+  "META": {
+    "repoName": "Vito0912",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-vito0912.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Yaabsa",
+      "bundleIdentifier": "de.vito0912.yaabsa",
+      "bundleID": "de.vito0912.yaabsa",
+      "developerName": "Vito0912",
+      "subtitle": "Yaabsa is an unofficial client for connecting to your own Audiobookshelf server to stream and listen to audiobooks and podcasts.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: de.vito0912.yaabsa\n• Size: 25 MB\n──────────\nYaabsa is an unofficial client for connecting to your own Audiobookshelf server to stream and listen to audiobooks and podcasts.",
+      "iconURL": "https://raw.githubusercontent.com/Vito0912/yaabsa/fe54efa9595c27b0d36a34b7e5edaf29718edd97/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "icon": "https://raw.githubusercontent.com/Vito0912/yaabsa/fe54efa9595c27b0d36a34b7e5edaf29718edd97/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.19.0",
+          "buildVersion": "177",
+          "date": "2026-12-12",
+          "downloadURL": "https://github.com/Vito0912/yaabsa/releases/download/v1.19.0/ios-sideload-build-yaabsa_v1.19.0_unsigned.ipa",
+          "size": 25149087,
+          "minOSVersion": "15.6",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: de.vito0912.yaabsa\n• Size: 25 MB\n──────────\nYaabsa is an unofficial client for connecting to your own Audiobookshelf server to stream and listen to audiobooks and podcasts."
+        }
+      ],
+      "version": "1.19.0",
+      "versionDate": "2026-12-12",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: de.vito0912.yaabsa\n• Size: 25 MB\n──────────\nYaabsa is an unofficial client for connecting to your own Audiobookshelf server to stream and listen to audiobooks and podcasts.",
+      "downloadURL": "https://github.com/Vito0912/yaabsa/releases/download/v1.19.0/ios-sideload-build-yaabsa_v1.19.0_unsigned.ipa",
+      "size": 25149087,
+      "minOSVersion": "15.6",
+      "fullDate": "20261212000000",
+      "type": 1
+    }
+  ]
+}

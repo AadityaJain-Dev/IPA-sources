@@ -1,0 +1,45 @@
+{
+  "name": "Amar-D3V",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-amar-d3v",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-amar-d3v.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-amar-d3v.jpg",
+  "website": "https://github.com/Amar-D3V",
+  "META": {
+    "repoName": "Amar-D3V",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-amar-d3v.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "EspressU",
+      "bundleIdentifier": "dev.espressu.EspressU",
+      "bundleID": "dev.espressu.EspressU",
+      "developerName": "Amar-D3V",
+      "subtitle": "EspressU is a Wii U emulator for iPhone and iPad that lets you play your own Wii U games on mobile. It requires JIT support to run.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (StikJITHelper)\n• Devices: iPhone, iPad · Minimum iOS 17.4\n• Installs as: dev.espressu.EspressU\n• Size: 30 MB\n──────────\nEspressU is a Wii U emulator for iPhone and iPad that lets you play your own Wii U games on mobile. It requires JIT support to run.",
+      "iconURL": "https://raw.githubusercontent.com/Amar-D3V/EspressU-Emu/f488388599fc017306312dfad87f78c29bc21732/src/ios/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "icon": "https://raw.githubusercontent.com/Amar-D3V/EspressU-Emu/f488388599fc017306312dfad87f78c29bc21732/src/ios/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.6",
+          "buildVersion": "1",
+          "date": "2026-12-10",
+          "downloadURL": "https://github.com/Amar-D3V/EspressU-Emu/releases/download/v1.6/EspressU-v1.6.ipa",
+          "size": 30053485,
+          "minOSVersion": "17.4",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (StikJITHelper)\n• Devices: iPhone, iPad · Minimum iOS 17.4\n• Installs as: dev.espressu.EspressU\n• Size: 30 MB\n──────────\nEspressU is a Wii U emulator for iPhone and iPad that lets you play your own Wii U games on mobile. It requires JIT support to run."
+        }
+      ],
+      "version": "1.6",
+      "versionDate": "2026-12-10",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (StikJITHelper)\n• Devices: iPhone, iPad · Minimum iOS 17.4\n• Installs as: dev.espressu.EspressU\n• Size: 30 MB\n──────────\nEspressU is a Wii U emulator for iPhone and iPad that lets you play your own Wii U games on mobile. It requires JIT support to run.",
+      "downloadURL": "https://github.com/Amar-D3V/EspressU-Emu/releases/download/v1.6/EspressU-v1.6.ipa",
+      "size": 30053485,
+      "minOSVersion": "17.4",
+      "fullDate": "20261210000000",
+      "type": 1
+    }
+  ]
+}

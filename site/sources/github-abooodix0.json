@@ -17,7 +17,7 @@
       "bundleID": "com.research.metricmeasurement-poc",
       "developerName": "abooodix0",
       "subtitle": "MetricMeasurement is a CocoaTop-style process monitor for iPhone that shows live device-wide CPU and RAM usage alongside process snapshots from…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 26.0\n• Installs as: com.research.metricmeasurement-poc\n• Size: 1 MB\n──────────\nMetricMeasurement is a CocoaTop-style process monitor for iPhone that shows live device-wide CPU and RAM usage alongside process snapshots from performance traces. You can inspect memory, CPU time, thread states, and I/O counters, and share the latest trace.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 26.0\n• Installs as: com.research.metricmeasurement-poc\n• Size: 1 MB\n──────────\nMetricMeasurement is a CocoaTop-style process monitor for iPhone that shows live device-wide CPU and RAM usage alongside process snapshots from performance traces. You can inspect memory, CPU time, thread states, and I/O counters, and share the latest trace.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MetricMeasurement/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MetricMeasurement/icon.webp",
       "tintColor": "000000",

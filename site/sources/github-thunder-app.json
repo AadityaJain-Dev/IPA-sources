@@ -1,0 +1,45 @@
+{
+  "name": "thunder-app",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-thunder-app",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-thunder-app.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-thunder-app.png",
+  "website": "https://github.com/thunder-app",
+  "META": {
+    "repoName": "thunder-app",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-thunder-app.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Thunder",
+      "bundleIdentifier": "com.hjiangsu.thunder",
+      "bundleID": "com.hjiangsu.thunder",
+      "developerName": "thunder-app",
+      "subtitle": "Thunder is a client for browsing and posting on Lemmy and PieFed communities, giving you a native way to read feeds, comment, and vote across the…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (Open In Thunder)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.hjiangsu.thunder\n• Size: 36 MB\n──────────\nThunder is a client for browsing and posting on Lemmy and PieFed communities, giving you a native way to read feeds, comment, and vote across the federated network. No tweaks or modifications are documented for this build.",
+      "iconURL": "https://raw.githubusercontent.com/thunder-app/thunder/5de6adb5c333f8787d47e9c6e936e8bcbeda5a43/fastlane/metadata/android/en-US/images/icon.png",
+      "icon": "https://raw.githubusercontent.com/thunder-app/thunder/5de6adb5c333f8787d47e9c6e936e8bcbeda5a43/fastlane/metadata/android/en-US/images/icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.9.0",
+          "buildVersion": "102",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/thunder-app/thunder/releases/download/0.9.0/thunder-v0.9.0.ipa",
+          "size": 36424620,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (Open In Thunder)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.hjiangsu.thunder\n• Size: 36 MB\n──────────\nThunder is a client for browsing and posting on Lemmy and PieFed communities, giving you a native way to read feeds, comment, and vote across the…"
+        }
+      ],
+      "version": "0.9.0",
+      "versionDate": "2026-12-22",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (Open In Thunder)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.hjiangsu.thunder\n• Size: 36 MB\n──────────\nThunder is a client for browsing and posting on Lemmy and PieFed communities, giving you a native way to read feeds, comment, and vote across the…",
+      "downloadURL": "https://github.com/thunder-app/thunder/releases/download/0.9.0/thunder-v0.9.0.ipa",
+      "size": 36424620,
+      "minOSVersion": "15.0",
+      "fullDate": "20261222000000",
+      "type": 1
+    }
+  ]
+}

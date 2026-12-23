@@ -1,0 +1,44 @@
+{
+  "name": "ryanbr",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-ryanbr",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-ryanbr.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-ryanbr.png",
+  "website": "https://github.com/ryanbr",
+  "META": {
+    "repoName": "ryanbr",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-ryanbr.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "NOOP",
+      "bundleIdentifier": "com.noopapp.noop",
+      "bundleID": "com.noopapp.noop",
+      "developerName": "ryanbr",
+      "subtitle": "NOOP is an offline companion for WHOOP straps that pairs over Bluetooth and keeps your data on the device.",
+      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 17.0\n• Bundle ID: com.noopapp.noop\n• Size: 22 MB\n──────────\nNOOP is an offline companion for WHOOP straps that pairs over Bluetooth and keeps your data on the device.",
+      "iconURL": "https://raw.githubusercontent.com/ryanbr/noop/2a1de7609843b095505274ad6fc811757210be80/StrandiOS/Resources/Assets.xcassets/AppIcon-Navy.appiconset/icon_1024.png",
+      "icon": "https://raw.githubusercontent.com/ryanbr/noop/2a1de7609843b095505274ad6fc811757210be80/StrandiOS/Resources/Assets.xcassets/AppIcon-Navy.appiconset/icon_1024.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "12.0.0",
+          "date": "2026-10-04",
+          "downloadURL": "https://github.com/ryanbr/noop/releases/download/v12.0.0/NOOP-ios-unsigned-v12.0.0.ipa",
+          "size": 21936724,
+          "minOSVersion": "17.0",
+          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 17.0\n• Bundle ID: com.noopapp.noop\n• Size: 22 MB\n──────────\nNOOP is an offline companion for WHOOP straps that pairs over Bluetooth and keeps your data on the device."
+        }
+      ],
+      "version": "12.0.0",
+      "versionDate": "2026-10-04",
+      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 17.0\n• Bundle ID: com.noopapp.noop\n• Size: 22 MB\n──────────\nNOOP is an offline companion for WHOOP straps that pairs over Bluetooth and keeps your data on the device.",
+      "downloadURL": "https://github.com/ryanbr/noop/releases/download/v12.0.0/NOOP-ios-unsigned-v12.0.0.ipa",
+      "size": 21936724,
+      "minOSVersion": "17.0",
+      "fullDate": "20261004000000",
+      "type": 1
+    }
+  ]
+}

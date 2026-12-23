@@ -1,23 +1,52 @@
 {
-  "name": "RoyalLab (Ferrite-iOS)",
+  "name": "Ferrite-iOS",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-ferrite-ios",
   "subtitle": "Developer’s own releases",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-ferrite-ios.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-ferrite-ios.png",
   "website": "https://github.com/Ferrite-iOS",
   "META": {
-    "repoName": "RoyalLab (Ferrite-iOS)",
+    "repoName": "Ferrite-iOS",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-ferrite-ios.png"
   },
   "news": [],
   "apps": [
+    {
+      "name": "Ferrite (variant)",
+      "bundleIdentifier": "me.kingbri.Ferrite.variant",
+      "bundleID": "me.kingbri.Ferrite.variant",
+      "developerName": "Ferrite-iOS",
+      "subtitle": "Ferrite is a media search engine that pulls results through plugins and supports debrid services for streaming. This build has no documented tweaks…",
+      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: me.kingbri.Ferrite\n• Size: 2 MB\n──────────\nFerrite is a media search engine that pulls results through plugins and supports debrid services for streaming. This build has no documented tweaks or modifications.",
+      "iconURL": "https://raw.githubusercontent.com/Ferrite-iOS/Ferrite/5cf124fca5650a66496df64f55e8c57055b764fe/Ferrite/Assets.xcassets/AppIcon.appiconset/Ferrite-lg.png",
+      "icon": "https://raw.githubusercontent.com/Ferrite-iOS/Ferrite/5cf124fca5650a66496df64f55e8c57055b764fe/Ferrite/Assets.xcassets/AppIcon.appiconset/Ferrite-lg.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.7.3",
+          "date": "2024-11-28",
+          "downloadURL": "https://github.com/Ferrite-iOS/Ferrite/releases/download/v0.7.3/Ferrite-iOS_v0.7.3.ipa",
+          "size": 1616467,
+          "minOSVersion": "15.0",
+          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: me.kingbri.Ferrite\n• Size: 2 MB\n──────────\nFerrite is a media search engine that pulls results through plugins and supports debrid services for streaming. This build has no documented tweaks…"
+        }
+      ],
+      "version": "0.7.3",
+      "versionDate": "2024-11-28",
+      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: me.kingbri.Ferrite\n• Size: 2 MB\n──────────\nFerrite is a media search engine that pulls results through plugins and supports debrid services for streaming. This build has no documented tweaks…",
+      "downloadURL": "https://github.com/Ferrite-iOS/Ferrite/releases/download/v0.7.3/Ferrite-iOS_v0.7.3.ipa",
+      "size": 1616467,
+      "minOSVersion": "15.0",
+      "fullDate": "20241128000000",
+      "type": 1
+    },
     {
       "name": "Ferrite",
       "bundleIdentifier": "me.kingbri.Ferrite",
       "bundleID": "me.kingbri.Ferrite",
       "developerName": "RoyalLab",
       "subtitle": "Ferrite is a magnet search engine and debrid manager for iOS, with a clean interface for searching sites and managing cloud downloads from…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: me.kingbri.Ferrite\n• Size: 2 MB\n──────────\nFerrite is a magnet search engine and debrid manager for iOS, with a clean interface for searching sites and managing cloud downloads from RealDebrid, AllDebrid, Premiumize, TorBox and OffCloud. It adds a local library with history and bookmarks, Kodi integration, and an extensible parser.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: me.kingbri.Ferrite\n• Size: 2 MB\n──────────\nFerrite is a magnet search engine and debrid manager for iOS, with a clean interface for searching sites and managing cloud downloads from RealDebrid, AllDebrid, Premiumize, TorBox and OffCloud. It adds a local library with history and bookmarks, Kodi integration, and an extensible parser.",
       "iconURL": "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/icon.png",
       "icon": "https://connect.sidestore.io/public/apps/me.kingbri.ferrite/icon.png",
       "tintColor": "000000",

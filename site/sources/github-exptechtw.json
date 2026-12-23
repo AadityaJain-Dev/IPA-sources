@@ -1,0 +1,45 @@
+{
+  "name": "ExpTechTW",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-exptechtw",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-exptechtw.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-exptechtw.jpg",
+  "website": "https://github.com/ExpTechTW",
+  "META": {
+    "repoName": "ExpTechTW",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-exptechtw.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "DPIP",
+      "bundleIdentifier": "com.exptech.dpip.dpip",
+      "bundleID": "com.exptech.dpip.dpip",
+      "developerName": "ExpTechTW",
+      "subtitle": "DPIP delivers earthquake early warnings plus weather and disaster alerts for Taiwan. This build is presented without any documented tweaks or changes.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 3 (DPIPWidgetIntentsExtension, DPIPWidgetsExtension, NotificationService)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.exptech.dpip.dpip\n• Size: 53 MB\n──────────\nDPIP delivers earthquake early warnings plus weather and disaster alerts for Taiwan. This build is presented without any documented tweaks or changes.",
+      "iconURL": "https://raw.githubusercontent.com/ExpTechTW/DPIP/c8403e90e98c502a90aac313742ec5615b4e8122/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "icon": "https://raw.githubusercontent.com/ExpTechTW/DPIP/c8403e90e98c502a90aac313742ec5615b4e8122/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "26.5.0",
+          "buildVersion": "426001186",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/ExpTechTW/DPIP/releases/download/26w52b/DPIP-26w52b.ipa",
+          "size": 52682343,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 3 (DPIPWidgetIntentsExtension, DPIPWidgetsExtension, NotificationService)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.exptech.dpip.dpip\n• Size: 53 MB\n──────────\nDPIP delivers earthquake early warnings plus weather and disaster alerts for Taiwan. This build is presented without any documented tweaks or changes."
+        }
+      ],
+      "version": "26.5.0",
+      "versionDate": "2026-12-22",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 3 (DPIPWidgetIntentsExtension, DPIPWidgetsExtension, NotificationService)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.exptech.dpip.dpip\n• Size: 53 MB\n──────────\nDPIP delivers earthquake early warnings plus weather and disaster alerts for Taiwan. This build is presented without any documented tweaks or changes.",
+      "downloadURL": "https://github.com/ExpTechTW/DPIP/releases/download/26w52b/DPIP-26w52b.ipa",
+      "size": 52682343,
+      "minOSVersion": "15.0",
+      "fullDate": "20261222000000",
+      "type": 1
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "OctoNezd",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-octonezd",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-octonezd.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-octonezd.png",
+  "website": "https://github.com/OctoNezd",
+  "META": {
+    "repoName": "OctoNezd",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-octonezd.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "OldLander",
+      "bundleIdentifier": "me.octonezd.addon.OldLander",
+      "bundleID": "me.octonezd.addon.OldLander",
+      "developerName": "OctoNezd",
+      "subtitle": "A Safari extension that makes old Reddit comfortable to use on a phone, with a layout and controls better suited to small screens. It works inside…",
+      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: me.octonezd.addon.OldLander\n• Size: 6 MB\n──────────\nA Safari extension that makes old Reddit comfortable to use on a phone, with a layout and controls better suited to small screens. It works inside Safari, so there is no separate app to open.",
+      "iconURL": "https://raw.githubusercontent.com/OctoNezd/oldlander/ada860d1a3caba19241615e7a9611b4d4cba0397/icons/icon.png",
+      "icon": "https://raw.githubusercontent.com/OctoNezd/oldlander/ada860d1a3caba19241615e7a9611b4d4cba0397/icons/icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.1.0.529",
+          "date": "2026-08-29",
+          "downloadURL": "https://github.com/OctoNezd/oldlander/releases/download/1.1.0.529/OldLander.ipa",
+          "size": 6497121,
+          "minOSVersion": "15.0",
+          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: me.octonezd.addon.OldLander\n• Size: 6 MB\n──────────\nA Safari extension that makes old Reddit comfortable to use on a phone, with a layout and controls better suited to small screens. It works inside…"
+        }
+      ],
+      "version": "1.1.0.529",
+      "versionDate": "2026-08-29",
+      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: me.octonezd.addon.OldLander\n• Size: 6 MB\n──────────\nA Safari extension that makes old Reddit comfortable to use on a phone, with a layout and controls better suited to small screens. It works inside…",
+      "downloadURL": "https://github.com/OctoNezd/oldlander/releases/download/1.1.0.529/OldLander.ipa",
+      "size": 6497121,
+      "minOSVersion": "15.0",
+      "fullDate": "20260829000000",
+      "type": 1
+    }
+  ]
+}

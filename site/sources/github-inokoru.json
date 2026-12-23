@@ -1,0 +1,45 @@
+{
+  "name": "inokoru",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-inokoru",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-inokoru.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-inokoru.png",
+  "website": "https://github.com/inokoru",
+  "META": {
+    "repoName": "inokoru",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-inokoru.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "语阅",
+      "bundleIdentifier": "app.yuyue.Yuyue",
+      "bundleID": "app.yuyue.Yuyue",
+      "developerName": "inokoru",
+      "subtitle": "A Chinese-language reader for EPUB, PDF and other book files stored on your device, with built-in notes and dictionary look-ups.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: app.yuyue.Yuyue\n• Size: 79 MB\n──────────\nA Chinese-language reader for EPUB, PDF and other book files stored on your device, with built-in notes and dictionary look-ups.",
+      "iconURL": "https://raw.githubusercontent.com/inokoru/yuyue/439c09315d08e36f679f32ac86081be3cad9952a/apple/Yuyue/Assets.xcassets/AppIconFish.appiconset/icon_ios.png",
+      "icon": "https://raw.githubusercontent.com/inokoru/yuyue/439c09315d08e36f679f32ac86081be3cad9952a/apple/Yuyue/Assets.xcassets/AppIconFish.appiconset/icon_ios.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.3.1",
+          "buildVersion": "20",
+          "date": "2026-12-19",
+          "downloadURL": "https://github.com/inokoru/yuyue/releases/download/v0.3.1/Yuyue-ios-unsigned.ipa",
+          "size": 79449156,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: app.yuyue.Yuyue\n• Size: 79 MB\n──────────\nA Chinese-language reader for EPUB, PDF and other book files stored on your device, with built-in notes and dictionary look-ups."
+        }
+      ],
+      "version": "0.3.1",
+      "versionDate": "2026-12-19",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: app.yuyue.Yuyue\n• Size: 79 MB\n──────────\nA Chinese-language reader for EPUB, PDF and other book files stored on your device, with built-in notes and dictionary look-ups.",
+      "downloadURL": "https://github.com/inokoru/yuyue/releases/download/v0.3.1/Yuyue-ios-unsigned.ipa",
+      "size": 79449156,
+      "minOSVersion": "17.0",
+      "fullDate": "20261219000000",
+      "type": 1
+    }
+  ]
+}

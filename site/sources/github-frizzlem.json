@@ -1,0 +1,45 @@
+{
+  "name": "FrizzleM",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-frizzlem",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-frizzlem.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-frizzlem.jpg",
+  "website": "https://github.com/FrizzleM",
+  "META": {
+    "repoName": "FrizzleM",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-frizzlem.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "SideInstaller",
+      "bundleIdentifier": "com.frizzlem.sideinstaller",
+      "bundleID": "com.frizzlem.sideinstaller",
+      "developerName": "FrizzleM",
+      "subtitle": "SideInstaller sets up SideStore and LiveContainer on your iPhone without needing a computer. It handles the initial installation for you, so you can…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (SideInstallerLiveActivity)\n• Devices: iPhone, iPad · Minimum iOS 17.4\n• Installs as: com.frizzlem.sideinstaller\n• Size: 13 MB\n──────────\nSideInstaller sets up SideStore and LiveContainer on your iPhone without needing a computer. It handles the initial installation for you, so you can get both sideloading tools running directly on the device.",
+      "iconURL": "https://raw.githubusercontent.com/FrizzleM/SideInstaller/a72338653c768b1c5bef9a6a299cf70790650b31/ios-app/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
+      "icon": "https://raw.githubusercontent.com/FrizzleM/SideInstaller/a72338653c768b1c5bef9a6a299cf70790650b31/ios-app/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.6.0",
+          "buildVersion": "1",
+          "date": "2026-12-20",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
+          "size": 13030842,
+          "minOSVersion": "17.4",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (SideInstallerLiveActivity)\n• Devices: iPhone, iPad · Minimum iOS 17.4\n• Installs as: com.frizzlem.sideinstaller\n• Size: 13 MB\n──────────\nSideInstaller sets up SideStore and LiveContainer on your iPhone without needing a computer. It handles the initial installation for you, so you can…"
+        }
+      ],
+      "version": "2.6.0",
+      "versionDate": "2026-12-20",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (SideInstallerLiveActivity)\n• Devices: iPhone, iPad · Minimum iOS 17.4\n• Installs as: com.frizzlem.sideinstaller\n• Size: 13 MB\n──────────\nSideInstaller sets up SideStore and LiveContainer on your iPhone without needing a computer. It handles the initial installation for you, so you can…",
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
+      "size": 13030842,
+      "minOSVersion": "17.4",
+      "fullDate": "20261220000000",
+      "type": 1
+    }
+  ]
+}

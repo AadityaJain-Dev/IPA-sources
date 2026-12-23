@@ -1,0 +1,45 @@
+{
+  "name": "squairdev",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-squairdev",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-squairdev.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-squairdev.png",
+  "website": "https://github.com/squairdev",
+  "META": {
+    "repoName": "squairdev",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-squairdev.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Flake",
+      "bundleIdentifier": "xyz.squair.Flake",
+      "bundleID": "xyz.squair.Flake",
+      "developerName": "squairdev",
+      "subtitle": "Flake lets you set custom wallpapers on iOS 17 through 27.3 without a jailbreak.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: xyz.squair.Flake\n• Size: 3 MB\n──────────\nFlake lets you set custom wallpapers on iOS 17 through 27.3 without a jailbreak.",
+      "iconURL": "https://raw.githubusercontent.com/squairdev/Flake/4f4ae1932ca8ed95525ba6598f7381629e3adf52/Flake.png",
+      "icon": "https://raw.githubusercontent.com/squairdev/Flake/4f4ae1932ca8ed95525ba6598f7381629e3adf52/Flake.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.2.5",
+          "buildVersion": "1",
+          "date": "2026-12-19",
+          "downloadURL": "https://github.com/squairdev/Flake/releases/download/v1.2.5/Flake.ipa",
+          "size": 2709036,
+          "minOSVersion": "17.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: xyz.squair.Flake\n• Size: 3 MB\n──────────\nFlake lets you set custom wallpapers on iOS 17 through 27.3 without a jailbreak."
+        }
+      ],
+      "version": "1.2.5",
+      "versionDate": "2026-12-19",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: xyz.squair.Flake\n• Size: 3 MB\n──────────\nFlake lets you set custom wallpapers on iOS 17 through 27.3 without a jailbreak.",
+      "downloadURL": "https://github.com/squairdev/Flake/releases/download/v1.2.5/Flake.ipa",
+      "size": 2709036,
+      "minOSVersion": "17.0",
+      "fullDate": "20261219000000",
+      "type": 1
+    }
+  ]
+}

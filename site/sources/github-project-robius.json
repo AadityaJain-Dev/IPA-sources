@@ -1,0 +1,45 @@
+{
+  "name": "project-robius",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-project-robius",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-project-robius.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-project-robius.png",
+  "website": "https://github.com/project-robius",
+  "META": {
+    "repoName": "project-robius",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-project-robius.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Robrix",
+      "bundleIdentifier": "rs.robius.robrix",
+      "bundleID": "rs.robius.robrix",
+      "developerName": "project-robius",
+      "subtitle": "Robrix is a Matrix chat client with tabs that let you keep several rooms open at once. This build is a clean, unmodified release with no tweaks or…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: rs.robius.robrix\n• Size: 67 MB\n──────────\nRobrix is a Matrix chat client with tabs that let you keep several rooms open at once. This build is a clean, unmodified release with no tweaks or changes documented.",
+      "iconURL": "https://raw.githubusercontent.com/project-robius/robrix/a14c51850c8904fa62db09f6768fb3a88d929709/packaging/ios/icons/Assets.xcassets/AppIcon.appiconset/AppIcon1024x1024.png",
+      "icon": "https://raw.githubusercontent.com/project-robius/robrix/a14c51850c8904fa62db09f6768fb3a88d929709/packaging/ios/icons/Assets.xcassets/AppIcon.appiconset/AppIcon1024x1024.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "20261216.1437",
+          "date": "2026-12-17",
+          "downloadURL": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.8/robrix-1.0.0-beta.8-ios-aarch64.ipa",
+          "size": 66656053,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: rs.robius.robrix\n• Size: 67 MB\n──────────\nRobrix is a Matrix chat client with tabs that let you keep several rooms open at once. This build is a clean, unmodified release with no tweaks or…"
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-17",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: rs.robius.robrix\n• Size: 67 MB\n──────────\nRobrix is a Matrix chat client with tabs that let you keep several rooms open at once. This build is a clean, unmodified release with no tweaks or…",
+      "downloadURL": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.8/robrix-1.0.0-beta.8-ios-aarch64.ipa",
+      "size": 66656053,
+      "minOSVersion": "15.0",
+      "fullDate": "20261217000000",
+      "type": 1
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "boierito",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-boierito",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-boierito.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-boierito.png",
+  "website": "https://github.com/boierito",
+  "META": {
+    "repoName": "boierito",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-boierito.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Crumb",
+      "bundleIdentifier": "com.certlium.crumb",
+      "bundleID": "com.certlium.crumb",
+      "developerName": "boierito",
+      "subtitle": "Crumb downloads App Store apps and older versions as IPA files using your Apple ID, handy for saving builds or grabbing versions no longer offered…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: com.certlium.crumb\n• Size: 42 MB\n──────────\nCrumb downloads App Store apps and older versions as IPA files using your Apple ID, handy for saving builds or grabbing versions no longer offered. No tweaks are bundled with this build.",
+      "iconURL": "https://raw.githubusercontent.com/boierito/Crumb/f877f6d38a61653a14d956bc542eadc5bdf51e19/Crumb/Assets/Assets.xcassets/AppIcon.appiconset/Light.png",
+      "icon": "https://raw.githubusercontent.com/boierito/Crumb/f877f6d38a61653a14d956bc542eadc5bdf51e19/Crumb/Assets/Assets.xcassets/AppIcon.appiconset/Light.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.0.3",
+          "buildVersion": "23057",
+          "date": "2026-11-22",
+          "downloadURL": "https://github.com/boierito/Crumb/releases/download/v2.0.3/Crumb-Release.ipa",
+          "size": 42111737,
+          "minOSVersion": "16.4",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: com.certlium.crumb\n• Size: 42 MB\n──────────\nCrumb downloads App Store apps and older versions as IPA files using your Apple ID, handy for saving builds or grabbing versions no longer offered…"
+        }
+      ],
+      "version": "2.0.3",
+      "versionDate": "2026-11-22",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: com.certlium.crumb\n• Size: 42 MB\n──────────\nCrumb downloads App Store apps and older versions as IPA files using your Apple ID, handy for saving builds or grabbing versions no longer offered…",
+      "downloadURL": "https://github.com/boierito/Crumb/releases/download/v2.0.3/Crumb-Release.ipa",
+      "size": 42111737,
+      "minOSVersion": "16.4",
+      "fullDate": "20261122000000",
+      "type": 1
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "bryanthaboi",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-bryanthaboi",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-bryanthaboi.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-bryanthaboi.png",
+  "website": "https://github.com/bryanthaboi",
+  "META": {
+    "repoName": "bryanthaboi",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-bryanthaboi.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Gen1Recomp",
+      "bundleIdentifier": "com.theboisclub.gen1recompplusplus",
+      "bundleID": "com.theboisclub.gen1recompplusplus",
+      "developerName": "bryanthaboi",
+      "subtitle": "Gen1Recomp is a recreation of the first three generations of Pokémon games, letting you play through the classic Kanto, Johto, and Hoenn adventures…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.theboisclub.gen1recompplusplus\n• Size: 45 MB\n──────────\nGen1Recomp is a recreation of the first three generations of Pokémon games, letting you play through the classic Kanto, Johto, and Hoenn adventures on your device. You need to supply your own ROM to play.",
+      "iconURL": "https://fastsign.dev/icon.png",
+      "icon": "https://fastsign.dev/icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.4.20",
+          "buildVersion": "420",
+          "date": "2026-12-21",
+          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.20/gen1recomp++-0.4.20-ios.ipa",
+          "size": 44833468,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.theboisclub.gen1recompplusplus\n• Size: 45 MB\n──────────\nGen1Recomp is a recreation of the first three generations of Pokémon games, letting you play through the classic Kanto, Johto, and Hoenn adventures…"
+        }
+      ],
+      "version": "0.4.20",
+      "versionDate": "2026-12-21",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.theboisclub.gen1recompplusplus\n• Size: 45 MB\n──────────\nGen1Recomp is a recreation of the first three generations of Pokémon games, letting you play through the classic Kanto, Johto, and Hoenn adventures…",
+      "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.20/gen1recomp++-0.4.20-ios.ipa",
+      "size": 44833468,
+      "minOSVersion": "15.0",
+      "fullDate": "20261221000000",
+      "type": 1
+    }
+  ]
+}

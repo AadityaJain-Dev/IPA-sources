@@ -1,0 +1,45 @@
+{
+  "name": "NihilDigit",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-nihildigit",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-nihildigit.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-nihildigit.png",
+  "website": "https://github.com/NihilDigit",
+  "META": {
+    "repoName": "NihilDigit",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-nihildigit.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Piko",
+      "bundleIdentifier": "dev.piko.pikpak.ios",
+      "bundleID": "dev.piko.pikpak.ios",
+      "developerName": "NihilDigit",
+      "subtitle": "Piko is a third-party client for the PikPak cloud drive, letting you browse your files, play videos, and manage transfers from your iPhone.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: dev.piko.pikpak.ios\n• Size: 77 MB\n──────────\nPiko is a third-party client for the PikPak cloud drive, letting you browse your files, play videos, and manage transfers from your iPhone.",
+      "iconURL": "https://raw.githubusercontent.com/NihilDigit/piko/4fa9b249b1686929f52aa24a84995e7312ac7f4b/iosApp/Piko/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "icon": "https://raw.githubusercontent.com/NihilDigit/piko/4fa9b249b1686929f52aa24a84995e7312ac7f4b/iosApp/Piko/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.8.0",
+          "buildVersion": "1008000",
+          "date": "2026-12-21",
+          "downloadURL": "https://github.com/NihilDigit/piko/releases/download/v1.8.0/piko-ios-arm64-1.8.0.ipa",
+          "size": 76612813,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: dev.piko.pikpak.ios\n• Size: 77 MB\n──────────\nPiko is a third-party client for the PikPak cloud drive, letting you browse your files, play videos, and manage transfers from your iPhone."
+        }
+      ],
+      "version": "1.8.0",
+      "versionDate": "2026-12-21",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: dev.piko.pikpak.ios\n• Size: 77 MB\n──────────\nPiko is a third-party client for the PikPak cloud drive, letting you browse your files, play videos, and manage transfers from your iPhone.",
+      "downloadURL": "https://github.com/NihilDigit/piko/releases/download/v1.8.0/piko-ios-arm64-1.8.0.ipa",
+      "size": 76612813,
+      "minOSVersion": "15.0",
+      "fullDate": "20261221000000",
+      "type": 1
+    }
+  ]
+}

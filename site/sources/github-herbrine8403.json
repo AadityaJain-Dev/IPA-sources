@@ -1,0 +1,44 @@
+{
+  "name": "herbrine8403",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-herbrine8403",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-herbrine8403.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-herbrine8403.jpg",
+  "website": "https://github.com/herbrine8403",
+  "META": {
+    "repoName": "herbrine8403",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-herbrine8403.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Air",
+      "bundleIdentifier": "com.air-devs.air",
+      "bundleID": "com.air-devs.air",
+      "developerName": "herbrine8403",
+      "subtitle": "A launcher for Minecraft: Java Edition that handles mod management and launching in one place. You need to supply your own Minecraft account to use…",
+      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.air-devs.air\n• Size: 244 MB\n──────────\nA launcher for Minecraft: Java Edition that handles mod management and launching in one place. You need to supply your own Minecraft account to use it.",
+      "iconURL": "https://raw.githubusercontent.com/herbrine8403/Amethyst-iOS-MyRemastered/c55916e8bffff2ff6c04ebb863c6685b9f366813/Natives/Assets.xcassets/AppIcon-Light.appiconset/1024x1024.png",
+      "icon": "https://raw.githubusercontent.com/herbrine8403/Amethyst-iOS-MyRemastered/c55916e8bffff2ff6c04ebb863c6685b9f366813/Natives/Assets.xcassets/AppIcon-Light.appiconset/1024x1024.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "5.1.0",
+          "date": "2026-10-01",
+          "downloadURL": "https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/releases/download/5.1.0/Air-5.1.0.ipa",
+          "size": 244024897,
+          "minOSVersion": "14.0",
+          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.air-devs.air\n• Size: 244 MB\n──────────\nA launcher for Minecraft: Java Edition that handles mod management and launching in one place. You need to supply your own Minecraft account to use…"
+        }
+      ],
+      "version": "5.1.0",
+      "versionDate": "2026-10-01",
+      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.air-devs.air\n• Size: 244 MB\n──────────\nA launcher for Minecraft: Java Edition that handles mod management and launching in one place. You need to supply your own Minecraft account to use…",
+      "downloadURL": "https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/releases/download/5.1.0/Air-5.1.0.ipa",
+      "size": 244024897,
+      "minOSVersion": "14.0",
+      "fullDate": "20261001000000",
+      "type": 1
+    }
+  ]
+}

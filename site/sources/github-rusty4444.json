@@ -1,0 +1,45 @@
+{
+  "name": "rusty4444",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-rusty4444",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-rusty4444.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-rusty4444.jpg",
+  "website": "https://github.com/rusty4444",
+  "META": {
+    "repoName": "rusty4444",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-rusty4444.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Ares",
+      "bundleIdentifier": "com.hermesagent.ares",
+      "bundleID": "com.hermesagent.ares",
+      "developerName": "rusty4444",
+      "subtitle": "Ares lets you chat with and control your own Hermes Agent from your phone. It is a companion client for a self-hosted agent rather than a standalone…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: com.hermesagent.ares\n• Size: 96 MB\n──────────\nAres lets you chat with and control your own Hermes Agent from your phone. It is a companion client for a self-hosted agent rather than a standalone app.",
+      "iconURL": "https://raw.githubusercontent.com/rusty4444/ares/da07a56eebef321921fa071b48ceaa00506d52c5/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "icon": "https://raw.githubusercontent.com/rusty4444/ares/da07a56eebef321921fa071b48ceaa00506d52c5/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "5.5.7",
+          "buildVersion": "6069",
+          "date": "2026-12-21",
+          "downloadURL": "https://github.com/rusty4444/ares/releases/download/v5.5.7/Ares-5.5.7-iOS-unsigned.ipa",
+          "size": 96040462,
+          "minOSVersion": "16.4",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: com.hermesagent.ares\n• Size: 96 MB\n──────────\nAres lets you chat with and control your own Hermes Agent from your phone. It is a companion client for a self-hosted agent rather than a standalone…"
+        }
+      ],
+      "version": "5.5.7",
+      "versionDate": "2026-12-21",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: com.hermesagent.ares\n• Size: 96 MB\n──────────\nAres lets you chat with and control your own Hermes Agent from your phone. It is a companion client for a self-hosted agent rather than a standalone…",
+      "downloadURL": "https://github.com/rusty4444/ares/releases/download/v5.5.7/Ares-5.5.7-iOS-unsigned.ipa",
+      "size": 96040462,
+      "minOSVersion": "16.4",
+      "fullDate": "20261221000000",
+      "type": 1
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "maxrave-dev",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-maxrave-dev",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-maxrave-dev.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-maxrave-dev.jpg",
+  "website": "https://github.com/maxrave-dev",
+  "META": {
+    "repoName": "maxrave-dev",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-maxrave-dev.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "SimpMusic",
+      "bundleIdentifier": "com.maxrave.simpmusic",
+      "bundleID": "com.maxrave.simpmusic",
+      "developerName": "maxrave-dev",
+      "subtitle": "SimpMusic is a music player for YouTube Music with lyrics, SponsorBlock and offline playback. No tweaks are documented for this build.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.maxrave.simpmusic\n• Size: 35 MB\n──────────\nSimpMusic is a music player for YouTube Music with lyrics, SponsorBlock and offline playback. No tweaks are documented for this build.",
+      "iconURL": "https://raw.githubusercontent.com/maxrave-dev/SimpMusic/f94e80a4f607c1513c760d37bf555d70cc59f5df/iosApp/SimpMusic/Assets.xcassets/AppIconOldSchool.appiconset/AppIcon.png",
+      "icon": "https://raw.githubusercontent.com/maxrave-dev/SimpMusic/f94e80a4f607c1513c760d37bf555d70cc59f5df/iosApp/SimpMusic/Assets.xcassets/AppIconOldSchool.appiconset/AppIcon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.9.0",
+          "buildVersion": "66",
+          "date": "2026-12-19",
+          "downloadURL": "https://github.com/maxrave-dev/SimpMusic/releases/download/v2.9.0/SimpMusic-2.9.0-c2162d5-unsigned.ipa",
+          "size": 34695327,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.maxrave.simpmusic\n• Size: 35 MB\n──────────\nSimpMusic is a music player for YouTube Music with lyrics, SponsorBlock and offline playback. No tweaks are documented for this build."
+        }
+      ],
+      "version": "2.9.0",
+      "versionDate": "2026-12-19",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.maxrave.simpmusic\n• Size: 35 MB\n──────────\nSimpMusic is a music player for YouTube Music with lyrics, SponsorBlock and offline playback. No tweaks are documented for this build.",
+      "downloadURL": "https://github.com/maxrave-dev/SimpMusic/releases/download/v2.9.0/SimpMusic-2.9.0-c2162d5-unsigned.ipa",
+      "size": 34695327,
+      "minOSVersion": "16.0",
+      "fullDate": "20261219000000",
+      "type": 1
+    }
+  ]
+}

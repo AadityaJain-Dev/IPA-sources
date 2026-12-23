@@ -1,0 +1,45 @@
+{
+  "name": "Spyou",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-spyou",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-spyou.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-spyou.jpg",
+  "website": "https://github.com/Spyou",
+  "META": {
+    "repoName": "Spyou",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-spyou.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Zangetsu",
+      "bundleIdentifier": "com.spyou.zangetsu",
+      "bundleID": "com.spyou.zangetsu",
+      "developerName": "Spyou",
+      "subtitle": "Zangetsu is a media tracker and player for anime, films, series, manga and light novels, pulling content from sources you add yourself. No tweaks…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (RemoteActivity)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.spyou.zangetsu\n• Size: 69 MB\n──────────\nZangetsu is a media tracker and player for anime, films, series, manga and light novels, pulling content from sources you add yourself. No tweaks are documented for this build.",
+      "iconURL": "https://raw.githubusercontent.com/Spyou/Zangetsu/547a1e9e2609111d04f712a55a37ba6a422747a6/assets/brand/icons/ios/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "icon": "https://raw.githubusercontent.com/Spyou/Zangetsu/547a1e9e2609111d04f712a55a37ba6a422747a6/assets/brand/icons/ios/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.3.6",
+          "buildVersion": "23704",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/Spyou/Zangetsu/releases/download/v2.3.8.1/Zangetsu-v2.3.6+23704-iOS.ipa",
+          "size": 69038309,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (RemoteActivity)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.spyou.zangetsu\n• Size: 69 MB\n──────────\nZangetsu is a media tracker and player for anime, films, series, manga and light novels, pulling content from sources you add yourself. No tweaks…"
+        }
+      ],
+      "version": "2.3.6",
+      "versionDate": "2026-12-11",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (RemoteActivity)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.spyou.zangetsu\n• Size: 69 MB\n──────────\nZangetsu is a media tracker and player for anime, films, series, manga and light novels, pulling content from sources you add yourself. No tweaks…",
+      "downloadURL": "https://github.com/Spyou/Zangetsu/releases/download/v2.3.8.1/Zangetsu-v2.3.6+23704-iOS.ipa",
+      "size": 69038309,
+      "minOSVersion": "15.0",
+      "fullDate": "20261211000000",
+      "type": 1
+    }
+  ]
+}

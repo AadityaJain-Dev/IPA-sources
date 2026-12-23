@@ -1,0 +1,45 @@
+{
+  "name": "AetherKiri",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-aetherkiri",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-aetherkiri.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-aetherkiri.png",
+  "website": "https://github.com/AetherKiri",
+  "META": {
+    "repoName": "AetherKiri",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-aetherkiri.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Aether",
+      "bundleIdentifier": "com.liuyu.aether.aether",
+      "bundleID": "com.liuyu.aether.aether",
+      "developerName": "AetherKiri",
+      "subtitle": "Aether is a visual novel player that runs your own games from several engines, including Ren'Py, TyranoScript and Flash.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (AetherGameImport)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.liuyu.aether.aether\n• Size: 458 MB\n──────────\nAether is a visual novel player that runs your own games from several engines, including Ren'Py, TyranoScript and Flash.",
+      "iconURL": "https://raw.githubusercontent.com/AetherKiri/Aether/1263e7b3cb1bdfbc078869cc2fecb73e7fdf8f75/apps/flutter_app/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "icon": "https://raw.githubusercontent.com/AetherKiri/Aether/1263e7b3cb1bdfbc078869cc2fecb73e7fdf8f75/apps/flutter_app/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.2.7",
+          "buildVersion": "10903",
+          "date": "2026-12-23",
+          "downloadURL": "https://github.com/AetherKiri/Aether/releases/download/1.2.7/AetherKiri-1.2.7-ios-unsigned.ipa",
+          "size": 458165477,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (AetherGameImport)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.liuyu.aether.aether\n• Size: 458 MB\n──────────\nAether is a visual novel player that runs your own games from several engines, including Ren'Py, TyranoScript and Flash."
+        }
+      ],
+      "version": "1.2.7",
+      "versionDate": "2026-12-23",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (AetherGameImport)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.liuyu.aether.aether\n• Size: 458 MB\n──────────\nAether is a visual novel player that runs your own games from several engines, including Ren'Py, TyranoScript and Flash.",
+      "downloadURL": "https://github.com/AetherKiri/Aether/releases/download/1.2.7/AetherKiri-1.2.7-ios-unsigned.ipa",
+      "size": 458165477,
+      "minOSVersion": "16.0",
+      "fullDate": "20261223000000",
+      "type": 1
+    }
+  ]
+}

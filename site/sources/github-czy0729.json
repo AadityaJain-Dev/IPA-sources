@@ -1,0 +1,45 @@
+{
+  "name": "czy0729",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-czy0729",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-czy0729.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-czy0729.png",
+  "website": "https://github.com/czy0729",
+  "META": {
+    "repoName": "czy0729",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-czy0729.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Bangumi",
+      "bundleIdentifier": "tv.bangumi.czy0729",
+      "bundleID": "tv.bangumi.czy0729",
+      "developerName": "czy0729",
+      "subtitle": "Bangumi is a third-party client for bgm.tv that lets you track anime, books, music and games and join the community. The interface is mainly in…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: tv.bangumi.czy0729\n• Size: 30 MB\n──────────\nBangumi is a third-party client for bgm.tv that lets you track anime, books, music and games and join the community. The interface is mainly in Chinese.",
+      "iconURL": "https://raw.githubusercontent.com/czy0729/Bangumi/91f0f9a7c0230107f05afadad93310dd793939bf/ios/Bangumi/Images.xcassets/AppIcon.appiconset/ItunesArtwork@2x.png",
+      "icon": "https://raw.githubusercontent.com/czy0729/Bangumi/91f0f9a7c0230107f05afadad93310dd793939bf/ios/Bangumi/Images.xcassets/AppIcon.appiconset/ItunesArtwork@2x.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "8.42.4",
+          "buildVersion": "1",
+          "date": "2026-12-02",
+          "downloadURL": "https://github.com/czy0729/Bangumi/releases/download/8.42.4/bangumi_v8.42.4.ipa",
+          "size": 30154735,
+          "minOSVersion": "16.4",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: tv.bangumi.czy0729\n• Size: 30 MB\n──────────\nBangumi is a third-party client for bgm.tv that lets you track anime, books, music and games and join the community. The interface is mainly in…"
+        }
+      ],
+      "version": "8.42.4",
+      "versionDate": "2026-12-02",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: tv.bangumi.czy0729\n• Size: 30 MB\n──────────\nBangumi is a third-party client for bgm.tv that lets you track anime, books, music and games and join the community. The interface is mainly in…",
+      "downloadURL": "https://github.com/czy0729/Bangumi/releases/download/8.42.4/bangumi_v8.42.4.ipa",
+      "size": 30154735,
+      "minOSVersion": "16.4",
+      "fullDate": "20261202000000",
+      "type": 1
+    }
+  ]
+}

@@ -1,23 +1,23 @@
 {
-  "name": "Enmity Team",
+  "name": "Emnity Team (enmity-mod)",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-enmity-mod",
   "subtitle": "Developer’s own releases",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-enmity-mod.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-enmity-mod.png",
   "website": "https://github.com/enmity-mod",
   "META": {
-    "repoName": "Enmity Team",
+    "repoName": "Emnity Team (enmity-mod)",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-enmity-mod.png"
   },
   "news": [],
   "apps": [
     {
-      "name": "Enmity",
+      "name": "Emnity",
       "bundleIdentifier": "com.hammerandchisel.discord",
       "bundleID": "com.hammerandchisel.discord",
-      "developerName": "Enmity Team",
+      "developerName": "Emnity Team",
       "subtitle": "A modified Discord client built on Vencord that adds a plugin system for customizing the app, with many Enmity plugins also available. Enmity themes…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Enmity\n• Extensions: 4 (BroadcastUpload, LockscreenWidget, NotificationService…)\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: com.hammerandchisel.discord\n• Size: 101 MB\n──────────\nA modified Discord client built on Vencord that adds a plugin system for customizing the app, with many Enmity plugins also available. Enmity themes can be imported, though expect some interface glitches when doing so.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Enmity\n• Extensions: 4 (BroadcastUpload, LockscreenWidget, NotificationService…)\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: com.hammerandchisel.discord\n• Size: 101 MB\n──────────\nA modified Discord client built on Vencord that adds a plugin system for customizing the app, with many Enmity plugins also available. Enmity themes can be imported, though expect some interface glitches when doing so.",
       "iconURL": "https://files.enmity.app/icon-altstore.png",
       "icon": "https://files.enmity.app/icon-altstore.png",
       "tintColor": "000000",
@@ -25,7 +25,7 @@
         {
           "version": "261.0",
           "buildVersion": "69368",
-          "date": "2025-01-08",
+          "date": "2023-05-13",
           "downloadURL": "https://github.com/enmity-mod/tweak/releases/download/v2.2.6/Enmity.ipa",
           "size": 101315549,
           "minOSVersion": "15.1",
@@ -33,12 +33,12 @@
         }
       ],
       "version": "261.0",
-      "versionDate": "2025-01-08",
+      "versionDate": "2023-05-13",
       "versionDescription": "✔ Verified from the IPA\n• Tweaks: Enmity\n• Extensions: 4 (BroadcastUpload, LockscreenWidget, NotificationService…)\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: com.hammerandchisel.discord\n• Size: 101 MB\n──────────\nA modified Discord client built on Vencord that adds a plugin system for customizing the app, with many Enmity plugins also available. Enmity themes…",
       "downloadURL": "https://github.com/enmity-mod/tweak/releases/download/v2.2.6/Enmity.ipa",
       "size": 101315549,
       "minOSVersion": "15.1",
-      "fullDate": "20250108000000",
+      "fullDate": "20230513000000",
       "type": 1
     }
   ]

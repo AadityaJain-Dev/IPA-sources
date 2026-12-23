@@ -1,0 +1,45 @@
+{
+  "name": "Rhine-Music-Database",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-rhine-music-database",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-rhine-music-database.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-rhine-music-database.png",
+  "website": "https://github.com/Rhine-Music-Database",
+  "META": {
+    "repoName": "Rhine-Music-Database",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-rhine-music-database.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Rhine Music Database",
+      "bundleIdentifier": "rhine.music.database",
+      "bundleID": "rhine.music.database",
+      "developerName": "Rhine-Music-Database",
+      "subtitle": "Rhine Music Database is an Arknights-inspired 3D music library that plays Apple Music, Monster Siren and local files, with synced lyrics in Chinese…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: rhine.music.database\n• Size: 74 MB\n──────────\nRhine Music Database is an Arknights-inspired 3D music library that plays Apple Music, Monster Siren and local files, with synced lyrics in Chinese and English.",
+      "iconURL": "https://raw.githubusercontent.com/Rhine-Music-Database/Rhine-Music-Database/29be400731d55795e6b5386e74402d40a4454ca1/Assets/icons/icon-1024.png",
+      "icon": "https://raw.githubusercontent.com/Rhine-Music-Database/Rhine-Music-Database/29be400731d55795e6b5386e74402d40a4454ca1/Assets/icons/icon-1024.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.1.0",
+          "buildVersion": "2.1.0",
+          "date": "2026-12-12",
+          "downloadURL": "https://github.com/Rhine-Music-Database/Rhine-Music-Database/releases/download/v2.1.0/RhineMusicDatabase-v2.1.0-ios-unsigned.ipa",
+          "size": 74310654,
+          "minOSVersion": "18.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: rhine.music.database\n• Size: 74 MB\n──────────\nRhine Music Database is an Arknights-inspired 3D music library that plays Apple Music, Monster Siren and local files, with synced lyrics in Chinese…"
+        }
+      ],
+      "version": "2.1.0",
+      "versionDate": "2026-12-12",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: rhine.music.database\n• Size: 74 MB\n──────────\nRhine Music Database is an Arknights-inspired 3D music library that plays Apple Music, Monster Siren and local files, with synced lyrics in Chinese…",
+      "downloadURL": "https://github.com/Rhine-Music-Database/Rhine-Music-Database/releases/download/v2.1.0/RhineMusicDatabase-v2.1.0-ios-unsigned.ipa",
+      "size": 74310654,
+      "minOSVersion": "18.0",
+      "fullDate": "20261212000000",
+      "type": 1
+    }
+  ]
+}

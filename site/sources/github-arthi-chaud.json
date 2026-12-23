@@ -1,0 +1,45 @@
+{
+  "name": "Arthi-chaud",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-arthi-chaud",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-arthi-chaud.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-arthi-chaud.png",
+  "website": "https://github.com/Arthi-chaud",
+  "META": {
+    "repoName": "Arthi-chaud",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-arthi-chaud.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Meelo",
+      "bundleIdentifier": "com.arthichaud.meelo",
+      "bundleID": "com.arthichaud.meelo",
+      "developerName": "Arthi-chaud",
+      "subtitle": "Meelo is a music player for your own self-hosted Meelo server, built for people who collect and manage their own music libraries. It streams your…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: com.arthichaud.meelo\n• Size: 39 MB\n──────────\nMeelo is a music player for your own self-hosted Meelo server, built for people who collect and manage their own music libraries. It streams your collection from your server rather than from a commercial catalog.",
+      "iconURL": "https://raw.githubusercontent.com/Arthi-chaud/Meelo/5af49b128cb09e5cc6d9f45fc1504666cff2cf35/front/assets/icon-black.png",
+      "icon": "https://raw.githubusercontent.com/Arthi-chaud/Meelo/5af49b128cb09e5cc6d9f45fc1504666cff2cf35/front/assets/icon-black.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "3.13.2",
+          "buildVersion": "202611067647",
+          "date": "2026-11-06",
+          "downloadURL": "https://github.com/Arthi-chaud/Meelo/releases/download/v3.13.2/Meelo.ipa",
+          "size": 39369116,
+          "minOSVersion": "16.4",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: com.arthichaud.meelo\n• Size: 39 MB\n──────────\nMeelo is a music player for your own self-hosted Meelo server, built for people who collect and manage their own music libraries. It streams your…"
+        }
+      ],
+      "version": "3.13.2",
+      "versionDate": "2026-11-06",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: com.arthichaud.meelo\n• Size: 39 MB\n──────────\nMeelo is a music player for your own self-hosted Meelo server, built for people who collect and manage their own music libraries. It streams your…",
+      "downloadURL": "https://github.com/Arthi-chaud/Meelo/releases/download/v3.13.2/Meelo.ipa",
+      "size": 39369116,
+      "minOSVersion": "16.4",
+      "fullDate": "20261106000000",
+      "type": 1
+    }
+  ]
+}

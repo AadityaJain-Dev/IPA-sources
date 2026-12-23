@@ -1,0 +1,44 @@
+{
+  "name": "PepoTechYT",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-pepotechyt",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-pepotechyt.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-pepotechyt.jpg",
+  "website": "https://github.com/PepoTechYT",
+  "META": {
+    "repoName": "PepoTechYT",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-pepotechyt.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "PepoMote",
+      "bundleIdentifier": "dev.pepotech.pepomote",
+      "bundleID": "dev.pepotech.pepomote",
+      "developerName": "PepoTechYT",
+      "subtitle": "PepoMote turns your iPhone into a motion controller for emulators running on a computer, using the phone's sensors to drive movement in games.",
+      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: dev.pepotech.pepomote\n• Size: 1 MB\n──────────\nPepoMote turns your iPhone into a motion controller for emulators running on a computer, using the phone's sensors to drive movement in games.",
+      "iconURL": "https://raw.githubusercontent.com/PepoTechYT/PepoMote/8458aa2c559feae9095a0b5fc4b5afe52d0602eb/ios/PepoMote/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "icon": "https://raw.githubusercontent.com/PepoTechYT/PepoMote/8458aa2c559feae9095a0b5fc4b5afe52d0602eb/ios/PepoMote/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.13.3",
+          "date": "2026-09-24",
+          "downloadURL": "https://github.com/PepoTechYT/PepoMote/releases/download/v1.13.3/PepoMote.ipa",
+          "size": 1221907,
+          "minOSVersion": "15.0",
+          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: dev.pepotech.pepomote\n• Size: 1 MB\n──────────\nPepoMote turns your iPhone into a motion controller for emulators running on a computer, using the phone's sensors to drive movement in games."
+        }
+      ],
+      "version": "1.13.3",
+      "versionDate": "2026-09-24",
+      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: dev.pepotech.pepomote\n• Size: 1 MB\n──────────\nPepoMote turns your iPhone into a motion controller for emulators running on a computer, using the phone's sensors to drive movement in games.",
+      "downloadURL": "https://github.com/PepoTechYT/PepoMote/releases/download/v1.13.3/PepoMote.ipa",
+      "size": 1221907,
+      "minOSVersion": "15.0",
+      "fullDate": "20260924000000",
+      "type": 1
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "name": "TNT-Likely",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-tnt-likely",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-tnt-likely.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-tnt-likely.jpg",
+  "website": "https://github.com/TNT-Likely",
+  "META": {
+    "repoName": "TNT-Likely",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-tnt-likely.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "BeeCount",
+      "bundleIdentifier": "com.tntlikely.beecount",
+      "bundleID": "com.tntlikely.beecount",
+      "developerName": "TNT-Likely",
+      "subtitle": "BeeCount is a local-first bookkeeping app for tracking your accounts and transactions, with optional sync through your own server, iCloud, WebDAV or…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (BeeCountWidgetExtension)\n• Devices: iPhone · Minimum iOS 15.5\n• Installs as: com.tntlikely.beecount\n• Size: 25 MB\n──────────\nBeeCount is a local-first bookkeeping app for tracking your accounts and transactions, with optional sync through your own server, iCloud, WebDAV or S3.",
+      "iconURL": "https://raw.githubusercontent.com/TNT-Likely/BeeCount/716998cd1b1def77ae1d8d5c7437c2939c6a6564/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "icon": "https://raw.githubusercontent.com/TNT-Likely/BeeCount/716998cd1b1def77ae1d8d5c7437c2939c6a6564/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "4.2.0",
+          "buildVersion": "338",
+          "date": "2026-12-20",
+          "downloadURL": "https://github.com/TNT-Likely/BeeCount/releases/download/4.2.0/beecount-4.2.0-unsigned.ipa",
+          "size": 24971079,
+          "minOSVersion": "15.5",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (BeeCountWidgetExtension)\n• Devices: iPhone · Minimum iOS 15.5\n• Installs as: com.tntlikely.beecount\n• Size: 25 MB\n──────────\nBeeCount is a local-first bookkeeping app for tracking your accounts and transactions, with optional sync through your own server, iCloud, WebDAV or…"
+        }
+      ],
+      "version": "4.2.0",
+      "versionDate": "2026-12-20",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (BeeCountWidgetExtension)\n• Devices: iPhone · Minimum iOS 15.5\n• Installs as: com.tntlikely.beecount\n• Size: 25 MB\n──────────\nBeeCount is a local-first bookkeeping app for tracking your accounts and transactions, with optional sync through your own server, iCloud, WebDAV or…",
+      "downloadURL": "https://github.com/TNT-Likely/BeeCount/releases/download/4.2.0/beecount-4.2.0-unsigned.ipa",
+      "size": 24971079,
+      "minOSVersion": "15.5",
+      "fullDate": "20261220000000",
+      "type": 1
+    },
+    {
+      "name": "XPlayer",
+      "bundleIdentifier": "com.tntlikely.xplayer",
+      "bundleID": "com.tntlikely.xplayer",
+      "developerName": "TNT-Likely",
+      "subtitle": "XPlayer is an IPTV and M3U player for browsing channel groups, searching channels, viewing a programme guide and saving favourites, with Chinese and…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.tntlikely.xplayer\n• Size: 21 MB\n──────────\nXPlayer is an IPTV and M3U player for browsing channel groups, searching channels, viewing a programme guide and saving favourites, with Chinese and English interface support.",
+      "iconURL": "https://raw.githubusercontent.com/TNT-Likely/xplayer/d366a649064d250b0a82329a4c4eae3bb0198c43/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "icon": "https://raw.githubusercontent.com/TNT-Likely/xplayer/d366a649064d250b0a82329a4c4eae3bb0198c43/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.7.0",
+          "buildVersion": "65",
+          "date": "2026-11-21",
+          "downloadURL": "https://github.com/TNT-Likely/xplayer/releases/download/2.7.0/xplayer-2.7.0-unsigned.ipa",
+          "size": 21477961,
+          "minOSVersion": "13.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.tntlikely.xplayer\n• Size: 21 MB\n──────────\nXPlayer is an IPTV and M3U player for browsing channel groups, searching channels, viewing a programme guide and saving favourites, with Chinese and…"
+        }
+      ],
+      "version": "2.7.0",
+      "versionDate": "2026-11-21",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.tntlikely.xplayer\n• Size: 21 MB\n──────────\nXPlayer is an IPTV and M3U player for browsing channel groups, searching channels, viewing a programme guide and saving favourites, with Chinese and…",
+      "downloadURL": "https://github.com/TNT-Likely/xplayer/releases/download/2.7.0/xplayer-2.7.0-unsigned.ipa",
+      "size": 21477961,
+      "minOSVersion": "13.0",
+      "fullDate": "20261121000000",
+      "type": 1
+    }
+  ]
+}

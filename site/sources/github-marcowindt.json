@@ -1,0 +1,44 @@
+{
+  "name": "marcowindt",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-marcowindt",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-marcowindt.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-marcowindt.png",
+  "website": "https://github.com/marcowindt",
+  "META": {
+    "repoName": "marcowindt",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-marcowindt.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "WiiMoteDSU",
+      "bundleIdentifier": "nl.sample.wiimoteDsu",
+      "bundleID": "nl.sample.wiimoteDsu",
+      "developerName": "marcowindt",
+      "subtitle": "WiiMoteDSU turns your phone into a virtual Wii Remote, sending motion and button input to emulators that support the DSU protocol.",
+      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: nl.sample.wiimoteDsu\n• Size: 7 MB\n──────────\nWiiMoteDSU turns your phone into a virtual Wii Remote, sending motion and button input to emulators that support the DSU protocol.",
+      "iconURL": "https://raw.githubusercontent.com/marcowindt/WiiMoteDSU/15d1ec161f28e22a9ee02a643526e6a9958d6ead/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "icon": "https://raw.githubusercontent.com/marcowindt/WiiMoteDSU/15d1ec161f28e22a9ee02a643526e6a9958d6ead/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.9.1",
+          "date": "2026-03-25",
+          "downloadURL": "https://github.com/marcowindt/WiiMoteDSU/releases/download/v0.9.1/WiiMoteDSU-v0.9.1.ipa",
+          "size": 6681046,
+          "minOSVersion": "13.0",
+          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: nl.sample.wiimoteDsu\n• Size: 7 MB\n──────────\nWiiMoteDSU turns your phone into a virtual Wii Remote, sending motion and button input to emulators that support the DSU protocol."
+        }
+      ],
+      "version": "0.9.1",
+      "versionDate": "2026-03-25",
+      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: nl.sample.wiimoteDsu\n• Size: 7 MB\n──────────\nWiiMoteDSU turns your phone into a virtual Wii Remote, sending motion and button input to emulators that support the DSU protocol.",
+      "downloadURL": "https://github.com/marcowindt/WiiMoteDSU/releases/download/v0.9.1/WiiMoteDSU-v0.9.1.ipa",
+      "size": 6681046,
+      "minOSVersion": "13.0",
+      "fullDate": "20260325000000",
+      "type": 1
+    }
+  ]
+}

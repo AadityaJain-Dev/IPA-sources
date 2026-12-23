@@ -17,28 +17,28 @@
       "bundleID": "app.altriayu.jellume",
       "developerName": "Altria",
       "subtitle": "Jellume is a free Flutter-based client for iOS and Android that plays media from your own Jellyfin or Emby server. You will need a server and…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: app.altriayu.jellume\n• Size: 22 MB\n──────────\nJellume is a free Flutter-based client for iOS and Android that plays media from your own Jellyfin or Emby server. You will need a server and account set up before you can use it.\n\nFastSign is operated by CertFish.\nThe easy way to sideload: https://cert.fish/",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: app.altriayu.jellume\n• Size: 22 MB\n──────────\nJellume is a free Flutter-based client for iOS and Android that plays media from your own Jellyfin or Emby server. You will need a server and account set up before you can use it.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "1.30.2",
-          "buildVersion": "158",
-          "date": "2026-12-21",
-          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.30.2+158-gbb724577137e/Jellume-1.30.2-ios-unsigned.ipa",
-          "size": 21904553,
+          "version": "1.30.3",
+          "buildVersion": "159",
+          "date": "2026-12-23",
+          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.30.3+159-gc0a2a6ddf55e/Jellume-1.30.3-ios-unsigned.ipa",
+          "size": 21913004,
           "minOSVersion": "15.0",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: app.altriayu.jellume\n• Size: 22 MB\n──────────\nJellume is a free Flutter-based client for iOS and Android that plays media from your own Jellyfin or Emby server. You will need a server and…"
         }
       ],
-      "version": "1.30.2",
-      "versionDate": "2026-12-21",
+      "version": "1.30.3",
+      "versionDate": "2026-12-23",
       "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: app.altriayu.jellume\n• Size: 22 MB\n──────────\nJellume is a free Flutter-based client for iOS and Android that plays media from your own Jellyfin or Emby server. You will need a server and…",
-      "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.30.2+158-gbb724577137e/Jellume-1.30.2-ios-unsigned.ipa",
-      "size": 21904553,
+      "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.30.3+159-gc0a2a6ddf55e/Jellume-1.30.3-ios-unsigned.ipa",
+      "size": 21913004,
       "minOSVersion": "15.0",
-      "fullDate": "20261221000000",
+      "fullDate": "20261223000000",
       "type": 1
     }
   ]

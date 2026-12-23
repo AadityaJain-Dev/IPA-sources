@@ -1,0 +1,45 @@
+{
+  "name": "svanichkin",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-svanichkin",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-svanichkin.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-svanichkin.jpg",
+  "website": "https://github.com/svanichkin",
+  "META": {
+    "repoName": "svanichkin",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-svanichkin.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Say",
+      "bundleIdentifier": "ru.at.say",
+      "bundleID": "ru.at.say",
+      "developerName": "svanichkin",
+      "subtitle": "Say is a peer-to-peer voice and video calling app that connects devices directly, with no account and no central server. Calls are encrypted end to…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: ru.at.say\n• Size: 15 MB\n──────────\nSay is a peer-to-peer voice and video calling app that connects devices directly, with no account and no central server. Calls are encrypted end to end.",
+      "iconURL": "https://raw.githubusercontent.com/svanichkin/say/4f59a714a5de9ded6cd82b6488c62f822c9081c3/mobile/ios/Say/Assets.xcassets/AppIcon.appiconset/icon.png",
+      "icon": "https://raw.githubusercontent.com/svanichkin/say/4f59a714a5de9ded6cd82b6488c62f822c9081c3/mobile/ios/Say/Assets.xcassets/AppIcon.appiconset/icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "3.0.8",
+          "buildVersion": "202612181341",
+          "date": "2026-12-18",
+          "downloadURL": "https://github.com/svanichkin/say/releases/download/v3.0.8/say-ios.ipa",
+          "size": 14813139,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: ru.at.say\n• Size: 15 MB\n──────────\nSay is a peer-to-peer voice and video calling app that connects devices directly, with no account and no central server. Calls are encrypted end to…"
+        }
+      ],
+      "version": "3.0.8",
+      "versionDate": "2026-12-18",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: ru.at.say\n• Size: 15 MB\n──────────\nSay is a peer-to-peer voice and video calling app that connects devices directly, with no account and no central server. Calls are encrypted end to…",
+      "downloadURL": "https://github.com/svanichkin/say/releases/download/v3.0.8/say-ios.ipa",
+      "size": 14813139,
+      "minOSVersion": "16.0",
+      "fullDate": "20261218000000",
+      "type": 1
+    }
+  ]
+}

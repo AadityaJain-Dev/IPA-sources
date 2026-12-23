@@ -1,0 +1,45 @@
+{
+  "name": "speedyfriend433",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-speedyfriend433",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-speedyfriend433.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-speedyfriend433.png",
+  "website": "https://github.com/speedyfriend433",
+  "META": {
+    "repoName": "speedyfriend433",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-speedyfriend433.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "ReDyne",
+      "bundleIdentifier": "com.jian.ReDyne",
+      "bundleID": "com.jian.ReDyne",
+      "developerName": "speedyfriend433",
+      "subtitle": "ReDyne lets you inspect and disassemble Mach-O binaries directly on your iPhone or iPad, a handy tool for poking at executables without a computer…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ReDyn-Share)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.jian.ReDyne\n• Size: 7 MB\n──────────\nReDyne lets you inspect and disassemble Mach-O binaries directly on your iPhone or iPad, a handy tool for poking at executables without a computer. This build is a clean, unmodified release with no tweaks added.",
+      "iconURL": "https://raw.githubusercontent.com/speedyfriend433/ReDyne/c673e96c8aa8968783dd33f9db7f319802eade72/ReDyne/ReDyne/Assets.xcassets/AppIcon.appiconset/ReDyne%20icon%201.png",
+      "icon": "https://raw.githubusercontent.com/speedyfriend433/ReDyne/c673e96c8aa8968783dd33f9db7f319802eade72/ReDyne/ReDyne/Assets.xcassets/AppIcon.appiconset/ReDyne%20icon%201.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.3.0",
+          "buildVersion": "6",
+          "date": "2026-12-05",
+          "downloadURL": "https://github.com/speedyfriend433/ReDyne/releases/download/2.3.0/ReDyne.v2.3.0.ipa",
+          "size": 7310559,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ReDyn-Share)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.jian.ReDyne\n• Size: 7 MB\n──────────\nReDyne lets you inspect and disassemble Mach-O binaries directly on your iPhone or iPad, a handy tool for poking at executables without a computer…"
+        }
+      ],
+      "version": "2.3.0",
+      "versionDate": "2026-12-05",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ReDyn-Share)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.jian.ReDyne\n• Size: 7 MB\n──────────\nReDyne lets you inspect and disassemble Mach-O binaries directly on your iPhone or iPad, a handy tool for poking at executables without a computer…",
+      "downloadURL": "https://github.com/speedyfriend433/ReDyne/releases/download/2.3.0/ReDyne.v2.3.0.ipa",
+      "size": 7310559,
+      "minOSVersion": "15.0",
+      "fullDate": "20261205000000",
+      "type": 1
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "brandomoore",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-brandomoore",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-brandomoore.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-brandomoore.jpg",
+  "website": "https://github.com/brandomoore",
+  "META": {
+    "repoName": "brandomoore",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-brandomoore.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Plozz",
+      "bundleIdentifier": "com.thatcube.Plozz.selfbuild",
+      "bundleID": "com.thatcube.Plozz.selfbuild",
+      "developerName": "brandomoore",
+      "subtitle": "Plozz is a media player that streams from Jellyfin, Plex, Emby, network shares and IPTV, with offline downloads for watching without a connection.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (PlozzWidgets)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.thatcube.Plozz.selfbuild\n• Size: 86 MB\n──────────\nPlozz is a media player that streams from Jellyfin, Plex, Emby, network shares and IPTV, with offline downloads for watching without a connection.",
+      "iconURL": "https://raw.githubusercontent.com/brandomoore/Plozz/a140add87707af0b5af87db3037ada3e6d989677/App/PlozziOS/Assets.xcassets/AppIcon.appiconset/PlozzAppIcon.png",
+      "icon": "https://raw.githubusercontent.com/brandomoore/Plozz/a140add87707af0b5af87db3037ada3e6d989677/App/PlozziOS/Assets.xcassets/AppIcon.appiconset/PlozzAppIcon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2026.12.23",
+          "buildVersion": "8232",
+          "date": "2026-12-23",
+          "downloadURL": "https://github.com/brandomoore/Plozz/releases/download/release/081/Plozz-ios-unsigned.ipa",
+          "size": 85835349,
+          "minOSVersion": "18.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (PlozzWidgets)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.thatcube.Plozz.selfbuild\n• Size: 86 MB\n──────────\nPlozz is a media player that streams from Jellyfin, Plex, Emby, network shares and IPTV, with offline downloads for watching without a connection."
+        }
+      ],
+      "version": "2026.12.23",
+      "versionDate": "2026-12-23",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (PlozzWidgets)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.thatcube.Plozz.selfbuild\n• Size: 86 MB\n──────────\nPlozz is a media player that streams from Jellyfin, Plex, Emby, network shares and IPTV, with offline downloads for watching without a connection.",
+      "downloadURL": "https://github.com/brandomoore/Plozz/releases/download/release/081/Plozz-ios-unsigned.ipa",
+      "size": 85835349,
+      "minOSVersion": "18.0",
+      "fullDate": "20261223000000",
+      "type": 1
+    }
+  ]
+}
