@@ -17,7 +17,7 @@
       "bundleID": "com.yuroyami.syncplay.iosApp",
       "developerName": "yuroyami",
       "subtitle": "Synkplay is an unofficial Syncplay client for iOS that keeps video playback in step with friends watching the same file. It connects to Syncplay…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.yuroyami.syncplay.iosApp\n• Size: 93 MB\n──────────\nSynkplay is an unofficial Syncplay client for iOS that keeps video playback in step with friends watching the same file. It connects to Syncplay servers so everyone's player stays synchronized.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.yuroyami.syncplay.iosApp\n• Size: 93 MB\n──────────\nSynkplay is an unofficial Syncplay client for iOS that keeps video playback in step with friends watching the same file. It connects to Syncplay servers so everyone's player stays synchronized.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/yuroyami/syncplay-mobile/f0aa0dfd7fc08759e48958abb5a5c348eaf5d23b/iosApp/src/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "icon": "https://raw.githubusercontent.com/yuroyami/syncplay-mobile/f0aa0dfd7fc08759e48958abb5a5c348eaf5d23b/iosApp/src/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "tintColor": "000000",

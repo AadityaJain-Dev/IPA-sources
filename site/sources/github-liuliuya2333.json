@@ -17,7 +17,7 @@
       "bundleID": "com.liuliuya.PiliNative",
       "developerName": "liuliuya2333",
       "subtitle": "LiLite is a native third-party Bilibili client built from scratch in SwiftUI and UIKit, with dual mpv and AVPlayer playback engines, danmaku…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.liuliuya.PiliNative\n• Size: 40 MB\n──────────\nLiLite is a native third-party Bilibili client built from scratch in SwiftUI and UIKit, with dual mpv and AVPlayer playback engines, danmaku comments, picture-in-picture, and offline caching. It also adopts the iOS 26 Liquid Glass design.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.liuliuya.PiliNative\n• Size: 40 MB\n──────────\nLiLite is a native third-party Bilibili client built from scratch in SwiftUI and UIKit, with dual mpv and AVPlayer playback engines, danmaku comments, picture-in-picture, and offline caching. It also adopts the iOS 26 Liquid Glass design.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiLite/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiLite/icon.webp",
       "tintColor": "000000",

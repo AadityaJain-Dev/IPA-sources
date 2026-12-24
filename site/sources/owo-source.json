@@ -17,7 +17,7 @@
       "bundleID": "com.example.piliplus",
       "developerName": "OwO Source",
       "subtitle": "PiliPlus is a community-built third-party Bilibili client with a Flutter interface, letting you browse a Bilibili feed and play videos in its own…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.example.piliplus\n• Size: 25 MB\n──────────\nPiliPlus is a community-built third-party Bilibili client with a Flutter interface, letting you browse a Bilibili feed and play videos in its own player. It is an independent app, not affiliated with Bilibili.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.example.piliplus\n• Size: 25 MB\n──────────\nPiliPlus is a community-built third-party Bilibili client with a Flutter interface, letting you browse a Bilibili feed and play videos in its own player. It is an independent app, not affiliated with Bilibili.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.example.piliplus.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.example.piliplus.png",
       "tintColor": "000000",
@@ -244,8 +244,8 @@
       "bundleIdentifier": "app.swiftgram.ios",
       "bundleID": "app.swiftgram.ios",
       "developerName": "OwO Source",
-      "subtitle": "Swiftgram is an open source Telegram client focused on privacy, with no ads and no limits on chats or media. This build is injected with…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 6 (BroadcastUploadExtension, IntentsExtension, NotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: app.swiftgram.ios\n• Size: 72 MB\n──────────\nSwiftgram is an open source Telegram client focused on privacy, with no ads and no limits on chats or media. This build is injected with SwiftgramCrack 1.1.",
+      "subtitle": "Swiftgram is an open source Telegram client focused on privacy, with no ads and no limits on chats, media or file sizes.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 6 (BroadcastUploadExtension, IntentsExtension, NotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: app.swiftgram.ios\n• Size: 72 MB\n──────────\nSwiftgram is an open source Telegram client focused on privacy, with no ads and no limits on chats, media or file sizes.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/app.swiftgram.ios.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/app.swiftgram.ios.png",
       "tintColor": "000000",
@@ -257,12 +257,12 @@
           "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-11-21/Swiftgram_12.2_Nothing_@repo.owo.network.ipa",
           "size": 72453754,
           "minOSVersion": "13.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 6 (BroadcastUploadExtension, IntentsExtension, NotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: app.swiftgram.ios\n• Size: 72 MB\n──────────\nSwiftgram is an open source Telegram client focused on privacy, with no ads and no limits on chats or media. This build is injected with…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 6 (BroadcastUploadExtension, IntentsExtension, NotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: app.swiftgram.ios\n• Size: 72 MB\n──────────\nSwiftgram is an open source Telegram client focused on privacy, with no ads and no limits on chats, media or file sizes."
         }
       ],
       "version": "12.2",
       "versionDate": "2025-11-21",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 6 (BroadcastUploadExtension, IntentsExtension, NotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: app.swiftgram.ios\n• Size: 72 MB\n──────────\nSwiftgram is an open source Telegram client focused on privacy, with no ads and no limits on chats or media. This build is injected with…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 6 (BroadcastUploadExtension, IntentsExtension, NotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: app.swiftgram.ios\n• Size: 72 MB\n──────────\nSwiftgram is an open source Telegram client focused on privacy, with no ads and no limits on chats, media or file sizes.",
       "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-11-21/Swiftgram_12.2_Nothing_@repo.owo.network.ipa",
       "size": 72453754,
       "minOSVersion": "13.0",
@@ -275,7 +275,7 @@
       "bundleID": "app.swiftgram.ios.swiftgramcrack",
       "developerName": "OwO Source",
       "subtitle": "Swiftgram is an open source Telegram client focused on privacy, with no ads and no limits on chats or media. This build is injected with…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: app.swiftgram.ios\n• Size: 72 MB\n──────────\nSwiftgram is an open source Telegram client focused on privacy, with no ads and no limits on chats or media. This build is injected with SwiftgramCrack 1.1.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: app.swiftgram.ios\n• Size: 72 MB\n──────────\nSwiftgram is an open source Telegram client focused on privacy, with no ads and no limits on chats or media. This build is injected with SwiftgramCrack 1.1.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/app.swiftgram.ios.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/app.swiftgram.ios.png",
       "tintColor": "000000",
@@ -305,7 +305,7 @@
       "bundleID": "com.atebits.Tweetie2",
       "developerName": "OwO Source",
       "subtitle": "Tweaks: bhFLEX, BHTwitter",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: BHTwitter, keychainfix, libbhFLEX\n• Extensions: 5 (OpenTwitterSafariExtension, ShareExtension, TwitterNotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.atebits.Tweetie2\n• Size: 158 MB\n──────────\nThis X (Twitter) build adds BHTwitter, removing ads, unlocking Twitter Blue features, and enabling video downloads even from private accounts. It also adds themes, a custom tab bar, app icons and post saving. It has not been updated since February and may have issues on newer X versions.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: BHTwitter, keychainfix, libbhFLEX\n• Extensions: 5 (OpenTwitterSafariExtension, ShareExtension, TwitterNotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.atebits.Tweetie2\n• Size: 158 MB\n──────────\nThis X (Twitter) build adds BHTwitter, removing ads, unlocking Twitter Blue features, and enabling video downloads even from private accounts. It also adds themes, a custom tab bar, app icons and post saving. It has not been updated since February and may have issues on newer X versions.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.atebits.Tweetie2.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.atebits.Tweetie2.png",
       "tintColor": "000000",
@@ -371,7 +371,7 @@
       "bundleID": "com.atebits.Tweetie2.twitter-neofreebird",
       "developerName": "OwO Source",
       "subtitle": "Tweaks: bhFLEX, BHTwitter",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: BHTwitter, FixTwitterLogin, keychainfix, libbhFLEX\n• Extensions: 5 (OpenTwitterSafariExtension, ShareExtension, TwitterNotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.atebits.Tweetie2\n• Size: 153 MB\n──────────\nThis X (Twitter) build adds BHTwitter, removing ads, unlocking Twitter Blue features, and enabling video downloads even from private accounts. It also adds themes, a custom tab bar, app icons and post saving. It has not been updated since February and may have issues on newer X versions.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: BHTwitter, FixTwitterLogin, keychainfix, libbhFLEX\n• Extensions: 5 (OpenTwitterSafariExtension, ShareExtension, TwitterNotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.atebits.Tweetie2\n• Size: 153 MB\n──────────\nThis X (Twitter) build adds BHTwitter, removing ads, unlocking Twitter Blue features, and enabling video downloads even from private accounts. It also adds themes, a custom tab bar, app icons and post saving. It has not been updated since February and may have issues on newer X versions.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.atebits.Tweetie2.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.atebits.Tweetie2.png",
       "tintColor": "000000",
@@ -401,7 +401,7 @@
       "bundleID": "com.burbn.instagram",
       "developerName": "OwO Source",
       "subtitle": "Tweaks: Regram",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Regram, RegramExtension\n• Extensions: 9 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramNotificationContentExtension…)\n• Devices: iPad, iPhone · Minimum iOS 15.1\n• Installs as: com.burbn.instagram\n• Size: 286 MB\n──────────\nInstagram++ is a modified build of Instagram that adds Regram's toolkit: save posts, stories, reels and audio, view stories and messages anonymously, see who unfollowed you, and switch to a grid feed. It also disables read receipts and screenshot detection, with local-only stat spoofing.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Regram, RegramExtension\n• Extensions: 9 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramNotificationContentExtension…)\n• Devices: iPad, iPhone · Minimum iOS 15.1\n• Installs as: com.burbn.instagram\n• Size: 286 MB\n──────────\nInstagram with Regram, which lets you save posts, stories, reels and audio, view stories and messages anonymously, see who unfollows you, and switch to a grid feed layout.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.burbn.instagram.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.burbn.instagram.png",
       "tintColor": "000000",
@@ -413,7 +413,7 @@
           "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-10-03/Instagram_400.1.0_Regram_2.0_@repo.owo.network.ipa",
           "size": 285502894,
           "minOSVersion": "15.1",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Regram, RegramExtension\n• Extensions: 9 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramNotificationContentExtension…)\n• Devices: iPad, iPhone · Minimum iOS 15.1\n• Installs as: com.burbn.instagram\n• Size: 286 MB\n──────────\nInstagram++ is a modified build of Instagram that adds Regram's toolkit: save posts, stories, reels and audio, view stories and messages…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Regram, RegramExtension\n• Extensions: 9 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramNotificationContentExtension…)\n• Devices: iPad, iPhone · Minimum iOS 15.1\n• Installs as: com.burbn.instagram\n• Size: 286 MB\n──────────\nInstagram with Regram, which lets you save posts, stories, reels and audio, view stories and messages anonymously, see who unfollows you, and switch…"
         },
         {
           "version": "398.0.0",
@@ -422,7 +422,7 @@
           "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-09-17/Instagram_398.0.0_Regram_1.0-b37_@repo.owo.network.ipa",
           "size": 273467928,
           "minOSVersion": "15.1",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Regram, RegramExtension\n• Extensions: 9 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramNotificationContentExtension…)\n• Devices: iPad, iPhone · Minimum iOS 15.1\n• Installs as: com.burbn.instagram\n• Size: 273 MB\n──────────\nInstagram++ is a modified build of Instagram that adds Regram's toolkit: save posts, stories, reels and audio, view stories and messages…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Regram, RegramExtension\n• Extensions: 9 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramNotificationContentExtension…)\n• Devices: iPad, iPhone · Minimum iOS 15.1\n• Installs as: com.burbn.instagram\n• Size: 273 MB\n──────────\nInstagram with Regram, which lets you save posts, stories, reels and audio, view stories and messages anonymously, see who unfollows you, and switch…"
         },
         {
           "version": "392.0.0",
@@ -431,7 +431,7 @@
           "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-08-11/Instagram_392.0.0_Regram_1.0-b35_@repo.owo.network.ipa",
           "size": 268168407,
           "minOSVersion": "15.1",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Regram, RegramExtension\n• Extensions: 9 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramNotificationContentExtension…)\n• Devices: iPhone · Minimum iOS 15.1\n• Installs as: com.burbn.instagram\n• Size: 268 MB\n──────────\nInstagram++ is a modified build of Instagram that adds Regram's toolkit: save posts, stories, reels and audio, view stories and messages…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Regram, RegramExtension\n• Extensions: 9 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramNotificationContentExtension…)\n• Devices: iPhone · Minimum iOS 15.1\n• Installs as: com.burbn.instagram\n• Size: 268 MB\n──────────\nInstagram with Regram, which lets you save posts, stories, reels and audio, view stories and messages anonymously, see who unfollows you, and switch…"
         },
         {
           "version": "387.0.0",
@@ -440,7 +440,7 @@
           "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-07-01/Instagram_387.0.0_Regram_1.0-b32_@repo.owo.network.ipa",
           "size": 266117885,
           "minOSVersion": "15.1",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Regram, RegramExtension\n• Extensions: 9 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramNotificationContentExtension…)\n• Devices: iPhone · Minimum iOS 15.1\n• Installs as: com.burbn.instagram\n• Size: 266 MB\n──────────\nInstagram++ is a modified build of Instagram that adds Regram's toolkit: save posts, stories, reels and audio, view stories and messages…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Regram, RegramExtension\n• Extensions: 9 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramNotificationContentExtension…)\n• Devices: iPhone · Minimum iOS 15.1\n• Installs as: com.burbn.instagram\n• Size: 266 MB\n──────────\nInstagram with Regram, which lets you save posts, stories, reels and audio, view stories and messages anonymously, see who unfollows you, and switch…"
         },
         {
           "version": "384.0.0",
@@ -449,7 +449,7 @@
           "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-06-13/Instagram_384.0.0_Regram_1.0-b31_@repo.owo.network.ipa",
           "size": 246169959,
           "minOSVersion": "15.1",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Regram, RegramExtension\n• Extensions: 9 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramNotificationContentExtension…)\n• Devices: iPhone · Minimum iOS 15.1\n• Installs as: com.burbn.instagram\n• Size: 246 MB\n──────────\nInstagram++ is a modified build of Instagram that adds Regram's toolkit: save posts, stories, reels and audio, view stories and messages…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Regram, RegramExtension\n• Extensions: 9 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramNotificationContentExtension…)\n• Devices: iPhone · Minimum iOS 15.1\n• Installs as: com.burbn.instagram\n• Size: 246 MB\n──────────\nInstagram with Regram, which lets you save posts, stories, reels and audio, view stories and messages anonymously, see who unfollows you, and switch…"
         },
         {
           "version": "380.0.0",
@@ -458,7 +458,7 @@
           "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-05-20/Instagram_380.0.0_Regram_1.0-b30_@repo.owo.network.ipa",
           "size": 235196886,
           "minOSVersion": "15.1",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Regram, RegramExtension\n• Extensions: 10 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramIntentsExtension…)\n• Devices: iPhone · Minimum iOS 15.1\n• Installs as: com.burbn.instagram\n• Size: 235 MB\n──────────\nInstagram++ is a modified build of Instagram that adds Regram's toolkit: save posts, stories, reels and audio, view stories and messages…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Regram, RegramExtension\n• Extensions: 10 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramIntentsExtension…)\n• Devices: iPhone · Minimum iOS 15.1\n• Installs as: com.burbn.instagram\n• Size: 235 MB\n──────────\nInstagram with Regram, which lets you save posts, stories, reels and audio, view stories and messages anonymously, see who unfollows you, and switch…"
         },
         {
           "version": "378.0.0",
@@ -467,12 +467,12 @@
           "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-05-01/Instagram_378.0.0_Regram_1.0-b29_@repo.owo.network.ipa",
           "size": 267498787,
           "minOSVersion": "15.1",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Regram, RegramExtension\n• Extensions: 10 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramIntentsExtension…)\n• Devices: iPhone · Minimum iOS 15.1\n• Installs as: com.burbn.instagram\n• Size: 267 MB\n──────────\nInstagram++ is a modified build of Instagram that adds Regram's toolkit: save posts, stories, reels and audio, view stories and messages…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Regram, RegramExtension\n• Extensions: 10 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramIntentsExtension…)\n• Devices: iPhone · Minimum iOS 15.1\n• Installs as: com.burbn.instagram\n• Size: 267 MB\n──────────\nInstagram with Regram, which adds media saving for posts, stories, reels and audio, anonymous story and message viewing, follower insights that show…"
         }
       ],
       "version": "400.1.0",
       "versionDate": "2025-10-03",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Regram, RegramExtension\n• Extensions: 9 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramNotificationContentExtension…)\n• Devices: iPad, iPhone · Minimum iOS 15.1\n• Installs as: com.burbn.instagram\n• Size: 286 MB\n──────────\nInstagram++ is a modified build of Instagram that adds Regram's toolkit: save posts, stories, reels and audio, view stories and messages…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Regram, RegramExtension\n• Extensions: 9 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramNotificationContentExtension…)\n• Devices: iPad, iPhone · Minimum iOS 15.1\n• Installs as: com.burbn.instagram\n• Size: 286 MB\n──────────\nInstagram with Regram, which lets you save posts, stories, reels and audio, view stories and messages anonymously, see who unfollows you, and switch…",
       "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-10-03/Instagram_400.1.0_Regram_2.0_@repo.owo.network.ipa",
       "size": 285502894,
       "minOSVersion": "15.1",
@@ -485,7 +485,7 @@
       "bundleID": "wiki.qaq.Asspp",
       "developerName": "OwO Source",
       "subtitle": "Asspp lets you manage multiple Apple IDs across App Store regions, switch stores instantly, and download official IPAs from anywhere without signing…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: wiki.qaq.Asspp\n• Size: 7 MB\n──────────\nAsspp lets you manage multiple Apple IDs across App Store regions, switch stores instantly, and download official IPAs from anywhere without signing out of your device. Downloads use your own Apple ID, so a secondary or burner account is strongly recommended.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: wiki.qaq.Asspp\n• Size: 7 MB\n──────────\nAsspp lets you manage multiple Apple IDs across App Store regions, switch stores instantly, and download official IPAs from anywhere without signing out of your device. Downloads use your own Apple ID, so a secondary or burner account is strongly recommended.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/wiki.qaq.Asspp.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/wiki.qaq.Asspp.png",
       "tintColor": "000000",
@@ -541,8 +541,8 @@
       "bundleIdentifier": "nz.owo.DYDL",
       "bundleID": "nz.owo.DYDL",
       "developerName": "OwO Source",
-      "subtitle": "DYDL is a small productivity app from OwO Source for organizing daily tasks and managing time. This build is injected with Nothing, a tweak that…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: nz.owo.DYDL\n• Size: 929 KB\n──────────\nDYDL is a small productivity app from OwO Source for organizing daily tasks and managing time. This build is injected with Nothing, a tweak that strips ads and tracking from apps.",
+      "subtitle": "Injected with Nothing",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: nz.owo.DYDL\n• Size: 929 KB\n──────────\nInjected with Nothing\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/nz.owo.DYDL.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/nz.owo.DYDL.png",
       "tintColor": "000000",
@@ -554,12 +554,12 @@
           "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-08-18/DYDL_1.0.0_Nothing_@repo.owo.network.ipa",
           "size": 928970,
           "minOSVersion": "16.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: nz.owo.DYDL\n• Size: 929 KB\n──────────\nDYDL is a small productivity app from OwO Source for organizing daily tasks and managing time. This build is injected with Nothing, a tweak that…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: nz.owo.DYDL\n• Size: 929 KB\n──────────\nInjected with Nothing"
         }
       ],
       "version": "1.0",
       "versionDate": "2025-08-18",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: nz.owo.DYDL\n• Size: 929 KB\n──────────\nDYDL is a small productivity app from OwO Source for organizing daily tasks and managing time. This build is injected with Nothing, a tweak that…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: nz.owo.DYDL\n• Size: 929 KB\n──────────\nInjected with Nothing",
       "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-08-18/DYDL_1.0.0_Nothing_@repo.owo.network.ipa",
       "size": 928970,
       "minOSVersion": "16.0",
@@ -572,7 +572,7 @@
       "bundleID": "com.tencent.xin.wechat-pkc-wx",
       "developerName": "OwO Source",
       "subtitle": "Tweaks: MiYou, PKCWeChatTools, WCMyPageInfoCenter +5",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: HBWechatHelper, MiYou, PKCWeChatTools, WCElite, WCMyPageInfoCenter, libMMHBBackPush_8.1, libMMHBCallKitOpen_8.1, libMMHBIpadLogin_8.1, libSubstitute, wcplugins, xnsp\n• Extensions: 1 (WeChatNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.tencent.xin\n• Size: 358 MB\n──────────\nWeChat is a messaging and social app with chats, calls, payments, and Mini Programs. This build adds recall blocking, keyword auto replies, group admin tools, AI message summaries, chat background blur, custom timestamps, and theme tools.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: HBWechatHelper, MiYou, PKCWeChatTools, WCElite, WCMyPageInfoCenter, libMMHBBackPush_8.1, libMMHBCallKitOpen_8.1, libMMHBIpadLogin_8.1, libSubstitute, wcplugins, xnsp\n• Extensions: 1 (WeChatNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.tencent.xin\n• Size: 358 MB\n──────────\nWeChat is a messaging and social app with chats, calls, payments, and Mini Programs. This build adds recall blocking, keyword auto replies, group admin tools, AI message summaries, chat background blur, custom timestamps, and theme tools.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "tintColor": "000000",
@@ -611,7 +611,7 @@
       "bundleID": "com.tencent.xin.wechat-pkc-miyou-wcelite",
       "developerName": "OwO Source",
       "subtitle": "Tweaks: MiYou, PKCWeChatTools, WCMyPageInfoCenter +5",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, WCABTestC2CLivePhoto, WCElite, WCMyPageInfoCenter, libMMHBBackPush_8.1, libMMHBCallKitOpen_8.1, libMMHBIpadLogin_8.1, libSubstitute, wcplugins, xnsp\n• Extensions: 1 (WeChatNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.tencent.xin\n• Size: 328 MB\n──────────\nWeChat is a messaging and social app with chats, calls, payments, and Mini Programs. This build adds recall blocking, keyword auto replies, group admin tools, chat background blur, custom timestamps, and theme tools.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, WCABTestC2CLivePhoto, WCElite, WCMyPageInfoCenter, libMMHBBackPush_8.1, libMMHBCallKitOpen_8.1, libMMHBIpadLogin_8.1, libSubstitute, wcplugins, xnsp\n• Extensions: 1 (WeChatNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.tencent.xin\n• Size: 328 MB\n──────────\nWeChat is a messaging and social app with chats, calls, payments, and Mini Programs. This build adds recall blocking, keyword auto replies, group admin tools, chat background blur, custom timestamps, and theme tools.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "tintColor": "000000",
@@ -640,8 +640,8 @@
       "bundleIdentifier": "com.bilibili.inter",
       "bundleID": "com.bilibili.inter",
       "developerName": "OwO Source",
-      "subtitle": "BilibiliIntl is a community and video app for anime, comics, games, and other shared interests, with feeds, comments, and live streams. This build…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 4 (intentextension_inter, intentuiextension_inter, notificationcontentextension_inter…)\n• Devices: iPhone · Minimum iOS 12.0\n• Installs as: com.bilibili.inter\n• Size: 187 MB\n──────────\nBilibiliIntl is a community and video app for anime, comics, games, and other shared interests, with feeds, comments, and live streams. This build is injected with Nothing, a tweak that strips out ads and other unwanted elements.",
+      "subtitle": "Bilibili is a community and video app for anime, gaming, music and other shared interests, with feeds, comments and live streams.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 4 (intentextension_inter, intentuiextension_inter, notificationcontentextension_inter…)\n• Devices: iPhone · Minimum iOS 12.0\n• Installs as: com.bilibili.inter\n• Size: 187 MB\n──────────\nBilibili is a community and video app for anime, gaming, music and other shared interests, with feeds, comments and live streams.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.bilibili.inter.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.bilibili.inter.png",
       "tintColor": "000000",
@@ -653,12 +653,12 @@
           "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-07-04/BilibiliIntl_3.20.1_Nothing_@repo.owo.network.ipa",
           "size": 186959725,
           "minOSVersion": "12.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 4 (intentextension_inter, intentuiextension_inter, notificationcontentextension_inter…)\n• Devices: iPhone · Minimum iOS 12.0\n• Installs as: com.bilibili.inter\n• Size: 187 MB\n──────────\nBilibiliIntl is a community and video app for anime, comics, games, and other shared interests, with feeds, comments, and live streams. This build…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 4 (intentextension_inter, intentuiextension_inter, notificationcontentextension_inter…)\n• Devices: iPhone · Minimum iOS 12.0\n• Installs as: com.bilibili.inter\n• Size: 187 MB\n──────────\nBilibili is a community and video app for anime, gaming, music and other shared interests, with feeds, comments and live streams."
         }
       ],
       "version": "3.20.1",
       "versionDate": "2025-07-04",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 4 (intentextension_inter, intentuiextension_inter, notificationcontentextension_inter…)\n• Devices: iPhone · Minimum iOS 12.0\n• Installs as: com.bilibili.inter\n• Size: 187 MB\n──────────\nBilibiliIntl is a community and video app for anime, comics, games, and other shared interests, with feeds, comments, and live streams. This build…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 4 (intentextension_inter, intentuiextension_inter, notificationcontentextension_inter…)\n• Devices: iPhone · Minimum iOS 12.0\n• Installs as: com.bilibili.inter\n• Size: 187 MB\n──────────\nBilibili is a community and video app for anime, gaming, music and other shared interests, with feeds, comments and live streams.",
       "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-07-04/BilibiliIntl_3.20.1_Nothing_@repo.owo.network.ipa",
       "size": 186959725,
       "minOSVersion": "12.0",
@@ -671,7 +671,7 @@
       "bundleID": "com.tencent.xin.wechat-pkc-miyou",
       "developerName": "OwO Source",
       "subtitle": "Tweaks: MiYou, PKCWeChatTools, WCMyPageInfoCenter +6",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, WCABTestLocalBackup, WCABTestVoiceRecordView, WCElite, WCMyPageInfoCenter, libMMHBBackPush_8.1, libMMHBCallKitOpen_8.1, libMMHBIpadLogin_8.1, libSubstitute, wcplugins, xnsp\n• Extensions: 1 (WeChatNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.tencent.xin\n• Size: 332 MB\n──────────\nA modified WeChat build that blocks message recalls, adds keyword auto replies, group admin tools and AI message summaries, plus chat background blur, custom timestamps and theme options. It also enables CallKit calling, iPad login and background push notifications.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, WCABTestLocalBackup, WCABTestVoiceRecordView, WCElite, WCMyPageInfoCenter, libMMHBBackPush_8.1, libMMHBCallKitOpen_8.1, libMMHBIpadLogin_8.1, libSubstitute, wcplugins, xnsp\n• Extensions: 1 (WeChatNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.tencent.xin\n• Size: 332 MB\n──────────\nA modified WeChat build that blocks message recalls, adds keyword auto replies, group admin tools and AI message summaries, plus chat background blur, custom timestamps and theme options. It also enables CallKit calling, iPad login and background push notifications.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "tintColor": "000000",
@@ -701,7 +701,7 @@
       "bundleID": "com.tencent.xin.wechat-pkc-miyou-push-sound",
       "developerName": "OwO Source",
       "subtitle": "Tweaks: MiYou, PKCWeChatTools, WCMyPageInfoCenter +5",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, WCABTestVoiceRecordView, WCElite, WCMyPageInfoCenter, libMMHBBackPush_8.1, libMMHBCallKitOpen_8.1, libMMHBIpadLogin_8.1, libSubstitute, wcplugins, xnsp\n• Extensions: 1 (WeChatNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.tencent.xin\n• Size: 332 MB\n──────────\nWeChat is a messaging and social app with chats, calls, payments, and Mini Programs. This build adds recall blocking, keyword auto replies, group admin tools, chat background blur, custom timestamps, and theme tools.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, WCABTestVoiceRecordView, WCElite, WCMyPageInfoCenter, libMMHBBackPush_8.1, libMMHBCallKitOpen_8.1, libMMHBIpadLogin_8.1, libSubstitute, wcplugins, xnsp\n• Extensions: 1 (WeChatNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.tencent.xin\n• Size: 332 MB\n──────────\nWeChat is a messaging and social app with chats, calls, payments, and Mini Programs. This build adds recall blocking, keyword auto replies, group admin tools, chat background blur, custom timestamps, and theme tools.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "tintColor": "000000",
@@ -730,8 +730,8 @@
       "bundleIdentifier": "com.tencent.xin.wechat-no-tweaks",
       "bundleID": "com.tencent.xin.wechat-no-tweaks",
       "developerName": "OwO Source",
-      "subtitle": "WeChat is Tencent's messaging and social app for chats, calls, Official Accounts, Mini Programs, and Weixin Pay. This build ships pre-injected with…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 6 (WeChatNotificationServiceExtension, WeChatScreenCapture, WeChatShareExtensionNew…)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.tencent.xin\n• Size: 312 MB\n──────────\nWeChat is Tencent's messaging and social app for chats, calls, Official Accounts, Mini Programs, and Weixin Pay. This build ships pre-injected with PKC, MiYou, and XNSP.",
+      "subtitle": "WeChat is a messaging and social app for chatting, calling, reading news and using local services through Official Accounts and Mini Programs, plus…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 6 (WeChatNotificationServiceExtension, WeChatScreenCapture, WeChatShareExtensionNew…)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.tencent.xin\n• Size: 312 MB\n──────────\nWeChat is a messaging and social app for chatting, calling, reading news and using local services through Official Accounts and Mini Programs, plus mobile payments with Weixin Pay.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "tintColor": "000000",
@@ -743,7 +743,7 @@
           "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-06-09/WeChat_8.0.57_Nothing_@repo.owo.network.ipa",
           "size": 311741968,
           "minOSVersion": "14.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 6 (WeChatNotificationServiceExtension, WeChatScreenCapture, WeChatShareExtensionNew…)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.tencent.xin\n• Size: 312 MB\n──────────\nWeChat is Tencent's messaging and social app for chats, calls, Official Accounts, Mini Programs, and Weixin Pay. This build ships pre-injected with…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 6 (WeChatNotificationServiceExtension, WeChatScreenCapture, WeChatShareExtensionNew…)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.tencent.xin\n• Size: 312 MB\n──────────\nWeChat is a messaging and social app for chatting, calling, reading news and using local services through Official Accounts and Mini Programs, plus…"
         },
         {
           "version": "8.0.31",
@@ -752,12 +752,12 @@
           "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2024-03-05/WeChat_8.0.31_Nothing_@repo.owo.network.ipa",
           "size": 225608119,
           "minOSVersion": "13.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 4 (WeChatNotificationServiceExtension, WeChatShareExtensionNew, WeChatSiriExtension…)\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.tencent.xin\n• Size: 226 MB\n──────────\nWeChat is Tencent's messaging and social app for chats, calls, Official Accounts, Mini Programs, and Weixin Pay. This build ships pre-injected with…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 4 (WeChatNotificationServiceExtension, WeChatShareExtensionNew, WeChatSiriExtension…)\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.tencent.xin\n• Size: 226 MB\n──────────\nWeChat is a messaging and social app for chatting, calling, reading news and using local services through Official Accounts and Mini Programs, plus…"
         }
       ],
       "version": "8.0.57",
       "versionDate": "2025-06-10",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 6 (WeChatNotificationServiceExtension, WeChatScreenCapture, WeChatShareExtensionNew…)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.tencent.xin\n• Size: 312 MB\n──────────\nWeChat is Tencent's messaging and social app for chats, calls, Official Accounts, Mini Programs, and Weixin Pay. This build ships pre-injected with…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 6 (WeChatNotificationServiceExtension, WeChatScreenCapture, WeChatShareExtensionNew…)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.tencent.xin\n• Size: 312 MB\n──────────\nWeChat is a messaging and social app for chatting, calling, reading news and using local services through Official Accounts and Mini Programs, plus…",
       "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-06-09/WeChat_8.0.57_Nothing_@repo.owo.network.ipa",
       "size": 311741968,
       "minOSVersion": "14.0",
@@ -770,7 +770,7 @@
       "bundleID": "com.tencent.xin.wechat-pkc-push-sound-fixed",
       "developerName": "OwO Source",
       "subtitle": "Tweaks: MiYou, PKCWeChatTools, WCMyPageInfoCenter +2",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, WCElite, WCMyPageInfoCenter, libMMHBBackPush_8.0, libSubstitute, wcplugins, xnsp\n• Extensions: 1 (WeChatNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.tencent.xin\n• Size: 307 MB\n──────────\nWeChat is a messaging and social app for chats, calls, payments and Mini Programs. This build adds recall blocking, keyword auto replies, group admin tools, AI message summaries, chat background blur, custom timestamps and theme tools, plus a fix for push notification sounds.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, WCElite, WCMyPageInfoCenter, libMMHBBackPush_8.0, libSubstitute, wcplugins, xnsp\n• Extensions: 1 (WeChatNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.tencent.xin\n• Size: 307 MB\n──────────\nWeChat is a messaging and social app for chats, calls, payments and Mini Programs. This build adds recall blocking, keyword auto replies, group admin tools, AI message summaries, chat background blur, custom timestamps and theme tools, plus a fix for push notification sounds.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "tintColor": "000000",
@@ -800,7 +800,7 @@
       "bundleID": "com.tencent.xin.wechat-pkc-push-sound",
       "developerName": "OwO Source",
       "subtitle": "Tweaks: MiYou, PKCWeChatTools, WCMyPageInfoCenter +2",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, WCElite, WCMyPageInfoCenter, libMMHBBackPush_8.0, libSubstitute, wcplugins, xnsp\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.tencent.xin\n• Size: 332 MB\n──────────\nWeChat is a messaging and social app for chats, calls, payments and Mini Programs. This build adds recall blocking, keyword auto replies, group admin tools, AI message summaries, chat background blur, custom timestamps and theme tools, plus a fix for push notification sounds.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, WCElite, WCMyPageInfoCenter, libMMHBBackPush_8.0, libSubstitute, wcplugins, xnsp\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.tencent.xin\n• Size: 332 MB\n──────────\nWeChat is a messaging and social app for chats, calls, payments and Mini Programs. This build adds recall blocking, keyword auto replies, group admin tools, AI message summaries, chat background blur, custom timestamps and theme tools, plus a fix for push notification sounds.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "tintColor": "000000",
@@ -830,7 +830,7 @@
       "bundleID": "com.tencent.xin.wechat-pkc-wcelite",
       "developerName": "OwO Source",
       "subtitle": "Tweaks: MiYou, PKCWeChatTools, WCMyPageInfoCenter +3",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, WCElite, WCMyPageInfoCenter, libMMHBBackPush_7.0, libMMHBIpadLogin_7.0, libSubstitute, wcplugins, xnsp\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.tencent.xin\n• Size: 344 MB\n──────────\nWeChat is a messaging and social app for chats, calls, payments and Mini Programs. This build adds PKCWeChatTools for blocking message recalls, keyword auto replies and group admin tools, plus WCElite for chat background blur, custom timestamps and themes.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, WCElite, WCMyPageInfoCenter, libMMHBBackPush_7.0, libMMHBIpadLogin_7.0, libSubstitute, wcplugins, xnsp\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.tencent.xin\n• Size: 344 MB\n──────────\nWeChat is a messaging and social app for chats, calls, payments and Mini Programs. This build adds PKCWeChatTools for blocking message recalls, keyword auto replies and group admin tools, plus WCElite for chat background blur, custom timestamps and themes.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "tintColor": "000000",
@@ -860,7 +860,7 @@
       "bundleID": "com.atebits.Tweetie2.twitter",
       "developerName": "OwO Source",
       "subtitle": "Tweaks: BHTwitter",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: BHTwitter, keychainfix\n• Extensions: 4 (ShareExtension, TwitterNotificationContentExtension, TwitterNotificationServiceExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.atebits.Tweetie2\n• Size: 167 MB\n──────────\nBHTwitter adds video downloads (even from private accounts), ad removal, Twitter Blue features, custom themes, tab bar options and app icons to X. iOS 14 users should use the 02-14-2023 release or this build injected into Twitter v9.44.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: BHTwitter, keychainfix\n• Extensions: 4 (ShareExtension, TwitterNotificationContentExtension, TwitterNotificationServiceExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.atebits.Tweetie2\n• Size: 167 MB\n──────────\nBHTwitter adds video downloads (even from private accounts), ad removal, Twitter Blue features, custom themes, tab bar options and app icons to X. iOS 14 users should use the 02-14-2023 release or this build injected into Twitter v9.44.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.atebits.Tweetie2.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.atebits.Tweetie2.png",
       "tintColor": "000000",
@@ -889,8 +889,8 @@
       "bundleIdentifier": "com.ss.iphone.ugc.Aweme.douyin",
       "bundleID": "com.ss.iphone.ugc.Aweme.douyin",
       "developerName": "OwO Source",
-      "subtitle": "Douyin (Chinese TikTok) is a short video and livestream app for watching, creating, and shopping. This build has NoWatermark injected, so saved…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: DYYY\n• Extensions: 8 (AWEVideoWidget, AwemeBroadcastExtension, AwemeDYShareExtension…)\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.ss.iphone.ugc.Aweme\n• Size: 757 MB\n──────────\nDouyin (Chinese TikTok) is a short video and livestream app for watching, creating, and shopping. This build has NoWatermark injected, so saved videos come out without the Douyin watermark.",
+      "subtitle": "Douyin, the Chinese short video app for watching and sharing clips, with DYYY 2.2-7 added for extra customization options.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: DYYY\n• Extensions: 8 (AWEVideoWidget, AwemeBroadcastExtension, AwemeDYShareExtension…)\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.ss.iphone.ugc.Aweme\n• Size: 757 MB\n──────────\nDouyin, the Chinese short video app for watching and sharing clips, with DYYY 2.2-7 added for extra customization options.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.ss.iphone.ugc.Aweme.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.ss.iphone.ugc.Aweme.png",
       "tintColor": "000000",
@@ -902,7 +902,7 @@
           "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-05-14/Douyin_34.2.0_DYYY_2.2-7_@repo.owo.network.ipa",
           "size": 756876088,
           "minOSVersion": "12.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: DYYY\n• Extensions: 8 (AWEVideoWidget, AwemeBroadcastExtension, AwemeDYShareExtension…)\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.ss.iphone.ugc.Aweme\n• Size: 757 MB\n──────────\nDouyin (Chinese TikTok) is a short video and livestream app for watching, creating, and shopping. This build has NoWatermark injected, so saved…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: DYYY\n• Extensions: 8 (AWEVideoWidget, AwemeBroadcastExtension, AwemeDYShareExtension…)\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.ss.iphone.ugc.Aweme\n• Size: 757 MB\n──────────\nDouyin, the Chinese short video app for watching and sharing clips, with DYYY 2.2-7 added for extra customization options."
         },
         {
           "version": "33.1.0",
@@ -911,12 +911,12 @@
           "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-02-14/Douyin_33.1.0_DYYY_1.9_@repo.owo.network.ipa",
           "size": 685480193,
           "minOSVersion": "12.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: DYYY\n• Extensions: 8 (AWEVideoWidget, AwemeBroadcastExtension, AwemeDYShareExtension…)\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.ss.iphone.ugc.Aweme\n• Size: 685 MB\n──────────\nDouyin (Chinese TikTok) is a short video and livestream app for watching, creating, and shopping. This build has NoWatermark injected, so saved…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: DYYY\n• Extensions: 8 (AWEVideoWidget, AwemeBroadcastExtension, AwemeDYShareExtension…)\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.ss.iphone.ugc.Aweme\n• Size: 685 MB\n──────────\nDouyin, the Chinese short video app for watching and sharing clips, with DYYY 2.2-7 added for extra customization options."
         }
       ],
       "version": "34.2.0",
       "versionDate": "2025-05-14",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: DYYY\n• Extensions: 8 (AWEVideoWidget, AwemeBroadcastExtension, AwemeDYShareExtension…)\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.ss.iphone.ugc.Aweme\n• Size: 757 MB\n──────────\nDouyin (Chinese TikTok) is a short video and livestream app for watching, creating, and shopping. This build has NoWatermark injected, so saved…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: DYYY\n• Extensions: 8 (AWEVideoWidget, AwemeBroadcastExtension, AwemeDYShareExtension…)\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.ss.iphone.ugc.Aweme\n• Size: 757 MB\n──────────\nDouyin, the Chinese short video app for watching and sharing clips, with DYYY 2.2-7 added for extra customization options.",
       "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-05-14/Douyin_34.2.0_DYYY_2.2-7_@repo.owo.network.ipa",
       "size": 756876088,
       "minOSVersion": "12.0",
@@ -929,7 +929,7 @@
       "bundleID": "com.tencent.xin.wechat-pkc-push-sound-2",
       "developerName": "OwO Source",
       "subtitle": "Tweaks: MiYou, PKCWeChatTools, WCMyPageInfoCenter +1",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, WCMyPageInfoCenter, libMMHBBackPush_7.0, libSubstitute, wcplugins, xnsp\n• Extensions: 1 (WeChatNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.tencent.xin\n• Size: 306 MB\n──────────\nWeChat is a messaging and social app with calls, payments, Mini Programs and Official Accounts. This build adds PKC tools for blocking message recalls, keyword auto replies, group admin features and AI message summaries, plus MiYou and background push support.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, WCMyPageInfoCenter, libMMHBBackPush_7.0, libSubstitute, wcplugins, xnsp\n• Extensions: 1 (WeChatNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.tencent.xin\n• Size: 306 MB\n──────────\nWeChat is a messaging and social app with calls, payments, Mini Programs and Official Accounts. This build adds PKC tools for blocking message recalls, keyword auto replies, group admin features and AI message summaries, plus MiYou and background push support.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "tintColor": "000000",
@@ -959,7 +959,7 @@
       "bundleID": "com.tencent.xin.wechat-pkc-miyou-push",
       "developerName": "OwO Source",
       "subtitle": "Tweaks: MiYou, PKCWeChatTools, WCMyPageInfoCenter +1",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, WCMyPageInfoCenter, libMMHBBackPush_7.0, libSubstitute, wcplugins, xnsp\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.tencent.xin\n• Size: 331 MB\n──────────\nWeChat is a messaging and social app with calls, payments, Mini Programs and Official Accounts. This build adds PKC tools for blocking message recalls, keyword auto replies, group admin features and AI message summaries, plus MiYou and background push support.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, WCMyPageInfoCenter, libMMHBBackPush_7.0, libSubstitute, wcplugins, xnsp\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.tencent.xin\n• Size: 331 MB\n──────────\nWeChat is a messaging and social app with calls, payments, Mini Programs and Official Accounts. This build adds PKC tools for blocking message recalls, keyword auto replies, group admin features and AI message summaries, plus MiYou and background push support.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "tintColor": "000000",
@@ -1007,7 +1007,7 @@
       "bundleID": "com.burbn.instagram.regram",
       "developerName": "OwO Source",
       "subtitle": "Tweaks: Regram",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Regram\n• Extensions: 10 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramIntentsExtension…)\n• Devices: iPhone · Minimum iOS 15.1\n• Installs as: com.burbn.instagram\n• Size: 218 MB\n──────────\nInstagram++ is a modified build of Instagram that adds Regram's toolkit: save posts, stories, reels and audio, view stories and messages anonymously, see who unfollowed you, and switch to a grid feed. It also disables read receipts and screenshot detection, with local-only stat spoofing.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Regram\n• Extensions: 10 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramIntentsExtension…)\n• Devices: iPhone · Minimum iOS 15.1\n• Installs as: com.burbn.instagram\n• Size: 218 MB\n──────────\nInstagram with Regram, which lets you save posts, stories, reels and audio, view stories and messages anonymously, see who unfollows you, and switch to a grid feed layout.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.burbn.instagram.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.burbn.instagram.png",
       "tintColor": "000000",
@@ -1019,7 +1019,7 @@
           "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-04-18/Instagram_376.0.0_Regram_1.0-b27_@repo.owo.network.ipa",
           "size": 217661244,
           "minOSVersion": "15.1",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Regram\n• Extensions: 10 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramIntentsExtension…)\n• Devices: iPhone · Minimum iOS 15.1\n• Installs as: com.burbn.instagram\n• Size: 218 MB\n──────────\nInstagram++ is a modified build of Instagram that adds Regram's toolkit: save posts, stories, reels and audio, view stories and messages…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Regram\n• Extensions: 10 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramIntentsExtension…)\n• Devices: iPhone · Minimum iOS 15.1\n• Installs as: com.burbn.instagram\n• Size: 218 MB\n──────────\nInstagram with Regram, which lets you save posts, stories, reels and audio, view stories and messages anonymously, see who unfollows you, and switch…"
         },
         {
           "version": "374.1.10",
@@ -1028,7 +1028,7 @@
           "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-04-10/Instagram_374.1.10_Regram_1.0-b26_@repo.owo.network.ipa",
           "size": 215291319,
           "minOSVersion": "15.1",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Regram\n• Extensions: 10 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramIntentsExtension…)\n• Devices: iPhone · Minimum iOS 15.1\n• Installs as: com.burbn.instagram\n• Size: 215 MB\n──────────\nInstagram++ is a modified build of Instagram that adds Regram's toolkit: save posts, stories, reels and audio, view stories and messages…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Regram\n• Extensions: 10 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramIntentsExtension…)\n• Devices: iPhone · Minimum iOS 15.1\n• Installs as: com.burbn.instagram\n• Size: 215 MB\n──────────\nInstagram with Regram, which adds media saving for posts, stories, reels and audio, anonymous story and message viewing, follower insights that show…"
         },
         {
           "version": "369.0.0",
@@ -1037,7 +1037,7 @@
           "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-03-14/Instagram_369.0.0_Regram_1.0-b23_@repo.owo.network.ipa",
           "size": 206021368,
           "minOSVersion": "15.1",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Regram\n• Extensions: 10 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramIntentsExtension…)\n• Devices: iPhone · Minimum iOS 15.1\n• Installs as: com.burbn.instagram\n• Size: 206 MB\n──────────\nInstagram++ is a modified build of Instagram that adds Regram's toolkit: save posts, stories, reels and audio, view stories and messages…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Regram\n• Extensions: 10 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramIntentsExtension…)\n• Devices: iPhone · Minimum iOS 15.1\n• Installs as: com.burbn.instagram\n• Size: 206 MB\n──────────\nInstagram with Regram, which lets you save posts, stories, reels and audio, view stories and messages anonymously, see who unfollows you, and switch…"
         },
         {
           "version": "367.0.0",
@@ -1046,7 +1046,7 @@
           "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-02-14/Instagram_367.0.0_Regram_1.0-b22_@repo.owo.network.ipa",
           "size": 205395385,
           "minOSVersion": "15.1",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Regram\n• Extensions: 10 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramIntentsExtension…)\n• Devices: iPhone · Minimum iOS 15.1\n• Installs as: com.burbn.instagram\n• Size: 205 MB\n──────────\nInstagram++ is a modified build of Instagram that adds Regram's toolkit: save posts, stories, reels and audio, view stories and messages…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Regram\n• Extensions: 10 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramIntentsExtension…)\n• Devices: iPhone · Minimum iOS 15.1\n• Installs as: com.burbn.instagram\n• Size: 205 MB\n──────────\nInstagram with Regram, which lets you save posts, stories, reels and audio, view stories and messages anonymously, see who unfollows you, and switch…"
         },
         {
           "version": "362.1.0",
@@ -1055,12 +1055,12 @@
           "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-01-13/Instagram_362.0.0_Regram_1.0-b20_@repo.owo.network.ipa",
           "size": 204357512,
           "minOSVersion": "15.1",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Regram\n• Extensions: 10 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramIntentsExtension…)\n• Devices: iPhone · Minimum iOS 15.1\n• Installs as: com.burbn.instagram\n• Size: 204 MB\n──────────\nInstagram++ is a modified build of Instagram that adds Regram's toolkit: save posts, stories, reels and audio, view stories and messages…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Regram\n• Extensions: 10 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramIntentsExtension…)\n• Devices: iPhone · Minimum iOS 15.1\n• Installs as: com.burbn.instagram\n• Size: 204 MB\n──────────\nInstagram with Regram, which lets you save posts, stories, reels and audio, view stories and messages anonymously, see who unfollows you, and switch…"
         }
       ],
       "version": "376.0.0",
       "versionDate": "2025-04-18",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Regram\n• Extensions: 10 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramIntentsExtension…)\n• Devices: iPhone · Minimum iOS 15.1\n• Installs as: com.burbn.instagram\n• Size: 218 MB\n──────────\nInstagram++ is a modified build of Instagram that adds Regram's toolkit: save posts, stories, reels and audio, view stories and messages…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Regram\n• Extensions: 10 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramIntentsExtension…)\n• Devices: iPhone · Minimum iOS 15.1\n• Installs as: com.burbn.instagram\n• Size: 218 MB\n──────────\nInstagram with Regram, which lets you save posts, stories, reels and audio, view stories and messages anonymously, see who unfollows you, and switch…",
       "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2025-04-18/Instagram_376.0.0_Regram_1.0-b27_@repo.owo.network.ipa",
       "size": 217661244,
       "minOSVersion": "15.1",
@@ -1073,7 +1073,7 @@
       "bundleID": "com.tencent.xin.wechat-pkc-miyou-2",
       "developerName": "OwO Source",
       "subtitle": "Tweaks: MiYou, PKCWeChatTools, MMHBBackPush",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, libMMHBBackPush, libSubstitute, wcplugins, xnsp\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.tencent.xin\n• Size: 331 MB\n──────────\nWeChat is Tencent's messaging and social app for chats, calls, payments, and Mini Programs. This build adds PKCWeChatTools for blocking message recalls, keyword auto replies, group admin tools, and AI message summaries, plus MiYou and background push support for message notifications.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, libMMHBBackPush, libSubstitute, wcplugins, xnsp\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.tencent.xin\n• Size: 331 MB\n──────────\nWeChat is Tencent's messaging and social app for chats, calls, payments, and Mini Programs. This build adds PKCWeChatTools for blocking message recalls, keyword auto replies, group admin tools, and AI message summaries, plus MiYou and background push support for message notifications.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "tintColor": "000000",
@@ -1112,7 +1112,7 @@
       "bundleID": "com.tencent.xin.wechat-pkc",
       "developerName": "OwO Source",
       "subtitle": "Tweaks: MiYou, PKCWeChatTools",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, libJailedShim, wcplugins, xnsp\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.tencent.xin\n• Size: 330 MB\n──────────\nA modified WeChat build with PKCWeChatTools, which blocks message recalls, adds keyword auto replies, group admin tools, and message statistics with AI summaries. MiYou is also injected for extra customization.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, libJailedShim, wcplugins, xnsp\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.tencent.xin\n• Size: 330 MB\n──────────\nA modified WeChat build with PKCWeChatTools, which blocks message recalls, adds keyword auto replies, group admin tools, and message statistics with AI summaries. MiYou is also injected for extra customization.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "tintColor": "000000",
@@ -1169,7 +1169,7 @@
       "bundleID": "com.c1d3r.Hot-Tub",
       "developerName": "OwO Source",
       "subtitle": "Hot Tub is a native iOS adult video app with no account required, offering tabbed browsing, favorites, watch history, and multi-network search. It…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.c1d3r.Hot-Tub\n• Size: 22 MB\n──────────\nHot Tub is a native iOS adult video app with no account required, offering tabbed browsing, favorites, watch history, and multi-network search. It adds Face ID or Touch ID locking, Bluetooth speaker warnings, and filters to block performers or keywords.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.c1d3r.Hot-Tub\n• Size: 22 MB\n──────────\nHot Tub is a native iOS adult video app with no account required, offering tabbed browsing, favorites, watch history, and multi-network search. It adds Face ID or Touch ID locking, Bluetooth speaker warnings, and filters to block performers or keywords.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.c1d3r.Hot-Tub.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.c1d3r.Hot-Tub.png",
       "tintColor": "000000",
@@ -1199,7 +1199,7 @@
       "bundleID": "com.sina.weibo",
       "developerName": "OwO Source",
       "subtitle": "Tweaks: WBNoAds, FuckWeiboNoAds",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: FuckWeiboNoAds, WBNoAds, libJailedShim\n• Extensions: 7 (NotificationContentExtension, NotificationServiceExtension, ScreenRecordExtension…)\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: com.sina.weibo\n• Size: 176 MB\n──────────\nWeibo is a Chinese social network for sharing posts, following accounts, and discovering trending topics. This build strips out ads, including the launch screen ads and the red packet buttons in the top bar and bottom right corner.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: FuckWeiboNoAds, WBNoAds, libJailedShim\n• Extensions: 7 (NotificationContentExtension, NotificationServiceExtension, ScreenRecordExtension…)\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: com.sina.weibo\n• Size: 176 MB\n──────────\nWeibo is a Chinese social network for sharing posts, following accounts, and discovering trending topics. This build strips out ads, including the launch screen ads and the red packet buttons in the top bar and bottom right corner.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.sina.weibo.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.sina.weibo.png",
       "tintColor": "000000",
@@ -1229,7 +1229,7 @@
       "bundleID": "dev.mineek.MuffinStoreJailed",
       "developerName": "OwO Source",
       "subtitle": "MuffinStoreJailed is a sideloadable app store client that lets you download and install IPAs on non-jailbroken devices. It works without TrollStore…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: dev.mineek.MuffinStoreJailed\n• Size: 459 KB\n──────────\nMuffinStoreJailed is a sideloadable app store client that lets you download and install IPAs on non-jailbroken devices. It works without TrollStore or a jailbreak, so you can grab apps directly on your iPhone or iPad.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: dev.mineek.MuffinStoreJailed\n• Size: 459 KB\n──────────\nMuffinStoreJailed is a sideloadable app store client that lets you download and install IPAs on non-jailbroken devices. It works without TrollStore or a jailbreak, so you can grab apps directly on your iPhone or iPad.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/dev.mineek.MuffinStoreJailed.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/dev.mineek.MuffinStoreJailed.png",
       "tintColor": "000000",
@@ -1259,7 +1259,7 @@
       "bundleID": "com.tencent.xin.wechat",
       "developerName": "OwO Source",
       "subtitle": "WeChat is Tencent's messaging and social app for chats, calls, Official Accounts, Mini Programs, and Weixin Pay. This build ships pre-injected with…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, WCMyPageInfoCenter, wcplugins, xnsp\n• Extensions: 6 (WeChatNotificationServiceExtension, WeChatScreenCapture, WeChatShareExtensionNew…)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.tencent.xin\n• Size: 344 MB\n──────────\nWeChat is Tencent's messaging and social app for chats, calls, Official Accounts, Mini Programs, and Weixin Pay. This build ships pre-injected with PKC, MiYou, and XNSP.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, WCMyPageInfoCenter, wcplugins, xnsp\n• Extensions: 6 (WeChatNotificationServiceExtension, WeChatScreenCapture, WeChatShareExtensionNew…)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.tencent.xin\n• Size: 344 MB\n──────────\nWeChat is Tencent's messaging and social app for chats, calls, Official Accounts, Mini Programs, and Weixin Pay. This build ships pre-injected with PKC, MiYou, and XNSP.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "tintColor": "000000",
@@ -1289,7 +1289,7 @@
       "bundleID": "com.burbn.instagram.libwatusitoolssl-regram",
       "developerName": "OwO Source",
       "subtitle": "Tweaks: Regram, WatusiToolsSL",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Regram, libWatusiToolsSL\n• Extensions: 9 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramIntentsExtension…)\n• Devices: iPhone · Minimum iOS 15.1\n• Installs as: com.burbn.instagram\n• Size: 197 MB\n──────────\nInstagram with the Regram tweak added, letting you save posts, stories, reels and audio, browse stories and messages without being seen, and see who unfollows you. To unlock it, open Regram settings, tap Manage License, sign in with a free license account and restore your subscription.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Regram, libWatusiToolsSL\n• Extensions: 9 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramIntentsExtension…)\n• Devices: iPhone · Minimum iOS 15.1\n• Installs as: com.burbn.instagram\n• Size: 197 MB\n──────────\nInstagram with the Regram tweak added, letting you save posts, stories, reels and audio, browse stories and messages without being seen, and see who unfollows you. To unlock it, open Regram settings, tap Manage License, sign in with a free license account and restore your subscription.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.burbn.instagram.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.burbn.instagram.png",
       "tintColor": "000000",
@@ -1328,7 +1328,7 @@
       "bundleID": "com.tencent.xin.wechat-2",
       "developerName": "OwO Source",
       "subtitle": "WeChat is Tencent's messaging and social app for chats, calls, Official Accounts, Mini Programs, and Weixin Pay. This build ships pre-injected with…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, wcplugins, xnsp\n• Extensions: 6 (WeChatNotificationServiceExtension, WeChatScreenCapture, WeChatShareExtensionNew…)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.tencent.xin\n• Size: 341 MB\n──────────\nWeChat is Tencent's messaging and social app for chats, calls, Official Accounts, Mini Programs, and Weixin Pay. This build ships pre-injected with PKC, MiYou, and XNSP.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, wcplugins, xnsp\n• Extensions: 6 (WeChatNotificationServiceExtension, WeChatScreenCapture, WeChatShareExtensionNew…)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.tencent.xin\n• Size: 341 MB\n──────────\nWeChat is Tencent's messaging and social app for chats, calls, Official Accounts, Mini Programs, and Weixin Pay. This build ships pre-injected with PKC, MiYou, and XNSP.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "tintColor": "000000",
@@ -1357,8 +1357,8 @@
       "bundleIdentifier": "com.ss.iphone.ugc.Aweme",
       "bundleID": "com.ss.iphone.ugc.Aweme",
       "developerName": "OwO Source",
-      "subtitle": "Douyin (Chinese TikTok) is a short video and livestream app for watching, creating, and shopping. This build has NoWatermark injected, so saved…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 8 (AWEVideoWidget, AwemeBroadcastExtension, AwemeDYShareExtension…)\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.ss.iphone.ugc.Aweme\n• Size: 424 MB\n──────────\nDouyin (Chinese TikTok) is a short video and livestream app for watching, creating, and shopping. This build has NoWatermark injected, so saved videos come out without the Douyin watermark.",
+      "subtitle": "Aweme is the Chinese short video app Douyin, where you watch and post clips, follow creators and join livestreams.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 8 (AWEVideoWidget, AwemeBroadcastExtension, AwemeDYShareExtension…)\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.ss.iphone.ugc.Aweme\n• Size: 424 MB\n──────────\nAweme is the Chinese short video app Douyin, where you watch and post clips, follow creators and join livestreams.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.ss.iphone.ugc.Aweme.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.ss.iphone.ugc.Aweme.png",
       "tintColor": "000000",
@@ -1370,7 +1370,7 @@
           "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2024-10-08/Aweme_31.6.0_Nothing_@repo.owo.network.ipa",
           "size": 424177613,
           "minOSVersion": "12.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 8 (AWEVideoWidget, AwemeBroadcastExtension, AwemeDYShareExtension…)\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.ss.iphone.ugc.Aweme\n• Size: 424 MB\n──────────\nDouyin (Chinese TikTok) is a short video and livestream app for watching, creating, and shopping. This build has NoWatermark injected, so saved…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 8 (AWEVideoWidget, AwemeBroadcastExtension, AwemeDYShareExtension…)\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.ss.iphone.ugc.Aweme\n• Size: 424 MB\n──────────\nAweme is the Chinese short video app Douyin, where you watch and post clips, follow creators and join livestreams."
         },
         {
           "version": "29.6.0",
@@ -1379,7 +1379,7 @@
           "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2024-04-23/Douyin_29.6.0_Nothing_@repo.owo.network.ipa",
           "size": 313386974,
           "minOSVersion": "12.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 8 (AWEVideoWidget, AwemeBroadcastExtension, AwemeDYShareExtension…)\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.ss.iphone.ugc.Aweme\n• Size: 313 MB\n──────────\nDouyin (Chinese TikTok) is a short video and livestream app for watching, creating, and shopping. This build has NoWatermark injected, so saved…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 8 (AWEVideoWidget, AwemeBroadcastExtension, AwemeDYShareExtension…)\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.ss.iphone.ugc.Aweme\n• Size: 313 MB\n──────────\nDouyin is a short video and live streaming app where you can watch, create and share clips with music, filters and effects, plus follow creators and…"
         },
         {
           "version": "27.1.0",
@@ -1388,12 +1388,12 @@
           "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2023-10-06/DouYin_27.1.0_Nothing_@repo.owo.network.ipa",
           "size": 301987964,
           "minOSVersion": "11.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 8 (AWEVideoWidget, AwemeBroadcastExtension, AwemeDYShareExtension…)\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: com.ss.iphone.ugc.Aweme\n• Size: 302 MB\n──────────\nDouyin (Chinese TikTok) is a short video and livestream app for watching, creating, and shopping. This build has NoWatermark injected, so saved…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 8 (AWEVideoWidget, AwemeBroadcastExtension, AwemeDYShareExtension…)\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: com.ss.iphone.ugc.Aweme\n• Size: 302 MB\n──────────\nDouyin is a short video and live streaming app where you can watch, create and share clips with music, filters and effects, plus follow creators and…"
         }
       ],
       "version": "31.6.0",
       "versionDate": "2024-10-09",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 8 (AWEVideoWidget, AwemeBroadcastExtension, AwemeDYShareExtension…)\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.ss.iphone.ugc.Aweme\n• Size: 424 MB\n──────────\nDouyin (Chinese TikTok) is a short video and livestream app for watching, creating, and shopping. This build has NoWatermark injected, so saved…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 8 (AWEVideoWidget, AwemeBroadcastExtension, AwemeDYShareExtension…)\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.ss.iphone.ugc.Aweme\n• Size: 424 MB\n──────────\nAweme is the Chinese short video app Douyin, where you watch and post clips, follow creators and join livestreams.",
       "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2024-10-08/Aweme_31.6.0_Nothing_@repo.owo.network.ipa",
       "size": 424177613,
       "minOSVersion": "12.0",
@@ -1406,7 +1406,7 @@
       "bundleID": "com.ss.iphone.ugc.Aweme.nowatermark",
       "developerName": "OwO Source",
       "subtitle": "Douyin (Chinese TikTok) is a short video and livestream app for watching, creating, and shopping. This build has NoWatermark injected, so saved…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: AwemeDownloadMedia, libJailedShim\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.ss.iphone.ugc.Aweme\n• Size: 422 MB\n──────────\nDouyin (Chinese TikTok) is a short video and livestream app for watching, creating, and shopping. This build has NoWatermark injected, so saved videos come out without the Douyin watermark.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: AwemeDownloadMedia, libJailedShim\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.ss.iphone.ugc.Aweme\n• Size: 422 MB\n──────────\nDouyin (Chinese TikTok) is a short video and livestream app for watching, creating, and shopping. This build has NoWatermark injected, so saved videos come out without the Douyin watermark.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.ss.iphone.ugc.Aweme.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.ss.iphone.ugc.Aweme.png",
       "tintColor": "000000",
@@ -1436,7 +1436,7 @@
       "bundleID": "com.blink.academy.nomoraw",
       "developerName": "OwO Source",
       "subtitle": "NOMORAW is a professional mobile camera app that brings ProRAW capture, a 16-bit image processing pipeline, and pro camera color calibration…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: NOMORAWCrack\n• Extensions: none\n• Devices: iPhone · Minimum iOS 13.0\n• Installs as: com.blink.academy.nomoraw\n• Size: 17 MB\n──────────\nNOMORAW is a professional mobile camera app that brings ProRAW capture, a 16-bit image processing pipeline, and pro camera color calibration profiles to your iPhone. This build is injected with a crack, so premium features are unlocked.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: NOMORAWCrack\n• Extensions: none\n• Devices: iPhone · Minimum iOS 13.0\n• Installs as: com.blink.academy.nomoraw\n• Size: 17 MB\n──────────\nNOMORAW is a professional mobile camera app that brings ProRAW capture, a 16-bit image processing pipeline, and pro camera color calibration profiles to your iPhone. This build is injected with a crack, so premium features are unlocked.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.blink.academy.nomoraw.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.blink.academy.nomoraw.png",
       "tintColor": "000000",
@@ -1475,7 +1475,7 @@
       "bundleID": "com.tencent.xin.wechat-pkc-friendaddedtime-livephoto",
       "developerName": "OwO Source",
       "subtitle": "Tweaks: MiYou, PKCWeChatTools, WCEnableShowContactAddCreateTime +1",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, WCEnableMomentsLivePhoto, WCEnableShowContactAddCreateTime, libJailedShim, wcplugins, xnsp\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.tencent.xin\n• Size: 327 MB\n──────────\nWeChat is a messaging and social app for chats, calls, payments, and Mini Programs. This build adds tools for blocking message recalls, keyword auto replies, group management, and message stats, plus friend-added timestamps and Live Photo support in Moments.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, WCEnableMomentsLivePhoto, WCEnableShowContactAddCreateTime, libJailedShim, wcplugins, xnsp\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.tencent.xin\n• Size: 327 MB\n──────────\nWeChat is a messaging and social app for chats, calls, payments, and Mini Programs. This build adds tools for blocking message recalls, keyword auto replies, group management, and message stats, plus friend-added timestamps and Live Photo support in Moments.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "tintColor": "000000",
@@ -1505,7 +1505,7 @@
       "bundleID": "com.tencent.xin.wechat-pkc-friendaddedtime",
       "developerName": "OwO Source",
       "subtitle": "Tweaks: MiYou, PKCWeChatTools, WCEnableShowContactAddCreateTime",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, WCEnableShowContactAddCreateTime, libJailedShim, wcplugins, xnsp\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.tencent.xin\n• Size: 327 MB\n──────────\nWeChat is Tencent's all-in-one messaging, calling, payments and Mini Program app. This build adds PKC tools including recall blocking, keyword auto replies, group admin tools and AI message summaries, plus MiYou and FriendAddedTime.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, WCEnableShowContactAddCreateTime, libJailedShim, wcplugins, xnsp\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.tencent.xin\n• Size: 327 MB\n──────────\nWeChat is Tencent's all-in-one messaging, calling, payments and Mini Program app. This build adds PKC tools including recall blocking, keyword auto replies, group admin tools and AI message summaries, plus MiYou and FriendAddedTime.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "tintColor": "000000",
@@ -1535,7 +1535,7 @@
       "bundleID": "com.tencent.xin.wechat-3",
       "developerName": "OwO Source",
       "subtitle": "Tweaks: MiYou, PKCWeChatTools",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, libSubstitute, wcplugins, xnsp\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.tencent.xin\n• Size: 328 MB\n──────────\nA modified WeChat build with PKCWeChatTools, which blocks message recalls, adds keyword auto replies, group admin tools, and message statistics with AI summaries. MiYou is also injected for extra customization.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, libSubstitute, wcplugins, xnsp\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.tencent.xin\n• Size: 328 MB\n──────────\nA modified WeChat build with PKCWeChatTools, which blocks message recalls, adds keyword auto replies, group admin tools, and message statistics with AI summaries. MiYou is also injected for extra customization.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "tintColor": "000000",
@@ -1564,8 +1564,8 @@
       "bundleIdentifier": "jp.naver.line",
       "bundleID": "jp.naver.line",
       "developerName": "OwO Source",
-      "subtitle": "LINE is a messaging app for free voice and video calls, chats, and stickers. This build is injected with Nothing, so no changes or extra features…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 7 (LineIntentsExtension, LineIntentsUIExtension, LineNotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: jp.naver.line\n• Size: 141 MB\n──────────\nLINE is a messaging app for free voice and video calls, chats, and stickers. This build is injected with Nothing, so no changes or extra features are documented.",
+      "subtitle": "LINE is a messaging app for free voice and video calls, chats and stickers.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 7 (LineIntentsExtension, LineIntentsUIExtension, LineNotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: jp.naver.line\n• Size: 141 MB\n──────────\nLINE is a messaging app for free voice and video calls, chats and stickers.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/jp.naver.line.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/jp.naver.line.png",
       "tintColor": "000000",
@@ -1577,12 +1577,12 @@
           "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2024-09-02/LINE_14.14.0_Nothing_@repo.owo.network.ipa",
           "size": 141374807,
           "minOSVersion": "16.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 7 (LineIntentsExtension, LineIntentsUIExtension, LineNotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: jp.naver.line\n• Size: 141 MB\n──────────\nLINE is a messaging app for free voice and video calls, chats, and stickers. This build is injected with Nothing, so no changes or extra features…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 7 (LineIntentsExtension, LineIntentsUIExtension, LineNotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: jp.naver.line\n• Size: 141 MB\n──────────\nLINE is a messaging app for free voice and video calls, chats and stickers."
         }
       ],
       "version": "14.14.0",
       "versionDate": "2024-09-02",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 7 (LineIntentsExtension, LineIntentsUIExtension, LineNotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: jp.naver.line\n• Size: 141 MB\n──────────\nLINE is a messaging app for free voice and video calls, chats, and stickers. This build is injected with Nothing, so no changes or extra features…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 7 (LineIntentsExtension, LineIntentsUIExtension, LineNotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: jp.naver.line\n• Size: 141 MB\n──────────\nLINE is a messaging app for free voice and video calls, chats and stickers.",
       "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2024-09-02/LINE_14.14.0_Nothing_@repo.owo.network.ipa",
       "size": 141374807,
       "minOSVersion": "16.0",
@@ -1594,8 +1594,8 @@
       "bundleIdentifier": "uclort.com.AppInfo",
       "bundleID": "uclort.com.AppInfo",
       "developerName": "OwO Source",
-      "subtitle": "AppInfo is a utility for inspecting app packages, pulling out metadata like version, name, and icon from IPA, APK, and AAB files. This build is…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: uclort.com.AppInfo\n• Size: 5 MB\n──────────\nAppInfo is a utility for inspecting app packages, pulling out metadata like version, name, and icon from IPA, APK, and AAB files. This build is injected with Nothing, a tweak that strips ads and tracking from the app.",
+      "subtitle": "AppInfo is a utility that shows details about the apps installed on your device.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: uclort.com.AppInfo\n• Size: 5 MB\n──────────\nAppInfo is a utility that shows details about the apps installed on your device.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/uclort.com.AppInfo.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/uclort.com.AppInfo.png",
       "tintColor": "000000",
@@ -1607,7 +1607,7 @@
           "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2024-08-21/AppInfo_2.0.5_Nothing_By_uclort_@repo.owo.network.ipa",
           "size": 4790996,
           "minOSVersion": "15.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: uclort.com.AppInfo\n• Size: 5 MB\n──────────\nAppInfo is a utility for inspecting app packages, pulling out metadata like version, name, and icon from IPA, APK, and AAB files. This build is…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: uclort.com.AppInfo\n• Size: 5 MB\n──────────\nAppInfo is a utility that shows details about the apps installed on your device."
         },
         {
           "version": "2.0.4",
@@ -1616,7 +1616,7 @@
           "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2024-08-17/AppInfo_2.0.4_Nothing_By_uclort_@repo.owo.network.ipa",
           "size": 4778148,
           "minOSVersion": "15.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: uclort.com.AppInfo\n• Size: 5 MB\n──────────\nAppInfo is a utility for inspecting app packages, pulling out metadata like version, name, and icon from IPA, APK, and AAB files. This build is…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: uclort.com.AppInfo\n• Size: 5 MB\n──────────\nAppInfo is a utility that shows details about the apps installed on your device."
         },
         {
           "version": "0.1.1",
@@ -1625,12 +1625,12 @@
           "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2023-10-31/AppInfo_0.1.1_Nothing_By_uclort_@repo.owo.network.ipa",
           "size": 4368910,
           "minOSVersion": "15.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: uclort.com.AppInfo\n• Size: 4 MB\n──────────\nAppInfo is a utility for inspecting app packages, pulling out metadata like version, name, and icon from IPA, APK, and AAB files. This build is…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: uclort.com.AppInfo\n• Size: 4 MB\n──────────\nAppInfo is a utility that shows details about the apps installed on your device."
         }
       ],
       "version": "2.0.5",
       "versionDate": "2024-08-21",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: uclort.com.AppInfo\n• Size: 5 MB\n──────────\nAppInfo is a utility for inspecting app packages, pulling out metadata like version, name, and icon from IPA, APK, and AAB files. This build is…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: uclort.com.AppInfo\n• Size: 5 MB\n──────────\nAppInfo is a utility that shows details about the apps installed on your device.",
       "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2024-08-21/AppInfo_2.0.5_Nothing_By_uclort_@repo.owo.network.ipa",
       "size": 4790996,
       "minOSVersion": "15.0",
@@ -1643,7 +1643,7 @@
       "bundleID": "com.tencent.qy.xin",
       "developerName": "OwO Source",
       "subtitle": "Tweaks: 插件管理, DouTu, HBWechatHelper +3",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: DouTu, HBWechatHelper, MiYou, WeChatNoAds, WeChatTweak, libJailedShim, æä»¶ç®¡ç\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.tencent.qy.xin\n• Size: 321 MB\n──────────\nWeChat is Tencent's messaging and social app for chats, calls, payments, and Mini Programs. This build injects the MiYou tweak plus several unverified extras such as WeChatNoAds and WeChatTweak, so expect ad blocking and extra chat tools.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: DouTu, HBWechatHelper, MiYou, WeChatNoAds, WeChatTweak, libJailedShim, æä»¶ç®¡ç\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.tencent.qy.xin\n• Size: 321 MB\n──────────\nWeChat is a messaging and social app for chats, calls, Official Accounts, Mini Programs and Weixin Pay. This build includes MiYou, a tweak that adds extra customization options to WeChat.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "tintColor": "000000",
@@ -1655,12 +1655,12 @@
           "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2024-08-07/WeChat_8.0.50_PKC_0.5.5_MiYou_3.8.0_BundleID_com.tencent.qy.xin_@repo.owo.network.ipa",
           "size": 320677753,
           "minOSVersion": "13.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: DouTu, HBWechatHelper, MiYou, WeChatNoAds, WeChatTweak, libJailedShim, æä»¶ç®¡ç\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.tencent.qy.xin\n• Size: 321 MB\n──────────\nWeChat is Tencent's messaging and social app for chats, calls, payments, and Mini Programs. This build injects the MiYou tweak plus several…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: DouTu, HBWechatHelper, MiYou, WeChatNoAds, WeChatTweak, libJailedShim, æä»¶ç®¡ç\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.tencent.qy.xin\n• Size: 321 MB\n──────────\nWeChat is a messaging and social app for chats, calls, Official Accounts, Mini Programs and Weixin Pay. This build includes MiYou, a tweak that adds…"
         }
       ],
       "version": "8.0.50",
       "versionDate": "2024-08-07",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: DouTu, HBWechatHelper, MiYou, WeChatNoAds, WeChatTweak, libJailedShim, æä»¶ç®¡ç\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.tencent.qy.xin\n• Size: 321 MB\n──────────\nWeChat is Tencent's messaging and social app for chats, calls, payments, and Mini Programs. This build injects the MiYou tweak plus several…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: DouTu, HBWechatHelper, MiYou, WeChatNoAds, WeChatTweak, libJailedShim, æä»¶ç®¡ç\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.tencent.qy.xin\n• Size: 321 MB\n──────────\nWeChat is a messaging and social app for chats, calls, Official Accounts, Mini Programs and Weixin Pay. This build includes MiYou, a tweak that adds…",
       "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2024-08-07/WeChat_8.0.50_PKC_0.5.5_MiYou_3.8.0_BundleID_com.tencent.qy.xin_@repo.owo.network.ipa",
       "size": 320677753,
       "minOSVersion": "13.0",
@@ -1673,7 +1673,7 @@
       "bundleID": "com.yunti.zzm.dxiao",
       "developerName": "OwO Source",
       "subtitle": "BigBrotherMovies is a movie-tracking app for following new releases, trailers, and film news. This build has no tweaks injected.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: dsxcrack, libJailedShim\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 10.0\n• Installs as: com.yunti.zzm.dxiao\n• Size: 98 MB\n──────────\nBigBrotherMovies is a movie-tracking app for following new releases, trailers, and film news. This build has no tweaks injected.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: dsxcrack, libJailedShim\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 10.0\n• Installs as: com.yunti.zzm.dxiao\n• Size: 98 MB\n──────────\nBigBrotherMovies is a movie-tracking app for following new releases, trailers, and film news. This build has no tweaks injected.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.yunti.zzm.dxiao.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.yunti.zzm.dxiao.png",
       "tintColor": "000000",
@@ -1703,7 +1703,7 @@
       "bundleID": "com.tencent.mm.xin",
       "developerName": "OwO Source",
       "subtitle": "Tweaks: MiYou, PKCWeChatTools",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, libJailedShim, wcplugins, xnsp\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.tencent.mm.xin\n• Size: 319 MB\n──────────\nA modified WeChat build with PKCWeChatTools, which blocks message recalls, adds keyword auto replies, group admin tools, and message statistics with AI summaries. MiYou is also injected for extra customization.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, libJailedShim, wcplugins, xnsp\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.tencent.mm.xin\n• Size: 319 MB\n──────────\nA modified WeChat build with PKCWeChatTools, which blocks message recalls, adds keyword auto replies, group admin tools, and message statistics with AI summaries. MiYou is also injected for extra customization.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "tintColor": "000000",
@@ -1733,7 +1733,7 @@
       "bundleID": "com.tencent.qy.xin.wechat-pkc-miyou-qy",
       "developerName": "OwO Source",
       "subtitle": "Tweaks: MiYou, PKCWeChatTools",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, libJailedShim, wcplugins, xnsp\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.tencent.qy.xin\n• Size: 319 MB\n──────────\nA modified WeChat build with PKCWeChatTools, which blocks message recalls, adds keyword auto replies, group admin tools, and message statistics with AI summaries. MiYou is also injected for extra customization.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, libJailedShim, wcplugins, xnsp\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.tencent.qy.xin\n• Size: 319 MB\n──────────\nA modified WeChat build with PKCWeChatTools, which blocks message recalls, adds keyword auto replies, group admin tools, and message statistics with AI summaries. MiYou is also injected for extra customization.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "tintColor": "000000",
@@ -1763,7 +1763,7 @@
       "bundleID": "com.tencent.wx",
       "developerName": "OwO Source",
       "subtitle": "Tweaks: MiYou, PKCWeChatTools",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, libJailedShim, wcplugins, xnsp\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.tencent.wx\n• Size: 319 MB\n──────────\nA modified WeChat build with PKCWeChatTools, which blocks message recalls, adds keyword auto replies, group admin tools, and message statistics with AI summaries. MiYou is also injected for extra customization.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, libJailedShim, wcplugins, xnsp\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.tencent.wx\n• Size: 319 MB\n──────────\nA modified WeChat build with PKCWeChatTools, which blocks message recalls, adds keyword auto replies, group admin tools, and message statistics with AI summaries. MiYou is also injected for extra customization.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "tintColor": "000000",
@@ -1792,8 +1792,8 @@
       "bundleIdentifier": "com.hdnwbtb.uixnoe",
       "bundleID": "com.hdnwbtb.uixnoe",
       "developerName": "OwO Source",
-      "subtitle": "Asspp+ is an open-source client for managing multiple Apple IDs across different countries and regions, letting you switch App Store accounts and…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.hdnwbtb.uixnoe\n• Size: 7 MB\n──────────\nAsspp+ is an open-source client for managing multiple Apple IDs across different countries and regions, letting you switch App Store accounts and download apps without signing out of your device. This build is injected with Nothing, so no tweaks are added.",
+      "subtitle": "Asspp+ is an independent App Store manager for iOS, letting you browse apps, download older versions, and export IPAs. It also supports an unsigned…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.hdnwbtb.uixnoe\n• Size: 7 MB\n──────────\nAsspp+ is an independent App Store manager for iOS, letting you browse apps, download older versions, and export IPAs. It also supports an unsigned IPA build workflow for installing apps without a signature.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.hdnwbtb.uixnoe.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.hdnwbtb.uixnoe.png",
       "tintColor": "000000",
@@ -1805,12 +1805,12 @@
           "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2024-07-31/Asspp+_2.0.2_Nothing_@repo.owo.network.ipa",
           "size": 7084357,
           "minOSVersion": "15.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.hdnwbtb.uixnoe\n• Size: 7 MB\n──────────\nAsspp+ is an open-source client for managing multiple Apple IDs across different countries and regions, letting you switch App Store accounts and…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.hdnwbtb.uixnoe\n• Size: 7 MB\n──────────\nAsspp+ is an independent App Store manager for iOS, letting you browse apps, download older versions, and export IPAs. It also supports an unsigned…"
         }
       ],
       "version": "2.0",
       "versionDate": "2024-07-31",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.hdnwbtb.uixnoe\n• Size: 7 MB\n──────────\nAsspp+ is an open-source client for managing multiple Apple IDs across different countries and regions, letting you switch App Store accounts and…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.hdnwbtb.uixnoe\n• Size: 7 MB\n──────────\nAsspp+ is an independent App Store manager for iOS, letting you browse apps, download older versions, and export IPAs. It also supports an unsigned…",
       "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2024-07-31/Asspp+_2.0.2_Nothing_@repo.owo.network.ipa",
       "size": 7084357,
       "minOSVersion": "15.0",
@@ -1823,7 +1823,7 @@
       "bundleID": "com.autonavi.amap",
       "developerName": "OwO Source",
       "subtitle": "Tweaks: GDDTHookByX",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: GDDTHookByX, libJailedShim\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: com.autonavi.amap\n• Size: 271 MB\n──────────\nAMap (Gaode Maps) is a China-focused navigation app for driving, transit, and local discovery. This build injects GDDTHookByX, a runtime hook that strips ads and tidies the interface, including repositioning the location and route capsules and narrowing the bottom bar.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: GDDTHookByX, libJailedShim\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: com.autonavi.amap\n• Size: 271 MB\n──────────\nAMap (Gaode Maps) is a China-focused navigation app for driving, transit, and local discovery. This build injects GDDTHookByX, a runtime hook that strips ads and tidies the interface, including repositioning the location and route capsules and narrowing the bottom bar.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.autonavi.amap.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.autonavi.amap.png",
       "tintColor": "000000",
@@ -1853,7 +1853,7 @@
       "bundleID": "com.ss.iphone.ugc.Aweme.douyin-2",
       "developerName": "OwO Source",
       "subtitle": "Tweaks: DyHookbyX",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: DyHookbyX\n• Extensions: 8 (AWEVideoWidget, AwemeBroadcastExtension, AwemeDYShareExtension…)\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.ss.iphone.ugc.Aweme\n• Size: 296 MB\n──────────\nDouYin is the Chinese short-video and livestreaming app from ByteDance. This build injects the DyHookbyX layer tweak, which adds a pure mode, hides interface elements, shows video publish times, and opens its settings menu with a double tap on the screen.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: DyHookbyX\n• Extensions: 8 (AWEVideoWidget, AwemeBroadcastExtension, AwemeDYShareExtension…)\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.ss.iphone.ugc.Aweme\n• Size: 296 MB\n──────────\nDouYin is the Chinese short-video and livestreaming app from ByteDance. This build injects the DyHookbyX layer tweak, which adds a pure mode, hides interface elements, shows video publish times, and opens its settings menu with a double tap on the screen.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.ss.iphone.ugc.Aweme.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.ss.iphone.ugc.Aweme.png",
       "tintColor": "000000",
@@ -1883,7 +1883,7 @@
       "bundleID": "com.tencent.xin.wechat-pkc-2",
       "developerName": "OwO Source",
       "subtitle": "Tweaks: MiYou, PKCWeChatTools",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, libJailedShim, libdkhelperDylib\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.tencent.xin\n• Size: 329 MB\n──────────\nA modified WeChat build with PKCWeChatTools, which blocks message recalls, adds keyword auto replies, group admin tools, and message statistics with AI summaries. MiYou is also injected for extra customization.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, libJailedShim, libdkhelperDylib\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.tencent.xin\n• Size: 329 MB\n──────────\nA modified WeChat build with PKCWeChatTools, which blocks message recalls, adds keyword auto replies, group admin tools, and message statistics with AI summaries. MiYou is also injected for extra customization.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "tintColor": "000000",
@@ -1930,8 +1930,8 @@
       "bundleIdentifier": "com.baidu.map",
       "bundleID": "com.baidu.map",
       "developerName": "OwO Source",
-      "subtitle": "Baidu Maps is a navigation app for driving, transit, walking, and ride-hailing across China, with live traffic, route planning, and arrival alerts…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 6 (BMPUIActionExtension, BMShareExtension, MapWidgetExtension…)\n• Devices: iPhone · Minimum iOS 13.0\n• Installs as: com.baidu.map\n• Size: 299 MB\n──────────\nBaidu Maps is a navigation app for driving, transit, walking, and ride-hailing across China, with live traffic, route planning, and arrival alerts. This build is injected with Nothing, so no changes or unlocks are documented.",
+      "subtitle": "Baidu Maps is Baidu's navigation app for finding places, planning routes and getting turn by turn directions.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 6 (BMPUIActionExtension, BMShareExtension, MapWidgetExtension…)\n• Devices: iPhone · Minimum iOS 13.0\n• Installs as: com.baidu.map\n• Size: 299 MB\n──────────\nBaidu Maps is Baidu's navigation app for finding places, planning routes and getting turn by turn directions.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.baidu.map.watchkitapp.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.baidu.map.watchkitapp.png",
       "tintColor": "000000",
@@ -1943,12 +1943,12 @@
           "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2024-05-14/BaiduMap_20.0.0_Nothing_@repo.owo.network.ipa",
           "size": 299257453,
           "minOSVersion": "13.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 6 (BMPUIActionExtension, BMShareExtension, MapWidgetExtension…)\n• Devices: iPhone · Minimum iOS 13.0\n• Installs as: com.baidu.map\n• Size: 299 MB\n──────────\nBaidu Maps is a navigation app for driving, transit, walking, and ride-hailing across China, with live traffic, route planning, and arrival alerts…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 6 (BMPUIActionExtension, BMShareExtension, MapWidgetExtension…)\n• Devices: iPhone · Minimum iOS 13.0\n• Installs as: com.baidu.map\n• Size: 299 MB\n──────────\nBaidu Maps is Baidu's navigation app for finding places, planning routes and getting turn by turn directions."
         }
       ],
       "version": "20.0.0",
       "versionDate": "2024-05-14",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 6 (BMPUIActionExtension, BMShareExtension, MapWidgetExtension…)\n• Devices: iPhone · Minimum iOS 13.0\n• Installs as: com.baidu.map\n• Size: 299 MB\n──────────\nBaidu Maps is a navigation app for driving, transit, walking, and ride-hailing across China, with live traffic, route planning, and arrival alerts…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 6 (BMPUIActionExtension, BMShareExtension, MapWidgetExtension…)\n• Devices: iPhone · Minimum iOS 13.0\n• Installs as: com.baidu.map\n• Size: 299 MB\n──────────\nBaidu Maps is Baidu's navigation app for finding places, planning routes and getting turn by turn directions.",
       "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2024-05-14/BaiduMap_20.0.0_Nothing_@repo.owo.network.ipa",
       "size": 299257453,
       "minOSVersion": "13.0",
@@ -1960,8 +1960,8 @@
       "bundleIdentifier": "com.taobao.fleamarket",
       "bundleID": "com.taobao.fleamarket",
       "developerName": "OwO Source",
-      "subtitle": "XianYu is Alibaba's secondhand marketplace app for buying and selling used goods, with Alipay-backed transactions and quick listings. This build is…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (FMWidgetExtension, RunnerExt-NotificationService)\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: com.taobao.fleamarket\n• Size: 115 MB\n──────────\nXianYu is Alibaba's secondhand marketplace app for buying and selling used goods, with Alipay-backed transactions and quick listings. This build is injected with Nothing, so expect the same shopping experience with no added tweaks.",
+      "subtitle": "XianYu is Alibaba's secondhand marketplace app, where you can list an item in about 30 seconds and buy or sell with Alipay-backed escrow protection…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (FMWidgetExtension, RunnerExt-NotificationService)\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: com.taobao.fleamarket\n• Size: 115 MB\n──────────\nXianYu is Alibaba's secondhand marketplace app, where you can list an item in about 30 seconds and buy or sell with Alipay-backed escrow protection, no shop setup required.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.taobao.fleamarket.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.taobao.fleamarket.png",
       "tintColor": "000000",
@@ -1973,7 +1973,7 @@
           "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2024-05-15/XianYu_7.15.40_Nothing_@repo.owo.network.ipa",
           "size": 114745054,
           "minOSVersion": "11.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (FMWidgetExtension, RunnerExt-NotificationService)\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: com.taobao.fleamarket\n• Size: 115 MB\n──────────\nXianYu is Alibaba's secondhand marketplace app for buying and selling used goods, with Alipay-backed transactions and quick listings. This build is…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (FMWidgetExtension, RunnerExt-NotificationService)\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: com.taobao.fleamarket\n• Size: 115 MB\n──────────\nXianYu is Alibaba's secondhand marketplace app, where you can list an item in about 30 seconds and buy or sell with Alipay-backed escrow protection…"
         },
         {
           "version": "7.12.71",
@@ -1982,12 +1982,12 @@
           "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2023-10-06/XianYu_7.12.71_Nothing_@repo.owo.network.ipa",
           "size": 115449700,
           "minOSVersion": "11.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (RunnerExt-NotificationService)\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: com.taobao.fleamarket\n• Size: 115 MB\n──────────\nXianYu is Alibaba's secondhand marketplace app for buying and selling used goods, with Alipay-backed transactions and quick listings. This build is…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (RunnerExt-NotificationService)\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: com.taobao.fleamarket\n• Size: 115 MB\n──────────\nXianYu is Alibaba's secondhand marketplace app, where you can list an item in about 30 seconds and buy or sell with Alipay-backed escrow protection…"
         }
       ],
       "version": "7.15.40",
       "versionDate": "2024-05-14",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (FMWidgetExtension, RunnerExt-NotificationService)\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: com.taobao.fleamarket\n• Size: 115 MB\n──────────\nXianYu is Alibaba's secondhand marketplace app for buying and selling used goods, with Alipay-backed transactions and quick listings. This build is…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (FMWidgetExtension, RunnerExt-NotificationService)\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: com.taobao.fleamarket\n• Size: 115 MB\n──────────\nXianYu is Alibaba's secondhand marketplace app, where you can list an item in about 30 seconds and buy or sell with Alipay-backed escrow protection…",
       "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2024-05-15/XianYu_7.15.40_Nothing_@repo.owo.network.ipa",
       "size": 114745054,
       "minOSVersion": "11.0",
@@ -2000,7 +2000,7 @@
       "bundleID": "com.firecore.infuse",
       "developerName": "OwO Source",
       "subtitle": "Infuse is a video player for iPhone, iPad, Apple TV and Mac that plays almost any format without converting files. This build unlocks Pro features…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: InfusePlus\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 10.0\n• Installs as: com.firecore.infuse\n• Size: 40 MB\n──────────\nInfuse is a video player for iPhone, iPad, Apple TV and Mac that plays almost any format without converting files. This build unlocks Pro features, adds background playback, double tap to play or pause, and custom seek times. Its preferences live in the Settings tab.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: InfusePlus\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 10.0\n• Installs as: com.firecore.infuse\n• Size: 40 MB\n──────────\nInfuse is a video player for iPhone, iPad, Apple TV and Mac that plays almost any format without converting files. This build unlocks Pro features, adds background playback, double tap to play or pause, and custom seek times. Its preferences live in the Settings tab.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.firecore.infuse.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.firecore.infuse.png",
       "tintColor": "000000",
@@ -2030,7 +2030,7 @@
       "bundleID": "com.tencent.xin.wechat-pkc-qiuyi",
       "developerName": "OwO Source",
       "subtitle": "Tweaks: MiYou, PKCWeChatTools",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, libJailedShim\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.tencent.xin\n• Size: 332 MB\n──────────\nA modified WeChat build with PKCWeChatTools, which blocks message recalls, adds keyword auto replies, group admin tools, and message statistics with AI summaries. MiYou is also injected for extra customization.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, libJailedShim\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.tencent.xin\n• Size: 332 MB\n──────────\nA modified WeChat build with PKCWeChatTools, which blocks message recalls, adds keyword auto replies, group admin tools, and message statistics with AI summaries. MiYou is also injected for extra customization.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "tintColor": "000000",
@@ -2060,7 +2060,7 @@
       "bundleID": "com.tencent.xin",
       "developerName": "OwO Source",
       "subtitle": "Tweaks: MiYou, PKCWeChatTools",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, libSubstitute\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.tencent.xin\n• Size: 333 MB\n──────────\nA modified WeChat build with PKCWeChatTools, which blocks message recalls, adds keyword auto replies, group admin tools, and message statistics with AI summaries. MiYou is also injected for extra customization.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MiYou, PKCWeChatTools, libSubstitute\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.tencent.xin\n• Size: 333 MB\n──────────\nA modified WeChat build with PKCWeChatTools, which blocks message recalls, adds keyword auto replies, group admin tools, and message statistics with AI summaries. MiYou is also injected for extra customization.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.tencent.xin.png",
       "tintColor": "000000",
@@ -2144,7 +2144,7 @@
       "bundleID": "com.atebits.Tweetie2.twitter-2",
       "developerName": "OwO Source",
       "subtitle": "Tweaks: BHTwitter",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: BHTwitter\n• Extensions: 3 (ShareExtension, TwitterNotificationContentExtension, TwitterNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.atebits.Tweetie2\n• Size: 163 MB\n──────────\nBHTwitter adds video downloads (even from private accounts), ad removal, Twitter Blue features, custom themes, tab bar options and app icons to X. iOS 14 users should use the 02-14-2023 release or this build injected into Twitter v9.44.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: BHTwitter\n• Extensions: 3 (ShareExtension, TwitterNotificationContentExtension, TwitterNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.atebits.Tweetie2\n• Size: 163 MB\n──────────\nBHTwitter adds video downloads (even from private accounts), ad removal, Twitter Blue features, custom themes, tab bar options and app icons to X. iOS 14 users should use the 02-14-2023 release or this build injected into Twitter v9.44.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.atebits.Tweetie2.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.atebits.Tweetie2.png",
       "tintColor": "000000",
@@ -2174,7 +2174,7 @@
       "bundleID": "com.atebits.Tweetie2.x",
       "developerName": "OwO Source",
       "subtitle": "Tweaks: BHTwitter",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: BHTwitter, FixTwitterLogin, sideloadfix\n• Extensions: 3 (ShareExtension, TwitterNotificationContentExtension, TwitterNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.atebits.Tweetie2\n• Size: 98 MB\n──────────\nBHTwitter adds video downloads (even from private accounts), ad removal, Twitter Blue features, custom themes, tab bar options and app icons to X. iOS 14 users should use the 02-14-2023 release or this build injected into Twitter v9.44.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: BHTwitter, FixTwitterLogin, sideloadfix\n• Extensions: 3 (ShareExtension, TwitterNotificationContentExtension, TwitterNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.atebits.Tweetie2\n• Size: 98 MB\n──────────\nBHTwitter adds video downloads (even from private accounts), ad removal, Twitter Blue features, custom themes, tab bar options and app icons to X. iOS 14 users should use the 02-14-2023 release or this build injected into Twitter v9.44.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.atebits.Tweetie2.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.atebits.Tweetie2.png",
       "tintColor": "000000",
@@ -2204,7 +2204,7 @@
       "bundleID": "com.blink.academy.nomo",
       "developerName": "OwO Source",
       "subtitle": "NOMO CAM is a retro-style camera app that recreates the look of classic film cameras and instant prints. This build has the Pro membership unlocked…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libSubstitute, nomohook\n• Extensions: none\n• Devices: iPhone · Minimum iOS 10.0\n• Installs as: com.blink.academy.nomo\n• Size: 36 MB\n──────────\nNOMO CAM is a retro-style camera app that recreates the look of classic film cameras and instant prints. This build has the Pro membership unlocked, giving you access to the full set of film effects and camera modes.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libSubstitute, nomohook\n• Extensions: none\n• Devices: iPhone · Minimum iOS 10.0\n• Installs as: com.blink.academy.nomo\n• Size: 36 MB\n──────────\nNOMO CAM is a retro-style camera app that recreates the look of classic film cameras and instant prints. This build has the Pro membership unlocked, giving you access to the full set of film effects and camera modes.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.blink.academy.nomo.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.blink.academy.nomo.png",
       "tintColor": "000000",
@@ -2234,7 +2234,7 @@
       "bundleID": "com.netease.mailmasterpro",
       "developerName": "OwO Source",
       "subtitle": "MailMasterPro is an email client for managing multiple mail accounts on iPhone. This build has ads removed.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libsbsustruather, libsubstitute\n• Extensions: 2 (ghmailIntentEx, ghmailServiceEx)\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: com.netease.mailmasterpro\n• Size: 43 MB\n──────────\nMailMasterPro is an email client for managing multiple mail accounts on iPhone. This build has ads removed.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libsbsustruather, libsubstitute\n• Extensions: 2 (ghmailIntentEx, ghmailServiceEx)\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: com.netease.mailmasterpro\n• Size: 43 MB\n──────────\nMailMasterPro is an email client for managing multiple mail accounts on iPhone. This build has ads removed.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.netease.mailmasterpro.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.netease.mailmasterpro.png",
       "tintColor": "000000",
@@ -2263,8 +2263,8 @@
       "bundleIdentifier": "com.ss.iphone.ugc.Aweme.douyin-3",
       "bundleID": "com.ss.iphone.ugc.Aweme.douyin-3",
       "developerName": "OwO Source",
-      "subtitle": "Douyin (Chinese TikTok) is a short video and livestream app for watching, creating, and shopping. This build has NoWatermark injected, so saved…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Aweme_2.3-4\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: com.ss.iphone.ugc.Aweme\n• Size: 311 MB\n──────────\nDouyin (Chinese TikTok) is a short video and livestream app for watching, creating, and shopping. This build has NoWatermark injected, so saved videos come out without the Douyin watermark.",
+      "subtitle": "DouYin is the Chinese short-video and livestreaming app, where you can watch and post clips, follow creators and shop.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Aweme_2.3-4\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: com.ss.iphone.ugc.Aweme\n• Size: 311 MB\n──────────\nDouYin is the Chinese short-video and livestreaming app, where you can watch and post clips, follow creators and shop.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.ss.iphone.ugc.Aweme.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.ss.iphone.ugc.Aweme.png",
       "tintColor": "000000",
@@ -2276,12 +2276,12 @@
           "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2023-10-06/DouYin_27.1.0_Aweme_2.3.4_@repo.owo.network.ipa",
           "size": 310668539,
           "minOSVersion": "11.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Aweme_2.3-4\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: com.ss.iphone.ugc.Aweme\n• Size: 311 MB\n──────────\nDouyin (Chinese TikTok) is a short video and livestream app for watching, creating, and shopping. This build has NoWatermark injected, so saved…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Aweme_2.3-4\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: com.ss.iphone.ugc.Aweme\n• Size: 311 MB\n──────────\nDouYin is the Chinese short-video and livestreaming app, where you can watch and post clips, follow creators and shop."
         }
       ],
       "version": "27.1.0",
       "versionDate": "2023-10-06",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Aweme_2.3-4\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: com.ss.iphone.ugc.Aweme\n• Size: 311 MB\n──────────\nDouyin (Chinese TikTok) is a short video and livestream app for watching, creating, and shopping. This build has NoWatermark injected, so saved…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Aweme_2.3-4\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: com.ss.iphone.ugc.Aweme\n• Size: 311 MB\n──────────\nDouYin is the Chinese short-video and livestreaming app, where you can watch and post clips, follow creators and shop.",
       "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/2023-10-06/DouYin_27.1.0_Aweme_2.3.4_@repo.owo.network.ipa",
       "size": 310668539,
       "minOSVersion": "11.0",

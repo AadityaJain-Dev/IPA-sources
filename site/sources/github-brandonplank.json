@@ -12,45 +12,25 @@
   "news": [],
   "apps": [
     {
-      "name": "Flappy Bird (flappy-bird)",
-      "bundleIdentifier": "org.brandonplank.flappybird.flappy-bird",
-      "bundleID": "org.brandonplank.flappybird.flappy-bird",
+      "name": "Flappy Bird",
+      "bundleIdentifier": "org.brandonplank.flappybird",
+      "bundleID": "org.brandonplank.flappybird",
       "developerName": "brandonplank",
       "subtitle": "A fan revival of the classic tap-to-flap game, where you guide a bird through gaps in scrolling pipes. This build adds new features to enhance the…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: org.brandonplank.flappybird\n• Size: 1 MB\n──────────\nA fan revival of the classic tap-to-flap game, where you guide a bird through gaps in scrolling pipes. This build adds new features to enhance the gameplay, including an endless mode so you can keep flapping for infinity.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: org.brandonplank.flappybird\n• Size: 1 MB\n──────────\nA fan revival of the classic tap-to-flap game, where you guide a bird through gaps in scrolling pipes. This build adds new features to enhance the gameplay, including an endless mode so you can keep flapping for infinity.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/brandonplank/flappybird/d61de35af584366a55d8a1e6ded6858216e0d6c1/Flappy%20Bird/Assets.xcassets/AppIcon.appiconset/1024.png",
       "icon": "https://raw.githubusercontent.com/brandonplank/flappybird/d61de35af584366a55d8a1e6ded6858216e0d6c1/Flappy%20Bird/Assets.xcassets/AppIcon.appiconset/1024.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "4.5",
+          "buildVersion": "1",
           "date": "2026-09-10",
           "downloadURL": "https://github.com/brandonplank/flappybird/releases/download/4.5/org.brandonplank.flappybird.ipa",
           "size": 1238203,
           "minOSVersion": "16.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: org.brandonplank.flappybird\n• Size: 1 MB\n──────────\nA fan revival of the classic tap-to-flap game, where you guide a bird through gaps in scrolling pipes. This build adds new features to enhance the…"
-        }
-      ],
-      "version": "4.5",
-      "versionDate": "2026-09-10",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: org.brandonplank.flappybird\n• Size: 1 MB\n──────────\nA fan revival of the classic tap-to-flap game, where you guide a bird through gaps in scrolling pipes. This build adds new features to enhance the…",
-      "downloadURL": "https://github.com/brandonplank/flappybird/releases/download/4.5/org.brandonplank.flappybird.ipa",
-      "size": 1238203,
-      "minOSVersion": "16.0",
-      "fullDate": "20260910000000",
-      "type": 1
-    },
-    {
-      "name": "Flappy Bird",
-      "bundleIdentifier": "org.brandonplank.flappybird",
-      "bundleID": "org.brandonplank.flappybird",
-      "developerName": "Dong Nguyen",
-      "subtitle": "A fan revival of the classic tap-to-flap game, where you guide a bird through gaps in scrolling pipes. This build adds new features to enhance the…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: org.brandonplank.flappybird\n• Size: 2 MB\n──────────\nA fan revival of the classic tap-to-flap game, where you guide a bird through gaps in scrolling pipes. This build adds new features to enhance the gameplay, including an endless mode so you can keep flapping for infinity.",
-      "iconURL": "https://cdn.omnidev.org/icon_rounded-7l.png",
-      "icon": "https://cdn.omnidev.org/icon_rounded-7l.png",
-      "tintColor": "000000",
-      "versions": [
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: org.brandonplank.flappybird\n• Size: 1 MB\n──────────\nA fan revival of the classic tap-to-flap game, where you guide a bird through gaps in scrolling pipes. This build adds new features to enhance the…"
+        },
         {
           "version": "4.3",
           "buildVersion": "1",
@@ -61,13 +41,13 @@
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: org.brandonplank.flappybird\n• Size: 2 MB\n──────────\nA fan revival of the classic tap-to-flap game, where you guide a bird through gaps in scrolling pipes. This build adds new features to enhance the…"
         }
       ],
-      "version": "4.3",
-      "versionDate": "2022-06-14",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: org.brandonplank.flappybird\n• Size: 2 MB\n──────────\nA fan revival of the classic tap-to-flap game, where you guide a bird through gaps in scrolling pipes. This build adds new features to enhance the…",
-      "downloadURL": "https://github.com/brandonplank/flappybird/releases/download/4.3/org.brandonplank.flappybird.ipa",
-      "size": 2099365,
-      "minOSVersion": "13.0",
-      "fullDate": "20220614000000",
+      "version": "4.5",
+      "versionDate": "2026-09-10",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: org.brandonplank.flappybird\n• Size: 1 MB\n──────────\nA fan revival of the classic tap-to-flap game, where you guide a bird through gaps in scrolling pipes. This build adds new features to enhance the…",
+      "downloadURL": "https://github.com/brandonplank/flappybird/releases/download/4.5/org.brandonplank.flappybird.ipa",
+      "size": 1238203,
+      "minOSVersion": "16.0",
+      "fullDate": "20260910000000",
       "type": 1
     }
   ]

@@ -16,24 +16,25 @@
       "bundleIdentifier": "si.mox.mux-pod",
       "bundleID": "si.mox.mux-pod",
       "developerName": "moezakura",
-      "subtitle": "MuxPod lets you manage tmux sessions on your servers over SSH, so you can attach, create, and control sessions from your phone. This build is…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: si.mox.mux-pod\n• Size: 32 MB\n──────────\nMuxPod lets you manage tmux sessions on your servers over SSH, so you can attach, create, and control sessions from your phone. This build is unmodified, with no tweaks or changes documented.",
+      "subtitle": "MuxPod connects to your servers over SSH and lets you attach to any tmux session, window or pane from your phone. Nothing needs installing on the…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: si.mox.mux-pod\n• Size: 32 MB\n──────────\nMuxPod connects to your servers over SSH and lets you attach to any tmux session, window or pane from your phone. Nothing needs installing on the server beyond sshd and tmux, and no third-party cloud sits in between.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/moezakura/mux-pod/87a3d1c74a9bb92de35760d9c8932ffdc1ea2227/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/moezakura/mux-pod/87a3d1c74a9bb92de35760d9c8932ffdc1ea2227/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "0.8.0",
+          "buildVersion": "800",
           "date": "2026-10-21",
           "downloadURL": "https://github.com/moezakura/mux-pod/releases/download/v0.8.0/mux-pod-v0.8.0-unsigned.ipa",
           "size": 31811383,
           "minOSVersion": "15.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: si.mox.mux-pod\n• Size: 32 MB\n──────────\nMuxPod lets you manage tmux sessions on your servers over SSH, so you can attach, create, and control sessions from your phone. This build is…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: si.mox.mux-pod\n• Size: 32 MB\n──────────\nMuxPod connects to your servers over SSH and lets you attach to any tmux session, window or pane from your phone. Nothing needs installing on the…"
         }
       ],
       "version": "0.8.0",
       "versionDate": "2026-10-21",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: si.mox.mux-pod\n• Size: 32 MB\n──────────\nMuxPod lets you manage tmux sessions on your servers over SSH, so you can attach, create, and control sessions from your phone. This build is…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: si.mox.mux-pod\n• Size: 32 MB\n──────────\nMuxPod connects to your servers over SSH and lets you attach to any tmux session, window or pane from your phone. Nothing needs installing on the…",
       "downloadURL": "https://github.com/moezakura/mux-pod/releases/download/v0.8.0/mux-pod-v0.8.0-unsigned.ipa",
       "size": 31811383,
       "minOSVersion": "15.0",

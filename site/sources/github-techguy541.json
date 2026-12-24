@@ -16,8 +16,8 @@
       "bundleIdentifier": "com.techguy.megagames",
       "bundleID": "com.techguy.megagames",
       "developerName": "Tech Guy",
-      "subtitle": "MegaGames bundles a handful of simple retro-style mini-games in one app, including Flappy Bird, Dino Run, Retro Helicopter, Wordle, Smash Karts and…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MegaGames.debug, __preview\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.techguy.megagames\n• Size: 37 MB\n──────────\nMegaGames bundles a handful of simple retro-style mini-games in one app, including Flappy Bird, Dino Run, Retro Helicopter, Wordle, Smash Karts and a drawing tool. It is a straightforward time-killer collection with no tweaks or changes documented.",
+      "subtitle": "MegaGames bundles a handful of retro-style mini-games in one app, including Flappy Bird, Dino Run, Retro Helicopter, Wordle, Smash Karts and a…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MegaGames.debug, __preview\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.techguy.megagames\n• Size: 37 MB\n──────────\nMegaGames bundles a handful of retro-style mini-games in one app, including Flappy Bird, Dino Run, Retro Helicopter, Wordle, Smash Karts and a drawing pad. It is a simple pick-up-and-play collection for quick sessions.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://github.com/TechGuy541/MegaGames/blob/main/App/Assets.xcassets/AppIcon.appiconset/logo%201.png?raw=true",
       "icon": "https://github.com/TechGuy541/MegaGames/blob/main/App/Assets.xcassets/AppIcon.appiconset/logo%201.png?raw=true",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/TechGuy541/MegaGames/releases/download/1.0/MegaGames.ipa",
           "size": 37313356,
           "minOSVersion": "17.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MegaGames.debug, __preview\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.techguy.megagames\n• Size: 37 MB\n──────────\nMegaGames bundles a handful of simple retro-style mini-games in one app, including Flappy Bird, Dino Run, Retro Helicopter, Wordle, Smash Karts and…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MegaGames.debug, __preview\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.techguy.megagames\n• Size: 37 MB\n──────────\nMegaGames bundles a handful of retro-style mini-games in one app, including Flappy Bird, Dino Run, Retro Helicopter, Wordle, Smash Karts and a…"
         }
       ],
       "version": "1.0",
       "versionDate": "2024-11-03",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: MegaGames.debug, __preview\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.techguy.megagames\n• Size: 37 MB\n──────────\nMegaGames bundles a handful of simple retro-style mini-games in one app, including Flappy Bird, Dino Run, Retro Helicopter, Wordle, Smash Karts and…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: MegaGames.debug, __preview\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.techguy.megagames\n• Size: 37 MB\n──────────\nMegaGames bundles a handful of retro-style mini-games in one app, including Flappy Bird, Dino Run, Retro Helicopter, Wordle, Smash Karts and a…",
       "downloadURL": "https://github.com/TechGuy541/MegaGames/releases/download/1.0/MegaGames.ipa",
       "size": 37313356,
       "minOSVersion": "17.0",

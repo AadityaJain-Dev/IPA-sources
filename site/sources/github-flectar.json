@@ -16,8 +16,8 @@
       "bundleIdentifier": "com.flectar.mail",
       "bundleID": "com.flectar.mail",
       "developerName": "flectar",
-      "subtitle": "Flectar Mail is a lightweight email, calendar and contacts app built for speed. No tweaks or modifications are documented for this build, so it…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.flectar.mail\n• Size: 50 MB\n──────────\nFlectar Mail is a lightweight email, calendar and contacts app built for speed. No tweaks or modifications are documented for this build, so it appears to be the standard release.",
+      "subtitle": "Flectar Mail is a lightweight email, calendar and contacts app built for speed, keeping all three in one place.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.flectar.mail\n• Size: 50 MB\n──────────\nFlectar Mail is a lightweight email, calendar and contacts app built for speed, keeping all three in one place.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/flectar/mail/e1d7a50e64f08e5e09e5968833700cb17e09bf4c/platform/ios/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "icon": "https://raw.githubusercontent.com/flectar/mail/e1d7a50e64f08e5e09e5968833700cb17e09bf4c/platform/ios/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-ios-arm64.ipa",
           "size": 50212147,
           "minOSVersion": "17.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.flectar.mail\n• Size: 50 MB\n──────────\nFlectar Mail is a lightweight email, calendar and contacts app built for speed. No tweaks or modifications are documented for this build, so it…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.flectar.mail\n• Size: 50 MB\n──────────\nFlectar Mail is a lightweight email, calendar and contacts app built for speed, keeping all three in one place."
         }
       ],
       "version": "0.1.0",
       "versionDate": "2026-12-03",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.flectar.mail\n• Size: 50 MB\n──────────\nFlectar Mail is a lightweight email, calendar and contacts app built for speed. No tweaks or modifications are documented for this build, so it…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.flectar.mail\n• Size: 50 MB\n──────────\nFlectar Mail is a lightweight email, calendar and contacts app built for speed, keeping all three in one place.",
       "downloadURL": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-ios-arm64.ipa",
       "size": 50212147,
       "minOSVersion": "17.0",

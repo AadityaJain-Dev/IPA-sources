@@ -17,23 +17,24 @@
       "bundleID": "io.github.madeye.gterm",
       "developerName": "madeye",
       "subtitle": "gterm is an SSH terminal built on the Ghostty engine, with a custom on-screen keyboard designed for comfortable typing over remote sessions. It is a…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 17.0\n• Bundle ID: io.github.madeye.gterm\n• Size: 18 MB\n──────────\ngterm is an SSH terminal built on the Ghostty engine, with a custom on-screen keyboard designed for comfortable typing over remote sessions. It is a focused tool for connecting to and working in remote shells from your device.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: io.github.madeye.gterm\n• Size: 18 MB\n──────────\ngterm is an SSH terminal built on the Ghostty engine, with a custom on-screen keyboard designed for comfortable typing over remote sessions. It is a focused tool for connecting to and working in remote shells from your device.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/madeye/gterm/c17c46acf79e0c30affa4b60540a9b9c39a562c5/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "icon": "https://raw.githubusercontent.com/madeye/gterm/c17c46acf79e0c30affa4b60540a9b9c39a562c5/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.1",
+          "buildVersion": "2026060109",
           "date": "2026-06-01",
           "downloadURL": "https://github.com/madeye/gterm/releases/download/v1.1-2026060109/gterm-1.1-2026060109.ipa",
           "size": 18147048,
           "minOSVersion": "17.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 17.0\n• Bundle ID: io.github.madeye.gterm\n• Size: 18 MB\n──────────\ngterm is an SSH terminal built on the Ghostty engine, with a custom on-screen keyboard designed for comfortable typing over remote sessions. It is a…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: io.github.madeye.gterm\n• Size: 18 MB\n──────────\ngterm is an SSH terminal built on the Ghostty engine, with a custom on-screen keyboard designed for comfortable typing over remote sessions. It is a…"
         }
       ],
       "version": "1.1",
       "versionDate": "2026-06-01",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 17.0\n• Bundle ID: io.github.madeye.gterm\n• Size: 18 MB\n──────────\ngterm is an SSH terminal built on the Ghostty engine, with a custom on-screen keyboard designed for comfortable typing over remote sessions. It is a…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: io.github.madeye.gterm\n• Size: 18 MB\n──────────\ngterm is an SSH terminal built on the Ghostty engine, with a custom on-screen keyboard designed for comfortable typing over remote sessions. It is a…",
       "downloadURL": "https://github.com/madeye/gterm/releases/download/v1.1-2026060109/gterm-1.1-2026060109.ipa",
       "size": 18147048,
       "minOSVersion": "17.0",

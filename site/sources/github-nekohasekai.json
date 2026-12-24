@@ -17,7 +17,7 @@
       "bundleID": "io.nekohasekai.screensharing",
       "developerName": "nekohasekai",
       "subtitle": "Open Screen Sharing is a free, open-source remote desktop client built for Mac screen sharing and public networks, with solid support for standard…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: io.nekohasekai.screensharing\n• Size: 12 MB\n──────────\nOpen Screen Sharing is a free, open-source remote desktop client built for Mac screen sharing and public networks, with solid support for standard VNC and RDP connections. No tweaks or modifications are documented for this build.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: io.nekohasekai.screensharing\n• Size: 12 MB\n──────────\nOpen Screen Sharing is a free, open-source remote desktop client built for Mac screen sharing and public networks, with solid support for standard VNC and RDP connections.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenScreenSharing/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenScreenSharing/icon.webp",
       "tintColor": "000000",

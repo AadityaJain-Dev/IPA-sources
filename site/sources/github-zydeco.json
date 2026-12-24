@@ -12,45 +12,25 @@
   "news": [],
   "apps": [
     {
-      "name": "Mini vMac (mini-vmac)",
-      "bundleIdentifier": "net.namedfork.minivmac.mini-vmac",
-      "bundleID": "net.namedfork.minivmac.mini-vmac",
+      "name": "Mini vMac",
+      "bundleIdentifier": "net.namedfork.minivmac",
+      "bundleID": "net.namedfork.minivmac",
       "developerName": "zydeco",
       "subtitle": "Mini vMac emulates an early black and white Macintosh on your iPhone or iPad. It needs a Mac ROM file to run, so you will have to supply your own…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.4\n• Bundle ID: net.namedfork.minivmac\n• Size: 668 KB\n──────────\nMini vMac emulates an early black and white Macintosh on your iPhone or iPad. It needs a Mac ROM file to run, so you will have to supply your own before the emulator can start up.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.4\n• Installs as: net.namedfork.minivmac\n• Size: 668 KB\n──────────\nMini vMac emulates an early black and white Macintosh on your iPhone or iPad. It needs a Mac ROM file to run, so you will have to supply your own before the emulator can start up.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/zydeco/minivmac4ios/8c612173c8f4d1a9e30f8be11fad989351d1abcf/Mini%20vMac/Assets.xcassets/AppIcon.appiconset/Icon-60@3x.png",
       "icon": "https://raw.githubusercontent.com/zydeco/minivmac4ios/8c612173c8f4d1a9e30f8be11fad989351d1abcf/Mini%20vMac/Assets.xcassets/AppIcon.appiconset/Icon-60@3x.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "2.6",
+          "buildVersion": "15",
           "date": "2024-07-09",
           "downloadURL": "https://github.com/zydeco/minivmac4ios/releases/download/v2.6/minivmac4ios-2.6.ipa",
           "size": 668434,
           "minOSVersion": "13.4",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.4\n• Bundle ID: net.namedfork.minivmac\n• Size: 668 KB\n──────────\nMini vMac emulates an early black and white Macintosh on your iPhone or iPad. It needs a Mac ROM file to run, so you will have to supply your own…"
-        }
-      ],
-      "version": "2.6",
-      "versionDate": "2024-07-09",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.4\n• Bundle ID: net.namedfork.minivmac\n• Size: 668 KB\n──────────\nMini vMac emulates an early black and white Macintosh on your iPhone or iPad. It needs a Mac ROM file to run, so you will have to supply your own…",
-      "downloadURL": "https://github.com/zydeco/minivmac4ios/releases/download/v2.6/minivmac4ios-2.6.ipa",
-      "size": 668434,
-      "minOSVersion": "13.4",
-      "fullDate": "20240709000000",
-      "type": 1
-    },
-    {
-      "name": "Mini vMac",
-      "bundleIdentifier": "net.namedfork.minivmac",
-      "bundleID": "net.namedfork.minivmac",
-      "developerName": "Gryphel Project & zydeco",
-      "subtitle": "Mini vMac emulates classic Macintosh computers on iOS, letting you run Mac Plus, Mac II or Mac 128K systems with full keyboard and sound support…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.0\n• Installs as: net.namedfork.minivmac\n• Size: 1 MB\n──────────\nMini vMac emulates classic Macintosh computers on iOS, letting you run Mac Plus, Mac II or Mac 128K systems with full keyboard and sound support. You supply your own ROM and disk images, and swipe left with two fingers to insert disks.",
-      "iconURL": "https://i.imgur.com/MGxGvKR.png",
-      "icon": "https://i.imgur.com/MGxGvKR.png",
-      "tintColor": "000000",
-      "versions": [
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.4\n• Installs as: net.namedfork.minivmac\n• Size: 668 KB\n──────────\nMini vMac emulates an early black and white Macintosh on your iPhone or iPad. It needs a Mac ROM file to run, so you will have to supply your own…"
+        },
         {
           "version": "2.5",
           "buildVersion": "14",
@@ -61,13 +41,13 @@
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.0\n• Installs as: net.namedfork.minivmac\n• Size: 1 MB\n──────────\nMini vMac emulates classic Macintosh computers on iOS, letting you run Mac Plus, Mac II or Mac 128K systems with full keyboard and sound support…"
         }
       ],
-      "version": "2.5",
-      "versionDate": "2022-05-26",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.0\n• Installs as: net.namedfork.minivmac\n• Size: 1 MB\n──────────\nMini vMac emulates classic Macintosh computers on iOS, letting you run Mac Plus, Mac II or Mac 128K systems with full keyboard and sound support…",
-      "downloadURL": "https://github.com/zydeco/minivmac4ios/releases/download/v2.5/minivmac4ios-2.5.ipa",
-      "size": 1194371,
-      "minOSVersion": "9.0",
-      "fullDate": "20220526000000",
+      "version": "2.6",
+      "versionDate": "2024-07-09",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.4\n• Installs as: net.namedfork.minivmac\n• Size: 668 KB\n──────────\nMini vMac emulates an early black and white Macintosh on your iPhone or iPad. It needs a Mac ROM file to run, so you will have to supply your own…",
+      "downloadURL": "https://github.com/zydeco/minivmac4ios/releases/download/v2.6/minivmac4ios-2.6.ipa",
+      "size": 668434,
+      "minOSVersion": "13.4",
+      "fullDate": "20240709000000",
       "type": 1
     }
   ]

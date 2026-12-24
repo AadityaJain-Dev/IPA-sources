@@ -17,7 +17,7 @@
       "bundleID": "com.matthwlabs.cupola",
       "developerName": "matthw-labs",
       "subtitle": "Cupola is a dashboard app for managing your own self-hosted media setup, covering Jellyfin, Plex, Radarr, Sonarr and qBittorrent in one place. This…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (CupolaWidgets)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.matthwlabs.cupola\n• Size: 27 MB\n──────────\nCupola is a dashboard app for managing your own self-hosted media setup, covering Jellyfin, Plex, Radarr, Sonarr and qBittorrent in one place. This build is unmodified, so you get the standard feature set with no added tweaks.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (CupolaWidgets)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.matthwlabs.cupola\n• Size: 27 MB\n──────────\nCupola is a dashboard app for managing your own self-hosted media setup, covering Jellyfin, Plex, Radarr, Sonarr and qBittorrent in one place. This build is unmodified, so you get the standard feature set with no added tweaks.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/matthw-labs/cupola/763f92196dddd12c74237879d347d471f70740b4/web/icons/Icon-512.png",
       "icon": "https://raw.githubusercontent.com/matthw-labs/cupola/763f92196dddd12c74237879d347d471f70740b4/web/icons/Icon-512.png",
       "tintColor": "000000",

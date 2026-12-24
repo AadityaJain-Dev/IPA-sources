@@ -17,28 +17,28 @@
       "bundleID": "com.barnabas.absorb",
       "developerName": "pounat",
       "subtitle": "Absorb is an audiobook and e-book player that connects to your own Audiobookshelf and BookOrbit servers, letting you stream or download your library…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (NowPlayingWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.barnabas.absorb\n• Size: 48 MB\n──────────\nAbsorb is an audiobook and e-book player that connects to your own Audiobookshelf and BookOrbit servers, letting you stream or download your library and pick up where you left off.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (NowPlayingWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.barnabas.absorb\n• Size: 51 MB\n──────────\nAbsorb is an audiobook and e-book player that connects to your own Audiobookshelf and BookOrbit servers, letting you stream or download your library and pick up where you left off.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/pounat/absorb/a23daaf197a1408bf68e18d98326ff0e22080f2f/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "icon": "https://raw.githubusercontent.com/pounat/absorb/a23daaf197a1408bf68e18d98326ff0e22080f2f/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "1.14.0",
-          "buildVersion": "308",
-          "date": "2026-11-19",
-          "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.14.0/absorb-1.14.0-308.ipa",
-          "size": 48228182,
+          "version": "1.16.0",
+          "buildVersion": "322",
+          "date": "2026-12-23",
+          "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.16.0/absorb-1.16.0-322.ipa",
+          "size": 50857326,
           "minOSVersion": "15.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (NowPlayingWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.barnabas.absorb\n• Size: 48 MB\n──────────\nAbsorb is an audiobook and e-book player that connects to your own Audiobookshelf and BookOrbit servers, letting you stream or download your library…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (NowPlayingWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.barnabas.absorb\n• Size: 51 MB\n──────────\nAbsorb is an audiobook and e-book player that connects to your own Audiobookshelf and BookOrbit servers, letting you stream or download your library…"
         }
       ],
-      "version": "1.14.0",
-      "versionDate": "2026-11-19",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (NowPlayingWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.barnabas.absorb\n• Size: 48 MB\n──────────\nAbsorb is an audiobook and e-book player that connects to your own Audiobookshelf and BookOrbit servers, letting you stream or download your library…",
-      "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.14.0/absorb-1.14.0-308.ipa",
-      "size": 48228182,
+      "version": "1.16.0",
+      "versionDate": "2026-12-23",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (NowPlayingWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.barnabas.absorb\n• Size: 51 MB\n──────────\nAbsorb is an audiobook and e-book player that connects to your own Audiobookshelf and BookOrbit servers, letting you stream or download your library…",
+      "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.16.0/absorb-1.16.0-322.ipa",
+      "size": 50857326,
       "minOSVersion": "15.0",
-      "fullDate": "20261119000000",
+      "fullDate": "20261223000000",
       "type": 1
     }
   ]

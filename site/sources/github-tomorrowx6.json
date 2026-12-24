@@ -17,28 +17,28 @@
       "bundleID": "io.github.alicehub",
       "developerName": "TomorrowX6",
       "subtitle": "AliceHub runs your own copies of AliceSoft System 1 to 4 games on iPhone and iPad, with Chinese, English and Japanese language support.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: io.github.alicehub\n• Size: 33 MB\n──────────\nAliceHub runs your own copies of AliceSoft System 1 to 4 games on iPhone and iPad, with Chinese, English and Japanese language support.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: io.github.alicehub\n• Size: 33 MB\n──────────\nAliceHub runs your own copies of AliceSoft System 1 to 4 games on iPhone and iPad, with Chinese, English and Japanese language support.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/TomorrowX6/AliceHub/e42737695ce818ec5787e55a52dd5aba42164556/ios/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "icon": "https://raw.githubusercontent.com/TomorrowX6/AliceHub/e42737695ce818ec5787e55a52dd5aba42164556/ios/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "0.1.1633",
-          "buildVersion": "1633",
-          "date": "2026-12-22",
-          "downloadURL": "https://github.com/TomorrowX6/AliceHub/releases/download/e427376/AliceHub-e427376-ios-unsigned.ipa",
-          "size": 33124546,
+          "version": "0.1.1684",
+          "buildVersion": "1684",
+          "date": "2026-12-24",
+          "downloadURL": "https://github.com/TomorrowX6/AliceHub/releases/download/0b191ff/AliceHub-0b191ff-ios-unsigned.ipa",
+          "size": 33144657,
           "minOSVersion": "15.0",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: io.github.alicehub\n• Size: 33 MB\n──────────\nAliceHub runs your own copies of AliceSoft System 1 to 4 games on iPhone and iPad, with Chinese, English and Japanese language support."
         }
       ],
-      "version": "0.1.1633",
-      "versionDate": "2026-12-22",
+      "version": "0.1.1684",
+      "versionDate": "2026-12-24",
       "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: io.github.alicehub\n• Size: 33 MB\n──────────\nAliceHub runs your own copies of AliceSoft System 1 to 4 games on iPhone and iPad, with Chinese, English and Japanese language support.",
-      "downloadURL": "https://github.com/TomorrowX6/AliceHub/releases/download/e427376/AliceHub-e427376-ios-unsigned.ipa",
-      "size": 33124546,
+      "downloadURL": "https://github.com/TomorrowX6/AliceHub/releases/download/0b191ff/AliceHub-0b191ff-ios-unsigned.ipa",
+      "size": 33144657,
       "minOSVersion": "15.0",
-      "fullDate": "20261222000000",
+      "fullDate": "20261224000000",
       "type": 1
     }
   ]

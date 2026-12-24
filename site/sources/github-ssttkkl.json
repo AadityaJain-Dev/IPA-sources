@@ -16,24 +16,25 @@
       "bundleIdentifier": "io.ssttkkl.mahjongutils.app.mahjongutils",
       "bundleID": "io.ssttkkl.mahjongutils.app.mahjongutils",
       "developerName": "ssttkkl",
-      "subtitle": "A calculator for Japanese Riichi Mahjong that works out hands, waits, and scores. This build is the standard app with no documented modifications.",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: io.ssttkkl.mahjongutils.app.mahjongutils\n• Size: 19 MB\n──────────\nA calculator for Japanese Riichi Mahjong that works out hands, waits, and scores. This build is the standard app with no documented modifications.",
+      "subtitle": "A Japanese Riichi Mahjong calculator that works out hands, waits and scores for you.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: io.ssttkkl.mahjongutils.app.mahjongutils\n• Size: 19 MB\n──────────\nA Japanese Riichi Mahjong calculator that works out hands, waits and scores for you.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/ssttkkl/mahjong-utils-app/eb360862738a5d4edcaaf5fdb2de566a30a8a78e/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/sun-mahjong-icon.png",
       "icon": "https://raw.githubusercontent.com/ssttkkl/mahjong-utils-app/eb360862738a5d4edcaaf5fdb2de566a30a8a78e/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/sun-mahjong-icon.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.0",
+          "buildVersion": "1",
           "date": "2026-10-28",
           "downloadURL": "https://github.com/ssttkkl/mahjong-utils-app/releases/download/v1.1.4/iosApp-unsigned.ipa",
           "size": 18723904,
           "minOSVersion": "15.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: io.ssttkkl.mahjongutils.app.mahjongutils\n• Size: 19 MB\n──────────\nA calculator for Japanese Riichi Mahjong that works out hands, waits, and scores. This build is the standard app with no documented modifications."
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: io.ssttkkl.mahjongutils.app.mahjongutils\n• Size: 19 MB\n──────────\nA Japanese Riichi Mahjong calculator that works out hands, waits and scores for you."
         }
       ],
       "version": "1.0",
       "versionDate": "2026-10-28",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: io.ssttkkl.mahjongutils.app.mahjongutils\n• Size: 19 MB\n──────────\nA calculator for Japanese Riichi Mahjong that works out hands, waits, and scores. This build is the standard app with no documented modifications.",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: io.ssttkkl.mahjongutils.app.mahjongutils\n• Size: 19 MB\n──────────\nA Japanese Riichi Mahjong calculator that works out hands, waits and scores for you.",
       "downloadURL": "https://github.com/ssttkkl/mahjong-utils-app/releases/download/v1.1.4/iosApp-unsigned.ipa",
       "size": 18723904,
       "minOSVersion": "15.0",

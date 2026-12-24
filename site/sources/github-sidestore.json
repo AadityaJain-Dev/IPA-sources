@@ -17,7 +17,7 @@
       "bundleID": "com.SideStore.SideStore",
       "developerName": "SideStore Team",
       "subtitle": "SideStore lets you sideload apps on iOS and iPadOS using just your Apple ID, resigning them with your personal development certificate and…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (AltWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.SideStore.SideStore\n• Size: 31 MB\n──────────\nSideStore lets you sideload apps on iOS and iPadOS using just your Apple ID, resigning them with your personal development certificate and refreshing them in the background so the 7-day limit never expires. It's a community-driven fork of AltStore built for untethered sideloading.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (AltWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.SideStore.SideStore\n• Size: 31 MB\n──────────\nSideStore lets you sideload apps on iOS and iPadOS using just your Apple ID, resigning them with your personal development certificate and refreshing them in the background so the 7-day limit never expires. It's a community-driven fork of AltStore built for untethered sideloading.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SideStore/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SideStore/icon.webp",
       "tintColor": "000000",

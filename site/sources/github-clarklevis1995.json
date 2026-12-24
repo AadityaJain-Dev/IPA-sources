@@ -16,8 +16,8 @@
       "bundleIdentifier": "com.lichaofan.dshmobile",
       "bundleID": "com.lichaofan.dshmobile",
       "developerName": "Clarklevis1995",
-      "subtitle": "Whaleness is a client for DeepSeek Harness that lets you view your workspaces, conversations, and agent activity from your computer. This build has…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 3 (ActionExtension, AgentLiveActivityWidget, ShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.1\n• Installs as: com.lichaofan.dshmobile\n• Size: 42 MB\n──────────\nWhaleness is a client for DeepSeek Harness that lets you view your workspaces, conversations, and agent activity from your computer. This build has no documented tweaks or changes.",
+      "subtitle": "Whaleness is a client for DeepSeek Harness that lets you view your workspaces, conversations and agent activity from your computer on your phone.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 3 (ActionExtension, AgentLiveActivityWidget, ShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.1\n• Installs as: com.lichaofan.dshmobile\n• Size: 42 MB\n──────────\nWhaleness is a client for DeepSeek Harness that lets you view your workspaces, conversations and agent activity from your computer on your phone.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Clarklevis1995/dsh-mobile/a0974c56747dc6c4d7f842a5d2791aac5c63b680/DeepSeekHarnessMobile/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-light.png",
       "icon": "https://raw.githubusercontent.com/Clarklevis1995/dsh-mobile/a0974c56747dc6c4d7f842a5d2791aac5c63b680/DeepSeekHarnessMobile/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-light.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/Clarklevis1995/dsh-mobile/releases/download/v1.9.1/Whaleness-iOS-v1.9.1-build51-adhoc.ipa",
           "size": 41810489,
           "minOSVersion": "16.1",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 3 (ActionExtension, AgentLiveActivityWidget, ShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.1\n• Installs as: com.lichaofan.dshmobile\n• Size: 42 MB\n──────────\nWhaleness is a client for DeepSeek Harness that lets you view your workspaces, conversations, and agent activity from your computer. This build has…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 3 (ActionExtension, AgentLiveActivityWidget, ShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.1\n• Installs as: com.lichaofan.dshmobile\n• Size: 42 MB\n──────────\nWhaleness is a client for DeepSeek Harness that lets you view your workspaces, conversations and agent activity from your computer on your phone."
         }
       ],
       "version": "1.9.1",
       "versionDate": "2026-12-20",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 3 (ActionExtension, AgentLiveActivityWidget, ShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.1\n• Installs as: com.lichaofan.dshmobile\n• Size: 42 MB\n──────────\nWhaleness is a client for DeepSeek Harness that lets you view your workspaces, conversations, and agent activity from your computer. This build has…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 3 (ActionExtension, AgentLiveActivityWidget, ShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.1\n• Installs as: com.lichaofan.dshmobile\n• Size: 42 MB\n──────────\nWhaleness is a client for DeepSeek Harness that lets you view your workspaces, conversations and agent activity from your computer on your phone.",
       "downloadURL": "https://github.com/Clarklevis1995/dsh-mobile/releases/download/v1.9.1/Whaleness-iOS-v1.9.1-build51-adhoc.ipa",
       "size": 41810489,
       "minOSVersion": "16.1",

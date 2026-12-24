@@ -17,28 +17,28 @@
       "bundleID": "com.example.pilinara",
       "developerName": "Starfallan",
       "subtitle": "PiliNara is a third-party fork of PiliPlus, a Bilibili client, keeping all upstream features while adding personal customizations. It can import and…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.example.pilinara\n• Size: 27 MB\n──────────\nPiliNara is a third-party fork of PiliPlus, a Bilibili client, keeping all upstream features while adding personal customizations. It can import and export PiliPlus settings and data.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.example.pilinara\n• Size: 27 MB\n──────────\nPiliNara is a third-party fork of PiliPlus, a Bilibili client, keeping all upstream features while adding personal customizations. It can import and export PiliPlus settings and data.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/icon.webp",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "2.2.1",
-          "buildVersion": "6286",
-          "date": "2026-12-09",
-          "downloadURL": "https://github.com/Starfallan/PiliNara/releases/download/2.2.1/PiliNara_ios_2.2.1+6286.ipa",
-          "size": 26751816,
+          "version": "2.2.2",
+          "buildVersion": "6344",
+          "date": "2026-12-24",
+          "downloadURL": "https://github.com/Starfallan/PiliNara/releases/download/2.2.2/PiliNara_ios_2.2.2+6344.ipa",
+          "size": 26864765,
           "minOSVersion": "15.0",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.example.pilinara\n• Size: 27 MB\n──────────\nPiliNara is a third-party fork of PiliPlus, a Bilibili client, keeping all upstream features while adding personal customizations. It can import and…"
         }
       ],
-      "version": "2.2.1",
-      "versionDate": "2026-12-09",
+      "version": "2.2.2",
+      "versionDate": "2026-12-24",
       "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.example.pilinara\n• Size: 27 MB\n──────────\nPiliNara is a third-party fork of PiliPlus, a Bilibili client, keeping all upstream features while adding personal customizations. It can import and…",
-      "downloadURL": "https://github.com/Starfallan/PiliNara/releases/download/2.2.1/PiliNara_ios_2.2.1+6286.ipa",
-      "size": 26751816,
+      "downloadURL": "https://github.com/Starfallan/PiliNara/releases/download/2.2.2/PiliNara_ios_2.2.2+6344.ipa",
+      "size": 26864765,
       "minOSVersion": "15.0",
-      "fullDate": "20261209000000",
+      "fullDate": "20261224000000",
       "type": 1
     }
   ]

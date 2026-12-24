@@ -16,29 +16,29 @@
       "bundleIdentifier": "com.jif.LANreader.3",
       "bundleID": "com.jif.LANreader.3",
       "developerName": "Doraemoe",
-      "subtitle": "LANreader is a manga reader that connects to your LANraragi server so you can browse and read your library from an iPhone or iPad. This build is a…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (Action)\n• Devices: iPhone, iPad · Minimum iOS 17.2\n• Installs as: com.jif.LANreader.3\n• Size: 12 MB\n──────────\nLANreader is a manga reader that connects to your LANraragi server so you can browse and read your library from an iPhone or iPad. This build is a plain version with no tweaks or changes documented.",
+      "subtitle": "LANreader is a native manga and comic reader that connects to your self-hosted LANraragi server, letting you browse and read your archive from your…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (Action)\n• Devices: iPhone, iPad · Minimum iOS 17.2\n• Installs as: com.jif.LANreader.3\n• Size: 12 MB\n──────────\nLANreader is a native manga and comic reader that connects to your self-hosted LANraragi server, letting you browse and read your archive from your device.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Doraemoe/LANreader/419a4a1f514ff6de5929b0f03425f7d5869941d6/LANreader/Assets.xcassets/AppIcon.appiconset/icon.png",
       "icon": "https://raw.githubusercontent.com/Doraemoe/LANreader/419a4a1f514ff6de5929b0f03425f7d5869941d6/LANreader/Assets.xcassets/AppIcon.appiconset/icon.png",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "3.11.9",
-          "buildVersion": "310",
-          "date": "2026-12-03",
-          "downloadURL": "https://github.com/Doraemoe/LANreader/releases/download/3.11.9-310/LANreader.ipa",
-          "size": 12384856,
+          "version": "3.11.10",
+          "buildVersion": "326",
+          "date": "2026-12-24",
+          "downloadURL": "https://github.com/Doraemoe/LANreader/releases/download/3.11.10-326/LANreader.ipa",
+          "size": 12434523,
           "minOSVersion": "17.2",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (Action)\n• Devices: iPhone, iPad · Minimum iOS 17.2\n• Installs as: com.jif.LANreader.3\n• Size: 12 MB\n──────────\nLANreader is a manga reader that connects to your LANraragi server so you can browse and read your library from an iPhone or iPad. This build is a…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (Action)\n• Devices: iPhone, iPad · Minimum iOS 17.2\n• Installs as: com.jif.LANreader.3\n• Size: 12 MB\n──────────\nLANreader is a native manga and comic reader that connects to your self-hosted LANraragi server, letting you browse and read your archive from your…"
         }
       ],
-      "version": "3.11.9",
-      "versionDate": "2026-12-03",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (Action)\n• Devices: iPhone, iPad · Minimum iOS 17.2\n• Installs as: com.jif.LANreader.3\n• Size: 12 MB\n──────────\nLANreader is a manga reader that connects to your LANraragi server so you can browse and read your library from an iPhone or iPad. This build is a…",
-      "downloadURL": "https://github.com/Doraemoe/LANreader/releases/download/3.11.9-310/LANreader.ipa",
-      "size": 12384856,
+      "version": "3.11.10",
+      "versionDate": "2026-12-24",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (Action)\n• Devices: iPhone, iPad · Minimum iOS 17.2\n• Installs as: com.jif.LANreader.3\n• Size: 12 MB\n──────────\nLANreader is a native manga and comic reader that connects to your self-hosted LANraragi server, letting you browse and read your archive from your…",
+      "downloadURL": "https://github.com/Doraemoe/LANreader/releases/download/3.11.10-326/LANreader.ipa",
+      "size": 12434523,
       "minOSVersion": "17.2",
-      "fullDate": "20261203000000",
+      "fullDate": "20261224000000",
       "type": 1
     }
   ]

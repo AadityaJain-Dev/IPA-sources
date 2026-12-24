@@ -17,23 +17,24 @@
       "bundleID": "cz.mod42.diktafon",
       "developerName": "jaromiru",
       "subtitle": "Diktafon is a voice recorder that presents your memos as cassette tapes, with on-device transcription and summarisation built in. This build keeps…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: cz.mod42.diktafon\n• Size: 13 MB\n──────────\nDiktafon is a voice recorder that presents your memos as cassette tapes, with on-device transcription and summarisation built in. This build keeps everything local, so recordings and their transcripts stay on your device.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: cz.mod42.diktafon\n• Size: 13 MB\n──────────\nDiktafon is a voice recorder that presents your memos as cassette tapes, with on-device transcription and summarisation built in. This build keeps everything local, so recordings and their transcripts stay on your device.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/jaromiru/diktafon/a841a866f18a463ed4ec2b7a478e3902a2fdf562/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/jaromiru/diktafon/a841a866f18a463ed4ec2b7a478e3902a2fdf562/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.0.9",
+          "buildVersion": "10",
           "date": "2026-07-30",
           "downloadURL": "https://github.com/jaromiru/diktafon/releases/download/v1.0.9/diktafon-1.0.9-ios-unsigned.ipa",
           "size": 13298361,
           "minOSVersion": "13.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: cz.mod42.diktafon\n• Size: 13 MB\n──────────\nDiktafon is a voice recorder that presents your memos as cassette tapes, with on-device transcription and summarisation built in. This build keeps…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: cz.mod42.diktafon\n• Size: 13 MB\n──────────\nDiktafon is a voice recorder that presents your memos as cassette tapes, with on-device transcription and summarisation built in. This build keeps…"
         }
       ],
       "version": "1.0.9",
       "versionDate": "2026-07-30",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: cz.mod42.diktafon\n• Size: 13 MB\n──────────\nDiktafon is a voice recorder that presents your memos as cassette tapes, with on-device transcription and summarisation built in. This build keeps…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: cz.mod42.diktafon\n• Size: 13 MB\n──────────\nDiktafon is a voice recorder that presents your memos as cassette tapes, with on-device transcription and summarisation built in. This build keeps…",
       "downloadURL": "https://github.com/jaromiru/diktafon/releases/download/v1.0.9/diktafon-1.0.9-ios-unsigned.ipa",
       "size": 13298361,
       "minOSVersion": "13.0",

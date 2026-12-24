@@ -17,7 +17,7 @@
       "bundleID": "app.fushi.reader",
       "developerName": "hajisensai",
       "subtitle": "Fushi is a language learning app that combines an e-book reader, subtitle lookup, audiobook sync, and Anki card creation in one place.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (FushiWidgets)\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: app.fushi.reader\n• Size: 105 MB\n──────────\nFushi is a language learning app that combines an e-book reader, subtitle lookup, audiobook sync, and Anki card creation in one place.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (FushiWidgets)\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: app.fushi.reader\n• Size: 105 MB\n──────────\nFushi is a language learning app that combines an e-book reader, subtitle lookup, audiobook sync, and Anki card creation in one place.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/hajisensai/Fushi/47adb9deba26e288ad3d0a231cdd824b1550b0a7/fushi/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/hajisensai/Fushi/47adb9deba26e288ad3d0a231cdd824b1550b0a7/fushi/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "000000",

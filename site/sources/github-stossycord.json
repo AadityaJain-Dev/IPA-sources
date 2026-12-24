@@ -12,62 +12,33 @@
   "news": [],
   "apps": [
     {
-      "name": "Stossycord (variant)",
-      "bundleIdentifier": "com.stossy11.Stossycord.variant",
-      "bundleID": "com.stossy11.Stossycord.variant",
+      "name": "Stossycord",
+      "bundleIdentifier": "com.stossy11.Stossycord",
+      "bundleID": "com.stossy11.Stossycord",
       "developerName": "Stossycord",
       "subtitle": "StossyCord is a native Discord client for iPhone, iPad and Mac, written entirely in Swift and SwiftUI for privacy and responsiveness. It supports…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.stossy11.Stossycord\n• Size: 4 MB\n──────────\nStossyCord is a native Discord client for iPhone, iPad and Mac, written entirely in Swift and SwiftUI for privacy and responsiveness. It supports normal account login with captcha and two-factor authentication, plus custom emojis, reactions and favourited GIFs.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.stossy11.Stossycord\n• Size: 4 MB\n──────────\nStossyCord is a native Discord client for iPhone, iPad and Mac, written entirely in Swift and SwiftUI for privacy and responsiveness. It supports normal account login with captcha and two-factor authentication, plus custom emojis, reactions and favourited GIFs.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Stossycord/Stossycord/29aef78caaa7914e647d333616e1aa6783c5c44b/Stossycord/Assets.xcassets/AppIcon.appiconset/icon_512x512@2x.png",
       "icon": "https://raw.githubusercontent.com/Stossycord/Stossycord/29aef78caaa7914e647d333616e1aa6783c5c44b/Stossycord/Assets.xcassets/AppIcon.appiconset/icon_512x512@2x.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.0",
+          "buildVersion": "1",
           "date": "2026-07-03",
           "downloadURL": "https://github.com/Stossycord/Stossycord/releases/download/1.0/Stossycord.ipa",
           "size": 4161048,
           "minOSVersion": "15.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.stossy11.Stossycord\n• Size: 4 MB\n──────────\nStossyCord is a native Discord client for iPhone, iPad and Mac, written entirely in Swift and SwiftUI for privacy and responsiveness. It supports…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.stossy11.Stossycord\n• Size: 4 MB\n──────────\nStossyCord is a native Discord client for iPhone, iPad and Mac, written entirely in Swift and SwiftUI for privacy and responsiveness. It supports…"
         }
       ],
       "version": "1.0",
       "versionDate": "2026-07-03",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.stossy11.Stossycord\n• Size: 4 MB\n──────────\nStossyCord is a native Discord client for iPhone, iPad and Mac, written entirely in Swift and SwiftUI for privacy and responsiveness. It supports…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.stossy11.Stossycord\n• Size: 4 MB\n──────────\nStossyCord is a native Discord client for iPhone, iPad and Mac, written entirely in Swift and SwiftUI for privacy and responsiveness. It supports…",
       "downloadURL": "https://github.com/Stossycord/Stossycord/releases/download/1.0/Stossycord.ipa",
       "size": 4161048,
       "minOSVersion": "15.0",
       "fullDate": "20260703000000",
-      "type": 1
-    },
-    {
-      "name": "StossyCord",
-      "bundleIdentifier": "com.stossy11.Stossycord",
-      "bundleID": "com.stossy11.Stossycord",
-      "developerName": "Stossy11",
-      "subtitle": "StossyCord is a native Discord client for iPhone, iPad and Mac, written entirely in Swift and SwiftUI for privacy and responsiveness. It supports…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.stossy11.Stossycord\n• Size: 955 KB\n──────────\nStossyCord is a native Discord client for iPhone, iPad and Mac, written entirely in Swift and SwiftUI for privacy and responsiveness. It supports normal account login with captcha and two-factor authentication, plus custom emojis, reactions and favourited GIFs.",
-      "iconURL": "https://cdn.omnidev.org/Stossycord-eB.png",
-      "icon": "https://cdn.omnidev.org/Stossycord-eB.png",
-      "tintColor": "000000",
-      "versions": [
-        {
-          "version": "1.0",
-          "buildVersion": "1",
-          "date": "2024-09-26",
-          "downloadURL": "https://github.com/Stossycord/Stossycord/releases/download/0.1.1/Stossycord.ipa",
-          "size": 954763,
-          "minOSVersion": "16.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.stossy11.Stossycord\n• Size: 955 KB\n──────────\nStossyCord is a native Discord client for iPhone, iPad and Mac, written entirely in Swift and SwiftUI for privacy and responsiveness. It supports…"
-        }
-      ],
-      "version": "1.0",
-      "versionDate": "2024-09-26",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.stossy11.Stossycord\n• Size: 955 KB\n──────────\nStossyCord is a native Discord client for iPhone, iPad and Mac, written entirely in Swift and SwiftUI for privacy and responsiveness. It supports…",
-      "downloadURL": "https://github.com/Stossycord/Stossycord/releases/download/0.1.1/Stossycord.ipa",
-      "size": 954763,
-      "minOSVersion": "16.0",
-      "fullDate": "20240926000000",
       "type": 1
     }
   ]

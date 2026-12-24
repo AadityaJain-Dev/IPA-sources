@@ -16,8 +16,8 @@
       "bundleIdentifier": "app.ish.iSH",
       "bundleID": "app.ish.iSH",
       "developerName": "Theodore Dubois and contributors",
-      "subtitle": "iSH runs a Linux shell environment locally on your iOS device through a usermode x86 emulator, so you can edit files with sed and cat, move them…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (iSHFileProvider)\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: app.ish.iSH\n• Size: 5 MB\n──────────\niSH runs a Linux shell environment locally on your iOS device through a usermode x86 emulator, so you can edit files with sed and cat, move them around, and more. This build is the standard release with no tweaks documented.",
+      "subtitle": "iSH runs a Linux shell environment locally on your iOS device using a usermode x86 emulator, so you can edit files with sed and cat, move them…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (iSHFileProvider)\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: app.ish.iSH\n• Size: 5 MB\n──────────\niSH runs a Linux shell environment locally on your iOS device using a usermode x86 emulator, so you can edit files with sed and cat, move them around, and more.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ish.app/assets/icon-full.png",
       "icon": "https://ish.app/assets/icon-full.png",
       "tintColor": "000000",
@@ -29,7 +29,7 @@
           "downloadURL": "https://github.com/ish-app/ish/releases/download/builds/813/iSH.ipa",
           "size": 4602446,
           "minOSVersion": "11.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (iSHFileProvider)\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: app.ish.iSH\n• Size: 5 MB\n──────────\niSH runs a Linux shell environment locally on your iOS device through a usermode x86 emulator, so you can edit files with sed and cat, move them…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (iSHFileProvider)\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: app.ish.iSH\n• Size: 5 MB\n──────────\niSH runs a Linux shell environment locally on your iOS device using a usermode x86 emulator, so you can edit files with sed and cat, move them…"
         },
         {
           "version": "1.3.2",
@@ -38,12 +38,12 @@
           "downloadURL": "https://github.com/ish-app/ish/releases/download/builds/494/iSH.ipa",
           "size": 4232682,
           "minOSVersion": "11.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (iSHFileProvider)\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: app.ish.iSH\n• Size: 4 MB\n──────────\niSH runs a Linux shell environment locally on your iOS device through a usermode x86 emulator, so you can edit files with sed and cat, move them…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (iSHFileProvider)\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: app.ish.iSH\n• Size: 4 MB\n──────────\niSH runs a Linux shell environment locally on your iOS device using a usermode x86 emulator, so you can edit files with sed and cat, move them…"
         }
       ],
       "version": "1.3.3",
       "versionDate": "2026-08-22",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (iSHFileProvider)\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: app.ish.iSH\n• Size: 5 MB\n──────────\niSH runs a Linux shell environment locally on your iOS device through a usermode x86 emulator, so you can edit files with sed and cat, move them…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (iSHFileProvider)\n• Devices: iPhone, iPad · Minimum iOS 11.0\n• Installs as: app.ish.iSH\n• Size: 5 MB\n──────────\niSH runs a Linux shell environment locally on your iOS device using a usermode x86 emulator, so you can edit files with sed and cat, move them…",
       "downloadURL": "https://github.com/ish-app/ish/releases/download/builds/813/iSH.ipa",
       "size": 4602446,
       "minOSVersion": "11.0",

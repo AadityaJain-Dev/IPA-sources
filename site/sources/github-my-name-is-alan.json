@@ -17,28 +17,28 @@
       "bundleID": "com.local.STV",
       "developerName": "my-name-is-alan",
       "subtitle": "i短剧 is a cross-platform video and reading framework for iOS and iPadOS that ships with no built-in sources. You add your own content through…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.local.STV\n• Size: 56 MB\n──────────\ni短剧 is a cross-platform video and reading framework for iOS and iPadOS that ships with no built-in sources. You add your own content through plugins, TVBox configs, local novels, and Telegram channel imports, then watch video, read comics, or listen to novels.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.local.STV\n• Size: 56 MB\n──────────\ni短剧 is a cross-platform video and reading framework for iOS and iPadOS that ships with no built-in sources. You add your own content through plugins, TVBox configs, local novels, and Telegram channel imports, then watch video, read comics, or listen to novels.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/icon.webp",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "1.0.37",
-          "buildVersion": "38",
-          "date": "2026-12-20",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.37-release/STV-1.0.37b38-unsigned.ipa",
-          "size": 55802529,
+          "version": "1.0.38",
+          "buildVersion": "39",
+          "date": "2026-12-23",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.38-release/STV-1.0.38b39-unsigned.ipa",
+          "size": 55813536,
           "minOSVersion": "16.0",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.local.STV\n• Size: 56 MB\n──────────\ni短剧 is a cross-platform video and reading framework for iOS and iPadOS that ships with no built-in sources. You add your own content through…"
         }
       ],
-      "version": "1.0.37",
-      "versionDate": "2026-12-20",
+      "version": "1.0.38",
+      "versionDate": "2026-12-23",
       "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.local.STV\n• Size: 56 MB\n──────────\ni短剧 is a cross-platform video and reading framework for iOS and iPadOS that ships with no built-in sources. You add your own content through…",
-      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.37-release/STV-1.0.37b38-unsigned.ipa",
-      "size": 55802529,
+      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.38-release/STV-1.0.38b39-unsigned.ipa",
+      "size": 55813536,
       "minOSVersion": "16.0",
-      "fullDate": "20261220000000",
+      "fullDate": "20261223000000",
       "type": 1
     }
   ]

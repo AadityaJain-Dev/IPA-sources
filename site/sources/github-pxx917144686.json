@@ -17,7 +17,7 @@
       "bundleID": "com.pxx917144686.App",
       "developerName": "pxx917144686",
       "subtitle": "A tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: InAppPurchase\n• Extensions: 1 (APPWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.pxx917144686.App\n• Size: 70 MB\n──────────\nA tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: InAppPurchase\n• Extensions: 1 (APPWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.pxx917144686.App\n• Size: 70 MB\n──────────\nA tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
       "tintColor": "000000",

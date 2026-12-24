@@ -16,8 +16,8 @@
       "bundleIdentifier": "app.tatakai.me",
       "bundleID": "app.tatakai.me",
       "developerName": "Snozxyx",
-      "subtitle": "Tatakai is a media tracker for anime, manga and novels, pulling content from sources you add yourself. This build has no documented tweaks or changes.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: app.tatakai.me\n• Size: 128 MB\n──────────\nTatakai is a media tracker for anime, manga and novels, pulling content from sources you add yourself. This build has no documented tweaks or changes.",
+      "subtitle": "Tatakai is a tracker for anime, manga and novels that pulls its content from sources you add yourself. It keeps your watch and reading progress in…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: app.tatakai.me\n• Size: 128 MB\n──────────\nTatakai is a tracker for anime, manga and novels that pulls its content from sources you add yourself. It keeps your watch and reading progress in one place across those sources.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Snozxyx/Tatakai/b25750cbaff7662e27752350ec1fd075eb4b6871/ios/App/App/Assets.xcassets/AppIcon.appiconset/monochrome.png",
       "icon": "https://raw.githubusercontent.com/Snozxyx/Tatakai/b25750cbaff7662e27752350ec1fd075eb4b6871/ios/App/App/Assets.xcassets/AppIcon.appiconset/monochrome.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/Snozxyx/Tatakai/releases/download/v6.4.7/Tatakai-v6.4.7-ios-unsigned.ipa",
           "size": 127786434,
           "minOSVersion": "15.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: app.tatakai.me\n• Size: 128 MB\n──────────\nTatakai is a media tracker for anime, manga and novels, pulling content from sources you add yourself. This build has no documented tweaks or changes."
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: app.tatakai.me\n• Size: 128 MB\n──────────\nTatakai is a tracker for anime, manga and novels that pulls its content from sources you add yourself. It keeps your watch and reading progress in…"
         }
       ],
       "version": "6.4.7",
       "versionDate": "2026-12-07",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: app.tatakai.me\n• Size: 128 MB\n──────────\nTatakai is a media tracker for anime, manga and novels, pulling content from sources you add yourself. This build has no documented tweaks or changes.",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: app.tatakai.me\n• Size: 128 MB\n──────────\nTatakai is a tracker for anime, manga and novels that pulls its content from sources you add yourself. It keeps your watch and reading progress in…",
       "downloadURL": "https://github.com/Snozxyx/Tatakai/releases/download/v6.4.7/Tatakai-v6.4.7-ios-unsigned.ipa",
       "size": 127786434,
       "minOSVersion": "15.0",

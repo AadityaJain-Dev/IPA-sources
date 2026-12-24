@@ -16,29 +16,29 @@
       "bundleIdentifier": "com.modu.reader",
       "bundleID": "com.modu.reader",
       "developerName": "sobranie2406",
-      "subtitle": "Modu Reader is an ebook and PDF reader with OCR, annotation, translation, and read-aloud support. This build is a clean copy with no tweaks or…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.modu.reader\n• Size: 59 MB\n──────────\nModu Reader is an ebook and PDF reader with OCR, annotation, translation, and read-aloud support. This build is a clean copy with no tweaks or changes documented.",
+      "subtitle": "Modu Reader is an ebook and PDF reader with OCR, annotation, translation and read-aloud tools for working through documents and books on your phone.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.modu.reader\n• Size: 60 MB\n──────────\nModu Reader is an ebook and PDF reader with OCR, annotation, translation and read-aloud tools for working through documents and books on your phone.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/sobranie2406/modureader/256d4d12f2475bce47134c96aabc78e679eb8406/ios/Runner/Assets.xcassets/AppIcon.appiconset/Modu-AppIcon.png",
       "icon": "https://raw.githubusercontent.com/sobranie2406/modureader/256d4d12f2475bce47134c96aabc78e679eb8406/ios/Runner/Assets.xcassets/AppIcon.appiconset/Modu-AppIcon.png",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "1.3.16",
-          "buildVersion": "10207",
-          "date": "2026-12-16",
-          "downloadURL": "https://github.com/sobranie2406/modureader/releases/download/v1.3.16/Modu-1.3.16-ios-arm64.ipa",
-          "size": 59168659,
+          "version": "1.3.17",
+          "buildVersion": "10213",
+          "date": "2026-12-23",
+          "downloadURL": "https://github.com/sobranie2406/modureader/releases/download/v1.3.17/Modu-1.3.17-ios-arm64.ipa",
+          "size": 59583798,
           "minOSVersion": "16.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.modu.reader\n• Size: 59 MB\n──────────\nModu Reader is an ebook and PDF reader with OCR, annotation, translation, and read-aloud support. This build is a clean copy with no tweaks or…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.modu.reader\n• Size: 60 MB\n──────────\nModu Reader is an ebook and PDF reader with OCR, annotation, translation and read-aloud tools for working through documents and books on your phone."
         }
       ],
-      "version": "1.3.16",
-      "versionDate": "2026-12-16",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.modu.reader\n• Size: 59 MB\n──────────\nModu Reader is an ebook and PDF reader with OCR, annotation, translation, and read-aloud support. This build is a clean copy with no tweaks or…",
-      "downloadURL": "https://github.com/sobranie2406/modureader/releases/download/v1.3.16/Modu-1.3.16-ios-arm64.ipa",
-      "size": 59168659,
+      "version": "1.3.17",
+      "versionDate": "2026-12-23",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.modu.reader\n• Size: 60 MB\n──────────\nModu Reader is an ebook and PDF reader with OCR, annotation, translation and read-aloud tools for working through documents and books on your phone.",
+      "downloadURL": "https://github.com/sobranie2406/modureader/releases/download/v1.3.17/Modu-1.3.17-ios-arm64.ipa",
+      "size": 59583798,
       "minOSVersion": "16.0",
-      "fullDate": "20261216000000",
+      "fullDate": "20261223000000",
       "type": 1
     }
   ]

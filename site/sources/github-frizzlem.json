@@ -17,7 +17,7 @@
       "bundleID": "com.frizzlem.sideinstaller",
       "developerName": "FrizzleM",
       "subtitle": "SideInstaller sets up SideStore and LiveContainer on your iPhone without needing a computer. It handles the initial installation for you, so you can…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (SideInstallerLiveActivity)\n• Devices: iPhone, iPad · Minimum iOS 17.4\n• Installs as: com.frizzlem.sideinstaller\n• Size: 13 MB\n──────────\nSideInstaller sets up SideStore and LiveContainer on your iPhone without needing a computer. It handles the initial installation for you, so you can get both sideloading tools running directly on the device.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (SideInstallerLiveActivity)\n• Devices: iPhone, iPad · Minimum iOS 17.4\n• Installs as: com.frizzlem.sideinstaller\n• Size: 13 MB\n──────────\nSideInstaller sets up SideStore and LiveContainer on your iPhone without needing a computer. It handles the initial installation for you, so you can get both sideloading tools running directly on the device.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/FrizzleM/SideInstaller/a72338653c768b1c5bef9a6a299cf70790650b31/ios-app/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
       "icon": "https://raw.githubusercontent.com/FrizzleM/SideInstaller/a72338653c768b1c5bef9a6a299cf70790650b31/ios-app/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
       "tintColor": "000000",

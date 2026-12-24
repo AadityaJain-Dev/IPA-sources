@@ -17,23 +17,24 @@
       "bundleID": "com.adeeteya.classipod",
       "developerName": "adeeteya",
       "subtitle": "ClassiPod is a music player that recreates the iPod Classic look and click-wheel feel for your local library, and it can also stream from Subsonic…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.adeeteya.classipod\n• Size: 11 MB\n──────────\nClassiPod is a music player that recreates the iPod Classic look and click-wheel feel for your local library, and it can also stream from Subsonic or Navidrome servers.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.adeeteya.classipod\n• Size: 11 MB\n──────────\nClassiPod is a music player that recreates the iPod Classic look and click-wheel feel for your local library, and it can also stream from Subsonic or Navidrome servers.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/adeeteya/Classipod/c92125d79afec31c9f1cca9e14dab05fd360d823/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
       "icon": "https://raw.githubusercontent.com/adeeteya/Classipod/c92125d79afec31c9f1cca9e14dab05fd360d823/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "2.1.0",
+          "buildVersion": "27",
           "date": "2026-10-01",
           "downloadURL": "https://github.com/adeeteya/Classipod/releases/download/2.1.0/Classipod-iOS.ipa",
           "size": 11273363,
           "minOSVersion": "15.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.adeeteya.classipod\n• Size: 11 MB\n──────────\nClassiPod is a music player that recreates the iPod Classic look and click-wheel feel for your local library, and it can also stream from Subsonic…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.adeeteya.classipod\n• Size: 11 MB\n──────────\nClassiPod is a music player that recreates the iPod Classic look and click-wheel feel for your local library, and it can also stream from Subsonic…"
         }
       ],
       "version": "2.1.0",
       "versionDate": "2026-10-01",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.adeeteya.classipod\n• Size: 11 MB\n──────────\nClassiPod is a music player that recreates the iPod Classic look and click-wheel feel for your local library, and it can also stream from Subsonic…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.adeeteya.classipod\n• Size: 11 MB\n──────────\nClassiPod is a music player that recreates the iPod Classic look and click-wheel feel for your local library, and it can also stream from Subsonic…",
       "downloadURL": "https://github.com/adeeteya/Classipod/releases/download/2.1.0/Classipod-iOS.ipa",
       "size": 11273363,
       "minOSVersion": "15.0",

@@ -17,28 +17,28 @@
       "bundleID": "com.joemattiello.iFly",
       "developerName": "Provenance Emu",
       "subtitle": "iFly is a Sega Dreamcast emulator for iOS and Apple TV, supporting MFi, PlayStation, and Xbox controllers along with save states, high-resolution…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (iFlyWidgets)\n• Devices: iPhone, iPad · Minimum iOS 17.4\n• Installs as: com.joemattiello.iFly\n• Size: 112 MB\n──────────\niFly is a Sega Dreamcast emulator for iOS and Apple TV, supporting MFi, PlayStation, and Xbox controllers along with save states, high-resolution rendering, fast-forward, slow motion, and customizable controls. This early build is optimized for both iOS and tvOS devices.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (iFlyWidgets)\n• Devices: iPhone, iPad · Minimum iOS 17.4\n• Installs as: com.joemattiello.iFly\n• Size: 112 MB\n──────────\niFly is a Sega Dreamcast emulator for iOS and Apple TV, supporting MFi, PlayStation, and Xbox controllers along with save states, high-resolution rendering, fast-forward, slow motion, and customizable controls. This early build is optimized for both iOS and tvOS devices.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ifly-emu.com/icon-1024.png",
       "icon": "https://ifly-emu.com/icon-1024.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.0.0",
-          "buildVersion": "1798014402",
-          "date": "2026-12-23",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0+1798014402/iFly-1.0.0-1798014402.ipa",
-          "size": 111850438,
+          "buildVersion": "1798103888",
+          "date": "2026-12-24",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0+1798103888/iFly-1.0.0-1798103888.ipa",
+          "size": 112076490,
           "minOSVersion": "17.4",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (iFlyWidgets)\n• Devices: iPhone, iPad · Minimum iOS 17.4\n• Installs as: com.joemattiello.iFly\n• Size: 112 MB\n──────────\niFly is a Sega Dreamcast emulator for iOS and Apple TV, supporting MFi, PlayStation, and Xbox controllers along with save states, high-resolution…"
         }
       ],
       "version": "1.0.0",
-      "versionDate": "2026-12-23",
+      "versionDate": "2026-12-24",
       "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (iFlyWidgets)\n• Devices: iPhone, iPad · Minimum iOS 17.4\n• Installs as: com.joemattiello.iFly\n• Size: 112 MB\n──────────\niFly is a Sega Dreamcast emulator for iOS and Apple TV, supporting MFi, PlayStation, and Xbox controllers along with save states, high-resolution…",
-      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0+1798014402/iFly-1.0.0-1798014402.ipa",
-      "size": 111850438,
+      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0+1798103888/iFly-1.0.0-1798103888.ipa",
+      "size": 112076490,
       "minOSVersion": "17.4",
-      "fullDate": "20261223000000",
+      "fullDate": "20261224000000",
       "type": 1
     }
   ]

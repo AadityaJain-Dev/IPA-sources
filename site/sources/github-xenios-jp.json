@@ -17,7 +17,7 @@
       "bundleID": "com.xenios.jp",
       "developerName": "xenios-jp",
       "subtitle": "An experimental Xbox 360 emulator for iOS, ported from Xenia. It requires JIT and your own game dumps to run anything.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (XeniOSJITHelper)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.xenios.jp\n• Size: 47 MB\n──────────\nAn experimental Xbox 360 emulator for iOS, ported from Xenia. It requires JIT and your own game dumps to run anything.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (XeniOSJITHelper)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.xenios.jp\n• Size: 47 MB\n──────────\nAn experimental Xbox 360 emulator for iOS, ported from Xenia. It requires JIT and your own game dumps to run anything.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/xenios-jp/XeniOS/a743863e5a1d0c773e113d7ac262d81ee1bea1a2/assets/apple/XeniOSAssets.xcassets/AppIconLight.appiconset/Icon1024.png",
       "icon": "https://raw.githubusercontent.com/xenios-jp/XeniOS/a743863e5a1d0c773e113d7ac262d81ee1bea1a2/assets/apple/XeniOSAssets.xcassets/AppIconLight.appiconset/Icon1024.png",
       "tintColor": "000000",

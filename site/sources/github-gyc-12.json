@@ -17,23 +17,24 @@
       "bundleID": "com.music.player.gyc",
       "developerName": "gyc-12",
       "subtitle": "CyMusic is a Chinese-language music player with scrolling lyrics, local file playback, playlists, and support for user-imported sources.",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.4\n• Bundle ID: com.music.player.gyc\n• Size: 14 MB\n──────────\nCyMusic is a Chinese-language music player with scrolling lyrics, local file playback, playlists, and support for user-imported sources.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 13.4\n• Installs as: com.music.player.gyc\n• Size: 14 MB\n──────────\nCyMusic is a Chinese-language music player with scrolling lyrics, local file playback, playlists, and support for user-imported sources.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/gyc-12/Cymusic/bf0d4694acb52973bcd594d31b3c61f655e166cb/ios/CyMusic/Images.xcassets/AppIcon.appiconset/App-Icon-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/gyc-12/Cymusic/bf0d4694acb52973bcd594d31b3c61f655e166cb/ios/CyMusic/Images.xcassets/AppIcon.appiconset/App-Icon-1024x1024@1x.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.2.0",
+          "buildVersion": "1",
           "date": "2026-03-06",
           "downloadURL": "https://github.com/gyc-12/Cymusic/releases/download/1.2.0/CyMusic-1.2.0.ipa",
           "size": 14020703,
           "minOSVersion": "13.4",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.4\n• Bundle ID: com.music.player.gyc\n• Size: 14 MB\n──────────\nCyMusic is a Chinese-language music player with scrolling lyrics, local file playback, playlists, and support for user-imported sources."
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 13.4\n• Installs as: com.music.player.gyc\n• Size: 14 MB\n──────────\nCyMusic is a Chinese-language music player with scrolling lyrics, local file playback, playlists, and support for user-imported sources."
         }
       ],
       "version": "1.2.0",
       "versionDate": "2026-03-06",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.4\n• Bundle ID: com.music.player.gyc\n• Size: 14 MB\n──────────\nCyMusic is a Chinese-language music player with scrolling lyrics, local file playback, playlists, and support for user-imported sources.",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 13.4\n• Installs as: com.music.player.gyc\n• Size: 14 MB\n──────────\nCyMusic is a Chinese-language music player with scrolling lyrics, local file playback, playlists, and support for user-imported sources.",
       "downloadURL": "https://github.com/gyc-12/Cymusic/releases/download/1.2.0/CyMusic-1.2.0.ipa",
       "size": 14020703,
       "minOSVersion": "13.4",

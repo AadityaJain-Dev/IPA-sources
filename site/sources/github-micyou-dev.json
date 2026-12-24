@@ -17,23 +17,24 @@
       "bundleID": "com.chouchiu.micyou",
       "developerName": "MicYou-Dev",
       "subtitle": "MicYou turns your iPhone or iPad into a wireless microphone for your computer, with a companion MicYou app required on the desktop side. The…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 17.0\n• Bundle ID: com.chouchiu.micyou\n• Size: 3 MB\n──────────\nMicYou turns your iPhone or iPad into a wireless microphone for your computer, with a companion MicYou app required on the desktop side. The interface is in Chinese.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (MicYouWidget)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.chouchiu.micyou\n• Size: 3 MB\n──────────\nMicYou turns your iPhone or iPad into a wireless microphone for your computer, with a companion MicYou app required on the desktop side. The interface is in Chinese.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/MicYou-Dev/MicYou-iOS/b825dba8c5221abfac19a0af1b4bf3ebec9fa067/docs/images/app-icon.png",
       "icon": "https://raw.githubusercontent.com/MicYou-Dev/MicYou-iOS/b825dba8c5221abfac19a0af1b4bf3ebec9fa067/docs/images/app-icon.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.2.1",
+          "buildVersion": "118",
           "date": "2026-10-22",
           "downloadURL": "https://github.com/MicYou-Dev/MicYou-iOS/releases/download/v1.2.1/MicYou-1.2.1.ipa",
           "size": 3200364,
           "minOSVersion": "17.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 17.0\n• Bundle ID: com.chouchiu.micyou\n• Size: 3 MB\n──────────\nMicYou turns your iPhone or iPad into a wireless microphone for your computer, with a companion MicYou app required on the desktop side. The…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (MicYouWidget)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.chouchiu.micyou\n• Size: 3 MB\n──────────\nMicYou turns your iPhone or iPad into a wireless microphone for your computer, with a companion MicYou app required on the desktop side. The…"
         }
       ],
       "version": "1.2.1",
       "versionDate": "2026-10-22",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 17.0\n• Bundle ID: com.chouchiu.micyou\n• Size: 3 MB\n──────────\nMicYou turns your iPhone or iPad into a wireless microphone for your computer, with a companion MicYou app required on the desktop side. The…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (MicYouWidget)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.chouchiu.micyou\n• Size: 3 MB\n──────────\nMicYou turns your iPhone or iPad into a wireless microphone for your computer, with a companion MicYou app required on the desktop side. The…",
       "downloadURL": "https://github.com/MicYou-Dev/MicYou-iOS/releases/download/v1.2.1/MicYou-1.2.1.ipa",
       "size": 3200364,
       "minOSVersion": "17.0",

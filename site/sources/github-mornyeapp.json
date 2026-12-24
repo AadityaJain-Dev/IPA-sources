@@ -17,7 +17,7 @@
       "bundleID": "com.zarz.mornye",
       "developerName": "zarzet",
       "subtitle": "Mornye is a music player with a full-screen player, hi-res and bit-perfect output, and synced word-by-word lyrics. Installable extensions add…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (LinkNowPlaying, PlayerWidget)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.zarz.mornye\n• Size: 40 MB\n──────────\nMornye is a music player with a full-screen player, hi-res and bit-perfect output, and synced word-by-word lyrics. Installable extensions add metadata and audio downloads, and your downloads and local folders share one library alongside SMB, WebDAV, HTTP, and Subsonic streaming.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (LinkNowPlaying, PlayerWidget)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.zarz.mornye\n• Size: 40 MB\n──────────\nMornye is a music player with a full-screen player, hi-res and bit-perfect output, and synced word-by-word lyrics. Installable extensions add metadata and audio downloads, and your downloads and local folders share one library alongside SMB, WebDAV, HTTP, and Subsonic streaming.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/icon.webp",
       "tintColor": "000000",

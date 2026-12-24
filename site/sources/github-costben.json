@@ -16,8 +16,8 @@
       "bundleIdentifier": "com.cobo.app",
       "bundleID": "com.cobo.app",
       "developerName": "Costben",
-      "subtitle": "A third-party Weibo client with a Chinese-language interface. This build has no documented tweaks or changes, so it is the app as the uploader…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.cobo.app\n• Size: 25 MB\n──────────\nA third-party Weibo client with a Chinese-language interface. This build has no documented tweaks or changes, so it is the app as the uploader provided it.",
+      "subtitle": "Cobo is a third-party client for Weibo, the Chinese microblogging service, with the interface in Chinese.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.cobo.app\n• Size: 25 MB\n──────────\nCobo is a third-party client for Weibo, the Chinese microblogging service, with the interface in Chinese.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Costben/COBO/494d6e702c196a6063144350cfeebb2daf2a4711/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "icon": "https://raw.githubusercontent.com/Costben/COBO/494d6e702c196a6063144350cfeebb2daf2a4711/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/Costben/COBO/releases/download/v1.4.0/Cobo-1.4.0-unsigned.ipa",
           "size": 24790080,
           "minOSVersion": "17.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.cobo.app\n• Size: 25 MB\n──────────\nA third-party Weibo client with a Chinese-language interface. This build has no documented tweaks or changes, so it is the app as the uploader…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.cobo.app\n• Size: 25 MB\n──────────\nCobo is a third-party client for Weibo, the Chinese microblogging service, with the interface in Chinese."
         }
       ],
       "version": "1.4.0",
       "versionDate": "2026-12-19",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.cobo.app\n• Size: 25 MB\n──────────\nA third-party Weibo client with a Chinese-language interface. This build has no documented tweaks or changes, so it is the app as the uploader…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.cobo.app\n• Size: 25 MB\n──────────\nCobo is a third-party client for Weibo, the Chinese microblogging service, with the interface in Chinese.",
       "downloadURL": "https://github.com/Costben/COBO/releases/download/v1.4.0/Cobo-1.4.0-unsigned.ipa",
       "size": 24790080,
       "minOSVersion": "17.0",

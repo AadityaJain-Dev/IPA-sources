@@ -17,7 +17,7 @@
       "bundleID": "org.peonpad.ios",
       "developerName": "chrissotraidis",
       "subtitle": "PeonPad runs Warcraft II on iPad using your own game data, with touch controls built for the tablet. You supply the game files yourself.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPad · Minimum iOS 16.0\n• Installs as: org.peonpad.ios\n• Size: 4 MB\n⚠ Not made for iPhone\n──────────\nPeonPad runs Warcraft II on iPad using your own game data, with touch controls built for the tablet. You supply the game files yourself.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPad · Minimum iOS 16.0\n• Installs as: org.peonpad.ios\n• Size: 4 MB\n⚠ Not made for iPhone\n──────────\nPeonPad runs Warcraft II on iPad using your own game data, with touch controls built for the tablet. You supply the game files yourself.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/chrissotraidis/peonpad/e0a08435207a91431186fae776202651d470f5c5/platform/apple/ios/PeonPadAssets.xcassets/AppIcon.appiconset/PeonPadIcon.png",
       "icon": "https://raw.githubusercontent.com/chrissotraidis/peonpad/e0a08435207a91431186fae776202651d470f5c5/platform/apple/ios/PeonPadAssets.xcassets/AppIcon.appiconset/PeonPadIcon.png",
       "tintColor": "000000",

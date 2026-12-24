@@ -16,8 +16,8 @@
       "bundleIdentifier": "com.moffatman.chan",
       "bundleID": "com.moffatman.chan",
       "developerName": "Callum Moffat",
-      "subtitle": "Chance is an imageboard browser for iOS and Android, built with Flutter, offering a multi-column layout, a media gallery, saved threads, filters…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (Chance)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.moffatman.chan\n• Size: 33 MB\n──────────\nChance is an imageboard browser for iOS and Android, built with Flutter, offering a multi-column layout, a media gallery, saved threads, filters, and archive support. No tweaks or modifications are documented for this build.",
+      "subtitle": "Chance is an imageboard browser for iOS and Android with a multi-column layout, a media gallery, saved threads, filters and archive support.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (Chance)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.moffatman.chan\n• Size: 33 MB\n──────────\nChance is an imageboard browser for iOS and Android with a multi-column layout, a media gallery, saved threads, filters and archive support.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Chance/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Chance/icon.webp",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/moffatman/chan/releases/download/v1.2.9+126-forked-engine/Chance.ipa",
           "size": 32818095,
           "minOSVersion": "15.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (Chance)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.moffatman.chan\n• Size: 33 MB\n──────────\nChance is an imageboard browser for iOS and Android, built with Flutter, offering a multi-column layout, a media gallery, saved threads, filters…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (Chance)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.moffatman.chan\n• Size: 33 MB\n──────────\nChance is an imageboard browser for iOS and Android with a multi-column layout, a media gallery, saved threads, filters and archive support."
         }
       ],
       "version": "1.2.9",
       "versionDate": "2026-11-22",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (Chance)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.moffatman.chan\n• Size: 33 MB\n──────────\nChance is an imageboard browser for iOS and Android, built with Flutter, offering a multi-column layout, a media gallery, saved threads, filters…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (Chance)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.moffatman.chan\n• Size: 33 MB\n──────────\nChance is an imageboard browser for iOS and Android with a multi-column layout, a media gallery, saved threads, filters and archive support.",
       "downloadURL": "https://github.com/moffatman/chan/releases/download/v1.2.9+126-forked-engine/Chance.ipa",
       "size": 32818095,
       "minOSVersion": "15.0",

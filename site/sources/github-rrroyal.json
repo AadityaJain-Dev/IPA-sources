@@ -16,24 +16,25 @@
       "bundleIdentifier": "xyz.shameful.Harbour",
       "bundleID": "xyz.shameful.Harbour",
       "developerName": "rrroyal",
-      "subtitle": "Harbour lets you manage Docker containers and stacks on your Portainer server from your phone. This build has no documented tweaks, so it behaves…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 18.0\n• Bundle ID: xyz.shameful.Harbour\n• Size: 9 MB\n──────────\nHarbour lets you manage Docker containers and stacks on your Portainer server from your phone. This build has no documented tweaks, so it behaves like the standard app.",
+      "subtitle": "Harbour is an iOS client for Portainer that lets you manage Docker containers and stacks across multiple servers and endpoints from one place. A…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (HarbourWidgets)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: xyz.shameful.Harbour\n• Size: 9 MB\n──────────\nHarbour is an iOS client for Portainer that lets you manage Docker containers and stacks across multiple servers and endpoints from one place. A Portainer server is required to use it.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/rrroyal/Harbour/e56c10cb376baaa3ada49b29b8396e1ab9293942/Harbour/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "icon": "https://raw.githubusercontent.com/rrroyal/Harbour/e56c10cb376baaa3ada49b29b8396e1ab9293942/Harbour/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "4.2.9",
+          "buildVersion": "63",
           "date": "2026-05-02",
           "downloadURL": "https://github.com/rrroyal/Harbour/releases/download/v4.2.9/Harbour-v4.2.9-63.ipa",
           "size": 8552473,
           "minOSVersion": "18.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 18.0\n• Bundle ID: xyz.shameful.Harbour\n• Size: 9 MB\n──────────\nHarbour lets you manage Docker containers and stacks on your Portainer server from your phone. This build has no documented tweaks, so it behaves…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (HarbourWidgets)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: xyz.shameful.Harbour\n• Size: 9 MB\n──────────\nHarbour is an iOS client for Portainer that lets you manage Docker containers and stacks across multiple servers and endpoints from one place. A…"
         }
       ],
       "version": "4.2.9",
       "versionDate": "2026-05-02",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 18.0\n• Bundle ID: xyz.shameful.Harbour\n• Size: 9 MB\n──────────\nHarbour lets you manage Docker containers and stacks on your Portainer server from your phone. This build has no documented tweaks, so it behaves…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (HarbourWidgets)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: xyz.shameful.Harbour\n• Size: 9 MB\n──────────\nHarbour is an iOS client for Portainer that lets you manage Docker containers and stacks across multiple servers and endpoints from one place. A…",
       "downloadURL": "https://github.com/rrroyal/Harbour/releases/download/v4.2.9/Harbour-v4.2.9-63.ipa",
       "size": 8552473,
       "minOSVersion": "18.0",

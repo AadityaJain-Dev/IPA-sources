@@ -17,7 +17,7 @@
       "bundleID": "com.garfiec.librechat.ios",
       "developerName": "garfiec",
       "subtitle": "Switchboard is a native iOS client for your self-hosted LibreChat server, letting you chat with your own AI setup on the go. It supports offline…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.garfiec.librechat.ios\n• Size: 47 MB\n──────────\nSwitchboard is a native iOS client for your self-hosted LibreChat server, letting you chat with your own AI setup on the go. It supports offline chats and widgets for quick access.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.garfiec.librechat.ios\n• Size: 47 MB\n──────────\nSwitchboard is a native iOS client for your self-hosted LibreChat server, letting you chat with your own AI setup on the go. It supports offline chats and widgets for quick access.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/garfiec/Librechat-Mobile/b1877d50a077df631b2a483c09a0997fcc9ba190/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/Icon-iOS-Default-1024@1x.png",
       "icon": "https://raw.githubusercontent.com/garfiec/Librechat-Mobile/b1877d50a077df631b2a483c09a0997fcc9ba190/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/Icon-iOS-Default-1024@1x.png",
       "tintColor": "000000",

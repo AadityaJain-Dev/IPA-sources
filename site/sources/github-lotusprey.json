@@ -17,23 +17,24 @@
       "bundleID": "com.otraku.app",
       "developerName": "lotusprey",
       "subtitle": "Otraku is an unofficial AniList client for tracking and browsing anime and manga, with a cleaner interface and richer stats than most App Store…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 17.0\n• Bundle ID: com.otraku.app\n• Size: 10 MB\n──────────\nOtraku is an unofficial AniList client for tracking and browsing anime and manga, with a cleaner interface and richer stats than most App Store alternatives. This build is for iOS 16.6 and later.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.otraku.app\n• Size: 10 MB\n──────────\nOtraku is an unofficial AniList client for tracking and browsing anime and manga, with a cleaner interface and richer stats than most App Store alternatives. This build is for iOS 16.6 and later.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/lotusprey/otraku/989e543ac494e55119c97ffc4a2e28ad747a6c23/ios/Runner/Assets.xcassets/AppIcon-dev.appiconset/AppIcon-dev-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/lotusprey/otraku/989e543ac494e55119c97ffc4a2e28ad747a6c23/ios/Runner/Assets.xcassets/AppIcon-dev.appiconset/AppIcon-dev-1024x1024@1x.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.13.1",
+          "buildVersion": "96",
           "date": "2026-09-22",
           "downloadURL": "https://github.com/lotusprey/otraku/releases/download/v.1.13.1/Otraku-v.1.13.1-ios17+.ipa",
           "size": 10342358,
           "minOSVersion": "17.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 17.0\n• Bundle ID: com.otraku.app\n• Size: 10 MB\n──────────\nOtraku is an unofficial AniList client for tracking and browsing anime and manga, with a cleaner interface and richer stats than most App Store…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.otraku.app\n• Size: 10 MB\n──────────\nOtraku is an unofficial AniList client for tracking and browsing anime and manga, with a cleaner interface and richer stats than most App Store…"
         }
       ],
       "version": "1.13.1",
       "versionDate": "2026-09-22",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 17.0\n• Bundle ID: com.otraku.app\n• Size: 10 MB\n──────────\nOtraku is an unofficial AniList client for tracking and browsing anime and manga, with a cleaner interface and richer stats than most App Store…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.otraku.app\n• Size: 10 MB\n──────────\nOtraku is an unofficial AniList client for tracking and browsing anime and manga, with a cleaner interface and richer stats than most App Store…",
       "downloadURL": "https://github.com/lotusprey/otraku/releases/download/v.1.13.1/Otraku-v.1.13.1-ios17+.ipa",
       "size": 10342358,
       "minOSVersion": "17.0",

@@ -17,7 +17,7 @@
       "bundleID": "com.github.justlookatnow.ptmate",
       "developerName": "JustLookAtNow",
       "subtitle": "PT Mate lets you browse and search private torrent tracker sites and send downloads straight to qBittorrent or Transmission.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.github.justlookatnow.ptmate\n• Size: 16 MB\n──────────\nPT Mate lets you browse and search private torrent tracker sites and send downloads straight to qBittorrent or Transmission.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.github.justlookatnow.ptmate\n• Size: 16 MB\n──────────\nPT Mate lets you browse and search private torrent tracker sites and send downloads straight to qBittorrent or Transmission.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/JustLookAtNow/pt_mate/92d82eaa87cb1b9d3099489dac239da0720ce9bf/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/JustLookAtNow/pt_mate/92d82eaa87cb1b9d3099489dac239da0720ce9bf/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "000000",

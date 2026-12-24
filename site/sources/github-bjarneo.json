@@ -17,7 +17,7 @@
       "bundleID": "org.omarchy.flux.ios",
       "developerName": "bjarneo",
       "subtitle": "Flux connects your iPhone to an Omarchy Linux computer, letting you share files, sync the clipboard, mirror notifications, control media playback…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (FluxShare)\n• Devices: iPhone · Minimum iOS 17.0\n• Installs as: org.omarchy.flux.ios\n• Size: 11 MB\n──────────\nFlux connects your iPhone to an Omarchy Linux computer, letting you share files, sync the clipboard, mirror notifications, control media playback, and use the phone's camera from the desktop.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (FluxShare)\n• Devices: iPhone · Minimum iOS 17.0\n• Installs as: org.omarchy.flux.ios\n• Size: 11 MB\n──────────\nFlux connects your iPhone to an Omarchy Linux computer, letting you share files, sync the clipboard, mirror notifications, control media playback, and use the phone's camera from the desktop.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bjarneo/flux/5471ba757ece5fa7e862ae8a2d9072bd4e0ac978/ios/App/Assets.xcassets/AppIcon.appiconset/icon_1024.png",
       "icon": "https://raw.githubusercontent.com/bjarneo/flux/5471ba757ece5fa7e862ae8a2d9072bd4e0ac978/ios/App/Assets.xcassets/AppIcon.appiconset/icon_1024.png",
       "tintColor": "000000",

@@ -17,7 +17,7 @@
       "bundleID": "app.kitemaps.ios",
       "developerName": "MatteoFX1",
       "subtitle": "Kite is a satellite navigation app with live traffic, speed camera warnings and offline maps. It works without an account.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (KiteWidget)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: app.kitemaps.ios\n• Size: 26 MB\n──────────\nKite is a satellite navigation app with live traffic, speed camera warnings and offline maps. It works without an account.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (KiteWidget)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: app.kitemaps.ios\n• Size: 26 MB\n──────────\nKite is a satellite navigation app with live traffic, speed camera warnings and offline maps. It works without an account.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/MatteoFX1/kite-maps/23e8907313e746d2d32c8d3e45a97684f74a2e9f/App/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "icon": "https://raw.githubusercontent.com/MatteoFX1/kite-maps/23e8907313e746d2d32c8d3e45a97684f74a2e9f/App/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "tintColor": "000000",

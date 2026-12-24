@@ -16,8 +16,8 @@
       "bundleIdentifier": "com.nightcode.luci",
       "bundleID": "com.nightcode.luci",
       "developerName": "nightcodex7",
-      "subtitle": "An app for managing OpenWrt routers, covering Wi-Fi, firewall, VPN and package settings from your phone. No tweaks or changes are documented for…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.nightcode.luci\n• Size: 16 MB\n──────────\nAn app for managing OpenWrt routers, covering Wi-Fi, firewall, VPN and package settings from your phone. No tweaks or changes are documented for this build.",
+      "subtitle": "Yet Another LuCI App is a mobile client for managing OpenWrt routers, covering Wi-Fi, firewall, VPN and package settings from your phone.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.nightcode.luci\n• Size: 16 MB\n──────────\nYet Another LuCI App is a mobile client for managing OpenWrt routers, covering Wi-Fi, firewall, VPN and package settings from your phone.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/nightcodex7/yala/1dba93c880bd4fce1d4bd636f6988324a35e008b/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
       "icon": "https://raw.githubusercontent.com/nightcodex7/yala/1dba93c880bd4fce1d4bd636f6988324a35e008b/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/nightcodex7/yala/releases/download/v2.11.6-beta-ipa/Yet-Another-LuCI-App.ipa",
           "size": 15732510,
           "minOSVersion": "15.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.nightcode.luci\n• Size: 16 MB\n──────────\nAn app for managing OpenWrt routers, covering Wi-Fi, firewall, VPN and package settings from your phone. No tweaks or changes are documented for…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.nightcode.luci\n• Size: 16 MB\n──────────\nYet Another LuCI App is a mobile client for managing OpenWrt routers, covering Wi-Fi, firewall, VPN and package settings from your phone."
         }
       ],
       "version": "2.11.6",
       "versionDate": "2026-12-11",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.nightcode.luci\n• Size: 16 MB\n──────────\nAn app for managing OpenWrt routers, covering Wi-Fi, firewall, VPN and package settings from your phone. No tweaks or changes are documented for…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.nightcode.luci\n• Size: 16 MB\n──────────\nYet Another LuCI App is a mobile client for managing OpenWrt routers, covering Wi-Fi, firewall, VPN and package settings from your phone.",
       "downloadURL": "https://github.com/nightcodex7/yala/releases/download/v2.11.6-beta-ipa/Yet-Another-LuCI-App.ipa",
       "size": 15732510,
       "minOSVersion": "15.0",

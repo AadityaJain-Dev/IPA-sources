@@ -17,7 +17,7 @@
       "bundleID": "com.github.liji32.sameboy.ios",
       "developerName": "LIJI32",
       "subtitle": "SameBoy is an accurate Game Boy and Game Boy Color emulator for iOS. It does not include games, so you bring your own ROMs to play.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad\n• Installs as: com.github.liji32.sameboy.ios\n• Size: 3 MB\n──────────\nSameBoy is an accurate Game Boy and Game Boy Color emulator for iOS. It does not include games, so you bring your own ROMs to play.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad\n• Installs as: com.github.liji32.sameboy.ios\n• Size: 3 MB\n──────────\nSameBoy is an accurate Game Boy and Game Boy Color emulator for iOS. It does not include games, so you bring your own ROMs to play.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/LIJI32/SameBoy/ea667ad79aa28409f034b1fd6da7304e1844750d/iOS/AppIcon76x76@2x.png",
       "icon": "https://raw.githubusercontent.com/LIJI32/SameBoy/ea667ad79aa28409f034b1fd6da7304e1844750d/iOS/AppIcon76x76@2x.png",
       "tintColor": "000000",

@@ -16,8 +16,8 @@
       "bundleIdentifier": "com.poppingmoon.aria",
       "bundleID": "com.poppingmoon.aria",
       "developerName": "poppingmoon",
-      "subtitle": "Aria is a client for Misskey, a decentralized social network where you can post, follow people, and browse timelines across independent servers. No…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (Notification Service Extension, Share Extension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.poppingmoon.aria\n• Size: 53 MB\n──────────\nAria is a client for Misskey, a decentralized social network where you can post, follow people, and browse timelines across independent servers. No tweaks or changes are documented for this build.",
+      "subtitle": "Aria is a third-party client for Misskey, the federated social platform, covering timelines, posting notes, clips, lists and antennas. It gives you…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (Notification Service Extension, Share Extension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.poppingmoon.aria\n• Size: 53 MB\n──────────\nAria is a third-party client for Misskey, the federated social platform, covering timelines, posting notes, clips, lists and antennas. It gives you a native way to browse and post on Misskey servers.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/poppingmoon/aria/9d8865b73b14867c3279e33bdd46cc502d97a8f0/assets/icons/aria.png",
       "icon": "https://raw.githubusercontent.com/poppingmoon/aria/9d8865b73b14867c3279e33bdd46cc502d97a8f0/assets/icons/aria.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/poppingmoon/aria/releases/download/v1.5.17/aria-v1.5.17.ipa",
           "size": 53343152,
           "minOSVersion": "15.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (Notification Service Extension, Share Extension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.poppingmoon.aria\n• Size: 53 MB\n──────────\nAria is a client for Misskey, a decentralized social network where you can post, follow people, and browse timelines across independent servers. No…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (Notification Service Extension, Share Extension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.poppingmoon.aria\n• Size: 53 MB\n──────────\nAria is a third-party client for Misskey, the federated social platform, covering timelines, posting notes, clips, lists and antennas. It gives you…"
         }
       ],
       "version": "1.5.17",
       "versionDate": "2026-11-16",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (Notification Service Extension, Share Extension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.poppingmoon.aria\n• Size: 53 MB\n──────────\nAria is a client for Misskey, a decentralized social network where you can post, follow people, and browse timelines across independent servers. No…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (Notification Service Extension, Share Extension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.poppingmoon.aria\n• Size: 53 MB\n──────────\nAria is a third-party client for Misskey, the federated social platform, covering timelines, posting notes, clips, lists and antennas. It gives you…",
       "downloadURL": "https://github.com/poppingmoon/aria/releases/download/v1.5.17/aria-v1.5.17.ipa",
       "size": 53343152,
       "minOSVersion": "15.0",

@@ -17,7 +17,7 @@
       "bundleID": "com.kaichuan.bilifast",
       "developerName": "KaiC",
       "subtitle": "BiliFast is an unofficial third-party Bilibili client built from scratch, with an interface that mirrors the official app. It includes a built-in…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.kaichuan.bilifast\n• Size: 20 MB\n──────────\nBiliFast is an unofficial third-party Bilibili client built from scratch, with an interface that mirrors the official app. It includes a built-in BTR download engine that pulls video from multiple CDN nodes at once for faster playback.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.kaichuan.bilifast\n• Size: 20 MB\n──────────\nBiliFast is an unofficial third-party Bilibili client built from scratch, with an interface that mirrors the official app. It includes a built-in BTR download engine that pulls video from multiple CDN nodes at once for faster playback.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliFast/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliFast/icon.webp",
       "tintColor": "000000",

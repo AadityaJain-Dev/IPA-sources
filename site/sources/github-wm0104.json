@@ -17,7 +17,7 @@
       "bundleID": "com.wm0104.RepoPocket",
       "developerName": "wm0104",
       "subtitle": "RepoPocket is a lightweight GitHub client for iOS that lets you browse repositories and code, edit and commit files, manage releases and Actions…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (RepoPocketShare)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.wm0104.RepoPocket\n• Size: 14 MB\n──────────\nRepoPocket is a lightweight GitHub client for iOS that lets you browse repositories and code, edit and commit files, manage releases and Actions, and run local Git operations. It was built with help from Codex.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (RepoPocketShare)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.wm0104.RepoPocket\n• Size: 14 MB\n──────────\nRepoPocket is a lightweight GitHub client for iOS that lets you browse repositories and code, edit and commit files, manage releases and Actions, and run local Git operations. It was built with help from Codex.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RepoPocket/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RepoPocket/icon.webp",
       "tintColor": "000000",

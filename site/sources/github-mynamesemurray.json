@@ -17,7 +17,7 @@
       "bundleID": "com.exaltedpixels.LensLinkCamera",
       "developerName": "MyNamesEMurray",
       "subtitle": "LensLink Camera turns your iPhone or iPad into a wireless or USB camera source for OBS Studio. It requires the LensLink OBS plugin to connect.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (LensLinkBroadcast)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.exaltedpixels.LensLinkCamera\n• Size: 7 MB\n──────────\nLensLink Camera turns your iPhone or iPad into a wireless or USB camera source for OBS Studio. It requires the LensLink OBS plugin to connect.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (LensLinkBroadcast)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.exaltedpixels.LensLinkCamera\n• Size: 7 MB\n──────────\nLensLink Camera turns your iPhone or iPad into a wireless or USB camera source for OBS Studio. It requires the LensLink OBS plugin to connect.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/MyNamesEMurray/LensLink/cc30f8244c167b81a1372ed199f98fbbff893e96/ios-app/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "icon": "https://raw.githubusercontent.com/MyNamesEMurray/LensLink/cc30f8244c167b81a1372ed199f98fbbff893e96/ios-app/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "tintColor": "000000",

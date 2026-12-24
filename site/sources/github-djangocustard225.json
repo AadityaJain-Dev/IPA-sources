@@ -17,28 +17,28 @@
       "bundleID": "app.wrath.downloader",
       "developerName": "DjangoCustard225",
       "subtitle": "Wrath downloads media from links using yt-dlp, FFmpeg, and gallery-dl, so you can save video and images from supported sites straight to your device.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (WrathLiveActivity, WrathShare)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: app.wrath.downloader\n• Size: 25 MB\n──────────\nWrath downloads media from links using yt-dlp, FFmpeg, and gallery-dl, so you can save video and images from supported sites straight to your device.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (WrathLiveActivity, WrathShare)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: app.wrath.downloader\n• Size: 25 MB\n──────────\nWrath downloads media from links using yt-dlp, FFmpeg, and gallery-dl, so you can save video and images from supported sites straight to your device.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/DjangoCustard225/Wrath/867b09fb82919f6637d12b79541fda1cae55b118/docs/app-icon.png",
       "icon": "https://raw.githubusercontent.com/DjangoCustard225/Wrath/867b09fb82919f6637d12b79541fda1cae55b118/docs/app-icon.png",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "0.1.5",
-          "buildVersion": "87",
-          "date": "2026-12-17",
-          "downloadURL": "https://github.com/DjangoCustard225/Wrath/releases/download/v0.1.5/Wrath-0.1.5-ios17+.ipa",
-          "size": 25296276,
+          "version": "0.1.6",
+          "buildVersion": "94",
+          "date": "2026-12-23",
+          "downloadURL": "https://github.com/DjangoCustard225/Wrath/releases/download/v0.1.6/Wrath-0.1.6-ios17+.ipa",
+          "size": 25367619,
           "minOSVersion": "17.0",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (WrathLiveActivity, WrathShare)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: app.wrath.downloader\n• Size: 25 MB\n──────────\nWrath downloads media from links using yt-dlp, FFmpeg, and gallery-dl, so you can save video and images from supported sites straight to your device."
         }
       ],
-      "version": "0.1.5",
-      "versionDate": "2026-12-17",
+      "version": "0.1.6",
+      "versionDate": "2026-12-23",
       "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (WrathLiveActivity, WrathShare)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: app.wrath.downloader\n• Size: 25 MB\n──────────\nWrath downloads media from links using yt-dlp, FFmpeg, and gallery-dl, so you can save video and images from supported sites straight to your device.",
-      "downloadURL": "https://github.com/DjangoCustard225/Wrath/releases/download/v0.1.5/Wrath-0.1.5-ios17+.ipa",
-      "size": 25296276,
+      "downloadURL": "https://github.com/DjangoCustard225/Wrath/releases/download/v0.1.6/Wrath-0.1.6-ios17+.ipa",
+      "size": 25367619,
       "minOSVersion": "17.0",
-      "fullDate": "20261217000000",
+      "fullDate": "20261223000000",
       "type": 1
     }
   ]

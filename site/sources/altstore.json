@@ -17,11 +17,20 @@
       "bundleID": "com.rileytestut.AltStore",
       "developerName": "Riley Testut",
       "subtitle": "AltStore is an alternative app store for non-jailbroken devices, letting you install Delta, an all-in-one emulator, and sideload other .ipa files…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (AltWidgetExtension)\n• Devices: iPhone · Minimum iOS 14.0\n• Installs as: com.rileytestut.AltStore\n• Size: 33 MB\n──────────\nAltStore is an alternative app store for non-jailbroken devices, letting you install Delta, an all-in-one emulator, and sideload other .ipa files straight from the Files app.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (AltWidgetExtension)\n• Devices: iPhone · Minimum iOS 17.4\n• Installs as: com.rileytestut.AltStore\n• Size: 41 MB\n──────────\nAltStore is an alternative app store for non-jailbroken devices, letting you install Delta, an all-in-one emulator, and sideload other .ipa files straight from the Files app.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://user-images.githubusercontent.com/705880/65270980-1eb96f80-dad1-11e9-9367-78ccd25ceb02.png",
       "icon": "https://user-images.githubusercontent.com/705880/65270980-1eb96f80-dad1-11e9-9367-78ccd25ceb02.png",
       "tintColor": "000000",
       "versions": [
+        {
+          "version": "2.3.4",
+          "buildVersion": "76",
+          "date": "2026-12-10",
+          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/altstore/2_3_4.ipa",
+          "size": 40617151,
+          "minOSVersion": "17.4",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (AltWidgetExtension)\n• Devices: iPhone · Minimum iOS 17.4\n• Installs as: com.rileytestut.AltStore\n• Size: 41 MB\n──────────\nAltStore is an alternative app store for non-jailbroken devices, letting you install Delta, an all-in-one emulator, and sideload other .ipa files…"
+        },
         {
           "version": "2.2.1",
           "buildVersion": "48",
@@ -30,24 +39,54 @@
           "size": 32862407,
           "minOSVersion": "14.0",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (AltWidgetExtension)\n• Devices: iPhone · Minimum iOS 14.0\n• Installs as: com.rileytestut.AltStore\n• Size: 33 MB\n──────────\nAltStore is an alternative app store for non-jailbroken devices, letting you install Delta, an all-in-one emulator, and sideload other .ipa files…"
-        },
-        {
-          "version": "1.6.3",
-          "buildVersion": "1",
-          "date": "2023-04-12",
-          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/altstore/1_6_3.ipa",
-          "size": 5625134,
-          "minOSVersion": "12.2",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (AltWidgetExtension)\n• Devices: iPhone · Minimum iOS 12.2\n• Installs as: com.rileytestut.AltStore\n• Size: 6 MB\n──────────\nAltStore is an alternative app store for non-jailbroken devices, letting you install Delta, an all-in-one emulator, and sideload other .ipa files…"
         }
       ],
-      "version": "2.2.1",
-      "versionDate": "2025-05-12",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (AltWidgetExtension)\n• Devices: iPhone · Minimum iOS 14.0\n• Installs as: com.rileytestut.AltStore\n• Size: 33 MB\n──────────\nAltStore is an alternative app store for non-jailbroken devices, letting you install Delta, an all-in-one emulator, and sideload other .ipa files…",
-      "downloadURL": "https://cdn.altstore.io/file/altstore/apps/altstore/2_2_1.ipa",
-      "size": 32862407,
-      "minOSVersion": "14.0",
-      "fullDate": "20250512000000",
+      "version": "2.3.4",
+      "versionDate": "2026-12-10",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (AltWidgetExtension)\n• Devices: iPhone · Minimum iOS 17.4\n• Installs as: com.rileytestut.AltStore\n• Size: 41 MB\n──────────\nAltStore is an alternative app store for non-jailbroken devices, letting you install Delta, an all-in-one emulator, and sideload other .ipa files…",
+      "downloadURL": "https://cdn.altstore.io/file/altstore/apps/altstore/2_3_4.ipa",
+      "size": 40617151,
+      "minOSVersion": "17.4",
+      "fullDate": "20261210000000",
+      "type": 1
+    },
+    {
+      "name": "AltStore 2",
+      "bundleIdentifier": "com.rileytestut.AltStore.Beta",
+      "bundleID": "com.rileytestut.AltStore.Beta",
+      "developerName": "Riley Testut",
+      "subtitle": "This beta build adds support for third party sources, so you can download apps from other developers directly through AltStore.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (AltWidgetExtension)\n• Devices: iPhone · Minimum iOS 17.4\n• Installs as: com.rileytestut.AltStore.Beta\n• Size: 41 MB\n──────────\nThis beta build adds support for third party sources, so you can download apps from other developers directly through AltStore.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://user-images.githubusercontent.com/705880/65270980-1eb96f80-dad1-11e9-9367-78ccd25ceb02.png",
+      "icon": "https://user-images.githubusercontent.com/705880/65270980-1eb96f80-dad1-11e9-9367-78ccd25ceb02.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "2.3.4b",
+          "buildVersion": "77",
+          "date": "2026-12-10",
+          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/altstore/2_3_4_b.ipa",
+          "size": 40617259,
+          "minOSVersion": "17.4",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (AltWidgetExtension)\n• Devices: iPhone · Minimum iOS 17.4\n• Installs as: com.rileytestut.AltStore.Beta\n• Size: 41 MB\n──────────\nThis beta build adds support for third party sources, so you can download apps from other developers directly through AltStore."
+        },
+        {
+          "version": "2.0.2b",
+          "buildVersion": "37",
+          "date": "2024-11-14",
+          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/altstore/2_0_2_b.ipa",
+          "size": 33093551,
+          "minOSVersion": "14.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (AltWidgetExtension)\n• Devices: iPhone · Minimum iOS 14.0\n• Installs as: com.rileytestut.AltStore.Beta\n• Size: 33 MB\n──────────\nAltStore is an alternative app store for non-jailbroken devices, letting you sideload and refresh apps with your own Apple ID. This beta build adds…"
+        }
+      ],
+      "version": "2.3.4b",
+      "versionDate": "2026-12-10",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (AltWidgetExtension)\n• Devices: iPhone · Minimum iOS 17.4\n• Installs as: com.rileytestut.AltStore.Beta\n• Size: 41 MB\n──────────\nThis beta build adds support for third party sources, so you can download apps from other developers directly through AltStore.",
+      "downloadURL": "https://cdn.altstore.io/file/altstore/apps/altstore/2_3_4_b.ipa",
+      "size": 40617259,
+      "minOSVersion": "17.4",
+      "fullDate": "20261210000000",
       "type": 1
     },
     {
@@ -56,11 +95,20 @@
       "bundleID": "com.rileytestut.Delta",
       "developerName": "Riley Testut",
       "subtitle": "Delta is an all-in-one retro game emulator for iOS and iPadOS, supporting NES, SNES, N64, Game Boy, Game Boy Advance, Nintendo DS, and Sega Genesis…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.rileytestut.Delta\n• Size: 196 MB\n──────────\nDelta is an all-in-one retro game emulator for iOS and iPadOS, supporting NES, SNES, N64, Game Boy, Game Boy Advance, Nintendo DS, and Sega Genesis. It offers save states, fast forward, and customizable controller mappings for PS4, PS5, Xbox, and MFi gamepads.",
-      "iconURL": "https://user-images.githubusercontent.com/705880/63391976-4d311700-c37a-11e9-91a8-4fb0c454413d.png",
-      "icon": "https://user-images.githubusercontent.com/705880/63391976-4d311700-c37a-11e9-91a8-4fb0c454413d.png",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.4\n• Installs as: com.rileytestut.Delta\n• Size: 207 MB\n──────────\nDelta is an all-in-one retro game emulator for iOS and iPadOS, supporting NES, SNES, N64, Game Boy, Game Boy Advance, Nintendo DS, and Sega Genesis. It offers save states, fast forward, and customizable controller mappings for PS4, PS5, Xbox, and MFi gamepads.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://cdn.altstore.io/file/altstore/images/delta/Delta4.png",
+      "icon": "https://cdn.altstore.io/file/altstore/images/delta/Delta4.png",
       "tintColor": "000000",
       "versions": [
+        {
+          "version": "2.0.1",
+          "buildVersion": "178",
+          "date": "2026-10-22",
+          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/delta/2_0_1.ipa",
+          "size": 207457043,
+          "minOSVersion": "17.4",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.4\n• Installs as: com.rileytestut.Delta\n• Size: 207 MB\n──────────\nDelta is an all-in-one retro game emulator for iOS and iPadOS, supporting NES, SNES, N64, Game Boy, Game Boy Advance, Nintendo DS, and Sega Genesis…"
+        },
         {
           "version": "1.7.1",
           "buildVersion": "139",
@@ -69,37 +117,37 @@
           "size": 196023694,
           "minOSVersion": "14.0",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.rileytestut.Delta\n• Size: 196 MB\n──────────\nDelta is an all-in-one retro game emulator for iOS and iPadOS, supporting NES, SNES, N64, Game Boy, Game Boy Advance, Nintendo DS, and Sega Genesis…"
-        },
-        {
-          "version": "1.4.2",
-          "buildVersion": "77",
-          "date": "2023-09-19",
-          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/delta/1_4_2.ipa",
-          "size": 46319655,
-          "minOSVersion": "12.2",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 12.2\n• Installs as: com.rileytestut.Delta\n• Size: 46 MB\n──────────\nDelta is an all-in-one retro game emulator for iOS and iPadOS, supporting NES, SNES, N64, Game Boy, Game Boy Advance, Nintendo DS, and Sega Genesis…"
         }
       ],
-      "version": "1.7.1",
-      "versionDate": "2025-04-08",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.rileytestut.Delta\n• Size: 196 MB\n──────────\nDelta is an all-in-one retro game emulator for iOS and iPadOS, supporting NES, SNES, N64, Game Boy, Game Boy Advance, Nintendo DS, and Sega Genesis…",
-      "downloadURL": "https://cdn.altstore.io/file/altstore/apps/delta/1_7_1.ipa",
-      "size": 196023694,
-      "minOSVersion": "14.0",
-      "fullDate": "20250408000000",
+      "version": "2.0.1",
+      "versionDate": "2026-10-22",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.4\n• Installs as: com.rileytestut.Delta\n• Size: 207 MB\n──────────\nDelta is an all-in-one retro game emulator for iOS and iPadOS, supporting NES, SNES, N64, Game Boy, Game Boy Advance, Nintendo DS, and Sega Genesis…",
+      "downloadURL": "https://cdn.altstore.io/file/altstore/apps/delta/2_0_1.ipa",
+      "size": 207457043,
+      "minOSVersion": "17.4",
+      "fullDate": "20261022000000",
       "type": 1
     },
     {
-      "name": "Delta (Beta)",
+      "name": "Delta 2",
       "bundleIdentifier": "com.rileytestut.Delta.Beta",
       "bundleID": "com.rileytestut.Delta.Beta",
       "developerName": "Riley Testut",
-      "subtitle": "Delta is a multi-system emulator for iPhone and iPad that plays classic console games. This beta build adds support for Nintendo DS and Sega Genesis…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.rileytestut.Delta.Beta\n• Size: 196 MB\n──────────\nDelta is a multi-system emulator for iPhone and iPad that plays classic console games. This beta build adds support for Nintendo DS and Sega Genesis games alongside the existing systems.",
-      "iconURL": "https://user-images.githubusercontent.com/705880/63391976-4d311700-c37a-11e9-91a8-4fb0c454413d.png",
-      "icon": "https://user-images.githubusercontent.com/705880/63391976-4d311700-c37a-11e9-91a8-4fb0c454413d.png",
+      "subtitle": "Delta is a retro game emulator for iPhone and iPad that plays classic console titles. This beta build adds support for Nintendo DS and Sega Genesis…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.4\n• Installs as: com.rileytestut.Delta.Beta\n• Size: 199 MB\n──────────\nDelta is a retro game emulator for iPhone and iPad that plays classic console titles. This beta build adds support for Nintendo DS and Sega Genesis games alongside the existing systems.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://cdn.altstore.io/file/altstore/images/delta/Delta4.png",
+      "icon": "https://cdn.altstore.io/file/altstore/images/delta/Delta4.png",
       "tintColor": "000000",
       "versions": [
+        {
+          "version": "2.0.2",
+          "buildVersion": "159",
+          "date": "2026-04-02",
+          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/delta/2_0_b3.ipa",
+          "size": 198703829,
+          "minOSVersion": "17.4",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.4\n• Installs as: com.rileytestut.Delta.Beta\n• Size: 199 MB\n──────────\nDelta is a retro game emulator for iPhone and iPad that plays classic console titles. This beta build adds support for Nintendo DS and Sega Genesis…"
+        },
         {
           "version": "1.7b5",
           "buildVersion": "132",
@@ -108,15 +156,6 @@
           "size": 195842695,
           "minOSVersion": "14.0",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.rileytestut.Delta.Beta\n• Size: 196 MB\n──────────\nDelta is a multi-system emulator for iPhone and iPad that plays classic console games. This beta build adds support for Nintendo DS and Sega Genesis…"
-        },
-        {
-          "version": "1.4rc",
-          "buildVersion": "59",
-          "date": "2023-02-13",
-          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/delta/1_4_rc.ipa",
-          "size": 46299284,
-          "minOSVersion": "12.2",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.2\n• Installs as: com.rileytestut.Delta.Beta\n• Size: 46 MB\n──────────\nDelta is a retro game emulator for iPhone and iPad that plays classic console titles. This beta build adds support for Nintendo DS and Sega Genesis…"
         },
         {
           "version": "1.2b2",
@@ -128,13 +167,13 @@
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 12.2\n• Installs as: com.rileytestut.Delta.Beta\n• Size: 19 MB\n──────────\nDelta is a multi-system emulator for iPhone and iPad, and this beta build adds Nintendo DS support, including save states and a hold button. Fast…"
         }
       ],
-      "version": "1.7b5",
-      "versionDate": "2025-02-24",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.rileytestut.Delta.Beta\n• Size: 196 MB\n──────────\nDelta is a multi-system emulator for iPhone and iPad that plays classic console games. This beta build adds support for Nintendo DS and Sega Genesis…",
-      "downloadURL": "https://cdn.altstore.io/file/altstore/apps/delta/1_7_b5.ipa",
-      "size": 195842695,
-      "minOSVersion": "14.0",
-      "fullDate": "20250224000000",
+      "version": "2.0.2",
+      "versionDate": "2026-04-02",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.4\n• Installs as: com.rileytestut.Delta.Beta\n• Size: 199 MB\n──────────\nDelta is a retro game emulator for iPhone and iPad that plays classic console titles. This beta build adds support for Nintendo DS and Sega Genesis…",
+      "downloadURL": "https://cdn.altstore.io/file/altstore/apps/delta/2_0_b3.ipa",
+      "size": 198703829,
+      "minOSVersion": "17.4",
+      "fullDate": "20260402000000",
       "type": 1
     },
     {
@@ -143,11 +182,20 @@
       "bundleID": "com.rileytestut.Clip",
       "developerName": "Riley Testut",
       "subtitle": "Clip is a clipboard manager that keeps saving text, URLs, and images even while running in the background, so you don't have to open an app before…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ClipboardReader)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.rileytestut.Clip\n• Size: 578 KB\n──────────\nClip is a clipboard manager that keeps saving text, URLs, and images even while running in the background, so you don't have to open an app before copying. You can copy, delete, or share any saved clipping and set your own history limit.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (ClipBoard, ClipboardReader)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.rileytestut.Clip\n• Size: 765 KB\n──────────\nClip is a clipboard manager that keeps saving text, URLs, and images even while running in the background, so you don't have to open an app before copying. You can copy, delete, or share any saved clipping and set your own history limit.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://user-images.githubusercontent.com/705880/63391981-5326f800-c37a-11e9-99d8-760fd06bb601.png",
       "icon": "https://user-images.githubusercontent.com/705880/63391981-5326f800-c37a-11e9-99d8-760fd06bb601.png",
       "tintColor": "000000",
       "versions": [
+        {
+          "version": "1.2",
+          "buildVersion": "15",
+          "date": "2025-06-19",
+          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/clip/1_2.ipa",
+          "size": 765019,
+          "minOSVersion": "16.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (ClipBoard, ClipboardReader)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.rileytestut.Clip\n• Size: 765 KB\n──────────\nClip is a clipboard manager that keeps saving text, URLs, and images even while running in the background, so you don't have to open an app before…"
+        },
         {
           "version": "1.1",
           "buildVersion": "14",
@@ -156,24 +204,15 @@
           "size": 578213,
           "minOSVersion": "15.0",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ClipboardReader)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.rileytestut.Clip\n• Size: 578 KB\n──────────\nClip is a clipboard manager that keeps saving text, URLs, and images even while running in the background, so you don't have to open an app before…"
-        },
-        {
-          "version": "1.0",
-          "buildVersion": "7",
-          "date": "2020-06-17",
-          "downloadURL": "https://f000.backblazeb2.com/file/altstore/apps/clip/1_0.ipa",
-          "size": 445056,
-          "minOSVersion": "13.5",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ClipboardReader)\n• Devices: iPhone · Minimum iOS 13.5\n• Installs as: com.rileytestut.Clip\n• Size: 445 KB\n──────────\nClip is a clipboard manager that keeps saving text, URLs, and images even while running in the background, so you don't have to open an app before…"
         }
       ],
-      "version": "1.1",
-      "versionDate": "2024-06-05",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ClipboardReader)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.rileytestut.Clip\n• Size: 578 KB\n──────────\nClip is a clipboard manager that keeps saving text, URLs, and images even while running in the background, so you don't have to open an app before…",
-      "downloadURL": "https://cdn.altstore.io/file/altstore/apps/clip/1_1.ipa",
-      "size": 578213,
-      "minOSVersion": "15.0",
-      "fullDate": "20240605000000",
+      "version": "1.2",
+      "versionDate": "2025-06-19",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (ClipBoard, ClipboardReader)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.rileytestut.Clip\n• Size: 765 KB\n──────────\nClip is a clipboard manager that keeps saving text, URLs, and images even while running in the background, so you don't have to open an app before…",
+      "downloadURL": "https://cdn.altstore.io/file/altstore/apps/clip/1_2.ipa",
+      "size": 765019,
+      "minOSVersion": "16.0",
+      "fullDate": "20250619000000",
       "type": 1
     },
     {
@@ -182,7 +221,7 @@
       "bundleID": "com.rileytestut.Clip.Beta",
       "developerName": "Riley Testut",
       "subtitle": "Clip is a clipboard manager that keeps saving text, URLs, and images even while running in the background, so you never lose something you copied…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (ClipBoard, ClipboardReader)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.rileytestut.Clip.Beta\n• Size: 601 KB\n──────────\nClip is a clipboard manager that keeps saving text, URLs, and images even while running in the background, so you never lose something you copied. It lets you copy, delete, or share saved clippings and set a custom history limit.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (ClipBoard, ClipboardReader)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.rileytestut.Clip.Beta\n• Size: 601 KB\n──────────\nClip is a clipboard manager that keeps saving text, URLs, and images even while running in the background, so you never lose something you copied. It lets you copy, delete, or share saved clippings and set a custom history limit.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://user-images.githubusercontent.com/705880/63391981-5326f800-c37a-11e9-99d8-760fd06bb601.png",
       "icon": "https://user-images.githubusercontent.com/705880/63391981-5326f800-c37a-11e9-99d8-760fd06bb601.png",
       "tintColor": "000000",
@@ -195,15 +234,6 @@
           "size": 601183,
           "minOSVersion": "15.0",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (ClipBoard, ClipboardReader)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.rileytestut.Clip.Beta\n• Size: 601 KB\n──────────\nClip is a clipboard manager that keeps saving text, URLs, and images even while running in the background, so you never lose something you copied…"
-        },
-        {
-          "version": "1.1b1",
-          "buildVersion": "8",
-          "date": "2020-06-17",
-          "downloadURL": "https://f000.backblazeb2.com/file/altstore/apps/clip/1_1_b1.ipa",
-          "size": 502396,
-          "minOSVersion": "13.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (ClipBoard, ClipboardReader)\n• Devices: iPhone · Minimum iOS 13.0\n• Installs as: com.rileytestut.Clip.Beta\n• Size: 502 KB\n──────────\nClip is a clipboard manager for iOS that keeps monitoring in the background, so copied text, URLs, and images are saved automatically without…"
         },
         {
           "version": "1.0b",
@@ -225,42 +255,12 @@
       "type": 1
     },
     {
-      "name": "AltStore 2",
-      "bundleIdentifier": "com.rileytestut.AltStore.Beta",
-      "bundleID": "com.rileytestut.AltStore.Beta",
-      "developerName": "Riley Testut",
-      "subtitle": "AltStore is an alternative app store for non-jailbroken devices, letting you sideload and refresh apps with free or paid certificates. This beta…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (AltWidgetExtension)\n• Devices: iPhone · Minimum iOS 12.2\n• Installs as: com.rileytestut.AltStore.Beta\n• Size: 6 MB\n──────────\nAltStore is an alternative app store for non-jailbroken devices, letting you sideload and refresh apps with free or paid certificates. This beta build adds support for third party sources, so you can download apps from other developers directly through AltStore.",
-      "iconURL": "https://user-images.githubusercontent.com/705880/65270980-1eb96f80-dad1-11e9-9367-78ccd25ceb02.png",
-      "icon": "https://user-images.githubusercontent.com/705880/65270980-1eb96f80-dad1-11e9-9367-78ccd25ceb02.png",
-      "tintColor": "000000",
-      "versions": [
-        {
-          "version": "1.6.2b",
-          "buildVersion": "1",
-          "date": "2023-03-21",
-          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/altstore/1_6_2_b.ipa",
-          "size": 5624104,
-          "minOSVersion": "12.2",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (AltWidgetExtension)\n• Devices: iPhone · Minimum iOS 12.2\n• Installs as: com.rileytestut.AltStore.Beta\n• Size: 6 MB\n──────────\nAltStore is an alternative app store for non-jailbroken devices, letting you sideload and refresh apps with free or paid certificates. This beta…"
-        }
-      ],
-      "version": "1.6.2b",
-      "versionDate": "2023-03-21",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (AltWidgetExtension)\n• Devices: iPhone · Minimum iOS 12.2\n• Installs as: com.rileytestut.AltStore.Beta\n• Size: 6 MB\n──────────\nAltStore is an alternative app store for non-jailbroken devices, letting you sideload and refresh apps with free or paid certificates. This beta…",
-      "downloadURL": "https://cdn.altstore.io/file/altstore/apps/altstore/1_6_2_b.ipa",
-      "size": 5624104,
-      "minOSVersion": "12.2",
-      "fullDate": "20230321000000",
-      "type": 1
-    },
-    {
       "name": "Delta (Alpha)",
       "bundleIdentifier": "com.rileytestut.Delta.Alpha",
       "bundleID": "com.rileytestut.Delta.Alpha",
       "developerName": "Riley Testut",
       "subtitle": "Delta is a multi-system emulator for iOS, and this alpha build adds Nintendo DS support. You can play DS games with save states and a hold button…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 12.2\n• Installs as: com.rileytestut.Delta.Alpha\n• Size: 20 MB\n──────────\nDelta is a multi-system emulator for iOS, and this alpha build adds Nintendo DS support. You can play DS games with save states and a hold button, though fast forward, cheats, and a proper controller skin are still in progress.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 12.2\n• Installs as: com.rileytestut.Delta.Alpha\n• Size: 20 MB\n──────────\nDelta is a multi-system emulator for iOS, and this alpha build adds Nintendo DS support. You can play DS games with save states and a hold button, though fast forward, cheats, and a proper controller skin are still in progress.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://user-images.githubusercontent.com/705880/63391976-4d311700-c37a-11e9-91a8-4fb0c454413d.png",
       "icon": "https://user-images.githubusercontent.com/705880/63391976-4d311700-c37a-11e9-91a8-4fb0c454413d.png",
       "tintColor": "000000",
@@ -290,7 +290,7 @@
       "bundleID": "com.rileytestut.Delta.Lite.Beta",
       "developerName": "Riley Testut",
       "subtitle": "Delta Lite is a lightweight emulator that plays NES and Game Boy Color games on iPhone. This beta build adds GBC support alongside NES, and it is…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 12.2\n• Installs as: com.rileytestut.Delta.Lite.Beta\n• Size: 17 MB\n──────────\nDelta Lite is a lightweight emulator that plays NES and Game Boy Color games on iPhone. This beta build adds GBC support alongside NES, and it is distributed through AltStore Classic and SideStore rather than the App Store.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 12.2\n• Installs as: com.rileytestut.Delta.Lite.Beta\n• Size: 17 MB\n──────────\nDelta Lite is a lightweight emulator that plays NES and Game Boy Color games on iPhone. This beta build adds GBC support alongside NES, and it is distributed through AltStore Classic and SideStore rather than the App Store.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://user-images.githubusercontent.com/705880/63391976-4d311700-c37a-11e9-91a8-4fb0c454413d.png",
       "icon": "https://user-images.githubusercontent.com/705880/63391976-4d311700-c37a-11e9-91a8-4fb0c454413d.png",
       "tintColor": "000000",

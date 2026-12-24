@@ -17,7 +17,7 @@
       "bundleID": "com.songloft.songloftFlutter",
       "developerName": "songloft-org",
       "subtitle": "Songloft is a music player for your own library, playing tracks stored on your device or streamed from a Songloft server, with plugin support for…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (SongloftLiveActivity)\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.songloft.songloftFlutter\n• Size: 32 MB\n──────────\nSongloft is a music player for your own library, playing tracks stored on your device or streamed from a Songloft server, with plugin support for extending it. The interface is in Chinese.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (SongloftLiveActivity)\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.songloft.songloftFlutter\n• Size: 32 MB\n──────────\nSongloft is a music player for your own library, playing tracks stored on your device or streamed from a Songloft server, with plugin support for extending it. The interface is in Chinese.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/songloft-org/songloft-player-flutter/f3c06f9cb19af9bc3b45448f3f366c8e2b499a8c/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/songloft-org/songloft-player-flutter/f3c06f9cb19af9bc3b45448f3f366c8e2b499a8c/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "000000",

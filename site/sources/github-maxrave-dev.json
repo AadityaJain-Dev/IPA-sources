@@ -16,8 +16,8 @@
       "bundleIdentifier": "com.maxrave.simpmusic",
       "bundleID": "com.maxrave.simpmusic",
       "developerName": "maxrave-dev",
-      "subtitle": "SimpMusic is a music player for YouTube Music with lyrics, SponsorBlock and offline playback. No tweaks are documented for this build.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.maxrave.simpmusic\n• Size: 35 MB\n──────────\nSimpMusic is a music player for YouTube Music with lyrics, SponsorBlock and offline playback. No tweaks are documented for this build.",
+      "subtitle": "SimpMusic is a music player for YouTube Music with lyrics, SponsorBlock and offline playback.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.maxrave.simpmusic\n• Size: 35 MB\n──────────\nSimpMusic is a music player for YouTube Music with lyrics, SponsorBlock and offline playback.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/maxrave-dev/SimpMusic/f94e80a4f607c1513c760d37bf555d70cc59f5df/iosApp/SimpMusic/Assets.xcassets/AppIconOldSchool.appiconset/AppIcon.png",
       "icon": "https://raw.githubusercontent.com/maxrave-dev/SimpMusic/f94e80a4f607c1513c760d37bf555d70cc59f5df/iosApp/SimpMusic/Assets.xcassets/AppIconOldSchool.appiconset/AppIcon.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/maxrave-dev/SimpMusic/releases/download/v2.9.0/SimpMusic-2.9.0-c2162d5-unsigned.ipa",
           "size": 34695327,
           "minOSVersion": "16.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.maxrave.simpmusic\n• Size: 35 MB\n──────────\nSimpMusic is a music player for YouTube Music with lyrics, SponsorBlock and offline playback. No tweaks are documented for this build."
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.maxrave.simpmusic\n• Size: 35 MB\n──────────\nSimpMusic is a music player for YouTube Music with lyrics, SponsorBlock and offline playback."
         }
       ],
       "version": "2.9.0",
       "versionDate": "2026-12-19",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.maxrave.simpmusic\n• Size: 35 MB\n──────────\nSimpMusic is a music player for YouTube Music with lyrics, SponsorBlock and offline playback. No tweaks are documented for this build.",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.maxrave.simpmusic\n• Size: 35 MB\n──────────\nSimpMusic is a music player for YouTube Music with lyrics, SponsorBlock and offline playback.",
       "downloadURL": "https://github.com/maxrave-dev/SimpMusic/releases/download/v2.9.0/SimpMusic-2.9.0-c2162d5-unsigned.ipa",
       "size": 34695327,
       "minOSVersion": "16.0",

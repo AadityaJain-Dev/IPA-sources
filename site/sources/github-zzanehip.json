@@ -17,23 +17,24 @@
       "bundleID": "com.zurac.BudgetBuddy",
       "developerName": "zzanehip",
       "subtitle": "OldOS recreates the iOS 4 experience inside a single app, complete with working versions of the classic built-in apps like Photos, Notes, and…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: com.zurac.BudgetBuddy\n• Size: 85 MB\n──────────\nOldOS recreates the iOS 4 experience inside a single app, complete with working versions of the classic built-in apps like Photos, Notes, and Safari. It is a nostalgic showcase rather than a daily driver.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.zurac.BudgetBuddy\n• Size: 85 MB\n──────────\nOldOS recreates the iOS 4 experience inside a single app, complete with working versions of the classic built-in apps like Photos, Notes, and Safari. It is a nostalgic showcase rather than a daily driver.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/zzanehip/The-OldOS-Project/7792e45f2c2bf12d9b2112b68b526072794627e2/OldOS/OldOS/Assets.xcassets/AppIcon.appiconset/1024.png",
       "icon": "https://raw.githubusercontent.com/zzanehip/The-OldOS-Project/7792e45f2c2bf12d9b2112b68b526072794627e2/OldOS/OldOS/Assets.xcassets/AppIcon.appiconset/1024.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.0",
+          "buildVersion": "15",
           "date": "2026-08-22",
           "downloadURL": "https://github.com/zzanehip/The-OldOS-Project/releases/download/2.0_8/OldOS.ipa",
           "size": 85139997,
           "minOSVersion": "16.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: com.zurac.BudgetBuddy\n• Size: 85 MB\n──────────\nOldOS recreates the iOS 4 experience inside a single app, complete with working versions of the classic built-in apps like Photos, Notes, and…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.zurac.BudgetBuddy\n• Size: 85 MB\n──────────\nOldOS recreates the iOS 4 experience inside a single app, complete with working versions of the classic built-in apps like Photos, Notes, and…"
         }
       ],
       "version": "1.0",
       "versionDate": "2026-08-22",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: com.zurac.BudgetBuddy\n• Size: 85 MB\n──────────\nOldOS recreates the iOS 4 experience inside a single app, complete with working versions of the classic built-in apps like Photos, Notes, and…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.zurac.BudgetBuddy\n• Size: 85 MB\n──────────\nOldOS recreates the iOS 4 experience inside a single app, complete with working versions of the classic built-in apps like Photos, Notes, and…",
       "downloadURL": "https://github.com/zzanehip/The-OldOS-Project/releases/download/2.0_8/OldOS.ipa",
       "size": 85139997,
       "minOSVersion": "16.0",
@@ -46,7 +47,7 @@
       "bundleID": "com.zurac.OldOS",
       "developerName": "zzanehip",
       "subtitle": "OldOS recreates the iOS 4 interface on modern iPhones, letting you browse and use a nostalgic early-iOS style home screen and built-in apps. It is a…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.1\n• Installs as: com.zurac.OldOS\n• Size: 88 MB\n──────────\nOldOS recreates the iOS 4 interface on modern iPhones, letting you browse and use a nostalgic early-iOS style home screen and built-in apps. It is a standalone emulation project rather than a modification of the system itself.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.1\n• Installs as: com.zurac.OldOS\n• Size: 88 MB\n──────────\nOldOS recreates the iOS 4 interface on modern iPhones, letting you browse and use a nostalgic early-iOS style home screen and built-in apps. It is a standalone emulation project rather than a modification of the system itself.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/zzanehip/The-OldOS-Project/master/OldOS/OldOS/Assets.xcassets/AppIcon.appiconset/1024.png",
       "icon": "https://raw.githubusercontent.com/zzanehip/The-OldOS-Project/master/OldOS/OldOS/Assets.xcassets/AppIcon.appiconset/1024.png",
       "tintColor": "000000",

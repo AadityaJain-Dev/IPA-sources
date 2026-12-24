@@ -17,7 +17,7 @@
       "bundleID": "org.chromium.chrome.ios.dev",
       "developerName": "Google",
       "subtitle": "Chromium is the open source browser that Chrome is built on, offering the same tabbed browsing, sync, and privacy controls in a community-maintained…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 5 (content_widget_extension, credential_provider_extension, search_widget_extension…)\n• Devices: iPhone, iPad · Minimum iOS 12.2\n• Installs as: org.chromium.chrome.ios.dev\n• Size: 107 MB\n──────────\nChromium is the open source browser that Chrome is built on, offering the same tabbed browsing, sync, and privacy controls in a community-maintained build. This iOS version is a developer build, so expect rough edges compared with the stable Chrome release.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 5 (content_widget_extension, credential_provider_extension, search_widget_extension…)\n• Devices: iPhone, iPad · Minimum iOS 12.2\n• Installs as: org.chromium.chrome.ios.dev\n• Size: 107 MB\n──────────\nChromium is the open source browser that Chrome is built on, offering the same tabbed browsing, sync, and privacy controls in a community-maintained build. This iOS version is a developer build, so expect rough edges compared with the stable Chrome release.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://github.com/TheNightmanCodeth/chromium-ios/raw/master/Icon.png",
       "icon": "https://github.com/TheNightmanCodeth/chromium-ios/raw/master/Icon.png",
       "tintColor": "000000",

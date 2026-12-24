@@ -17,23 +17,24 @@
       "bundleID": "com.llmhouse.app",
       "developerName": "1600822305",
       "subtitle": "AetherLink is a chat app that connects to many AI models using your own API keys, with voice input and MCP tool support. No tweaks are included in…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.llmhouse.app\n• Size: 12 MB\n──────────\nAetherLink is a chat app that connects to many AI models using your own API keys, with voice input and MCP tool support. No tweaks are included in this build.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.llmhouse.app\n• Size: 12 MB\n──────────\nAetherLink is a chat app that connects to many AI models using your own API keys, with voice input and MCP tool support. No tweaks are included in this build.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/1600822305/AetherLink/1b56c288492e5c5f51c6a29046220ff653ab983c/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
       "icon": "https://raw.githubusercontent.com/1600822305/AetherLink/1b56c288492e5c5f51c6a29046220ff653ab983c/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "0.6.3",
+          "buildVersion": "7",
           "date": "2026-03-01",
           "downloadURL": "https://github.com/1600822305/AetherLink/releases/download/v0.6.3/AetherLink-0.6.3-ios-unsigned.ipa",
           "size": 12432627,
           "minOSVersion": "14.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.llmhouse.app\n• Size: 12 MB\n──────────\nAetherLink is a chat app that connects to many AI models using your own API keys, with voice input and MCP tool support. No tweaks are included in…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.llmhouse.app\n• Size: 12 MB\n──────────\nAetherLink is a chat app that connects to many AI models using your own API keys, with voice input and MCP tool support. No tweaks are included in…"
         }
       ],
       "version": "0.6.3",
       "versionDate": "2026-03-01",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.llmhouse.app\n• Size: 12 MB\n──────────\nAetherLink is a chat app that connects to many AI models using your own API keys, with voice input and MCP tool support. No tweaks are included in…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.llmhouse.app\n• Size: 12 MB\n──────────\nAetherLink is a chat app that connects to many AI models using your own API keys, with voice input and MCP tool support. No tweaks are included in…",
       "downloadURL": "https://github.com/1600822305/AetherLink/releases/download/v0.6.3/AetherLink-0.6.3-ios-unsigned.ipa",
       "size": 12432627,
       "minOSVersion": "14.0",

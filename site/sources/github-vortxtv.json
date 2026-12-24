@@ -17,7 +17,7 @@
       "bundleID": "com.stremiox.app.native",
       "developerName": "VortXTV",
       "subtitle": "A media player for your add-ons and media servers that keeps your library and watch progress in sync across devices. This build is a native iOS…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.stremiox.app.native\n• Size: 80 MB\n──────────\nA media player for your add-ons and media servers that keeps your library and watch progress in sync across devices. This build is a native iOS version of VortX.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.stremiox.app.native\n• Size: 80 MB\n──────────\nA media player for your add-ons and media servers that keeps your library and watch progress in sync across devices. This build is a native iOS version of VortX.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/VortXTV/VortX/f3331dc72dd66a85e91c73b7ab396fbdec39a5a6/app/Resources/Assets.xcassets/AppIcon.appiconset/ios_1024.png",
       "icon": "https://raw.githubusercontent.com/VortXTV/VortX/f3331dc72dd66a85e91c73b7ab396fbdec39a5a6/app/Resources/Assets.xcassets/AppIcon.appiconset/ios_1024.png",
       "tintColor": "000000",
