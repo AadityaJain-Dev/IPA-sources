@@ -17,28 +17,28 @@
       "bundleID": "com.iky.dsmgr",
       "developerName": "kuroyukihime0",
       "subtitle": "DSMgr is a Synology NAS management client built with Kotlin and Compose Multiplatform, adapted for DSM 7.3 and 7.4. It brings files, Synology…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.iky.dsmgr\n• Size: 17 MB\n──────────\nDSMgr is a Synology NAS management client built with Kotlin and Compose Multiplatform, adapted for DSM 7.3 and 7.4. It brings files, Synology Photos, Docker containers, downloads, storage, packages and virtual machines into one app, plus a built-in AI assistant for operations.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.iky.dsmgr\n• Size: 17 MB\n──────────\nDSMgr is a Synology NAS management client built with Kotlin and Compose Multiplatform, adapted for DSM 7.3 and 7.4. It brings files, Synology Photos, Docker containers, downloads, storage, packages and virtual machines into one app, plus a built-in AI assistant for operations.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/icon.webp",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "1.8.7",
-          "buildVersion": "57",
-          "date": "2026-12-22",
-          "downloadURL": "https://github.com/kuroyukihime0/DSMgr/releases/download/v1.8.7/DSMgr-1.8.7.ipa",
-          "size": 16605854,
+          "version": "1.8.8",
+          "buildVersion": "58",
+          "date": "2026-12-24",
+          "downloadURL": "https://github.com/kuroyukihime0/DSMgr/releases/download/v1.8.8/DSMgr-1.8.8.ipa",
+          "size": 16610864,
           "minOSVersion": "15.0",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.iky.dsmgr\n• Size: 17 MB\n──────────\nDSMgr is a Synology NAS management client built with Kotlin and Compose Multiplatform, adapted for DSM 7.3 and 7.4. It brings files, Synology…"
         }
       ],
-      "version": "1.8.7",
-      "versionDate": "2026-12-22",
+      "version": "1.8.8",
+      "versionDate": "2026-12-24",
       "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.iky.dsmgr\n• Size: 17 MB\n──────────\nDSMgr is a Synology NAS management client built with Kotlin and Compose Multiplatform, adapted for DSM 7.3 and 7.4. It brings files, Synology…",
-      "downloadURL": "https://github.com/kuroyukihime0/DSMgr/releases/download/v1.8.7/DSMgr-1.8.7.ipa",
-      "size": 16605854,
+      "downloadURL": "https://github.com/kuroyukihime0/DSMgr/releases/download/v1.8.8/DSMgr-1.8.8.ipa",
+      "size": 16610864,
       "minOSVersion": "15.0",
-      "fullDate": "20261222000000",
+      "fullDate": "20261224000000",
       "type": 1
     }
   ]

@@ -17,7 +17,7 @@
       "bundleID": "com.stossy11.Stossycord",
       "developerName": "Stossycord",
       "subtitle": "StossyCord is a native Discord client for iPhone, iPad and Mac, written entirely in Swift and SwiftUI for privacy and responsiveness. It supports…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.stossy11.Stossycord\n• Size: 4 MB\n──────────\nStossyCord is a native Discord client for iPhone, iPad and Mac, written entirely in Swift and SwiftUI for privacy and responsiveness. It supports normal account login with captcha and two-factor authentication, plus custom emojis, reactions and favourited GIFs.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.stossy11.Stossycord\n• Size: 4 MB\n──────────\nStossyCord is a native Discord client for iPhone, iPad and Mac, written entirely in Swift and SwiftUI for privacy and responsiveness. It supports normal account login with captcha and two-factor authentication, plus custom emojis, reactions and favourited GIFs.",
       "iconURL": "https://raw.githubusercontent.com/Stossycord/Stossycord/29aef78caaa7914e647d333616e1aa6783c5c44b/Stossycord/Assets.xcassets/AppIcon.appiconset/icon_512x512@2x.png",
       "icon": "https://raw.githubusercontent.com/Stossycord/Stossycord/29aef78caaa7914e647d333616e1aa6783c5c44b/Stossycord/Assets.xcassets/AppIcon.appiconset/icon_512x512@2x.png",
       "tintColor": "000000",

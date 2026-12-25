@@ -17,7 +17,7 @@
       "bundleID": "com.example.openstrapEdge",
       "developerName": "OpenStrap",
       "subtitle": "OpenStrap Edge pulls sleep, recovery, strain and workout data from WHOOP and Polar Loop bands without a subscription.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (OpenStrapWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.example.openstrapEdge\n• Size: 25 MB\n──────────\nOpenStrap Edge pulls sleep, recovery, strain and workout data from WHOOP and Polar Loop bands without a subscription.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (OpenStrapWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.example.openstrapEdge\n• Size: 25 MB\n──────────\nOpenStrap Edge pulls sleep, recovery, strain and workout data from WHOOP and Polar Loop bands without a subscription.",
       "iconURL": "https://raw.githubusercontent.com/OpenStrap/edge/bdcc5e56cf3c34fb665124e820a9fdbddd189668/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/OpenStrap/edge/bdcc5e56cf3c34fb665124e820a9fdbddd189668/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "000000",

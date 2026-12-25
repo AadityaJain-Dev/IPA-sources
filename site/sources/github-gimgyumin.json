@@ -1,0 +1,45 @@
+{
+  "name": "Kyumin (GimGyumin)",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-gimgyumin",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-gimgyumin.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-gimgyumin.png",
+  "website": "https://github.com/GimGyumin",
+  "META": {
+    "repoName": "Kyumin (GimGyumin)",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-gimgyumin.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Luma Music",
+      "bundleIdentifier": "com.kyumin.Music.Luma",
+      "bundleID": "com.kyumin.Music.Luma",
+      "developerName": "Kyumin",
+      "subtitle": "Luma Music is an open-source player for your own Navidrome, OpenSubsonic or Jellyfin music library, with word-timed lyrics, reactive artwork…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (LumaWidgetsExtension)\n• Devices: iPhone, iPad · Minimum iOS 18.6\n• Installs as: com.kyumin.Music.Luma\n• Size: 16 MB\n──────────\nLuma Music is an open-source player for your own Navidrome, OpenSubsonic or Jellyfin music library, with word-timed lyrics, reactive artwork, gapless playback, AirPlay 2 and offline downloads.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Luma-Music/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Luma-Music/icon.webp",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "261227",
+          "date": "2026-12-18",
+          "downloadURL": "https://github.com/GimGyumin/Luma-Music/releases/download/v1.0.0-rc4/Luma-1.0-RC4.ipa",
+          "size": 16043440,
+          "minOSVersion": "18.6",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (LumaWidgetsExtension)\n• Devices: iPhone, iPad · Minimum iOS 18.6\n• Installs as: com.kyumin.Music.Luma\n• Size: 16 MB\n──────────\nLuma Music is an open-source player for your own Navidrome, OpenSubsonic or Jellyfin music library, with word-timed lyrics, reactive artwork…"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-12-18",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (LumaWidgetsExtension)\n• Devices: iPhone, iPad · Minimum iOS 18.6\n• Installs as: com.kyumin.Music.Luma\n• Size: 16 MB\n──────────\nLuma Music is an open-source player for your own Navidrome, OpenSubsonic or Jellyfin music library, with word-timed lyrics, reactive artwork…",
+      "downloadURL": "https://github.com/GimGyumin/Luma-Music/releases/download/v1.0.0-rc4/Luma-1.0-RC4.ipa",
+      "size": 16043440,
+      "minOSVersion": "18.6",
+      "fullDate": "20261218000000",
+      "type": 1
+    }
+  ]
+}

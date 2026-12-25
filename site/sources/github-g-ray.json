@@ -17,7 +17,7 @@
       "bundleID": "com.pikatorrent.PikaTorrent",
       "developerName": "G-Ray",
       "subtitle": "PikaTorrent is a torrent client for iOS that lets you download and stream torrent files directly on your device.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.pikatorrent.PikaTorrent\n• Size: 38 MB\n──────────\nPikaTorrent is a torrent client for iOS that lets you download and stream torrent files directly on your device.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.pikatorrent.PikaTorrent\n• Size: 38 MB\n──────────\nPikaTorrent is a torrent client for iOS that lets you download and stream torrent files directly on your device.",
       "iconURL": "https://raw.githubusercontent.com/G-Ray/pikatorrent/7fa3cced9e0dd15778c8d55474f0a3165c8c6cca/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/G-Ray/pikatorrent/7fa3cced9e0dd15778c8d55474f0a3165c8c6cca/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "000000",

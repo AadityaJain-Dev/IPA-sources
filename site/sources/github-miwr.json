@@ -17,7 +17,7 @@
       "bundleID": "com.byedpi.app",
       "developerName": "mIwr",
       "subtitle": "ByeByeDPI runs a local proxy on your device to bypass deep packet inspection blocking. This build is unmodified, so it offers the standard proxy…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ByeByeDPITun)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.byedpi.app\n• Size: 4 MB\n──────────\nByeByeDPI runs a local proxy on your device to bypass deep packet inspection blocking. This build is unmodified, so it offers the standard proxy setup with no added tweaks.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ByeByeDPITun)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.byedpi.app\n• Size: 4 MB\n──────────\nByeByeDPI runs a local proxy on your device to bypass deep packet inspection blocking. This build is unmodified, so it offers the standard proxy setup with no added tweaks.",
       "iconURL": "https://raw.githubusercontent.com/mIwr/SwByeDPI/dd46b1c952f6695070c596b41a6b63a70dcacf74/Example/Sources/ByeByeDPI/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "icon": "https://raw.githubusercontent.com/mIwr/SwByeDPI/dd46b1c952f6695070c596b41a6b63a70dcacf74/Example/Sources/ByeByeDPI/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "tintColor": "000000",

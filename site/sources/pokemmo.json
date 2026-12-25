@@ -17,28 +17,28 @@
       "bundleID": "eu.pokemmo.client",
       "developerName": "PokeMMO",
       "subtitle": "PokeMMO is a free-to-play MMORPG where you level up and discover new monsters alongside a growing online community, playable across PC, Android…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: eu.pokemmo.client\n• Size: 135 MB\n──────────\nPokeMMO is a free-to-play MMORPG where you level up and discover new monsters alongside a growing online community, playable across PC, Android, iOS, Mac, and Linux.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: eu.pokemmo.client\n• Size: 138 MB\n──────────\nPokeMMO is a free-to-play MMORPG where you level up and discover new monsters alongside a growing online community, playable across PC, Android, iOS, Mac, and Linux.",
       "iconURL": "https://pokemmo.com/build/images/altstore.f5930b35.png",
       "icon": "https://pokemmo.com/build/images/altstore.f5930b35.png",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "35835",
-          "buildVersion": "35835",
-          "date": "2026-12-16",
-          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=35835",
-          "size": 134704421,
+          "version": "36321",
+          "buildVersion": "36321",
+          "date": "2026-12-25",
+          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=36321",
+          "size": 138245026,
           "minOSVersion": "15.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: eu.pokemmo.client\n• Size: 135 MB\n──────────\nPokeMMO is a free-to-play MMORPG where you level up and discover new monsters alongside a growing online community, playable across PC, Android…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: eu.pokemmo.client\n• Size: 138 MB\n──────────\nPokeMMO is a free-to-play MMORPG where you level up and discover new monsters alongside a growing online community, playable across PC, Android…"
         }
       ],
-      "version": "35835",
-      "versionDate": "2026-12-16",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: eu.pokemmo.client\n• Size: 135 MB\n──────────\nPokeMMO is a free-to-play MMORPG where you level up and discover new monsters alongside a growing online community, playable across PC, Android…",
-      "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=35835",
-      "size": 134704421,
+      "version": "36321",
+      "versionDate": "2026-12-25",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: eu.pokemmo.client\n• Size: 138 MB\n──────────\nPokeMMO is a free-to-play MMORPG where you level up and discover new monsters alongside a growing online community, playable across PC, Android…",
+      "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=36321",
+      "size": 138245026,
       "minOSVersion": "15.0",
-      "fullDate": "20261216000000",
+      "fullDate": "20261225000000",
       "type": 1
     }
   ]

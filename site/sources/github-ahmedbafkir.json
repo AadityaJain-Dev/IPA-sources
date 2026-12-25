@@ -17,7 +17,7 @@
       "bundleID": "com.ahmedbafkir.dlipa",
       "developerName": "Ahmed Bafkir",
       "subtitle": "DLiPA is an iOS tool inspired by ipatool that lets you sign in with your Apple ID, search the App Store, and download apps as IPA files, including…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.ahmedbafkir.dlipa\n• Size: 534 KB\n──────────\nDLiPA is an iOS tool inspired by ipatool that lets you sign in with your Apple ID, search the App Store, and download apps as IPA files, including older versions, then install or share them without a jailbreak.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.ahmedbafkir.dlipa\n• Size: 534 KB\n──────────\nDLiPA is an iOS tool inspired by ipatool that lets you sign in with your Apple ID, search the App Store, and download apps as IPA files, including older versions, then install or share them without a jailbreak.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DLiPA/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DLiPA/icon.webp",
       "tintColor": "000000",

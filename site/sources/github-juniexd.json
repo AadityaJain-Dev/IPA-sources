@@ -17,28 +17,28 @@
       "bundleID": "cn.juniexd.nexttodo",
       "developerName": "JunieXD",
       "subtitle": "NextTodo is a to-do app built around task dependencies, showing you what you can start now. It works offline with optional self-hosted sync and…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: cn.juniexd.nexttodo\n• Size: 13 MB\n──────────\nNextTodo is a to-do app built around task dependencies, showing you what you can start now. It works offline with optional self-hosted sync and supports Chinese and English.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: cn.juniexd.nexttodo\n• Size: 13 MB\n──────────\nNextTodo is a to-do app built around task dependencies, showing you what you can start now. It works offline with optional self-hosted sync and supports Chinese and English.",
       "iconURL": "https://raw.githubusercontent.com/JunieXD/NextTodo/2f58b961d6d306f53a5e3e3e0c5561b0b3b7ec31/apps/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
       "icon": "https://raw.githubusercontent.com/JunieXD/NextTodo/2f58b961d6d306f53a5e3e3e0c5561b0b3b7ec31/apps/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "1.3.1261",
-          "buildVersion": "1261",
-          "date": "2026-12-23",
-          "downloadURL": "https://github.com/JunieXD/NextTodo/releases/download/v1.3.1261/NextTodo-ios.ipa",
-          "size": 12667538,
+          "version": "1.5.1342",
+          "buildVersion": "1342",
+          "date": "2026-12-25",
+          "downloadURL": "https://github.com/JunieXD/NextTodo/releases/download/v1.5.1342/NextTodo-ios.ipa",
+          "size": 12901093,
           "minOSVersion": "16.4",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: cn.juniexd.nexttodo\n• Size: 13 MB\n──────────\nNextTodo is a to-do app built around task dependencies, showing you what you can start now. It works offline with optional self-hosted sync and…"
         }
       ],
-      "version": "1.3.1261",
-      "versionDate": "2026-12-23",
+      "version": "1.5.1342",
+      "versionDate": "2026-12-25",
       "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: cn.juniexd.nexttodo\n• Size: 13 MB\n──────────\nNextTodo is a to-do app built around task dependencies, showing you what you can start now. It works offline with optional self-hosted sync and…",
-      "downloadURL": "https://github.com/JunieXD/NextTodo/releases/download/v1.3.1261/NextTodo-ios.ipa",
-      "size": 12667538,
+      "downloadURL": "https://github.com/JunieXD/NextTodo/releases/download/v1.5.1342/NextTodo-ios.ipa",
+      "size": 12901093,
       "minOSVersion": "16.4",
-      "fullDate": "20261223000000",
+      "fullDate": "20261225000000",
       "type": 1
     }
   ]

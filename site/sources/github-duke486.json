@@ -17,28 +17,28 @@
       "bundleID": "com.duke486.pixez.ipad",
       "developerName": "Duke486",
       "subtitle": "PixAP is a native Pixiv client for Apple devices, letting you browse illustrations, manga, animated works and novels. It adds offline and AI…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (TinkerExtension)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.duke486.pixez.ipad\n• Size: 18 MB\n──────────\nPixAP is a native Pixiv client for Apple devices, letting you browse illustrations, manga, animated works and novels. It adds offline and AI translation, privacy filtering and local reading statistics.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (TinkerExtension)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.duke486.pixez.ipad\n• Size: 30 MB\n──────────\nPixAP is a native Pixiv client for Apple devices, letting you browse illustrations, manga, animated works and novels. It adds offline and AI translation, privacy filtering and local reading statistics.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/icon.webp",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "3.0.0",
-          "buildVersion": "577",
-          "date": "2026-12-22",
-          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.0/PixAP-iOS.ipa",
-          "size": 18336024,
+          "version": "3.0.1",
+          "buildVersion": "578",
+          "date": "2026-12-24",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.1/PixAP-iOS.ipa",
+          "size": 29896885,
           "minOSVersion": "26.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (TinkerExtension)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.duke486.pixez.ipad\n• Size: 18 MB\n──────────\nPixAP is a native Pixiv client for Apple devices, letting you browse illustrations, manga, animated works and novels. It adds offline and AI…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (TinkerExtension)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.duke486.pixez.ipad\n• Size: 30 MB\n──────────\nPixAP is a native Pixiv client for Apple devices, letting you browse illustrations, manga, animated works and novels. It adds offline and AI…"
         }
       ],
-      "version": "3.0.0",
-      "versionDate": "2026-12-22",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (TinkerExtension)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.duke486.pixez.ipad\n• Size: 18 MB\n──────────\nPixAP is a native Pixiv client for Apple devices, letting you browse illustrations, manga, animated works and novels. It adds offline and AI…",
-      "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.0/PixAP-iOS.ipa",
-      "size": 18336024,
+      "version": "3.0.1",
+      "versionDate": "2026-12-24",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (TinkerExtension)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.duke486.pixez.ipad\n• Size: 30 MB\n──────────\nPixAP is a native Pixiv client for Apple devices, letting you browse illustrations, manga, animated works and novels. It adds offline and AI…",
+      "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.1/PixAP-iOS.ipa",
+      "size": 29896885,
       "minOSVersion": "26.0",
-      "fullDate": "20261222000000",
+      "fullDate": "20261224000000",
       "type": 1
     }
   ]

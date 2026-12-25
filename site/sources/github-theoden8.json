@@ -17,7 +17,7 @@
       "bundleID": "org.codeberg.theoden8.webspace",
       "developerName": "theoden8",
       "subtitle": "WebSpace keeps your favourite websites in one app, letting you run several accounts side by side with tracker blocking built in.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (HomeWidgets, ShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: org.codeberg.theoden8.webspace\n• Size: 49 MB\n──────────\nWebSpace keeps your favourite websites in one app, letting you run several accounts side by side with tracker blocking built in.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (HomeWidgets, ShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: org.codeberg.theoden8.webspace\n• Size: 49 MB\n──────────\nWebSpace keeps your favourite websites in one app, letting you run several accounts side by side with tracker blocking built in.",
       "iconURL": "https://raw.githubusercontent.com/theoden8/webspace_app/69c1d71757e1d1145e1de3fc1eff26160199f3da/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/theoden8/webspace_app/69c1d71757e1d1145e1de3fc1eff26160199f3da/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "000000",

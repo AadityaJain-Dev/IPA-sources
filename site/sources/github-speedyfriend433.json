@@ -17,7 +17,7 @@
       "bundleID": "com.jian.ReDyne",
       "developerName": "speedyfriend433",
       "subtitle": "ReDyne lets you inspect and disassemble Mach-O binaries directly on your iPhone or iPad, a handy tool for poking at executables without a computer…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ReDyn-Share)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.jian.ReDyne\n• Size: 7 MB\n──────────\nReDyne lets you inspect and disassemble Mach-O binaries directly on your iPhone or iPad, a handy tool for poking at executables without a computer. This build is a clean, unmodified release with no tweaks added.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ReDyn-Share)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.jian.ReDyne\n• Size: 7 MB\n──────────\nReDyne lets you inspect and disassemble Mach-O binaries directly on your iPhone or iPad, a handy tool for poking at executables without a computer. This build is a clean, unmodified release with no tweaks added.",
       "iconURL": "https://raw.githubusercontent.com/speedyfriend433/ReDyne/c673e96c8aa8968783dd33f9db7f319802eade72/ReDyne/ReDyne/Assets.xcassets/AppIcon.appiconset/ReDyne%20icon%201.png",
       "icon": "https://raw.githubusercontent.com/speedyfriend433/ReDyne/c673e96c8aa8968783dd33f9db7f319802eade72/ReDyne/ReDyne/Assets.xcassets/AppIcon.appiconset/ReDyne%20icon%201.png",
       "tintColor": "000000",

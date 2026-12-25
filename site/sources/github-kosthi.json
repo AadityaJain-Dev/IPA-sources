@@ -17,7 +17,7 @@
       "bundleID": "rs.ipatool.ios",
       "developerName": "Kosthi",
       "subtitle": "A command-line style utility for iOS that downloads and downgrades App Store apps using your own Apple account. It is aimed at users who need older…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: rs.ipatool.ios\n• Size: 6 MB\n──────────\nA command-line style utility for iOS that downloads and downgrades App Store apps using your own Apple account. It is aimed at users who need older versions of apps or want to pull IPA files directly from Apple's servers.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: rs.ipatool.ios\n• Size: 6 MB\n──────────\nA command-line style utility for iOS that downloads and downgrades App Store apps using your own Apple account. It is aimed at users who need older versions of apps or want to pull IPA files directly from Apple's servers.",
       "iconURL": "https://raw.githubusercontent.com/Kosthi/ipatool-rs/eec9f54aad93dbe573655b012638d455975ed6ca/ios/Assets.xcassets/AppIcon.appiconset/AppIcon-1024x1024.png",
       "icon": "https://raw.githubusercontent.com/Kosthi/ipatool-rs/eec9f54aad93dbe573655b012638d455975ed6ca/ios/Assets.xcassets/AppIcon.appiconset/AppIcon-1024x1024.png",
       "tintColor": "000000",

@@ -17,7 +17,7 @@
       "bundleID": "com.ooiua.hongguo.ios",
       "developerName": "OOIUa",
       "subtitle": "A native iOS short-drama client built with SwiftUI and AVFoundation. Request signing, media decryption, caching, and playback all happen on-device…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.ooiua.hongguo.ios\n• Size: 5 MB\n──────────\nA native iOS short-drama client built with SwiftUI and AVFoundation. Request signing, media decryption, caching, and playback all happen on-device, so no server deployment or API key setup is needed.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.ooiua.hongguo.ios\n• Size: 5 MB\n──────────\nA native iOS short-drama client built with SwiftUI and AVFoundation. Request signing, media decryption, caching, and playback all happen on-device, so no server deployment or API key setup is needed.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/icon.webp",
       "tintColor": "000000",

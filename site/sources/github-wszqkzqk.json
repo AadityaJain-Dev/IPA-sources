@@ -17,7 +17,7 @@
       "bundleID": "io.github.wszqkzqk.pvz-portable",
       "developerName": "wszqkzqk",
       "subtitle": "A community-built engine for running Plants vs. Zombies, but it ships without the game's assets. You need to supply the data files from your own…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: io.github.wszqkzqk.pvz-portable\n• Size: 4 MB\n──────────\nA community-built engine for running Plants vs. Zombies, but it ships without the game's assets. You need to supply the data files from your own copy of the game to play.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: io.github.wszqkzqk.pvz-portable\n• Size: 4 MB\n──────────\nA community-built engine for running Plants vs. Zombies, but it ships without the game's assets. You need to supply the data files from your own copy of the game to play.",
       "iconURL": "https://raw.githubusercontent.com/wszqkzqk/PvZ-Portable/4b5f29c9e6b5897b53736c257638ba674776ff44/ios/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "icon": "https://raw.githubusercontent.com/wszqkzqk/PvZ-Portable/4b5f29c9e6b5897b53736c257638ba674776ff44/ios/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "000000",

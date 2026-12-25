@@ -17,7 +17,7 @@
       "bundleID": "com.scyphomote.scyphomote",
       "developerName": "eiffelbeef",
       "subtitle": "Scyphomote is a remote control for Jellyfin, letting you browse your media library and manage the playback queue on your server. It pairs with your…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.scyphomote.scyphomote\n• Size: 9 MB\n──────────\nScyphomote is a remote control for Jellyfin, letting you browse your media library and manage the playback queue on your server. It pairs with your Jellyfin setup to control playback from your phone.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.scyphomote.scyphomote\n• Size: 9 MB\n──────────\nScyphomote is a remote control for Jellyfin, letting you browse your media library and manage the playback queue on your server. It pairs with your Jellyfin setup to control playback from your phone.",
       "iconURL": "https://raw.githubusercontent.com/eiffelbeef/scyphomote/4036666cc11c58412334b4037812225b4e304aa8/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/eiffelbeef/scyphomote/4036666cc11c58412334b4037812225b4e304aa8/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "000000",

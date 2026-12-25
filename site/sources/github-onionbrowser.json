@@ -17,7 +17,7 @@
       "bundleID": "com.miketigas.OnionBrowser",
       "developerName": "OnionBrowser",
       "subtitle": "Onion Browser is a privacy-focused web browser that routes your traffic through the Tor network via Orbot, helping mask your IP address and bypass…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.miketigas.OnionBrowser\n• Size: 36 MB\n──────────\nOnion Browser is a privacy-focused web browser that routes your traffic through the Tor network via Orbot, helping mask your IP address and bypass censorship. This build is unmodified.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.miketigas.OnionBrowser\n• Size: 36 MB\n──────────\nOnion Browser is a privacy-focused web browser that routes your traffic through the Tor network via Orbot, helping mask your IP address and bypass censorship. This build is unmodified.",
       "iconURL": "https://raw.githubusercontent.com/OnionBrowser/OnionBrowser/5d00b3f9ab8fb9f7f49ffb796b418dbb901a8315/misc/appicon.png",
       "icon": "https://raw.githubusercontent.com/OnionBrowser/OnionBrowser/5d00b3f9ab8fb9f7f49ffb796b418dbb901a8315/misc/appicon.png",
       "tintColor": "000000",

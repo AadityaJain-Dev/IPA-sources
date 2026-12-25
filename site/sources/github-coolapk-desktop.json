@@ -17,28 +17,28 @@
       "bundleID": "com.coolapk.desktop",
       "developerName": "coolapk-desktop",
       "subtitle": "CoolapkDesktop is an unofficial third-party client for Coolapk, the Chinese tech community app, built with Tauri 2, Vue 3 and Rust. It lets you…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.coolapk.desktop\n• Size: 9 MB\n──────────\nCoolapkDesktop is an unofficial third-party client for Coolapk, the Chinese tech community app, built with Tauri 2, Vue 3 and Rust. It lets you browse feeds, search, manage favorites and send private messages.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.coolapk.desktop\n• Size: 9 MB\n──────────\nCoolapkDesktop is an unofficial third-party client for Coolapk, the Chinese tech community app, built with Tauri 2, Vue 3 and Rust. It lets you browse feeds, search, manage favorites and send private messages.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CoolapkDesktop/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CoolapkDesktop/icon.webp",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "1.51.2",
-          "buildVersion": "151.29.99",
-          "date": "2026-12-12",
-          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.2/coolapk-v1.51.2-ios-arm64-unsigned.ipa",
-          "size": 9382083,
+          "version": "1.51.3",
+          "buildVersion": "151.39.99",
+          "date": "2026-12-24",
+          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.3/coolapk-v1.51.3-ios-arm64-unsigned.ipa",
+          "size": 9390782,
           "minOSVersion": "14.0",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.coolapk.desktop\n• Size: 9 MB\n──────────\nCoolapkDesktop is an unofficial third-party client for Coolapk, the Chinese tech community app, built with Tauri 2, Vue 3 and Rust. It lets you…"
         }
       ],
-      "version": "1.51.2",
-      "versionDate": "2026-12-12",
+      "version": "1.51.3",
+      "versionDate": "2026-12-24",
       "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.coolapk.desktop\n• Size: 9 MB\n──────────\nCoolapkDesktop is an unofficial third-party client for Coolapk, the Chinese tech community app, built with Tauri 2, Vue 3 and Rust. It lets you…",
-      "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.2/coolapk-v1.51.2-ios-arm64-unsigned.ipa",
-      "size": 9382083,
+      "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.3/coolapk-v1.51.3-ios-arm64-unsigned.ipa",
+      "size": 9390782,
       "minOSVersion": "14.0",
-      "fullDate": "20261212000000",
+      "fullDate": "20261224000000",
       "type": 1
     }
   ]

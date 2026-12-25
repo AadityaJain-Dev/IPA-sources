@@ -12,14 +12,14 @@
   "news": [],
   "apps": [
     {
-      "name": "WQManager",
+      "name": "HDmanager",
       "bundleIdentifier": "mumu.pduola.HDManager",
       "bundleID": "mumu.pduola.HDManager",
       "developerName": "hseons",
-      "subtitle": "WQManager is an open source tool for iOS 26 and later that backs up and restores individual apps' data folders as verifiable archives, and clears…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (HDManagerShare)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: mumu.pduola.HDManager\n• Size: 2 MB\n──────────\nWQManager is an open source tool for iOS 26 and later that backs up and restores individual apps' data folders as verifiable archives, and clears cache and temporary files for a single app. Everything runs on device with no account, analytics, or cloud.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQManager/icon.webp",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQManager/icon.webp",
+      "subtitle": "HDmanager is an open-source tool for backing up and restoring app data, clearing selected cache and temporary folders, and browsing accessible app…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (HDManagerShare)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: mumu.pduola.HDManager\n• Size: 2 MB\n──────────\nHDmanager is an open-source tool for backing up and restoring app data, clearing selected cache and temporary folders, and browsing accessible app containers. All processing happens locally on your device, and what it can reach depends on your iOS build and signing environment.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HDmanager/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HDmanager/icon.webp",
       "tintColor": "000000",
       "versions": [
         {
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.3/HDmanager-0.7.3.ipa",
           "size": 1885247,
           "minOSVersion": "16.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (HDManagerShare)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: mumu.pduola.HDManager\n• Size: 2 MB\n──────────\nWQManager is an open source tool for iOS 26 and later that backs up and restores individual apps' data folders as verifiable archives, and clears…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (HDManagerShare)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: mumu.pduola.HDManager\n• Size: 2 MB\n──────────\nHDmanager is an open-source tool for backing up and restoring app data, clearing selected cache and temporary folders, and browsing accessible app…"
         }
       ],
       "version": "0.7.3",
       "versionDate": "2026-12-23",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (HDManagerShare)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: mumu.pduola.HDManager\n• Size: 2 MB\n──────────\nWQManager is an open source tool for iOS 26 and later that backs up and restores individual apps' data folders as verifiable archives, and clears…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (HDManagerShare)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: mumu.pduola.HDManager\n• Size: 2 MB\n──────────\nHDmanager is an open-source tool for backing up and restoring app data, clearing selected cache and temporary folders, and browsing accessible app…",
       "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.3/HDmanager-0.7.3.ipa",
       "size": 1885247,
       "minOSVersion": "16.0",

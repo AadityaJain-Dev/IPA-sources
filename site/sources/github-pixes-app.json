@@ -17,7 +17,7 @@
       "bundleID": "dev.nyne.pixes",
       "developerName": "pixes-app",
       "subtitle": "Pixes is an unofficial client for browsing Pixiv artwork, giving you a simple way to explore illustrations and artists from the platform.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.6\n• Installs as: dev.nyne.pixes\n• Size: 10 MB\n──────────\nPixes is an unofficial client for browsing Pixiv artwork, giving you a simple way to explore illustrations and artists from the platform.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.6\n• Installs as: dev.nyne.pixes\n• Size: 10 MB\n──────────\nPixes is an unofficial client for browsing Pixiv artwork, giving you a simple way to explore illustrations and artists from the platform.",
       "iconURL": "https://raw.githubusercontent.com/pixes-app/pixes/d838c553d3679b003c53ea456ef53f0f1db882a3/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
       "icon": "https://raw.githubusercontent.com/pixes-app/pixes/d838c553d3679b003c53ea456ef53f0f1db882a3/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
       "tintColor": "000000",

@@ -17,7 +17,7 @@
       "bundleID": "com.xitrix.iTorrent2",
       "developerName": "XITRIX",
       "subtitle": "iTorrent is a torrent client for iOS with Files app support, background downloads, magnet link and Share menu adding, and Live Activity progress in…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ProgressWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.xitrix.iTorrent2\n• Size: 25 MB\n──────────\niTorrent is a torrent client for iOS with Files app support, background downloads, magnet link and Share menu adding, and Live Activity progress in the Dynamic Island. It also offers sequential downloads for streaming in VLC, RSS feeds, and a built-in WebDAV server.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ProgressWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.xitrix.iTorrent2\n• Size: 25 MB\n──────────\niTorrent is a torrent client for iOS with Files app support, background downloads, magnet link and Share menu adding, and Live Activity progress in the Dynamic Island. It also offers sequential downloads for streaming in VLC, RSS feeds, and a built-in WebDAV server.",
       "iconURL": "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/icon.png",
       "icon": "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/icon.png",
       "tintColor": "000000",

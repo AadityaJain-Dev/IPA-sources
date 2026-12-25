@@ -17,7 +17,7 @@
       "bundleID": "org.moonfin.app",
       "developerName": "Moonfin-Client",
       "subtitle": "Moonfin is a media player that connects to your Jellyfin, Emby, Plex or Silo servers, letting you browse, stream and manage your personal library…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (MoonfinWidgets)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: org.moonfin.app\n• Size: 73 MB\n──────────\nMoonfin is a media player that connects to your Jellyfin, Emby, Plex or Silo servers, letting you browse, stream and manage your personal library from one app.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (MoonfinWidgets)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: org.moonfin.app\n• Size: 73 MB\n──────────\nMoonfin is a media player that connects to your Jellyfin, Emby, Plex or Silo servers, letting you browse, stream and manage your personal library from one app.",
       "iconURL": "https://raw.githubusercontent.com/Moonfin-Client/Moonfin-Core/2658d1c86e355dc82a84acf6a4f7fdf4389410d2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/Moonfin-Client/Moonfin-Core/2658d1c86e355dc82a84acf6a4f7fdf4389410d2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "000000",

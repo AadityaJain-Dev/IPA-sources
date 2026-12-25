@@ -17,28 +17,28 @@
       "bundleID": "com.willfaust.madeora",
       "developerName": "Will Faust",
       "subtitle": "Madeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (MadeiraJITHelper, MadeiraMemoryHost)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.willfaust.madeora\n• Size: 186 MB\n──────────\nMadeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam sign-in, controller and touch controls. It needs iOS 26 or later and JIT enabled through StikDebug.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (MadeiraJITHelper, MadeiraMemoryHost)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.willfaust.madeora\n• Size: 427 MB\n──────────\nMadeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam sign-in, controller and touch controls. It needs iOS 26 or later and JIT enabled through StikDebug.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/icon.webp",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "0.2.0",
-          "buildVersion": "5",
-          "date": "2026-11-04",
-          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.2.0/Madeira-0.2.0.ipa",
-          "size": 186400561,
+          "version": "0.3.6",
+          "buildVersion": "306",
+          "date": "2026-12-24",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.6/Madeira-0.3.6.ipa",
+          "size": 426678915,
           "minOSVersion": "18.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (MadeiraJITHelper, MadeiraMemoryHost)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.willfaust.madeora\n• Size: 186 MB\n──────────\nMadeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (MadeiraJITHelper, MadeiraMemoryHost)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.willfaust.madeora\n• Size: 427 MB\n──────────\nMadeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam…"
         }
       ],
-      "version": "0.2.0",
-      "versionDate": "2026-11-04",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (MadeiraJITHelper, MadeiraMemoryHost)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.willfaust.madeora\n• Size: 186 MB\n──────────\nMadeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam…",
-      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.2.0/Madeira-0.2.0.ipa",
-      "size": 186400561,
+      "version": "0.3.6",
+      "versionDate": "2026-12-24",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (MadeiraJITHelper, MadeiraMemoryHost)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.willfaust.madeora\n• Size: 427 MB\n──────────\nMadeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam…",
+      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.6/Madeira-0.3.6.ipa",
+      "size": 426678915,
       "minOSVersion": "18.0",
-      "fullDate": "20261104000000",
+      "fullDate": "20261224000000",
       "type": 1
     }
   ]

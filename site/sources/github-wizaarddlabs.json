@@ -1,0 +1,45 @@
+{
+  "name": "aiostreams-ios (wizaarddlabs)",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-wizaarddlabs",
+  "subtitle": "Developer’s own releases",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-wizaarddlabs.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-wizaarddlabs.png",
+  "website": "https://github.com/wizaarddlabs",
+  "META": {
+    "repoName": "aiostreams-ios (wizaarddlabs)",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-wizaarddlabs.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "AIOStreams",
+      "bundleIdentifier": "io.github.aiostreams-ios.app",
+      "bundleID": "io.github.aiostreams-ios.app",
+      "developerName": "aiostreams-ios",
+      "subtitle": "AIOStreams is an unofficial iPhone and iPad port that runs the AIOStreams web app through AetherEngine, adding HDR10, HDR10+, Dolby Vision and Atmos…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.4\n• Installs as: io.github.aiostreams-ios.app\n• Size: 26 MB\n──────────\nAIOStreams is an unofficial iPhone and iPad port that runs the AIOStreams web app through AetherEngine, adding HDR10, HDR10+, Dolby Vision and Atmos support, trailers, Picture in Picture and downloads. It is not affiliated with AIOStreams or AetherEngine.",
+      "iconURL": "https://raw.githubusercontent.com/wizaarddlabs/aiostreams-applebuilds/main/AIOStreams/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "icon": "https://raw.githubusercontent.com/wizaarddlabs/aiostreams-applebuilds/main/AIOStreams/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.5.8",
+          "buildVersion": "1051",
+          "date": "2026-12-23",
+          "downloadURL": "https://github.com/wizaarddlabs/aiostreams-applebuilds/releases/download/v1.5.8/AIOStreams.ipa",
+          "size": 25546408,
+          "minOSVersion": "17.4",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.4\n• Installs as: io.github.aiostreams-ios.app\n• Size: 26 MB\n──────────\nAIOStreams is an unofficial iPhone and iPad port that runs the AIOStreams web app through AetherEngine, adding HDR10, HDR10+, Dolby Vision and Atmos…"
+        }
+      ],
+      "version": "1.5.8",
+      "versionDate": "2026-12-23",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.4\n• Installs as: io.github.aiostreams-ios.app\n• Size: 26 MB\n──────────\nAIOStreams is an unofficial iPhone and iPad port that runs the AIOStreams web app through AetherEngine, adding HDR10, HDR10+, Dolby Vision and Atmos…",
+      "downloadURL": "https://github.com/wizaarddlabs/aiostreams-applebuilds/releases/download/v1.5.8/AIOStreams.ipa",
+      "size": 25546408,
+      "minOSVersion": "17.4",
+      "fullDate": "20261223000000",
+      "type": 1
+    }
+  ]
+}

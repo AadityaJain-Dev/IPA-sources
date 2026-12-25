@@ -17,28 +17,28 @@
       "bundleID": "io.github.ramazankara.nightjar.ios",
       "developerName": "RamazanKara",
       "subtitle": "Nightjar streams games and your desktop from a PC running a Moonlight-compatible host, letting you play remotely on your iPhone or iPad.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: io.github.ramazankara.nightjar.ios\n• Size: 24 MB\n──────────\nNightjar streams games and your desktop from a PC running a Moonlight-compatible host, letting you play remotely on your iPhone or iPad.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: io.github.ramazankara.nightjar.ios\n• Size: 24 MB\n──────────\nNightjar streams games and your desktop from a PC running a Moonlight-compatible host, letting you play remotely on your iPhone or iPad.",
       "iconURL": "https://raw.githubusercontent.com/RamazanKara/nightjar/e0610a09afd560cce7e4f389b5b00687445ffbc8/fastlane/metadata/android/en-US/images/icon.png",
       "icon": "https://raw.githubusercontent.com/RamazanKara/nightjar/e0610a09afd560cce7e4f389b5b00687445ffbc8/fastlane/metadata/android/en-US/images/icon.png",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "8.1.1",
-          "buildVersion": "8.1.1",
-          "date": "2026-12-23",
-          "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v8.1.1/nightjar-ios-8.1.1-arm64.ipa",
-          "size": 23597071,
+          "version": "8.1.2",
+          "buildVersion": "8.1.2",
+          "date": "2026-12-24",
+          "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v8.1.2/nightjar-ios-8.1.2-arm64.ipa",
+          "size": 23724838,
           "minOSVersion": "16.0",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: io.github.ramazankara.nightjar.ios\n• Size: 24 MB\n──────────\nNightjar streams games and your desktop from a PC running a Moonlight-compatible host, letting you play remotely on your iPhone or iPad."
         }
       ],
-      "version": "8.1.1",
-      "versionDate": "2026-12-23",
+      "version": "8.1.2",
+      "versionDate": "2026-12-24",
       "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: io.github.ramazankara.nightjar.ios\n• Size: 24 MB\n──────────\nNightjar streams games and your desktop from a PC running a Moonlight-compatible host, letting you play remotely on your iPhone or iPad.",
-      "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v8.1.1/nightjar-ios-8.1.1-arm64.ipa",
-      "size": 23597071,
+      "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v8.1.2/nightjar-ios-8.1.2-arm64.ipa",
+      "size": 23724838,
       "minOSVersion": "16.0",
-      "fullDate": "20261223000000",
+      "fullDate": "20261224000000",
       "type": 1
     }
   ]

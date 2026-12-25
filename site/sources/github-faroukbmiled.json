@@ -17,28 +17,28 @@
       "bundleID": "ryuk2.anoxclan.com",
       "developerName": "faroukbmiled",
       "subtitle": "RyukSign is an on-device iOS app signer and installer derived from Feather. It signs and installs apps with a .p12 and .mobileprovision pair…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SandboxEscapeBlock\n• Extensions: 1 (RyukSignWidgetExtensionExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: ryuk2.anoxclan.com\n• Size: 23 MB\n──────────\nRyukSign is an on-device iOS app signer and installer derived from Feather. It signs and installs apps with a .p12 and .mobileprovision pair, manages tweaks, transfers files over HTTP or WebDAV, and tracks app updates, all without a computer.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SandboxEscapeBlock\n• Extensions: 2 (RyukSignTunnel, RyukSignWidgetExtensionExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: ryuk2.anoxclan.com\n• Size: 56 MB\n──────────\nRyukSign is an on-device iOS app signer and installer derived from Feather. It signs and installs apps with a .p12 and .mobileprovision pair, manages tweaks, transfers files over HTTP or WebDAV, and tracks app updates, all without a computer.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RyukSign/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RyukSign/icon.webp",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "4.5.0",
+          "version": "4.8.0",
           "buildVersion": "2dbf78cc8947292c963bcef71fbde7ffad2180b4",
-          "date": "2026-12-15",
-          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.5.0/RyukSign.ipa",
-          "size": 22798634,
+          "date": "2026-12-24",
+          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.8.0/RyukSign.ipa",
+          "size": 55602180,
           "minOSVersion": "16.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SandboxEscapeBlock\n• Extensions: 1 (RyukSignWidgetExtensionExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: ryuk2.anoxclan.com\n• Size: 23 MB\n──────────\nRyukSign is an on-device iOS app signer and installer derived from Feather. It signs and installs apps with a .p12 and .mobileprovision pair…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SandboxEscapeBlock\n• Extensions: 2 (RyukSignTunnel, RyukSignWidgetExtensionExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: ryuk2.anoxclan.com\n• Size: 56 MB\n──────────\nRyukSign is an on-device iOS app signer and installer derived from Feather. It signs and installs apps with a .p12 and .mobileprovision pair…"
         }
       ],
-      "version": "4.5.0",
-      "versionDate": "2026-12-15",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: SandboxEscapeBlock\n• Extensions: 1 (RyukSignWidgetExtensionExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: ryuk2.anoxclan.com\n• Size: 23 MB\n──────────\nRyukSign is an on-device iOS app signer and installer derived from Feather. It signs and installs apps with a .p12 and .mobileprovision pair…",
-      "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.5.0/RyukSign.ipa",
-      "size": 22798634,
+      "version": "4.8.0",
+      "versionDate": "2026-12-24",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: SandboxEscapeBlock\n• Extensions: 2 (RyukSignTunnel, RyukSignWidgetExtensionExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: ryuk2.anoxclan.com\n• Size: 56 MB\n──────────\nRyukSign is an on-device iOS app signer and installer derived from Feather. It signs and installs apps with a .p12 and .mobileprovision pair…",
+      "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.8.0/RyukSign.ipa",
+      "size": 55602180,
       "minOSVersion": "16.0",
-      "fullDate": "20261215000000",
+      "fullDate": "20261224000000",
       "type": 1
     }
   ]

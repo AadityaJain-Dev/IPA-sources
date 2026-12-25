@@ -17,7 +17,7 @@
       "bundleID": "com.karmaa.termix",
       "developerName": "Termix-SSH",
       "subtitle": "Termix is a fast SSH client for iPhone and iPad that works on its own with no server required. You can also link it to Termix servers to sync your…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (TermixWidgetsExtension, expo-sharing-extension)\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: com.karmaa.termix\n• Size: 57 MB\n──────────\nTermix is a fast SSH client for iPhone and iPad that works on its own with no server required. You can also link it to Termix servers to sync your sessions and use their plugins.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (TermixWidgetsExtension, expo-sharing-extension)\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: com.karmaa.termix\n• Size: 57 MB\n──────────\nTermix is a fast SSH client for iPhone and iPad that works on its own with no server required. You can also link it to Termix servers to sync your sessions and use their plugins.",
       "iconURL": "https://raw.githubusercontent.com/Termix-SSH/Mobile/c6f6c1e0a4230b2d8b27b18c9b93c775b5629491/assets/images/icon.png",
       "icon": "https://raw.githubusercontent.com/Termix-SSH/Mobile/c6f6c1e0a4230b2d8b27b18c9b93c775b5629491/assets/images/icon.png",
       "tintColor": "000000",

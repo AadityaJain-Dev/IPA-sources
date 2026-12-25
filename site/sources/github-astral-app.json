@@ -12,33 +12,33 @@
   "news": [],
   "apps": [
     {
-      "name": "Discord (Astral 0.54.0)",
+      "name": "Discord (Astral 0.64.0)",
       "bundleIdentifier": "com.hammerandchisel.discord",
       "bundleID": "com.hammerandchisel.discord",
       "developerName": "astral-app",
       "subtitle": "Tweaks: astral",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: AstralGroups, astral\n• Extensions: 5 (BroadcastUpload, LockscreenWidget, NotificationService…)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.hammerandchisel.discord\n• Size: 107 MB\n──────────\nAstral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the top of the Settings page. The slim build omits React Native and Hermes, so use the full build if Discord disables the native client.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: AstralGroups, astral\n• Extensions: 4 (BroadcastUpload, LockscreenWidget, OpenInAstral…)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.hammerandchisel.discord\n• Size: 107 MB\n──────────\nAstral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the top of the Settings page. The slim build omits React Native and Hermes, so use the full build if Discord disables the native client.",
       "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.hammerandchisel.discord.png",
       "icon": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.hammerandchisel.discord.png",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "361.0_0.54.0",
-          "buildVersion": "128461.20261224082905",
-          "date": "2026-12-24",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.54.0/astral-0.54.0.ipa",
-          "size": 106519378,
+          "version": "361.0_0.64.0",
+          "buildVersion": "128628.20261225063811",
+          "date": "2026-12-25",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.64.0/astral-0.64.0.ipa",
+          "size": 107055573,
           "minOSVersion": "18.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: AstralGroups, astral\n• Extensions: 5 (BroadcastUpload, LockscreenWidget, NotificationService…)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.hammerandchisel.discord\n• Size: 107 MB\n──────────\nAstral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: AstralGroups, astral\n• Extensions: 4 (BroadcastUpload, LockscreenWidget, OpenInAstral…)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.hammerandchisel.discord\n• Size: 107 MB\n──────────\nAstral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the…"
         }
       ],
-      "version": "361.0_0.54.0",
-      "versionDate": "2026-12-24",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: AstralGroups, astral\n• Extensions: 5 (BroadcastUpload, LockscreenWidget, NotificationService…)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.hammerandchisel.discord\n• Size: 107 MB\n──────────\nAstral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the…",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.54.0/astral-0.54.0.ipa",
-      "size": 106519378,
+      "version": "361.0_0.64.0",
+      "versionDate": "2026-12-25",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: AstralGroups, astral\n• Extensions: 4 (BroadcastUpload, LockscreenWidget, OpenInAstral…)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.hammerandchisel.discord\n• Size: 107 MB\n──────────\nAstral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the…",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.64.0/astral-0.64.0.ipa",
+      "size": 107055573,
       "minOSVersion": "18.0",
-      "fullDate": "20261224000000",
+      "fullDate": "20261225000000",
       "type": 1
     }
   ]

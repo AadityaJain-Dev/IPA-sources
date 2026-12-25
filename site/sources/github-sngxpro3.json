@@ -17,28 +17,28 @@
       "bundleID": "com.sngx.getipa",
       "developerName": "公众号少年歌行pro",
       "subtitle": "Getipa is a lightweight IPA store client that lets you browse and search IPA projects hosted on GitHub Releases, with local downloads and update…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (GetipaShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.sngx.getipa\n• Size: 3 MB\n──────────\nGetipa is a lightweight IPA store client that lets you browse and search IPA projects hosted on GitHub Releases, with local downloads and update monitoring. Download links can be sent straight to LCSign for signing and installing with your own certificate.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (GetipaShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.sngx.getipa\n• Size: 3 MB\n──────────\nGetipa is a lightweight IPA store client that lets you browse and search IPA projects hosted on GitHub Releases, with local downloads and update monitoring. Download links can be sent straight to LCSign for signing and installing with your own certificate.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/icon.webp",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "1.5.7",
-          "buildVersion": "39",
-          "date": "2026-12-20",
-          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.7/Getipa-unsigned.ipa",
-          "size": 3251108,
+          "version": "1.5.9",
+          "buildVersion": "41",
+          "date": "2026-12-24",
+          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.9/Getipa-unsigned.ipa",
+          "size": 3355627,
           "minOSVersion": "16.0",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (GetipaShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.sngx.getipa\n• Size: 3 MB\n──────────\nGetipa is a lightweight IPA store client that lets you browse and search IPA projects hosted on GitHub Releases, with local downloads and update…"
         }
       ],
-      "version": "1.5.7",
-      "versionDate": "2026-12-20",
+      "version": "1.5.9",
+      "versionDate": "2026-12-24",
       "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (GetipaShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.sngx.getipa\n• Size: 3 MB\n──────────\nGetipa is a lightweight IPA store client that lets you browse and search IPA projects hosted on GitHub Releases, with local downloads and update…",
-      "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.7/Getipa-unsigned.ipa",
-      "size": 3251108,
+      "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.9/Getipa-unsigned.ipa",
+      "size": 3355627,
       "minOSVersion": "16.0",
-      "fullDate": "20261220000000",
+      "fullDate": "20261224000000",
       "type": 1
     }
   ]

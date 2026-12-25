@@ -17,7 +17,7 @@
       "bundleID": "com.hjiangsu.thunder",
       "developerName": "thunder-app",
       "subtitle": "Thunder is an open source client for browsing and posting on Lemmy and PieFed communities across the fediverse, with no ads or trackers.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (Open In Thunder)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.hjiangsu.thunder\n• Size: 36 MB\n──────────\nThunder is an open source client for browsing and posting on Lemmy and PieFed communities across the fediverse, with no ads or trackers.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (Open In Thunder)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.hjiangsu.thunder\n• Size: 36 MB\n──────────\nThunder is an open source client for browsing and posting on Lemmy and PieFed communities across the fediverse, with no ads or trackers.",
       "iconURL": "https://raw.githubusercontent.com/thunder-app/thunder/5de6adb5c333f8787d47e9c6e936e8bcbeda5a43/fastlane/metadata/android/en-US/images/icon.png",
       "icon": "https://raw.githubusercontent.com/thunder-app/thunder/5de6adb5c333f8787d47e9c6e936e8bcbeda5a43/fastlane/metadata/android/en-US/images/icon.png",
       "tintColor": "000000",

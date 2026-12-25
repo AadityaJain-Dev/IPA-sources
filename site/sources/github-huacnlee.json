@@ -17,28 +17,28 @@
       "bundleID": "com.huacnlee.omasend",
       "developerName": "huacnlee",
       "subtitle": "Omasend sends files, folders and text over your local network to other devices running Omasend or LocalSend. It works without an internet connection…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.huacnlee.omasend\n• Size: 16 MB\n──────────\nOmasend sends files, folders and text over your local network to other devices running Omasend or LocalSend. It works without an internet connection or account, so transfers stay between the devices on your Wi-Fi.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.huacnlee.omasend\n• Size: 15 MB\n──────────\nOmasend sends files, folders and text over your local network to other devices running Omasend or LocalSend. It works without an internet connection or account, so transfers stay between the devices on your Wi-Fi.",
       "iconURL": "https://raw.githubusercontent.com/huacnlee/omasend/4b574903856e30766d0cb9001968a7edd75bb6ca/website/public/icon.png",
       "icon": "https://raw.githubusercontent.com/huacnlee/omasend/4b574903856e30766d0cb9001968a7edd75bb6ca/website/public/icon.png",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "0.6.1",
+          "version": "0.6.2",
           "buildVersion": "1",
-          "date": "2026-12-16",
-          "downloadURL": "https://github.com/huacnlee/omasend/releases/download/v0.6.1/omasend-0.6.1-aarch64-apple-ios-unsigned.ipa",
-          "size": 16384395,
+          "date": "2026-12-24",
+          "downloadURL": "https://github.com/huacnlee/omasend/releases/download/v0.6.2/omasend-0.6.2-aarch64-apple-ios-unsigned.ipa",
+          "size": 15460513,
           "minOSVersion": "15.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.huacnlee.omasend\n• Size: 16 MB\n──────────\nOmasend sends files, folders and text over your local network to other devices running Omasend or LocalSend. It works without an internet connection…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.huacnlee.omasend\n• Size: 15 MB\n──────────\nOmasend sends files, folders and text over your local network to other devices running Omasend or LocalSend. It works without an internet connection…"
         }
       ],
-      "version": "0.6.1",
-      "versionDate": "2026-12-16",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.huacnlee.omasend\n• Size: 16 MB\n──────────\nOmasend sends files, folders and text over your local network to other devices running Omasend or LocalSend. It works without an internet connection…",
-      "downloadURL": "https://github.com/huacnlee/omasend/releases/download/v0.6.1/omasend-0.6.1-aarch64-apple-ios-unsigned.ipa",
-      "size": 16384395,
+      "version": "0.6.2",
+      "versionDate": "2026-12-24",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.huacnlee.omasend\n• Size: 15 MB\n──────────\nOmasend sends files, folders and text over your local network to other devices running Omasend or LocalSend. It works without an internet connection…",
+      "downloadURL": "https://github.com/huacnlee/omasend/releases/download/v0.6.2/omasend-0.6.2-aarch64-apple-ios-unsigned.ipa",
+      "size": 15460513,
       "minOSVersion": "15.0",
-      "fullDate": "20261216000000",
+      "fullDate": "20261224000000",
       "type": 1
     }
   ]

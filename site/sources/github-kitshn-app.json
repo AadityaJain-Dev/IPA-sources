@@ -17,7 +17,7 @@
       "bundleID": "de.kitshn.appleios",
       "developerName": "kitshn-app",
       "subtitle": "kitshn is an unofficial client for the self-hosted Tandoor recipe manager, letting you browse and manage your recipes from your own server.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (import)\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: de.kitshn.appleios\n• Size: 48 MB\n──────────\nkitshn is an unofficial client for the self-hosted Tandoor recipe manager, letting you browse and manage your recipes from your own server.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (import)\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: de.kitshn.appleios\n• Size: 48 MB\n──────────\nkitshn is an unofficial client for the self-hosted Tandoor recipe manager, letting you browse and manage your recipes from your own server.",
       "iconURL": "https://raw.githubusercontent.com/kitshn-app/kitshn/7a0136cc42e6abd0d51ca1586c79b5bf09362690/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/1024.png",
       "icon": "https://raw.githubusercontent.com/kitshn-app/kitshn/7a0136cc42e6abd0d51ca1586c79b5bf09362690/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/1024.png",
       "tintColor": "000000",

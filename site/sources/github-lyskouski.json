@@ -17,7 +17,7 @@
       "bundleID": "com.tercad.fingrom",
       "developerName": "lyskouski",
       "subtitle": "Fingrom is an open-source, cross-platform personal finance app for tracking accounts, budgets, income and spending, with no ads or feature limits…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.tercad.fingrom\n• Size: 35 MB\n──────────\nFingrom is an open-source, cross-platform personal finance app for tracking accounts, budgets, income and spending, with no ads or feature limits. It syncs your financial data across devices so you can manage everything in one place.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.tercad.fingrom\n• Size: 35 MB\n──────────\nFingrom is an open-source, cross-platform personal finance app for tracking accounts, budgets, income and spending, with no ads or feature limits. It syncs your financial data across devices so you can manage everything in one place.",
       "iconURL": "https://raw.githubusercontent.com/lyskouski/app-finance/c8fd931a2fd0c8507f0c1287ffb2e723285a4391/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/lyskouski/app-finance/c8fd931a2fd0c8507f0c1287ffb2e723285a4391/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "000000",

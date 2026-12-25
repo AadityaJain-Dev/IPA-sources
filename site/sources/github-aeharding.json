@@ -17,7 +17,7 @@
       "bundleID": "app.vger.voyager",
       "developerName": "aeharding",
       "subtitle": "Voyager is a free, open source client for browsing Lemmy and PieFed communities, with no trackers and no ads.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (VoyagerActionExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: app.vger.voyager\n• Size: 8 MB\n──────────\nVoyager is a free, open source client for browsing Lemmy and PieFed communities, with no trackers and no ads.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (VoyagerActionExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: app.vger.voyager\n• Size: 8 MB\n──────────\nVoyager is a free, open source client for browsing Lemmy and PieFed communities, with no trackers and no ads.",
       "iconURL": "https://raw.githubusercontent.com/aeharding/voyager/197921d7172047f89b6e3d3e872f149ed2feb44b/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-1024@4x.png",
       "icon": "https://raw.githubusercontent.com/aeharding/voyager/197921d7172047f89b6e3d3e872f149ed2feb44b/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-1024@4x.png",
       "tintColor": "000000",

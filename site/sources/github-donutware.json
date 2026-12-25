@@ -17,7 +17,7 @@
       "bundleID": "nl.jknaapen.fladder",
       "developerName": "DonutWare",
       "subtitle": "Fladder is a cross-platform Jellyfin client built with Flutter, letting you stream or sync media from your own server. It supports multiple servers…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: nl.jknaapen.fladder\n• Size: 37 MB\n──────────\nFladder is a cross-platform Jellyfin client built with Flutter, letting you stream or sync media from your own server. It supports multiple servers and user profiles, and keeps download progress in sync across devices.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: nl.jknaapen.fladder\n• Size: 37 MB\n──────────\nFladder is a cross-platform Jellyfin client built with Flutter, letting you stream or sync media from your own server. It supports multiple servers and user profiles, and keeps download progress in sync across devices.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fladder/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fladder/icon.webp",
       "tintColor": "000000",

@@ -17,7 +17,7 @@
       "bundleID": "com.deliacheminot.mona",
       "developerName": "mona-hrt",
       "subtitle": "Mona tracks hormone therapy, medication reminders, and related health data, all stored on your device.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.deliacheminot.mona\n• Size: 12 MB\n──────────\nMona tracks hormone therapy, medication reminders, and related health data, all stored on your device.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.deliacheminot.mona\n• Size: 12 MB\n──────────\nMona tracks hormone therapy, medication reminders, and related health data, all stored on your device.",
       "iconURL": "https://raw.githubusercontent.com/mona-hrt/mona/e295dce67994db0b6b474ef05860d263f52758d0/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/mona-hrt/mona/e295dce67994db0b6b474ef05860d263f52758d0/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "000000",

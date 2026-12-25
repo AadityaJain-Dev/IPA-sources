@@ -17,7 +17,7 @@
       "bundleID": "xyz.shameful.Harbour",
       "developerName": "rrroyal",
       "subtitle": "Harbour is an iOS client for Portainer that lets you manage Docker containers and stacks across multiple servers and endpoints from one place. A…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (HarbourWidgets)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: xyz.shameful.Harbour\n• Size: 9 MB\n──────────\nHarbour is an iOS client for Portainer that lets you manage Docker containers and stacks across multiple servers and endpoints from one place. A Portainer server is required to use it.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (HarbourWidgets)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: xyz.shameful.Harbour\n• Size: 9 MB\n──────────\nHarbour is an iOS client for Portainer that lets you manage Docker containers and stacks across multiple servers and endpoints from one place. A Portainer server is required to use it.",
       "iconURL": "https://raw.githubusercontent.com/rrroyal/Harbour/e56c10cb376baaa3ada49b29b8396e1ab9293942/Harbour/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "icon": "https://raw.githubusercontent.com/rrroyal/Harbour/e56c10cb376baaa3ada49b29b8396e1ab9293942/Harbour/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "000000",

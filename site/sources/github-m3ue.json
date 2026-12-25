@@ -17,28 +17,28 @@
       "bundleID": "dev.sparkison.tv",
       "developerName": "m3ue",
       "subtitle": "M3U TV is a player for streaming TV and video from your own M3U Editor server. It is a simple way to watch your playlists on iPhone or iPad.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: dev.sparkison.tv\n• Size: 31 MB\n──────────\nM3U TV is a player for streaming TV and video from your own M3U Editor server. It is a simple way to watch your playlists on iPhone or iPad.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: dev.sparkison.tv\n• Size: 30 MB\n──────────\nM3U TV is a player for streaming TV and video from your own M3U Editor server. It is a simple way to watch your playlists on iPhone or iPad.",
       "iconURL": "https://raw.githubusercontent.com/m3ue/m3u-tv/bd592de439153aa93da35ca06e6c88396dd9087c/flutter_client/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/m3ue/m3u-tv/bd592de439153aa93da35ca06e6c88396dd9087c/flutter_client/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "1.4.0",
-          "buildVersion": "66",
-          "date": "2026-12-02",
-          "downloadURL": "https://github.com/m3ue/m3u-tv/releases/download/v1.4.0/m3u-tv-v1.4.0-ios.ipa",
-          "size": 30896883,
+          "version": "1.5.0",
+          "buildVersion": "67",
+          "date": "2026-12-24",
+          "downloadURL": "https://github.com/m3ue/m3u-tv/releases/download/v1.5.0/m3u-tv-v1.5.0-ios.ipa",
+          "size": 30289852,
           "minOSVersion": "15.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: dev.sparkison.tv\n• Size: 31 MB\n──────────\nM3U TV is a player for streaming TV and video from your own M3U Editor server. It is a simple way to watch your playlists on iPhone or iPad."
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: dev.sparkison.tv\n• Size: 30 MB\n──────────\nM3U TV is a player for streaming TV and video from your own M3U Editor server. It is a simple way to watch your playlists on iPhone or iPad."
         }
       ],
-      "version": "1.4.0",
-      "versionDate": "2026-12-02",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: dev.sparkison.tv\n• Size: 31 MB\n──────────\nM3U TV is a player for streaming TV and video from your own M3U Editor server. It is a simple way to watch your playlists on iPhone or iPad.",
-      "downloadURL": "https://github.com/m3ue/m3u-tv/releases/download/v1.4.0/m3u-tv-v1.4.0-ios.ipa",
-      "size": 30896883,
+      "version": "1.5.0",
+      "versionDate": "2026-12-24",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: dev.sparkison.tv\n• Size: 30 MB\n──────────\nM3U TV is a player for streaming TV and video from your own M3U Editor server. It is a simple way to watch your playlists on iPhone or iPad.",
+      "downloadURL": "https://github.com/m3ue/m3u-tv/releases/download/v1.5.0/m3u-tv-v1.5.0-ios.ipa",
+      "size": 30289852,
       "minOSVersion": "15.0",
-      "fullDate": "20261202000000",
+      "fullDate": "20261224000000",
       "type": 1
     }
   ]
