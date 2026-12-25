@@ -12,7 +12,7 @@
   "news": [],
   "apps": [
     {
-      "name": "Discord (Astral 0.64.0)",
+      "name": "Discord (Astral 0.65.0)",
       "bundleIdentifier": "com.hammerandchisel.discord",
       "bundleID": "com.hammerandchisel.discord",
       "developerName": "astral-app",
@@ -23,20 +23,20 @@
       "tintColor": "000000",
       "versions": [
         {
-          "version": "361.0_0.64.0",
-          "buildVersion": "128628.20261225063811",
+          "version": "361.0_0.65.0",
+          "buildVersion": "128628.20261225092733",
           "date": "2026-12-25",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.64.0/astral-0.64.0.ipa",
-          "size": 107055573,
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.65.0/astral-0.65.0.ipa",
+          "size": 107164711,
           "minOSVersion": "18.0",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: AstralGroups, astral\n• Extensions: 4 (BroadcastUpload, LockscreenWidget, OpenInAstral…)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.hammerandchisel.discord\n• Size: 107 MB\n──────────\nAstral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the…"
         }
       ],
-      "version": "361.0_0.64.0",
+      "version": "361.0_0.65.0",
       "versionDate": "2026-12-25",
       "versionDescription": "✔ Verified from the IPA\n• Tweaks: AstralGroups, astral\n• Extensions: 4 (BroadcastUpload, LockscreenWidget, OpenInAstral…)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.hammerandchisel.discord\n• Size: 107 MB\n──────────\nAstral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the…",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.64.0/astral-0.64.0.ipa",
-      "size": 107055573,
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.65.0/astral-0.65.0.ipa",
+      "size": 107164711,
       "minOSVersion": "18.0",
       "fullDate": "20261225000000",
       "type": 1

@@ -2806,27 +2806,28 @@
     },
     {
       "name": "iMe",
-      "bundleIdentifier": "com.olcorporation.olai.ime",
-      "bundleID": "com.olcorporation.olai.ime",
+      "bundleIdentifier": "com.olcorporation.olai",
+      "bundleID": "com.olcorporation.olai",
       "developerName": "@ipavault",
       "subtitle": "Tweaks: TelegramScreenshotBypass, iQTele",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.olcorporation.olai\n• Size: 139 MB\n──────────\niMe is a Telegram-based messenger that adds AI in every chat, a translator, voice-to-text and support for up to 30 accounts. This build also includes iQTele, which logs deleted messages and edit history and can send files as voice or round video messages.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: TelegramScreenshotBypass, iMePremium, iQTele\n• Extensions: 6 (BroadcastUploadExtension, IntentsExtension, NotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.olcorporation.olai\n• Size: 139 MB\n──────────\niMe is a Telegram-based messenger that adds AI in every chat, a translator, voice-to-text and support for up to 30 accounts. This build also includes iQTele, which logs deleted messages and edit history and can send files as voice or round video messages.",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/359.png",
       "icon": "https://fastsign.dev/tg-icon/ipavault/359.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "12.8.1",
+          "buildVersion": "1291",
           "date": "2026-09-05",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/359-iMe%2012.8.1%20%28iQTele%29%20%5B@ipavault%5D.ipa",
           "size": 139224713,
           "minOSVersion": "13.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.olcorporation.olai\n• Size: 139 MB\n──────────\niMe is a Telegram-based messenger that adds AI in every chat, a translator, voice-to-text and support for up to 30 accounts. This build also…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: TelegramScreenshotBypass, iMePremium, iQTele\n• Extensions: 6 (BroadcastUploadExtension, IntentsExtension, NotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.olcorporation.olai\n• Size: 139 MB\n──────────\niMe is a Telegram-based messenger that adds AI in every chat, a translator, voice-to-text and support for up to 30 accounts. This build also…"
         }
       ],
       "version": "12.8.1",
       "versionDate": "2026-09-05",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.olcorporation.olai\n• Size: 139 MB\n──────────\niMe is a Telegram-based messenger that adds AI in every chat, a translator, voice-to-text and support for up to 30 accounts. This build also…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: TelegramScreenshotBypass, iMePremium, iQTele\n• Extensions: 6 (BroadcastUploadExtension, IntentsExtension, NotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.olcorporation.olai\n• Size: 139 MB\n──────────\niMe is a Telegram-based messenger that adds AI in every chat, a translator, voice-to-text and support for up to 30 accounts. This build also…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/359-iMe%2012.8.1%20%28iQTele%29%20%5B@ipavault%5D.ipa",
       "size": 139224713,
       "minOSVersion": "13.0",

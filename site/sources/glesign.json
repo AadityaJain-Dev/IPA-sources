@@ -163,27 +163,28 @@
     },
     {
       "name": "Быстро к Столу",
-      "bundleIdentifier": "com.dchernenko.fasttothetable.variant",
-      "bundleID": "com.dchernenko.fasttothetable.variant",
+      "bundleIdentifier": "com.dchernenko.fasttothetable",
+      "bundleID": "com.dchernenko.fasttothetable",
       "developerName": "@glesign",
       "subtitle": "A Russian banking app from BKS Bank that was pulled from TestFlight. This build preserves the app after its removal, so it can still be installed…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.dchernenko.fasttothetable\n• Size: 105 MB\n──────────\nA Russian banking app from BKS Bank that was pulled from TestFlight. This build preserves the app after its removal, so it can still be installed and used.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (FastToTheTablePushExtension)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.dchernenko.fasttothetable\n• Size: 105 MB\n──────────\nA Russian banking app from BKS Bank that was pulled from TestFlight. This build preserves the app after its removal, so it can still be installed and used.",
       "iconURL": "https://fastsign.dev/tg-icon/glesign/1716.png",
       "icon": "https://fastsign.dev/tg-icon/glesign/1716.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.0.2",
+          "buildVersion": "2",
           "date": "2026-05-16",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/glesign/1716-%D0%91%D1%8B%D1%81%D1%82%D1%80%D0%BE%20%D0%BA%20%D0%A1%D1%82%D0%BE%D0%BB%D1%83%20v1.0.2%5Btg@glesign%5D.ipa",
           "size": 105168436,
           "minOSVersion": "15.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.dchernenko.fasttothetable\n• Size: 105 MB\n──────────\nA Russian banking app from BKS Bank that was pulled from TestFlight. This build preserves the app after its removal, so it can still be installed…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (FastToTheTablePushExtension)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.dchernenko.fasttothetable\n• Size: 105 MB\n──────────\nA Russian banking app from BKS Bank that was pulled from TestFlight. This build preserves the app after its removal, so it can still be installed…"
         }
       ],
       "version": "1.0.2",
       "versionDate": "2026-05-16",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.dchernenko.fasttothetable\n• Size: 105 MB\n──────────\nA Russian banking app from BKS Bank that was pulled from TestFlight. This build preserves the app after its removal, so it can still be installed…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (FastToTheTablePushExtension)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.dchernenko.fasttothetable\n• Size: 105 MB\n──────────\nA Russian banking app from BKS Bank that was pulled from TestFlight. This build preserves the app after its removal, so it can still be installed…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/glesign/1716-%D0%91%D1%8B%D1%81%D1%82%D1%80%D0%BE%20%D0%BA%20%D0%A1%D1%82%D0%BE%D0%BB%D1%83%20v1.0.2%5Btg@glesign%5D.ipa",
       "size": 105168436,
       "minOSVersion": "15.0",
@@ -192,27 +193,28 @@
     },
     {
       "name": "Еаптечка",
-      "bundleIdentifier": "com.eaptechka.ios.variant",
-      "bundleID": "com.eaptechka.ios.variant",
+      "bundleIdentifier": "com.eaptechka.ios",
+      "bundleID": "com.eaptechka.ios",
       "developerName": "@glesign",
       "subtitle": "Еаптечка is the iOS app for Sber's Eapteka online pharmacy, used to order medicines and health products for delivery or pickup. This build preserves…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: com.eaptechka.ios\n• Size: 77 MB\n──────────\nЕаптечка is the iOS app for Sber's Eapteka online pharmacy, used to order medicines and health products for delivery or pickup. This build preserves the app after it was pulled from the App Store.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: blatantsPatch\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.eaptechka.ios\n• Size: 77 MB\n──────────\nЕаптечка is the iOS app for Sber's Eapteka online pharmacy, used to order medicines and health products for delivery or pickup. This build preserves the app after it was pulled from the App Store.",
       "iconURL": "https://fastsign.dev/tg-icon/glesign/1715.png",
       "icon": "https://fastsign.dev/tg-icon/glesign/1715.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "26.5.1",
+          "buildVersion": "1",
           "date": "2026-05-16",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/glesign/1715-%D0%95%D0%B0%D0%BF%D1%82%D0%B5%D1%87%D0%BA%D0%B0%20v26.5.1%5Btg@glesign%5D.ipa",
           "size": 77447366,
           "minOSVersion": "16.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: com.eaptechka.ios\n• Size: 77 MB\n──────────\nЕаптечка is the iOS app for Sber's Eapteka online pharmacy, used to order medicines and health products for delivery or pickup. This build preserves…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: blatantsPatch\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.eaptechka.ios\n• Size: 77 MB\n──────────\nЕаптечка is the iOS app for Sber's Eapteka online pharmacy, used to order medicines and health products for delivery or pickup. This build preserves…"
         }
       ],
       "version": "26.5.1",
       "versionDate": "2026-05-16",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: com.eaptechka.ios\n• Size: 77 MB\n──────────\nЕаптечка is the iOS app for Sber's Eapteka online pharmacy, used to order medicines and health products for delivery or pickup. This build preserves…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: blatantsPatch\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.eaptechka.ios\n• Size: 77 MB\n──────────\nЕаптечка is the iOS app for Sber's Eapteka online pharmacy, used to order medicines and health products for delivery or pickup. This build preserves…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/glesign/1715-%D0%95%D0%B0%D0%BF%D1%82%D0%B5%D1%87%D0%BA%D0%B0%20v26.5.1%5Btg@glesign%5D.ipa",
       "size": 77447366,
       "minOSVersion": "16.0",
@@ -221,27 +223,28 @@
     },
     {
       "name": "OTJ",
-      "bundleIdentifier": "com.one.tap.journal.en.ios.otj",
-      "bundleID": "com.one.tap.journal.en.ios.otj",
+      "bundleIdentifier": "com.one.tap.journal.en.ios",
+      "bundleID": "com.one.tap.journal.en.ios",
       "developerName": "@glesign",
       "subtitle": "OTJ is the Sovcom Investments app, a Russian brokerage client for managing investment accounts and trading. It has since been removed from the App…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: com.one.tap.journal.en.ios\n• Size: 27 MB\n──────────\nOTJ is the Sovcom Investments app, a Russian brokerage client for managing investment accounts and trading. It has since been removed from the App Store, so this build is the way to keep it installed.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (NotificationService)\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.one.tap.journal.en.ios\n• Size: 27 MB\n──────────\nOTJ is the Sovcom Investments app, a Russian brokerage client for managing investment accounts and trading. It has since been removed from the App Store, so this build is the way to keep it installed.",
       "iconURL": "https://fastsign.dev/tg-icon/glesign/1717.png",
       "icon": "https://fastsign.dev/tg-icon/glesign/1717.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.5.0",
+          "buildVersion": "2",
           "date": "2026-05-16",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/glesign/1717-OTJ%20v1.5.0%5Btg@glesign%5D.ipa",
           "size": 26501790,
           "minOSVersion": "16.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: com.one.tap.journal.en.ios\n• Size: 27 MB\n──────────\nOTJ is the Sovcom Investments app, a Russian brokerage client for managing investment accounts and trading. It has since been removed from the App…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (NotificationService)\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.one.tap.journal.en.ios\n• Size: 27 MB\n──────────\nOTJ is the Sovcom Investments app, a Russian brokerage client for managing investment accounts and trading. It has since been removed from the App…"
         }
       ],
       "version": "1.5.0",
       "versionDate": "2026-05-16",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: com.one.tap.journal.en.ios\n• Size: 27 MB\n──────────\nOTJ is the Sovcom Investments app, a Russian brokerage client for managing investment accounts and trading. It has since been removed from the App…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (NotificationService)\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.one.tap.journal.en.ios\n• Size: 27 MB\n──────────\nOTJ is the Sovcom Investments app, a Russian brokerage client for managing investment accounts and trading. It has since been removed from the App…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/glesign/1717-OTJ%20v1.5.0%5Btg@glesign%5D.ipa",
       "size": 26501790,
       "minOSVersion": "16.0",
@@ -250,27 +253,28 @@
     },
     {
       "name": "Помощник",
-      "bundleIdentifier": "ru.darmoros.EcoTracker.variant",
-      "bundleID": "ru.darmoros.EcoTracker.variant",
+      "bundleIdentifier": "ru.darmoros.EcoTracker",
+      "bundleID": "ru.darmoros.EcoTracker",
       "developerName": "@glesign",
       "subtitle": "Помощник is a companion app for PSB Business customers. It has been pulled from TestFlight.",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: ru.darmoros.EcoTracker\n• Size: 95 MB\n──────────\nПомощник is a companion app for PSB Business customers. It has been pulled from TestFlight.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ShareExtension)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: ru.darmoros.EcoTracker\n• Size: 95 MB\n──────────\nПомощник is a companion app for PSB Business customers. It has been pulled from TestFlight.",
       "iconURL": "https://fastsign.dev/tg-icon/glesign/1722.png",
       "icon": "https://fastsign.dev/tg-icon/glesign/1722.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.5",
+          "buildVersion": "10",
           "date": "2026-05-16",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/glesign/1722-%D0%9E%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD%20%D0%9F%D0%BE%D0%BC%D0%BE%D1%89%D0%BD%D0%B8%D0%BA%20v1.5%5Btg@glesign%5D.ipa",
           "size": 94509275,
           "minOSVersion": "15.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: ru.darmoros.EcoTracker\n• Size: 95 MB\n──────────\nПомощник is a companion app for PSB Business customers. It has been pulled from TestFlight."
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ShareExtension)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: ru.darmoros.EcoTracker\n• Size: 95 MB\n──────────\nПомощник is a companion app for PSB Business customers. It has been pulled from TestFlight."
         }
       ],
       "version": "1.5",
       "versionDate": "2026-05-16",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: ru.darmoros.EcoTracker\n• Size: 95 MB\n──────────\nПомощник is a companion app for PSB Business customers. It has been pulled from TestFlight.",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ShareExtension)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: ru.darmoros.EcoTracker\n• Size: 95 MB\n──────────\nПомощник is a companion app for PSB Business customers. It has been pulled from TestFlight.",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/glesign/1722-%D0%9E%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD%20%D0%9F%D0%BE%D0%BC%D0%BE%D1%89%D0%BD%D0%B8%D0%BA%20v1.5%5Btg@glesign%5D.ipa",
       "size": 94509275,
       "minOSVersion": "15.0",
@@ -279,27 +283,28 @@
     },
     {
       "name": "Digital Detox Timer",
-      "bundleIdentifier": "ru.digitdetox.app.digital-detox-timer",
-      "bundleID": "ru.digitdetox.app.digital-detox-timer",
+      "bundleIdentifier": "ru.digitdetox.app",
+      "bundleID": "ru.digitdetox.app",
       "developerName": "@glesign",
       "subtitle": "Digital Detox Timer is a focus timer app from Sber Mobile that has since been pulled from the App Store.",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: ru.digitdetox.app\n• Size: 83 MB\n──────────\nDigital Detox Timer is a focus timer app from Sber Mobile that has since been pulled from the App Store.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: ru.digitdetox.app\n• Size: 83 MB\n──────────\nDigital Detox Timer is a focus timer app from Sber Mobile that has since been pulled from the App Store.",
       "iconURL": "https://fastsign.dev/tg-icon/glesign/1723.png",
       "icon": "https://fastsign.dev/tg-icon/glesign/1723.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.0.1",
+          "buildVersion": "4",
           "date": "2026-05-16",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/glesign/1723-%D0%A4%D0%BE%D0%BA%D1%83%D1%81%20v1.0.1%5Btg@glesign%5D.ipa",
           "size": 83038265,
           "minOSVersion": "16.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: ru.digitdetox.app\n• Size: 83 MB\n──────────\nDigital Detox Timer is a focus timer app from Sber Mobile that has since been pulled from the App Store."
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: ru.digitdetox.app\n• Size: 83 MB\n──────────\nDigital Detox Timer is a focus timer app from Sber Mobile that has since been pulled from the App Store."
         }
       ],
       "version": "1.0.1",
       "versionDate": "2026-05-16",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: ru.digitdetox.app\n• Size: 83 MB\n──────────\nDigital Detox Timer is a focus timer app from Sber Mobile that has since been pulled from the App Store.",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: ru.digitdetox.app\n• Size: 83 MB\n──────────\nDigital Detox Timer is a focus timer app from Sber Mobile that has since been pulled from the App Store.",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/glesign/1723-%D0%A4%D0%BE%D0%BA%D1%83%D1%81%20v1.0.1%5Btg@glesign%5D.ipa",
       "size": 83038265,
       "minOSVersion": "16.0",
@@ -308,27 +313,28 @@
     },
     {
       "name": "Купер",
-      "bundleIdentifier": "ru.insttek.kuperapp.variant",
-      "bundleID": "ru.insttek.kuperapp.variant",
+      "bundleIdentifier": "ru.insttek.kuperapp",
+      "bundleID": "ru.insttek.kuperapp",
       "developerName": "@glesign",
       "subtitle": "Kuper is a Russian grocery delivery app for ordering food and household goods from local stores. This build is a copy of the app after it was…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.1\n• Bundle ID: ru.insttek.kuperapp\n• Size: 81 MB\n──────────\nKuper is a Russian grocery delivery app for ordering food and household goods from local stores. This build is a copy of the app after it was removed from the App Store, so it can still be installed on devices where it is no longer available.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: blatantsPatch\n• Extensions: 3 (KuperAppLiveExtension, MindboxNotificationContentExtension, MindboxNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: ru.insttek.kuperapp\n• Size: 81 MB\n──────────\nKuper is a Russian grocery delivery app for ordering food and household goods from local stores. This build is a copy of the app after it was removed from the App Store, so it can still be installed on devices where it is no longer available.",
       "iconURL": "https://fastsign.dev/tg-icon/glesign/1721.png",
       "icon": "https://fastsign.dev/tg-icon/glesign/1721.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "17.0.515",
+          "buildVersion": "30680092",
           "date": "2026-05-16",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/glesign/1721-%D0%9A%D1%83%D0%BF%D0%B5%D1%80%20v17.0%5Btg@glesign%5D.ipa",
           "size": 81105723,
           "minOSVersion": "15.1",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.1\n• Bundle ID: ru.insttek.kuperapp\n• Size: 81 MB\n──────────\nKuper is a Russian grocery delivery app for ordering food and household goods from local stores. This build is a copy of the app after it was…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: blatantsPatch\n• Extensions: 3 (KuperAppLiveExtension, MindboxNotificationContentExtension, MindboxNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: ru.insttek.kuperapp\n• Size: 81 MB\n──────────\nKuper is a Russian grocery delivery app for ordering food and household goods from local stores. This build is a copy of the app after it was…"
         }
       ],
       "version": "17.0.515",
       "versionDate": "2026-05-16",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.1\n• Bundle ID: ru.insttek.kuperapp\n• Size: 81 MB\n──────────\nKuper is a Russian grocery delivery app for ordering food and household goods from local stores. This build is a copy of the app after it was…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: blatantsPatch\n• Extensions: 3 (KuperAppLiveExtension, MindboxNotificationContentExtension, MindboxNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: ru.insttek.kuperapp\n• Size: 81 MB\n──────────\nKuper is a Russian grocery delivery app for ordering food and household goods from local stores. This build is a copy of the app after it was…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/glesign/1721-%D0%9A%D1%83%D0%BF%D0%B5%D1%80%20v17.0%5Btg@glesign%5D.ipa",
       "size": 81105723,
       "minOSVersion": "15.1",
@@ -337,27 +343,28 @@
     },
     {
       "name": "Coffee Mood",
-      "bundleIdentifier": "COFFEE.MOOD.variant",
-      "bundleID": "COFFEE.MOOD.variant",
+      "bundleIdentifier": "COFFEE.MOOD",
+      "bundleID": "COFFEE.MOOD",
       "developerName": "@glesign",
       "subtitle": "Coffee Mood is the Modulbank mobile banking app, which has since been pulled from the App Store. This build preserves the app for existing Modulbank…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: COFFEE.MOOD\n• Size: 55 MB\n──────────\nCoffee Mood is the Modulbank mobile banking app, which has since been pulled from the App Store. This build preserves the app for existing Modulbank customers.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (MindboxNotificationContentExtension, Notifications)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: COFFEE.MOOD\n• Size: 55 MB\n──────────\nCoffee Mood is the Modulbank mobile banking app, which has since been pulled from the App Store. This build preserves the app for existing Modulbank customers.",
       "iconURL": "https://fastsign.dev/tg-icon/glesign/1704.png",
       "icon": "https://fastsign.dev/tg-icon/glesign/1704.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.19.0",
+          "buildVersion": "1583",
           "date": "2026-05-06",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/glesign/1704-Coffee%20Mood%20v1.19.0%5Btg@glesign%5D.ipa",
           "size": 54701629,
           "minOSVersion": "15.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: COFFEE.MOOD\n• Size: 55 MB\n──────────\nCoffee Mood is the Modulbank mobile banking app, which has since been pulled from the App Store. This build preserves the app for existing Modulbank…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (MindboxNotificationContentExtension, Notifications)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: COFFEE.MOOD\n• Size: 55 MB\n──────────\nCoffee Mood is the Modulbank mobile banking app, which has since been pulled from the App Store. This build preserves the app for existing Modulbank…"
         }
       ],
       "version": "1.19.0",
       "versionDate": "2026-05-06",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: COFFEE.MOOD\n• Size: 55 MB\n──────────\nCoffee Mood is the Modulbank mobile banking app, which has since been pulled from the App Store. This build preserves the app for existing Modulbank…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (MindboxNotificationContentExtension, Notifications)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: COFFEE.MOOD\n• Size: 55 MB\n──────────\nCoffee Mood is the Modulbank mobile banking app, which has since been pulled from the App Store. This build preserves the app for existing Modulbank…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/glesign/1704-Coffee%20Mood%20v1.19.0%5Btg@glesign%5D.ipa",
       "size": 54701629,
       "minOSVersion": "15.0",
@@ -366,27 +373,28 @@
     },
     {
       "name": "ImportDrive",
-      "bundleIdentifier": "com.alfa-cabling.importdrive.variant",
-      "bundleID": "com.alfa-cabling.importdrive.variant",
+      "bundleIdentifier": "com.alfa-cabling.importdrive",
+      "bundleID": "com.alfa-cabling.importdrive",
       "developerName": "@glesign",
       "subtitle": "ImportDrive is a BKS Bank app that has been pulled from TestFlight.",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: com.alfa-cabling.importdrive\n• Size: 106 MB\n──────────\nImportDrive is a BKS Bank app that has been pulled from TestFlight.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ImportCalculatorPushExtension)\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.alfa-cabling.importdrive\n• Size: 106 MB\n──────────\nImportDrive is a BKS Bank app that has been pulled from TestFlight.",
       "iconURL": "https://fastsign.dev/tg-icon/glesign/1703.png",
       "icon": "https://fastsign.dev/tg-icon/glesign/1703.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "13",
           "date": "2026-05-06",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/glesign/1703-ImportDrive%20v1.0.0%5Btg@glesign%5D.ipa",
           "size": 106076874,
           "minOSVersion": "16.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: com.alfa-cabling.importdrive\n• Size: 106 MB\n──────────\nImportDrive is a BKS Bank app that has been pulled from TestFlight."
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ImportCalculatorPushExtension)\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.alfa-cabling.importdrive\n• Size: 106 MB\n──────────\nImportDrive is a BKS Bank app that has been pulled from TestFlight."
         }
       ],
       "version": "1.0.0",
       "versionDate": "2026-05-06",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: com.alfa-cabling.importdrive\n• Size: 106 MB\n──────────\nImportDrive is a BKS Bank app that has been pulled from TestFlight.",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ImportCalculatorPushExtension)\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.alfa-cabling.importdrive\n• Size: 106 MB\n──────────\nImportDrive is a BKS Bank app that has been pulled from TestFlight.",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/glesign/1703-ImportDrive%20v1.0.0%5Btg@glesign%5D.ipa",
       "size": 106076874,
       "minOSVersion": "16.0",
@@ -395,27 +403,28 @@
     },
     {
       "name": "M Habit",
-      "bundleIdentifier": "com.habittracker.josephine.app.m-habit",
-      "bundleID": "com.habittracker.josephine.app.m-habit",
+      "bundleIdentifier": "com.habittracker.josephine.app",
+      "bundleID": "com.habittracker.josephine.app",
       "developerName": "@glesign",
       "subtitle": "M Habit is a habit tracking app from MKB Bank that has been pulled from TestFlight.",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: com.habittracker.josephine.app\n• Size: 248 MB\n──────────\nM Habit is a habit tracking app from MKB Bank that has been pulled from TestFlight.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (PushService)\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.habittracker.josephine.app\n• Size: 248 MB\n──────────\nM Habit is a habit tracking app from MKB Bank that has been pulled from TestFlight.",
       "iconURL": "https://fastsign.dev/tg-icon/glesign/1702.png",
       "icon": "https://fastsign.dev/tg-icon/glesign/1702.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "3",
           "date": "2026-05-06",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/glesign/1702-M%20Habit%20v1.0.0%5Btg@glesign%5D.ipa",
           "size": 247786652,
           "minOSVersion": "16.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: com.habittracker.josephine.app\n• Size: 248 MB\n──────────\nM Habit is a habit tracking app from MKB Bank that has been pulled from TestFlight."
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (PushService)\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.habittracker.josephine.app\n• Size: 248 MB\n──────────\nM Habit is a habit tracking app from MKB Bank that has been pulled from TestFlight."
         }
       ],
       "version": "1.0.0",
       "versionDate": "2026-05-06",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: com.habittracker.josephine.app\n• Size: 248 MB\n──────────\nM Habit is a habit tracking app from MKB Bank that has been pulled from TestFlight.",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (PushService)\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.habittracker.josephine.app\n• Size: 248 MB\n──────────\nM Habit is a habit tracking app from MKB Bank that has been pulled from TestFlight.",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/glesign/1702-M%20Habit%20v1.0.0%5Btg@glesign%5D.ipa",
       "size": 247786652,
       "minOSVersion": "16.0",
@@ -424,27 +433,28 @@
     },
     {
       "name": "ФинГрам",
-      "bundleIdentifier": "ru.fingram.variant",
-      "bundleID": "ru.fingram.variant",
+      "bundleIdentifier": "ru.fingram",
+      "bundleID": "ru.fingram",
       "developerName": "@glesign",
       "subtitle": "FinGram is Sovcombank's mobile banking app, which has since been pulled from the App Store. This build preserves access to the app for existing users.",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: ru.fingram\n• Size: 45 MB\n──────────\nFinGram is Sovcombank's mobile banking app, which has since been pulled from the App Store. This build preserves access to the app for existing users.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (NotificationService)\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: ru.fingram\n• Size: 45 MB\n──────────\nFinGram is Sovcombank's mobile banking app, which has since been pulled from the App Store. This build preserves access to the app for existing users.",
       "iconURL": "https://fastsign.dev/tg-icon/glesign/1701.png",
       "icon": "https://fastsign.dev/tg-icon/glesign/1701.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.1",
+          "buildVersion": "1",
           "date": "2026-05-06",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/glesign/1701-%D0%A4%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%BC%20v1.1.0%5Btg@glesign%5D.ipa",
           "size": 44574459,
           "minOSVersion": "16.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: ru.fingram\n• Size: 45 MB\n──────────\nFinGram is Sovcombank's mobile banking app, which has since been pulled from the App Store. This build preserves access to the app for existing users."
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (NotificationService)\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: ru.fingram\n• Size: 45 MB\n──────────\nFinGram is Sovcombank's mobile banking app, which has since been pulled from the App Store. This build preserves access to the app for existing users."
         }
       ],
       "version": "1.1",
       "versionDate": "2026-05-06",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: ru.fingram\n• Size: 45 MB\n──────────\nFinGram is Sovcombank's mobile banking app, which has since been pulled from the App Store. This build preserves access to the app for existing users.",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (NotificationService)\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: ru.fingram\n• Size: 45 MB\n──────────\nFinGram is Sovcombank's mobile banking app, which has since been pulled from the App Store. This build preserves access to the app for existing users.",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/glesign/1701-%D0%A4%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%BC%20v1.1.0%5Btg@glesign%5D.ipa",
       "size": 44574459,
       "minOSVersion": "16.0",
@@ -453,27 +463,28 @@
     },
     {
       "name": "MKB-Online",
-      "bundleIdentifier": "com.sleeptracker.mateusz.app.mkb-online",
-      "bundleID": "com.sleeptracker.mateusz.app.mkb-online",
+      "bundleIdentifier": "com.sleeptracker.mateusz.app",
+      "bundleID": "com.sleeptracker.mateusz.app",
       "developerName": "@glesign",
       "subtitle": "MKB-Online is a mobile banking app for MKB Bank, offering account access and everyday banking services. This build was pulled from TestFlight, so it…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: com.sleeptracker.mateusz.app\n• Size: 187 MB\n──────────\nMKB-Online is a mobile banking app for MKB Bank, offering account access and everyday banking services. This build was pulled from TestFlight, so it is no longer available through Apple's testing program.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (PushService)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.sleeptracker.mateusz.app\n• Size: 187 MB\n──────────\nMKB-Online is a mobile banking app for MKB Bank, offering account access and everyday banking services. This build was pulled from TestFlight, so it is no longer available through Apple's testing program.",
       "iconURL": "https://fastsign.dev/tg-icon/glesign/1692.png",
       "icon": "https://fastsign.dev/tg-icon/glesign/1692.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "6",
           "date": "2026-04-29",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/glesign/1692-MKB%20Online%20v1.0.0%5Btg@glesign%5D.ipa",
           "size": 186715299,
           "minOSVersion": "16.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: com.sleeptracker.mateusz.app\n• Size: 187 MB\n──────────\nMKB-Online is a mobile banking app for MKB Bank, offering account access and everyday banking services. This build was pulled from TestFlight, so it…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (PushService)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.sleeptracker.mateusz.app\n• Size: 187 MB\n──────────\nMKB-Online is a mobile banking app for MKB Bank, offering account access and everyday banking services. This build was pulled from TestFlight, so it…"
         }
       ],
       "version": "1.0.0",
       "versionDate": "2026-04-29",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: com.sleeptracker.mateusz.app\n• Size: 187 MB\n──────────\nMKB-Online is a mobile banking app for MKB Bank, offering account access and everyday banking services. This build was pulled from TestFlight, so it…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (PushService)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.sleeptracker.mateusz.app\n• Size: 187 MB\n──────────\nMKB-Online is a mobile banking app for MKB Bank, offering account access and everyday banking services. This build was pulled from TestFlight, so it…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/glesign/1692-MKB%20Online%20v1.0.0%5Btg@glesign%5D.ipa",
       "size": 186715299,
       "minOSVersion": "16.0",
@@ -482,27 +493,28 @@
     },
     {
       "name": "Hotline Miami",
-      "bundleIdentifier": "com.gleports.hotlinemiami.hotline-miami",
-      "bundleID": "com.gleports.hotlinemiami.hotline-miami",
+      "bundleIdentifier": "com.gleports.hotlinemiami",
+      "bundleID": "com.gleports.hotlinemiami",
       "developerName": "@glesign",
       "subtitle": "Hotline Miami is a brutal top-down shooter set in a neon-soaked 80s underworld, where fast combat and a pulsing retro soundtrack drive the action…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.gleports.hotlinemiami\n• Size: 175 MB\n──────────\nHotline Miami is a brutal top-down shooter set in a neon-soaked 80s underworld, where fast combat and a pulsing retro soundtrack drive the action. This iOS port brings the full game to mobile with gamepad support, and it requires iOS 14.0 or later.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.gleports.hotlinemiami\n• Size: 175 MB\n──────────\nHotline Miami is a brutal top-down shooter set in a neon-soaked 80s underworld, where fast combat and a pulsing retro soundtrack drive the action. This iOS port brings the full game to mobile with gamepad support, and it requires iOS 14.0 or later.",
       "iconURL": "https://fastsign.dev/tg-icon/glesign/1690.png",
       "icon": "https://fastsign.dev/tg-icon/glesign/1690.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "0.6.0",
+          "buildVersion": "0",
           "date": "2026-04-28",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/glesign/1690-Hotline%20Miami%20v0.6.0%5Btg@glesign%5D.ipa",
           "size": 175052277,
           "minOSVersion": "14.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.gleports.hotlinemiami\n• Size: 175 MB\n──────────\nHotline Miami is a brutal top-down shooter set in a neon-soaked 80s underworld, where fast combat and a pulsing retro soundtrack drive the action…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.gleports.hotlinemiami\n• Size: 175 MB\n──────────\nHotline Miami is a brutal top-down shooter set in a neon-soaked 80s underworld, where fast combat and a pulsing retro soundtrack drive the action…"
         }
       ],
       "version": "0.6.0",
       "versionDate": "2026-04-28",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.gleports.hotlinemiami\n• Size: 175 MB\n──────────\nHotline Miami is a brutal top-down shooter set in a neon-soaked 80s underworld, where fast combat and a pulsing retro soundtrack drive the action…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.gleports.hotlinemiami\n• Size: 175 MB\n──────────\nHotline Miami is a brutal top-down shooter set in a neon-soaked 80s underworld, where fast combat and a pulsing retro soundtrack drive the action…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/glesign/1690-Hotline%20Miami%20v0.6.0%5Btg@glesign%5D.ipa",
       "size": 175052277,
       "minOSVersion": "14.0",
@@ -511,27 +523,28 @@
     },
     {
       "name": "Home Ключи",
-      "bundleIdentifier": "com.yuriynikitin.homekeys.home",
-      "bundleID": "com.yuriynikitin.homekeys.home",
+      "bundleIdentifier": "com.yuriynikitin.homekeys",
+      "bundleID": "com.yuriynikitin.homekeys",
       "developerName": "@glesign",
       "subtitle": "Home Ключи is the Dom.RF Bank app that has since been pulled from the App Store. This build preserves access to the bank's services for existing…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: com.yuriynikitin.homekeys\n• Size: 86 MB\n──────────\nHome Ключи is the Dom.RF Bank app that has since been pulled from the App Store. This build preserves access to the bank's services for existing users.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.yuriynikitin.homekeys\n• Size: 86 MB\n──────────\nHome Ключи is the Dom.RF Bank app that has since been pulled from the App Store. This build preserves access to the bank's services for existing users.",
       "iconURL": "https://fastsign.dev/tg-icon/glesign/1683.png",
       "icon": "https://fastsign.dev/tg-icon/glesign/1683.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.2.1",
+          "buildVersion": "5",
           "date": "2026-04-24",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/glesign/1683-Home%20%D0%9A%D0%BB%D1%8E%D1%87%D0%B8%20v1.2.1%5Btg@glesign%5D.ipa",
           "size": 85849523,
           "minOSVersion": "16.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: com.yuriynikitin.homekeys\n• Size: 86 MB\n──────────\nHome Ключи is the Dom.RF Bank app that has since been pulled from the App Store. This build preserves access to the bank's services for existing…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.yuriynikitin.homekeys\n• Size: 86 MB\n──────────\nHome Ключи is the Dom.RF Bank app that has since been pulled from the App Store. This build preserves access to the bank's services for existing…"
         }
       ],
       "version": "1.2.1",
       "versionDate": "2026-04-24",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: com.yuriynikitin.homekeys\n• Size: 86 MB\n──────────\nHome Ключи is the Dom.RF Bank app that has since been pulled from the App Store. This build preserves access to the bank's services for existing…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.yuriynikitin.homekeys\n• Size: 86 MB\n──────────\nHome Ключи is the Dom.RF Bank app that has since been pulled from the App Store. This build preserves access to the bank's services for existing…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/glesign/1683-Home%20%D0%9A%D0%BB%D1%8E%D1%87%D0%B8%20v1.2.1%5Btg@glesign%5D.ipa",
       "size": 85849523,
       "minOSVersion": "16.0",
@@ -540,27 +553,28 @@
     },
     {
       "name": "KirovVestnikMainTarget",
-      "bundleIdentifier": "ru.kirovvestnik.kirovvestnikmaintarget",
-      "bundleID": "ru.kirovvestnik.kirovvestnikmaintarget",
+      "bundleIdentifier": "ru.kirovvestnik",
+      "bundleID": "ru.kirovvestnik",
       "developerName": "@glesign",
       "subtitle": "KirovVestnikMainTarget is the Xlynov Bank app, a mobile banking client for the Russian bank, preserved here after it was removed from TestFlight.",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.8\n• Bundle ID: ru.kirovvestnik\n• Size: 30 MB\n──────────\nKirovVestnikMainTarget is the Xlynov Bank app, a mobile banking client for the Russian bank, preserved here after it was removed from TestFlight.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (KirovVestnikNotificationServiceExtension, KirovVestnikWidgetExtension)\n• Devices: iPhone · Minimum iOS 15.8\n• Installs as: ru.kirovvestnik\n• Size: 30 MB\n──────────\nKirovVestnikMainTarget is the Xlynov Bank app, a mobile banking client for the Russian bank, preserved here after it was removed from TestFlight.",
       "iconURL": "https://fastsign.dev/tg-icon/glesign/1664.png",
       "icon": "https://fastsign.dev/tg-icon/glesign/1664.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "196",
           "date": "2026-04-18",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/glesign/1664-NewsFloww%20v1.0.0%5Btg@glesign%5D.ipa",
           "size": 29718119,
           "minOSVersion": "15.8",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.8\n• Bundle ID: ru.kirovvestnik\n• Size: 30 MB\n──────────\nKirovVestnikMainTarget is the Xlynov Bank app, a mobile banking client for the Russian bank, preserved here after it was removed from TestFlight."
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (KirovVestnikNotificationServiceExtension, KirovVestnikWidgetExtension)\n• Devices: iPhone · Minimum iOS 15.8\n• Installs as: ru.kirovvestnik\n• Size: 30 MB\n──────────\nKirovVestnikMainTarget is the Xlynov Bank app, a mobile banking client for the Russian bank, preserved here after it was removed from TestFlight."
         }
       ],
       "version": "1.0.0",
       "versionDate": "2026-04-18",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.8\n• Bundle ID: ru.kirovvestnik\n• Size: 30 MB\n──────────\nKirovVestnikMainTarget is the Xlynov Bank app, a mobile banking client for the Russian bank, preserved here after it was removed from TestFlight.",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (KirovVestnikNotificationServiceExtension, KirovVestnikWidgetExtension)\n• Devices: iPhone · Minimum iOS 15.8\n• Installs as: ru.kirovvestnik\n• Size: 30 MB\n──────────\nKirovVestnikMainTarget is the Xlynov Bank app, a mobile banking client for the Russian bank, preserved here after it was removed from TestFlight.",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/glesign/1664-NewsFloww%20v1.0.0%5Btg@glesign%5D.ipa",
       "size": 29718119,
       "minOSVersion": "15.8",
@@ -569,27 +583,28 @@
     },
     {
       "name": "PRO Зерно",
-      "bundleIdentifier": "ru.scanner.coffeebean.pro",
-      "bundleID": "ru.scanner.coffeebean.pro",
+      "bundleIdentifier": "ru.scanner.coffeebean",
+      "bundleID": "ru.scanner.coffeebean",
       "developerName": "@glesign",
       "subtitle": "PRO Зерно is a Russian app from RSXB for scanning and assessing grain quality.",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 10.0\n• Bundle ID: ru.scanner.coffeebean\n• Size: 31 MB\n──────────\nPRO Зерно is a Russian app from RSXB for scanning and assessing grain quality.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (NotificationsService)\n• Devices: iPhone, iPad · Minimum iOS 10.0\n• Installs as: ru.scanner.coffeebean\n• Size: 31 MB\n──────────\nPRO Зерно is a Russian app from RSXB for scanning and assessing grain quality.",
       "iconURL": "https://fastsign.dev/tg-icon/glesign/1650.png",
       "icon": "https://fastsign.dev/tg-icon/glesign/1650.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.1.1",
+          "buildVersion": "1.1.1",
           "date": "2026-04-15",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/glesign/1650-Pro%20%D0%B7%D0%B5%D1%80%D0%BD%D0%BE%20v1.1%5Btg@glesign%5D.ipa",
           "size": 30921162,
           "minOSVersion": "10.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 10.0\n• Bundle ID: ru.scanner.coffeebean\n• Size: 31 MB\n──────────\nPRO Зерно is a Russian app from RSXB for scanning and assessing grain quality."
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (NotificationsService)\n• Devices: iPhone, iPad · Minimum iOS 10.0\n• Installs as: ru.scanner.coffeebean\n• Size: 31 MB\n──────────\nPRO Зерно is a Russian app from RSXB for scanning and assessing grain quality."
         }
       ],
       "version": "1.1.1",
       "versionDate": "2026-04-15",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 10.0\n• Bundle ID: ru.scanner.coffeebean\n• Size: 31 MB\n──────────\nPRO Зерно is a Russian app from RSXB for scanning and assessing grain quality.",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (NotificationsService)\n• Devices: iPhone, iPad · Minimum iOS 10.0\n• Installs as: ru.scanner.coffeebean\n• Size: 31 MB\n──────────\nPRO Зерно is a Russian app from RSXB for scanning and assessing grain quality.",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/glesign/1650-Pro%20%D0%B7%D0%B5%D1%80%D0%BD%D0%BE%20v1.1%5Btg@glesign%5D.ipa",
       "size": 30921162,
       "minOSVersion": "10.0",
@@ -598,27 +613,28 @@
     },
     {
       "name": "Smart Quiz",
-      "bundleIdentifier": "smquiz.smquiz.smquiz.smart-quiz",
-      "bundleID": "smquiz.smquiz.smquiz.smart-quiz",
+      "bundleIdentifier": "smquiz.smquiz.smquiz",
+      "bundleID": "smquiz.smquiz.smquiz",
       "developerName": "@glesign",
       "subtitle": "Smart Quiz is a SberKids learning app for children, built around quizzes and educational activities. It has since been removed from the App Store…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: smquiz.smquiz.smquiz\n• Size: 98 MB\n──────────\nSmart Quiz is a SberKids learning app for children, built around quizzes and educational activities. It has since been removed from the App Store, so this build is the way to keep using it on your device.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (KidsNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: smquiz.smquiz.smquiz\n• Size: 98 MB\n──────────\nSmart Quiz is a SberKids learning app for children, built around quizzes and educational activities. It has since been removed from the App Store, so this build is the way to keep using it on your device.",
       "iconURL": "https://fastsign.dev/tg-icon/glesign/1649.png",
       "icon": "https://fastsign.dev/tg-icon/glesign/1649.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "5.10.1",
+          "buildVersion": "3",
           "date": "2026-04-15",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/glesign/1649-SmartQuiz%20v5.10.1%5Btg@glesign%5D.ipa",
           "size": 98307189,
           "minOSVersion": "15.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: smquiz.smquiz.smquiz\n• Size: 98 MB\n──────────\nSmart Quiz is a SberKids learning app for children, built around quizzes and educational activities. It has since been removed from the App Store…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (KidsNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: smquiz.smquiz.smquiz\n• Size: 98 MB\n──────────\nSmart Quiz is a SberKids learning app for children, built around quizzes and educational activities. It has since been removed from the App Store…"
         }
       ],
       "version": "5.10.1",
       "versionDate": "2026-04-15",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: smquiz.smquiz.smquiz\n• Size: 98 MB\n──────────\nSmart Quiz is a SberKids learning app for children, built around quizzes and educational activities. It has since been removed from the App Store…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (KidsNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: smquiz.smquiz.smquiz\n• Size: 98 MB\n──────────\nSmart Quiz is a SberKids learning app for children, built around quizzes and educational activities. It has since been removed from the App Store…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/glesign/1649-SmartQuiz%20v5.10.1%5Btg@glesign%5D.ipa",
       "size": 98307189,
       "minOSVersion": "15.0",
@@ -627,27 +643,28 @@
     },
     {
       "name": "Hentasis",
-      "bundleIdentifier": "com.hentasis.app.variant",
-      "bundleID": "com.hentasis.app.variant",
+      "bundleIdentifier": "com.hentasis.app",
+      "bundleID": "com.hentasis.app",
       "developerName": "@glesign",
       "subtitle": "Hentasis is an app for browsing 18+ content from the Hentasis website on iPhone and iPad. This build requires iOS 15.0 or later.",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.hentasis.app\n• Size: 4 MB\n──────────\nHentasis is an app for browsing 18+ content from the Hentasis website on iPhone and iPad. This build requires iOS 15.0 or later.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.hentasis.app\n• Size: 4 MB\n──────────\nHentasis is an app for browsing 18+ content from the Hentasis website on iPhone and iPad. This build requires iOS 15.0 or later.",
       "iconURL": "https://fastsign.dev/tg-icon/glesign/1518.png",
       "icon": "https://fastsign.dev/tg-icon/glesign/1518.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.0",
+          "buildVersion": "1",
           "date": "2025-12-24",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/glesign/1518-Hentasis%20v1.0.0%5Btg@glesign%5D.ipa",
           "size": 3711554,
           "minOSVersion": "15.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.hentasis.app\n• Size: 4 MB\n──────────\nHentasis is an app for browsing 18+ content from the Hentasis website on iPhone and iPad. This build requires iOS 15.0 or later."
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.hentasis.app\n• Size: 4 MB\n──────────\nHentasis is an app for browsing 18+ content from the Hentasis website on iPhone and iPad. This build requires iOS 15.0 or later."
         }
       ],
       "version": "1.0",
       "versionDate": "2025-12-24",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.hentasis.app\n• Size: 4 MB\n──────────\nHentasis is an app for browsing 18+ content from the Hentasis website on iPhone and iPad. This build requires iOS 15.0 or later.",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.hentasis.app\n• Size: 4 MB\n──────────\nHentasis is an app for browsing 18+ content from the Hentasis website on iPhone and iPad. This build requires iOS 15.0 or later.",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/glesign/1518-Hentasis%20v1.0.0%5Btg@glesign%5D.ipa",
       "size": 3711554,
       "minOSVersion": "15.0",

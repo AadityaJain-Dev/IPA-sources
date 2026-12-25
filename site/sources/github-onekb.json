@@ -23,22 +23,22 @@
       "tintColor": "000000",
       "versions": [
         {
-          "version": "0.12.5",
-          "buildVersion": "1205",
-          "date": "2026-12-21",
-          "downloadURL": "https://github.com/onekb/OpenUU/releases/download/v0.12.5/OpenUU-v0.12.5-iOS-unsigned.ipa",
-          "size": 13091455,
+          "version": "0.13.0",
+          "buildVersion": "1300",
+          "date": "2026-12-25",
+          "downloadURL": "https://github.com/onekb/OpenUU/releases/download/v0.13.0/OpenUU-v0.13.0-iOS-unsigned.ipa",
+          "size": 13211631,
           "minOSVersion": "17.0",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: ren.onekb.openuu\n• Size: 13 MB\n──────────\nOpenUU is a remote desktop tool that can display a single app from another computer as its own window on your iPhone or iPad."
         }
       ],
-      "version": "0.12.5",
-      "versionDate": "2026-12-21",
+      "version": "0.13.0",
+      "versionDate": "2026-12-25",
       "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: ren.onekb.openuu\n• Size: 13 MB\n──────────\nOpenUU is a remote desktop tool that can display a single app from another computer as its own window on your iPhone or iPad.",
-      "downloadURL": "https://github.com/onekb/OpenUU/releases/download/v0.12.5/OpenUU-v0.12.5-iOS-unsigned.ipa",
-      "size": 13091455,
+      "downloadURL": "https://github.com/onekb/OpenUU/releases/download/v0.13.0/OpenUU-v0.13.0-iOS-unsigned.ipa",
+      "size": 13211631,
       "minOSVersion": "17.0",
-      "fullDate": "20261221000000",
+      "fullDate": "20261225000000",
       "type": 1
     }
   ]

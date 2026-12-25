@@ -835,27 +835,28 @@
     },
     {
       "name": "Facelab",
-      "bundleIdentifier": "com.photo.beautytuneapp.facelab",
-      "bundleID": "com.photo.beautytuneapp.facelab",
+      "bundleIdentifier": "com.photo.beautytuneapp",
+      "bundleID": "com.photo.beautytuneapp",
       "developerName": "@blatants",
       "subtitle": "Facelab is a photo editor for retouching faces and bodies, with tools for smoothing skin, reshaping features, and applying beauty filters. This…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 18\n• Bundle ID: com.photo.beautytuneapp\n• Size: 391 MB\n──────────\nFacelab is a photo editor for retouching faces and bodies, with tools for smoothing skin, reshaping features, and applying beauty filters. This build has the subscription unlocked, so the paid editing tools are available without a purchase.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Facelab, blatantsPatch\n• Extensions: 4 (ActionExtension, LiveActivityExtension, RemoteNotificationExtension…)\n• Devices: iPhone, iPad · Minimum iOS 18\n• Installs as: com.photo.beautytuneapp\n• Size: 391 MB\n──────────\nFacelab is a photo editor for retouching faces and bodies, with tools for smoothing skin, reshaping features, and applying beauty filters. This build has the subscription unlocked, so the paid editing tools are available without a purchase.",
       "iconURL": "https://fastsign.dev/tg-icon/blatants/12686.png",
       "icon": "https://fastsign.dev/tg-icon/blatants/12686.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "2.96",
+          "buildVersion": "548",
           "date": "2026-10-07",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/blatants/12686-Facelab_Face_&_Body_Editor_v2_96_Subscription_Unlocked_blatant_Patched.ipa",
           "size": 390663178,
           "minOSVersion": "18",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 18\n• Bundle ID: com.photo.beautytuneapp\n• Size: 391 MB\n──────────\nFacelab is a photo editor for retouching faces and bodies, with tools for smoothing skin, reshaping features, and applying beauty filters. This…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Facelab, blatantsPatch\n• Extensions: 4 (ActionExtension, LiveActivityExtension, RemoteNotificationExtension…)\n• Devices: iPhone, iPad · Minimum iOS 18\n• Installs as: com.photo.beautytuneapp\n• Size: 391 MB\n──────────\nFacelab is a photo editor for retouching faces and bodies, with tools for smoothing skin, reshaping features, and applying beauty filters. This…"
         }
       ],
       "version": "2.96",
       "versionDate": "2026-10-07",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 18\n• Bundle ID: com.photo.beautytuneapp\n• Size: 391 MB\n──────────\nFacelab is a photo editor for retouching faces and bodies, with tools for smoothing skin, reshaping features, and applying beauty filters. This…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Facelab, blatantsPatch\n• Extensions: 4 (ActionExtension, LiveActivityExtension, RemoteNotificationExtension…)\n• Devices: iPhone, iPad · Minimum iOS 18\n• Installs as: com.photo.beautytuneapp\n• Size: 391 MB\n──────────\nFacelab is a photo editor for retouching faces and bodies, with tools for smoothing skin, reshaping features, and applying beauty filters. This…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/blatants/12686-Facelab_Face_&_Body_Editor_v2_96_Subscription_Unlocked_blatant_Patched.ipa",
       "size": 390663178,
       "minOSVersion": "18",
@@ -864,27 +865,28 @@
     },
     {
       "name": "Widgy",
-      "bundleIdentifier": "com.woodsign.Widgy.variant",
-      "bundleID": "com.woodsign.Widgy.variant",
+      "bundleIdentifier": "com.woodsign.Widgy",
+      "bundleID": "com.woodsign.Widgy",
       "developerName": "@blatants",
       "subtitle": "Widgy lets you build custom widgets for your Home Screen, Lock Screen and Apple Watch. This build unlocks the Pro features, but it needs a paid…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 17.0\n• Bundle ID: com.woodsign.Widgy\n• Size: 70 MB\n──────────\nWidgy lets you build custom widgets for your Home Screen, Lock Screen and Apple Watch. This build unlocks the Pro features, but it needs a paid certificate with App Groups configured to work properly.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: WidgySideload, blatantsPatch\n• Extensions: 1 (Home WidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.woodsign.Widgy\n• Size: 70 MB\n──────────\nWidgy lets you build custom widgets for your Home Screen, Lock Screen and Apple Watch. This build unlocks the Pro features, but it needs a paid certificate with App Groups configured to work properly.",
       "iconURL": "https://fastsign.dev/tg-icon/blatants/12296.png",
       "icon": "https://fastsign.dev/tg-icon/blatants/12296.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "27.0.1",
+          "buildVersion": "356",
           "date": "2026-09-17",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/blatants/12296-Widgy_Widgets_Home_Lock_Watch_v27_0_1_Pro_Unlocked_blatant_Patched.ipa",
           "size": 70440185,
           "minOSVersion": "17.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 17.0\n• Bundle ID: com.woodsign.Widgy\n• Size: 70 MB\n──────────\nWidgy lets you build custom widgets for your Home Screen, Lock Screen and Apple Watch. This build unlocks the Pro features, but it needs a paid…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: WidgySideload, blatantsPatch\n• Extensions: 1 (Home WidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.woodsign.Widgy\n• Size: 70 MB\n──────────\nWidgy lets you build custom widgets for your Home Screen, Lock Screen and Apple Watch. This build unlocks the Pro features, but it needs a paid…"
         }
       ],
       "version": "27.0.1",
       "versionDate": "2026-09-17",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 17.0\n• Bundle ID: com.woodsign.Widgy\n• Size: 70 MB\n──────────\nWidgy lets you build custom widgets for your Home Screen, Lock Screen and Apple Watch. This build unlocks the Pro features, but it needs a paid…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: WidgySideload, blatantsPatch\n• Extensions: 1 (Home WidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.woodsign.Widgy\n• Size: 70 MB\n──────────\nWidgy lets you build custom widgets for your Home Screen, Lock Screen and Apple Watch. This build unlocks the Pro features, but it needs a paid…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/blatants/12296-Widgy_Widgets_Home_Lock_Watch_v27_0_1_Pro_Unlocked_blatant_Patched.ipa",
       "size": 70440185,
       "minOSVersion": "17.0",
@@ -893,27 +895,28 @@
     },
     {
       "name": "Weather ·",
-      "bundleIdentifier": "com.yoyoapps.weather.variant",
-      "bundleID": "com.yoyoapps.weather.variant",
+      "bundleIdentifier": "com.yoyoapps.weather",
+      "bundleID": "com.yoyoapps.weather",
       "developerName": "@blatants",
       "subtitle": "Weather Pro is a weather app that pairs forecasts with radar and alert features to help you plan your day. This build has the subscription unlocked…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.6\n• Bundle ID: com.yoyoapps.weather\n• Size: 170 MB\n──────────\nWeather Pro is a weather app that pairs forecasts with radar and alert features to help you plan your day. This build has the subscription unlocked, so premium features are available without paying.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Weather, blatantsPatch\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: com.yoyoapps.weather\n• Size: 170 MB\n──────────\nWeather Pro is a weather app that pairs forecasts with radar and alert features to help you plan your day. This build has the subscription unlocked, so premium features are available without paying.",
       "iconURL": "https://fastsign.dev/tg-icon/blatants/12293.png",
       "icon": "https://fastsign.dev/tg-icon/blatants/12293.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "4.1.13",
+          "buildVersion": "40011303",
           "date": "2026-09-17",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/blatants/12293-Weather_Pro_%C2%B7_Radar_Alerts_v4_1_13_Subscription_Unlocked_blatant.ipa",
           "size": 170498811,
           "minOSVersion": "15.6",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.6\n• Bundle ID: com.yoyoapps.weather\n• Size: 170 MB\n──────────\nWeather Pro is a weather app that pairs forecasts with radar and alert features to help you plan your day. This build has the subscription unlocked…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Weather, blatantsPatch\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: com.yoyoapps.weather\n• Size: 170 MB\n──────────\nWeather Pro is a weather app that pairs forecasts with radar and alert features to help you plan your day. This build has the subscription unlocked…"
         }
       ],
       "version": "4.1.13",
       "versionDate": "2026-09-17",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.6\n• Bundle ID: com.yoyoapps.weather\n• Size: 170 MB\n──────────\nWeather Pro is a weather app that pairs forecasts with radar and alert features to help you plan your day. This build has the subscription unlocked…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Weather, blatantsPatch\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: com.yoyoapps.weather\n• Size: 170 MB\n──────────\nWeather Pro is a weather app that pairs forecasts with radar and alert features to help you plan your day. This build has the subscription unlocked…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/blatants/12293-Weather_Pro_%C2%B7_Radar_Alerts_v4_1_13_Subscription_Unlocked_blatant.ipa",
       "size": 170498811,
       "minOSVersion": "15.6",
@@ -922,27 +925,28 @@
     },
     {
       "name": "Clean Day",
-      "bundleIdentifier": "com.cleandayapp.cleanday.clean-day",
-      "bundleID": "com.cleandayapp.cleanday.clean-day",
+      "bundleIdentifier": "com.cleandayapp.cleanday",
+      "bundleID": "com.cleandayapp.cleanday",
       "developerName": "@blatants",
       "subtitle": "Clean Day is a sobriety counter for people in recovery, tracking your clean days and milestones in multiple languages. This build unlocks the…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.cleandayapp.cleanday\n• Size: 106 MB\n──────────\nClean Day is a sobriety counter for people in recovery, tracking your clean days and milestones in multiple languages. This build unlocks the premium features, though it may only work when installed via TrollStore or a jailbreak.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: CleanDay, blatantsPatch\n• Extensions: 1 (CleanDayWidgetExtension)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.cleandayapp.cleanday\n• Size: 106 MB\n──────────\nClean Day is a sobriety counter for people in recovery, tracking your clean days and milestones in multiple languages. This build unlocks the premium features, though it may only work when installed via TrollStore or a jailbreak.",
       "iconURL": "https://fastsign.dev/tg-icon/blatants/10624.png",
       "icon": "https://fastsign.dev/tg-icon/blatants/10624.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "4.3.18",
+          "buildVersion": "0",
           "date": "2026-06-18",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/blatants/10624-Clean_Day_%E2%80%94_Sobriety_Counter_v4_3_18_Premium_Unlocked_blatant_Patched.ipa",
           "size": 106364964,
           "minOSVersion": "15.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.cleandayapp.cleanday\n• Size: 106 MB\n──────────\nClean Day is a sobriety counter for people in recovery, tracking your clean days and milestones in multiple languages. This build unlocks the…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: CleanDay, blatantsPatch\n• Extensions: 1 (CleanDayWidgetExtension)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.cleandayapp.cleanday\n• Size: 106 MB\n──────────\nClean Day is a sobriety counter for people in recovery, tracking your clean days and milestones in multiple languages. This build unlocks the…"
         }
       ],
       "version": "4.3.18",
       "versionDate": "2026-06-18",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.cleandayapp.cleanday\n• Size: 106 MB\n──────────\nClean Day is a sobriety counter for people in recovery, tracking your clean days and milestones in multiple languages. This build unlocks the…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: CleanDay, blatantsPatch\n• Extensions: 1 (CleanDayWidgetExtension)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.cleandayapp.cleanday\n• Size: 106 MB\n──────────\nClean Day is a sobriety counter for people in recovery, tracking your clean days and milestones in multiple languages. This build unlocks the…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/blatants/10624-Clean_Day_%E2%80%94_Sobriety_Counter_v4_3_18_Premium_Unlocked_blatant_Patched.ipa",
       "size": 106364964,
       "minOSVersion": "15.0",
@@ -951,27 +955,28 @@
     },
     {
       "name": "Compress",
-      "bundleIdentifier": "com.newmarketinglab.CompressVideos.compress",
-      "bundleID": "com.newmarketinglab.CompressVideos.compress",
+      "bundleIdentifier": "com.newmarketinglab.CompressVideos",
+      "bundleID": "com.newmarketinglab.CompressVideos",
       "developerName": "@blatants",
       "subtitle": "Compress shrinks your iPhone or iPad videos to free up storage space while keeping their quality intact. This build unlocks the premium subscription…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.newmarketinglab.CompressVideos\n• Size: 12 MB\n──────────\nCompress shrinks your iPhone or iPad videos to free up storage space while keeping their quality intact. This build unlocks the premium subscription features.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Compress, blatantsPatch\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.newmarketinglab.CompressVideos\n• Size: 12 MB\n──────────\nCompress shrinks your iPhone or iPad videos to free up storage space while keeping their quality intact. This build unlocks the premium subscription features.",
       "iconURL": "https://fastsign.dev/tg-icon/blatants/9641.png",
       "icon": "https://fastsign.dev/tg-icon/blatants/9641.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "2.16",
+          "buildVersion": "1",
           "date": "2026-04-28",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/blatants/9641-Compress_Videos_&_Resize_Video_v2_16_Subscription_Unlocked_blatant.ipa",
           "size": 11981255,
           "minOSVersion": "13.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.newmarketinglab.CompressVideos\n• Size: 12 MB\n──────────\nCompress shrinks your iPhone or iPad videos to free up storage space while keeping their quality intact. This build unlocks the premium subscription…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Compress, blatantsPatch\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.newmarketinglab.CompressVideos\n• Size: 12 MB\n──────────\nCompress shrinks your iPhone or iPad videos to free up storage space while keeping their quality intact. This build unlocks the premium subscription…"
         }
       ],
       "version": "2.16",
       "versionDate": "2026-04-28",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.newmarketinglab.CompressVideos\n• Size: 12 MB\n──────────\nCompress shrinks your iPhone or iPad videos to free up storage space while keeping their quality intact. This build unlocks the premium subscription…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Compress, blatantsPatch\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.newmarketinglab.CompressVideos\n• Size: 12 MB\n──────────\nCompress shrinks your iPhone or iPad videos to free up storage space while keeping their quality intact. This build unlocks the premium subscription…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/blatants/9641-Compress_Videos_&_Resize_Video_v2_16_Subscription_Unlocked_blatant.ipa",
       "size": 11981255,
       "minOSVersion": "13.0",
@@ -980,27 +985,28 @@
     },
     {
       "name": "Scanner+",
-      "bundleIdentifier": "com.codeway.scannerplus.scanner",
-      "bundleID": "com.codeway.scannerplus.scanner",
+      "bundleIdentifier": "com.codeway.scannerplus",
+      "bundleID": "com.codeway.scannerplus",
       "developerName": "@blatants",
       "subtitle": "Scanner+ turns your iPhone into a document scanner, capturing pages with the camera and converting them to PDFs. This build unlocks the premium…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.codeway.scannerplus\n• Size: 128 MB\n──────────\nScanner+ turns your iPhone into a document scanner, capturing pages with the camera and converting them to PDFs. This build unlocks the premium subscription features.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Scanner+, blatantsPatch\n• Extensions: 3 (OneSignalNotificationServiceExtension, Scanner Action Extension Sign, Scanner Share Extension)\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.codeway.scannerplus\n• Size: 128 MB\n──────────\nScanner+ turns your iPhone into a document scanner, capturing pages with the camera and converting them to PDFs. This build unlocks the premium subscription features.",
       "iconURL": "https://fastsign.dev/tg-icon/blatants/7663.png",
       "icon": "https://fastsign.dev/tg-icon/blatants/7663.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "3.7.2",
+          "buildVersion": "12",
           "date": "2026-01-13",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/blatants/7663-PDF_Scanner_App_Scanner+_Docs_v3_7_2_Subscription_Unlocked_blatant.ipa",
           "size": 127968338,
           "minOSVersion": "13.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.codeway.scannerplus\n• Size: 128 MB\n──────────\nScanner+ turns your iPhone into a document scanner, capturing pages with the camera and converting them to PDFs. This build unlocks the premium…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Scanner+, blatantsPatch\n• Extensions: 3 (OneSignalNotificationServiceExtension, Scanner Action Extension Sign, Scanner Share Extension)\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.codeway.scannerplus\n• Size: 128 MB\n──────────\nScanner+ turns your iPhone into a document scanner, capturing pages with the camera and converting them to PDFs. This build unlocks the premium…"
         }
       ],
       "version": "3.7.2",
       "versionDate": "2026-01-13",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.codeway.scannerplus\n• Size: 128 MB\n──────────\nScanner+ turns your iPhone into a document scanner, capturing pages with the camera and converting them to PDFs. This build unlocks the premium…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Scanner+, blatantsPatch\n• Extensions: 3 (OneSignalNotificationServiceExtension, Scanner Action Extension Sign, Scanner Share Extension)\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.codeway.scannerplus\n• Size: 128 MB\n──────────\nScanner+ turns your iPhone into a document scanner, capturing pages with the camera and converting them to PDFs. This build unlocks the premium…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/blatants/7663-PDF_Scanner_App_Scanner+_Docs_v3_7_2_Subscription_Unlocked_blatant.ipa",
       "size": 127968338,
       "minOSVersion": "13.0",

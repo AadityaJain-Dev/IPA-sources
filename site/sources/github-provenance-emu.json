@@ -24,10 +24,10 @@
       "versions": [
         {
           "version": "1.0.0",
-          "buildVersion": "1669",
+          "buildVersion": "1671",
           "date": "2026-12-25",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1669.ipa",
-          "size": 146262029,
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1671.ipa",
+          "size": 145848648,
           "minOSVersion": "17.0",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 3 (LiveActivityExtension, iCubeQuickLookPreview, iCubeThumbnail)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.joemattiello.iCube\n• Size: 146 MB\n──────────\niCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation…"
         }
@@ -35,8 +35,8 @@
       "version": "1.0.0",
       "versionDate": "2026-12-25",
       "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 3 (LiveActivityExtension, iCubeQuickLookPreview, iCubeThumbnail)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.joemattiello.iCube\n• Size: 146 MB\n──────────\niCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation…",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1669.ipa",
-      "size": 146262029,
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1671.ipa",
+      "size": 145848648,
       "minOSVersion": "17.0",
       "fullDate": "20261225000000",
       "type": 1

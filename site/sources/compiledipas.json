@@ -43,27 +43,28 @@
     },
     {
       "name": "Netflix",
-      "bundleIdentifier": "com.chengzu.book.netflix",
-      "bundleID": "com.chengzu.book.netflix",
+      "bundleIdentifier": "com.chengzu.book",
+      "bundleID": "com.chengzu.book",
       "developerName": "@compiledipas",
       "subtitle": "Tweaks: NOADS",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.1\n• Bundle ID: com.chengzu.book\n• Size: 34 MB\n──────────\nA modified Netflix build (HDFlix) that adds an ad-blocking tweak. It does not include a real Netflix subscription, so you still need your own account to stream.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: com.chengzu.book\n• Size: 34 MB\n──────────\nA modified Netflix build (HDFlix) that adds an ad-blocking tweak. It does not include a real Netflix subscription, so you still need your own account to stream.",
       "iconURL": "https://fastsign.dev/tg-icon/compiledipas/1342.png",
       "icon": "https://fastsign.dev/tg-icon/compiledipas/1342.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "3.3.4",
+          "buildVersion": "330004",
           "date": "2026-08-07",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/compiledipas/1342-HDFlix%28NetFlixVIP%29_v3.3.4.ipa",
           "size": 33669934,
           "minOSVersion": "15.1",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.1\n• Bundle ID: com.chengzu.book\n• Size: 34 MB\n──────────\nA modified Netflix build (HDFlix) that adds an ad-blocking tweak. It does not include a real Netflix subscription, so you still need your own…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: com.chengzu.book\n• Size: 34 MB\n──────────\nA modified Netflix build (HDFlix) that adds an ad-blocking tweak. It does not include a real Netflix subscription, so you still need your own…"
         }
       ],
       "version": "3.3.4",
       "versionDate": "2026-08-07",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.1\n• Bundle ID: com.chengzu.book\n• Size: 34 MB\n──────────\nA modified Netflix build (HDFlix) that adds an ad-blocking tweak. It does not include a real Netflix subscription, so you still need your own…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: com.chengzu.book\n• Size: 34 MB\n──────────\nA modified Netflix build (HDFlix) that adds an ad-blocking tweak. It does not include a real Netflix subscription, so you still need your own…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/compiledipas/1342-HDFlix%28NetFlixVIP%29_v3.3.4.ipa",
       "size": 33669934,
       "minOSVersion": "15.1",

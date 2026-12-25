@@ -2473,27 +2473,28 @@
     },
     {
       "name": "Time Squared",
-      "bundleIdentifier": "co.timesquared.hourstimetracker.ios.time-squared",
-      "bundleID": "co.timesquared.hourstimetracker.ios.time-squared",
+      "bundleIdentifier": "co.timesquared.hourstimetracker.ios",
+      "bundleID": "co.timesquared.hourstimetracker.ios",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Time Squared is a one-tap time clock and hours tracker for hourly workers, crews and small businesses, keeping timesheets, pay totals and work…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.6\n• Bundle ID: co.timesquared.hourstimetracker.ios\n• Size: 43 MB\n──────────\nTime Squared is a one-tap time clock and hours tracker for hourly workers, crews and small businesses, keeping timesheets, pay totals and work schedules in one place. This build unlocks the premium features.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: 1 (LiveTimerWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: co.timesquared.hourstimetracker.ios\n• Size: 43 MB\n──────────\nTime Squared is a one-tap time clock and hours tracker for hourly workers, crews and small businesses, keeping timesheets, pay totals and work schedules in one place. This build unlocks the premium features.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/8244.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/8244.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "3.4.1789",
+          "buildVersion": "1789",
           "date": "2026-10-05",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/8244-Time%20Squared%20-%20Hours%20Tracker-v3.4.1789-riftysipas.ipa",
           "size": 42843359,
           "minOSVersion": "15.6",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.6\n• Bundle ID: co.timesquared.hourstimetracker.ios\n• Size: 43 MB\n──────────\nTime Squared is a one-tap time clock and hours tracker for hourly workers, crews and small businesses, keeping timesheets, pay totals and work…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: 1 (LiveTimerWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: co.timesquared.hourstimetracker.ios\n• Size: 43 MB\n──────────\nTime Squared is a one-tap time clock and hours tracker for hourly workers, crews and small businesses, keeping timesheets, pay totals and work…"
         }
       ],
       "version": "3.4.1789",
       "versionDate": "2026-10-05",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.6\n• Bundle ID: co.timesquared.hourstimetracker.ios\n• Size: 43 MB\n──────────\nTime Squared is a one-tap time clock and hours tracker for hourly workers, crews and small businesses, keeping timesheets, pay totals and work…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: 1 (LiveTimerWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: co.timesquared.hourstimetracker.ios\n• Size: 43 MB\n──────────\nTime Squared is a one-tap time clock and hours tracker for hourly workers, crews and small businesses, keeping timesheets, pay totals and work…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/8244-Time%20Squared%20-%20Hours%20Tracker-v3.4.1789-riftysipas.ipa",
       "size": 42843359,
       "minOSVersion": "15.6",
@@ -2502,27 +2503,28 @@
     },
     {
       "name": "Lilbite",
-      "bundleIdentifier": "com.lilbite.calorie.counter.variant",
-      "bundleID": "com.lilbite.calorie.counter.variant",
+      "bundleIdentifier": "com.lilbite.calorie.counter",
+      "bundleID": "com.lilbite.calorie.counter",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Lilbite is a calorie counting app for tracking daily calories, nutrients, and meals. This build has the subscription unlocked, so the premium…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: com.lilbite.calorie.counter\n• Size: 17 MB\n──────────\nLilbite is a calorie counting app for tracking daily calories, nutrients, and meals. This build has the subscription unlocked, so the premium features are available without paying.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: 1 (LilbiteWidgetExtension)\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.lilbite.calorie.counter\n• Size: 17 MB\n──────────\nLilbite is a calorie counting app for tracking daily calories, nutrients, and meals. This build has the subscription unlocked, so the premium features are available without paying.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/8173.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/8173.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.4.65",
+          "buildVersion": "82",
           "date": "2026-10-01",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/8173-Food%20Log%C2%B0%20-%20Lilbite-v1.4.65-riftysipas.ipa",
           "size": 17483748,
           "minOSVersion": "16.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: com.lilbite.calorie.counter\n• Size: 17 MB\n──────────\nLilbite is a calorie counting app for tracking daily calories, nutrients, and meals. This build has the subscription unlocked, so the premium…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: 1 (LilbiteWidgetExtension)\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.lilbite.calorie.counter\n• Size: 17 MB\n──────────\nLilbite is a calorie counting app for tracking daily calories, nutrients, and meals. This build has the subscription unlocked, so the premium…"
         }
       ],
       "version": "1.4.65",
       "versionDate": "2026-10-01",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: com.lilbite.calorie.counter\n• Size: 17 MB\n──────────\nLilbite is a calorie counting app for tracking daily calories, nutrients, and meals. This build has the subscription unlocked, so the premium…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: 1 (LilbiteWidgetExtension)\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.lilbite.calorie.counter\n• Size: 17 MB\n──────────\nLilbite is a calorie counting app for tracking daily calories, nutrients, and meals. This build has the subscription unlocked, so the premium…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/8173-Food%20Log%C2%B0%20-%20Lilbite-v1.4.65-riftysipas.ipa",
       "size": 17483748,
       "minOSVersion": "16.0",
@@ -2531,27 +2533,28 @@
     },
     {
       "name": "Math AI",
-      "bundleIdentifier": "com.plusminusone.math.hero.answer.scanner.solver.ai",
-      "bundleID": "com.plusminusone.math.hero.answer.scanner.solver.ai",
+      "bundleIdentifier": "com.plusminusone.math.hero.answer.scanner.solver",
+      "bundleID": "com.plusminusone.math.hero.answer.scanner.solver",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Math AI is a homework helper that scans math problems and gives step-by-step solutions. This build unlocks the premium subscription features.",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.plusminusone.math.hero.answer.scanner.solver\n• Size: 112 MB\n──────────\nMath AI is a homework helper that scans math problems and gives step-by-step solutions. This build unlocks the premium subscription features.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: 1 (OneSignalNotificationServiceExtension)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.plusminusone.math.hero.answer.scanner.solver\n• Size: 112 MB\n──────────\nMath AI is a homework helper that scans math problems and gives step-by-step solutions. This build unlocks the premium subscription features.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/8175.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/8175.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "4.7.13",
+          "buildVersion": "4022",
           "date": "2026-10-01",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/8175-Math%20AI:%20Problem%20Solver%20Helper-v4.7.13-riftysipas.ipa",
           "size": 111859310,
           "minOSVersion": "15.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.plusminusone.math.hero.answer.scanner.solver\n• Size: 112 MB\n──────────\nMath AI is a homework helper that scans math problems and gives step-by-step solutions. This build unlocks the premium subscription features."
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: 1 (OneSignalNotificationServiceExtension)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.plusminusone.math.hero.answer.scanner.solver\n• Size: 112 MB\n──────────\nMath AI is a homework helper that scans math problems and gives step-by-step solutions. This build unlocks the premium subscription features."
         }
       ],
       "version": "4.7.13",
       "versionDate": "2026-10-01",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.plusminusone.math.hero.answer.scanner.solver\n• Size: 112 MB\n──────────\nMath AI is a homework helper that scans math problems and gives step-by-step solutions. This build unlocks the premium subscription features.",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: 1 (OneSignalNotificationServiceExtension)\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.plusminusone.math.hero.answer.scanner.solver\n• Size: 112 MB\n──────────\nMath AI is a homework helper that scans math problems and gives step-by-step solutions. This build unlocks the premium subscription features.",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/8175-Math%20AI:%20Problem%20Solver%20Helper-v4.7.13-riftysipas.ipa",
       "size": 111859310,
       "minOSVersion": "15.0",
@@ -2560,27 +2563,28 @@
     },
     {
       "name": "famefy",
-      "bundleIdentifier": "com.wavera.ios.famefy.variant",
-      "bundleID": "com.wavera.ios.famefy.variant",
+      "bundleIdentifier": "com.wavera.ios.famefy",
+      "bundleID": "com.wavera.ios.famefy",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Famefy simulates a live-streaming audience entirely with AI, generating every viewer, comment, and reaction so you can practice going live without…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.wavera.ios.famefy\n• Size: 39 MB\n──────────\nFamefy simulates a live-streaming audience entirely with AI, generating every viewer, comment, and reaction so you can practice going live without real people watching. This build unlocks the premium subscription features.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: none\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.wavera.ios.famefy\n• Size: 39 MB\n──────────\nFamefy simulates a live-streaming audience entirely with AI, generating every viewer, comment, and reaction so you can practice going live without real people watching. This build unlocks the premium subscription features.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/8187.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/8187.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "3.1.0",
+          "buildVersion": "1",
           "date": "2026-10-01",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/8187-Famefy-v3.1.0-riftysipas.ipa",
           "size": 38986671,
           "minOSVersion": "15.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.wavera.ios.famefy\n• Size: 39 MB\n──────────\nFamefy simulates a live-streaming audience entirely with AI, generating every viewer, comment, and reaction so you can practice going live without…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: none\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.wavera.ios.famefy\n• Size: 39 MB\n──────────\nFamefy simulates a live-streaming audience entirely with AI, generating every viewer, comment, and reaction so you can practice going live without…"
         }
       ],
       "version": "3.1.0",
       "versionDate": "2026-10-01",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.wavera.ios.famefy\n• Size: 39 MB\n──────────\nFamefy simulates a live-streaming audience entirely with AI, generating every viewer, comment, and reaction so you can practice going live without…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: none\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.wavera.ios.famefy\n• Size: 39 MB\n──────────\nFamefy simulates a live-streaming audience entirely with AI, generating every viewer, comment, and reaction so you can practice going live without…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/8187-Famefy-v3.1.0-riftysipas.ipa",
       "size": 38986671,
       "minOSVersion": "15.0",
@@ -2589,27 +2593,28 @@
     },
     {
       "name": "Knife Hit",
-      "bundleIdentifier": "com.ketchapp.knifehit.knife-hit",
-      "bundleID": "com.ketchapp.knifehit.knife-hit",
+      "bundleIdentifier": "com.ketchapp.knifehit",
+      "bundleID": "com.ketchapp.knifehit",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Tweaks: NetworkBlocker",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.ketchapp.knifehit\n• Size: 80 MB\n──────────\nKnife Hit is a casual arcade game where you throw knives into spinning logs, slash apples, and beat bosses to unlock new blades. This build blocks ads so play stays uninterrupted.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: NetworkBlocker(adblocker), fixipa1, fixipa2, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.ketchapp.knifehit\n• Size: 80 MB\n──────────\nKnife Hit is a casual arcade game where you throw knives into spinning logs, slash apples, and beat bosses to unlock new blades. This build blocks ads so play stays uninterrupted.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/8076.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/8076.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.9.27",
+          "buildVersion": "1",
           "date": "2026-09-24",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/8076-Knife%20Hit-v1.9.27-riftysipas.ipa",
           "size": 79564308,
           "minOSVersion": "15.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.ketchapp.knifehit\n• Size: 80 MB\n──────────\nKnife Hit is a casual arcade game where you throw knives into spinning logs, slash apples, and beat bosses to unlock new blades. This build blocks…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: NetworkBlocker(adblocker), fixipa1, fixipa2, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.ketchapp.knifehit\n• Size: 80 MB\n──────────\nKnife Hit is a casual arcade game where you throw knives into spinning logs, slash apples, and beat bosses to unlock new blades. This build blocks…"
         }
       ],
       "version": "1.9.27",
       "versionDate": "2026-09-24",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.ketchapp.knifehit\n• Size: 80 MB\n──────────\nKnife Hit is a casual arcade game where you throw knives into spinning logs, slash apples, and beat bosses to unlock new blades. This build blocks…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: NetworkBlocker(adblocker), fixipa1, fixipa2, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.ketchapp.knifehit\n• Size: 80 MB\n──────────\nKnife Hit is a casual arcade game where you throw knives into spinning logs, slash apples, and beat bosses to unlock new blades. This build blocks…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/8076-Knife%20Hit-v1.9.27-riftysipas.ipa",
       "size": 79564308,
       "minOSVersion": "15.0",
@@ -2618,27 +2623,28 @@
     },
     {
       "name": "Lens AI",
-      "bundleIdentifier": "com.lens.ai.app.ai",
-      "bundleID": "com.lens.ai.app.ai",
+      "bundleIdentifier": "com.lens.ai.app",
+      "bundleID": "com.lens.ai.app",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Lens AI is a scanner app that uses AI to identify dog and cat breeds, coins, rocks, plants, and flowers from a photo. This build unlocks the Pro…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.1\n• Bundle ID: com.lens.ai.app\n• Size: 125 MB\n──────────\nLens AI is a scanner app that uses AI to identify dog and cat breeds, coins, rocks, plants, and flowers from a photo. This build unlocks the Pro features, so the paid tier's limits and extras are available from the start.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: com.lens.ai.app\n• Size: 125 MB\n──────────\nLens AI is a scanner app that uses AI to identify dog and cat breeds, coins, rocks, plants, and flowers from a photo. This build unlocks the Pro features, so the paid tier's limits and extras are available from the start.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/8050.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/8050.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "2.0.0",
+          "buildVersion": "17",
           "date": "2026-09-22",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/8050-Lens%20AI:%20Scanner%20&%20Identifier-v2.0.0-riftysipas.ipa",
           "size": 125459962,
           "minOSVersion": "15.1",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.1\n• Bundle ID: com.lens.ai.app\n• Size: 125 MB\n──────────\nLens AI is a scanner app that uses AI to identify dog and cat breeds, coins, rocks, plants, and flowers from a photo. This build unlocks the Pro…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: com.lens.ai.app\n• Size: 125 MB\n──────────\nLens AI is a scanner app that uses AI to identify dog and cat breeds, coins, rocks, plants, and flowers from a photo. This build unlocks the Pro…"
         }
       ],
       "version": "2.0.0",
       "versionDate": "2026-09-22",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.1\n• Bundle ID: com.lens.ai.app\n• Size: 125 MB\n──────────\nLens AI is a scanner app that uses AI to identify dog and cat breeds, coins, rocks, plants, and flowers from a photo. This build unlocks the Pro…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: com.lens.ai.app\n• Size: 125 MB\n──────────\nLens AI is a scanner app that uses AI to identify dog and cat breeds, coins, rocks, plants, and flowers from a photo. This build unlocks the Pro…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/8050-Lens%20AI:%20Scanner%20&%20Identifier-v2.0.0-riftysipas.ipa",
       "size": 125459962,
       "minOSVersion": "15.1",
@@ -2647,27 +2653,28 @@
     },
     {
       "name": "InnerNow",
-      "bundleIdentifier": "com.chopraglobal.chopra.innernow",
-      "bundleID": "com.chopraglobal.chopra.innernow",
+      "bundleIdentifier": "com.chopraglobal.chopra",
+      "bundleID": "com.chopraglobal.chopra",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "InnerNow is a guided meditation and mindfulness app for stress relief, better sleep, and emotional wellbeing, with sessions led by experts. This…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.1\n• Bundle ID: com.chopraglobal.chopra\n• Size: 38 MB\n──────────\nInnerNow is a guided meditation and mindfulness app for stress relief, better sleep, and emotional wellbeing, with sessions led by experts. This build unlocks the premium content, so you can access the full library of guided practices.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: 1 (OneSignalNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: com.chopraglobal.chopra\n• Size: 38 MB\n──────────\nInnerNow is a guided meditation and mindfulness app for stress relief, better sleep, and emotional wellbeing, with sessions led by experts. This build unlocks the premium content, so you can access the full library of guided practices.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/8020.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/8020.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "2026.34.0",
+          "buildVersion": "374",
           "date": "2026-09-21",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/8020-InnerNow:%20Meditation%20&%20Joy-v2026.34.0-riftysipas.ipa",
           "size": 38243221,
           "minOSVersion": "15.1",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.1\n• Bundle ID: com.chopraglobal.chopra\n• Size: 38 MB\n──────────\nInnerNow is a guided meditation and mindfulness app for stress relief, better sleep, and emotional wellbeing, with sessions led by experts. This…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: 1 (OneSignalNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: com.chopraglobal.chopra\n• Size: 38 MB\n──────────\nInnerNow is a guided meditation and mindfulness app for stress relief, better sleep, and emotional wellbeing, with sessions led by experts. This…"
         }
       ],
       "version": "2026.34.0",
       "versionDate": "2026-09-21",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.1\n• Bundle ID: com.chopraglobal.chopra\n• Size: 38 MB\n──────────\nInnerNow is a guided meditation and mindfulness app for stress relief, better sleep, and emotional wellbeing, with sessions led by experts. This…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: 1 (OneSignalNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: com.chopraglobal.chopra\n• Size: 38 MB\n──────────\nInnerNow is a guided meditation and mindfulness app for stress relief, better sleep, and emotional wellbeing, with sessions led by experts. This…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/8020-InnerNow:%20Meditation%20&%20Joy-v2026.34.0-riftysipas.ipa",
       "size": 38243221,
       "minOSVersion": "15.1",
@@ -2676,27 +2683,28 @@
     },
     {
       "name": "Cash, Inc.",
-      "bundleIdentifier": "com.alegrium.cong2.cash-inc",
-      "bundleID": "com.alegrium.cong2.cash-inc",
+      "bundleIdentifier": "com.alegrium.cong2",
+      "bundleID": "com.alegrium.cong2",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Tweaks: SatellaJailed",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.alegrium.cong2\n• Size: 154 MB\n──────────\nCash, Inc. is an idle clicker game where you build a time machine and grow a money tycoon empire. This build includes Satella Jailed to unlock in-app purchases without paying, and on iOS 15 and later you can enable its advanced mode from the in-app menu.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed, fixipa1, fixipa2, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.alegrium.cong2\n• Size: 154 MB\n──────────\nCash, Inc. is an idle clicker game where you build a time machine and grow a money tycoon empire. This build includes Satella Jailed to unlock in-app purchases without paying, and on iOS 15 and later you can enable its advanced mode from the in-app menu.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/7943.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/7943.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "2.5.3",
+          "buildVersion": "2.5.3.0.1",
           "date": "2026-09-16",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/7943-Cash,%20Inc.%20Fame%20&%20Fortune%20Game-v2.5.3-riftysipas.ipa",
           "size": 153798132,
           "minOSVersion": "15.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.alegrium.cong2\n• Size: 154 MB\n──────────\nCash, Inc. is an idle clicker game where you build a time machine and grow a money tycoon empire. This build includes Satella Jailed to unlock…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed, fixipa1, fixipa2, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.alegrium.cong2\n• Size: 154 MB\n──────────\nCash, Inc. is an idle clicker game where you build a time machine and grow a money tycoon empire. This build includes Satella Jailed to unlock…"
         }
       ],
       "version": "2.5.3",
       "versionDate": "2026-09-16",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.alegrium.cong2\n• Size: 154 MB\n──────────\nCash, Inc. is an idle clicker game where you build a time machine and grow a money tycoon empire. This build includes Satella Jailed to unlock…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed, fixipa1, fixipa2, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.alegrium.cong2\n• Size: 154 MB\n──────────\nCash, Inc. is an idle clicker game where you build a time machine and grow a money tycoon empire. This build includes Satella Jailed to unlock…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/7943-Cash,%20Inc.%20Fame%20&%20Fortune%20Game-v2.5.3-riftysipas.ipa",
       "size": 153798132,
       "minOSVersion": "15.0",
@@ -2705,27 +2713,28 @@
     },
     {
       "name": "Factly",
-      "bundleIdentifier": "vladchechura.FactsEN.factly",
-      "bundleID": "vladchechura.FactsEN.factly",
+      "bundleIdentifier": "vladchechura.FactsEN",
+      "bundleID": "vladchechura.FactsEN",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Factly is a bite-sized learning app that serves up short, interesting facts to expand your knowledge in a few minutes a day. This build unlocks the…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: vladchechura.FactsEN\n• Size: 69 MB\n──────────\nFactly is a bite-sized learning app that serves up short, interesting facts to expand your knowledge in a few minutes a day. This build unlocks the premium tier, giving you full access to its content without a subscription.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: 2 (IntentHandler, StaticWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: vladchechura.FactsEN\n• Size: 69 MB\n──────────\nFactly is a bite-sized learning app that serves up short, interesting facts to expand your knowledge in a few minutes a day. This build unlocks the premium tier, giving you full access to its content without a subscription.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/7919.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/7919.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.3.2",
+          "buildVersion": "1",
           "date": "2026-09-15",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/7919-Factly%20-%20Learn%20something%20new-v1.3.2-riftysipas.ipa",
           "size": 69108528,
           "minOSVersion": "15.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: vladchechura.FactsEN\n• Size: 69 MB\n──────────\nFactly is a bite-sized learning app that serves up short, interesting facts to expand your knowledge in a few minutes a day. This build unlocks the…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: 2 (IntentHandler, StaticWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: vladchechura.FactsEN\n• Size: 69 MB\n──────────\nFactly is a bite-sized learning app that serves up short, interesting facts to expand your knowledge in a few minutes a day. This build unlocks the…"
         }
       ],
       "version": "1.3.2",
       "versionDate": "2026-09-15",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: vladchechura.FactsEN\n• Size: 69 MB\n──────────\nFactly is a bite-sized learning app that serves up short, interesting facts to expand your knowledge in a few minutes a day. This build unlocks the…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: 2 (IntentHandler, StaticWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: vladchechura.FactsEN\n• Size: 69 MB\n──────────\nFactly is a bite-sized learning app that serves up short, interesting facts to expand your knowledge in a few minutes a day. This build unlocks the…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/7919-Factly%20-%20Learn%20something%20new-v1.3.2-riftysipas.ipa",
       "size": 69108528,
       "minOSVersion": "15.0",
@@ -2734,27 +2743,28 @@
     },
     {
       "name": "Flourish",
-      "bundleIdentifier": "vladchechura.AffirmationsEN.flourish",
-      "bundleID": "vladchechura.AffirmationsEN.flourish",
+      "bundleIdentifier": "vladchechura.AffirmationsEN",
+      "bundleID": "vladchechura.AffirmationsEN",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Flourish is a daily affirmations app that helps you counter negative self-talk with reminders for self-love, confidence, and a positive mindset…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: vladchechura.AffirmationsEN\n• Size: 64 MB\n──────────\nFlourish is a daily affirmations app that helps you counter negative self-talk with reminders for self-love, confidence, and a positive mindset. This build unlocks the premium subscription features.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: 1 (StaticWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: vladchechura.AffirmationsEN\n• Size: 64 MB\n──────────\nFlourish is a daily affirmations app that helps you counter negative self-talk with reminders for self-love, confidence, and a positive mindset. This build unlocks the premium subscription features.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/7900.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/7900.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.9.4",
+          "buildVersion": "2",
           "date": "2026-09-14",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/7900-Flourish%20-%20Daily%20Affirmations-v1.9.4-riftysipas.ipa",
           "size": 64135929,
           "minOSVersion": "15.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: vladchechura.AffirmationsEN\n• Size: 64 MB\n──────────\nFlourish is a daily affirmations app that helps you counter negative self-talk with reminders for self-love, confidence, and a positive mindset…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: 1 (StaticWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: vladchechura.AffirmationsEN\n• Size: 64 MB\n──────────\nFlourish is a daily affirmations app that helps you counter negative self-talk with reminders for self-love, confidence, and a positive mindset…"
         }
       ],
       "version": "1.9.4",
       "versionDate": "2026-09-14",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: vladchechura.AffirmationsEN\n• Size: 64 MB\n──────────\nFlourish is a daily affirmations app that helps you counter negative self-talk with reminders for self-love, confidence, and a positive mindset…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: 1 (StaticWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: vladchechura.AffirmationsEN\n• Size: 64 MB\n──────────\nFlourish is a daily affirmations app that helps you counter negative self-talk with reminders for self-love, confidence, and a positive mindset…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/7900-Flourish%20-%20Daily%20Affirmations-v1.9.4-riftysipas.ipa",
       "size": 64135929,
       "minOSVersion": "15.0",
@@ -2763,27 +2773,28 @@
     },
     {
       "name": "Vintage Slideshow",
-      "bundleIdentifier": "com.pastel.lifeonfilm.vintage-slideshow",
-      "bundleID": "com.pastel.lifeonfilm.vintage-slideshow",
+      "bundleIdentifier": "com.pastel.lifeonfilm",
+      "bundleID": "com.pastel.lifeonfilm",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Vintage Slideshow turns your camera roll photos into film-style videos, with a built-in vintage camera for capturing new shots. This build unlocks…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.pastel.lifeonfilm\n• Size: 197 MB\n──────────\nVintage Slideshow turns your camera roll photos into film-style videos, with a built-in vintage camera for capturing new shots. This build unlocks the subscription features.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: popuprifty, riftysrc\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.pastel.lifeonfilm\n• Size: 197 MB\n──────────\nVintage Slideshow turns your camera roll photos into film-style videos, with a built-in vintage camera for capturing new shots. This build unlocks the subscription features.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/7833.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/7833.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.1.72",
+          "buildVersion": "1",
           "date": "2026-09-12",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/7833-Life%20on%20Film:%20Video%20Maker-v1.1.72-riftysipas.ipa",
           "size": 197473179,
           "minOSVersion": "15.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.pastel.lifeonfilm\n• Size: 197 MB\n──────────\nVintage Slideshow turns your camera roll photos into film-style videos, with a built-in vintage camera for capturing new shots. This build unlocks…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: popuprifty, riftysrc\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.pastel.lifeonfilm\n• Size: 197 MB\n──────────\nVintage Slideshow turns your camera roll photos into film-style videos, with a built-in vintage camera for capturing new shots. This build unlocks…"
         }
       ],
       "version": "1.1.72",
       "versionDate": "2026-09-12",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.pastel.lifeonfilm\n• Size: 197 MB\n──────────\nVintage Slideshow turns your camera roll photos into film-style videos, with a built-in vintage camera for capturing new shots. This build unlocks…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: popuprifty, riftysrc\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.pastel.lifeonfilm\n• Size: 197 MB\n──────────\nVintage Slideshow turns your camera roll photos into film-style videos, with a built-in vintage camera for capturing new shots. This build unlocks…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/7833-Life%20on%20Film:%20Video%20Maker-v1.1.72-riftysipas.ipa",
       "size": 197473179,
       "minOSVersion": "15.0",
@@ -2792,27 +2803,28 @@
     },
     {
       "name": "Gallery Cleaner",
-      "bundleIdentifier": "com.app.gallerycleaner.gallery-cleaner",
-      "bundleID": "com.app.gallerycleaner.gallery-cleaner",
+      "bundleIdentifier": "com.app.gallerycleaner",
+      "bundleID": "com.app.gallerycleaner",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Gallery Cleaner helps you free up storage by swiping through your camera roll, left to trash unwanted photos and right to keep the ones you want…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.6\n• Bundle ID: com.app.gallerycleaner\n• Size: 5 MB\n──────────\nGallery Cleaner helps you free up storage by swiping through your camera roll, left to trash unwanted photos and right to keep the ones you want. This build unlocks the premium subscription features.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: autoRevenuecat, fixipa1, fixipa2, popuprifty\n• Extensions: none\n• Devices: iPhone · Minimum iOS 15.6\n• Installs as: com.app.gallerycleaner\n• Size: 5 MB\n──────────\nGallery Cleaner helps you free up storage by swiping through your camera roll, left to trash unwanted photos and right to keep the ones you want. This build unlocks the premium subscription features.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/7794.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/7794.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "6.6",
+          "buildVersion": "806",
           "date": "2026-09-10",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/7794-Photo%20Swipe%20Wipe:%20Cleaner%20Guru-v6.6-riftysipas.ipa",
           "size": 4973246,
           "minOSVersion": "15.6",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.6\n• Bundle ID: com.app.gallerycleaner\n• Size: 5 MB\n──────────\nGallery Cleaner helps you free up storage by swiping through your camera roll, left to trash unwanted photos and right to keep the ones you want…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: autoRevenuecat, fixipa1, fixipa2, popuprifty\n• Extensions: none\n• Devices: iPhone · Minimum iOS 15.6\n• Installs as: com.app.gallerycleaner\n• Size: 5 MB\n──────────\nGallery Cleaner helps you free up storage by swiping through your camera roll, left to trash unwanted photos and right to keep the ones you want…"
         }
       ],
       "version": "6.6",
       "versionDate": "2026-09-10",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.6\n• Bundle ID: com.app.gallerycleaner\n• Size: 5 MB\n──────────\nGallery Cleaner helps you free up storage by swiping through your camera roll, left to trash unwanted photos and right to keep the ones you want…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: autoRevenuecat, fixipa1, fixipa2, popuprifty\n• Extensions: none\n• Devices: iPhone · Minimum iOS 15.6\n• Installs as: com.app.gallerycleaner\n• Size: 5 MB\n──────────\nGallery Cleaner helps you free up storage by swiping through your camera roll, left to trash unwanted photos and right to keep the ones you want…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/7794-Photo%20Swipe%20Wipe:%20Cleaner%20Guru-v6.6-riftysipas.ipa",
       "size": 4973246,
       "minOSVersion": "15.6",
@@ -2821,27 +2833,28 @@
     },
     {
       "name": "Happy Glass",
-      "bundleIdentifier": "com.game5mobile.lineandwater.happy-glass",
-      "bundleID": "com.game5mobile.lineandwater.happy-glass",
+      "bundleIdentifier": "com.game5mobile.lineandwater",
+      "bundleID": "com.game5mobile.lineandwater",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Tweaks: SatellaJailed",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.game5mobile.lineandwater\n• Size: 87 MB\n──────────\nHappy Glass is a physics puzzle game where you draw lines to guide liquid into an empty glass and make it smile. This build includes Satella Jailed to unlock in-app purchases for free, and if purchases don't go through, tap Buy then Cancel.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.game5mobile.lineandwater\n• Size: 87 MB\n──────────\nHappy Glass is a physics puzzle game where you draw lines to guide liquid into an empty glass and make it smile. This build includes Satella Jailed to unlock in-app purchases for free, and if purchases don't go through, tap Buy then Cancel.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/7802.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/7802.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "2.0.4",
+          "buildVersion": "412",
           "date": "2026-09-10",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/7802-Happy%20Glass-v2.0.4-riftysipas.ipa",
           "size": 86874003,
           "minOSVersion": "15.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.game5mobile.lineandwater\n• Size: 87 MB\n──────────\nHappy Glass is a physics puzzle game where you draw lines to guide liquid into an empty glass and make it smile. This build includes Satella Jailed…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.game5mobile.lineandwater\n• Size: 87 MB\n──────────\nHappy Glass is a physics puzzle game where you draw lines to guide liquid into an empty glass and make it smile. This build includes Satella Jailed…"
         }
       ],
       "version": "2.0.4",
       "versionDate": "2026-09-10",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.game5mobile.lineandwater\n• Size: 87 MB\n──────────\nHappy Glass is a physics puzzle game where you draw lines to guide liquid into an empty glass and make it smile. This build includes Satella Jailed…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.game5mobile.lineandwater\n• Size: 87 MB\n──────────\nHappy Glass is a physics puzzle game where you draw lines to guide liquid into an empty glass and make it smile. This build includes Satella Jailed…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/7802-Happy%20Glass-v2.0.4-riftysipas.ipa",
       "size": 86874003,
       "minOSVersion": "15.0",
@@ -2850,27 +2863,28 @@
     },
     {
       "name": "Horizon",
-      "bundleIdentifier": "com.ketchapp.horizon.variant",
-      "bundleID": "com.ketchapp.horizon.variant",
+      "bundleIdentifier": "com.ketchapp.horizon",
+      "bundleID": "com.ketchapp.horizon",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Horizon is an endless runner where you dodge obstacles, pull off barrel rolls and collect gems to travel as far as possible. This build unlocks free…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.ketchapp.horizon\n• Size: 91 MB\n──────────\nHorizon is an endless runner where you dodge obstacles, pull off barrel rolls and collect gems to travel as far as possible. This build unlocks free in-app purchases.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: fixipa1, fixipa2, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.ketchapp.horizon\n• Size: 91 MB\n──────────\nHorizon is an endless runner where you dodge obstacles, pull off barrel rolls and collect gems to travel as far as possible. This build unlocks free in-app purchases.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/7767.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/7767.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.13.14",
+          "buildVersion": "1",
           "date": "2026-09-08",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/7767-Horizon-v1.13.14-riftysipas.ipa",
           "size": 90997500,
           "minOSVersion": "13.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.ketchapp.horizon\n• Size: 91 MB\n──────────\nHorizon is an endless runner where you dodge obstacles, pull off barrel rolls and collect gems to travel as far as possible. This build unlocks free…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: fixipa1, fixipa2, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.ketchapp.horizon\n• Size: 91 MB\n──────────\nHorizon is an endless runner where you dodge obstacles, pull off barrel rolls and collect gems to travel as far as possible. This build unlocks free…"
         }
       ],
       "version": "1.13.14",
       "versionDate": "2026-09-08",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.ketchapp.horizon\n• Size: 91 MB\n──────────\nHorizon is an endless runner where you dodge obstacles, pull off barrel rolls and collect gems to travel as far as possible. This build unlocks free…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: fixipa1, fixipa2, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.ketchapp.horizon\n• Size: 91 MB\n──────────\nHorizon is an endless runner where you dodge obstacles, pull off barrel rolls and collect gems to travel as far as possible. This build unlocks free…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/7767-Horizon-v1.13.14-riftysipas.ipa",
       "size": 90997500,
       "minOSVersion": "13.0",
@@ -2879,27 +2893,28 @@
     },
     {
       "name": "Three Good Things",
-      "bundleIdentifier": "co.plumstudio.3goodthings.three-good-things",
-      "bundleID": "co.plumstudio.3goodthings.three-good-things",
+      "bundleIdentifier": "co.plumstudio.3goodthings",
+      "bundleID": "co.plumstudio.3goodthings",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Three Good Things is a daily gratitude journal that prompts you to note the small moments you appreciate each day. This build unlocks the premium…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.4\n• Bundle ID: co.plumstudio.3goodthings\n• Size: 26 MB\n──────────\nThree Good Things is a daily gratitude journal that prompts you to note the small moments you appreciate each day. This build unlocks the premium subscription features.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.4\n• Installs as: co.plumstudio.3goodthings\n• Size: 26 MB\n──────────\nThree Good Things is a daily gratitude journal that prompts you to note the small moments you appreciate each day. This build unlocks the premium subscription features.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/7687.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/7687.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "6.4.0",
+          "buildVersion": "1090",
           "date": "2026-08-31",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/7687-Good%20Things%20gratitude%20journal-v6.4.0-riftysipas.ipa",
           "size": 25617687,
           "minOSVersion": "16.4",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.4\n• Bundle ID: co.plumstudio.3goodthings\n• Size: 26 MB\n──────────\nThree Good Things is a daily gratitude journal that prompts you to note the small moments you appreciate each day. This build unlocks the premium…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.4\n• Installs as: co.plumstudio.3goodthings\n• Size: 26 MB\n──────────\nThree Good Things is a daily gratitude journal that prompts you to note the small moments you appreciate each day. This build unlocks the premium…"
         }
       ],
       "version": "6.4.0",
       "versionDate": "2026-08-31",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.4\n• Bundle ID: co.plumstudio.3goodthings\n• Size: 26 MB\n──────────\nThree Good Things is a daily gratitude journal that prompts you to note the small moments you appreciate each day. This build unlocks the premium…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.4\n• Installs as: co.plumstudio.3goodthings\n• Size: 26 MB\n──────────\nThree Good Things is a daily gratitude journal that prompts you to note the small moments you appreciate each day. This build unlocks the premium…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/7687-Good%20Things%20gratitude%20journal-v6.4.0-riftysipas.ipa",
       "size": 25617687,
       "minOSVersion": "16.4",
@@ -2908,27 +2923,28 @@
     },
     {
       "name": "inflow",
-      "bundleIdentifier": "com.inflow.app.variant",
-      "bundleID": "com.inflow.app.variant",
+      "bundleIdentifier": "com.inflow.app",
+      "bundleID": "com.inflow.app",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Inflow is a science-based ADHD app that helps you manage focus, productivity, and daily life in about five minutes a day. This build unlocks the…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.6\n• Bundle ID: com.inflow.app\n• Size: 47 MB\n──────────\nInflow is a science-based ADHD app that helps you manage focus, productivity, and daily life in about five minutes a day. This build unlocks the premium subscription features.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.6\n• Installs as: com.inflow.app\n• Size: 47 MB\n──────────\nInflow is a science-based ADHD app that helps you manage focus, productivity, and daily life in about five minutes a day. This build unlocks the premium subscription features.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/7591.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/7591.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "3.3.8",
+          "buildVersion": "6",
           "date": "2026-08-25",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/7591-Inflow%20-%20Manage%20your%20ADHD-v3.3.8-riftysipas.ipa",
           "size": 46806881,
           "minOSVersion": "16.6",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.6\n• Bundle ID: com.inflow.app\n• Size: 47 MB\n──────────\nInflow is a science-based ADHD app that helps you manage focus, productivity, and daily life in about five minutes a day. This build unlocks the…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.6\n• Installs as: com.inflow.app\n• Size: 47 MB\n──────────\nInflow is a science-based ADHD app that helps you manage focus, productivity, and daily life in about five minutes a day. This build unlocks the…"
         }
       ],
       "version": "3.3.8",
       "versionDate": "2026-08-25",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.6\n• Bundle ID: com.inflow.app\n• Size: 47 MB\n──────────\nInflow is a science-based ADHD app that helps you manage focus, productivity, and daily life in about five minutes a day. This build unlocks the…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.6\n• Installs as: com.inflow.app\n• Size: 47 MB\n──────────\nInflow is a science-based ADHD app that helps you manage focus, productivity, and daily life in about five minutes a day. This build unlocks the…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/7591-Inflow%20-%20Manage%20your%20ADHD-v3.3.8-riftysipas.ipa",
       "size": 46806881,
       "minOSVersion": "16.6",
@@ -2937,27 +2953,28 @@
     },
     {
       "name": "Chatty.ai",
-      "bundleIdentifier": "com.livintis.chatty.ai",
-      "bundleID": "com.livintis.chatty.ai",
+      "bundleIdentifier": "com.livintis.chatty",
+      "bundleID": "com.livintis.chatty",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Chatty.ai is an AI chatbot app for getting quick answers and help with work or everyday tasks. This build has the subscription unlocked, so the paid…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.livintis.chatty\n• Size: 53 MB\n──────────\nChatty.ai is an AI chatbot app for getting quick answers and help with work or everyday tasks. This build has the subscription unlocked, so the paid features are available without a purchase.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: none\n• Devices: iPhone · Minimum iOS 14.0\n• Installs as: com.livintis.chatty\n• Size: 53 MB\n──────────\nChatty.ai is an AI chatbot app for getting quick answers and help with work or everyday tasks. This build has the subscription unlocked, so the paid features are available without a purchase.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/7593.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/7593.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "2.0",
+          "buildVersion": "22",
           "date": "2026-08-25",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/7593-AI%20Chat%20-%20Chatty.ai%20Chatbot-v2.0-riftysipas.ipa",
           "size": 52632903,
           "minOSVersion": "14.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.livintis.chatty\n• Size: 53 MB\n──────────\nChatty.ai is an AI chatbot app for getting quick answers and help with work or everyday tasks. This build has the subscription unlocked, so the paid…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: none\n• Devices: iPhone · Minimum iOS 14.0\n• Installs as: com.livintis.chatty\n• Size: 53 MB\n──────────\nChatty.ai is an AI chatbot app for getting quick answers and help with work or everyday tasks. This build has the subscription unlocked, so the paid…"
         }
       ],
       "version": "2.0",
       "versionDate": "2026-08-25",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.livintis.chatty\n• Size: 53 MB\n──────────\nChatty.ai is an AI chatbot app for getting quick answers and help with work or everyday tasks. This build has the subscription unlocked, so the paid…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: none\n• Devices: iPhone · Minimum iOS 14.0\n• Installs as: com.livintis.chatty\n• Size: 53 MB\n──────────\nChatty.ai is an AI chatbot app for getting quick answers and help with work or everyday tasks. This build has the subscription unlocked, so the paid…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/7593-AI%20Chat%20-%20Chatty.ai%20Chatbot-v2.0-riftysipas.ipa",
       "size": 52632903,
       "minOSVersion": "14.0",
@@ -2966,27 +2983,28 @@
     },
     {
       "name": "Egg, Inc.",
-      "bundleIdentifier": "com.auxbrain.egginc.egg-inc",
-      "bundleID": "com.auxbrain.egginc.egg-inc",
+      "bundleIdentifier": "com.auxbrain.egginc",
+      "bundleID": "com.auxbrain.egginc",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Tweaks: SatellaJailed",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.auxbrain.egginc\n• Size: 54 MB\n──────────\nEgg, Inc. is an idle game where you build and automate a chicken egg empire. This build uses Satella to unlock in-app purchases without paying, and you may need to tap Buy then Cancel to trigger the unlock.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed, fixipa1, fixipa2, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.auxbrain.egginc\n• Size: 54 MB\n──────────\nEgg, Inc. is an idle game where you build and automate a chicken egg empire. This build uses Satella to unlock in-app purchases without paying, and you may need to tap Buy then Cancel to trigger the unlock.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/7564.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/7564.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.37.2",
+          "buildVersion": "1.37.2.1",
           "date": "2026-08-22",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/7564-Egg,%20Inc.-v1.37.2-riftysipas.ipa",
           "size": 53679216,
           "minOSVersion": "13.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.auxbrain.egginc\n• Size: 54 MB\n──────────\nEgg, Inc. is an idle game where you build and automate a chicken egg empire. This build uses Satella to unlock in-app purchases without paying, and…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed, fixipa1, fixipa2, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.auxbrain.egginc\n• Size: 54 MB\n──────────\nEgg, Inc. is an idle game where you build and automate a chicken egg empire. This build uses Satella to unlock in-app purchases without paying, and…"
         }
       ],
       "version": "1.37.2",
       "versionDate": "2026-08-22",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.auxbrain.egginc\n• Size: 54 MB\n──────────\nEgg, Inc. is an idle game where you build and automate a chicken egg empire. This build uses Satella to unlock in-app purchases without paying, and…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed, fixipa1, fixipa2, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.auxbrain.egginc\n• Size: 54 MB\n──────────\nEgg, Inc. is an idle game where you build and automate a chicken egg empire. This build uses Satella to unlock in-app purchases without paying, and…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/7564-Egg,%20Inc.-v1.37.2-riftysipas.ipa",
       "size": 53679216,
       "minOSVersion": "13.0",
@@ -2995,27 +3013,28 @@
     },
     {
       "name": "LD",
-      "bundleIdentifier": "com.lensdistortions.Lens-Distortions.ld",
-      "bundleID": "com.lensdistortions.Lens-Distortions.ld",
+      "bundleIdentifier": "com.lensdistortions.Lens-Distortions",
+      "bundleID": "com.lensdistortions.Lens-Distortions",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Lens Distortions is a layer-based photo and video editor for adding cinematic color grades, light effects, and typography overlays. This build…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 17.0\n• Bundle ID: com.lensdistortions.Lens-Distortions\n• Size: 119 MB\n──────────\nLens Distortions is a layer-based photo and video editor for adding cinematic color grades, light effects, and typography overlays. This build unlocks the premium features and content.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: lensdistortions\n• Extensions: 2 (Import to LD, Share to LD)\n• Devices: iPhone · Minimum iOS 17.0\n• Installs as: com.lensdistortions.Lens-Distortions\n• Size: 119 MB\n──────────\nLens Distortions is a layer-based photo and video editor for adding cinematic color grades, light effects, and typography overlays. This build unlocks the premium features and content.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/7433.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/7433.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "6.10.2",
+          "buildVersion": "1",
           "date": "2026-08-12",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/7433-LD%20-%20Photo%20&%20Video%20Finishing-v6.10.2-riftysipas.ipa",
           "size": 119100001,
           "minOSVersion": "17.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 17.0\n• Bundle ID: com.lensdistortions.Lens-Distortions\n• Size: 119 MB\n──────────\nLens Distortions is a layer-based photo and video editor for adding cinematic color grades, light effects, and typography overlays. This build…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: lensdistortions\n• Extensions: 2 (Import to LD, Share to LD)\n• Devices: iPhone · Minimum iOS 17.0\n• Installs as: com.lensdistortions.Lens-Distortions\n• Size: 119 MB\n──────────\nLens Distortions is a layer-based photo and video editor for adding cinematic color grades, light effects, and typography overlays. This build…"
         }
       ],
       "version": "6.10.2",
       "versionDate": "2026-08-12",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 17.0\n• Bundle ID: com.lensdistortions.Lens-Distortions\n• Size: 119 MB\n──────────\nLens Distortions is a layer-based photo and video editor for adding cinematic color grades, light effects, and typography overlays. This build…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: lensdistortions\n• Extensions: 2 (Import to LD, Share to LD)\n• Devices: iPhone · Minimum iOS 17.0\n• Installs as: com.lensdistortions.Lens-Distortions\n• Size: 119 MB\n──────────\nLens Distortions is a layer-based photo and video editor for adding cinematic color grades, light effects, and typography overlays. This build…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/7433-LD%20-%20Photo%20&%20Video%20Finishing-v6.10.2-riftysipas.ipa",
       "size": 119100001,
       "minOSVersion": "17.0",
@@ -3024,27 +3043,28 @@
     },
     {
       "name": "Space Frontier",
-      "bundleIdentifier": "com.ketchapp.spacefrontier.space-frontier",
-      "bundleID": "com.ketchapp.spacefrontier.space-frontier",
+      "bundleIdentifier": "com.ketchapp.spacefrontier",
+      "bundleID": "com.ketchapp.spacefrontier",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Tweaks: riftysspacefronttweak",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.ketchapp.spacefrontier\n• Size: 70 MB\n──────────\nSpace Frontier is a physics-based rocket game where you launch and land rockets to colonize Mars. This build unlocks unlimited coins and removes ads.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: fixipa1, fixipa2, popuprifty, riftysspacefronttweak\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.ketchapp.spacefrontier\n• Size: 70 MB\n──────────\nSpace Frontier is a physics-based rocket game where you launch and land rockets to colonize Mars. This build unlocks unlimited coins and removes ads.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/7287.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/7287.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.3.25",
+          "buildVersion": "1",
           "date": "2026-08-01",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/7287-Space%20Frontier-v1.3.25-riftysipas.ipa",
           "size": 69679722,
           "minOSVersion": "13.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.ketchapp.spacefrontier\n• Size: 70 MB\n──────────\nSpace Frontier is a physics-based rocket game where you launch and land rockets to colonize Mars. This build unlocks unlimited coins and removes ads."
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: fixipa1, fixipa2, popuprifty, riftysspacefronttweak\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.ketchapp.spacefrontier\n• Size: 70 MB\n──────────\nSpace Frontier is a physics-based rocket game where you launch and land rockets to colonize Mars. This build unlocks unlimited coins and removes ads."
         }
       ],
       "version": "1.3.25",
       "versionDate": "2026-08-01",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.ketchapp.spacefrontier\n• Size: 70 MB\n──────────\nSpace Frontier is a physics-based rocket game where you launch and land rockets to colonize Mars. This build unlocks unlimited coins and removes ads.",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: fixipa1, fixipa2, popuprifty, riftysspacefronttweak\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.ketchapp.spacefrontier\n• Size: 70 MB\n──────────\nSpace Frontier is a physics-based rocket game where you launch and land rockets to colonize Mars. This build unlocks unlimited coins and removes ads.",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/7287-Space%20Frontier-v1.3.25-riftysipas.ipa",
       "size": 69679722,
       "minOSVersion": "13.0",
@@ -3053,27 +3073,28 @@
     },
     {
       "name": "Brass",
-      "bundleIdentifier": "com.gorilla.brass.variant",
-      "bundleID": "com.gorilla.brass.variant",
+      "bundleIdentifier": "com.gorilla.brass",
+      "bundleID": "com.gorilla.brass",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Brass is a home screen customization app that lets you browse and download icon themes and widgets for your device. This build unlocks the premium…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.6\n• Bundle ID: com.gorilla.brass\n• Size: 100 MB\n──────────\nBrass is a home screen customization app that lets you browse and download icon themes and widgets for your device. This build unlocks the premium features, so you can use the full icon and widget library without paying.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: autoRevenuecat, fixipa1, fixipa2, popuprifty\n• Extensions: 3 (BrassIntent, BrassWidgetExtension, OneSignalNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: com.gorilla.brass\n• Size: 100 MB\n──────────\nBrass is a home screen customization app that lets you browse and download icon themes and widgets for your device. This build unlocks the premium features, so you can use the full icon and widget library without paying.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/7083.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/7083.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "3.1.81",
+          "buildVersion": "652",
           "date": "2026-07-14",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/7083-Brass%20-%20Icon%20Themes%20&%20Widgets-v3.1.81-riftysipas.ipa",
           "size": 99861180,
           "minOSVersion": "15.6",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.6\n• Bundle ID: com.gorilla.brass\n• Size: 100 MB\n──────────\nBrass is a home screen customization app that lets you browse and download icon themes and widgets for your device. This build unlocks the premium…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: autoRevenuecat, fixipa1, fixipa2, popuprifty\n• Extensions: 3 (BrassIntent, BrassWidgetExtension, OneSignalNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: com.gorilla.brass\n• Size: 100 MB\n──────────\nBrass is a home screen customization app that lets you browse and download icon themes and widgets for your device. This build unlocks the premium…"
         }
       ],
       "version": "3.1.81",
       "versionDate": "2026-07-14",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.6\n• Bundle ID: com.gorilla.brass\n• Size: 100 MB\n──────────\nBrass is a home screen customization app that lets you browse and download icon themes and widgets for your device. This build unlocks the premium…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: autoRevenuecat, fixipa1, fixipa2, popuprifty\n• Extensions: 3 (BrassIntent, BrassWidgetExtension, OneSignalNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: com.gorilla.brass\n• Size: 100 MB\n──────────\nBrass is a home screen customization app that lets you browse and download icon themes and widgets for your device. This build unlocks the premium…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/7083-Brass%20-%20Icon%20Themes%20&%20Widgets-v3.1.81-riftysipas.ipa",
       "size": 99861180,
       "minOSVersion": "15.6",
@@ -3082,27 +3103,28 @@
     },
     {
       "name": "Ochi",
-      "bundleIdentifier": "au.com.michaeltigas.Ochi.variant",
-      "bundleID": "au.com.michaeltigas.Ochi.variant",
+      "bundleIdentifier": "au.com.michaeltigas.Ochi",
+      "bundleID": "au.com.michaeltigas.Ochi",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Ochi is a focus app that blocks distracting websites and apps to help you stay on task. This build unlocks the Pro features.",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: au.com.michaeltigas.Ochi\n• Size: 43 MB\n──────────\nOchi is a focus app that blocks distracting websites and apps to help you stay on task. This build unlocks the Pro features.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: autoRevenuecat, fixipa1, fixipa2, popuprifty\n• Extensions: 3 (OchiIntents, WebsiteBlockerExtension, WidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: au.com.michaeltigas.Ochi\n• Size: 43 MB\n──────────\nOchi is a focus app that blocks distracting websites and apps to help you stay on task. This build unlocks the Pro features.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/7023.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/7023.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.8.0",
+          "buildVersion": "164",
           "date": "2026-07-09",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/7023-Ochi:%20Block%20Websites%20&%20Apps-v1.8.0-riftysipas.ipa",
           "size": 42978051,
           "minOSVersion": "16.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: au.com.michaeltigas.Ochi\n• Size: 43 MB\n──────────\nOchi is a focus app that blocks distracting websites and apps to help you stay on task. This build unlocks the Pro features."
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: autoRevenuecat, fixipa1, fixipa2, popuprifty\n• Extensions: 3 (OchiIntents, WebsiteBlockerExtension, WidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: au.com.michaeltigas.Ochi\n• Size: 43 MB\n──────────\nOchi is a focus app that blocks distracting websites and apps to help you stay on task. This build unlocks the Pro features."
         }
       ],
       "version": "1.8.0",
       "versionDate": "2026-07-09",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: au.com.michaeltigas.Ochi\n• Size: 43 MB\n──────────\nOchi is a focus app that blocks distracting websites and apps to help you stay on task. This build unlocks the Pro features.",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: autoRevenuecat, fixipa1, fixipa2, popuprifty\n• Extensions: 3 (OchiIntents, WebsiteBlockerExtension, WidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: au.com.michaeltigas.Ochi\n• Size: 43 MB\n──────────\nOchi is a focus app that blocks distracting websites and apps to help you stay on task. This build unlocks the Pro features.",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/7023-Ochi:%20Block%20Websites%20&%20Apps-v1.8.0-riftysipas.ipa",
       "size": 42978051,
       "minOSVersion": "16.0",
@@ -3111,27 +3133,28 @@
     },
     {
       "name": "Noise Machine",
-      "bundleIdentifier": "com.awave.noisemachine.noise-machine",
-      "bundleID": "com.awave.noisemachine.noise-machine",
+      "bundleIdentifier": "com.awave.noisemachine",
+      "bundleID": "com.awave.noisemachine",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Noise Machine plays brown, green, pink, and white noise to help you fall asleep, focus, or unwind, with a built-in sleep timer. This build unlocks…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: com.awave.noisemachine\n• Size: 52 MB\n──────────\nNoise Machine plays brown, green, pink, and white noise to help you fall asleep, focus, or unwind, with a built-in sleep timer. This build unlocks the premium subscription features.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: 1 (NoiseMachine WidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.awave.noisemachine\n• Size: 52 MB\n──────────\nNoise Machine plays brown, green, pink, and white noise to help you fall asleep, focus, or unwind, with a built-in sleep timer. This build unlocks the premium subscription features.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/6892.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/6892.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "6.2.6",
+          "buildVersion": "28",
           "date": "2026-07-01",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/6892-Noise%20Machine%20-%20Brown,%20White-v6.2.6-riftysipas.ipa",
           "size": 52430931,
           "minOSVersion": "16.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: com.awave.noisemachine\n• Size: 52 MB\n──────────\nNoise Machine plays brown, green, pink, and white noise to help you fall asleep, focus, or unwind, with a built-in sleep timer. This build unlocks…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: 1 (NoiseMachine WidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.awave.noisemachine\n• Size: 52 MB\n──────────\nNoise Machine plays brown, green, pink, and white noise to help you fall asleep, focus, or unwind, with a built-in sleep timer. This build unlocks…"
         }
       ],
       "version": "6.2.6",
       "versionDate": "2026-07-01",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: com.awave.noisemachine\n• Size: 52 MB\n──────────\nNoise Machine plays brown, green, pink, and white noise to help you fall asleep, focus, or unwind, with a built-in sleep timer. This build unlocks…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: 1 (NoiseMachine WidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.awave.noisemachine\n• Size: 52 MB\n──────────\nNoise Machine plays brown, green, pink, and white noise to help you fall asleep, focus, or unwind, with a built-in sleep timer. This build unlocks…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/6892-Noise%20Machine%20-%20Brown,%20White-v6.2.6-riftysipas.ipa",
       "size": 52430931,
       "minOSVersion": "16.0",
@@ -3140,27 +3163,28 @@
     },
     {
       "name": "Pill Fortress",
-      "bundleIdentifier": "com.ristretto.pillfortress.pill-fortress",
-      "bundleID": "com.ristretto.pillfortress.pill-fortress",
+      "bundleIdentifier": "com.ristretto.pillfortress",
+      "bundleID": "com.ristretto.pillfortress",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Tweaks: NetworkBlocker, pillfortressrifty",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.ristretto.pillfortress\n• Size: 104 MB\n──────────\nPill Fortress is a base defense game where you place pills to protect your fortress from waves of viruses. This build unlocks premium features, with cheats accessible through the settings menu.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: NetworkBlocker(adblocker), pillfortressrifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.ristretto.pillfortress\n• Size: 104 MB\n──────────\nPill Fortress is a base defense game where you place pills to protect your fortress from waves of viruses. This build unlocks premium features, with cheats accessible through the settings menu.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/6625.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/6625.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "7.2.1",
+          "buildVersion": "1",
           "date": "2026-06-12",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/6625-Pill%20Fortress-v7.2.1-riftysipas.ipa",
           "size": 103852087,
           "minOSVersion": "14.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.ristretto.pillfortress\n• Size: 104 MB\n──────────\nPill Fortress is a base defense game where you place pills to protect your fortress from waves of viruses. This build unlocks premium features, with…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: NetworkBlocker(adblocker), pillfortressrifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.ristretto.pillfortress\n• Size: 104 MB\n──────────\nPill Fortress is a base defense game where you place pills to protect your fortress from waves of viruses. This build unlocks premium features, with…"
         }
       ],
       "version": "7.2.1",
       "versionDate": "2026-06-12",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.ristretto.pillfortress\n• Size: 104 MB\n──────────\nPill Fortress is a base defense game where you place pills to protect your fortress from waves of viruses. This build unlocks premium features, with…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: NetworkBlocker(adblocker), pillfortressrifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.ristretto.pillfortress\n• Size: 104 MB\n──────────\nPill Fortress is a base defense game where you place pills to protect your fortress from waves of viruses. This build unlocks premium features, with…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/6625-Pill%20Fortress-v7.2.1-riftysipas.ipa",
       "size": 103852087,
       "minOSVersion": "14.0",
@@ -3169,27 +3193,28 @@
     },
     {
       "name": "Inspo",
-      "bundleIdentifier": "com.kmoney.compile.inspo",
-      "bundleID": "com.kmoney.compile.inspo",
+      "bundleIdentifier": "com.kmoney.compile",
+      "bundleID": "com.kmoney.compile",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Inspo is a recipe keeper that pulls recipes from Instagram, TikTok, Facebook, or any website and uses AI to extract ingredients, steps, and…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.1\n• Bundle ID: com.kmoney.compile\n• Size: 100 MB\n──────────\nInspo is a recipe keeper that pulls recipes from Instagram, TikTok, Facebook, or any website and uses AI to extract ingredients, steps, and nutrition facts. This build unlocks the premium subscription.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: 1 (InspoShareExtension)\n• Devices: iPhone · Minimum iOS 15.1\n• Installs as: com.kmoney.compile\n• Size: 100 MB\n──────────\nInspo is a recipe keeper that pulls recipes from Instagram, TikTok, Facebook, or any website and uses AI to extract ingredients, steps, and nutrition facts. This build unlocks the premium subscription.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/6595.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/6595.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "6.0",
+          "buildVersion": "22",
           "date": "2026-06-11",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/6595-Inspo%20-%20AI%20Recipe%20Keeper-v6.0-riftysipas.ipa",
           "size": 100139417,
           "minOSVersion": "15.1",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.1\n• Bundle ID: com.kmoney.compile\n• Size: 100 MB\n──────────\nInspo is a recipe keeper that pulls recipes from Instagram, TikTok, Facebook, or any website and uses AI to extract ingredients, steps, and…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: 1 (InspoShareExtension)\n• Devices: iPhone · Minimum iOS 15.1\n• Installs as: com.kmoney.compile\n• Size: 100 MB\n──────────\nInspo is a recipe keeper that pulls recipes from Instagram, TikTok, Facebook, or any website and uses AI to extract ingredients, steps, and…"
         }
       ],
       "version": "6.0",
       "versionDate": "2026-06-11",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.1\n• Bundle ID: com.kmoney.compile\n• Size: 100 MB\n──────────\nInspo is a recipe keeper that pulls recipes from Instagram, TikTok, Facebook, or any website and uses AI to extract ingredients, steps, and…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: 1 (InspoShareExtension)\n• Devices: iPhone · Minimum iOS 15.1\n• Installs as: com.kmoney.compile\n• Size: 100 MB\n──────────\nInspo is a recipe keeper that pulls recipes from Instagram, TikTok, Facebook, or any website and uses AI to extract ingredients, steps, and…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/6595-Inspo%20-%20AI%20Recipe%20Keeper-v6.0-riftysipas.ipa",
       "size": 100139417,
       "minOSVersion": "15.1",
@@ -3198,27 +3223,28 @@
     },
     {
       "name": "Horoscopes",
-      "bundleIdentifier": "com.rk.horoscope.horoscopes",
-      "bundleID": "com.rk.horoscope.horoscopes",
+      "bundleIdentifier": "com.rk.horoscope",
+      "bundleID": "com.rk.horoscope",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Daily Horoscope - Astrology offers personalized daily horoscopes, birth chart analysis, tarot readings, and palm reading in over 30 languages. This…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 17.6\n• Bundle ID: com.rk.horoscope\n• Size: 98 MB\n──────────\nDaily Horoscope - Astrology offers personalized daily horoscopes, birth chart analysis, tarot readings, and palm reading in over 30 languages. This build unlocks the premium features, and if they don't appear right away, tap Restore to activate them.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: popuprifty, riftysrc\n• Extensions: 1 (Horoscope WidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 17.6\n• Installs as: com.rk.horoscope\n• Size: 98 MB\n──────────\nDaily Horoscope - Astrology offers personalized daily horoscopes, birth chart analysis, tarot readings, and palm reading in over 30 languages. This build unlocks the premium features, and if they don't appear right away, tap Restore to activate them.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/6592.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/6592.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "3.0.2",
+          "buildVersion": "5.6.2",
           "date": "2026-06-10",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/6592-Daily%20Horoscope%20-%20Astrology%21-v3.0.2-riftysipas.ipa",
           "size": 97993552,
           "minOSVersion": "17.6",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 17.6\n• Bundle ID: com.rk.horoscope\n• Size: 98 MB\n──────────\nDaily Horoscope - Astrology offers personalized daily horoscopes, birth chart analysis, tarot readings, and palm reading in over 30 languages. This…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: popuprifty, riftysrc\n• Extensions: 1 (Horoscope WidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 17.6\n• Installs as: com.rk.horoscope\n• Size: 98 MB\n──────────\nDaily Horoscope - Astrology offers personalized daily horoscopes, birth chart analysis, tarot readings, and palm reading in over 30 languages. This…"
         }
       ],
       "version": "3.0.2",
       "versionDate": "2026-06-10",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 17.6\n• Bundle ID: com.rk.horoscope\n• Size: 98 MB\n──────────\nDaily Horoscope - Astrology offers personalized daily horoscopes, birth chart analysis, tarot readings, and palm reading in over 30 languages. This…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: popuprifty, riftysrc\n• Extensions: 1 (Horoscope WidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 17.6\n• Installs as: com.rk.horoscope\n• Size: 98 MB\n──────────\nDaily Horoscope - Astrology offers personalized daily horoscopes, birth chart analysis, tarot readings, and palm reading in over 30 languages. This…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/6592-Daily%20Horoscope%20-%20Astrology%21-v3.0.2-riftysipas.ipa",
       "size": 97993552,
       "minOSVersion": "17.6",
@@ -3227,27 +3253,28 @@
     },
     {
       "name": "Stone Grass",
-      "bundleIdentifier": "com.frph.stonegrass.stone-grass",
-      "bundleID": "com.frph.stonegrass.stone-grass",
+      "bundleIdentifier": "com.frph.stonegrass",
+      "bundleID": "com.frph.stonegrass",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Tweaks: SatellaJailed",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.frph.stonegrass\n• Size: 107 MB\n──────────\nStone Grass is a relaxing lawn mowing game where you cut grass to make neat, tidy lawns. This build adds Satella Jailed to unlock in-app purchases for free, and if purchases don't go through, tap Buy then Cancel in the purchase prompt.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.frph.stonegrass\n• Size: 107 MB\n──────────\nStone Grass is a relaxing lawn mowing game where you cut grass to make neat, tidy lawns. This build adds Satella Jailed to unlock in-app purchases for free, and if purchases don't go through, tap Buy then Cancel in the purchase prompt.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/6530.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/6530.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.36.2",
+          "buildVersion": "673",
           "date": "2026-06-06",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/6530-Stone%20Grass:%20Lawn%20Mower%20Game-v1.36.2-riftysipas.ipa",
           "size": 106731536,
           "minOSVersion": "13.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.frph.stonegrass\n• Size: 107 MB\n──────────\nStone Grass is a relaxing lawn mowing game where you cut grass to make neat, tidy lawns. This build adds Satella Jailed to unlock in-app purchases…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.frph.stonegrass\n• Size: 107 MB\n──────────\nStone Grass is a relaxing lawn mowing game where you cut grass to make neat, tidy lawns. This build adds Satella Jailed to unlock in-app purchases…"
         }
       ],
       "version": "1.36.2",
       "versionDate": "2026-06-06",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.frph.stonegrass\n• Size: 107 MB\n──────────\nStone Grass is a relaxing lawn mowing game where you cut grass to make neat, tidy lawns. This build adds Satella Jailed to unlock in-app purchases…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.frph.stonegrass\n• Size: 107 MB\n──────────\nStone Grass is a relaxing lawn mowing game where you cut grass to make neat, tidy lawns. This build adds Satella Jailed to unlock in-app purchases…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/6530-Stone%20Grass:%20Lawn%20Mower%20Game-v1.36.2-riftysipas.ipa",
       "size": 106731536,
       "minOSVersion": "13.0",
@@ -3256,27 +3283,28 @@
     },
     {
       "name": "Moody",
-      "bundleIdentifier": "com.tbd.Moody.variant",
-      "bundleID": "com.tbd.Moody.variant",
+      "bundleIdentifier": "com.tbd.Moody",
+      "bundleID": "com.tbd.Moody",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Moody is a mood tracker and private journal that lets you log how you feel with a few taps, tagging activities, triggers, and weather, with optional…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: com.tbd.Moody\n• Size: 70 MB\n──────────\nMoody is a mood tracker and private journal that lets you log how you feel with a few taps, tagging activities, triggers, and weather, with optional notes and photos. This build unlocks the premium features.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.tbd.Moody\n• Size: 70 MB\n──────────\nMoody is a mood tracker and private journal that lets you log how you feel with a few taps, tagging activities, triggers, and weather, with optional notes and photos. This build unlocks the premium features.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/6490.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/6490.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "2.0.3",
+          "buildVersion": "50",
           "date": "2026-06-06",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/6490-Moody:%20Mood%20Tracker%20&%20Journal-v2.0.3-riftysipas.ipa",
           "size": 70455884,
           "minOSVersion": "16.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: com.tbd.Moody\n• Size: 70 MB\n──────────\nMoody is a mood tracker and private journal that lets you log how you feel with a few taps, tagging activities, triggers, and weather, with optional…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.tbd.Moody\n• Size: 70 MB\n──────────\nMoody is a mood tracker and private journal that lets you log how you feel with a few taps, tagging activities, triggers, and weather, with optional…"
         }
       ],
       "version": "2.0.3",
       "versionDate": "2026-06-06",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: com.tbd.Moody\n• Size: 70 MB\n──────────\nMoody is a mood tracker and private journal that lets you log how you feel with a few taps, tagging activities, triggers, and weather, with optional…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.0\n• Installs as: com.tbd.Moody\n• Size: 70 MB\n──────────\nMoody is a mood tracker and private journal that lets you log how you feel with a few taps, tagging activities, triggers, and weather, with optional…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/6490-Moody:%20Mood%20Tracker%20&%20Journal-v2.0.3-riftysipas.ipa",
       "size": 70455884,
       "minOSVersion": "16.0",
@@ -3285,27 +3313,28 @@
     },
     {
       "name": "Stress Ball",
-      "bundleIdentifier": "app.kmoney.soothe.stress-ball",
-      "bundleID": "app.kmoney.soothe.stress-ball",
+      "bundleIdentifier": "app.kmoney.soothe",
+      "bundleID": "app.kmoney.soothe",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Stress Ball is an anxiety relief app that guides you through calming exercises, fidgets, and videos to help clear your mind. This build unlocks the…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: app.kmoney.soothe\n• Size: 104 MB\n──────────\nStress Ball is an anxiety relief app that guides you through calming exercises, fidgets, and videos to help clear your mind. This build unlocks the premium subscription features.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: none\n• Devices: iPhone · Minimum iOS 13.0\n• Installs as: app.kmoney.soothe\n• Size: 104 MB\n──────────\nStress Ball is an anxiety relief app that guides you through calming exercises, fidgets, and videos to help clear your mind. This build unlocks the premium subscription features.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/6452.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/6452.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "16.1",
+          "buildVersion": "2",
           "date": "2026-06-02",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/6452-Stress%20Ball%20-%20Anxiety%20Relief-v16.1-riftysipas.ipa",
           "size": 103574698,
           "minOSVersion": "13.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: app.kmoney.soothe\n• Size: 104 MB\n──────────\nStress Ball is an anxiety relief app that guides you through calming exercises, fidgets, and videos to help clear your mind. This build unlocks the…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: none\n• Devices: iPhone · Minimum iOS 13.0\n• Installs as: app.kmoney.soothe\n• Size: 104 MB\n──────────\nStress Ball is an anxiety relief app that guides you through calming exercises, fidgets, and videos to help clear your mind. This build unlocks the…"
         }
       ],
       "version": "16.1",
       "versionDate": "2026-06-02",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: app.kmoney.soothe\n• Size: 104 MB\n──────────\nStress Ball is an anxiety relief app that guides you through calming exercises, fidgets, and videos to help clear your mind. This build unlocks the…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: none\n• Devices: iPhone · Minimum iOS 13.0\n• Installs as: app.kmoney.soothe\n• Size: 104 MB\n──────────\nStress Ball is an anxiety relief app that guides you through calming exercises, fidgets, and videos to help clear your mind. This build unlocks the…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/6452-Stress%20Ball%20-%20Anxiety%20Relief-v16.1-riftysipas.ipa",
       "size": 103574698,
       "minOSVersion": "13.0",
@@ -3314,27 +3343,28 @@
     },
     {
       "name": "Turboprop Flight Simulator",
-      "bundleIdentifier": "com.AXgamesoft.TurbopropFS.turboprop-flight-simulator",
-      "bundleID": "com.AXgamesoft.TurbopropFS.turboprop-flight-simulator",
+      "bundleIdentifier": "com.AXgamesoft.TurbopropFS",
+      "bundleID": "com.AXgamesoft.TurbopropFS",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Tweaks: riftysTBPFS",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.AXgamesoft.TurbopropFS\n• Size: 94 MB\n──────────\nA 3D flight simulator where you pilot modern turboprop aircraft and drive ground vehicles. This build unlocks unlimited credits so you can buy planes and upgrades without grinding.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: fixipa1, fixipa2, popuprifty, riftysTBPFS\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.AXgamesoft.TurbopropFS\n• Size: 94 MB\n──────────\nA 3D flight simulator where you pilot modern turboprop aircraft and drive ground vehicles. This build unlocks unlimited credits so you can buy planes and upgrades without grinding.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/6387.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/6387.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.34.3",
+          "buildVersion": "43",
           "date": "2026-05-28",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/6387-Turboprop%20Flight%20Simulator-v1.34.3-riftysipas.ipa",
           "size": 94110533,
           "minOSVersion": "13.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.AXgamesoft.TurbopropFS\n• Size: 94 MB\n──────────\nA 3D flight simulator where you pilot modern turboprop aircraft and drive ground vehicles. This build unlocks unlimited credits so you can buy…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: fixipa1, fixipa2, popuprifty, riftysTBPFS\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.AXgamesoft.TurbopropFS\n• Size: 94 MB\n──────────\nA 3D flight simulator where you pilot modern turboprop aircraft and drive ground vehicles. This build unlocks unlimited credits so you can buy…"
         }
       ],
       "version": "1.34.3",
       "versionDate": "2026-05-28",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.AXgamesoft.TurbopropFS\n• Size: 94 MB\n──────────\nA 3D flight simulator where you pilot modern turboprop aircraft and drive ground vehicles. This build unlocks unlimited credits so you can buy…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: fixipa1, fixipa2, popuprifty, riftysTBPFS\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.AXgamesoft.TurbopropFS\n• Size: 94 MB\n──────────\nA 3D flight simulator where you pilot modern turboprop aircraft and drive ground vehicles. This build unlocks unlimited credits so you can buy…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/6387-Turboprop%20Flight%20Simulator-v1.34.3-riftysipas.ipa",
       "size": 94110533,
       "minOSVersion": "13.0",
@@ -3343,27 +3373,28 @@
     },
     {
       "name": "SleepMaster",
-      "bundleIdentifier": "app.sleepmaster.variant",
-      "bundleID": "app.sleepmaster.variant",
+      "bundleIdentifier": "app.sleepmaster",
+      "bundleID": "app.sleepmaster",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "SleepMaster is a sleep aid app that plays white noise and relaxing sounds to help you drift off and stay asleep. This build unlocks the premium…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.4\n• Bundle ID: app.sleepmaster\n• Size: 32 MB\n──────────\nSleepMaster is a sleep aid app that plays white noise and relaxing sounds to help you drift off and stay asleep. This build unlocks the premium features, so you can use the full sound library without a subscription.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, fixipa1, fixipa2, popuprifty\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.4\n• Installs as: app.sleepmaster\n• Size: 32 MB\n──────────\nSleepMaster is a sleep aid app that plays white noise and relaxing sounds to help you drift off and stay asleep. This build unlocks the premium features, so you can use the full sound library without a subscription.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/6223.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/6223.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "2.7.7",
+          "buildVersion": "20260517",
           "date": "2026-05-18",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/6223-Sleep%20Sounds%20-%20SleepMaster-v2.7.7-riftysipas.ipa",
           "size": 32223476,
           "minOSVersion": "16.4",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.4\n• Bundle ID: app.sleepmaster\n• Size: 32 MB\n──────────\nSleepMaster is a sleep aid app that plays white noise and relaxing sounds to help you drift off and stay asleep. This build unlocks the premium…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, fixipa1, fixipa2, popuprifty\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.4\n• Installs as: app.sleepmaster\n• Size: 32 MB\n──────────\nSleepMaster is a sleep aid app that plays white noise and relaxing sounds to help you drift off and stay asleep. This build unlocks the premium…"
         }
       ],
       "version": "2.7.7",
       "versionDate": "2026-05-18",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.4\n• Bundle ID: app.sleepmaster\n• Size: 32 MB\n──────────\nSleepMaster is a sleep aid app that plays white noise and relaxing sounds to help you drift off and stay asleep. This build unlocks the premium…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, fixipa1, fixipa2, popuprifty\n• Extensions: none\n• Devices: iPhone · Minimum iOS 16.4\n• Installs as: app.sleepmaster\n• Size: 32 MB\n──────────\nSleepMaster is a sleep aid app that plays white noise and relaxing sounds to help you drift off and stay asleep. This build unlocks the premium…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/6223-Sleep%20Sounds%20-%20SleepMaster-v2.7.7-riftysipas.ipa",
       "size": 32223476,
       "minOSVersion": "16.4",
@@ -3372,27 +3403,28 @@
     },
     {
       "name": "Sling Drift",
-      "bundleIdentifier": "com.rubygames.slingdrift.sling-drift",
-      "bundleID": "com.rubygames.slingdrift.sling-drift",
+      "bundleIdentifier": "com.rubygames.slingdrift",
+      "bundleID": "com.rubygames.slingdrift",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Sling Drift is a one-touch driving game where you sling your car around corners and dodge obstacles on twisting courses. This build unlocks free…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.rubygames.slingdrift\n• Size: 67 MB\n──────────\nSling Drift is a one-touch driving game where you sling your car around corners and dodge obstacles on twisting courses. This build unlocks free in-app purchases.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: fixipa1, fixipa2, popuprifty, slingdrift-rifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.rubygames.slingdrift\n• Size: 67 MB\n──────────\nSling Drift is a one-touch driving game where you sling your car around corners and dodge obstacles on twisting courses. This build unlocks free in-app purchases.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/6132.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/6132.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "5.12.1",
+          "buildVersion": "51",
           "date": "2026-05-13",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/6132-Sling%20Drift-v5.12.1-riftysipas.ipa",
           "size": 66946539,
           "minOSVersion": "15.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.rubygames.slingdrift\n• Size: 67 MB\n──────────\nSling Drift is a one-touch driving game where you sling your car around corners and dodge obstacles on twisting courses. This build unlocks free…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: fixipa1, fixipa2, popuprifty, slingdrift-rifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.rubygames.slingdrift\n• Size: 67 MB\n──────────\nSling Drift is a one-touch driving game where you sling your car around corners and dodge obstacles on twisting courses. This build unlocks free…"
         }
       ],
       "version": "5.12.1",
       "versionDate": "2026-05-13",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: com.rubygames.slingdrift\n• Size: 67 MB\n──────────\nSling Drift is a one-touch driving game where you sling your car around corners and dodge obstacles on twisting courses. This build unlocks free…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: fixipa1, fixipa2, popuprifty, slingdrift-rifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.rubygames.slingdrift\n• Size: 67 MB\n──────────\nSling Drift is a one-touch driving game where you sling your car around corners and dodge obstacles on twisting courses. This build unlocks free…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/6132-Sling%20Drift-v5.12.1-riftysipas.ipa",
       "size": 66946539,
       "minOSVersion": "15.0",
@@ -3401,27 +3433,28 @@
     },
     {
       "name": "Music Player",
-      "bundleIdentifier": "com.dylancompanjen.musio.music-player",
-      "bundleID": "com.dylancompanjen.musio.music-player",
+      "bundleIdentifier": "com.dylancompanjen.musio",
+      "bundleID": "com.dylancompanjen.musio",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "InMusic is a music streaming app for browsing ready-made playlists and building your own. This build has the premium features unlocked.",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.dylancompanjen.musio\n• Size: 12 MB\n──────────\nInMusic is a music streaming app for browsing ready-made playlists and building your own. This build has the premium features unlocked.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: none\n• Devices: iPhone · Minimum iOS 13.0\n• Installs as: com.dylancompanjen.musio\n• Size: 12 MB\n──────────\nInMusic is a music streaming app for browsing ready-made playlists and building your own. This build has the premium features unlocked.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/6018.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/6018.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.19.1",
+          "buildVersion": "120",
           "date": "2026-05-06",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/6018-Music%20Player%20%E2%80%A3-v1.19.1-riftysipas.ipa",
           "size": 12056487,
           "minOSVersion": "13.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.dylancompanjen.musio\n• Size: 12 MB\n──────────\nInMusic is a music streaming app for browsing ready-made playlists and building your own. This build has the premium features unlocked."
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: none\n• Devices: iPhone · Minimum iOS 13.0\n• Installs as: com.dylancompanjen.musio\n• Size: 12 MB\n──────────\nInMusic is a music streaming app for browsing ready-made playlists and building your own. This build has the premium features unlocked."
         }
       ],
       "version": "1.19.1",
       "versionDate": "2026-05-06",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.dylancompanjen.musio\n• Size: 12 MB\n──────────\nInMusic is a music streaming app for browsing ready-made playlists and building your own. This build has the premium features unlocked.",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: none\n• Devices: iPhone · Minimum iOS 13.0\n• Installs as: com.dylancompanjen.musio\n• Size: 12 MB\n──────────\nInMusic is a music streaming app for browsing ready-made playlists and building your own. This build has the premium features unlocked.",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/6018-Music%20Player%20%E2%80%A3-v1.19.1-riftysipas.ipa",
       "size": 12056487,
       "minOSVersion": "13.0",
@@ -3430,27 +3463,28 @@
     },
     {
       "name": "Climbah",
-      "bundleIdentifier": "com.limitnil.climbah.variant",
-      "bundleID": "com.limitnil.climbah.variant",
+      "bundleIdentifier": "com.limitnil.climbah",
+      "bundleID": "com.limitnil.climbah",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Climbah is an AI climbing coach that builds personalized training plans for bouldering, redpoint projects, and competition prep. This build unlocks…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.limitnil.climbah\n• Size: 36 MB\n──────────\nClimbah is an AI climbing coach that builds personalized training plans for bouldering, redpoint projects, and competition prep. This build unlocks the premium tier, giving you the full plan and coaching features without a subscription.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.limitnil.climbah\n• Size: 36 MB\n──────────\nClimbah is an AI climbing coach that builds personalized training plans for bouldering, redpoint projects, and competition prep. This build unlocks the premium tier, giving you the full plan and coaching features without a subscription.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/5914.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/5914.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.4.4",
+          "buildVersion": "15",
           "date": "2026-04-27",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/5914-Climbah:%20Bouldering%20&%20Climb%20AI-v1.4.4-riftysipas.ipa",
           "size": 36467555,
           "minOSVersion": "13.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.limitnil.climbah\n• Size: 36 MB\n──────────\nClimbah is an AI climbing coach that builds personalized training plans for bouldering, redpoint projects, and competition prep. This build unlocks…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.limitnil.climbah\n• Size: 36 MB\n──────────\nClimbah is an AI climbing coach that builds personalized training plans for bouldering, redpoint projects, and competition prep. This build unlocks…"
         }
       ],
       "version": "1.4.4",
       "versionDate": "2026-04-27",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.limitnil.climbah\n• Size: 36 MB\n──────────\nClimbah is an AI climbing coach that builds personalized training plans for bouldering, redpoint projects, and competition prep. This build unlocks…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.limitnil.climbah\n• Size: 36 MB\n──────────\nClimbah is an AI climbing coach that builds personalized training plans for bouldering, redpoint projects, and competition prep. This build unlocks…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/5914-Climbah:%20Bouldering%20&%20Climb%20AI-v1.4.4-riftysipas.ipa",
       "size": 36467555,
       "minOSVersion": "13.0",
@@ -3459,27 +3493,28 @@
     },
     {
       "name": "Academia",
-      "bundleIdentifier": "edu.academia.academia.variant",
-      "bundleID": "edu.academia.academia.variant",
+      "bundleIdentifier": "edu.academia.academia",
+      "bundleID": "edu.academia.academia",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Tweaks: riftysacademia",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 12.0\n• Bundle ID: edu.academia.academia\n• Size: 25 MB\n──────────\nAcademia is a research app for discovering, reading, and saving open access papers and connecting with other scholars. This build unlocks premium features, though analytics may log you out.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: riftysacademia\n• Extensions: 1 (AcademiaNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: edu.academia.academia\n• Size: 25 MB\n──────────\nAcademia is a research app for discovering, reading, and saving open access papers and connecting with other scholars. This build unlocks premium features, though analytics may log you out.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/5887.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/5887.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.78",
+          "buildVersion": "495",
           "date": "2026-04-25",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/5887-Academia.edu-v1.78-riftysipas.ipa",
           "size": 24592371,
           "minOSVersion": "12.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 12.0\n• Bundle ID: edu.academia.academia\n• Size: 25 MB\n──────────\nAcademia is a research app for discovering, reading, and saving open access papers and connecting with other scholars. This build unlocks premium…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: riftysacademia\n• Extensions: 1 (AcademiaNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: edu.academia.academia\n• Size: 25 MB\n──────────\nAcademia is a research app for discovering, reading, and saving open access papers and connecting with other scholars. This build unlocks premium…"
         }
       ],
       "version": "1.78",
       "versionDate": "2026-04-25",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 12.0\n• Bundle ID: edu.academia.academia\n• Size: 25 MB\n──────────\nAcademia is a research app for discovering, reading, and saving open access papers and connecting with other scholars. This build unlocks premium…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: riftysacademia\n• Extensions: 1 (AcademiaNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: edu.academia.academia\n• Size: 25 MB\n──────────\nAcademia is a research app for discovering, reading, and saving open access papers and connecting with other scholars. This build unlocks premium…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/5887-Academia.edu-v1.78-riftysipas.ipa",
       "size": 24592371,
       "minOSVersion": "12.0",
@@ -3488,27 +3523,28 @@
     },
     {
       "name": "Train Simulator",
-      "bundleIdentifier": "train.railroad.climb.simulator.variant",
-      "bundleID": "train.railroad.climb.simulator.variant",
+      "bundleIdentifier": "train.railroad.climb.simulator",
+      "bundleID": "train.railroad.climb.simulator",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Tweaks: SatellaJailed",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: train.railroad.climb.simulator\n• Size: 162 MB\n──────────\nTrain Simulator is a 2D train driving game where you run routes and try to revive struggling regional transport networks. This build adds Satella Jailed to unlock in-app purchases for free, and if the purchase prompt stalls, tap Buy then Cancel to trigger the unlock.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed, fixipa1, fixipa2, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: train.railroad.climb.simulator\n• Size: 162 MB\n──────────\nTrain Simulator is a 2D train driving game where you run routes and try to revive struggling regional transport networks. This build adds Satella Jailed to unlock in-app purchases for free, and if the purchase prompt stalls, tap Buy then Cancel to trigger the unlock.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/5879.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/5879.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "0.7.6",
+          "buildVersion": "0",
           "date": "2026-04-24",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/5879-Train%20Simulator:%20Railroad%20Game-v0.7.6-riftysipas.ipa",
           "size": 162313431,
           "minOSVersion": "15.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: train.railroad.climb.simulator\n• Size: 162 MB\n──────────\nTrain Simulator is a 2D train driving game where you run routes and try to revive struggling regional transport networks. This build adds Satella…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed, fixipa1, fixipa2, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: train.railroad.climb.simulator\n• Size: 162 MB\n──────────\nTrain Simulator is a 2D train driving game where you run routes and try to revive struggling regional transport networks. This build adds Satella…"
         }
       ],
       "version": "0.7.6",
       "versionDate": "2026-04-24",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: train.railroad.climb.simulator\n• Size: 162 MB\n──────────\nTrain Simulator is a 2D train driving game where you run routes and try to revive struggling regional transport networks. This build adds Satella…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed, fixipa1, fixipa2, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: train.railroad.climb.simulator\n• Size: 162 MB\n──────────\nTrain Simulator is a 2D train driving game where you run routes and try to revive struggling regional transport networks. This build adds Satella…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/5879-Train%20Simulator:%20Railroad%20Game-v0.7.6-riftysipas.ipa",
       "size": 162313431,
       "minOSVersion": "15.0",
@@ -3517,27 +3553,28 @@
     },
     {
       "name": "neurolist",
-      "bundleIdentifier": "neurolist.app.neurolist.variant",
-      "bundleID": "neurolist.app.neurolist.variant",
+      "bundleIdentifier": "neurolist.app.neurolist",
+      "bundleID": "neurolist.app.neurolist",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "neurolist is an AI planner for neurodivergent people that estimates how long a task will take, sorts it into a category, and breaks it into…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: neurolist.app.neurolist\n• Size: 37 MB\n──────────\nneurolist is an AI planner for neurodivergent people that estimates how long a task will take, sorts it into a category, and breaks it into manageable steps with magic subtasks. This build unlocks the premium subscription.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: 1 (OneSignalNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: neurolist.app.neurolist\n• Size: 37 MB\n──────────\nneurolist is an AI planner for neurodivergent people that estimates how long a task will take, sorts it into a category, and breaks it into manageable steps with magic subtasks. This build unlocks the premium subscription.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/5826.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/5826.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.5.60",
+          "buildVersion": "80",
           "date": "2026-04-21",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/5826-neurolist:%20AI%20Planner%20for%20ADHD-v1.5.60-riftysipas.ipa",
           "size": 37389196,
           "minOSVersion": "14.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: neurolist.app.neurolist\n• Size: 37 MB\n──────────\nneurolist is an AI planner for neurodivergent people that estimates how long a task will take, sorts it into a category, and breaks it into…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: 1 (OneSignalNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: neurolist.app.neurolist\n• Size: 37 MB\n──────────\nneurolist is an AI planner for neurodivergent people that estimates how long a task will take, sorts it into a category, and breaks it into…"
         }
       ],
       "version": "1.5.60",
       "versionDate": "2026-04-21",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: neurolist.app.neurolist\n• Size: 37 MB\n──────────\nneurolist is an AI planner for neurodivergent people that estimates how long a task will take, sorts it into a category, and breaks it into…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: 1 (OneSignalNotificationServiceExtension)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: neurolist.app.neurolist\n• Size: 37 MB\n──────────\nneurolist is an AI planner for neurodivergent people that estimates how long a task will take, sorts it into a category, and breaks it into…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/5826-neurolist:%20AI%20Planner%20for%20ADHD-v1.5.60-riftysipas.ipa",
       "size": 37389196,
       "minOSVersion": "14.0",
@@ -3546,27 +3583,28 @@
     },
     {
       "name": "Wedsly Planning",
-      "bundleIdentifier": "com.wedbox.planning.wedsly",
-      "bundleID": "com.wedbox.planning.wedsly",
+      "bundleIdentifier": "com.wedbox.planning",
+      "bundleID": "com.wedbox.planning",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Wedsly is a wedding planning app for organizing tasks, guests, and budgets in one place. This build unlocks the premium features.",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.6\n• Bundle ID: com.wedbox.planning\n• Size: 63 MB\n──────────\nWedsly is a wedding planning app for organizing tasks, guests, and budgets in one place. This build unlocks the premium features.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.6\n• Installs as: com.wedbox.planning\n• Size: 63 MB\n──────────\nWedsly is a wedding planning app for organizing tasks, guests, and budgets in one place. This build unlocks the premium features.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/5689.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/5689.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "3.7.0",
+          "buildVersion": "101206",
           "date": "2026-04-14",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/5689-Wedding%20Planner%20by%20Wedsly-v3.7.0-riftysipas.ipa",
           "size": 63195413,
           "minOSVersion": "16.6",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.6\n• Bundle ID: com.wedbox.planning\n• Size: 63 MB\n──────────\nWedsly is a wedding planning app for organizing tasks, guests, and budgets in one place. This build unlocks the premium features."
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.6\n• Installs as: com.wedbox.planning\n• Size: 63 MB\n──────────\nWedsly is a wedding planning app for organizing tasks, guests, and budgets in one place. This build unlocks the premium features."
         }
       ],
       "version": "3.7.0",
       "versionDate": "2026-04-14",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.6\n• Bundle ID: com.wedbox.planning\n• Size: 63 MB\n──────────\nWedsly is a wedding planning app for organizing tasks, guests, and budgets in one place. This build unlocks the premium features.",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.6\n• Installs as: com.wedbox.planning\n• Size: 63 MB\n──────────\nWedsly is a wedding planning app for organizing tasks, guests, and budgets in one place. This build unlocks the premium features.",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/5689-Wedding%20Planner%20by%20Wedsly-v3.7.0-riftysipas.ipa",
       "size": 63195413,
       "minOSVersion": "16.6",
@@ -3575,27 +3613,28 @@
     },
     {
       "name": "Quizard",
-      "bundleIdentifier": "org.reactjs.native.example.QuizardAI.quizard",
-      "bundleID": "org.reactjs.native.example.QuizardAI.quizard",
+      "bundleIdentifier": "org.reactjs.native.example.QuizardAI",
+      "bundleID": "org.reactjs.native.example.QuizardAI",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Quizard is a homework helper that uses AI to answer questions and explain problems across subjects, including math. This build has the subscription…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: org.reactjs.native.example.QuizardAI\n• Size: 42 MB\n──────────\nQuizard is a homework helper that uses AI to answer questions and explain problems across subjects, including math. This build has the subscription unlocked, so the paid features are available without a purchase.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: autoRevenuecat, fixipa1, fixipa2, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: org.reactjs.native.example.QuizardAI\n• Size: 42 MB\n──────────\nQuizard is a homework helper that uses AI to answer questions and explain problems across subjects, including math. This build has the subscription unlocked, so the paid features are available without a purchase.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/5712.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/5712.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.19.1",
+          "buildVersion": "1",
           "date": "2026-04-14",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/5712-Quizard%20AI:%20Homework%20Helper-v1.19.1-riftysipas.ipa",
           "size": 41732882,
           "minOSVersion": "16.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: org.reactjs.native.example.QuizardAI\n• Size: 42 MB\n──────────\nQuizard is a homework helper that uses AI to answer questions and explain problems across subjects, including math. This build has the subscription…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: autoRevenuecat, fixipa1, fixipa2, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: org.reactjs.native.example.QuizardAI\n• Size: 42 MB\n──────────\nQuizard is a homework helper that uses AI to answer questions and explain problems across subjects, including math. This build has the subscription…"
         }
       ],
       "version": "1.19.1",
       "versionDate": "2026-04-14",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.0\n• Bundle ID: org.reactjs.native.example.QuizardAI\n• Size: 42 MB\n──────────\nQuizard is a homework helper that uses AI to answer questions and explain problems across subjects, including math. This build has the subscription…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: autoRevenuecat, fixipa1, fixipa2, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: org.reactjs.native.example.QuizardAI\n• Size: 42 MB\n──────────\nQuizard is a homework helper that uses AI to answer questions and explain problems across subjects, including math. This build has the subscription…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/5712-Quizard%20AI:%20Homework%20Helper-v1.19.1-riftysipas.ipa",
       "size": 41732882,
       "minOSVersion": "16.0",
@@ -3604,27 +3643,28 @@
     },
     {
       "name": "Sunrise Fast",
-      "bundleIdentifier": "io.arborapps.Fasting.sunrise-fast",
-      "bundleID": "io.arborapps.Fasting.sunrise-fast",
+      "bundleIdentifier": "io.arborapps.Fasting",
+      "bundleID": "io.arborapps.Fasting",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Sunrise Fasting is an intermittent fasting tracker that helps you log fasts, build habits, and follow your progress over time. This build unlocks…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.6\n• Bundle ID: io.arborapps.Fasting\n• Size: 22 MB\n──────────\nSunrise Fasting is an intermittent fasting tracker that helps you log fasts, build habits, and follow your progress over time. This build unlocks the premium subscription features.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: 1 (FastingWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.6\n• Installs as: io.arborapps.Fasting\n• Size: 22 MB\n──────────\nSunrise Fasting is an intermittent fasting tracker that helps you log fasts, build habits, and follow your progress over time. This build unlocks the premium subscription features.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/5517.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/5517.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "2026.2",
+          "buildVersion": "200",
           "date": "2026-04-02",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/5517-Sunrise%20-%20Intermittent%20Fasting-v2026.2-riftysipas.ipa",
           "size": 21788624,
           "minOSVersion": "16.6",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.6\n• Bundle ID: io.arborapps.Fasting\n• Size: 22 MB\n──────────\nSunrise Fasting is an intermittent fasting tracker that helps you log fasts, build habits, and follow your progress over time. This build unlocks…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: 1 (FastingWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.6\n• Installs as: io.arborapps.Fasting\n• Size: 22 MB\n──────────\nSunrise Fasting is an intermittent fasting tracker that helps you log fasts, build habits, and follow your progress over time. This build unlocks…"
         }
       ],
       "version": "2026.2",
       "versionDate": "2026-04-02",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 16.6\n• Bundle ID: io.arborapps.Fasting\n• Size: 22 MB\n──────────\nSunrise Fasting is an intermittent fasting tracker that helps you log fasts, build habits, and follow your progress over time. This build unlocks…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: 1 (FastingWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.6\n• Installs as: io.arborapps.Fasting\n• Size: 22 MB\n──────────\nSunrise Fasting is an intermittent fasting tracker that helps you log fasts, build habits, and follow your progress over time. This build unlocks…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/5517-Sunrise%20-%20Intermittent%20Fasting-v2026.2-riftysipas.ipa",
       "size": 21788624,
       "minOSVersion": "16.6",
@@ -3633,27 +3673,28 @@
     },
     {
       "name": "Brainbuddy",
-      "bundleIdentifier": "com.ausappstudio.brainbuddy.variant",
-      "bundleID": "com.ausappstudio.brainbuddy.variant",
+      "bundleIdentifier": "com.ausappstudio.brainbuddy",
+      "bundleID": "com.ausappstudio.brainbuddy",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Brainbuddy is a habit-rewiring app that uses a neuroscience-based approach to help you cut back on unwanted digital habits and screen time. This…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.ausappstudio.brainbuddy\n• Size: 59 MB\n──────────\nBrainbuddy is a habit-rewiring app that uses a neuroscience-based approach to help you cut back on unwanted digital habits and screen time. This build unlocks the premium features, and you'll need to restart the app at the purchase page and create an account through the login page.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: 5 (Brainbuddy Filter, ContentBlockerExtension, NewWidgetExtension…)\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.ausappstudio.brainbuddy\n• Size: 59 MB\n──────────\nBrainbuddy is a habit-rewiring app that uses a neuroscience-based approach to help you cut back on unwanted digital habits and screen time. This build unlocks the premium features, and you'll need to restart the app at the purchase page and create an account through the login page.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/5242.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/5242.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "365",
+          "buildVersion": "100",
           "date": "2026-03-19",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/5242-Brainbuddy:%20Quit%20Porn%20Now-v365-riftysipas.ipa",
           "size": 59472047,
           "minOSVersion": "13.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.ausappstudio.brainbuddy\n• Size: 59 MB\n──────────\nBrainbuddy is a habit-rewiring app that uses a neuroscience-based approach to help you cut back on unwanted digital habits and screen time. This…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: 5 (Brainbuddy Filter, ContentBlockerExtension, NewWidgetExtension…)\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.ausappstudio.brainbuddy\n• Size: 59 MB\n──────────\nBrainbuddy is a habit-rewiring app that uses a neuroscience-based approach to help you cut back on unwanted digital habits and screen time. This…"
         }
       ],
       "version": "365",
       "versionDate": "2026-03-19",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.ausappstudio.brainbuddy\n• Size: 59 MB\n──────────\nBrainbuddy is a habit-rewiring app that uses a neuroscience-based approach to help you cut back on unwanted digital habits and screen time. This…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: 5 (Brainbuddy Filter, ContentBlockerExtension, NewWidgetExtension…)\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.ausappstudio.brainbuddy\n• Size: 59 MB\n──────────\nBrainbuddy is a habit-rewiring app that uses a neuroscience-based approach to help you cut back on unwanted digital habits and screen time. This…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/5242-Brainbuddy:%20Quit%20Porn%20Now-v365-riftysipas.ipa",
       "size": 59472047,
       "minOSVersion": "13.0",
@@ -3662,27 +3703,28 @@
     },
     {
       "name": "RoutineFlow",
-      "bundleIdentifier": "app.routineflow.routineflow.variant",
-      "bundleID": "app.routineflow.routineflow.variant",
+      "bundleIdentifier": "app.routineflow.routineflow",
+      "bundleID": "app.routineflow.routineflow",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "RoutineFlow is a routine-building app that helps you structure your day step by step, aimed at people with ADHD and procrastination struggles. This…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: app.routineflow.routineflow\n• Size: 37 MB\n──────────\nRoutineFlow is a routine-building app that helps you structure your day step by step, aimed at people with ADHD and procrastination struggles. This build unlocks the premium subscription, and you may need to restart the app if it doesn't unlock right away.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: 2 (HomeWidgetExtensionExtension, liveactivityExtension)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: app.routineflow.routineflow\n• Size: 37 MB\n──────────\nRoutineFlow is a routine-building app that helps you structure your day step by step, aimed at people with ADHD and procrastination struggles. This build unlocks the premium subscription, and you may need to restart the app if it doesn't unlock right away.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/5000.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/5000.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.0.7",
+          "buildVersion": "177",
           "date": "2026-03-04",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/5000-RoutineFlow:%20Guided%20Routines-v1.0.7-riftysipas.ipa",
           "size": 36718436,
           "minOSVersion": "14.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: app.routineflow.routineflow\n• Size: 37 MB\n──────────\nRoutineFlow is a routine-building app that helps you structure your day step by step, aimed at people with ADHD and procrastination struggles. This…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: 2 (HomeWidgetExtensionExtension, liveactivityExtension)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: app.routineflow.routineflow\n• Size: 37 MB\n──────────\nRoutineFlow is a routine-building app that helps you structure your day step by step, aimed at people with ADHD and procrastination struggles. This…"
         }
       ],
       "version": "1.0.7",
       "versionDate": "2026-03-04",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: app.routineflow.routineflow\n• Size: 37 MB\n──────────\nRoutineFlow is a routine-building app that helps you structure your day step by step, aimed at people with ADHD and procrastination struggles. This…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: 2 (HomeWidgetExtensionExtension, liveactivityExtension)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: app.routineflow.routineflow\n• Size: 37 MB\n──────────\nRoutineFlow is a routine-building app that helps you structure your day step by step, aimed at people with ADHD and procrastination struggles. This…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/5000-RoutineFlow:%20Guided%20Routines-v1.0.7-riftysipas.ipa",
       "size": 36718436,
       "minOSVersion": "14.0",
@@ -3691,27 +3733,28 @@
     },
     {
       "name": "Plesso",
-      "bundleIdentifier": "com.alexdudar.plesso.variant",
-      "bundleID": "com.alexdudar.plesso.variant",
+      "bundleIdentifier": "com.alexdudar.plesso",
+      "bundleID": "com.alexdudar.plesso",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Plesso is a mental health companion app offering guided audio sessions, reflective journaling, breathing exercises, affirmations, and mood tracking…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.1\n• Bundle ID: com.alexdudar.plesso\n• Size: 43 MB\n──────────\nPlesso is a mental health companion app offering guided audio sessions, reflective journaling, breathing exercises, affirmations, and mood tracking to help you build emotional intelligence and manage stress. This build unlocks the premium subscription features.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: none\n• Devices: iPhone · Minimum iOS 15.1\n• Installs as: com.alexdudar.plesso\n• Size: 43 MB\n──────────\nPlesso is a mental health companion app offering guided audio sessions, reflective journaling, breathing exercises, affirmations, and mood tracking to help you build emotional intelligence and manage stress. This build unlocks the premium subscription features.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/4983.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/4983.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.8.1",
+          "buildVersion": "72",
           "date": "2026-03-03",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/4983-Plesso:%20emotional%20intelligence-v1.8.1-riftysipas.ipa",
           "size": 43293941,
           "minOSVersion": "15.1",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.1\n• Bundle ID: com.alexdudar.plesso\n• Size: 43 MB\n──────────\nPlesso is a mental health companion app offering guided audio sessions, reflective journaling, breathing exercises, affirmations, and mood tracking…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: none\n• Devices: iPhone · Minimum iOS 15.1\n• Installs as: com.alexdudar.plesso\n• Size: 43 MB\n──────────\nPlesso is a mental health companion app offering guided audio sessions, reflective journaling, breathing exercises, affirmations, and mood tracking…"
         }
       ],
       "version": "1.8.1",
       "versionDate": "2026-03-03",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.1\n• Bundle ID: com.alexdudar.plesso\n• Size: 43 MB\n──────────\nPlesso is a mental health companion app offering guided audio sessions, reflective journaling, breathing exercises, affirmations, and mood tracking…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: none\n• Devices: iPhone · Minimum iOS 15.1\n• Installs as: com.alexdudar.plesso\n• Size: 43 MB\n──────────\nPlesso is a mental health companion app offering guided audio sessions, reflective journaling, breathing exercises, affirmations, and mood tracking…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/4983-Plesso:%20emotional%20intelligence-v1.8.1-riftysipas.ipa",
       "size": 43293941,
       "minOSVersion": "15.1",
@@ -3720,27 +3763,28 @@
     },
     {
       "name": "Youper",
-      "bundleIdentifier": "br.com.youper.variant",
-      "bundleID": "br.com.youper.variant",
+      "bundleIdentifier": "br.com.youper",
+      "bundleID": "br.com.youper",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Youper is an AI-powered mental health app that offers guided conversations and mood tracking for emotional wellbeing. This build unlocks the premium…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: br.com.youper\n• Size: 14 MB\n──────────\nYouper is an AI-powered mental health app that offers guided conversations and mood tracking for emotional wellbeing. This build unlocks the premium subscription features.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: br.com.youper\n• Size: 14 MB\n──────────\nYouper is an AI-powered mental health app that offers guided conversations and mood tracking for emotional wellbeing. This build unlocks the premium subscription features.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/4921.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/4921.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "12.07.004",
+          "buildVersion": "12.07.004",
           "date": "2026-02-27",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/4921-Youper:%20AI%20Mental%20Health-v12.07.004-riftysipas.ipa",
           "size": 13666336,
           "minOSVersion": "15.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: br.com.youper\n• Size: 14 MB\n──────────\nYouper is an AI-powered mental health app that offers guided conversations and mood tracking for emotional wellbeing. This build unlocks the premium…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: br.com.youper\n• Size: 14 MB\n──────────\nYouper is an AI-powered mental health app that offers guided conversations and mood tracking for emotional wellbeing. This build unlocks the premium…"
         }
       ],
       "version": "12.07.004",
       "versionDate": "2026-02-27",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: br.com.youper\n• Size: 14 MB\n──────────\nYouper is an AI-powered mental health app that offers guided conversations and mood tracking for emotional wellbeing. This build unlocks the premium…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: chocorc, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: br.com.youper\n• Size: 14 MB\n──────────\nYouper is an AI-powered mental health app that offers guided conversations and mood tracking for emotional wellbeing. This build unlocks the premium…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/4921-Youper:%20AI%20Mental%20Health-v12.07.004-riftysipas.ipa",
       "size": 13666336,
       "minOSVersion": "15.0",
@@ -3749,27 +3793,28 @@
     },
     {
       "name": "The Journey",
-      "bundleIdentifier": "games.taplab.thejourney.the-journey",
-      "bundleID": "games.taplab.thejourney.the-journey",
+      "bundleIdentifier": "games.taplab.thejourney",
+      "bundleID": "games.taplab.thejourney",
       "developerName": "@riftysIPAlibrary",
       "subtitle": "Tweaks: SatellaJailed",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: games.taplab.thejourney\n• Size: 144 MB\n──────────\nHidden Objects: The Journey is a themed hidden object puzzle game where you hunt for obscured items across levels. This build uses Satella Jailed to unlock in-app purchases without paying, so tap Buy then Cancel when prompted.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: games.taplab.thejourney\n• Size: 144 MB\n──────────\nHidden Objects: The Journey is a themed hidden object puzzle game where you hunt for obscured items across levels. This build uses Satella Jailed to unlock in-app purchases without paying, so tap Buy then Cancel when prompted.",
       "iconURL": "https://fastsign.dev/tg-icon/riftysipalibrary/4280.png",
       "icon": "https://fastsign.dev/tg-icon/riftysipalibrary/4280.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.1.36",
+          "buildVersion": "1.1.36.4",
           "date": "2026-01-14",
           "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/4280-Hidden%20Objects%20-%20The%20Journey-v1.1.36-riftysipas.ipa",
           "size": 144036643,
           "minOSVersion": "15.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: games.taplab.thejourney\n• Size: 144 MB\n──────────\nHidden Objects: The Journey is a themed hidden object puzzle game where you hunt for obscured items across levels. This build uses Satella Jailed to…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: games.taplab.thejourney\n• Size: 144 MB\n──────────\nHidden Objects: The Journey is a themed hidden object puzzle game where you hunt for obscured items across levels. This build uses Satella Jailed to…"
         }
       ],
       "version": "1.1.36",
       "versionDate": "2026-01-14",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 15.0\n• Bundle ID: games.taplab.thejourney\n• Size: 144 MB\n──────────\nHidden Objects: The Journey is a themed hidden object puzzle game where you hunt for obscured items across levels. This build uses Satella Jailed to…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed, popuprifty\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: games.taplab.thejourney\n• Size: 144 MB\n──────────\nHidden Objects: The Journey is a themed hidden object puzzle game where you hunt for obscured items across levels. This build uses Satella Jailed to…",
       "downloadURL": "https://fastsign.dev/d/q9k2v85w/riftysipalibrary/4280-Hidden%20Objects%20-%20The%20Journey-v1.1.36-riftysipas.ipa",
       "size": 144036643,
       "minOSVersion": "15.0",
