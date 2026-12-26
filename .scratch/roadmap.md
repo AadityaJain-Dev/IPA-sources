@@ -32,6 +32,7 @@ The glossary is updated when the first of these is built (step [collect-step/01]
 | [contributing](contributing/spec.md) | Guides for people and agents, templates, PR tests, `source:check`, requested **Sources**, "Not updated since" | per-source-files; later steps follow each **Collector** |
 | [telegram-bridge](telegram-bridge/spec.md) | **Separate project**: mirror Telegram channels and publish a feed | nothing here |
 | [website-bridge](website-bridge/spec.md) | **Separate project**: read websites without a feed and publish a feed | nothing here |
+| [source-categories](source-categories/spec.md) | One AltStore `category` per app from the IPA's App Store genre, and the same categories on the site | the planned IPA re-read (`iTunesMetadata.plist` genre) |
 
 ```
 per-source-files ─┐
@@ -45,7 +46,12 @@ contributing 04 / 05 (open feeds / GitHub)      need feed-collector 04 / github-
 contributing 06 (Not updated since)             needs collect-step 05
 
 telegram-bridge, website-bridge: built elsewhere; each ends by offering its feed here as a Bridge
+
+source-categories 01 (category in Source Files)  needs the IPA re-read (genre in the facts store)
+source-categories 02 (categories on the site)    needs source-categories 01
 ```
+
+`source-categories` (added 2026-12-27) stands apart from the collection work: it waits only on the IPA re-read.
 
 Three things need nothing and can start today: `per-source-files/01`, `entry-archive/01` and `contributing/01`. `collect-step/01` (ADR and glossary) is documentation and can go any time.
 
