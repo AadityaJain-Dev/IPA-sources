@@ -53,7 +53,7 @@ Agreed in a discussion with the maintainer on 2026-12-27. Part of the [roadmap](
   - `softwareVersionBundleId`: the official bundle ID
   - `itemName`
   - `artistName` and `artistId`: the developer
-  - `genre`, `genreId` and the subgenre names
+  - `genre`, `genreId` and `subgenres` (`{ genreId, genre }`, as [source-categories](../source-categories/spec.md) reads them)
   - `releaseDate`
 
   **Never** read or store anything else from this file. It holds the downloader's Apple ID email, name and purchase details. The raw file is never stored or logged. One build per **App** with the file is enough to know the whole **App**.

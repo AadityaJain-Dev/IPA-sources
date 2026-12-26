@@ -4,7 +4,7 @@ import { readFile } from 'node:fs/promises';
 import { cleanAggregate } from '../src/aggregate.js';
 import { loadSources, classifyEntries } from '../src/sources.js';
 import { emptyRegistry, groupVariants } from '../src/variants.js';
-import { buildSourceFile, validateApp, factsSummary, saysTrollStoreOnly, formatSize, cleanURL } from '../src/source-file.js';
+import { buildSourceFile, validateApp, factsSummary, saysTrollStoreOnly, formatSize, cleanURL, storeDate, cleanTint, cleanScreenshots } from '../src/source-file.js';
 
 const raw = JSON.parse(await readFile(new URL('./fixtures/repo.json', import.meta.url), 'utf8'));
 const config = {
@@ -127,11 +127,56 @@ test('validateApp rejects every fatal case from the spec', () => {
     'size is not an integer': { versions: [{ ...good.versions[0], size: 1.5 }] },
     'minOSVersion is not a string': { versions: [{ ...good.versions[0], minOSVersion: 15 }] },
     'bad tintColor': { tintColor: 'blue' },
+    'bad tintColor (8 digits: AltStore reads ARGB, Feather RGBA)': { tintColor: 'FF000080' },
+    'bad date (fractional seconds: AltStore and SideStore cannot read them)': { versions: [{ ...good.versions[0], date: '2026-01-01T10:00:00.000Z' }] },
+    'bad screenshots (an iPad screenshot without a size)': { screenshots: { ipad: ['https://i/1.png'] } },
+    'bad screenshots (not a URL)': { screenshotURLs: ['nope'] },
     'has marketplaceID': { marketplaceID: 'x' },
     'repeated version': { versions: [good.versions[0], good.versions[0]] },
   };
-  for (const [problem, change] of Object.entries(cases)) {
-    assert.ok(validateApp({ ...good, ...change }).some((p) => p.startsWith(problem)), problem);
+  for (const [label, change] of Object.entries(cases)) {
+    const problem = label.replace(/ \(.*\)$/, '');
+    assert.ok(validateApp({ ...good, ...change }).some((p) => p.startsWith(problem)), label);
+  }
+  assert.deepEqual(validateApp({ ...good, tintColor: '#1a2B3c', versions: [{ ...good.versions[0], date: '2026-01-01T10:00:00Z' }] }), []);
+  assert.deepEqual(validateApp({ ...good, versions: [{ ...good.versions[0], date: '2026-01-01T10:00:00+05:30' }] }), []);
+});
+
+test('dates are written in the two forms every Store reads: a plain date, or whole seconds with a time zone', () => {
+  assert.equal(storeDate('2026-12-21'), '2026-12-21');
+  assert.equal(storeDate('2026-12-21T10:20:30.123Z'), '2026-12-21T10:20:30Z');
+  assert.equal(storeDate('2026-12-21T10:20:30+05:30'), '2026-12-21T04:50:30Z');
+  assert.equal(storeDate('yesterday'), null);
+  assert.equal(storeDate(1735000000), null);
+});
+
+test('tint colours are six hex digits: three are widened, eight are left out', () => {
+  assert.equal(cleanTint('#1A2b3C'), '1A2b3C');
+  assert.equal(cleanTint('f80'), 'ff8800');
+  assert.equal(cleanTint('FF000080'), null, 'AltStore reads ARGB and Feather RGBA');
+  assert.equal(cleanTint('blue'), null);
+  assert.equal(cleanTint(undefined), null);
+});
+
+test('screenshots are rewritten into the one shape every Store reads', () => {
+  const good = { name: 'A', bundleIdentifier: 'a.b', developerName: 'D', localizedDescription: 'x', iconURL: 'https://i/x.png', versions: [{ version: '1', date: '2026-01-01', downloadURL: 'https://d/a.ipa', size: 1 }] };
+  assert.deepEqual(cleanScreenshots({}), {});
+  assert.deepEqual(cleanScreenshots({ screenshotURLs: ['https://i/1.png', 'nope', 7] }), { screenshotURLs: ['https://i/1.png'] });
+  assert.deepEqual(cleanScreenshots({ screenshots: ['https://i/1.png', { imageURL: 'https://i/2.png', width: 1290, height: 2796 }, { imageURL: 'https://i/3.png', width: 99999, height: 1 }, { nope: 1 }] }), {
+    screenshots: { iphone: ['https://i/1.png', { imageURL: 'https://i/2.png', width: 1290, height: 2796 }, 'https://i/3.png'] },
+    screenshotURLs: ['https://i/1.png', 'https://i/2.png', 'https://i/3.png'],
+  });
+  assert.deepEqual(cleanScreenshots({
+    screenshots: { iphone: ['https://i/1.png'], ipad: ['https://i/no-size.png', { imageURL: 'https://i/pad.png', width: 2048, height: 2732 }] },
+    screenshotURLs: ['https://i/old.png'],
+  }), {
+    screenshots: { iphone: ['https://i/1.png'], ipad: [{ imageURL: 'https://i/pad.png', width: 2048, height: 2732 }] },
+    screenshotURLs: ['https://i/1.png'],
+  }, 'an iPad screenshot without a size is left out: AltStore rejects the whole source for one');
+  assert.deepEqual(cleanScreenshots({ screenshots: { ipad: ['https://i/no-size.png'] }, screenshotURLs: ['https://i/old.png'] }), { screenshotURLs: ['https://i/old.png'] });
+  assert.deepEqual(cleanScreenshots({ screenshots: 'https://i/1.png' }), {});
+  for (const entry of [{ screenshots: { ipad: [{ imageURL: 'https://i/p.png', width: 1, height: 2 }] } }, { screenshots: ['https://i/1.png'] }]) {
+    assert.deepEqual(validateApp({ ...good, ...cleanScreenshots(entry) }), []);
   }
 });
 

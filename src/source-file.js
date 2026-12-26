@@ -28,11 +28,63 @@ export function formatSize(bytes) {
   return `${Math.max(1, Math.round(bytes / 1e3))} KB`;
 }
 
-function isoDate(text) {
+// The two date forms AltStore and SideStore parse: a plain date, or whole seconds with a time zone (no fractions).
+const STORE_DATE = /^\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}:\d{2}(?:Z|[+-]\d{2}:\d{2}))?$/;
+
+/** A date in a form every Store reads (docs/store-compatibility.md), or null. */
+export function storeDate(text) {
   if (typeof text !== 'string') return null;
   if (/^\d{4}-\d{2}-\d{2}$/.test(text)) return Number.isNaN(Date.parse(`${text}T00:00:00Z`)) ? null : text;
   const value = Date.parse(text);
-  return Number.isNaN(value) ? null : new Date(value).toISOString();
+  return Number.isNaN(value) ? null : new Date(value).toISOString().replace(/\.\d{3}Z$/, 'Z');
+}
+
+/** Six hex digits, or null. Three are widened; eight are dropped, because AltStore reads them as ARGB and Feather as RGBA. */
+export function cleanTint(value) {
+  const hex = text(value).replace(/^#/, '');
+  if (/^[0-9a-f]{6}$/i.test(hex)) return hex;
+  if (/^[0-9a-f]{3}$/i.test(hex)) return hex.replace(/./g, '$&$&');
+  return null;
+}
+
+const INT16_MAX = 32767;
+const pixels = (n) => Number.isInteger(n) && n > 0 && n <= INT16_MAX;
+
+/** One screenshot: a URL string, or { imageURL, width, height } when both sizes fit AltStore's Int16. */
+function screenshot(item) {
+  const url = cleanURL(typeof item === 'string' ? item : item?.imageURL);
+  if (!url) return null;
+  return typeof item === 'object' && pixels(item.width) && pixels(item.height) ? { imageURL: url, width: item.width, height: item.height } : url;
+}
+
+/**
+ * The Entry's screenshots in the one shape every Store reads: `screenshots` as { iphone, ipad } (AltStore, SideStore,
+ * BariStore) and `screenshotURLs` as iPhone URLs (Feather, Ksign). An iPad screenshot without a size is left out:
+ * AltStore and SideStore reject the whole source for one.
+ */
+export function cleanScreenshots(entry) {
+  const given = entry.screenshots;
+  const groups = Array.isArray(given) ? { iphone: given } : given && typeof given === 'object' ? given : {};
+  const list = (items) => (Array.isArray(items) ? items : []).map(screenshot).filter(Boolean);
+  const iphone = list(groups.iphone);
+  const ipad = list(groups.ipad).filter((item) => typeof item === 'object');
+  const result = {};
+  if (iphone.length || ipad.length) result.screenshots = { ...(iphone.length ? { iphone } : {}), ...(ipad.length ? { ipad } : {}) };
+  const urls = iphone.length ? iphone.map((item) => item.imageURL ?? item) : (Array.isArray(entry.screenshotURLs) ? entry.screenshotURLs : []).map((u) => cleanURL(u)).filter(Boolean);
+  if (urls.length) result.screenshotURLs = urls;
+  return result;
+}
+
+/** Problems with already-cleaned screenshots (a last guard; see cleanScreenshots). */
+function screenshotProblems(app) {
+  const problems = [];
+  if (app.screenshotURLs !== undefined && !(Array.isArray(app.screenshotURLs) && app.screenshotURLs.every((u) => cleanURL(u) === u))) problems.push('bad screenshots: screenshotURLs must be URLs');
+  if (app.screenshots === undefined) return problems;
+  const groups = app.screenshots;
+  const valid = (item, needsSize) => (typeof item === 'string' ? !needsSize && cleanURL(item) === item : cleanURL(item?.imageURL) === item?.imageURL && pixels(item.width) && pixels(item.height));
+  if (!groups || typeof groups !== 'object' || Array.isArray(groups)) problems.push('bad screenshots: not { iphone, ipad }');
+  else if (!(groups.iphone ?? []).every((item) => valid(item, false)) || !(groups.ipad ?? []).every((item) => valid(item, true))) problems.push('bad screenshots: an iPad screenshot needs a size, and every one a URL');
+  return problems;
 }
 
 function fullDate(date) {
@@ -133,7 +185,7 @@ function versionFor(build, context) {
   const first = entry.versions?.[0] ?? {};
   const version = text(build.version);
   if (!version) return { problem: 'no version' };
-  const date = isoDate(build.date);
+  const date = storeDate(build.date);
   if (!date) return { problem: `bad date ${JSON.stringify(build.date)}` };
   const downloadURL = cleanURL(build.url);
   if (!downloadURL) return { problem: 'bad downloadURL' };
@@ -175,11 +227,10 @@ function appFor(variant, context) {
   const iconURL = cleanURL(entry.iconURL ?? entry.icon);
   app.iconURL = iconURL;
   app.icon = iconURL;
-  const tint = text(entry.tintColor).replace(/^#/, '');
-  if (/^(?:[0-9a-f]{3}|[0-9a-f]{6}|[0-9a-f]{8})$/i.test(tint)) app.tintColor = tint;
+  const tint = cleanTint(entry.tintColor);
+  if (tint) app.tintColor = tint;
   if (text(entry.category)) app.category = text(entry.category);
-  if (entry.screenshots !== undefined) app.screenshots = entry.screenshots;
-  if (Array.isArray(entry.screenshotURLs)) app.screenshotURLs = entry.screenshotURLs;
+  Object.assign(app, cleanScreenshots(entry));
   app.versions = versions;
   const latest = versions[0];
   Object.assign(app, {
@@ -209,12 +260,13 @@ export function validateApp(app) {
   if (!Array.isArray(app.versions) || app.versions.length === 0) problems.push('no versions');
   for (const version of app.versions ?? []) {
     if (typeof version.version !== 'string' || !version.version) problems.push('a version has no version string');
-    if (!isoDate(version.date)) problems.push(`bad date ${version.date}`);
+    if (typeof version.date !== 'string' || !STORE_DATE.test(version.date) || Number.isNaN(Date.parse(version.date))) problems.push(`bad date ${version.date}`);
     if (!cleanURL(version.downloadURL)) problems.push('bad downloadURL');
     if (!Number.isInteger(version.size)) problems.push('size is not an integer');
     if (version.minOSVersion !== undefined && typeof version.minOSVersion !== 'string') problems.push('minOSVersion is not a string');
   }
-  if (app.tintColor !== undefined && !/^#?(?:[0-9a-f]{3}|[0-9a-f]{6}|[0-9a-f]{8})$/i.test(app.tintColor)) problems.push('bad tintColor');
+  if (app.tintColor !== undefined && !/^#?[0-9a-f]{6}$/i.test(app.tintColor)) problems.push('bad tintColor');
+  problems.push(...screenshotProblems(app));
   if ('marketplaceID' in app) problems.push('has marketplaceID');
   const seen = new Set();
   for (const version of app.versions ?? []) {
