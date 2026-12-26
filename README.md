@@ -88,6 +88,8 @@ npm run build -- --out .cache/trial --budget 40   # a small local trial: 40 IPA 
 
 `npm run seed` saves after every IPA. If your internet drops, a host blocks you, or you press Ctrl+C, run it again and it continues where it stopped.
 
+Every `npm run seed` starts by merging the `publish` branch's IPA facts into the local ones, so nothing `publish` already knows is read again (offline, it says so and continues from the local facts). `npm run seed -- --no-download` skips that. For a clean re-read, delete `.cache/_state/ipa-facts.jsonl` and pass `--no-download`.
+
 Where the seed keeps its results (all under `.cache/` in the repository folder, which is hidden and never committed):
 
 - `.cache/seed-report.md`: written at the end of every seed run. It shows how many IPAs are ok, damaged, failed, unreadable or never tried, which hosts still have work left, and every failed IPA with its reason.
@@ -103,7 +105,7 @@ Some internet providers block GitHub's download host (`release-assets.githubuser
 The seed results are not in git on `main`, so move them through the `publish` branch:
 
 1. On the first computer: `npm run seed:upload -- --force` (`--force` because some IPAs are still unread).
-2. On the other computer (Node 22 or later, and git signed in to GitHub so it can push): clone the repository, then run `npm run seed`. On a fresh clone it first merges the results from the `publish` branch, then reads only what is left. `npm run seed:download` does the same merge by hand at any time.
+2. On the other computer (Node 22 or later, and git signed in to GitHub so it can push): clone the repository, then run `npm run seed`. It first merges the results from the `publish` branch, then reads only what is left. `npm run seed:download` does the same merge by hand and stops.
 3. When the seed is finished: `npm run seed:upload`. It merges with what is already on `publish`, so nothing read on either computer is lost.
 
 `hosts.json` is never moved: hosts that one network blocks are tried again on the other.

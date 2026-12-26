@@ -11,10 +11,10 @@ import { includedEntries } from './aggregate.js';
 
 export class SeedUploadError extends Error {}
 
-function gitRunner(cwd, env) {
+function gitRunner(cwd, env, timeoutMs) {
   return (args, { dir = cwd, allowFail = false } = {}) => {
     try {
-      return execFileSync('git', args, { cwd: dir, env: { ...process.env, ...env }, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], maxBuffer: 512 * 1024 * 1024 }).trim();
+      return execFileSync('git', args, { cwd: dir, timeout: timeoutMs, env: { ...process.env, ...env }, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], maxBuffer: 512 * 1024 * 1024 }).trim();
     } catch (error) {
       if (allowFail) return null;
       throw new SeedUploadError(`git ${args.join(' ')} failed: ${(error.stderr || error.message).trim()}`);
@@ -82,8 +82,7 @@ export function seedUpload({ repoDir, stateDir, aggregateFile, excludedOrigins =
  * newer attempt), so a seed started on one computer continues on another. Never pushes anything.
  * Returns { downloaded, records }: downloaded is 0 when the branch or its facts store does not exist.
  */
-export function seedDownload({ repoDir, stateDir, remote = 'origin', branch = 'publish', log = () => {}, env = {} }) {
-  const git = gitRunner(repoDir, env);
+export function seedDownload({ repoDir, stateDir, remote = 'origin', branch = 'publish', log = () => {}, env = {}, timeoutMs, git = gitRunner(repoDir, env, timeoutMs) }) {
   const path = join(stateDir, FACTS_FILE);
   const local = readFactsFile(path);
   if (git(['ls-remote', '--exit-code', '--heads', remote, branch], { allowFail: true }) === null) {
@@ -104,5 +103,32 @@ export function seedDownload({ repoDir, stateDir, remote = 'origin', branch = 'p
     return { downloaded: published.size, records: merged.size };
   } finally {
     rmSync(tempDir, { recursive: true, force: true });
+  }
+}
+
+/** How long each git call of the seed's merge may take before the seed carries on without it. */
+export const MERGE_TIMEOUT_MS = 30_000;
+
+/**
+ * The first step of every `seed`: merges the publish branch's facts into the local store, so no IPA that `publish`
+ * already has a record for is read again. Never stops the seed: if the branch cannot be reached (or git takes longer
+ * than 30 s) it says so and the seed continues from the local store. `noDownload` skips the step and makes no git call.
+ * Returns { merged, records }.
+ */
+export function mergePublishFacts({ repoDir, stateDir, noDownload = false, remote = 'origin', branch = 'publish', log = () => {}, env = {}, download = seedDownload, git, timeoutMs = MERGE_TIMEOUT_MS }) {
+  if (noDownload) return { merged: false, records: null };
+  const ref = `${remote}/${branch}`;
+  const couldNot = (reason, records) => {
+    const local = readFactsFile(join(stateDir, FACTS_FILE)).size;
+    log(`Could not merge IPA records from ${ref} (${reason}); ${local === 0 ? 'the local store is empty, starting from scratch' : 'continuing from the local store'}.`);
+    return { merged: false, records };
+  };
+  try {
+    const { downloaded, records } = download({ repoDir, stateDir, remote, branch, env, git, timeoutMs, log: () => {} });
+    if (!downloaded) return couldNot('the branch or its facts store was not found or not reachable', records);
+    log(`Merged ${downloaded} IPA records from ${ref} (now ${records}).`);
+    return { merged: true, records };
+  } catch (error) {
+    return couldNot(error.message, null);
   }
 }
