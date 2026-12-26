@@ -32,6 +32,7 @@ The glossary is updated when the first of these is built (step [collect-step/01]
 | [contributing](contributing/spec.md) | Guides for people and agents, templates, PR tests, `source:check`, requested **Sources**, "Not updated since" | per-source-files; later steps follow each **Collector** |
 | [telegram-bridge](telegram-bridge/spec.md) | **Separate project**: mirror Telegram channels and publish a feed | nothing here |
 | [website-bridge](website-bridge/spec.md) | **Separate project**: read websites without a feed and publish a feed | nothing here |
+| [ipa-reread](ipa-reread/spec.md) | Read every IPA once more for richer facts (tweak files, settings bundles, extension types, App Store metadata, icons) and a shorter **Facts Summary** | nothing (its step 01 can start today) |
 
 ```
 per-source-files ─┐
