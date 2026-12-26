@@ -17,28 +17,28 @@
       "bundleID": "com.moviepilot.app",
       "developerName": "jxxghp",
       "subtitle": "MoviePilot is an iOS client for the MoviePilot media automation server, with native navigation, search, and a quick panel, plus MoviePilot-Frontend…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (MoviePilotNotificationService, MoviePilotWidgets)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.moviepilot.app\n• Size: 31 MB\n──────────\nMoviePilot is an iOS client for the MoviePilot media automation server, with native navigation, search, and a quick panel, plus MoviePilot-Frontend pages, dialogs, and plugins. It adds Liquid Glass on iOS 26+, swipe-back, long-press card menus, and background state restore.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (MoviePilotNotificationService, MoviePilotWidgets)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.moviepilot.app\n• Size: 31 MB\n──────────\nMoviePilot is an iOS client for the MoviePilot media automation server, with native navigation, search, and a quick panel, plus MoviePilot-Frontend pages, dialogs, and plugins. It adds Liquid Glass on iOS 26+, swipe-back, long-press card menus, and background state restore.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilot-App/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilot-App/icon.webp",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "2.1.5",
-          "buildVersion": "51",
-          "date": "2026-12-22",
-          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.5/MoviePilot-2.1.5-ios-legacy-unsigned.ipa",
-          "size": 31067285,
+          "version": "2.1.6",
+          "buildVersion": "52",
+          "date": "2026-12-25",
+          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.6/MoviePilot-2.1.6-ios-legacy-unsigned.ipa",
+          "size": 31195254,
           "minOSVersion": "16.0",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (MoviePilotNotificationService, MoviePilotWidgets)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.moviepilot.app\n• Size: 31 MB\n──────────\nMoviePilot is an iOS client for the MoviePilot media automation server, with native navigation, search, and a quick panel, plus MoviePilot-Frontend…"
         }
       ],
-      "version": "2.1.5",
-      "versionDate": "2026-12-22",
+      "version": "2.1.6",
+      "versionDate": "2026-12-25",
       "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (MoviePilotNotificationService, MoviePilotWidgets)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.moviepilot.app\n• Size: 31 MB\n──────────\nMoviePilot is an iOS client for the MoviePilot media automation server, with native navigation, search, and a quick panel, plus MoviePilot-Frontend…",
-      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.5/MoviePilot-2.1.5-ios-legacy-unsigned.ipa",
-      "size": 31067285,
+      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.6/MoviePilot-2.1.6-ios-legacy-unsigned.ipa",
+      "size": 31195254,
       "minOSVersion": "16.0",
-      "fullDate": "20261222000000",
+      "fullDate": "20261225000000",
       "type": 1
     }
   ]

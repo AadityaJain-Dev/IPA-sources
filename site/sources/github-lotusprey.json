@@ -17,7 +17,7 @@
       "bundleID": "com.otraku.app",
       "developerName": "lotusprey",
       "subtitle": "Otraku is an unofficial AniList client for tracking and browsing anime and manga, with a cleaner interface and richer stats than most App Store…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.otraku.app\n• Size: 10 MB\n──────────\nOtraku is an unofficial AniList client for tracking and browsing anime and manga, with a cleaner interface and richer stats than most App Store alternatives. This build is for iOS 16.6 and later.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.otraku.app\n• Size: 10 MB\n──────────\nOtraku is an unofficial AniList client for tracking and browsing anime and manga, with a cleaner interface and richer stats than most App Store alternatives. This build is for iOS 16.6 and later.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/lotusprey/otraku/989e543ac494e55119c97ffc4a2e28ad747a6c23/ios/Runner/Assets.xcassets/AppIcon-dev.appiconset/AppIcon-dev-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/lotusprey/otraku/989e543ac494e55119c97ffc4a2e28ad747a6c23/ios/Runner/Assets.xcassets/AppIcon-dev.appiconset/AppIcon-dev-1024x1024@1x.png",
       "tintColor": "000000",

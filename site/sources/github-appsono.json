@@ -17,7 +17,7 @@
       "bundleID": "wtf.sono",
       "developerName": "appsono",
       "subtitle": "Sono is a local music player for your own audio files, letting you browse and play music stored on your device without a streaming subscription.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: wtf.sono\n• Size: 16 MB\n──────────\nSono is a local music player for your own audio files, letting you browse and play music stored on your device without a streaming subscription.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: wtf.sono\n• Size: 16 MB\n──────────\nSono is a local music player for your own audio files, letting you browse and play music stored on your device without a streaming subscription.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/appsono/sono-new/b408b69fa82998eb776ce3bab7dc56a520ca9388/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/appsono/sono-new/b408b69fa82998eb776ce3bab7dc56a520ca9388/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "000000",

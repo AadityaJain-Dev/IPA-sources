@@ -17,7 +17,7 @@
       "bundleID": "com.shipofharkinian.ios",
       "developerName": "linkzenic",
       "subtitle": "Ship of Harkinian is an iOS port of the Ocarina of Time decompilation project, letting you play the classic Zelda adventure with modern…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.shipofharkinian.ios\n• Size: 40 MB\n──────────\nShip of Harkinian is an iOS port of the Ocarina of Time decompilation project, letting you play the classic Zelda adventure with modern enhancements. You must supply your own ROM to run it.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.shipofharkinian.ios\n• Size: 40 MB\n──────────\nShip of Harkinian is an iOS port of the Ocarina of Time decompilation project, letting you play the classic Zelda adventure with modern enhancements. You must supply your own ROM to run it.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/linkzenic/Shipwright-Ports/58cfc33f2efbebd28d726f77a6adaa13bccd4920/soh/macosx/sohIcon.png",
       "icon": "https://raw.githubusercontent.com/linkzenic/Shipwright-Ports/58cfc33f2efbebd28d726f77a6adaa13bccd4920/soh/macosx/sohIcon.png",
       "tintColor": "000000",

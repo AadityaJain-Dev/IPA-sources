@@ -17,7 +17,7 @@
       "bundleID": "com.noopapp.noop",
       "developerName": "ryanbr",
       "subtitle": "NOOP is an offline companion for WHOOP straps that pairs over Bluetooth and keeps your data on the device.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (NOOPWidgets)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.noopapp.noop\n• Size: 22 MB\n──────────\nNOOP is an offline companion for WHOOP straps that pairs over Bluetooth and keeps your data on the device.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (NOOPWidgets)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.noopapp.noop\n• Size: 22 MB\n──────────\nNOOP is an offline companion for WHOOP straps that pairs over Bluetooth and keeps your data on the device.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/ryanbr/noop/2a1de7609843b095505274ad6fc811757210be80/StrandiOS/Resources/Assets.xcassets/AppIcon-Navy.appiconset/icon_1024.png",
       "icon": "https://raw.githubusercontent.com/ryanbr/noop/2a1de7609843b095505274ad6fc811757210be80/StrandiOS/Resources/Assets.xcassets/AppIcon-Navy.appiconset/icon_1024.png",
       "tintColor": "000000",

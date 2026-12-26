@@ -17,7 +17,7 @@
       "bundleID": "io.github.aiostreams-ios.app",
       "developerName": "aiostreams-ios",
       "subtitle": "AIOStreams is an unofficial iPhone and iPad port that runs the AIOStreams web app through AetherEngine, adding HDR10, HDR10+, Dolby Vision and Atmos…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.4\n• Installs as: io.github.aiostreams-ios.app\n• Size: 26 MB\n──────────\nAIOStreams is an unofficial iPhone and iPad port that runs the AIOStreams web app through AetherEngine, adding HDR10, HDR10+, Dolby Vision and Atmos support, trailers, Picture in Picture and downloads. It is not affiliated with AIOStreams or AetherEngine.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.4\n• Installs as: io.github.aiostreams-ios.app\n• Size: 26 MB\n──────────\nAIOStreams is an unofficial iPhone and iPad port that runs the AIOStreams web app through AetherEngine, adding HDR10, HDR10+, Dolby Vision and Atmos support, trailers, Picture in Picture and downloads. It is not affiliated with AIOStreams or AetherEngine.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/wizaarddlabs/aiostreams-applebuilds/main/AIOStreams/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "icon": "https://raw.githubusercontent.com/wizaarddlabs/aiostreams-applebuilds/main/AIOStreams/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "tintColor": "000000",

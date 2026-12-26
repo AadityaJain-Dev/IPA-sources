@@ -17,7 +17,7 @@
       "bundleID": "mumu.pduola.HDManager",
       "developerName": "hseons",
       "subtitle": "HDmanager is an open-source tool for backing up and restoring app data, clearing selected cache and temporary folders, and browsing accessible app…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (HDManagerShare)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: mumu.pduola.HDManager\n• Size: 2 MB\n──────────\nHDmanager is an open-source tool for backing up and restoring app data, clearing selected cache and temporary folders, and browsing accessible app containers. All processing happens locally on your device, and what it can reach depends on your iOS build and signing environment.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (HDManagerShare)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: mumu.pduola.HDManager\n• Size: 2 MB\n──────────\nUses hotd0g and worse_query, iOS exploits that can read and change other apps' files.\n\nHDmanager is an open-source tool for backing up and restoring app data, clearing selected cache and temporary folders, and browsing accessible app containers. All processing happens locally on your device, and what it can reach depends on your iOS build and signing environment.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HDmanager/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HDmanager/icon.webp",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.3/HDmanager-0.7.3.ipa",
           "size": 1885247,
           "minOSVersion": "16.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (HDManagerShare)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: mumu.pduola.HDManager\n• Size: 2 MB\n──────────\nHDmanager is an open-source tool for backing up and restoring app data, clearing selected cache and temporary folders, and browsing accessible app…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (HDManagerShare)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: mumu.pduola.HDManager\n• Size: 2 MB\n──────────\nUses hotd0g and worse_query, iOS exploits that can read and change other apps' files.\n\nHDmanager is an open-source tool for backing up and restoring app data, clearing selected cache and temporary folders, and browsing accessible app…"
         }
       ],
       "version": "0.7.3",
       "versionDate": "2026-12-23",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (HDManagerShare)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: mumu.pduola.HDManager\n• Size: 2 MB\n──────────\nHDmanager is an open-source tool for backing up and restoring app data, clearing selected cache and temporary folders, and browsing accessible app…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (HDManagerShare)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: mumu.pduola.HDManager\n• Size: 2 MB\n──────────\nUses hotd0g and worse_query, iOS exploits that can read and change other apps' files.\n\nHDmanager is an open-source tool for backing up and restoring app data, clearing selected cache and temporary folders, and browsing accessible app…",
       "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.3/HDmanager-0.7.3.ipa",
       "size": 1885247,
       "minOSVersion": "16.0",

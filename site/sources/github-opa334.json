@@ -17,7 +17,7 @@
       "bundleID": "com.opa334.Dopamine",
       "developerName": "opa334",
       "subtitle": "Dopamine is a rootless jailbreak for iOS 15 and 16, supporting arm64e devices on iOS 15.0 to 16.5.1 and arm64 devices on iOS 15.0 to 16.6.1. It runs…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libchoma, libjailbreak, libxpf\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.opa334.Dopamine\n• Size: 55 MB\n──────────\nDopamine is a rootless jailbreak for iOS 15 and 16, supporting arm64e devices on iOS 15.0 to 16.5.1 and arm64 devices on iOS 15.0 to 16.6.1. It runs without a full root filesystem, so tweaks and packages install into a separate rootless location.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libchoma, libjailbreak, libxpf\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.opa334.Dopamine\n• Size: 55 MB\n──────────\nDopamine is a rootless jailbreak for iOS 15 and 16, supporting arm64e devices on iOS 15.0 to 16.5.1 and arm64 devices on iOS 15.0 to 16.6.1. It runs without a full root filesystem, so tweaks and packages install into a separate rootless location.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://external-content.duckduckgo.com/iu/?u=https://external-content.duckduckgo.com/iu/?u=https://i.imgur.com/67ffxsD.jpeg",
       "icon": "https://external-content.duckduckgo.com/iu/?u=https://external-content.duckduckgo.com/iu/?u=https://i.imgur.com/67ffxsD.jpeg",
       "tintColor": "000000",

@@ -17,7 +17,7 @@
       "bundleID": "com.vsvirskyi.phoneshare",
       "developerName": "viktor-svirsky",
       "subtitle": "Tether shares your iPhone's mobile data with other devices over WireGuard, so their traffic routes through the phone's connection. It's useful for…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (TetherWidgets)\n• Devices: iPhone · Minimum iOS 26.0\n• Installs as: com.vsvirskyi.phoneshare\n• Size: 6 MB\n──────────\nTether shares your iPhone's mobile data with other devices over WireGuard, so their traffic routes through the phone's connection. It's useful for getting a laptop or tablet online through your phone's data plan.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (TetherWidgets)\n• Devices: iPhone · Minimum iOS 26.0\n• Installs as: com.vsvirskyi.phoneshare\n• Size: 6 MB\n──────────\nTether shares your iPhone's mobile data with other devices over WireGuard, so their traffic routes through the phone's connection. It's useful for getting a laptop or tablet online through your phone's data plan.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/viktor-svirsky/tether/cbb65bd900e7010f35d6ead734f3193dbc1b117f/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "icon": "https://raw.githubusercontent.com/viktor-svirsky/tether/cbb65bd900e7010f35d6ead734f3193dbc1b117f/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "tintColor": "000000",

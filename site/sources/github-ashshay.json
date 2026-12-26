@@ -17,28 +17,28 @@
       "bundleID": "com.hobo.app",
       "developerName": "ashshay",
       "subtitle": "Hobo is a third-party client for Weibo, the Chinese social network, with its interface in Chinese.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.hobo.app\n• Size: 9 MB\n──────────\nHobo is a third-party client for Weibo, the Chinese social network, with its interface in Chinese.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.hobo.app\n• Size: 10 MB\n──────────\nHobo is a third-party client for Weibo, the Chinese social network, with its interface in Chinese.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/ashshay/hobo/eee6b6c0f2dd237ff67ce40a67298af32956e70c/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/ashshay/hobo/eee6b6c0f2dd237ff67ce40a67298af32956e70c/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "1.21.0",
-          "buildVersion": "41",
-          "date": "2026-12-21",
-          "downloadURL": "https://github.com/ashshay/hobo/releases/download/v1.21.0/Hobo-1.21.0-41-unsigned.ipa",
-          "size": 9438141,
+          "version": "2.0.6",
+          "buildVersion": "45",
+          "date": "2026-12-25",
+          "downloadURL": "https://github.com/ashshay/hobo/releases/download/v2.0.6/Hobo-2.0.6-45-unsigned.ipa",
+          "size": 9784556,
           "minOSVersion": "15.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.hobo.app\n• Size: 9 MB\n──────────\nHobo is a third-party client for Weibo, the Chinese social network, with its interface in Chinese."
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.hobo.app\n• Size: 10 MB\n──────────\nHobo is a third-party client for Weibo, the Chinese social network, with its interface in Chinese."
         }
       ],
-      "version": "1.21.0",
-      "versionDate": "2026-12-21",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.hobo.app\n• Size: 9 MB\n──────────\nHobo is a third-party client for Weibo, the Chinese social network, with its interface in Chinese.",
-      "downloadURL": "https://github.com/ashshay/hobo/releases/download/v1.21.0/Hobo-1.21.0-41-unsigned.ipa",
-      "size": 9438141,
+      "version": "2.0.6",
+      "versionDate": "2026-12-25",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.hobo.app\n• Size: 10 MB\n──────────\nHobo is a third-party client for Weibo, the Chinese social network, with its interface in Chinese.",
+      "downloadURL": "https://github.com/ashshay/hobo/releases/download/v2.0.6/Hobo-2.0.6-45-unsigned.ipa",
+      "size": 9784556,
       "minOSVersion": "15.0",
-      "fullDate": "20261221000000",
+      "fullDate": "20261225000000",
       "type": 1
     },
     {
@@ -47,28 +47,28 @@
       "bundleID": "dev.local.tiebaFrosted",
       "developerName": "ashshay",
       "subtitle": "A Chinese-language client for Baidu Tieba forums, styled with a frosted glass interface.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: dev.local.tiebaFrosted\n• Size: 11 MB\n──────────\nA Chinese-language client for Baidu Tieba forums, styled with a frosted glass interface.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: dev.local.tiebaFrosted\n• Size: 11 MB\n──────────\nA Chinese-language client for Baidu Tieba forums, styled with a frosted glass interface.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/ashshay/TiebaFrosted/c67fd57b4c51b24aca574dfb6096d4223d1bf642/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/ashshay/TiebaFrosted/c67fd57b4c51b24aca574dfb6096d4223d1bf642/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "1.6.0",
-          "buildVersion": "2038",
-          "date": "2026-12-20",
-          "downloadURL": "https://github.com/ashshay/TiebaFrosted/releases/download/v1.6.0/TiebaFrosted-1.6.0-2038-unsigned.ipa",
-          "size": 11024304,
+          "version": "2.0.2",
+          "buildVersion": "2043",
+          "date": "2026-12-25",
+          "downloadURL": "https://github.com/ashshay/TiebaFrosted/releases/download/v2.0.2/TiebaFrosted-2.0.2-2043-unsigned.ipa",
+          "size": 11178576,
           "minOSVersion": "15.0",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: dev.local.tiebaFrosted\n• Size: 11 MB\n──────────\nA Chinese-language client for Baidu Tieba forums, styled with a frosted glass interface."
         }
       ],
-      "version": "1.6.0",
-      "versionDate": "2026-12-20",
+      "version": "2.0.2",
+      "versionDate": "2026-12-25",
       "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: dev.local.tiebaFrosted\n• Size: 11 MB\n──────────\nA Chinese-language client for Baidu Tieba forums, styled with a frosted glass interface.",
-      "downloadURL": "https://github.com/ashshay/TiebaFrosted/releases/download/v1.6.0/TiebaFrosted-1.6.0-2038-unsigned.ipa",
-      "size": 11024304,
+      "downloadURL": "https://github.com/ashshay/TiebaFrosted/releases/download/v2.0.2/TiebaFrosted-2.0.2-2043-unsigned.ipa",
+      "size": 11178576,
       "minOSVersion": "15.0",
-      "fullDate": "20261220000000",
+      "fullDate": "20261225000000",
       "type": 1
     }
   ]

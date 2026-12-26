@@ -17,7 +17,7 @@
       "bundleID": "com.example.whitelist-bypass-proxy",
       "developerName": "kulikov0",
       "subtitle": "A proxy tool that tunnels your traffic through video call services to get around whitelist-based censorship, exposing a local SOCKS5 proxy for your…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.example.whitelist-bypass-proxy\n• Size: 12 MB\n──────────\nA proxy tool that tunnels your traffic through video call services to get around whitelist-based censorship, exposing a local SOCKS5 proxy for your apps to use. It requires your own creator server to work.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.example.whitelist-bypass-proxy\n• Size: 12 MB\n──────────\nA proxy tool that tunnels your traffic through video call services to get around whitelist-based censorship, exposing a local SOCKS5 proxy for your apps to use. It requires your own creator server to work.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/kulikov0/whitelist-bypass/234f05059389e06395ca486f7183ec51b55520f5/ios-proxy-app/whitelist-bypass-proxy/Assets.xcassets/AppIcon.appiconset/icon.png",
       "icon": "https://raw.githubusercontent.com/kulikov0/whitelist-bypass/234f05059389e06395ca486f7183ec51b55520f5/ios-proxy-app/whitelist-bypass-proxy/Assets.xcassets/AppIcon.appiconset/icon.png",
       "tintColor": "000000",

@@ -17,7 +17,7 @@
       "bundleID": "com.nusanx.studio",
       "developerName": "optimalabsistem",
       "subtitle": "NusaNX converts your own Nintendo Switch game files (.nsp/.xci) into standalone native iOS and iPadOS apps right on the device, running ARM64 game…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: dmsh_xlate_ios\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.nusanx.studio\n• Size: 14 MB\n──────────\nNusaNX converts your own Nintendo Switch game files (.nsp/.xci) into standalone native iOS and iPadOS apps right on the device, running ARM64 game code natively with Switch graphics translated to Metal. It requires an M1 iPad or A17 Pro iPhone on iOS/iPadOS 26 or newer.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: dmsh_xlate_ios\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.nusanx.studio\n• Size: 14 MB\n──────────\nNusaNX converts your own Nintendo Switch game files (.nsp/.xci) into standalone native iOS and iPadOS apps right on the device, running ARM64 game code natively with Switch graphics translated to Metal. It requires an M1 iPad or A17 Pro iPhone on iOS/iPadOS 26 or newer.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NusaNX/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NusaNX/icon.webp",
       "tintColor": "000000",

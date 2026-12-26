@@ -1,33 +1,63 @@
 {
-  "name": "OwnGoal Studio",
+  "name": "owngoal-dev",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-owngoal-dev",
   "subtitle": "Developer’s own releases",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-owngoal-dev.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-owngoal-dev.png",
   "website": "https://github.com/owngoal-dev",
   "META": {
-    "repoName": "OwnGoal Studio",
+    "repoName": "owngoal-dev",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-owngoal-dev.png"
   },
   "news": [],
   "apps": [
+    {
+      "name": "Fila",
+      "bundleIdentifier": "wiki.qaq.fila",
+      "bundleID": "wiki.qaq.fila",
+      "developerName": "owngoal-dev",
+      "subtitle": "Fila is a file manager for browsing your own files, archives and SMB network shares in one place.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (FilaSaveAction)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: wiki.qaq.fila\n• Size: 21 MB\n──────────\nFila is a file manager for browsing your own files, archives and SMB network shares in one place.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/owngoal-dev/Fila/45a99e2b383613c0f34982b773e535fdcf638086/Documentation/Site/icon.png",
+      "icon": "https://raw.githubusercontent.com/owngoal-dev/Fila/45a99e2b383613c0f34982b773e535fdcf638086/Documentation/Site/icon.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "0.8.14",
+          "buildVersion": "208",
+          "date": "2026-12-26",
+          "downloadURL": "https://github.com/owngoal-dev/Fila/releases/download/v0.8.14/Fila_0.8.14.ipa",
+          "size": 21156158,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (FilaSaveAction)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: wiki.qaq.fila\n• Size: 21 MB\n──────────\nFila is a file manager for browsing your own files, archives and SMB network shares in one place."
+        }
+      ],
+      "version": "0.8.14",
+      "versionDate": "2026-12-26",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (FilaSaveAction)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: wiki.qaq.fila\n• Size: 21 MB\n──────────\nFila is a file manager for browsing your own files, archives and SMB network shares in one place.",
+      "downloadURL": "https://github.com/owngoal-dev/Fila/releases/download/v0.8.14/Fila_0.8.14.ipa",
+      "size": 21156158,
+      "minOSVersion": "15.0",
+      "fullDate": "20261226000000",
+      "type": 1
+    },
     {
       "name": "Ghost Remote",
       "bundleIdentifier": "wiki.qaq.GhostRemote",
       "bundleID": "wiki.qaq.GhostRemote",
       "developerName": "OwnGoal Studio",
       "subtitle": "Ghost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (GhostRemoteWidgets)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: wiki.qaq.GhostRemote\n• Size: 7 MB\n──────────\nGhost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that device, then tap + and pair with the six-digit code it shows.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (GhostRemoteWidgets)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: wiki.qaq.GhostRemote\n• Size: 7 MB\n──────────\nGhost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that device, then tap + and pair with the six-digit code it shows.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp",
       "tintColor": "000000",
       "versions": [
         {
           "version": "1.7.5",
-          "buildVersion": "470",
+          "buildVersion": "475",
           "date": "2026-12-25",
-          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.5-470/GhostRemote-1.7.5-470.ipa",
-          "size": 7080436,
+          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.5-475/GhostRemote-1.7.5-475.ipa",
+          "size": 7140067,
           "minOSVersion": "15.0",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (GhostRemoteWidgets)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: wiki.qaq.GhostRemote\n• Size: 7 MB\n──────────\nGhost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that…"
         }
@@ -35,40 +65,10 @@
       "version": "1.7.5",
       "versionDate": "2026-12-25",
       "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (GhostRemoteWidgets)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: wiki.qaq.GhostRemote\n• Size: 7 MB\n──────────\nGhost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that…",
-      "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.5-470/GhostRemote-1.7.5-470.ipa",
-      "size": 7080436,
+      "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.5-475/GhostRemote-1.7.5-475.ipa",
+      "size": 7140067,
       "minOSVersion": "15.0",
       "fullDate": "20261225000000",
-      "type": 1
-    },
-    {
-      "name": "Fila",
-      "bundleIdentifier": "wiki.qaq.fila",
-      "bundleID": "wiki.qaq.fila",
-      "developerName": "owngoal-dev",
-      "subtitle": "Fila is a file manager for browsing your own files, archives and SMB network shares in one place.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (FilaSaveAction)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: wiki.qaq.fila\n• Size: 21 MB\n──────────\nFila is a file manager for browsing your own files, archives and SMB network shares in one place.",
-      "iconURL": "https://raw.githubusercontent.com/owngoal-dev/Fila/45a99e2b383613c0f34982b773e535fdcf638086/Documentation/Site/icon.png",
-      "icon": "https://raw.githubusercontent.com/owngoal-dev/Fila/45a99e2b383613c0f34982b773e535fdcf638086/Documentation/Site/icon.png",
-      "tintColor": "000000",
-      "versions": [
-        {
-          "version": "0.8.12",
-          "buildVersion": "202",
-          "date": "2026-12-22",
-          "downloadURL": "https://github.com/owngoal-dev/Fila/releases/download/v0.8.12/Fila_0.8.12.ipa",
-          "size": 21228688,
-          "minOSVersion": "15.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (FilaSaveAction)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: wiki.qaq.fila\n• Size: 21 MB\n──────────\nFila is a file manager for browsing your own files, archives and SMB network shares in one place."
-        }
-      ],
-      "version": "0.8.12",
-      "versionDate": "2026-12-22",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (FilaSaveAction)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: wiki.qaq.fila\n• Size: 21 MB\n──────────\nFila is a file manager for browsing your own files, archives and SMB network shares in one place.",
-      "downloadURL": "https://github.com/owngoal-dev/Fila/releases/download/v0.8.12/Fila_0.8.12.ipa",
-      "size": 21228688,
-      "minOSVersion": "15.0",
-      "fullDate": "20261222000000",
       "type": 1
     }
   ]

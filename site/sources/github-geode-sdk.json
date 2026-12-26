@@ -17,7 +17,7 @@
       "bundleID": "com.geode.launcher",
       "developerName": "geode-sdk",
       "subtitle": "Geode is a mod loader for Geometry Dash that installs and launches its modding framework. You need the full game installed for it to work.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: CAHighFPS, EnterpriseLoader, PlatformConsole, TestJITLess, TweakLoader, WebServer, ZSign, libTulipHook\n• Extensions: none\n• Devices: iPhone, iPad\n• Installs as: com.geode.launcher\n• Size: 13 MB\n──────────\nGeode is a mod loader for Geometry Dash that installs and launches its modding framework. You need the full game installed for it to work.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: CAHighFPS, EnterpriseLoader, PlatformConsole, TestJITLess, TweakLoader, WebServer, ZSign, libTulipHook\n• Extensions: none\n• Devices: iPhone, iPad\n• Installs as: com.geode.launcher\n• Size: 13 MB\n──────────\nGeode is a mod loader for Geometry Dash that installs and launches its modding framework. You need the full game installed for it to work.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/geode-sdk/ios-launcher/36178eb954ff909e57a422cb80d7d59222e809be/Resources/AppIcon60x60@3x.png",
       "icon": "https://raw.githubusercontent.com/geode-sdk/ios-launcher/36178eb954ff909e57a422cb80d7d59222e809be/Resources/AppIcon60x60@3x.png",
       "tintColor": "000000",

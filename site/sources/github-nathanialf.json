@@ -17,28 +17,28 @@
       "bundleID": "com.defnf.icopc",
       "developerName": "nathanialf",
       "subtitle": "A native port of the PlayStation 2 game ICO, running from your own disc image rather than emulation. You supply the game data, and the port handles…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.defnf.icopc\n• Size: 12 MB\n──────────\nA native port of the PlayStation 2 game ICO, running from your own disc image rather than emulation. You supply the game data, and the port handles the rest.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.defnf.icopc\n• Size: 12 MB\n──────────\nA native port of the PlayStation 2 game ICO, running from your own disc image rather than emulation. You supply the game data, and the port handles the rest.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/icon.png",
       "icon": "https://fastsign.dev/icon.png",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "0.12.7",
-          "buildVersion": "0.12.7",
-          "date": "2026-12-23",
-          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.7/ico-pc-v0.12.7-ios-unsigned.ipa",
-          "size": 11733491,
+          "version": "0.12.8",
+          "buildVersion": "0.12.8",
+          "date": "2026-12-26",
+          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.8/ico-pc-v0.12.8-ios-unsigned.ipa",
+          "size": 11828653,
           "minOSVersion": "15.0",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.defnf.icopc\n• Size: 12 MB\n──────────\nA native port of the PlayStation 2 game ICO, running from your own disc image rather than emulation. You supply the game data, and the port handles…"
         }
       ],
-      "version": "0.12.7",
-      "versionDate": "2026-12-23",
+      "version": "0.12.8",
+      "versionDate": "2026-12-26",
       "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.defnf.icopc\n• Size: 12 MB\n──────────\nA native port of the PlayStation 2 game ICO, running from your own disc image rather than emulation. You supply the game data, and the port handles…",
-      "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.7/ico-pc-v0.12.7-ios-unsigned.ipa",
-      "size": 11733491,
+      "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.8/ico-pc-v0.12.8-ios-unsigned.ipa",
+      "size": 11828653,
       "minOSVersion": "15.0",
-      "fullDate": "20261223000000",
+      "fullDate": "20261226000000",
       "type": 1
     }
   ]

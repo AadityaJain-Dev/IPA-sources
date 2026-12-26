@@ -4,42 +4,11 @@
   "subtitle": "Developer’s own releases",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-kosthi.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-kosthi.jpg",
-  "website": "https://github.com/Kosthi",
+  "website": "https://github.com/kosthi",
   "META": {
     "repoName": "Kosthi",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-kosthi.jpg"
   },
   "news": [],
-  "apps": [
-    {
-      "name": "ipatool",
-      "bundleIdentifier": "rs.ipatool.ios",
-      "bundleID": "rs.ipatool.ios",
-      "developerName": "Kosthi",
-      "subtitle": "A command-line style utility for iOS that downloads and downgrades App Store apps using your own Apple account. It is aimed at users who need older…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: rs.ipatool.ios\n• Size: 6 MB\n──────────\nA command-line style utility for iOS that downloads and downgrades App Store apps using your own Apple account. It is aimed at users who need older versions of apps or want to pull IPA files directly from Apple's servers.",
-      "iconURL": "https://raw.githubusercontent.com/Kosthi/ipatool-rs/eec9f54aad93dbe573655b012638d455975ed6ca/ios/Assets.xcassets/AppIcon.appiconset/AppIcon-1024x1024.png",
-      "icon": "https://raw.githubusercontent.com/Kosthi/ipatool-rs/eec9f54aad93dbe573655b012638d455975ed6ca/ios/Assets.xcassets/AppIcon.appiconset/AppIcon-1024x1024.png",
-      "tintColor": "000000",
-      "versions": [
-        {
-          "version": "0.5.2",
-          "buildVersion": "1",
-          "date": "2026-12-22",
-          "downloadURL": "https://github.com/Kosthi/ipatool-rs/releases/download/v0.5.2/ipatool-ios.ipa",
-          "size": 5946547,
-          "minOSVersion": "15.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: rs.ipatool.ios\n• Size: 6 MB\n──────────\nA command-line style utility for iOS that downloads and downgrades App Store apps using your own Apple account. It is aimed at users who need older…"
-        }
-      ],
-      "version": "0.5.2",
-      "versionDate": "2026-12-22",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: rs.ipatool.ios\n• Size: 6 MB\n──────────\nA command-line style utility for iOS that downloads and downgrades App Store apps using your own Apple account. It is aimed at users who need older…",
-      "downloadURL": "https://github.com/Kosthi/ipatool-rs/releases/download/v0.5.2/ipatool-ios.ipa",
-      "size": 5946547,
-      "minOSVersion": "15.0",
-      "fullDate": "20261222000000",
-      "type": 1
-    }
-  ]
+  "apps": []
 }

@@ -17,7 +17,7 @@
       "bundleID": "nl.sample.wiimoteDsu",
       "developerName": "marcowindt",
       "subtitle": "WiiMoteDSU turns your phone into a virtual Wii Remote, sending motion and button input to emulators that support the DSU protocol.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: nl.sample.wiimoteDsu\n• Size: 7 MB\n──────────\nWiiMoteDSU turns your phone into a virtual Wii Remote, sending motion and button input to emulators that support the DSU protocol.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: nl.sample.wiimoteDsu\n• Size: 7 MB\n──────────\nWiiMoteDSU turns your phone into a virtual Wii Remote, sending motion and button input to emulators that support the DSU protocol.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/marcowindt/WiiMoteDSU/15d1ec161f28e22a9ee02a643526e6a9958d6ead/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/marcowindt/WiiMoteDSU/15d1ec161f28e22a9ee02a643526e6a9958d6ead/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "000000",

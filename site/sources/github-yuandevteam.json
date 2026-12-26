@@ -17,7 +17,7 @@
       "bundleID": "net.yuandev.onexray",
       "developerName": "YuanDevTeam",
       "subtitle": "OneXray is a proxy client built on Xray-core, with routing rules and subscription support for managing your own servers. It does not include any…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (tunnel, widgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: net.yuandev.onexray\n• Size: 93 MB\n──────────\nOneXray is a proxy client built on Xray-core, with routing rules and subscription support for managing your own servers. It does not include any servers, so you bring your own configuration.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (tunnel, widgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: net.yuandev.onexray\n• Size: 93 MB\n──────────\nOneXray is a proxy client built on Xray-core, with routing rules and subscription support for managing your own servers. It does not include any servers, so you bring your own configuration.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/YuanDevTeam/OneXray/febf6ddca8b6f5e2566386d6822b76bdf7437930/assets/logo.png",
       "icon": "https://raw.githubusercontent.com/YuanDevTeam/OneXray/febf6ddca8b6f5e2566386d6822b76bdf7437930/assets/logo.png",
       "tintColor": "000000",

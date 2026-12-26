@@ -17,7 +17,7 @@
       "bundleID": "com.tiebalite.app",
       "developerName": "toamdou",
       "subtitle": "TiebaLite is a native client for browsing Baidu Tieba forums, with sign-in support and filtering options. It is in Chinese and can browse and read…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (TiebaLiveActivity)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.tiebalite.app\n• Size: 5 MB\n──────────\nTiebaLite is a native client for browsing Baidu Tieba forums, with sign-in support and filtering options. It is in Chinese and can browse and read content but cannot post.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (TiebaLiveActivity)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.tiebalite.app\n• Size: 5 MB\n──────────\nTiebaLite is a native client for browsing Baidu Tieba forums, with sign-in support and filtering options. It is in Chinese and can browse and read content but cannot post.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/toamdou/TiebaLite-IOS/bc180fc5184a07fad08ce6e9d1c0abfad6a9afdc/TiebaLite/Images.xcassets/AppIcon.appiconset/icon-1024.png",
       "icon": "https://raw.githubusercontent.com/toamdou/TiebaLite-IOS/bc180fc5184a07fad08ce6e9d1c0abfad6a9afdc/TiebaLite/Images.xcassets/AppIcon.appiconset/icon-1024.png",
       "tintColor": "000000",

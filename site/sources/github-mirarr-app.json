@@ -17,17 +17,17 @@
       "bundleID": "com.example.Mirarr",
       "developerName": "mirarr-app",
       "subtitle": "Mirarr is a movie and TV streaming app that aims to simplify finding and watching films and shows. This build is a refreshed IPA of the app.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.example.Mirarr\n• Size: 12 MB\n──────────\nMirarr is a movie and TV streaming app that aims to simplify finding and watching films and shows. This build is a refreshed IPA of the app.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.example.Mirarr\n• Size: 12 MB\n──────────\nMirarr is a movie and TV streaming app that aims to simplify finding and watching films and shows. This build is a refreshed IPA of the app.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/mirarr-app/mirarr/68b46b2c72b0f6eecca863081afd3891d1911668/ios/Runner/Assets.xcassets/AppIcon.appiconset/1024.png",
       "icon": "https://raw.githubusercontent.com/mirarr-app/mirarr/68b46b2c72b0f6eecca863081afd3891d1911668/ios/Runner/Assets.xcassets/AppIcon.appiconset/1024.png",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "3.3.6",
-          "buildVersion": "3.3.6",
-          "date": "2026-12-09",
-          "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.6/mirarr.ipa",
-          "size": 11801168,
+          "version": "3.3.7",
+          "buildVersion": "3.3.7",
+          "date": "2026-12-25",
+          "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.7/mirarr.ipa",
+          "size": 11873498,
           "minOSVersion": "13.0",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.example.Mirarr\n• Size: 12 MB\n──────────\nMirarr is a movie and TV streaming app that aims to simplify finding and watching films and shows. This build is a refreshed IPA of the app."
         },
@@ -50,13 +50,13 @@
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.example.Mirarr\n• Size: 26 MB\n──────────\nMirarr is a movie and TV streaming app that aims to simplify finding and watching films and shows. This build is a refreshed IPA of the app."
         }
       ],
-      "version": "3.3.6",
-      "versionDate": "2026-12-09",
+      "version": "3.3.7",
+      "versionDate": "2026-12-25",
       "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.example.Mirarr\n• Size: 12 MB\n──────────\nMirarr is a movie and TV streaming app that aims to simplify finding and watching films and shows. This build is a refreshed IPA of the app.",
-      "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.6/mirarr.ipa",
-      "size": 11801168,
+      "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.7/mirarr.ipa",
+      "size": 11873498,
       "minOSVersion": "13.0",
-      "fullDate": "20261209000000",
+      "fullDate": "20261225000000",
       "type": 1
     }
   ]

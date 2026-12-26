@@ -17,7 +17,7 @@
       "bundleID": "com.chrismack.locus",
       "developerName": "ChrisMack32",
       "subtitle": "Locus is a free, open-source tool that spoofs your iPhone's GPS location by injecting coordinates through Apple's developer location service, so…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.chrismack.locus\n• Size: 7 MB\n──────────\nLocus is a free, open-source tool that spoofs your iPhone's GPS location by injecting coordinates through Apple's developer location service, so Maps and other apps see the fake position. Tap the map, search for a place, or simulate driving a route, after a one-time pairing setup.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.chrismack.locus\n• Size: 7 MB\n──────────\nLocus is a free, open-source tool that spoofs your iPhone's GPS location by injecting coordinates through Apple's developer location service, so Maps and other apps see the fake position. Tap the map, search for a place, or simulate driving a route, after a one-time pairing setup.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Locus/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Locus/icon.webp",
       "tintColor": "000000",

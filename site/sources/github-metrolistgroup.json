@@ -17,28 +17,28 @@
       "bundleID": "com.metrolist.MetrolistApp",
       "developerName": "MetrolistGroup",
       "subtitle": "Metrolist is a YouTube Music client built around a Material Design interface, giving you a clean way to browse and play music from YouTube's catalog.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (MetrolistWidget)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.metrolist.MetrolistApp\n• Size: 51 MB\n──────────\nMetrolist is a YouTube Music client built around a Material Design interface, giving you a clean way to browse and play music from YouTube's catalog.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (MetrolistWidget)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.metrolist.MetrolistApp\n• Size: 45 MB\n──────────\nMetrolist is a YouTube Music client built around a Material Design interface, giving you a clean way to browse and play music from YouTube's catalog.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/MetrolistGroup/Metrolist/b897871889fdbc6ba1b8e1949120a9f0d88861fa/iosApp/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "icon": "https://raw.githubusercontent.com/MetrolistGroup/Metrolist/b897871889fdbc6ba1b8e1949120a9f0d88861fa/iosApp/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "14.2.0",
-          "buildVersion": "14.2.0",
-          "date": "2026-12-18",
-          "downloadURL": "https://github.com/MetrolistGroup/Metrolist/releases/download/v14.2.0/Metrolist.ipa",
-          "size": 51075265,
+          "version": "14.2.1",
+          "buildVersion": "14.2.1",
+          "date": "2026-12-26",
+          "downloadURL": "https://github.com/MetrolistGroup/Metrolist/releases/download/v14.2.1/Metrolist.ipa",
+          "size": 44597400,
           "minOSVersion": "15.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (MetrolistWidget)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.metrolist.MetrolistApp\n• Size: 51 MB\n──────────\nMetrolist is a YouTube Music client built around a Material Design interface, giving you a clean way to browse and play music from YouTube's catalog."
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (MetrolistWidget)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.metrolist.MetrolistApp\n• Size: 45 MB\n──────────\nMetrolist is a YouTube Music client built around a Material Design interface, giving you a clean way to browse and play music from YouTube's catalog."
         }
       ],
-      "version": "14.2.0",
-      "versionDate": "2026-12-18",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (MetrolistWidget)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.metrolist.MetrolistApp\n• Size: 51 MB\n──────────\nMetrolist is a YouTube Music client built around a Material Design interface, giving you a clean way to browse and play music from YouTube's catalog.",
-      "downloadURL": "https://github.com/MetrolistGroup/Metrolist/releases/download/v14.2.0/Metrolist.ipa",
-      "size": 51075265,
+      "version": "14.2.1",
+      "versionDate": "2026-12-26",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (MetrolistWidget)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.metrolist.MetrolistApp\n• Size: 45 MB\n──────────\nMetrolist is a YouTube Music client built around a Material Design interface, giving you a clean way to browse and play music from YouTube's catalog.",
+      "downloadURL": "https://github.com/MetrolistGroup/Metrolist/releases/download/v14.2.1/Metrolist.ipa",
+      "size": 44597400,
       "minOSVersion": "15.0",
-      "fullDate": "20261218000000",
+      "fullDate": "20261226000000",
       "type": 1
     }
   ]

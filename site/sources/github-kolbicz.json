@@ -17,28 +17,28 @@
       "bundleID": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
       "subtitle": "WQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: cz.kolbi.wqfiles\n• Size: 4 MB\n──────────\nWQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite databases, and back up, restore or clear app data without a jailbreak or kernel exploit.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: cz.kolbi.wqfiles\n• Size: 4 MB\n──────────\nUses hotd0g and worse_query, iOS exploits that can read and change other apps' files.\n\nWQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite databases, and back up, restore or clear app data without a jailbreak or kernel exploit.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/icon.webp",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "0.9.92",
-          "buildVersion": "161",
-          "date": "2026-12-24",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.92/WQFiles.ipa",
-          "size": 4390961,
+          "version": "0.9.93",
+          "buildVersion": "162",
+          "date": "2026-12-25",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.93/WQFiles.ipa",
+          "size": 4409193,
           "minOSVersion": "15.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: cz.kolbi.wqfiles\n• Size: 4 MB\n──────────\nWQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: cz.kolbi.wqfiles\n• Size: 4 MB\n──────────\nUses hotd0g and worse_query, iOS exploits that can read and change other apps' files.\n\nWQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite…"
         }
       ],
-      "version": "0.9.92",
-      "versionDate": "2026-12-24",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: cz.kolbi.wqfiles\n• Size: 4 MB\n──────────\nWQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite…",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.92/WQFiles.ipa",
-      "size": 4390961,
+      "version": "0.9.93",
+      "versionDate": "2026-12-25",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: cz.kolbi.wqfiles\n• Size: 4 MB\n──────────\nUses hotd0g and worse_query, iOS exploits that can read and change other apps' files.\n\nWQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite…",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.93/WQFiles.ipa",
+      "size": 4409193,
       "minOSVersion": "15.0",
-      "fullDate": "20261224000000",
+      "fullDate": "20261225000000",
       "type": 1
     },
     {
@@ -47,7 +47,7 @@
       "bundleID": "com.zeroxjf.ios-cyanide1",
       "developerName": "kolbicz",
       "subtitle": "Cyanide applies system tweaks on supported iOS versions using the DarkSword kernel exploit, with no jailbreak required. It is aimed at users who…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (CyanideControls)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.zeroxjf.ios-cyanide1\n• Size: 7 MB\n──────────\nCyanide applies system tweaks on supported iOS versions using the DarkSword kernel exploit, with no jailbreak required. It is aimed at users who want jailbreak-style customization while staying on a stock, unjailbroken device.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (CyanideControls)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.zeroxjf.ios-cyanide1\n• Size: 7 MB\n──────────\nContains kernel exploit code, the kind jailbreak tools use.\n\nCyanide applies system tweaks on supported iOS versions using the DarkSword kernel exploit, with no jailbreak required. It is aimed at users who want jailbreak-style customization while staying on a stock, unjailbroken device.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/kolbicz/Cyanide/d4e0c34681d78e9c31415d6dc72cc1fcab2606e1/Cyanide/Assets.xcassets/AppIcon.appiconset/icon-ios-1024x1024.png",
       "icon": "https://raw.githubusercontent.com/kolbicz/Cyanide/d4e0c34681d78e9c31415d6dc72cc1fcab2606e1/Cyanide/Assets.xcassets/AppIcon.appiconset/icon-ios-1024x1024.png",
       "tintColor": "000000",
@@ -59,12 +59,12 @@
           "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.42.0/Cyanide-1.42.0.ipa",
           "size": 7389946,
           "minOSVersion": "16.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (CyanideControls)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.zeroxjf.ios-cyanide1\n• Size: 7 MB\n──────────\nCyanide applies system tweaks on supported iOS versions using the DarkSword kernel exploit, with no jailbreak required. It is aimed at users who…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (CyanideControls)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.zeroxjf.ios-cyanide1\n• Size: 7 MB\n──────────\nContains kernel exploit code, the kind jailbreak tools use.\n\nCyanide applies system tweaks on supported iOS versions using the DarkSword kernel exploit, with no jailbreak required. It is aimed at users who…"
         }
       ],
       "version": "1.42.0",
       "versionDate": "2026-12-14",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (CyanideControls)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.zeroxjf.ios-cyanide1\n• Size: 7 MB\n──────────\nCyanide applies system tweaks on supported iOS versions using the DarkSword kernel exploit, with no jailbreak required. It is aimed at users who…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (CyanideControls)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.zeroxjf.ios-cyanide1\n• Size: 7 MB\n──────────\nContains kernel exploit code, the kind jailbreak tools use.\n\nCyanide applies system tweaks on supported iOS versions using the DarkSword kernel exploit, with no jailbreak required. It is aimed at users who…",
       "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.42.0/Cyanide-1.42.0.ipa",
       "size": 7389946,
       "minOSVersion": "16.0",

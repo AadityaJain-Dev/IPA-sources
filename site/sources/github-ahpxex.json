@@ -17,28 +17,28 @@
       "bundleID": "com.readaware.app",
       "developerName": "ahpxex",
       "subtitle": "ReadAware is an offline e-book reader that handles EPUB, MOBI, AZW3 and PDF files, with an optional AI reading assistant built in.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.readaware.app\n• Size: 18 MB\n──────────\nReadAware is an offline e-book reader that handles EPUB, MOBI, AZW3 and PDF files, with an optional AI reading assistant built in.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.readaware.app\n• Size: 18 MB\n──────────\nReadAware is an offline e-book reader that handles EPUB, MOBI, AZW3 and PDF files, with an optional AI reading assistant built in.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/ahpxex/read-aware/646fd4c6babbe6c10c2aef8ddb6a4d042c75dbf8/apps/desktop/src-tauri/gen/apple/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
       "icon": "https://raw.githubusercontent.com/ahpxex/read-aware/646fd4c6babbe6c10c2aef8ddb6a4d042c75dbf8/apps/desktop/src-tauri/gen/apple/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "0.7.1",
-          "buildVersion": "0.7.1",
-          "date": "2026-12-20",
-          "downloadURL": "https://github.com/ahpxex/read-aware/releases/download/v0.7.1/ReadAware-ios-arm64.ipa",
-          "size": 17743024,
+          "version": "0.7.2",
+          "buildVersion": "0.7.2",
+          "date": "2026-12-25",
+          "downloadURL": "https://github.com/ahpxex/read-aware/releases/download/v0.7.2/ReadAware-ios-arm64.ipa",
+          "size": 18397705,
           "minOSVersion": "16.0",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.readaware.app\n• Size: 18 MB\n──────────\nReadAware is an offline e-book reader that handles EPUB, MOBI, AZW3 and PDF files, with an optional AI reading assistant built in."
         }
       ],
-      "version": "0.7.1",
-      "versionDate": "2026-12-20",
+      "version": "0.7.2",
+      "versionDate": "2026-12-25",
       "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.readaware.app\n• Size: 18 MB\n──────────\nReadAware is an offline e-book reader that handles EPUB, MOBI, AZW3 and PDF files, with an optional AI reading assistant built in.",
-      "downloadURL": "https://github.com/ahpxex/read-aware/releases/download/v0.7.1/ReadAware-ios-arm64.ipa",
-      "size": 17743024,
+      "downloadURL": "https://github.com/ahpxex/read-aware/releases/download/v0.7.2/ReadAware-ios-arm64.ipa",
+      "size": 18397705,
       "minOSVersion": "16.0",
-      "fullDate": "20261220000000",
+      "fullDate": "20261225000000",
       "type": 1
     }
   ]

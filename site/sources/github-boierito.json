@@ -17,7 +17,7 @@
       "bundleID": "com.certlium.crumb",
       "developerName": "boierito",
       "subtitle": "Crumb downloads App Store apps and older versions as IPA files using your Apple ID, handy for saving builds or grabbing versions no longer offered…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: com.certlium.crumb\n• Size: 42 MB\n──────────\nCrumb downloads App Store apps and older versions as IPA files using your Apple ID, handy for saving builds or grabbing versions no longer offered. No tweaks are bundled with this build.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: com.certlium.crumb\n• Size: 42 MB\n──────────\nCrumb downloads App Store apps and older versions as IPA files using your Apple ID, handy for saving builds or grabbing versions no longer offered. No tweaks are bundled with this build.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/boierito/Crumb/f877f6d38a61653a14d956bc542eadc5bdf51e19/Crumb/Assets/Assets.xcassets/AppIcon.appiconset/Light.png",
       "icon": "https://raw.githubusercontent.com/boierito/Crumb/f877f6d38a61653a14d956bc542eadc5bdf51e19/Crumb/Assets/Assets.xcassets/AppIcon.appiconset/Light.png",
       "tintColor": "000000",

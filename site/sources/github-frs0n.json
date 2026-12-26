@@ -17,7 +17,7 @@
       "bundleID": "me.ssus.gestaltedit1",
       "developerName": "frs0n",
       "subtitle": "GestaltEdit lets you edit iOS MobileGestalt settings directly on your device to change feature flags, with built-in backup and restore so you can…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: me.ssus.gestaltedit1\n• Size: 6 MB\n──────────\nGestaltEdit lets you edit iOS MobileGestalt settings directly on your device to change feature flags, with built-in backup and restore so you can revert changes.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: me.ssus.gestaltedit1\n• Size: 6 MB\n──────────\nUses hotd0g and worse_query, iOS exploits that can read and change other apps' files.\n\nGestaltEdit lets you edit iOS MobileGestalt settings directly on your device to change feature flags, with built-in backup and restore so you can revert changes.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/frs0n/GestaltEdit/d624aa15609fe20698cc6bf72bc83f9c68b8d7f0/docs/icon.png",
       "icon": "https://raw.githubusercontent.com/frs0n/GestaltEdit/d624aa15609fe20698cc6bf72bc83f9c68b8d7f0/docs/icon.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v3.0.4/GestaltEdit-v3.0.4-adhoc.ipa",
           "size": 6031105,
           "minOSVersion": "26.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: me.ssus.gestaltedit1\n• Size: 6 MB\n──────────\nGestaltEdit lets you edit iOS MobileGestalt settings directly on your device to change feature flags, with built-in backup and restore so you can…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: me.ssus.gestaltedit1\n• Size: 6 MB\n──────────\nUses hotd0g and worse_query, iOS exploits that can read and change other apps' files.\n\nGestaltEdit lets you edit iOS MobileGestalt settings directly on your device to change feature flags, with built-in backup and restore so you can…"
         }
       ],
       "version": "3.0.4",
       "versionDate": "2026-12-24",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: me.ssus.gestaltedit1\n• Size: 6 MB\n──────────\nGestaltEdit lets you edit iOS MobileGestalt settings directly on your device to change feature flags, with built-in backup and restore so you can…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: me.ssus.gestaltedit1\n• Size: 6 MB\n──────────\nUses hotd0g and worse_query, iOS exploits that can read and change other apps' files.\n\nGestaltEdit lets you edit iOS MobileGestalt settings directly on your device to change feature flags, with built-in backup and restore so you can…",
       "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v3.0.4/GestaltEdit-v3.0.4-adhoc.ipa",
       "size": 6031105,
       "minOSVersion": "26.0",
@@ -47,7 +47,7 @@
       "bundleID": "me.ssus.placard",
       "developerName": "frs0n",
       "subtitle": "Placard lets you browse, create, and install animated Lock Screen wallpapers on iOS 26 and later.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: me.ssus.placard\n• Size: 7 MB\n──────────\nPlacard lets you browse, create, and install animated Lock Screen wallpapers on iOS 26 and later.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: me.ssus.placard\n• Size: 7 MB\n──────────\nUses worse_query, an iOS exploit that can read and change other apps' files.\n\nPlacard lets you browse, create, and install animated Lock Screen wallpapers on iOS 26 and later.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/frs0n/placard/7f470dd0242f9d69ea5ad17e521566487706c891/docs/images/app-icon.png",
       "icon": "https://raw.githubusercontent.com/frs0n/placard/7f470dd0242f9d69ea5ad17e521566487706c891/docs/images/app-icon.png",
       "tintColor": "000000",
@@ -59,12 +59,12 @@
           "downloadURL": "https://github.com/frs0n/placard/releases/download/v2.0.3/placard-v2.0.3-unsigned.ipa",
           "size": 6699817,
           "minOSVersion": "26.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: me.ssus.placard\n• Size: 7 MB\n──────────\nPlacard lets you browse, create, and install animated Lock Screen wallpapers on iOS 26 and later."
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: me.ssus.placard\n• Size: 7 MB\n──────────\nUses worse_query, an iOS exploit that can read and change other apps' files.\n\nPlacard lets you browse, create, and install animated Lock Screen wallpapers on iOS 26 and later."
         }
       ],
       "version": "2.0.3",
       "versionDate": "2026-11-14",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: me.ssus.placard\n• Size: 7 MB\n──────────\nPlacard lets you browse, create, and install animated Lock Screen wallpapers on iOS 26 and later.",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: me.ssus.placard\n• Size: 7 MB\n──────────\nUses worse_query, an iOS exploit that can read and change other apps' files.\n\nPlacard lets you browse, create, and install animated Lock Screen wallpapers on iOS 26 and later.",
       "downloadURL": "https://github.com/frs0n/placard/releases/download/v2.0.3/placard-v2.0.3-unsigned.ipa",
       "size": 6699817,
       "minOSVersion": "26.0",

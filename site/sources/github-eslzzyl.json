@@ -17,7 +17,7 @@
       "bundleID": "org.eu.eslzzyl.Pixiv-SwiftUI",
       "developerName": "Eslzzyl",
       "subtitle": "Pixiv-SwiftUI is a third-party Pixiv client built with SwiftUI for iOS, iPadOS and macOS, covering illustration, manga and novel recommendations…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: org.eu.eslzzyl.Pixiv-SwiftUI\n• Size: 13 MB\n──────────\nPixiv-SwiftUI is a third-party Pixiv client built with SwiftUI for iOS, iPadOS and macOS, covering illustration, manga and novel recommendations, rankings, search and bookmarks. It adds a built-in comment system, batch downloads, data import and export, dark mode and theme customization.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: org.eu.eslzzyl.Pixiv-SwiftUI\n• Size: 13 MB\n──────────\nPixiv-SwiftUI is a third-party Pixiv client built with SwiftUI for iOS, iPadOS and macOS, covering illustration, manga and novel recommendations, rankings, search and bookmarks. It adds a built-in comment system, batch downloads, data import and export, dark mode and theme customization.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pixiv-SwiftUI/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pixiv-SwiftUI/icon.webp",
       "tintColor": "000000",

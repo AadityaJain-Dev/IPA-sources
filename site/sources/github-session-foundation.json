@@ -17,7 +17,7 @@
       "bundleID": "com.loki-project.loki-messenger",
       "developerName": "session-foundation",
       "subtitle": "Session is a private messenger that needs no phone number and routes messages through a decentralised network of user-operated servers, so there are…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (SessionNotificationServiceExtension, SessionShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: com.loki-project.loki-messenger\n• Size: 59 MB\n──────────\nSession is a private messenger that needs no phone number and routes messages through a decentralised network of user-operated servers, so there are no central servers to leak or sell your data.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (SessionNotificationServiceExtension, SessionShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: com.loki-project.loki-messenger\n• Size: 59 MB\n──────────\nSession is a private messenger that needs no phone number and routes messages through a decentralised network of user-operated servers, so there are no central servers to leak or sell your data.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/session-foundation/session-ios/6323eef57a436a371e23d9a0b1b96b6a860d3920/Session/Meta/Images.xcassets/AppIcons/AppIcon-Meeting.appiconset/Icon-1024.png",
       "icon": "https://raw.githubusercontent.com/session-foundation/session-ios/6323eef57a436a371e23d9a0b1b96b6a860d3920/Session/Meta/Images.xcassets/AppIcons/AppIcon-Meeting.appiconset/Icon-1024.png",
       "tintColor": "000000",

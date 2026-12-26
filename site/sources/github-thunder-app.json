@@ -17,28 +17,28 @@
       "bundleID": "com.hjiangsu.thunder",
       "developerName": "thunder-app",
       "subtitle": "Thunder is an open source client for browsing and posting on Lemmy and PieFed communities across the fediverse, with no ads or trackers.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (Open In Thunder)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.hjiangsu.thunder\n• Size: 36 MB\n──────────\nThunder is an open source client for browsing and posting on Lemmy and PieFed communities across the fediverse, with no ads or trackers.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (Open In Thunder)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.hjiangsu.thunder\n• Size: 36 MB\n──────────\nThunder is an open source client for browsing and posting on Lemmy and PieFed communities across the fediverse, with no ads or trackers.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/thunder-app/thunder/5de6adb5c333f8787d47e9c6e936e8bcbeda5a43/fastlane/metadata/android/en-US/images/icon.png",
       "icon": "https://raw.githubusercontent.com/thunder-app/thunder/5de6adb5c333f8787d47e9c6e936e8bcbeda5a43/fastlane/metadata/android/en-US/images/icon.png",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "0.9.0",
-          "buildVersion": "102",
-          "date": "2026-12-22",
-          "downloadURL": "https://github.com/thunder-app/thunder/releases/download/0.9.0/thunder-v0.9.0.ipa",
-          "size": 36424620,
+          "version": "0.9.1",
+          "buildVersion": "103",
+          "date": "2026-12-25",
+          "downloadURL": "https://github.com/thunder-app/thunder/releases/download/0.9.1/thunder-v0.9.1.ipa",
+          "size": 36427852,
           "minOSVersion": "15.0",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (Open In Thunder)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.hjiangsu.thunder\n• Size: 36 MB\n──────────\nThunder is an open source client for browsing and posting on Lemmy and PieFed communities across the fediverse, with no ads or trackers."
         }
       ],
-      "version": "0.9.0",
-      "versionDate": "2026-12-22",
+      "version": "0.9.1",
+      "versionDate": "2026-12-25",
       "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (Open In Thunder)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.hjiangsu.thunder\n• Size: 36 MB\n──────────\nThunder is an open source client for browsing and posting on Lemmy and PieFed communities across the fediverse, with no ads or trackers.",
-      "downloadURL": "https://github.com/thunder-app/thunder/releases/download/0.9.0/thunder-v0.9.0.ipa",
-      "size": 36424620,
+      "downloadURL": "https://github.com/thunder-app/thunder/releases/download/0.9.1/thunder-v0.9.1.ipa",
+      "size": 36427852,
       "minOSVersion": "15.0",
-      "fullDate": "20261222000000",
+      "fullDate": "20261225000000",
       "type": 1
     }
   ]

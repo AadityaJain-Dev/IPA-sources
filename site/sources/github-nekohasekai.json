@@ -17,28 +17,28 @@
       "bundleID": "io.nekohasekai.screensharing",
       "developerName": "nekohasekai",
       "subtitle": "Open Screen Sharing is a free, open-source remote desktop client built for Mac screen sharing and public networks, with solid support for standard…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: io.nekohasekai.screensharing\n• Size: 12 MB\n──────────\nOpen Screen Sharing is a free, open-source remote desktop client built for Mac screen sharing and public networks, with solid support for standard VNC and RDP connections.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: io.nekohasekai.screensharing\n• Size: 12 MB\n──────────\nOpen Screen Sharing is a free, open-source remote desktop client built for Mac screen sharing and public networks, with solid support for standard VNC and RDP connections.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenScreenSharing/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenScreenSharing/icon.webp",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "1.1.0",
-          "buildVersion": "105",
-          "date": "2026-12-13",
-          "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.1.0/OpenScreenSharing.ipa",
-          "size": 12223656,
+          "version": "1.1.1",
+          "buildVersion": "109",
+          "date": "2026-12-26",
+          "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.1.1/OpenScreenSharing.ipa",
+          "size": 12191235,
           "minOSVersion": "15.0",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: io.nekohasekai.screensharing\n• Size: 12 MB\n──────────\nOpen Screen Sharing is a free, open-source remote desktop client built for Mac screen sharing and public networks, with solid support for standard…"
         }
       ],
-      "version": "1.1.0",
-      "versionDate": "2026-12-13",
+      "version": "1.1.1",
+      "versionDate": "2026-12-26",
       "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: io.nekohasekai.screensharing\n• Size: 12 MB\n──────────\nOpen Screen Sharing is a free, open-source remote desktop client built for Mac screen sharing and public networks, with solid support for standard…",
-      "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.1.0/OpenScreenSharing.ipa",
-      "size": 12223656,
+      "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.1.1/OpenScreenSharing.ipa",
+      "size": 12191235,
       "minOSVersion": "15.0",
-      "fullDate": "20261213000000",
+      "fullDate": "20261226000000",
       "type": 1
     }
   ]

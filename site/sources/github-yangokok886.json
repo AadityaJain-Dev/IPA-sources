@@ -17,7 +17,7 @@
       "bundleID": "com.xuegao.theosmobilecompiler",
       "developerName": "yangokok886",
       "subtitle": "Dylix is an on-device workbench for iOS tweak development, letting you manage projects, edit source, and build dylibs and debs locally with embedded…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (TweakForgeActivity, TweakForgeShare)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.xuegao.theosmobilecompiler\n• Size: 104 MB\n──────────\nDylix is an on-device workbench for iOS tweak development, letting you manage projects, edit source, and build dylibs and debs locally with embedded Clang, LLD, and Logos. An AI assistant can read headers, explain code, and edit projects according to the permissions you grant it.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (TweakForgeActivity, TweakForgeShare)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.xuegao.theosmobilecompiler\n• Size: 104 MB\n──────────\nDylix is an on-device workbench for iOS tweak development, letting you manage projects, edit source, and build dylibs and debs locally with embedded Clang, LLD, and Logos. An AI assistant can read headers, explain code, and edit projects according to the permissions you grant it.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dylix/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dylix/icon.webp",
       "tintColor": "000000",

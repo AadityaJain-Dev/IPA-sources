@@ -17,28 +17,28 @@
       "bundleID": "com.kuschqin.madeira.steamui",
       "developerName": "kuscholar",
       "subtitle": "iDeck runs Valve's Steam client in Big Picture mode and compatible Windows PC games locally on iPhone and iPad, using Madeira, Wine, FEX and Metal…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Madeira.debug, __preview\n• Extensions: 1 (MadeiraJITHelper)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.kuschqin.madeira.steamui\n• Size: 174 MB\n──────────\niDeck runs Valve's Steam client in Big Picture mode and compatible Windows PC games locally on iPhone and iPad, using Madeira, Wine, FEX and Metal. It is experimental and requires iOS 26 or later, JIT, and your own Steam files.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Madeira.debug, __preview\n• Extensions: 1 (MadeiraJITHelper)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.kuschqin.madeira.steamui\n• Size: 173 MB\n──────────\niDeck runs Valve's Steam client in Big Picture mode and compatible Windows PC games locally on iPhone and iPad, using Madeira, Wine, FEX and Metal. It is experimental and requires iOS 26 or later, JIT, and your own Steam files.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDeck/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDeck/icon.webp",
       "tintColor": "000000",
       "versions": [
         {
           "version": "0.1.3",
-          "buildVersion": "145",
-          "date": "2026-11-06",
-          "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.1.3-alpha.6/iDeck-0.1.3-alpha.6-build145.ipa",
-          "size": 173835258,
+          "buildVersion": "791",
+          "date": "2026-12-26",
+          "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.1.3-alpha.7/iDeck-0.1.3-alpha.7-build791.ipa",
+          "size": 173287432,
           "minOSVersion": "26.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Madeira.debug, __preview\n• Extensions: 1 (MadeiraJITHelper)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.kuschqin.madeira.steamui\n• Size: 174 MB\n──────────\niDeck runs Valve's Steam client in Big Picture mode and compatible Windows PC games locally on iPhone and iPad, using Madeira, Wine, FEX and Metal…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Madeira.debug, __preview\n• Extensions: 1 (MadeiraJITHelper)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.kuschqin.madeira.steamui\n• Size: 173 MB\n──────────\niDeck runs Valve's Steam client in Big Picture mode and compatible Windows PC games locally on iPhone and iPad, using Madeira, Wine, FEX and Metal…"
         }
       ],
       "version": "0.1.3",
-      "versionDate": "2026-11-06",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Madeira.debug, __preview\n• Extensions: 1 (MadeiraJITHelper)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.kuschqin.madeira.steamui\n• Size: 174 MB\n──────────\niDeck runs Valve's Steam client in Big Picture mode and compatible Windows PC games locally on iPhone and iPad, using Madeira, Wine, FEX and Metal…",
-      "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.1.3-alpha.6/iDeck-0.1.3-alpha.6-build145.ipa",
-      "size": 173835258,
+      "versionDate": "2026-12-26",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Madeira.debug, __preview\n• Extensions: 1 (MadeiraJITHelper)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: com.kuschqin.madeira.steamui\n• Size: 173 MB\n──────────\niDeck runs Valve's Steam client in Big Picture mode and compatible Windows PC games locally on iPhone and iPad, using Madeira, Wine, FEX and Metal…",
+      "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.1.3-alpha.7/iDeck-0.1.3-alpha.7-build791.ipa",
+      "size": 173287432,
       "minOSVersion": "26.0",
-      "fullDate": "20261106000000",
+      "fullDate": "20261226000000",
       "type": 1
     }
   ]

@@ -17,28 +17,28 @@
       "bundleID": "com.j0shua.S5LBox",
       "developerName": "j0shua-SYSON",
       "subtitle": "S5LBox emulates the original iPhone 3G hardware so you can run iPhone OS 3 inside an app on a modern device.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.j0shua.S5LBox\n• Size: 3 MB\n──────────\nS5LBox emulates the original iPhone 3G hardware so you can run iPhone OS 3 inside an app on a modern device.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.j0shua.S5LBox\n• Size: 20 MB\n──────────\nS5LBox emulates the original iPhone 3G hardware so you can run iPhone OS 3 inside an app on a modern device.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/j0shua-SYSON/S5LBox/df6f4a751da1fe99cd1ddc4729850f62b7068117/app/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "icon": "https://raw.githubusercontent.com/j0shua-SYSON/S5LBox/df6f4a751da1fe99cd1ddc4729850f62b7068117/app/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "1.1.0",
-          "buildVersion": "2",
-          "date": "2026-10-19",
-          "downloadURL": "https://github.com/j0shua-SYSON/S5LBox/releases/download/v1.1.0/S5LBox.ipa",
-          "size": 2531819,
+          "version": "1.2.0",
+          "buildVersion": "3",
+          "date": "2026-12-25",
+          "downloadURL": "https://github.com/j0shua-SYSON/S5LBox/releases/download/v1.2.0/S5LBox.ipa",
+          "size": 20065497,
           "minOSVersion": "13.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.j0shua.S5LBox\n• Size: 3 MB\n──────────\nS5LBox emulates the original iPhone 3G hardware so you can run iPhone OS 3 inside an app on a modern device."
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.j0shua.S5LBox\n• Size: 20 MB\n──────────\nS5LBox emulates the original iPhone 3G hardware so you can run iPhone OS 3 inside an app on a modern device."
         }
       ],
-      "version": "1.1.0",
-      "versionDate": "2026-10-19",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.j0shua.S5LBox\n• Size: 3 MB\n──────────\nS5LBox emulates the original iPhone 3G hardware so you can run iPhone OS 3 inside an app on a modern device.",
-      "downloadURL": "https://github.com/j0shua-SYSON/S5LBox/releases/download/v1.1.0/S5LBox.ipa",
-      "size": 2531819,
+      "version": "1.2.0",
+      "versionDate": "2026-12-25",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.j0shua.S5LBox\n• Size: 20 MB\n──────────\nS5LBox emulates the original iPhone 3G hardware so you can run iPhone OS 3 inside an app on a modern device.",
+      "downloadURL": "https://github.com/j0shua-SYSON/S5LBox/releases/download/v1.2.0/S5LBox.ipa",
+      "size": 20065497,
       "minOSVersion": "13.0",
-      "fullDate": "20261019000000",
+      "fullDate": "20261225000000",
       "type": 1
     }
   ]

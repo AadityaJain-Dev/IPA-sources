@@ -17,7 +17,7 @@
       "bundleID": "ru.at.say",
       "developerName": "svanichkin",
       "subtitle": "Say is a peer-to-peer voice and video calling app that connects devices directly, with no account and no central server. Calls are encrypted end to…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: ru.at.say\n• Size: 15 MB\n──────────\nSay is a peer-to-peer voice and video calling app that connects devices directly, with no account and no central server. Calls are encrypted end to end.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: ru.at.say\n• Size: 15 MB\n──────────\nSay is a peer-to-peer voice and video calling app that connects devices directly, with no account and no central server. Calls are encrypted end to end.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/svanichkin/say/4f59a714a5de9ded6cd82b6488c62f822c9081c3/mobile/ios/Say/Assets.xcassets/AppIcon.appiconset/icon.png",
       "icon": "https://raw.githubusercontent.com/svanichkin/say/4f59a714a5de9ded6cd82b6488c62f822c9081c3/mobile/ios/Say/Assets.xcassets/AppIcon.appiconset/icon.png",
       "tintColor": "000000",

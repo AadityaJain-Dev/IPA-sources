@@ -17,7 +17,7 @@
       "bundleID": "org.getlantern.lantern",
       "developerName": "getlantern",
       "subtitle": "Lantern is a nonprofit VPN built to get around censorship and keep your connection private, developed over years of work in heavily restricted…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (LanternWidget, Tunnel)\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: org.getlantern.lantern\n• Size: 93 MB\n──────────\nLantern is a nonprofit VPN built to get around censorship and keep your connection private, developed over years of work in heavily restricted networks. Pro subscriptions fund access for people who need it most.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (LanternWidget, Tunnel)\n• Devices: iPhone, iPad · Minimum iOS 15.6\n• Installs as: org.getlantern.lantern\n• Size: 93 MB\n──────────\nLantern is a nonprofit VPN built to get around censorship and keep your connection private, developed over years of work in heavily restricted networks. Pro subscriptions fund access for people who need it most.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/getlantern/lantern/3a90e59bdfb357ce0861c7395856a627d4b843f7/ios/Runner/Assets.xcassets/AppIcon.appiconset/ItunesArtwork@2x.png",
       "icon": "https://raw.githubusercontent.com/getlantern/lantern/3a90e59bdfb357ce0861c7395856a627d4b843f7/ios/Runner/Assets.xcassets/AppIcon.appiconset/ItunesArtwork@2x.png",
       "tintColor": "000000",

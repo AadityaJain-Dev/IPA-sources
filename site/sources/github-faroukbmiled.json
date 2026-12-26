@@ -17,7 +17,7 @@
       "bundleID": "ryuk2.anoxclan.com",
       "developerName": "faroukbmiled",
       "subtitle": "RyukSign is an on-device iOS app signer and installer derived from Feather. It signs and installs apps with a .p12 and .mobileprovision pair…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SandboxEscapeBlock\n• Extensions: 2 (RyukSignTunnel, RyukSignWidgetExtensionExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: ryuk2.anoxclan.com\n• Size: 56 MB\n──────────\nRyukSign is an on-device iOS app signer and installer derived from Feather. It signs and installs apps with a .p12 and .mobileprovision pair, manages tweaks, transfers files over HTTP or WebDAV, and tracks app updates, all without a computer.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SandboxEscapeBlock\n• Extensions: 2 (RyukSignTunnel, RyukSignWidgetExtensionExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: ryuk2.anoxclan.com\n• Size: 56 MB\n──────────\nRyukSign is an on-device iOS app signer and installer derived from Feather. It signs and installs apps with a .p12 and .mobileprovision pair, manages tweaks, transfers files over HTTP or WebDAV, and tracks app updates, all without a computer.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RyukSign/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RyukSign/icon.webp",
       "tintColor": "000000",

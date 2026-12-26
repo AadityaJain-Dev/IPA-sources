@@ -17,7 +17,7 @@
       "bundleID": "com.lollipopkit.toolbox",
       "developerName": "lollipopkit",
       "subtitle": "ServerBox is an open source toolbox for monitoring and managing Linux, Unix, and Windows servers from your phone. It combines live metrics, SSH and…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (LinuxFiles, StatusWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.lollipopkit.toolbox\n• Size: 75 MB\n──────────\nServerBox is an open source toolbox for monitoring and managing Linux, Unix, and Windows servers from your phone. It combines live metrics, SSH and Mosh terminals, file management, containers, virtualization, remote desktop, and an AI Agent in one app.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (LinuxFiles, StatusWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.lollipopkit.toolbox\n• Size: 75 MB\n──────────\nServerBox is an open source toolbox for monitoring and managing Linux, Unix, and Windows servers from your phone. It combines live metrics, SSH and Mosh terminals, file management, containers, virtualization, remote desktop, and an AI Agent in one app.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/icon.webp",
       "tintColor": "000000",

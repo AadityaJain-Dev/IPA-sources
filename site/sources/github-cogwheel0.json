@@ -17,7 +17,7 @@
       "bundleID": "app.cogwheel.conduit",
       "developerName": "cogwheel0",
       "subtitle": "A client for connecting to your own AI chat servers, including Open WebUI, LibreChat, and Ollama. It lets you chat with self-hosted models through…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 3 (ConduitWidgetExtension, NotificationService, ShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: app.cogwheel.conduit\n• Size: 59 MB\n──────────\nA client for connecting to your own AI chat servers, including Open WebUI, LibreChat, and Ollama. It lets you chat with self-hosted models through the server you point it at.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 3 (ConduitWidgetExtension, NotificationService, ShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: app.cogwheel.conduit\n• Size: 59 MB\n──────────\nA client for connecting to your own AI chat servers, including Open WebUI, LibreChat, and Ollama. It lets you chat with self-hosted models through the server you point it at.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/cogwheel0/conduit/213376a386d994d561f856c859eeea4070e62e9d/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
       "icon": "https://raw.githubusercontent.com/cogwheel0/conduit/213376a386d994d561f856c859eeea4070e62e9d/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
       "tintColor": "000000",

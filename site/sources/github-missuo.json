@@ -17,7 +17,7 @@
       "bundleID": "sb.moe.kumone-ios",
       "developerName": "missuo",
       "subtitle": "Kumone is a native iOS client for NetEase Cloud Music that connects straight to NetEase's own API with no third-party server in between. It offers…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: sb.moe.kumone-ios\n• Size: 5 MB\n──────────\nKumone is a native iOS client for NetEase Cloud Music that connects straight to NetEase's own API with no third-party server in between. It offers QR-code login, gray-track unblocking, synced lyrics with translations, artwork-tinted now playing, and playlist management, in English and Simplified Chinese.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: sb.moe.kumone-ios\n• Size: 5 MB\n──────────\nKumone is a native iOS client for NetEase Cloud Music that connects straight to NetEase's own API with no third-party server in between. It offers QR-code login, gray-track unblocking, synced lyrics with translations, artwork-tinted now playing, and playlist management, in English and Simplified Chinese.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kumone/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kumone/icon.webp",
       "tintColor": "000000",

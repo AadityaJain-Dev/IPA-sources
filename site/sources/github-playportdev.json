@@ -17,7 +17,7 @@
       "bundleID": "dev.playport.app",
       "developerName": "playportdev",
       "subtitle": "Playport runs Windows games, both 64-bit and 32-bit, directly on your iPhone's own CPU and GPU with no PC, cloud, or streaming involved. Install a…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (PlayportJIT)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: dev.playport.app\n• Size: 413 MB\n──────────\nPlayport runs Windows games, both 64-bit and 32-bit, directly on your iPhone's own CPU and GPU with no PC, cloud, or streaming involved. Install a game from your library, connect a controller, and press Play. Requires iOS 26 or later with JIT enabled via LocalDevVPN or StikDebug.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (PlayportJIT)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: dev.playport.app\n• Size: 413 MB\n──────────\nPlayport runs Windows games, both 64-bit and 32-bit, directly on your iPhone's own CPU and GPU with no PC, cloud, or streaming involved. Install a game from your library, connect a controller, and press Play. Requires iOS 26 or later with JIT enabled via LocalDevVPN or StikDebug.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Playport/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Playport/icon.webp",
       "tintColor": "000000",

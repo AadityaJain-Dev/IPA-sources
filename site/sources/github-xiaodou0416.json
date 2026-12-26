@@ -17,7 +17,7 @@
       "bundleID": "com.beans.app",
       "developerName": "XIaodou0416",
       "subtitle": "Beans Music is an open source SwiftUI music player for iOS 15 and later that pulls in NetEase Cloud Music, QQ Music and Kugou, with local playlists…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.beans.app\n• Size: 9 MB\n──────────\nBeans Music is an open source SwiftUI music player for iOS 15 and later that pulls in NetEase Cloud Music, QQ Music and Kugou, with local playlists, offline downloads, word by word lyrics, several player page layouts and an equalizer.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 15.0\n• Installs as: com.beans.app\n• Size: 9 MB\n──────────\nBeans Music is an open source SwiftUI music player for iOS 15 and later that pulls in NetEase Cloud Music, QQ Music and Kugou, with local playlists, offline downloads, word by word lyrics, several player page layouts and an equalizer.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Beans-Music/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Beans-Music/icon.webp",
       "tintColor": "000000",

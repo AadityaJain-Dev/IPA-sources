@@ -17,28 +17,28 @@
       "bundleID": "com.md3music.md3music",
       "developerName": "EPXiaohua",
       "subtitle": "MD3Music is a Flutter music player built on the Kugou Music API, with an embedded Rust API server so it works without any external server. It offers…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (MD3MusicBroadcast, MD3Widget)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.md3music.md3music\n• Size: 60 MB\n──────────\nMD3Music is a Flutter music player built on the Kugou Music API, with an embedded Rust API server so it works without any external server. It offers Material 3 and Apple Music style player pages, word-by-word lyrics, and several audio output options.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (MD3MusicBroadcast, MD3Widget)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.md3music.md3music\n• Size: 59 MB\n──────────\nMD3Music is a Flutter music player built on the Kugou Music API, with an embedded Rust API server so it works without any external server. It offers Material 3 and Apple Music style player pages, word-by-word lyrics, and several audio output options.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MD3Music-iOS/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MD3Music-iOS/icon.webp",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "6.2.0",
-          "buildVersion": "53",
-          "date": "2026-11-09",
-          "downloadURL": "https://github.com/EPXiaohua/MD3Music-iOS/releases/download/v6.2.0+53/MD3Music-3D-unsigned.ipa",
-          "size": 59561466,
+          "version": "6.4.1",
+          "buildVersion": "56",
+          "date": "2026-12-25",
+          "downloadURL": "https://github.com/EPXiaohua/MD3Music-iOS/releases/download/v6.4.1+56/MD3Music-3D-unsigned.ipa",
+          "size": 59313371,
           "minOSVersion": "15.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (MD3MusicBroadcast, MD3Widget)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.md3music.md3music\n• Size: 60 MB\n──────────\nMD3Music is a Flutter music player built on the Kugou Music API, with an embedded Rust API server so it works without any external server. It offers…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (MD3MusicBroadcast, MD3Widget)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.md3music.md3music\n• Size: 59 MB\n──────────\nMD3Music is a Flutter music player built on the Kugou Music API, with an embedded Rust API server so it works without any external server. It offers…"
         }
       ],
-      "version": "6.2.0",
-      "versionDate": "2026-11-09",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (MD3MusicBroadcast, MD3Widget)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.md3music.md3music\n• Size: 60 MB\n──────────\nMD3Music is a Flutter music player built on the Kugou Music API, with an embedded Rust API server so it works without any external server. It offers…",
-      "downloadURL": "https://github.com/EPXiaohua/MD3Music-iOS/releases/download/v6.2.0+53/MD3Music-3D-unsigned.ipa",
-      "size": 59561466,
+      "version": "6.4.1",
+      "versionDate": "2026-12-25",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (MD3MusicBroadcast, MD3Widget)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.md3music.md3music\n• Size: 59 MB\n──────────\nMD3Music is a Flutter music player built on the Kugou Music API, with an embedded Rust API server so it works without any external server. It offers…",
+      "downloadURL": "https://github.com/EPXiaohua/MD3Music-iOS/releases/download/v6.4.1+56/MD3Music-3D-unsigned.ipa",
+      "size": 59313371,
       "minOSVersion": "15.0",
-      "fullDate": "20261109000000",
+      "fullDate": "20261225000000",
       "type": 1
     }
   ]

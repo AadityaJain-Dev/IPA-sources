@@ -17,7 +17,7 @@
       "bundleID": "rs.robius.robrix",
       "developerName": "project-robius",
       "subtitle": "Robrix is a Matrix chat client with tabs for keeping several rooms open at once.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: rs.robius.robrix\n• Size: 67 MB\n──────────\nRobrix is a Matrix chat client with tabs for keeping several rooms open at once.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: rs.robius.robrix\n• Size: 67 MB\n──────────\nRobrix is a Matrix chat client with tabs for keeping several rooms open at once.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/project-robius/robrix/a14c51850c8904fa62db09f6768fb3a88d929709/packaging/ios/icons/Assets.xcassets/AppIcon.appiconset/AppIcon1024x1024.png",
       "icon": "https://raw.githubusercontent.com/project-robius/robrix/a14c51850c8904fa62db09f6768fb3a88d929709/packaging/ios/icons/Assets.xcassets/AppIcon.appiconset/AppIcon1024x1024.png",
       "tintColor": "000000",

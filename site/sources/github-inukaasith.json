@@ -17,28 +17,28 @@
       "bundleID": "com.twindesk.ios",
       "developerName": "Inuka Asith",
       "subtitle": "TwinDesk links your iPhone or iPad with a Mac, Windows PC or Linux computer, mirroring its screen or adding a second display while sharing files…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (Broadcast, Share)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.twindesk.ios\n• Size: 6 MB\n──────────\nTwinDesk links your iPhone or iPad with a Mac, Windows PC or Linux computer, mirroring its screen or adding a second display while sharing files, clipboard, notifications, sound, camera and remote control over Wi-Fi, USB or Bluetooth. The TwinDesk desktop app is required.",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (Broadcast, Share)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.twindesk.ios\n• Size: 6 MB\n──────────\nTwinDesk links your iPhone or iPad with a Mac, Windows PC or Linux computer, mirroring its screen or adding a second display while sharing files, clipboard, notifications, sound, camera and remote control over Wi-Fi, USB or Bluetooth. The TwinDesk desktop app is required.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/icon.webp",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "3.4.1",
-          "buildVersion": "159",
-          "date": "2026-12-24",
-          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk.ipa",
-          "size": 5708407,
+          "version": "3.5.1",
+          "buildVersion": "177",
+          "date": "2026-12-26",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.5.1/TwinDesk.ipa",
+          "size": 6294852,
           "minOSVersion": "16.0",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (Broadcast, Share)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.twindesk.ios\n• Size: 6 MB\n──────────\nTwinDesk links your iPhone or iPad with a Mac, Windows PC or Linux computer, mirroring its screen or adding a second display while sharing files…"
         }
       ],
-      "version": "3.4.1",
-      "versionDate": "2026-12-24",
+      "version": "3.5.1",
+      "versionDate": "2026-12-26",
       "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (Broadcast, Share)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.twindesk.ios\n• Size: 6 MB\n──────────\nTwinDesk links your iPhone or iPad with a Mac, Windows PC or Linux computer, mirroring its screen or adding a second display while sharing files…",
-      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk.ipa",
-      "size": 5708407,
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.5.1/TwinDesk.ipa",
+      "size": 6294852,
       "minOSVersion": "16.0",
-      "fullDate": "20261224000000",
+      "fullDate": "20261226000000",
       "type": 1
     }
   ]
