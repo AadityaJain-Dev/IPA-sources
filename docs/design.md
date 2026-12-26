@@ -346,6 +346,23 @@ _state/hosts.json        hosts unreachable from GitHub Actions, with the date of
 - The repo is public, so Actions minutes are free. A job can run at most 6 h. The per-run IPA budget keeps daily runs to minutes.
 - Cloudflare serves the site as a static-assets Worker named `ipa-sources` (Cloudflare recommends Workers over Pages for new Git-connected sites). Workers Builds deploys the `publish` branch on every push: production branch `publish`, preview builds off, no build command, deploy command `npx wrangler deploy`. `deploy/wrangler.jsonc` on `main` (`name`, `compatibility_date`, `assets.directory: ./site`, no `main` script) is copied to the root of `publish` by every build; `name` must match the Worker's name. Custom domain `ipa-sources.aadityajain.dev`. Free plan: 20,000 files, 25 MiB per file.
 
+## Workflow (`.github/workflows/token-monitor.yml`)
+
+Watches the `<token>` in `fastsign.dev/d/<token>/<handle>/<file>` links, which changes over time. It runs separately from `publish.yml` and never touches the `publish` branch.
+
+- Triggers: `schedule` hourly at minute 17 (`17 * * * *`), and `workflow_dispatch`. GitHub cron can run 10 to 30 minutes late, so an interval in the log is approximate. Scheduled workflows run only from the default branch, so the schedule starts only once this is merged to `main`.
+- `permissions: contents: write`; its own `concurrency` group (`token-monitor`), so a long `publish` run never delays it. No `npm ci`: the command uses built-ins only.
+- Steps: check out `main`; set up Node; check out the `token-log` branch into `./log` (if it does not exist yet, start an empty orphan branch); run `node src/cli.js token-check --log-dir log` and copy its line to the step summary; commit and push `token-log.jsonl` to `token-log` only if it changed.
+- The `token-log` branch is an orphan branch created by the first run. Nothing deploys it. Only a token change adds a commit, so no Cloudflare deploy is triggered.
+- `token-check` streams the Aggregate Repo, stops at the first `fastsign.dev/d/<token>/` link (reading at most 64 KB) and compares that token with the last one in the log. On a change it makes one `GET` with `Range: bytes=0-0` for the same file under the previous token, and records the status and whether the server answered 206. It appends one JSON line to `token-log.jsonl`:
+
+  ```
+  { seenAt, token, previousToken, previousSeenAt, intervalMinutes, oldToken: { status, honouredRange } | null }
+  ```
+
+  The first entry has `previousToken`, `previousSeenAt`, `intervalMinutes` and `oldToken` all `null`. `oldToken.status` is `null` when the old-token request failed. Nothing is appended while the token is unchanged.
+- The job does not fail on a token change, or when the old-token check gets no answer. It fails only when the current token cannot be read.
+
 ## Commands
 
 `node src/cli.js <command>` (also `npm run build`, `npm run seed`, `npm run seed:upload`):
@@ -354,6 +371,7 @@ _state/hosts.json        hosts unreachable from GitHub Actions, with the date of
 - `seed`: `--aggregate <file>`, `--recheck-hosts`; state, the downloaded repo.json and `seed-report.md` go under `.cache/`
 - `seed-upload`: `--force` uploads even when some IPAs were never attempted
 - `seed-download`: no options
+- `token-check`: `--log-dir <dir>` (required), the folder holding `token-log.jsonl`. Prints one line: `unchanged since <date>`, or `changed: <old> -> <new> after <n> min; old token answered <status>` (`changed: none -> <token>` on the first run; `old token answered no response` when the old-token request failed). Exit 0 for every outcome, including a failed old-token check; exit 1 when the current token cannot be read or `--log-dir` is missing.
 
 ## Config (`config.json` on `main`)
 
@@ -383,6 +401,7 @@ _state/hosts.json        hosts unreachable from GitHub Actions, with the date of
   - index and report writers
   - the index page (its HTML, and filtering, sorting and the URL hash)
   - IPA inspector with backoff (network behind an injectable fetch)
+  - token monitor: `token-probe.js` (reads the token, probes the old one, builds the log entry; fetch injected) and `token-log.js` (the log file and one check run)
 - Tests run against a small hand-made `repo.json` fixture plus tiny zip and plist fixtures. Together they cover:
   - several **Sources** and an unknown origin
   - a **Variant** with a hidden "No Plugins" build
@@ -394,6 +413,6 @@ _state/hosts.json        hosts unreachable from GitHub Actions, with the date of
   - a binary plist
   - resume after a partial facts store
   - host backoff and the offline stop
-- CI runs `npm test` before building, and nothing is published if tests fail.
+- `publish.yml` runs `npm test` before building, and nothing is published if tests fail. The token monitor runs no tests, deliberately.
 
 ## Comments

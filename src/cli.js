@@ -8,6 +8,7 @@ import { loadConfig } from './config.js';
 import { runBuild, runSeed, progressLine, FACTS_FILE } from './pipeline.js';
 import { renderSeedReport } from './site.js';
 import { seedUpload, seedDownload } from './seed-upload.js';
+import { runTokenCheck } from './token-log.js';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const CACHE = join(ROOT, '.cache');
@@ -22,6 +23,8 @@ Commands:
   seed          First-time run: inspect every IPA with no per-run limit. Resumable:
                 run it again after any interruption and it continues.
   seed-upload   Push the seed results to the publish branch's _state/ folder.
+  token-check   Read the current fastsign.dev token, compare it with the last one in the log and append
+                a line when it changed (used by the hourly token-monitor workflow).
   seed-download Merge the publish branch's seed results into .cache/_state/, to continue
                 a seed on another computer. "seed" does this by itself on a fresh clone.
 
@@ -41,6 +44,9 @@ The seed writes its report to .cache/seed-report.md and its state to .cache/_sta
 
 seed-upload options:
   --force                 Upload even though some IPAs were never attempted
+
+token-check options:
+  --log-dir <dir>         Folder holding token-log.jsonl (required)
 
 Ctrl+C once: finish the reads in progress, save and stop. Twice: stop at once.
 
@@ -165,6 +171,17 @@ const COMMANDS = {
     }
   },
 
+  async 'token-check'(args, { out, fetch, now }) {
+    const { values } = parseArgs({ args, options: { 'log-dir': { type: 'string' } } });
+    if (!values['log-dir']) throw new Error('--log-dir is required.');
+    const config = await loadConfig();
+    const { summary } = await runTokenCheck({
+      logDir: resolve(values['log-dir']), fetch, url: config.aggregateURL, userAgent: config.ipaReads.userAgent, now: now(),
+    });
+    out(summary);
+    return 0;
+  },
+
   async 'seed-download'(args, { out, err }) {
     parseArgs({ args, options: {} });
     const { downloaded, records } = seedDownload({ repoDir: ROOT, stateDir: join(CACHE, '_state'), log: (m) => err(m) });
@@ -182,7 +199,7 @@ const COMMANDS = {
 };
 
 /** Runs the CLI and returns the exit code. */
-export async function main(argv, { out = console.log, err = console.error } = {}) {
+export async function main(argv, { out = console.log, err = console.error, fetch = globalThis.fetch, now = Date.now } = {}) {
   const [command, ...rest] = argv;
   if (!command || command === '-h' || command === '--help' || rest.includes('--help')) {
     out(HELP);
@@ -195,7 +212,7 @@ export async function main(argv, { out = console.log, err = console.error } = {}
     return 1;
   }
   try {
-    return await run(rest, { out, err });
+    return await run(rest, { out, err, fetch, now });
   } catch (error) {
     err(`Error: ${error.message}`);
     return 1;

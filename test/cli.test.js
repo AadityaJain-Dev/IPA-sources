@@ -1,6 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFile } from 'node:fs/promises';
+import { readFile, mkdtemp } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import { main } from '../src/cli.js';
 
 function capture() {
@@ -30,4 +32,33 @@ test('the sample Aggregate Repo fixture has the expected shape', async () => {
   assert.ok(Array.isArray(repo.apps) && repo.apps.length >= 10);
   assert.equal(repo.news.length, 1);
   for (const entry of repo.apps) assert.equal(entry.versions.length, 1);
+});
+
+test('token-check wires the log, the config URL and the injected fetch; exits 0 on a changed token', async () => {
+  const dir = await mkdtemp(join(tmpdir(), 'cli-token-'));
+  const calls = [];
+  const fetch = async (url, init) => {
+    calls.push(url);
+    return new Response('{"u":"https://fastsign.dev/d/tok/h/A.ipa"}', { status: 200 });
+  };
+  const io = capture();
+  assert.equal(await main(['token-check', '--log-dir', dir], { ...io, fetch, now: () => Date.parse('2026-12-26T10:00:00Z') }), 0);
+  assert.equal(calls[0], 'https://fastsign.dev/repo.json');
+  assert.match(io.lines.join('\n'), /changed: none -> tok/);
+  const again = capture();
+  assert.equal(await main(['token-check', '--log-dir', dir], { ...again, fetch, now: () => Date.parse('2026-12-26T11:00:00Z') }), 0);
+  assert.equal(again.lines.join('\n'), 'unchanged since 2026-12-26');
+});
+
+test('token-check exits 1 when the current token cannot be read, and needs --log-dir', async () => {
+  const fetch = async () => new Response('x', { status: 500 });
+  const io = capture();
+  assert.equal(await main(['token-check', '--log-dir', '.'], { ...io, fetch }), 1);
+  assert.equal(await main(['token-check'], capture()), 1);
+});
+
+test('help lists token-check', async () => {
+  const io = capture();
+  await main(['--help'], io);
+  assert.match(io.lines.join('\n'), /token-check/);
 });
