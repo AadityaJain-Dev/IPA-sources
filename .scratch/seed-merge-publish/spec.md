@@ -27,7 +27,17 @@ Written 2026-12-26 (draft, from the "seed reads 3k IPAs" follow-up to the never-
 
 ## Risks
 
-- **Stale `publish` overwriting newer local work.** The merge rule keeps an `ok` record over a non-`ok` one and the newer attempt otherwise, so a good local read is never replaced by an older `publish` record. This is the rule `seed:download` already uses.
+- **Stale `publish` overwriting newer local work.** It cannot. The rule is `pickRecord` in `src/facts-store.js`, the one `seed:download` and `seed:upload` already use: an `ok` record beats a non-`ok` one, otherwise the newer attempt wins, and a tie goes to the incoming (`publish`) record.
+
+  | Local | Publish | Kept |
+  |---|---|---|
+  | `ok`, newer | `ok`, older | local |
+  | `ok`, older | `ok`, newer | publish |
+  | `ok`, any age | `failed` or `unreadable`, any age | the `ok` one |
+  | `failed`, newer | `failed`, older | local (its try count and retry time carry over) |
+  | `failed`, older | `failed`, newer | publish |
+
+  Two cases to know about. An old `ok` beats a newer `failed`: the `ok` record is facts about the IPA's contents and a later failure can be a hiccup; if the file is really gone, pruning removes the record after 30 days missing. A tie between equal timestamps goes to `publish`, which is harmless because equal timestamps mean the same read. `seed:upload` merges again with the same rule, so it cannot replace a newer record on `publish` with an older one either.
 - **One more network call at the start.** It is a `git fetch` of one branch; the cost is seconds. A slow or failing fetch must not block the seed (see above).
 - **Surprise for someone who wants a clean re-read.** They delete `.cache/_state/ipa-facts.jsonl` and pass `--no-download`, and the README says so.
 
