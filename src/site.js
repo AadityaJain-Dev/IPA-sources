@@ -1,6 +1,9 @@
 // index.json and the run report (spec "Outputs on the publish branch"). The page is in page/.
 // Source names and other text come from third parties: everything is escaped.
 
+/** A run reads "never tried" URLs; above this share of all URLs the report warns that something is off. */
+const NEW_URL_WARNING_RATIO = 0.03;
+
 export function escapeHTML(value) {
   return String(value ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 }
@@ -75,6 +78,11 @@ export function renderReport(run) {
   lines.push('## IPA reads', '');
   lines.push(`- Read this run: ${i.done ?? 0} of ${i.total ?? 0} (ok ${i.ok ?? 0}, failed ${i.failed ?? 0}, unreadable ${i.unreadable ?? 0})`);
   lines.push(`- Never tried before this run: ${i.neverTried ?? 0}; retries due: ${i.dueRetries ?? 0}; retries waiting: ${i.waitingRetries ?? 0}; weekly rechecks due: ${i.dueRechecks ?? 0}; rechecks waiting: ${i.waitingRechecks ?? 0}; left for later runs (budget): ${i.overBudget ?? 0}`);
+  if (i.neverTried > 0) lines.push(`- Never tried, by host: ${(i.neverTriedByHost ?? []).slice(0, 5).map((h) => `${escapeMarkdown(h.host)} ${h.count}`).join(', ')}`);
+  if (i.urlCount && i.neverTried > i.urlCount * NEW_URL_WARNING_RATIO) {
+    lines.push(`- **Unusually many new IPA URLs: ${i.neverTried} of ${i.urlCount} (more than ${NEW_URL_WARNING_RATIO * 100}%).** Check whether a host changed its URLs, for example a token that rotates. The facts store finds records by URL, so such URLs are read again.`);
+  }
+  if (run.pruned) lines.push(`- Facts records: ${run.pruned.marked} newly missing from the Aggregate Repo, ${run.pruned.cleared} back, ${run.pruned.pruned} removed after missing for a long time`);
   if (i.stoppedReason) lines.push(`- **Stopped early: ${escapeMarkdown(i.stoppedReason)}**`);
   lines.push(`- Unverified builds published: ${run.sources.reduce((s, x) => s + x.unverified, 0)}`);
   lines.push('');

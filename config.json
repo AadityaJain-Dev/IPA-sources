@@ -16,6 +16,7 @@
     "timeoutMs": 60000,
     "maxTries": 3,
     "recheckAfterDays": 7,
+    "pruneAfterDays": 30,
     "userAgent": "ipa-sources-bot"
   },
   "hostBackoff": {

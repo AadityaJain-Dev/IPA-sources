@@ -48,6 +48,10 @@ _Avoid_: fake bundle ID, alias
 The verified facts about a build (tweaks, extensions, devices, minimum iOS, real bundle ID, size, warnings) placed at the top of its description in a **Source File**.
 _Avoid_: header, metadata block
 
+**Facts key**:
+The download URL with its volatile part removed (the daily token in `fastsign.dev/d/<token>/…` becomes `*`). The facts store finds an IPA's record by it, so the same file under a new token is not read again.
+_Avoid_: URL key, cache key
+
 **Build Marker**:
 A label saying how an **Entry**'s build differs from others of the same tweak (for example "No Plugins", "Not Patched", "iOS 15+", "TrollStore only"); it may appear in the name, the file name, the subtitle or the description.
 _Avoid_: tag, flavor

@@ -6,9 +6,48 @@ import { dirname } from 'node:path';
 
 export const STATUS = Object.freeze({ OK: 'ok', FAILED: 'failed', UNREADABLE: 'unreadable' });
 
-/** Reads every parseable line; later lines win. Broken lines (an interrupted write) are skipped. */
+const DAY = 24 * 60 * 60 * 1000;
+
+/**
+ * The **Facts key** of a download URL: the URL with its volatile part removed, so the same file always finds the
+ * same record. fastsign.dev proxies Telegram files as `fastsign.dev/d/<token>/<handle>/<file>`, and the token
+ * changes about daily; the same file under a new token is the same IPA.
+ */
+export function factsKey(url) {
+  return typeof url === 'string' ? url.replace(/^(https?:\/\/(?:www\.)?fastsign\.dev\/d\/)[^/]+\//i, '$1*/') : url;
+}
+
+/** A Map from download URL to record that finds records by Facts key. Each record keeps the latest real URL. */
+export class FactsMap extends Map {
+  get(url) {
+    return super.get(factsKey(url));
+  }
+  has(url) {
+    return super.has(factsKey(url));
+  }
+  set(url, record) {
+    return super.set(factsKey(url), record);
+  }
+  delete(url) {
+    return super.delete(factsKey(url));
+  }
+}
+
+const attemptTime = (record) => Date.parse(record.checkedAt ?? record.lastTriedAt ?? '') || 0;
+
+/** Which of two records for one IPA to keep: an `ok` record wins, otherwise the more recent attempt (a tie goes to `incoming`). */
+export function pickRecord(current, incoming) {
+  if (current.status === STATUS.OK && incoming.status !== STATUS.OK) return current;
+  if (incoming.status === STATUS.OK && current.status !== STATUS.OK) return incoming;
+  return attemptTime(incoming) >= attemptTime(current) ? incoming : current;
+}
+
+/**
+ * Reads every parseable line; later lines win. Broken lines (an interrupted write) are skipped. Records saved under
+ * different URLs with one Facts key (the same file under an old and a new token) are combined with `pickRecord`.
+ */
 export function readFactsFile(path) {
-  const facts = new Map();
+  const facts = new FactsMap();
   if (!existsSync(path)) return facts;
   for (const line of readFileSync(path, 'utf8').split('\n')) {
     if (line.trim() === '') continue;
@@ -19,10 +58,38 @@ export function readFactsFile(path) {
       continue;
     }
     if (record && typeof record.url === 'string' && Object.values(STATUS).includes(record.status)) {
-      facts.set(record.url, record);
+      const current = facts.get(record.url);
+      facts.set(record.url, current && current.url !== record.url ? pickRecord(current, record) : record);
     }
   }
   return facts;
+}
+
+/**
+ * Keeps the facts store from growing for ever (spec "State"). A record whose URL is not in `liveURLs` gets
+ * `missingSince`; one that is back loses it; one missing for more than `pruneAfterDays` days is removed.
+ * Only records that change are touched, so a normal day rewrites few lines. Returns { marked, cleared, pruned }.
+ */
+export function markAndPrune(facts, liveURLs, { now, pruneAfterDays }) {
+  const live = new Set([...liveURLs].map(factsKey));
+  const today = new Date(now).toISOString();
+  const counts = { marked: 0, cleared: 0, pruned: 0 };
+  for (const [key, record] of [...facts]) {
+    if (live.has(key)) {
+      if (record.missingSince) {
+        const { missingSince, ...rest } = record;
+        facts.set(record.url, rest);
+        counts.cleared += 1;
+      }
+    } else if (!record.missingSince) {
+      facts.set(record.url, { ...record, missingSince: today });
+      counts.marked += 1;
+    } else if (now - Date.parse(record.missingSince) > pruneAfterDays * DAY) {
+      facts.delete(record.url);
+      counts.pruned += 1;
+    }
+  }
+  return counts;
 }
 
 /** Opens a store: `facts` is the in-memory map, `append` writes one record immediately. */
