@@ -1,0 +1,25 @@
+# 04: Version 2 facts from the file list and Info.plist
+
+Status: ready-for-agent
+Blocked by: 03
+
+Spec: [../spec.md](../spec.md), *New facts kept*, first group
+
+Test-first, in `src/ipa-contents.js` and `src/ipa-reader.js`. No new request.
+
+- From the file list:
+  - `frameworks` (names)
+  - `bundles` (names)
+  - `tweakFiles` (path, CRC32, uncompressed size for every non-`libswift` `.dylib` anywhere in the app, and every `.plist` inside a `*.bundle`)
+  - `hasITunesMetadata`
+- `libraries` stays exactly as today, so the **Fingerprint** does not change.
+- From `Info.plist`: `displayName`, `executable`, `iconFiles`, `requiredCapabilities`, `permissions` (key names only).
+- Records get `factsVersion: 2`.
+- `docs/design.md` *IPA inspection* updated. **Tweak File** added to `GLOSSARY.md`.
+
+**Acceptance**
+
+- Tests from file lists and plists cover: tweak dylibs in subfolders, framework and bundle names, an app with none, `iTunesMetadata.plist` present and absent, odd plist value types.
+- An existing Fingerprint test proves grouping is unchanged.
+
+## Comments
