@@ -136,7 +136,7 @@ Agreed in a discussion with the maintainer on 2026-12-27. Part of the [roadmap](
 - The daily Actions run reads **new** IPAs at version 2. It **never** upgrades old records: the full read stays local (see [docs/github-limits.md](../../docs/github-limits.md)). The separate passes (tweak files, settings bundles, extension types, icons) handle new keys on Actions within their own per-run budgets in `config.json`.
 - Merging records (`pickRecord`, `seed:download`): between two `ok` records the higher `factsVersion` wins, then the newer read.
 - The seed report gains a line for records still below the current version.
-- The full re-read (step 11) runs only after `_state` has moved to the private data repository (a separate spec), so the richest data is never public.
+- The full re-read (step 17) runs only after `_state` has moved to the private data repository (a separate spec), so the richest data is never public.
 
 ## Non-goals
 
@@ -168,19 +168,34 @@ Agreed in a discussion with the maintainer on 2026-12-27. Part of the [roadmap](
 
 ## Steps
 
+Pure modules (05–09) have no network code and no shared files, so they can be built at the same time as everything else. Steps 10, 11 and 13–16 wire them in.
+
 | # | Step | Blocked by | Status |
 | --- | --- | --- | --- |
 | 01 | [New Facts Summary layout, from today's data](issues/01-facts-summary-layout.md) | nothing | ready-for-agent |
 | 02 | [Sample: measure what IPAs contain](issues/02-sample-ipa-contents.md) | nothing | ready-for-agent |
 | 03 | [Facts version and re-read selection](issues/03-facts-version.md) | nothing | ready-for-agent |
 | 04 | [Version 2 facts from the file list and Info.plist](issues/04-file-list-and-plist-facts.md) | 03 | ready-for-agent |
-| 05 | [Read the start of the main program](issues/05-main-program-start.md) | 02, 04 | ready-for-agent |
-| 06 | [Safe keys from iTunesMetadata.plist](issues/06-itunes-metadata.md) | 04 | ready-for-agent |
-| 07 | [Tweak files: each distinct one once](issues/07-tweak-files.md) | 02, 04, 05 | ready-for-agent |
-| 08 | [Settings bundles to feature lists](issues/08-settings-bundles.md) | 02, 04 | ready-for-agent |
-| 09 | [Extension types](issues/09-extension-types.md) | 04 | ready-for-agent |
-| 10 | [App icons](issues/10-app-icons.md) | 02, 04 | ready-for-agent |
-| 11 | [Run the re-read and upload it](issues/11-run-reread.md) | 04–10 | ready-for-human |
-| 12 | [Facts Summary with the new facts](issues/12-facts-summary-new-facts.md) | 07, 08, 09 | ready-for-agent |
+| 05 | [Mach-O parser](issues/05-macho-parser.md) | nothing | ready-for-agent |
+| 06 | [Strings files and settings labels](issues/06-settings-labels.md) | nothing | ready-for-agent |
+| 07 | [Apple's altered PNG to a standard PNG](issues/07-cgbi-png.md) | nothing | ready-for-agent |
+| 08 | [Extension point labels](issues/08-extension-points.md) | nothing | ready-for-agent |
+| 09 | [Safe keys from iTunesMetadata.plist](issues/09-itunes-metadata-allowlist.md) | nothing | ready-for-agent |
+| 10 | [Read the start of the main program](issues/10-main-program-read.md) | 02, 04, 05 | ready-for-agent |
+| 11 | [Read iTunesMetadata.plist in the reader](issues/11-itunes-metadata-read.md) | 04, 09 | ready-for-agent |
+| 12 | [The distinct-key pass runner](issues/12-pass-runner.md) | 03 | ready-for-agent |
+| 13 | [Tweak files pass](issues/13-tweak-files-pass.md) | 02, 04, 05, 12 | ready-for-agent |
+| 14 | [Settings bundles pass](issues/14-settings-bundles-pass.md) | 02, 04, 06, 12 | ready-for-agent |
+| 15 | [Extension types pass](issues/15-extension-types-pass.md) | 04, 08, 12 | ready-for-agent |
+| 16 | [App icons pass](issues/16-app-icons-pass.md) | 02, 04, 07, 12 | ready-for-agent |
+| 17 | [Run the re-read and upload it](issues/17-run-reread.md) | 10, 11, 13–16, private-state/04 | ready-for-human |
+| 18 | [Facts Summary with the new facts](issues/18-facts-summary-new-facts.md) | 01, 13, 14, 15 | ready-for-agent |
+
+**Waves of parallel work:**
+
+1. **Now:** 01, 02, 03, 05, 06, 07, 08, 09 (eight agents, no shared files).
+2. **After 03:** 04 and 12, side by side.
+3. **After 04 and 12:** 10, 11, 13, 14, 15, 16. Steps 10 and 11 each add one call to `src/ipa-reader.js`, and 13–16 each register one pass; whichever lands second merges trivially.
+4. **Then:** 17 (maintainer), and 18.
 
 ## Comments

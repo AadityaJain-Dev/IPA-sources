@@ -59,7 +59,7 @@ The table lives in one place in the code, with a test per row. The maintainer sh
 
 ### The facts store
 
-- The re-read adds these fields from `iTunesMetadata.plist` to each IPA's record, inside its `appStore` object ([ipa-reread](../ipa-reread/spec.md) step 06): `genreId` (a number), `genre` (a string, the English name), and `subgenres` (a list of `{ genreId, genre }`, in the plist's order). All are `null` when the file is missing or has no genre. This spec only reads them. Reading the plist is the re-read's job.
+- The re-read adds these fields from `iTunesMetadata.plist` to each IPA's record, inside its `appStore` object ([ipa-reread](../ipa-reread/spec.md) steps 09 and 11): `genreId` (a number), `genre` (a string, the English name), and `subgenres` (a list of `{ genreId, genre }`, in the plist's order). All are `null` when the file is missing or has no genre. This spec only reads them. Reading the plist is the re-read's job.
 - A record without these fields (read before the re-read) means "not known yet", not "no genre".
 
 ### The website

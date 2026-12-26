@@ -1,7 +1,7 @@
 # 01: Category from the IPA's genre or the Entry
 
 Status: needs-triage
-Blocked by: the IPA re-read that stores `genreId` and `genre` in each facts record (no spec yet)
+Blocked by: ipa-reread/11 (the `appStore` fields; real genres arrive with ipa-reread/17)
 
 Spec: [../spec.md](../spec.md)
 
