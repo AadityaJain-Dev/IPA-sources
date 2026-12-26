@@ -6,7 +6,7 @@ Written 2026-12-27. Part of the [roadmap](../roadmap.md). Vocabulary: [GLOSSARY.
 
 ## Goal
 
-Every app in a **Source File** carries a `category` that each **Store** puts on the right shelf, and the site uses the same categories. The category comes from the App Store genre inside the IPA, so it is a fact about the app, not a guess.
+Every app in a **Source File** carries a `category` that each **Store** puts on the right shelf. The site shows each app's full App Store genre ("Photo & Video", "Games › Puzzle") from our own records, with the same eight Store categories as coarse filters. Both come from the App Store genre inside the IPA, so they are facts about the app, not guesses.
 
 ## What is true today
 
@@ -33,7 +33,7 @@ Decided per published app (**Variant**), in this order:
 2. **The Entry's own `category`**, when it maps onto the eight values by the alias rule below.
 3. **Nothing**: write no `category`. AltStore, SideStore and BariStore then show the app under Other, the same as an explicit `other`, and Feather and Ksign show no Category row instead of "Other". `other` is written only when a genre maps to it.
 
-`category` is always a lowercase string from the eight values. A value that maps to none of them is never passed through, so the same app is never on a shelf in one Store and shown raw in another.
+`category` is always a lowercase string from the eight values, or absent (decided 2026-12-27, recorded in [docs/design.md](../../docs/design.md) *Source File format*). It is never a free-form genre: AltStore, SideStore and BariStore would file the app under Other. A value that maps to none of the eight is never passed through, so the same app is never on a shelf in one Store and shown raw in another. The full genre goes on the site only.
 
 ### App Store genres to Store categories
 
@@ -59,20 +59,26 @@ The table lives in one place in the code, with a test per row. The maintainer sh
 
 ### The facts store
 
-- The re-read adds `genreId` (a number) and `genre` (a string) from `iTunesMetadata.plist` to each IPA's record, or `null` for both when the file is missing or has no genre. This spec only reads them. Reading the plist is the re-read's job.
+- The re-read adds these fields from `iTunesMetadata.plist` to each IPA's record: `genreId` (a number), `genre` (a string, the English name), and `subgenres` (a list of `{ genreId, genre }`, in the plist's order). All are `null` when the file is missing or has no genre. This spec only reads them. Reading the plist is the re-read's job.
 - A record without these fields (read before the re-read) means "not known yet", not "no genre".
 
 ### The website
 
-- `index.json` gets, per **Source**, `categories`: the number of published apps in each of the eight categories, with uncategorized apps counted under `other`.
-- `index.html` gets a category filter next to the type filter, using AltStore's names ("Photo & Video", "Developer"…). It shows the **Sources** that have at least one app in any chosen category. It is kept in the URL hash like the other filters. Each row shows its two largest categories, leaving out `other`.
-- The page uses the same eight values and the same names as the Stores, from the same table in the code.
+The site is built from our own records (the facts store and the **Variants**), not from the **Source Files**, so it is not limited to the eight Store values.
+
+- **The full genre** is shown for each app: the App Store `genre`, then its first subgenre after ` › ` when there is one ("Photo & Video", "Games › Puzzle"). It comes from the same build the Store category comes from (step 1 of *The category of an app*). An app with no genre in any build shows no genre, never the **Entry**'s own `category`: that is the **Source**'s text, not a fact from the IPA.
+- **The eight Store categories are coarse filters**: `index.html` gets a category filter next to the type filter, using AltStore's names ("Photo & Video", "Developer"…). It shows the **Sources** that have at least one app in any chosen category, and it is kept in the URL hash like the other filters. Apps without a category count as Other, as in the Stores.
+- `index.json` gets, per **Source**:
+  - `categories`: the number of published apps in each of the eight categories, with apps without a category counted under `other`
+  - `genres`: the number of published apps per full genre (`"Games › Puzzle": 3`), leaving out apps with no genre
+- Each **Source**'s row shows its two largest full genres.
+- The eight values and their names come from the same table in the code as the **Source Files**' `category`, so the filters and the Stores never disagree.
 
 ## Non-goals
 
 - No new **Store** behaviour and no category list of our own: AltStore's eight values are the format.
 - No guessing a category from an app's name or description.
-- `appPermissions` is not part of this spec. The survey's rules for it are in [docs/store-compatibility.md](../../docs/store-compatibility.md): every privacy key needs a non-empty usage description (an empty one fails the whole source in AltStore and SideStore), and the object form `{ "entitlements": [...], "privacy": { "NS…UsageDescription": "…" } }` is the only one every Store reads the same way. In AltStore, listing privacy keys without the entitlements does not stop the "undeclared permissions" alert. That needs entitlements from the code signature, which partial downloads do not read today.
+- No `appPermissions` in **Source Files**: decided on 2026-12-27 ([closed](../closed.md), [docs/design.md](../../docs/design.md) *Non-goals*). Without entitlements, which need the whole compressed main program, AltStore's alert stays anyway. An empty usage description would make AltStore and SideStore reject the whole **Source File**. The permission keys the re-read collects stay internal data for the website, which is outside this spec.
 
 ## Rules this must keep
 
@@ -86,6 +92,6 @@ The table lives in one place in the code, with a test per row. The maintainer sh
 | # | Step | Blocked by | Status |
 | --- | --- | --- | --- |
 | 01 | [Category from the IPA's genre or the Entry](issues/01-category-in-source-files.md) | the IPA re-read that stores `genreId` and `genre` | needs-triage |
-| 02 | [Categories on the website](issues/02-categories-on-the-site.md) | 01 | needs-triage |
+| 02 | [Genres and categories on the website](issues/02-categories-on-the-site.md) | 01 | needs-triage |
 
 ## Comments

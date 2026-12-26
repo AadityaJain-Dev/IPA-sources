@@ -6,7 +6,7 @@ Agreed in a design session on 2026-12-21/22 and built on 2026-12-22. This is the
 
 Split the **Aggregate Repo** (`https://fastsign.dev/repo.json`, Alan's Gigantic Repo) into one **Source File** per **Source**. Each **Store** then shows the real **Source** name, and a person can add only the **Sources** they trust. Each build also gets verified facts from its IPA, so its description becomes useful.
 
-It must work in every common **Store**: AltStore, SideStore, Feather, Ksign, BariStore, and stay harmless for ESign/Scarlet-style readers.
+It must work in every common **Store**: AltStore, SideStore, Feather, Ksign, BariStore, FlareStore, and stay harmless for ESign/Scarlet-style readers.
 
 ## Non-goals (decided)
 
@@ -14,6 +14,7 @@ It must work in every common **Store**: AltStore, SideStore, Feather, Ksign, Bar
 - No per-device **Source Files** for now: rejected, see [closed](../.scratch/closed.md).
 - No change to BariStore: rejected, see [closed](../.scratch/closed.md).
 - No minified output. JSON is pretty-printed with a 2-space indent: about 6% more after gzip, not noticeable.
+- No `appPermissions` in **Source Files** (decided 2026-12-27). Without entitlements, AltStore's undeclared-permissions alert stays anyway. Reading them needs the whole compressed main program, which was judged not worth downloading. An empty usage description would make AltStore and SideStore reject the whole **Source File**. The IPA's permission keys are still collected as internal data for the website. See [closed](../.scratch/closed.md) and [store-compatibility.md](store-compatibility.md).
 
 ## Pipeline (one run)
 
@@ -235,6 +236,7 @@ Each app (**Variant**):
   - Names are otherwise left as the **Source** wrote them.
 - `bundleIdentifier` and `bundleID`: the **Variant ID**
 - `developerName`, `subtitle`, `iconURL`, `icon`, `category`: from the newest **Entry**, unchanged (`category` is to be mapped onto AltStore's list: [.scratch/source-categories](../.scratch/source-categories/spec.md))
+- `category` (decided 2026-12-27): always one of AltStore's eight lowercase values (`developer`, `entertainment`, `games`, `lifestyle`, `photo-video`, `social`, `utilities`, `other`), or absent. Never a free-form genre: AltStore, SideStore and BariStore would file the app under Other. Until the mapping is built, the **Entry**'s own value is still copied as it is (only FastSign's own app has one)
 - `tintColor`: from the newest **Entry**, as six hex digits without `#`. Three digits are widened (`f80` → `ff8800`); eight are left out, because AltStore reads them as ARGB and Feather as RGBA
 - `screenshots` and `screenshotURLs`: from the newest **Entry**, rewritten into one shape (see [store-compatibility.md](store-compatibility.md)):
   - `screenshots` is `{ iphone: [...], ipad: [...] }`. Each item is a URL, or `{ imageURL, width, height }` when both sizes are whole numbers from 1 to 32767 (AltStore reads them as Int16).

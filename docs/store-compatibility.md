@@ -23,7 +23,7 @@ Read on 2026-12-27, at these commits:
 | **Feather** | Every **Entry** is its own row | First is the default; **version history** lists all | **Must be unique** | Update link only | ✅ Works; updates tracked per **Variant** |
 | **Ksign** | Every **Entry** is its own row | First is the default; version history | **Must be unique** | Nothing important | ✅ Works |
 | **BariStore** | Keeps the first, drops the rest | `versions[:1]` only | **Must be unique** (duplicates fold together) | Catalog key and update link | ✅ Works; updates tracked per **Variant** |
-| **FlareStore** | Unknown (closed source) | Unknown; its own editor writes only the legacy flat fields | Unknown | Unknown | Unknown |
+| **FlareStore** | Unknown (closed source) | Unknown whether older versions are shown; its own editor writes only the legacy flat fields | Unknown | Unknown | Unknown; our current files work (maintainer's report) |
 
 Common to all of them:
 
@@ -42,10 +42,10 @@ Common to all of them:
 | **BariStore** | Any; a non-string reads as empty | AltStore's list plus its own `stores` | Shown under **Other**; never fatal | Yes: one shelf per category on Featured, and a page per category | Not read |
 | **FlareStore** | Unknown | Unknown | Unknown | Unknown | Unknown |
 
-What this means for our output (the plan is in [.scratch/source-categories](../.scratch/source-categories/spec.md)):
+Decisions taken from this (2026-12-27; recorded in [docs/design.md](design.md) *Source File format* and *Non-goals*):
 
-- Write `category` only as one of AltStore's eight lowercase values. Every Store above accepts them, and AltStore, SideStore and BariStore put the app on the matching shelf. Any other string is never fatal, but it lands under Other in three Stores and is shown raw in two.
-- Write `appPermissions` only when every privacy key has a non-empty usage description, and write it as `{ "entitlements": ["…"], "privacy": { "NS…UsageDescription": "…" } }`. That is the one form AltStore, SideStore and Feather all read the same way (details under each Store).
+- **`category` is always one of AltStore's eight lowercase values, or absent.** Never a free-form genre: AltStore, SideStore and BariStore would file the app under Other, and Feather and Ksign would show the raw text. Every Store above accepts the eight values, and AltStore, SideStore and BariStore put the app on the matching shelf. The plan is in [.scratch/source-categories](../.scratch/source-categories/spec.md).
+- **`appPermissions` is never written.** Without entitlements, AltStore's undeclared-permissions alert stays anyway. Reading them needs the whole compressed main program, which was judged not worth downloading. An empty usage description would make AltStore and SideStore reject the whole Source File. The IPA's permission keys are still collected as internal data for the website. If this is ever reopened, the one form AltStore, SideStore and Feather read the same way is `{ "entitlements": ["…"], "privacy": { "NS…UsageDescription": "…" } }`, with a non-empty description for every privacy key (details under each Store).
 
 ## Dates, colours and screenshots
 
@@ -204,6 +204,10 @@ These rules come from the decoders below. `src/source-file.js` follows them (spe
   - never `versions`, `category`, `appPermissions` or `screenshots`
 
   A Store whose own editor writes this shape must read it, so we keep writing the legacy flat fields and `screenshotURLs`.
+- Reported by the maintainer on 2026-12-27, from talking to a FlareStore user (not from code, and not tested on a device here):
+  - FlareStore can import many sources at once, like BariStore's bulk import.
+  - Our current Source Files load and work in FlareStore.
+- Unknown, and not testable here: whether FlareStore shows older versions from `versions[]`, beyond the newest build that the legacy flat fields also describe.
 - Reports from other projects' source maintainers (not confirmed by the vendor):
   - FlareStore treats any `github.com` address as a GitHub repository, reads its releases, and ignores a JSON file there (`Githyot/Reel-House` pull request 53). Our files are served from our own domain.
   - One large community source with mixed `screenshots` forms is linked to FlareStore closing on its repositories screen. The cause is unconfirmed (`masspimentel/flare-repo`, `diagnostics/README.md`).
