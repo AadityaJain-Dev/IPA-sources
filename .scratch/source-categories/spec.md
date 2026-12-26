@@ -11,7 +11,7 @@ Every app in a **Source File** carries a `category` that each **Store** puts on 
 ## What is true today
 
 - `src/source-file.js` copies an **Entry**'s own `category` unchanged (`text(entry.category)`). In the **Aggregate Repo** only FastSign's own app has one ([docs/aggregate-repo.md](../../docs/aggregate-repo.md)), and no published app has a `category` today.
-- The facts store has no genre. A planned one-time IPA re-read will read `iTunesMetadata.plist` (official name, developer, genre) and each app's `NS*UsageDescription` keys. This spec needs the genre from that re-read. It has no spec in `.scratch/` yet.
+- The facts store has no genre. A planned one-time IPA re-read will read `iTunesMetadata.plist` (official name, developer, genre) and each app's `NS*UsageDescription` keys. This spec needs the genre from that re-read, specced in [ipa-reread](../ipa-reread/spec.md).
 - Many decrypted IPAs have no `iTunesMetadata.plist`, so some apps will have no genre even after the re-read.
 
 ## What the Stores accept (from the survey)
@@ -59,7 +59,7 @@ The table lives in one place in the code, with a test per row. The maintainer sh
 
 ### The facts store
 
-- The re-read adds these fields from `iTunesMetadata.plist` to each IPA's record: `genreId` (a number), `genre` (a string, the English name), and `subgenres` (a list of `{ genreId, genre }`, in the plist's order). All are `null` when the file is missing or has no genre. This spec only reads them. Reading the plist is the re-read's job.
+- The re-read adds these fields from `iTunesMetadata.plist` to each IPA's record, inside its `appStore` object ([ipa-reread](../ipa-reread/spec.md) steps 09 and 11): `genreId` (a number), `genre` (a string, the English name), and `subgenres` (a list of `{ genreId, genre }`, in the plist's order). All are `null` when the file is missing or has no genre. This spec only reads them. Reading the plist is the re-read's job.
 - A record without these fields (read before the re-read) means "not known yet", not "no genre".
 
 ### The website

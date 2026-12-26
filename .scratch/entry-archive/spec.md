@@ -16,7 +16,7 @@ A build stays in its **Source File** for as long as its IPA can still be downloa
 
 ## Design
 
-- **File.** `_state/entries.jsonl` on the `publish` branch: one line per download URL ever collected, sorted by URL, written like the facts store (append during the run, compact at the end).
+- **File.** `_state/entries.jsonl`, wherever `_state` lives (the private data repository once [private-state](../private-state/spec.md) lands): one line per download URL ever collected, sorted by URL, written like the facts store (append during the run, compact at the end).
 - **A line** holds the raw **Entry** as collected (the **Aggregate Repo**'s shape, before cleaning), `firstSeen` and `lastSeen` (dates), and `from`: the **Collectors** or **Upstreams** that listed it on `lastSeen` (just `aggregate` until [collect-step](../collect-step/spec.md)).
 - **Keyed by download URL.** An **Entry** collected again overwrites its line and moves `lastSeen`. A file replaced at the same URL (a reused GitHub tag, a website's fixed `/ios.ipa`) therefore keeps one line, the newest.
 - **Classification is not stored.** Each run classifies every archived **Entry** with the current rules, as today. A new rule can then take **Unclassified** **Entries**, and the archive never pins a **Source**.

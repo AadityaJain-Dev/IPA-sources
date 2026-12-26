@@ -1,7 +1,7 @@
 # 02: Genres and categories on the website
 
 Status: needs-triage
-Blocked by: 01
+Blocked by: 01, website-features/02 (app pages, where genres show)
 
 Spec: [../spec.md](../spec.md)
 
