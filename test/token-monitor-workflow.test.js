@@ -35,3 +35,9 @@ test('runs token-check into ./log, writes the job summary, commits only when the
   assert.match(text, /GITHUB_STEP_SUMMARY/);
   assert.match(text, /git diff --cached --quiet/);
 });
+
+test('the token-check step fails the job when token-check fails, and still writes the summary', () => {
+  const step = text.slice(text.indexOf('name: Check the token'), text.indexOf('name: Commit and push'));
+  assert.match(step, /set -o pipefail/);
+  assert.match(step, /token-check --log-dir log \| tee -a "\$GITHUB_STEP_SUMMARY"/);
+});

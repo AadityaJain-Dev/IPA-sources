@@ -1,6 +1,6 @@
 // The git-free file logic of the token monitor (see docs/design.md, Workflow): read the last log line,
 // probe the current token, append one entry only when the token changed.
-import { readFileSync, appendFileSync, mkdirSync, existsSync } from 'node:fs';
+import { readFileSync, appendFileSync, statSync, mkdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { readCurrentToken, checkOldToken, nextLogEntry } from './token-probe.js';
 
@@ -21,16 +21,18 @@ export function readLastEntry(logDir) {
 }
 
 /** Returns { changed, entry, summary }. Throws only when the current token cannot be read. */
-export async function runTokenCheck({ logDir, fetch, url, userAgent, now }) {
+export async function runTokenCheck({ logDir, fetch, url, userAgent, now, timeoutMs }) {
   const last = readLastEntry(logDir);
-  const current = await readCurrentToken({ fetch, url, userAgent });
+  const current = await readCurrentToken({ fetch, url, userAgent, timeoutMs });
   const oldCheck = last && last.token !== current.token
-    ? await checkOldToken({ fetch, sampleURL: current.sampleURL, previousToken: last.token, userAgent })
+    ? await checkOldToken({ fetch, sampleURL: current.sampleURL, previousToken: last.token, userAgent, timeoutMs })
     : null;
   const entry = nextLogEntry(last, current, oldCheck, now);
   if (!entry) return { changed: false, entry: null, summary: `unchanged since ${last.seenAt.slice(0, 10)}` };
   mkdirSync(logDir, { recursive: true });
-  appendFileSync(join(logDir, LOG_FILE), JSON.stringify(entry) + '\n');
+  const file = join(logDir, LOG_FILE);
+  const lead = existsSync(file) && statSync(file).size > 0 && !readFileSync(file, 'utf8').endsWith('\n') ? '\n' : '';
+  appendFileSync(file, lead + JSON.stringify(entry) + '\n');
   const old = entry.oldToken ? `; old token answered ${entry.oldToken.status ?? 'no response'}` : '';
   const after = entry.intervalMinutes === null ? '' : ` after ${entry.intervalMinutes} min`;
   return { changed: true, entry, summary: `changed: ${entry.previousToken ?? 'none'} -> ${entry.token}${after}${old}` };

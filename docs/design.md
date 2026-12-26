@@ -398,6 +398,7 @@ Watches the `<token>` in `fastsign.dev/d/<token>/<handle>/<file>` links, which c
   - index and report writers
   - the index page (its HTML, and filtering, sorting and the URL hash)
   - IPA inspector with backoff (network behind an injectable fetch)
+  - token monitor: `token-probe.js` (reads the token, probes the old one, builds the log entry; fetch injected) and `token-log.js` (the log file and one check run)
 - Tests run against a small hand-made `repo.json` fixture plus tiny zip and plist fixtures. Together they cover:
   - several **Sources** and an unknown origin
   - a **Variant** with a hidden "No Plugins" build
@@ -409,6 +410,6 @@ Watches the `<token>` in `fastsign.dev/d/<token>/<handle>/<file>` links, which c
   - a binary plist
   - resume after a partial facts store
   - host backoff and the offline stop
-- CI runs `npm test` before building, and nothing is published if tests fail.
+- `publish.yml` runs `npm test` before building, and nothing is published if tests fail. The token monitor runs no tests, deliberately.
 
 ## Comments

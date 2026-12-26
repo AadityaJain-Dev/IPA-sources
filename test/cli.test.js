@@ -1,6 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFile } from 'node:fs/promises';
+import { readFile, mkdtemp } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import { main } from '../src/cli.js';
 
 function capture() {
@@ -33,9 +35,6 @@ test('the sample Aggregate Repo fixture has the expected shape', async () => {
 });
 
 test('token-check wires the log, the config URL and the injected fetch; exits 0 on a changed token', async () => {
-  const { mkdtemp } = await import('node:fs/promises');
-  const { tmpdir } = await import('node:os');
-  const { join } = await import('node:path');
   const dir = await mkdtemp(join(tmpdir(), 'cli-token-'));
   const calls = [];
   const fetch = async (url, init) => {

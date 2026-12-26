@@ -66,3 +66,14 @@ test('an unreadable current token rejects', async () => {
   const fetch = fakeFetch({ [URL_]: () => new Response('nope', { status: 503 }) });
   await assert.rejects(runTokenCheck({ logDir: d, fetch, url: URL_, now: T0 }), /HTTP 503/);
 });
+
+test('appending after a truncated last line (no trailing newline) starts a new line and reads back as the last entry', async () => {
+  const d = await dir();
+  await writeFile(join(d, LOG_FILE), '{"seenAt":"2026-12-26T09:00:00.000Z","token":"zz');
+  await runTokenCheck({ logDir: d, fetch: fakeFetch({ [URL_]: repoBody('a') }), url: URL_, now: T0 });
+  const raw = (await readFile(join(d, LOG_FILE), 'utf8')).split('\n');
+  assert.equal(raw[0], '{"seenAt":"2026-12-26T09:00:00.000Z","token":"zz');
+  const { summary, changed } = await runTokenCheck({ logDir: d, fetch: fakeFetch({ [URL_]: repoBody('a') }), url: URL_, now: T0 + 3600_000 });
+  assert.equal(changed, false);
+  assert.match(summary, /unchanged/);
+});

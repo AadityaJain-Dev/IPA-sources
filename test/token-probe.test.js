@@ -97,3 +97,18 @@ test('the first ever entry has no previous token', () => {
   assert.equal(entry.intervalMinutes, null);
   assert.equal(entry.oldToken, null);
 });
+
+/** A fetch that never resolves until its signal aborts. */
+const hanging = () => (url, init = {}) => new Promise((_, reject) => {
+  init.signal?.addEventListener('abort', () => reject(init.signal.reason));
+});
+
+test('readCurrentToken rejects instead of hanging when the request never answers', async () => {
+  await assert.rejects(readCurrentToken({ fetch: hanging(), url: URL_, timeoutMs: 20 }));
+});
+
+test('checkOldToken returns the failure shape instead of hanging when the request never answers', async () => {
+  const result = await checkOldToken({ fetch: hanging(), sampleURL: sample('b'), previousToken: 'a', timeoutMs: 20 });
+  assert.equal(result.status, null);
+  assert.equal(typeof result.error, 'string');
+});
