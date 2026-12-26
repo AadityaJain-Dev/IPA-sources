@@ -106,3 +106,26 @@ export function seedDownload({ repoDir, stateDir, remote = 'origin', branch = 'p
     rmSync(tempDir, { recursive: true, force: true });
   }
 }
+
+/**
+ * The first step of every `seed`: merges the publish branch's facts into the local store, so no IPA that `publish`
+ * already has a record for is read again. Never stops the seed: if the branch cannot be reached it says so and the
+ * seed continues from the local store. `noDownload` skips the step and makes no git call.
+ * Returns { merged, records }.
+ */
+export function mergePublishFacts({ repoDir, stateDir, noDownload = false, remote = 'origin', branch = 'publish', log = () => {}, env = {}, download = seedDownload }) {
+  if (noDownload) return { merged: false, records: null };
+  const ref = `${remote}/${branch}`;
+  try {
+    const { downloaded, records } = download({ repoDir, stateDir, remote, branch, env, log: () => {} });
+    if (!downloaded) {
+      log(`Could not merge IPA records from ${ref} (the branch or its facts store was not found or not reachable); continuing from the local store.`);
+      return { merged: false, records };
+    }
+    log(`Merged ${downloaded} IPA records from ${ref} (now ${records}).`);
+    return { merged: true, records };
+  } catch (error) {
+    log(`Could not merge IPA records from ${ref} (${error.message}); continuing from the local store.`);
+    return { merged: false, records: null };
+  }
+}

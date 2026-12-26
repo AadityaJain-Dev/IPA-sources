@@ -2,12 +2,12 @@
 // Entry point for `npm run build`, `npm run seed` and `npm run seed:upload`.
 import { pathToFileURL, fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
-import { writeFileSync, readFileSync, mkdirSync, existsSync } from 'node:fs';
+import { writeFileSync, readFileSync, mkdirSync } from 'node:fs';
 import { join, resolve, dirname } from 'node:path';
 import { loadConfig } from './config.js';
-import { runBuild, runSeed, progressLine, FACTS_FILE } from './pipeline.js';
+import { runBuild, runSeed, progressLine } from './pipeline.js';
 import { renderSeedReport } from './site.js';
-import { seedUpload, seedDownload } from './seed-upload.js';
+import { seedUpload, seedDownload, mergePublishFacts } from './seed-upload.js';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const CACHE = join(ROOT, '.cache');
@@ -19,11 +19,12 @@ Usage: node src/cli.js <command> [options]
 Commands:
   build         Fetch the Aggregate Repo, inspect new IPAs (up to the per-run limit)
                 and write every Source File, index.html and index.json.
-  seed          First-time run: inspect every IPA with no per-run limit. Resumable:
-                run it again after any interruption and it continues.
+  seed          Inspect every IPA with no per-run limit. Resumable: run it again after
+                any interruption and it continues. It first merges the publish branch's
+                IPA facts into .cache/_state/, so nothing publish already knows is re-read.
   seed-upload   Push the seed results to the publish branch's _state/ folder.
   seed-download Merge the publish branch's seed results into .cache/_state/, to continue
-                a seed on another computer. "seed" does this by itself on a fresh clone.
+                a seed on another computer. "seed" does this by itself; this command only merges.
 
 build options:
   --out <dir>             Publish work folder (default: publish)
@@ -36,6 +37,8 @@ build options:
 seed options:
   --aggregate <file>      Use a saved repo.json instead of downloading it
   --recheck-hosts         Try hosts marked unreachable now (e.g. on another network or a VPN)
+  --no-download           Do not merge the publish branch's IPA facts first (seed from the local store
+                          alone; no git call). For a clean re-read, also delete .cache/_state/ipa-facts.jsonl
 
 The seed writes its report to .cache/seed-report.md and its state to .cache/_state/.
 
@@ -124,18 +127,11 @@ const COMMANDS = {
   },
 
   async seed(args, { out, err }) {
-    const { values } = parseArgs({ args, options: { aggregate: { type: 'string' }, 'recheck-hosts': { type: 'boolean', default: false } } });
+    const { values } = parseArgs({ args, options: { aggregate: { type: 'string' }, 'recheck-hosts': { type: 'boolean', default: false }, 'no-download': { type: 'boolean', default: false } } });
     const config = await loadConfig();
     mkdirSync(CACHE, { recursive: true });
     const stateDir = join(CACHE, '_state');
-    if (!existsSync(join(stateDir, FACTS_FILE))) {
-      try {
-        const { downloaded } = seedDownload({ repoDir: ROOT, stateDir, log: (m) => err(m) });
-        if (downloaded) out(`Continuing from the seed results on the publish branch (${downloaded} IPAs).`);
-      } catch (error) {
-        err(`Could not get the seed results from the publish branch (${error.message}); starting from scratch.`);
-      }
-    }
+    mergePublishFacts({ repoDir: ROOT, stateDir, noDownload: values['no-download'], log: (m) => err(m) });
     const signals = interruptHandling(err);
     const printer = progressPrinter(err);
     try {
