@@ -163,3 +163,5 @@ vite.config.ts.timestamp-*
 .cache/
 /publish/
 /report.md
+# Agent-written PR title and description for the maintainer (never committed)
+/PR.md
