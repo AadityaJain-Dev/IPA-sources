@@ -234,11 +234,17 @@ Each app (**Variant**):
   - Small labels are added: "(TrollStore)" when the **Source**'s text says TrollStore or jailbreak only (in the name, subtitle, description or file name, for example `_TS`), and "(iPad)" or "(Apple TV)" when `UIDeviceFamily` lacks iPhone.
   - Names are otherwise left as the **Source** wrote them.
 - `bundleIdentifier` and `bundleID`: the **Variant ID**
-- `developerName`, `subtitle`, `iconURL`, `icon`, `tintColor`, `category`, `screenshots`, `screenshotURLs`: from the newest **Entry**, unchanged
+- `developerName`, `subtitle`, `iconURL`, `icon`, `category`: from the newest **Entry**, unchanged (`category` is to be mapped onto AltStore's list: [.scratch/source-categories](../.scratch/source-categories/spec.md))
+- `tintColor`: from the newest **Entry**, as six hex digits without `#`. Three digits are widened (`f80` → `ff8800`); eight are left out, because AltStore reads them as ARGB and Feather as RGBA
+- `screenshots` and `screenshotURLs`: from the newest **Entry**, rewritten into one shape (see [store-compatibility.md](store-compatibility.md)):
+  - `screenshots` is `{ iphone: [...], ipad: [...] }`. Each item is a URL, or `{ imageURL, width, height }` when both sizes are whole numbers from 1 to 32767 (AltStore reads them as Int16).
+  - an iPad screenshot without a size is left out: AltStore and SideStore reject the whole source for one
+  - `screenshotURLs` lists the iPhone URLs (Feather and Ksign show only this field). It is the **Entry**'s own `screenshotURLs` when it has no iPhone `screenshots`
+  - an item that is not an http(s) URL is left out, and an empty field is not written
 - `localizedDescription`: the **Facts Summary** of the newest version, then the newest **Entry**'s cleaned description
 - `versions[]`, newest first, each with:
   - `version` and `buildVersion`: from the IPA's Info.plist when known (AltStore refuses an install whose version differs from the source's), otherwise from the JSON; `buildVersion` only when known
-  - `date`
+  - `date`: `YYYY-MM-DD`, or whole seconds in UTC (`2026-12-21T10:20:30Z`). Fractional seconds are never written: AltStore and SideStore cannot read them
   - `downloadURL`
   - `size`: the real `Content-Length` when known
   - `minOSVersion`: from the real Info.plist when known
@@ -251,13 +257,14 @@ AltStore, SideStore and Feather fail the **entire** source if any one app is inv
 
 - required non-empty strings: `name`, `bundleIdentifier`, `developerName`, `localizedDescription`
 - `iconURL` must be a valid URL
-- each version needs a string `version`, a `date` in ISO 8601 or `YYYY-MM-DD`, a valid `downloadURL` and an integer `size`
+- each version needs a string `version`, a `date` as `YYYY-MM-DD` or `YYYY-MM-DDTHH:MM:SS` with `Z` or `±HH:MM` (no fractional seconds), a valid `downloadURL` and an integer `size`
 - `minOSVersion` must be a string
-- `tintColor`, when present, must be valid hex
+- `tintColor`, when present, must be six hex digits
+- `screenshotURLs`, when present, must be URLs; `screenshots`, when present, must be `{ iphone, ipad }`, with a size on every iPad screenshot
 - no `marketplaceID`
 - at least one version
 
-Safe repairs are made first (percent-encode URLs, turn numeric versions into strings). An app that still fails is left out and listed in the report.
+Safe repairs are made first (percent-encode URLs, turn numeric versions into strings, drop fractional seconds, widen three-digit tint colours, rewrite screenshots). An app that still fails is left out and listed in the report.
 
 ### Facts Summary
 
