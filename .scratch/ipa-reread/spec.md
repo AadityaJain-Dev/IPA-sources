@@ -33,6 +33,10 @@ Agreed in a discussion with the maintainer on 2026-12-27. Part of the [roadmap](
   - counting one tweak build once in stats
   - downloading each distinct tweak file once
 - `hasITunesMetadata`: whether `iTunesMetadata.plist` is at the zip's root.
+- **Dates**, three independent ones, since no single one can be trusted:
+  - `packedAt`: the newest file time in the zip's file list. It is local time with no time zone, at 2-second resolution, and some tools write a fixed or zero date.
+  - `lastModified`: the HTTP `Last-Modified` header from the `HEAD` request each read already sends (an upload time on GitHub; some proxies give the fetch time).
+  - The **Entry**'s own `versionDate`, as today.
 - **From `Info.plist`:**
   - `displayName` (`CFBundleDisplayName`, else `CFBundleName`)
   - `executable` (`CFBundleExecutable`)
@@ -122,6 +126,7 @@ Agreed in a discussion with the maintainer on 2026-12-27. Part of the [roadmap](
 - **Developer pages:** the original developers whose apps we have mods of, from `artistName`.
 - **Source quality figures:** dead links, damaged builds, how often the JSON was wrong.
 - **A "what's new" feed.**
+- **Dates:** "Not updated since" per **Source** and per **App**; "newer version in Source X"; spotting a build rebuilt under the same version; tweak trends over time; a fallback or a report flag when an **Entry**'s `versionDate` is missing or far from the IPA's dates. The IPA's dates never silently replace `versionDate`, because version order depends on it.
 - **Stored as evidence only:** `encrypted`, the program's `minOS`, `requiredCapabilities`, `permissions`. A later "asks for more than the plain app" warning would use `permissions`.
 
 ### Facts version and the re-read
@@ -131,6 +136,7 @@ Agreed in a discussion with the maintainer on 2026-12-27. Part of the [roadmap](
 - The daily Actions run reads **new** IPAs at version 2. It **never** upgrades old records: the full read stays local (see [docs/github-limits.md](../../docs/github-limits.md)). The separate passes (tweak files, settings bundles, extension types, icons) handle new keys on Actions within their own per-run budgets in `config.json`.
 - Merging records (`pickRecord`, `seed:download`): between two `ok` records the higher `factsVersion` wins, then the newer read.
 - The seed report gains a line for records still below the current version.
+- The full re-read (step 11) runs only after `_state` has moved to the private data repository (a separate spec), so the richest data is never public.
 
 ## Non-goals
 

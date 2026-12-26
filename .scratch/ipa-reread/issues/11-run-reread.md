@@ -1,7 +1,7 @@
 # 11: Run the re-read and upload it
 
 Status: ready-for-human
-Blocked by: 04, 05, 06, 07, 08, 09, 10
+Blocked by: 04, 05, 06, 07, 08, 09, 10, and `_state` moved to the private data repository (separate spec)
 
 Spec: [../spec.md](../spec.md), *Facts version and the re-read*
 

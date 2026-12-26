@@ -12,6 +12,8 @@ Test-first, in `src/ipa-contents.js` and `src/ipa-reader.js`. No new request.
   - `bundles` (names)
   - `tweakFiles` (path, CRC32, uncompressed size for every non-`libswift` `.dylib` anywhere in the app, and every `.plist` inside a `*.bundle`)
   - `hasITunesMetadata`
+  - `packedAt`: the newest DOS date and time in the central directory, written as a local time with no zone; `null` when every date is zero or 1980-01-01
+- From the `HEAD` response the reader already gets: `lastModified` (the `Last-Modified` header as ISO 8601, or `null`)
 - `libraries` stays exactly as today, so the **Fingerprint** does not change.
 - From `Info.plist`: `displayName`, `executable`, `iconFiles`, `requiredCapabilities`, `permissions` (key names only).
 - Records get `factsVersion: 2`.
