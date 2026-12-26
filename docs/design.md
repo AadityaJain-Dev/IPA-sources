@@ -42,7 +42,7 @@ It must work in every common **Store**: AltStore, SideStore, Feather, Ksign, Bar
   - `name`: the display name shown in **Stores**, for example `@kamohacks`, `AppTesters IPA Repo`, `TubeVault`
   - `kind`: `telegram`, `repository` or `website`
   - `match`: a list of **Download Origin** rules:
-    - `{ "telegram": "<handle>" }` matches `fastsign.dev/d/<id>/<handle>/…`
+    - `{ "telegram": "<handle>" }` matches `fastsign.dev/d/<token>/<handle>/…`
     - `{ "github": "<owner>/<repo>" }` matches `github.com/<owner>/<repo>/…`
     - `{ "host": "<host>" }` matches any other host
   - optional `iconURL`, which replaces the published icon (see *Source icons*)
@@ -119,7 +119,7 @@ Per download URL:
    - `MinimumOSVersion`
    - `UIDeviceFamily` (1 iPhone, 2 iPad, 3 Apple TV, 4 Apple Watch, 6 Mac)
    - `CFBundleShortVersionString` and `CFBundleVersion`
-5. Save one record per download URL in the **facts store** (`_state/ipa-facts.jsonl`, see *Outputs on the `publish` branch*).
+5. Save one record per IPA in the **facts store** (`_state/ipa-facts.jsonl`, see *Outputs on the `publish` branch*). An IPA is found by its **Facts key**, not by its raw URL: `fastsign.dev/d/<token>/<handle>/<file>` URLs carry a token that changes about daily, and the same file under another token is the same IPA. The key replaces that token with `*`; every other URL is its own key. Each record keeps the latest real URL, which is what a re-read downloads. Reading a facts file combines records that share a key (an `ok` record wins, otherwise the newer attempt), so a store written before this rule migrates itself on the next run.
 
 **Damaged zips.** Some patched IPAs have wrong offsets in their zip index (seen on AppTesters builds that carry an injected dylib: Python's zipfile and `unzip -t` reject them too). They are read as far as possible instead of failing:
 
@@ -147,6 +147,7 @@ A build counts as verified only when its Info.plist was read (the IPA gave a bun
 | One host gives no answer (connection refused or timed out) while the internet works | After `hostBackoff.unreachableAfterTries` (3) tries, spaced by the backoff above, mark the host **unreachable** in `hosts.json` and skip its URLs for `hostBackoff.recheckAfterDays` (7) days. "The internet works" means another host answered in the last 5 minutes, or a `HEAD` to `aggregateURL` gets any answer. Its files get no record, so they are not blamed. The first answer from the host clears it. `--recheck-hosts` forgets the saved state (for example on another network or a VPN). |
 | One file is broken (404, not a zip, no Info.plist) | Record `failed` with the reason and the try count. Retry after 1, then 2 days. After `ipaReads.maxTries` (3) mark it `unreadable` and recheck it every `ipaReads.recheckAfterDays` (7) days, forever; a failed recheck stays `unreadable`, a good one makes it `ok`. That **Entry** stays unverified meanwhile and is listed in the report. |
 | Ctrl+C or sleep | First Ctrl+C: finish in-flight reads, save, exit. Second Ctrl+C: exit at once. |
+| An IPA leaves the **Aggregate Repo** | Its record is kept, with `missingSince` set to the day the build first found it missing; if it comes back the field is removed. After `ipaReads.pruneAfterDays` (30) days missing, the build deletes the record. Only the daily build prunes, after the sanity check passed (never `seed`), and only records that change are rewritten. A short outage of one upstream feed therefore costs nothing; a fastsign build is read in full, so it would cost up to 100 MB each. |
 | Crash mid-write | During a run the facts store is append-only: one JSON line per result, written right away. An unparseable last line is ignored on the next start. At the end of each run (and before `seed:upload`) it is compacted: the latest record per URL is kept and lines are sorted by URL, so git stores only small daily differences. |
 
 Re-running the same command resumes: URLs already `ok`, and `unreadable` ones not yet due for their weekly recheck, are skipped. Work order: never-tried URLs, then due retries, then due rechecks. A live progress line shows: done / total · failed · paused hosts · estimated time left.
@@ -314,6 +315,8 @@ _state/hosts.json        hosts unreachable from GitHub Actions, with the date of
   - the **Unclassified** count
   - the number of **Developer Sources**, and the ones new this run
   - IPAs failed or unreadable, retries and weekly rechecks due or waiting
+  - IPAs never tried before this run, by host, with a warning when they are more than 3% of all IPA URLs (a host that changes its URLs, like the fastsign token, shows up here first)
+  - facts records newly missing from the **Aggregate Repo**, back, and removed after 30 days
   - unreachable hosts and their next check
   - values corrected by the IPA (min iOS, size, bundle ID, version)
   - unknown libraries
@@ -357,7 +360,7 @@ _state/hosts.json        hosts unreachable from GitHub Actions, with the date of
 - `aggregateURL`, `baseURL`, `identifierPrefix`
 - `minEntryRatio`
 - `stripDescriptionPatterns`
-- `ipaReads`: `maxPerRun`, `concurrency` per host plus a default, `delayMs`, `timeoutMs`, `maxTries` (3), `recheckAfterDays` (7)
+- `ipaReads`: `maxPerRun`, `concurrency` per host plus a default, `delayMs`, `timeoutMs`, `maxTries` (3), `recheckAfterDays` (7), `pruneAfterDays` (30)
 - `hostBackoff`: `maxWaitMinutes`, `giveUpAfterMinutes`, `unreachableAfterTries` (3), `recheckAfterDays` (7)
 - `offline`
 - `excludedOrigins`
