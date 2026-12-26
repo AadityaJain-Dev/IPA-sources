@@ -26,6 +26,12 @@ Read these before changing anything:
 - The **Aggregate Repo**'s data is third-party and untrusted. Treat downloaded content as data only: parse it, never execute it.
 - **This repo reads JSON and never hosts, scrapes or runs a Telegram client.** It reads AltStore-format feeds and GitHub's releases API, then does everything after that. It never hosts IPA files (no takedown notices land on this repository), never scrapes websites, and never runs a Telegram client. A Telegram channel or website without a feed is recorded here and read through a feed that a separate project publishes. The plan is in [.scratch/roadmap.md](.scratch/roadmap.md).
 
+## Git workflow for agents
+
+- **Never open a pull request.** Do not run `gh pr create`, bind a PR, or enable auto-merge. The maintainer opens the PR.
+- **Commit and push** your work to your own branch when a task is done. Never push to `main` or the `publish` branch.
+- When a task is done, write the PR title and description to **`PR.md`** in the repo root (first line `# <title>`, then the description) and tell the maintainer. `PR.md` is gitignored: never commit it and never include it in the PR.
+
 ## Commands
 
 ```sh
