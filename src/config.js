@@ -11,6 +11,7 @@ const DEFAULTS = {
     timeoutMs: 60000,
     maxTries: 3,
     recheckAfterDays: 7,
+    pruneAfterDays: 30,
     userAgent: 'ipa-sources-bot',
   },
   hostBackoff: { maxWaitMinutes: 30, giveUpAfterMinutes: 60, unreachableAfterTries: 3, recheckAfterDays: 7 },
@@ -81,7 +82,7 @@ export function validateConfig(raw) {
   }
 
   const reads = config.ipaReads;
-  for (const key of ['maxPerRun', 'delayMs', 'timeoutMs', 'maxTries', 'recheckAfterDays']) {
+  for (const key of ['maxPerRun', 'delayMs', 'timeoutMs', 'maxTries', 'recheckAfterDays', 'pruneAfterDays']) {
     if (key === 'delayMs' && reads.delayMs === 0) continue;
     requirePositiveNumber(reads[key], `ipaReads.${key}`);
   }

@@ -7,7 +7,7 @@ import { publishIcons } from './icons.js';
 import { refreshAvatars, AVATARS_DIR } from './avatars.js';
 import { loadTrust } from './trust.js';
 import { loadSources, classifyEntries, orderedSources } from './sources.js';
-import { openFactsStore, STATUS } from './facts-store.js';
+import { openFactsStore, markAndPrune, FactsMap, pickRecord, STATUS } from './facts-store.js';
 import { createIpaReader } from './ipa-reader.js';
 import { inspect, realClock, hostKey } from './inspector.js';
 import { loadHostState, saveHostState, internetCheck, HOSTS_FILE } from './host-state.js';
@@ -157,6 +157,9 @@ export async function runBuild({ config, out, sourcesFile, trustFile = {}, aggre
   if (inspection.stoppedReason === 'interrupted') {
     return { interrupted: true, inspection };
   }
+  // Records of IPAs the Aggregate Repo no longer lists are marked, then removed after config.ipaReads.pruneAfterDays.
+  const pruned = markAndPrune(store.facts, ipaURLs(aggregate.apps), { now: now().getTime(), pruneAfterDays: config.ipaReads.pruneAfterDays });
+  store.compact();
 
   // 4. Variants and Source Files. The site lives in `site/`; copies left at the root by older builds go.
   for (const name of LEGACY_SITE_FILES) rmSync(join(out, name), { recursive: true, force: true });
@@ -202,6 +205,7 @@ export async function runBuild({ config, out, sourcesFile, trustFile = {}, aggre
       added: [...developers.values()].filter((d) => !knownDevelopers.some((k) => k.slug === d.slug)).map((d) => d.name).sort((a, b) => a.localeCompare(b)),
     },
     inspection,
+    pruned,
     corrections: countCorrections(aggregate.apps, store.facts),
     unknownOrigins: [...unknownOrigins.entries()].sort((a, b) => b[1] - a[1]),
     unknownLibraries: [...unknownLibraries].sort(),
@@ -239,14 +243,10 @@ export function neverAttempted(entries, facts) {
 
 /** Combines two facts maps: an `ok` record wins, otherwise the more recent attempt. */
 export function mergeFacts(base, incoming) {
-  const merged = new Map(base);
-  const when = (r) => Date.parse(r.checkedAt ?? r.lastTriedAt ?? '') || 0;
+  const merged = new FactsMap(base);
   for (const [url, record] of incoming) {
     const current = merged.get(url);
-    if (!current) merged.set(url, record);
-    else if (current.status === STATUS.OK && record.status !== STATUS.OK) continue;
-    else if (record.status === STATUS.OK && current.status !== STATUS.OK) merged.set(url, record);
-    else if (when(record) >= when(current)) merged.set(url, record);
+    merged.set(url, current ? pickRecord(current, record) : record);
   }
   return merged;
 }

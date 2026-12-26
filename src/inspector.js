@@ -31,6 +31,13 @@ export function hostKey(url) {
   }
 }
 
+/** How many of the URLs are on each host, most first. */
+function countByHost(urls) {
+  const counts = new Map();
+  for (const url of urls) counts.set(hostKey(url), (counts.get(hostKey(url)) ?? 0) + 1);
+  return [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([host, count]) => ({ host, count }));
+}
+
 /** When an `unreadable` record is due for its weekly recheck (records from before rechecks: a week after the last try). */
 function recheckAt(record, recheckAfterDays) {
   return Date.parse(record.nextTryAt ?? '') || (Date.parse(record.lastTriedAt ?? '') || 0) + recheckAfterDays * DAY;
@@ -44,6 +51,7 @@ function recheckAt(record, recheckAfterDays) {
 export function selectWork(urls, facts, { now, budget = Infinity, recheckAfterDays = 7, skipHosts = new Set() }) {
   const fresh = [];
   const due = [];
+  const urlCount = new Set(urls).size;
   const rechecks = [];
   let waiting = 0;
   let waitingRechecks = 0;
@@ -67,7 +75,9 @@ export function selectWork(urls, facts, { now, budget = Infinity, recheckAfterDa
   const all = [...fresh, ...due, ...rechecks];
   return {
     work: all.slice(0, budget),
+    urlCount,
     neverTried: fresh.length,
+    neverTriedByHost: countByHost(fresh),
     dueRetries: due.length,
     waitingRetries: waiting,
     dueRechecks: rechecks.length,
