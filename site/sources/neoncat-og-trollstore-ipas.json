@@ -77,7 +77,7 @@
       "bundleID": "tv.twitch.twitchdvnloaderplus",
       "developerName": "TrollStore AppsUpdates / level3tjg / twitchdvn / dayanch96 / ArianaMinajj",
       "subtitle": "A modified Twitch build with TwitchAdBlock and widget support. Open TwitchMods from the row in your account menu to toggle each feature on or off.",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: tv.twitch\n• Size: 150 MB\n──────────\nA modified Twitch build with TwitchAdBlock and widget support. Open TwitchMods from the row in your account menu to toggle each feature on or off.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "⚠ Could not be verified (No Payload/*.app/Info.plist in the IPA.; rechecked weekly); details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: tv.twitch\n• Size: 150 MB\n──────────\nA modified Twitch build with TwitchAdBlock and widget support. Open TwitchMods from the row in your account menu to toggle each feature on or off.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/tv.twitch.png",
       "icon": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/tv.twitch.png",
       "tintColor": "000000",
@@ -88,12 +88,12 @@
           "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/26-04-2025/TwitchDvnloaderPlus-23.4-0.1.5.ipa",
           "size": 150094691,
           "minOSVersion": "14.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: tv.twitch\n• Size: 150 MB\n──────────\nA modified Twitch build with TwitchAdBlock and widget support. Open TwitchMods from the row in your account menu to toggle each feature on or off."
+          "localizedDescription": "⚠ Could not be verified (No Payload/*.app/Info.plist in the IPA.; rechecked weekly); details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: tv.twitch\n• Size: 150 MB\n──────────\nA modified Twitch build with TwitchAdBlock and widget support. Open TwitchMods from the row in your account menu to toggle each feature on or off."
         }
       ],
       "version": "23.4-0.1.5",
       "versionDate": "2025-04-25",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: tv.twitch\n• Size: 150 MB\n──────────\nA modified Twitch build with TwitchAdBlock and widget support. Open TwitchMods from the row in your account menu to toggle each feature on or off.",
+      "versionDescription": "⚠ Could not be verified (No Payload/*.app/Info.plist in the IPA.; rechecked weekly); details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: tv.twitch\n• Size: 150 MB\n──────────\nA modified Twitch build with TwitchAdBlock and widget support. Open TwitchMods from the row in your account menu to toggle each feature on or off.",
       "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/26-04-2025/TwitchDvnloaderPlus-23.4-0.1.5.ipa",
       "size": 150094691,
       "minOSVersion": "14.0",
@@ -4618,7 +4618,7 @@
       "bundleID": "tv.twitch.twitchplus-2",
       "developerName": "AppDB / DPixel / zxcvbn's tweaked IPAs / level3tjg / Ed0.ipa / ArianaMinajj",
       "subtitle": "Twitch with the ads removed.",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: tv.twitch\n• Size: 209 MB\n──────────\nTwitch with the ads removed.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: tv.twitch\n• Size: 209 MB\n──────────\nTwitch with the ads removed.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/tv.twitch.png",
       "icon": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/tv.twitch.png",
       "tintColor": "000000",
@@ -4629,7 +4629,7 @@
           "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/TwitchPlus/TwitchPlus-14.3.ipa",
           "size": 208544377,
           "minOSVersion": "14.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: tv.twitch\n• Size: 209 MB\n──────────\nTwitch with the ads removed."
+          "localizedDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: tv.twitch\n• Size: 209 MB\n──────────\nTwitch with the ads removed."
         },
         {
           "version": "14.2",
@@ -4637,12 +4637,12 @@
           "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/TwitchPlus/TwitchPlus-14.2.ipa",
           "size": 72655342,
           "minOSVersion": "14.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: tv.twitch\n• Size: 73 MB\n──────────\nTwitch with the ads removed."
+          "localizedDescription": "⚠ Could not be verified (Could not read the central directory.; rechecked weekly); details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: tv.twitch\n• Size: 73 MB\n──────────\nTwitch with the ads removed."
         }
       ],
       "version": "14.3",
       "versionDate": "2024-10-15",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: tv.twitch\n• Size: 209 MB\n──────────\nTwitch with the ads removed.",
+      "versionDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: tv.twitch\n• Size: 209 MB\n──────────\nTwitch with the ads removed.",
       "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/TwitchPlus/TwitchPlus-14.3.ipa",
       "size": 208544377,
       "minOSVersion": "14.0",
@@ -7266,7 +7266,7 @@
       "bundleID": "com.leomehlig.today.structuredpro-2",
       "developerName": "iOS Tutorials + App Cracks",
       "subtitle": "StructuredPro is a visual day planner that combines your calendar, to-do list, and habit tracker into one timeline. This build comes injected with…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.leomehlig.today\n• Size: 84 MB\n──────────\nStructuredPro is a visual day planner that combines your calendar, to-do list, and habit tracker into one timeline. This build comes injected with Pro unlocked, and installing it through TrollStore before reinstalling from the App Store keeps the tweak working while enabling widgets and Live Activities.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.leomehlig.today\n• Size: 84 MB\n──────────\nStructuredPro is a visual day planner that combines your calendar, to-do list, and habit tracker into one timeline. This build comes injected with Pro unlocked, and installing it through TrollStore before reinstalling from the App Store keeps the tweak working while enabling widgets and Live Activities.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.leomehlig.today.png",
       "icon": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.leomehlig.today.png",
       "tintColor": "000000",
@@ -7277,12 +7277,12 @@
           "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/StructuredPro/StructuredPro-3.6.2.ipa",
           "size": 83886080,
           "minOSVersion": "14.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.leomehlig.today\n• Size: 84 MB\n──────────\nStructuredPro is a visual day planner that combines your calendar, to-do list, and habit tracker into one timeline. This build comes injected with…"
+          "localizedDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.leomehlig.today\n• Size: 84 MB\n──────────\nStructuredPro is a visual day planner that combines your calendar, to-do list, and habit tracker into one timeline. This build comes injected with…"
         }
       ],
       "version": "3.6.2",
       "versionDate": "2024-10-13",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.leomehlig.today\n• Size: 84 MB\n──────────\nStructuredPro is a visual day planner that combines your calendar, to-do list, and habit tracker into one timeline. This build comes injected with…",
+      "versionDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.leomehlig.today\n• Size: 84 MB\n──────────\nStructuredPro is a visual day planner that combines your calendar, to-do list, and habit tracker into one timeline. This build comes injected with…",
       "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/StructuredPro/StructuredPro-3.6.2.ipa",
       "size": 83886080,
       "minOSVersion": "14.0",
@@ -14374,7 +14374,7 @@
       "bundleID": "com.meitu.mtxx.meituplusplus-3",
       "developerName": "iApps / iOS Tutorials + App Cracks",
       "subtitle": "Meitu is an all-in-one AI photo and video editor with filters, retouching, and AI art tools. This build unlocks premium features, though you must…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.meitu.mtxx\n• Size: 210 MB\n──────────\nMeitu is an all-in-one AI photo and video editor with filters, retouching, and AI art tools. This build unlocks premium features, though you must log in first and VIP+ stays inaccessible. Note that the app collects a lot of data.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.meitu.mtxx\n• Size: 210 MB\n──────────\nMeitu is an all-in-one AI photo and video editor with filters, retouching, and AI art tools. This build unlocks premium features, though you must log in first and VIP+ stays inaccessible. Note that the app collects a lot of data.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.meitu.mtxx.png",
       "icon": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.meitu.mtxx.png",
       "tintColor": "000000",
@@ -14385,12 +14385,12 @@
           "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/MeituPlusPlus/MeituPlusPlus-10.17.0.ipa",
           "size": 209715200,
           "minOSVersion": "14.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.meitu.mtxx\n• Size: 210 MB\n──────────\nMeitu is an all-in-one AI photo and video editor with filters, retouching, and AI art tools. This build unlocks premium features, though you must…"
+          "localizedDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.meitu.mtxx\n• Size: 210 MB\n──────────\nMeitu is an all-in-one AI photo and video editor with filters, retouching, and AI art tools. This build unlocks premium features, though you must…"
         }
       ],
       "version": "10.17.0",
       "versionDate": "2024-10-10",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.meitu.mtxx\n• Size: 210 MB\n──────────\nMeitu is an all-in-one AI photo and video editor with filters, retouching, and AI art tools. This build unlocks premium features, though you must…",
+      "versionDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.meitu.mtxx\n• Size: 210 MB\n──────────\nMeitu is an all-in-one AI photo and video editor with filters, retouching, and AI art tools. This build unlocks premium features, though you must…",
       "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/MeituPlusPlus/MeituPlusPlus-10.17.0.ipa",
       "size": 209715200,
       "minOSVersion": "14.0",
@@ -15819,7 +15819,7 @@
       "bundleID": "com.lingodeer.variant",
       "developerName": "ipalibrary.me / binnichtaktiv's iPA Library",
       "subtitle": "LingoDeer teaches Asian and European languages through structured lessons built by language experts, covering Korean, Japanese, Chinese, Spanish…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.lingodeer\n• Size: 115 MB\n──────────\nLingoDeer teaches Asian and European languages through structured lessons built by language experts, covering Korean, Japanese, Chinese, Spanish, and more. This build comes with Premium unlocked, giving you full access to the lesson content.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.lingodeer\n• Size: 115 MB\n──────────\nLingoDeer teaches Asian and European languages through structured lessons built by language experts, covering Korean, Japanese, Chinese, Spanish, and more. This build comes with Premium unlocked, giving you full access to the lesson content.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.lingodeer.png",
       "icon": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.lingodeer.png",
       "tintColor": "000000",
@@ -15830,12 +15830,12 @@
           "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/LingoDeer/LingoDeer-2.9.26.ipa",
           "size": 115343360,
           "minOSVersion": "14.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.lingodeer\n• Size: 115 MB\n──────────\nLingoDeer teaches Asian and European languages through structured lessons built by language experts, covering Korean, Japanese, Chinese, Spanish…"
+          "localizedDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.lingodeer\n• Size: 115 MB\n──────────\nLingoDeer teaches Asian and European languages through structured lessons built by language experts, covering Korean, Japanese, Chinese, Spanish…"
         }
       ],
       "version": "2.9.26",
       "versionDate": "2024-10-09",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.lingodeer\n• Size: 115 MB\n──────────\nLingoDeer teaches Asian and European languages through structured lessons built by language experts, covering Korean, Japanese, Chinese, Spanish…",
+      "versionDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.lingodeer\n• Size: 115 MB\n──────────\nLingoDeer teaches Asian and European languages through structured lessons built by language experts, covering Korean, Japanese, Chinese, Spanish…",
       "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/LingoDeer/LingoDeer-2.9.26.ipa",
       "size": 115343360,
       "minOSVersion": "14.0",
@@ -17387,7 +17387,7 @@
       "bundleID": "com.burbn.instagram.instagramrocket-3",
       "developerName": "Ed0.ipa (IPA NOT CRACKED)",
       "subtitle": "Instagram with Rocket, which lets you save photos and videos, browse Stories and messages privately, hide ads and customise the feed.",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.burbn.instagram\n• Size: 147 MB\n──────────\nInstagram with Rocket, which lets you save photos and videos, browse Stories and messages privately, hide ads and customise the feed.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.burbn.instagram\n• Size: 147 MB\n──────────\nInstagram with Rocket, which lets you save photos and videos, browse Stories and messages privately, hide ads and customise the feed.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.burbn.instagram.png",
       "icon": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.burbn.instagram.png",
       "tintColor": "000000",
@@ -17398,12 +17398,12 @@
           "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/InstagramRocket/InstagramRocket-346.0.7-3.8.29.ipa",
           "size": 146800640,
           "minOSVersion": "14.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.burbn.instagram\n• Size: 147 MB\n──────────\nInstagram with Rocket, which lets you save photos and videos, browse Stories and messages privately, hide ads and customise the feed."
+          "localizedDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.burbn.instagram\n• Size: 147 MB\n──────────\nInstagram with Rocket, which lets you save photos and videos, browse Stories and messages privately, hide ads and customise the feed."
         }
       ],
       "version": "346.0.7-3.8.29",
       "versionDate": "2024-10-07",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.burbn.instagram\n• Size: 147 MB\n──────────\nInstagram with Rocket, which lets you save photos and videos, browse Stories and messages privately, hide ads and customise the feed.",
+      "versionDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.burbn.instagram\n• Size: 147 MB\n──────────\nInstagram with Rocket, which lets you save photos and videos, browse Stories and messages privately, hide ads and customise the feed.",
       "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/InstagramRocket/InstagramRocket-346.0.7-3.8.29.ipa",
       "size": 146800640,
       "minOSVersion": "14.0",
@@ -20245,7 +20245,7 @@
       "bundleID": "com.camerasideas.InstaShot.inshotpro-2",
       "developerName": "AppDB / DPixel / iApps / FayezUpdates / Manpreet Singh @thisismanpreets / zxcvbn’s tweaked IPAs",
       "subtitle": "InShot is a video and photo editor for trimming clips, adding music, filters, text and effects. This build unlocks the pro features, so premium…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.camerasideas.InstaShot\n• Size: 88 MB\n──────────\nInShot is a video and photo editor for trimming clips, adding music, filters, text and effects. This build unlocks the pro features, so premium tools and watermark-free exports are available without a subscription.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.camerasideas.InstaShot\n• Size: 88 MB\n──────────\nInShot is a video and photo editor for trimming clips, adding music, filters, text and effects. This build unlocks the pro features, so premium tools and watermark-free exports are available without a subscription.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.camerasideas.InstaShot.png",
       "icon": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.camerasideas.InstaShot.png",
       "tintColor": "000000",
@@ -20256,12 +20256,12 @@
           "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/InShotPro/InShotPro-1.66.1.ipa",
           "size": 87709132,
           "minOSVersion": "14.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.camerasideas.InstaShot\n• Size: 88 MB\n──────────\nInShot is a video and photo editor for trimming clips, adding music, filters, text and effects. This build unlocks the pro features, so premium…"
+          "localizedDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.camerasideas.InstaShot\n• Size: 88 MB\n──────────\nInShot is a video and photo editor for trimming clips, adding music, filters, text and effects. This build unlocks the pro features, so premium…"
         }
       ],
       "version": "1.66.1",
       "versionDate": "2024-10-02",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.camerasideas.InstaShot\n• Size: 88 MB\n──────────\nInShot is a video and photo editor for trimming clips, adding music, filters, text and effects. This build unlocks the pro features, so premium…",
+      "versionDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.camerasideas.InstaShot\n• Size: 88 MB\n──────────\nInShot is a video and photo editor for trimming clips, adding music, filters, text and effects. This build unlocks the pro features, so premium…",
       "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/InShotPro/InShotPro-1.66.1.ipa",
       "size": 87709132,
       "minOSVersion": "14.0",
@@ -22572,7 +22572,7 @@
       "bundleID": "com.tigisoftware.Filza.variant",
       "developerName": "TigiSoftware / CyPwn IPA Library / iOS_TrollStore",
       "subtitle": "Filza is a file manager that lets you browse and edit the iOS filesystem. This build is a cracked, NoURLScheme version, which can help if you can't…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.tigisoftware.Filza\n• Size: 14 MB\n──────────\nFilza is a file manager that lets you browse and edit the iOS filesystem. This build is a cracked, NoURLScheme version, which can help if you can't re-download an App Store app after installing it with TrollStore.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "⚠ Could not be verified (Could not read the central directory.; rechecked weekly); details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.tigisoftware.Filza\n• Size: 14 MB\n──────────\nFilza is a file manager that lets you browse and edit the iOS filesystem. This build is a cracked, NoURLScheme version, which can help if you can't re-download an App Store app after installing it with TrollStore.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.tigisoftware.Filza.png",
       "icon": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.tigisoftware.Filza.png",
       "tintColor": "000000",
@@ -22583,12 +22583,12 @@
           "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/Filza/Filza-4.0.0.ipa",
           "size": 13977293,
           "minOSVersion": "14.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.tigisoftware.Filza\n• Size: 14 MB\n──────────\nFilza is a file manager that lets you browse and edit the iOS filesystem. This build is a cracked, NoURLScheme version, which can help if you can't…"
+          "localizedDescription": "⚠ Could not be verified (Could not read the central directory.; rechecked weekly); details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.tigisoftware.Filza\n• Size: 14 MB\n──────────\nFilza is a file manager that lets you browse and edit the iOS filesystem. This build is a cracked, NoURLScheme version, which can help if you can't…"
         }
       ],
       "version": "4.0.0",
       "versionDate": "2024-09-30",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.tigisoftware.Filza\n• Size: 14 MB\n──────────\nFilza is a file manager that lets you browse and edit the iOS filesystem. This build is a cracked, NoURLScheme version, which can help if you can't…",
+      "versionDescription": "⚠ Could not be verified (Could not read the central directory.; rechecked weekly); details below are the Source's\n• Minimum iOS 14.0\n• Bundle ID: com.tigisoftware.Filza\n• Size: 14 MB\n──────────\nFilza is a file manager that lets you browse and edit the iOS filesystem. This build is a cracked, NoURLScheme version, which can help if you can't…",
       "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/Filza/Filza-4.0.0.ipa",
       "size": 13977293,
       "minOSVersion": "14.0",

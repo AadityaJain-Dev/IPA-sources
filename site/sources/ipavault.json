@@ -12,6 +12,141 @@
   "news": [],
   "apps": [
     {
+      "name": "Swiftgram (iQTele 1.7)",
+      "bundleIdentifier": "app.swiftgram.ios",
+      "bundleID": "app.swiftgram.ios",
+      "developerName": "@ipavault",
+      "subtitle": "Tweaks: iQTele, iqKeepDeleted",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SwiftgramPro, iQTele, iqKeepDeleted, sideloadFixerLol\n• Extensions: 6 (BroadcastUploadExtension, IntentsExtension, NotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: app.swiftgram.ios\n• Size: 103 MB\n──────────\nSwiftgram is a privacy-focused Telegram client with open source code and the latest Telegram updates. This build adds iQTele, which logs deleted messages and edit history, sends files as voice or round video messages, and downloads YouTube audio. Open iQTele from the iQ logo at the top of Telegram Settings.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2162.png",
+      "icon": "https://fastsign.dev/tg-icon/ipavault/2162.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "13.5.1",
+          "buildVersion": "374",
+          "date": "2026-12-26",
+          "downloadURL": "https://fastsign.dev/d/b3dfwmk8/ipavault/2162-Swiftgram%2013.5.1%20TF%20%28iQTele%201.7%29%20%5B@ipavault%5D.ipa",
+          "size": 102579636,
+          "minOSVersion": "18.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SwiftgramPro, iQTele, iqKeepDeleted, sideloadFixerLol\n• Extensions: 6 (BroadcastUploadExtension, IntentsExtension, NotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: app.swiftgram.ios\n• Size: 103 MB\n──────────\nSwiftgram is a privacy-focused Telegram client with open source code and the latest Telegram updates. This build adds iQTele, which logs deleted…"
+        },
+        {
+          "version": "13.5",
+          "buildVersion": "370",
+          "date": "2026-12-11",
+          "downloadURL": "https://fastsign.dev/d/b3dfwmk8/ipavault/1836-Swiftgram%2013.5%20%28iQTele%201.6%29%20%5B@ipavault%5D.ipa",
+          "size": 140207994,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SwiftgramPro, iQTele, iqKeepDeleted, sideloadFixerLol\n• Extensions: 6 (BroadcastUploadExtension, IntentsExtension, NotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: app.swiftgram.ios\n• Size: 140 MB\n──────────\nSwiftgram is a privacy-focused Telegram client with open source code and the latest Telegram updates. This build adds iQTele, which logs deleted…"
+        }
+      ],
+      "version": "13.5.1",
+      "versionDate": "2026-12-26",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: SwiftgramPro, iQTele, iqKeepDeleted, sideloadFixerLol\n• Extensions: 6 (BroadcastUploadExtension, IntentsExtension, NotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: app.swiftgram.ios\n• Size: 103 MB\n──────────\nSwiftgram is a privacy-focused Telegram client with open source code and the latest Telegram updates. This build adds iQTele, which logs deleted…",
+      "downloadURL": "https://fastsign.dev/d/b3dfwmk8/ipavault/2162-Swiftgram%2013.5.1%20TF%20%28iQTele%201.7%29%20%5B@ipavault%5D.ipa",
+      "size": 102579636,
+      "minOSVersion": "18.0",
+      "fullDate": "20261226000000",
+      "type": 1
+    },
+    {
+      "name": "Threads (ThreadsPulse)",
+      "bundleIdentifier": "com.burbn.barcelona",
+      "bundleID": "com.burbn.barcelona",
+      "developerName": "@ipavault",
+      "subtitle": "Threads is Meta's text-based social app for joining conversations and following topics you care about. This ThreadsPulse build blocks ads, adds a…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: ThreadsPulse\n• Extensions: 5 (BarcelonaNotificationExtension, BarcelonaShareExtension, BarcelonaWidgetExtension…)\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.burbn.barcelona\n• Size: 149 MB\n──────────\nThreads is Meta's text-based social app for joining conversations and following topics you care about. This ThreadsPulse build blocks ads, adds a media downloader, and includes an OpenInThreads Safari extension. Find its settings under Profile, then Settings, then Pulse in the top right.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2160.png",
+      "icon": "https://fastsign.dev/tg-icon/ipavault/2160.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "460.0.0",
+          "buildVersion": "1143321041",
+          "date": "2026-12-26",
+          "downloadURL": "https://fastsign.dev/d/b3dfwmk8/ipavault/2160-Threads%20460.0.0%20%28ThreadsPulse%29%20%5B@ipavault%5D.ipa",
+          "size": 148658535,
+          "minOSVersion": "16.3",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: ThreadsPulse\n• Extensions: 5 (BarcelonaNotificationExtension, BarcelonaShareExtension, BarcelonaWidgetExtension…)\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.burbn.barcelona\n• Size: 149 MB\n──────────\nThreads is Meta's text-based social app for joining conversations and following topics you care about. This ThreadsPulse build blocks ads, adds a…"
+        },
+        {
+          "version": "459.0.0",
+          "buildVersion": "1137893281",
+          "date": "2026-12-14",
+          "downloadURL": "https://fastsign.dev/d/b3dfwmk8/ipavault/1890-Threads%20459.0.0%20%28ThreadsPulse%29%20%5B@ipavault%5D.ipa",
+          "size": 140952834,
+          "minOSVersion": "16.3",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: ThreadsPulse\n• Extensions: 5 (BarcelonaNotificationExtension, BarcelonaShareExtension, BarcelonaWidgetExtension…)\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.burbn.barcelona\n• Size: 141 MB\n──────────\nThreads is Meta's text-based social app for joining conversations and following topics you care about. This ThreadsPulse build blocks ads, adds a…"
+        },
+        {
+          "version": "458.0.0",
+          "buildVersion": "1131985825",
+          "date": "2026-12-10",
+          "downloadURL": "https://fastsign.dev/d/b3dfwmk8/ipavault/1793-Threads%20458.0.0%20%28ThreadsPulse%29%20%5B@ipavault%5D.ipa",
+          "size": 140708037,
+          "minOSVersion": "16.3",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: ThreadsPulse\n• Extensions: 5 (BarcelonaNotificationExtension, BarcelonaShareExtension, BarcelonaWidgetExtension…)\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.burbn.barcelona\n• Size: 141 MB\n──────────\nThreads is Meta's text-based social app for joining conversations and following topics you care about. This ThreadsPulse build blocks ads, adds a…"
+        }
+      ],
+      "version": "460.0.0",
+      "versionDate": "2026-12-26",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: ThreadsPulse\n• Extensions: 5 (BarcelonaNotificationExtension, BarcelonaShareExtension, BarcelonaWidgetExtension…)\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.burbn.barcelona\n• Size: 149 MB\n──────────\nThreads is Meta's text-based social app for joining conversations and following topics you care about. This ThreadsPulse build blocks ads, adds a…",
+      "downloadURL": "https://fastsign.dev/d/b3dfwmk8/ipavault/2160-Threads%20460.0.0%20%28ThreadsPulse%29%20%5B@ipavault%5D.ipa",
+      "size": 148658535,
+      "minOSVersion": "16.3",
+      "fullDate": "20261226000000",
+      "type": 1
+    },
+    {
+      "name": "Threads (ThreadsPulse · no plugins)",
+      "bundleIdentifier": "com.burbn.barcelona.threads-threadspulse-no-plugins",
+      "bundleID": "com.burbn.barcelona.threads-threadspulse-no-plugins",
+      "developerName": "@ipavault",
+      "subtitle": "A patched Threads build with ThreadsPulse baked in, blocking ads and adding a media downloader plus an OpenInThreads Safari extension. To reach the…",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: ThreadsPulse\n• Extensions: none\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.burbn.barcelona\n• Size: 129 MB\n──────────\nA patched Threads build with ThreadsPulse baked in, blocking ads and adding a media downloader plus an OpenInThreads Safari extension. To reach the settings, open your Profile tab, tap the Settings gear, then tap Pulse in the top right corner.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2161.png",
+      "icon": "https://fastsign.dev/tg-icon/ipavault/2161.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "460.0.0",
+          "buildVersion": "1143321041",
+          "date": "2026-12-26",
+          "downloadURL": "https://fastsign.dev/d/b3dfwmk8/ipavault/2161-Threads%20460.0.0%20%28ThreadsPulse%29%20No%20Plugins.ipa",
+          "size": 129298998,
+          "minOSVersion": "16.3",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: ThreadsPulse\n• Extensions: none\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.burbn.barcelona\n• Size: 129 MB\n──────────\nA patched Threads build with ThreadsPulse baked in, blocking ads and adding a media downloader plus an OpenInThreads Safari extension. To reach the…"
+        },
+        {
+          "version": "459.0.0",
+          "buildVersion": "1137893281",
+          "date": "2026-12-14",
+          "downloadURL": "https://fastsign.dev/d/b3dfwmk8/ipavault/1891-Threads%20459.0.0%20%28ThreadsPulse%29%20No%20Plugins.ipa",
+          "size": 126672729,
+          "minOSVersion": "16.3",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: ThreadsPulse\n• Extensions: none\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.burbn.barcelona\n• Size: 127 MB\n──────────\nA patched Threads build with ThreadsPulse baked in, blocking ads and adding a media downloader plus an OpenInThreads Safari extension. To reach the…"
+        },
+        {
+          "version": "458.0.0",
+          "buildVersion": "1131985825",
+          "date": "2026-12-10",
+          "downloadURL": "https://fastsign.dev/d/b3dfwmk8/ipavault/1794-Threads%20458.0.0%20%28ThreadsPulse%29%20No%20Plugins.ipa",
+          "size": 121036078,
+          "minOSVersion": "16.3",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: ThreadsPulse\n• Extensions: none\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.burbn.barcelona\n• Size: 121 MB\n──────────\nA patched Threads build with ThreadsPulse baked in, blocking ads and adding a media downloader plus an OpenInThreads Safari extension. To reach the…"
+        }
+      ],
+      "version": "460.0.0",
+      "versionDate": "2026-12-26",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: ThreadsPulse\n• Extensions: none\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.burbn.barcelona\n• Size: 129 MB\n──────────\nA patched Threads build with ThreadsPulse baked in, blocking ads and adding a media downloader plus an OpenInThreads Safari extension. To reach the…",
+      "downloadURL": "https://fastsign.dev/d/b3dfwmk8/ipavault/2161-Threads%20460.0.0%20%28ThreadsPulse%29%20No%20Plugins.ipa",
+      "size": 129298998,
+      "minOSVersion": "16.3",
+      "fullDate": "20261226000000",
+      "type": 1
+    },
+    {
       "name": "Samae",
       "bundleIdentifier": "com.hitori.samae",
       "bundleID": "com.hitori.samae",
@@ -188,6 +323,45 @@
       "downloadURL": "https://fastsign.dev/d/b3dfwmk8/ipavault/2156-Nuvio%201.1.0%20Beta%2011%20Full%20Release.ipa",
       "size": 93425280,
       "minOSVersion": "16.1",
+      "fullDate": "20261226000000",
+      "type": 1
+    },
+    {
+      "name": "Turrit (iQTele 1.7)",
+      "bundleIdentifier": "com.seastar.turrit",
+      "bundleID": "com.seastar.turrit",
+      "developerName": "@ipavault",
+      "subtitle": "Tweaks: iQTele, iqKeepDeleted",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: iQTele, iqKeepDeleted, sideloadFixerLol\n• Extensions: 6 (TurritBroadcastUploadExtension, TurritIntentsExtension, TurritNotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.seastar.turrit\n• Size: 116 MB\n──────────\nTurrit is a Telegram-based messenger with extra privacy and control features. This build adds iQTele, which logs deleted messages and edit history, sends files as voice or round video messages, and downloads YouTube audio. To open iQTele, go to Turrit Settings and press and hold About Turrit.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2165.png",
+      "icon": "https://fastsign.dev/tg-icon/ipavault/2165.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "1.6.4",
+          "buildVersion": "10441",
+          "date": "2026-12-26",
+          "downloadURL": "https://fastsign.dev/d/b3dfwmk8/ipavault/2165-Turrit%201.6.4%20%28iQTele%201.7%29%20%5B@ipavault%5D.ipa",
+          "size": 116383152,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: iQTele, iqKeepDeleted, sideloadFixerLol\n• Extensions: 6 (TurritBroadcastUploadExtension, TurritIntentsExtension, TurritNotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.seastar.turrit\n• Size: 116 MB\n──────────\nTurrit is a Telegram-based messenger with extra privacy and control features. This build adds iQTele, which logs deleted messages and edit history…"
+        },
+        {
+          "version": "1.6.3",
+          "buildVersion": "10428",
+          "date": "2026-12-19",
+          "downloadURL": "https://fastsign.dev/d/b3dfwmk8/ipavault/2004-Turrit%201.6.3%20%28iQTele%201.6-v2%29%20%5B@ipavault%5D.ipa",
+          "size": 106722324,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: iQTele, iqKeepDeleted, sideloadFixerLol\n• Extensions: 6 (TurritBroadcastUploadExtension, TurritIntentsExtension, TurritNotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.seastar.turrit\n• Size: 107 MB\n──────────\nTurrit is a Telegram-based messenger with extra privacy and control features. This build adds iQTele, which logs deleted messages and edit history…"
+        }
+      ],
+      "version": "1.6.4",
+      "versionDate": "2026-12-26",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: iQTele, iqKeepDeleted, sideloadFixerLol\n• Extensions: 6 (TurritBroadcastUploadExtension, TurritIntentsExtension, TurritNotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.seastar.turrit\n• Size: 116 MB\n──────────\nTurrit is a Telegram-based messenger with extra privacy and control features. This build adds iQTele, which logs deleted messages and edit history…",
+      "downloadURL": "https://fastsign.dev/d/b3dfwmk8/ipavault/2165-Turrit%201.6.4%20%28iQTele%201.7%29%20%5B@ipavault%5D.ipa",
+      "size": 116383152,
+      "minOSVersion": "15.0",
       "fullDate": "20261226000000",
       "type": 1
     },
@@ -380,6 +554,36 @@
       "downloadURL": "https://fastsign.dev/d/b3dfwmk8/ipavault/2159-Spotify%209.2.10%20%28Vitrine%201.0.0-b29%29%20No%20Plugins.ipa",
       "size": 149115567,
       "minOSVersion": "16.1",
+      "fullDate": "20261226000000",
+      "type": 1
+    },
+    {
+      "name": "Telegram (iQTele 1.7)",
+      "bundleIdentifier": "ph.telegra.Telegraph",
+      "bundleID": "ph.telegra.Telegraph",
+      "developerName": "@ipavault",
+      "subtitle": "Tweaks: iQTele, iqKeepDeleted",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: iQTele, iqKeepDeleted, sideloadFixerLol\n• Extensions: 7 (BroadcastUploadExtension, IntentsExtension, NotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: ph.telegra.Telegraph\n• Size: 130 MB\n──────────\nThis Telegram build adds iQTele, which logs deleted messages and edit history, lets you send files as voice or round video messages, and downloads audio from YouTube. Open its settings by tapping the iQ logo at the top of Telegram Settings.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2163.png",
+      "icon": "https://fastsign.dev/tg-icon/ipavault/2163.png",
+      "tintColor": "000000",
+      "versions": [
+        {
+          "version": "13.5.1",
+          "buildVersion": "38160",
+          "date": "2026-12-26",
+          "downloadURL": "https://fastsign.dev/d/b3dfwmk8/ipavault/2163-Telegram%2013.5.1%20%28iQTele%201.7%29%20%5B@ipavault%5D.ipa",
+          "size": 130149839,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: iQTele, iqKeepDeleted, sideloadFixerLol\n• Extensions: 7 (BroadcastUploadExtension, IntentsExtension, NotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: ph.telegra.Telegraph\n• Size: 130 MB\n──────────\nThis Telegram build adds iQTele, which logs deleted messages and edit history, lets you send files as voice or round video messages, and downloads…"
+        }
+      ],
+      "version": "13.5.1",
+      "versionDate": "2026-12-26",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: iQTele, iqKeepDeleted, sideloadFixerLol\n• Extensions: 7 (BroadcastUploadExtension, IntentsExtension, NotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: ph.telegra.Telegraph\n• Size: 130 MB\n──────────\nThis Telegram build adds iQTele, which logs deleted messages and edit history, lets you send files as voice or round video messages, and downloads…",
+      "downloadURL": "https://fastsign.dev/d/b3dfwmk8/ipavault/2163-Telegram%2013.5.1%20%28iQTele%201.7%29%20%5B@ipavault%5D.ipa",
+      "size": 130149839,
+      "minOSVersion": "15.0",
       "fullDate": "20261226000000",
       "type": 1
     },
@@ -1542,45 +1746,6 @@
       "type": 1
     },
     {
-      "name": "Turrit (iQTele 2)",
-      "bundleIdentifier": "com.seastar.turrit",
-      "bundleID": "com.seastar.turrit",
-      "developerName": "@ipavault",
-      "subtitle": "Tweaks: iQTele, iqKeepDeleted",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: iQTele, iqKeepDeleted, sideloadFixerLol\n• Extensions: 6 (TurritBroadcastUploadExtension, TurritIntentsExtension, TurritNotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.seastar.turrit\n• Size: 116 MB\n──────────\nTurrit is a Telegram-based messenger with extra privacy and control features. This build adds iQTele, which logs deleted messages and edit history, sends files as voice or round video messages, and downloads YouTube audio. To open iQTele, go to Turrit Settings and press and hold About Turrit.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2086.png",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/2086.png",
-      "tintColor": "000000",
-      "versions": [
-        {
-          "version": "1.6.4",
-          "buildVersion": "10441",
-          "date": "2026-12-22",
-          "downloadURL": "https://fastsign.dev/d/b3dfwmk8/ipavault/2086-Turrit%201.6.4%20%28iQTele%201.6-v2%29%20%5B@ipavault%5D.ipa",
-          "size": 116180527,
-          "minOSVersion": "15.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: iQTele, iqKeepDeleted, sideloadFixerLol\n• Extensions: 6 (TurritBroadcastUploadExtension, TurritIntentsExtension, TurritNotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.seastar.turrit\n• Size: 116 MB\n──────────\nTurrit is a Telegram-based messenger with extra privacy and control features. This build adds iQTele, which logs deleted messages and edit history…"
-        },
-        {
-          "version": "1.6.3",
-          "buildVersion": "10428",
-          "date": "2026-12-19",
-          "downloadURL": "https://fastsign.dev/d/b3dfwmk8/ipavault/2004-Turrit%201.6.3%20%28iQTele%201.6-v2%29%20%5B@ipavault%5D.ipa",
-          "size": 106722324,
-          "minOSVersion": "15.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: iQTele, iqKeepDeleted, sideloadFixerLol\n• Extensions: 6 (TurritBroadcastUploadExtension, TurritIntentsExtension, TurritNotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.seastar.turrit\n• Size: 107 MB\n──────────\nTurrit is a Telegram-based messenger with extra privacy and control features. This build adds iQTele, which logs deleted messages and edit history…"
-        }
-      ],
-      "version": "1.6.4",
-      "versionDate": "2026-12-22",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: iQTele, iqKeepDeleted, sideloadFixerLol\n• Extensions: 6 (TurritBroadcastUploadExtension, TurritIntentsExtension, TurritNotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.seastar.turrit\n• Size: 116 MB\n──────────\nTurrit is a Telegram-based messenger with extra privacy and control features. This build adds iQTele, which logs deleted messages and edit history…",
-      "downloadURL": "https://fastsign.dev/d/b3dfwmk8/ipavault/2086-Turrit%201.6.4%20%28iQTele%201.6-v2%29%20%5B@ipavault%5D.ipa",
-      "size": 116180527,
-      "minOSVersion": "15.0",
-      "fullDate": "20261222000000",
-      "type": 1
-    },
-    {
       "name": "Turrit (Lead 2.0.4)",
       "bundleIdentifier": "com.seastar.turrit.lead",
       "bundleID": "com.seastar.turrit.lead",
@@ -1785,54 +1950,6 @@
       "type": 1
     },
     {
-      "name": "Threads (ThreadsPulse)",
-      "bundleIdentifier": "com.burbn.barcelona",
-      "bundleID": "com.burbn.barcelona",
-      "developerName": "@ipavault",
-      "subtitle": "Threads is Meta's text-based social app for joining conversations and following topics you care about. This ThreadsPulse build blocks ads, adds a…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: ThreadsPulse\n• Extensions: 5 (BarcelonaNotificationExtension, BarcelonaShareExtension, BarcelonaWidgetExtension…)\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.burbn.barcelona\n• Size: 149 MB\n──────────\nThreads is Meta's text-based social app for joining conversations and following topics you care about. This ThreadsPulse build blocks ads, adds a media downloader, and includes an OpenInThreads Safari extension. Find its settings under Profile, then Settings, then Pulse in the top right.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2052.png",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/2052.png",
-      "tintColor": "000000",
-      "versions": [
-        {
-          "version": "460.0.0",
-          "buildVersion": "1143321041",
-          "date": "2026-12-21",
-          "downloadURL": "https://fastsign.dev/d/b3dfwmk8/ipavault/2052-Threads%20460.0.0%20%28ThreadsPulse%29%20%5B@ipavault%5D.ipa",
-          "size": 148598685,
-          "minOSVersion": "16.3",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: ThreadsPulse\n• Extensions: 5 (BarcelonaNotificationExtension, BarcelonaShareExtension, BarcelonaWidgetExtension…)\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.burbn.barcelona\n• Size: 149 MB\n──────────\nThreads is Meta's text-based social app for joining conversations and following topics you care about. This ThreadsPulse build blocks ads, adds a…"
-        },
-        {
-          "version": "459.0.0",
-          "buildVersion": "1137893281",
-          "date": "2026-12-14",
-          "downloadURL": "https://fastsign.dev/d/b3dfwmk8/ipavault/1890-Threads%20459.0.0%20%28ThreadsPulse%29%20%5B@ipavault%5D.ipa",
-          "size": 140952834,
-          "minOSVersion": "16.3",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: ThreadsPulse\n• Extensions: 5 (BarcelonaNotificationExtension, BarcelonaShareExtension, BarcelonaWidgetExtension…)\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.burbn.barcelona\n• Size: 141 MB\n──────────\nThreads is Meta's text-based social app for joining conversations and following topics you care about. This ThreadsPulse build blocks ads, adds a…"
-        },
-        {
-          "version": "458.0.0",
-          "buildVersion": "1131985825",
-          "date": "2026-12-10",
-          "downloadURL": "https://fastsign.dev/d/b3dfwmk8/ipavault/1793-Threads%20458.0.0%20%28ThreadsPulse%29%20%5B@ipavault%5D.ipa",
-          "size": 140708037,
-          "minOSVersion": "16.3",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: ThreadsPulse\n• Extensions: 5 (BarcelonaNotificationExtension, BarcelonaShareExtension, BarcelonaWidgetExtension…)\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.burbn.barcelona\n• Size: 141 MB\n──────────\nThreads is Meta's text-based social app for joining conversations and following topics you care about. This ThreadsPulse build blocks ads, adds a…"
-        }
-      ],
-      "version": "460.0.0",
-      "versionDate": "2026-12-21",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: ThreadsPulse\n• Extensions: 5 (BarcelonaNotificationExtension, BarcelonaShareExtension, BarcelonaWidgetExtension…)\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.burbn.barcelona\n• Size: 149 MB\n──────────\nThreads is Meta's text-based social app for joining conversations and following topics you care about. This ThreadsPulse build blocks ads, adds a…",
-      "downloadURL": "https://fastsign.dev/d/b3dfwmk8/ipavault/2052-Threads%20460.0.0%20%28ThreadsPulse%29%20%5B@ipavault%5D.ipa",
-      "size": 148598685,
-      "minOSVersion": "16.3",
-      "fullDate": "20261221000000",
-      "type": 1
-    },
-    {
       "name": "Threads (ThreadSaver)",
       "bundleIdentifier": "com.burbn.barcelona.threads-threadsaver",
       "bundleID": "com.burbn.barcelona.threads-threadsaver",
@@ -1867,54 +1984,6 @@
       "versionDescription": "✔ Verified from the IPA\n• Tweaks: ThreadSaver, sideloadFixerLol\n• Extensions: 5 (BarcelonaNotificationExtension, BarcelonaShareExtension, BarcelonaWidgetExtension…)\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.burbn.barcelona\n• Size: 147 MB\n──────────\nThreads with ThreadSaver, which blocks ads and lets you download photos and videos from a post's three-dot menu.",
       "downloadURL": "https://fastsign.dev/d/b3dfwmk8/ipavault/2045-Threads%20460.0.0%20%28ThreadSaver%29%20%5B@ipavault%5D.ipa",
       "size": 147425982,
-      "minOSVersion": "16.3",
-      "fullDate": "20261221000000",
-      "type": 1
-    },
-    {
-      "name": "Threads (ThreadsPulse · no plugins)",
-      "bundleIdentifier": "com.burbn.barcelona.threads-threadspulse-no-plugins",
-      "bundleID": "com.burbn.barcelona.threads-threadspulse-no-plugins",
-      "developerName": "@ipavault",
-      "subtitle": "A patched Threads build with ThreadsPulse baked in, blocking ads and adding a media downloader plus an OpenInThreads Safari extension. To reach the…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: ThreadsPulse\n• Extensions: none\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.burbn.barcelona\n• Size: 129 MB\n──────────\nA patched Threads build with ThreadsPulse baked in, blocking ads and adding a media downloader plus an OpenInThreads Safari extension. To reach the settings, open your Profile tab, tap the Settings gear, then tap Pulse in the top right corner.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2053.png",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/2053.png",
-      "tintColor": "000000",
-      "versions": [
-        {
-          "version": "460.0.0",
-          "buildVersion": "1143321041",
-          "date": "2026-12-21",
-          "downloadURL": "https://fastsign.dev/d/b3dfwmk8/ipavault/2053-Threads%20460.0.0%20%28ThreadsPulse%29%20No%20Plugins.ipa",
-          "size": 129237736,
-          "minOSVersion": "16.3",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: ThreadsPulse\n• Extensions: none\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.burbn.barcelona\n• Size: 129 MB\n──────────\nA patched Threads build with ThreadsPulse baked in, blocking ads and adding a media downloader plus an OpenInThreads Safari extension. To reach the…"
-        },
-        {
-          "version": "459.0.0",
-          "buildVersion": "1137893281",
-          "date": "2026-12-14",
-          "downloadURL": "https://fastsign.dev/d/b3dfwmk8/ipavault/1891-Threads%20459.0.0%20%28ThreadsPulse%29%20No%20Plugins.ipa",
-          "size": 126672729,
-          "minOSVersion": "16.3",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: ThreadsPulse\n• Extensions: none\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.burbn.barcelona\n• Size: 127 MB\n──────────\nA patched Threads build with ThreadsPulse baked in, blocking ads and adding a media downloader plus an OpenInThreads Safari extension. To reach the…"
-        },
-        {
-          "version": "458.0.0",
-          "buildVersion": "1131985825",
-          "date": "2026-12-10",
-          "downloadURL": "https://fastsign.dev/d/b3dfwmk8/ipavault/1794-Threads%20458.0.0%20%28ThreadsPulse%29%20No%20Plugins.ipa",
-          "size": 121036078,
-          "minOSVersion": "16.3",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: ThreadsPulse\n• Extensions: none\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.burbn.barcelona\n• Size: 121 MB\n──────────\nA patched Threads build with ThreadsPulse baked in, blocking ads and adding a media downloader plus an OpenInThreads Safari extension. To reach the…"
-        }
-      ],
-      "version": "460.0.0",
-      "versionDate": "2026-12-21",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: ThreadsPulse\n• Extensions: none\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.burbn.barcelona\n• Size: 129 MB\n──────────\nA patched Threads build with ThreadsPulse baked in, blocking ads and adding a media downloader plus an OpenInThreads Safari extension. To reach the…",
-      "downloadURL": "https://fastsign.dev/d/b3dfwmk8/ipavault/2053-Threads%20460.0.0%20%28ThreadsPulse%29%20No%20Plugins.ipa",
-      "size": 129237736,
       "minOSVersion": "16.3",
       "fullDate": "20261221000000",
       "type": 1
@@ -2199,45 +2268,6 @@
       "type": 1
     },
     {
-      "name": "Swiftgram (iQTele 1.6 v2)",
-      "bundleIdentifier": "app.swiftgram.ios",
-      "bundleID": "app.swiftgram.ios",
-      "developerName": "@ipavault",
-      "subtitle": "Tweaks: iQTele, iqKeepDeleted",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SwiftgramPro, iQTele, iqKeepDeleted, sideloadFixerLol\n• Extensions: 6 (BroadcastUploadExtension, IntentsExtension, NotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: app.swiftgram.ios\n• Size: 102 MB\n──────────\nSwiftgram is a privacy-focused Telegram client with open source code and the latest Telegram updates. This build adds iQTele, which logs deleted messages and edit history, sends files as voice or round video messages, and downloads YouTube audio. Open iQTele from the iQ logo at the top of Telegram Settings.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2001.png",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/2001.png",
-      "tintColor": "000000",
-      "versions": [
-        {
-          "version": "13.5.1",
-          "buildVersion": "374",
-          "date": "2026-12-19",
-          "downloadURL": "https://fastsign.dev/d/b3dfwmk8/ipavault/2001-Swiftgram%2013.5.1%20TF%20%28iQTele%201.6-v2%29%20%5B@ipavault%5D.ipa",
-          "size": 102377011,
-          "minOSVersion": "18.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SwiftgramPro, iQTele, iqKeepDeleted, sideloadFixerLol\n• Extensions: 6 (BroadcastUploadExtension, IntentsExtension, NotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: app.swiftgram.ios\n• Size: 102 MB\n──────────\nSwiftgram is a privacy-focused Telegram client with open source code and the latest Telegram updates. This build adds iQTele, which logs deleted…"
-        },
-        {
-          "version": "13.5",
-          "buildVersion": "370",
-          "date": "2026-12-11",
-          "downloadURL": "https://fastsign.dev/d/b3dfwmk8/ipavault/1836-Swiftgram%2013.5%20%28iQTele%201.6%29%20%5B@ipavault%5D.ipa",
-          "size": 140207994,
-          "minOSVersion": "15.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SwiftgramPro, iQTele, iqKeepDeleted, sideloadFixerLol\n• Extensions: 6 (BroadcastUploadExtension, IntentsExtension, NotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: app.swiftgram.ios\n• Size: 140 MB\n──────────\nSwiftgram is a privacy-focused Telegram client with open source code and the latest Telegram updates. This build adds iQTele, which logs deleted…"
-        }
-      ],
-      "version": "13.5.1",
-      "versionDate": "2026-12-19",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: SwiftgramPro, iQTele, iqKeepDeleted, sideloadFixerLol\n• Extensions: 6 (BroadcastUploadExtension, IntentsExtension, NotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: app.swiftgram.ios\n• Size: 102 MB\n──────────\nSwiftgram is a privacy-focused Telegram client with open source code and the latest Telegram updates. This build adds iQTele, which logs deleted…",
-      "downloadURL": "https://fastsign.dev/d/b3dfwmk8/ipavault/2001-Swiftgram%2013.5.1%20TF%20%28iQTele%201.6-v2%29%20%5B@ipavault%5D.ipa",
-      "size": 102377011,
-      "minOSVersion": "18.0",
-      "fullDate": "20261219000000",
-      "type": 1
-    },
-    {
       "name": "YouTube Music (No PIP)",
       "bundleIdentifier": "com.google.ios.youtubemusic.youtube-music-no-pip",
       "bundleID": "com.google.ios.youtubemusic.youtube-music-no-pip",
@@ -2294,36 +2324,6 @@
       "downloadURL": "https://fastsign.dev/d/b3dfwmk8/ipavault/1987-YTMUltimate+%209.50.2%20%5B@ipavault%5D.ipa",
       "size": 119845707,
       "minOSVersion": "17.0",
-      "fullDate": "20261219000000",
-      "type": 1
-    },
-    {
-      "name": "Telegram (iQTele 1.6 v2)",
-      "bundleIdentifier": "ph.telegra.Telegraph",
-      "bundleID": "ph.telegra.Telegraph",
-      "developerName": "@ipavault",
-      "subtitle": "Tweaks: iQTele, iqKeepDeleted",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: iQTele, iqKeepDeleted, sideloadFixerLol\n• Extensions: 7 (BroadcastUploadExtension, IntentsExtension, NotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: ph.telegra.Telegraph\n• Size: 130 MB\n──────────\nThis Telegram build adds iQTele, which logs deleted messages and edit history, lets you send files as voice or round video messages, and downloads audio from YouTube. Open its settings by tapping the iQ logo at the top of Telegram Settings.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2002.png",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/2002.png",
-      "tintColor": "000000",
-      "versions": [
-        {
-          "version": "13.5.1",
-          "buildVersion": "38160",
-          "date": "2026-12-19",
-          "downloadURL": "https://fastsign.dev/d/b3dfwmk8/ipavault/2002-Telegram%2013.5.1%20%28iQTele%201.6-v2%29%20%5B@ipavault%5D.ipa",
-          "size": 129947214,
-          "minOSVersion": "15.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: iQTele, iqKeepDeleted, sideloadFixerLol\n• Extensions: 7 (BroadcastUploadExtension, IntentsExtension, NotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: ph.telegra.Telegraph\n• Size: 130 MB\n──────────\nThis Telegram build adds iQTele, which logs deleted messages and edit history, lets you send files as voice or round video messages, and downloads…"
-        }
-      ],
-      "version": "13.5.1",
-      "versionDate": "2026-12-19",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: iQTele, iqKeepDeleted, sideloadFixerLol\n• Extensions: 7 (BroadcastUploadExtension, IntentsExtension, NotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: ph.telegra.Telegraph\n• Size: 130 MB\n──────────\nThis Telegram build adds iQTele, which logs deleted messages and edit history, lets you send files as voice or round video messages, and downloads…",
-      "downloadURL": "https://fastsign.dev/d/b3dfwmk8/ipavault/2002-Telegram%2013.5.1%20%28iQTele%201.6-v2%29%20%5B@ipavault%5D.ipa",
-      "size": 129947214,
-      "minOSVersion": "15.0",
       "fullDate": "20261219000000",
       "type": 1
     },
@@ -2884,27 +2884,28 @@
     },
     {
       "name": "iMe",
-      "bundleIdentifier": "com.olcorporation.olai.ime",
-      "bundleID": "com.olcorporation.olai.ime",
+      "bundleIdentifier": "com.olcorporation.olai",
+      "bundleID": "com.olcorporation.olai",
       "developerName": "@ipavault",
       "subtitle": "Tweaks: TelegramScreenshotBypass, iQTele",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.olcorporation.olai\n• Size: 139 MB\n──────────\niMe is a Telegram-based messenger that adds AI in every chat, a translator, voice-to-text and support for up to 30 accounts. This build also includes iQTele, which logs deleted messages and edit history and can send files as voice or round video messages.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: TelegramScreenshotBypass, iMePremium, iQTele\n• Extensions: 6 (BroadcastUploadExtension, IntentsExtension, NotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.olcorporation.olai\n• Size: 139 MB\n──────────\niMe is a Telegram-based messenger that adds AI in every chat, a translator, voice-to-text and support for up to 30 accounts. This build also includes iQTele, which logs deleted messages and edit history and can send files as voice or round video messages.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/359.png",
       "icon": "https://fastsign.dev/tg-icon/ipavault/359.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "12.8.1",
+          "buildVersion": "1291",
           "date": "2026-09-05",
           "downloadURL": "https://fastsign.dev/d/b3dfwmk8/ipavault/359-iMe%2012.8.1%20%28iQTele%29%20%5B@ipavault%5D.ipa",
           "size": 139224713,
           "minOSVersion": "13.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.olcorporation.olai\n• Size: 139 MB\n──────────\niMe is a Telegram-based messenger that adds AI in every chat, a translator, voice-to-text and support for up to 30 accounts. This build also…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: TelegramScreenshotBypass, iMePremium, iQTele\n• Extensions: 6 (BroadcastUploadExtension, IntentsExtension, NotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.olcorporation.olai\n• Size: 139 MB\n──────────\niMe is a Telegram-based messenger that adds AI in every chat, a translator, voice-to-text and support for up to 30 accounts. This build also…"
         }
       ],
       "version": "12.8.1",
       "versionDate": "2026-09-05",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• Minimum iOS 13.0\n• Bundle ID: com.olcorporation.olai\n• Size: 139 MB\n──────────\niMe is a Telegram-based messenger that adds AI in every chat, a translator, voice-to-text and support for up to 30 accounts. This build also…",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: TelegramScreenshotBypass, iMePremium, iQTele\n• Extensions: 6 (BroadcastUploadExtension, IntentsExtension, NotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 13.0\n• Installs as: com.olcorporation.olai\n• Size: 139 MB\n──────────\niMe is a Telegram-based messenger that adds AI in every chat, a translator, voice-to-text and support for up to 30 accounts. This build also…",
       "downloadURL": "https://fastsign.dev/d/b3dfwmk8/ipavault/359-iMe%2012.8.1%20%28iQTele%29%20%5B@ipavault%5D.ipa",
       "size": 139224713,
       "minOSVersion": "13.0",

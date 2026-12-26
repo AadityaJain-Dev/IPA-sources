@@ -24,10 +24,10 @@
       "versions": [
         {
           "version": "26.5.0",
-          "buildVersion": "426001213",
+          "buildVersion": "426001214",
           "date": "2026-12-26",
-          "downloadURL": "https://github.com/ExpTechTW/DPIP/releases/download/26w52f/DPIP-26w52f.ipa",
-          "size": 52869320,
+          "downloadURL": "https://github.com/ExpTechTW/DPIP/releases/download/26w52g/DPIP-26w52g.ipa",
+          "size": 52869930,
           "minOSVersion": "15.0",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 3 (DPIPWidgetIntentsExtension, DPIPWidgetsExtension, NotificationService)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.exptech.dpip.dpip\n• Size: 53 MB\n──────────\nDPIP is a disaster prevention app for Taiwan that pulls earthquake early warnings, real time shaking reports, tsunami, weather, typhoon and other…"
         }
@@ -35,8 +35,8 @@
       "version": "26.5.0",
       "versionDate": "2026-12-26",
       "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 3 (DPIPWidgetIntentsExtension, DPIPWidgetsExtension, NotificationService)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.exptech.dpip.dpip\n• Size: 53 MB\n──────────\nDPIP is a disaster prevention app for Taiwan that pulls earthquake early warnings, real time shaking reports, tsunami, weather, typhoon and other…",
-      "downloadURL": "https://github.com/ExpTechTW/DPIP/releases/download/26w52f/DPIP-26w52f.ipa",
-      "size": 52869320,
+      "downloadURL": "https://github.com/ExpTechTW/DPIP/releases/download/26w52g/DPIP-26w52g.ipa",
+      "size": 52869930,
       "minOSVersion": "15.0",
       "fullDate": "20261226000000",
       "type": 1
