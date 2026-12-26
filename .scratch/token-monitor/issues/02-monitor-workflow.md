@@ -1,6 +1,6 @@
 # 02: token-check command, workflow and log branch
 
-Status: ready-for-agent
+Status: resolved
 Type: task
 Blocked by: 01
 
