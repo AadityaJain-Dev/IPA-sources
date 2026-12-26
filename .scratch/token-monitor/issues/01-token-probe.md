@@ -1,6 +1,6 @@
 # 01: Token probe module
 
-Status: ready-for-agent
+Status: resolved
 Type: task
 
 Spec: [../spec.md](../spec.md). Vocabulary: [GLOSSARY.md](../../../GLOSSARY.md).
