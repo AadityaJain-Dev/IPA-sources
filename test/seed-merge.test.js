@@ -78,3 +78,44 @@ test('--no-download (noDownload) makes no git call', () => {
   assert.equal(calls, 0);
   assert.equal(result.merged, false);
 });
+
+test('a git call that fails or times out does not stop the seed, and the merge gives git a timeout', () => {
+  const { repo, stateDir } = setup(undefined);
+  writeFileSync(join(stateDir, 'ipa-facts.jsonl'), lines(ok('https://a/1.ipa', '2026-12-22')));
+  const messages = [];
+  const hung = () => { throw new Error('git ls-remote failed: timed out'); };
+  const result = mergePublishFacts({ repoDir: repo, stateDir, git: hung, log: (m) => messages.push(m) });
+  assert.equal(result.merged, false);
+  assert.match(messages.join('\n'), /Could not merge IPA records from origin\/publish .*timed out.*continuing from the local store/);
+  let seen;
+  mergePublishFacts({ repoDir: repo, stateDir, download: (o) => { seen = o.timeoutMs; return { downloaded: 0, records: 1 }; } });
+  assert.equal(seen, 30_000);
+});
+
+test('an empty local store with an unreachable branch says it is starting from scratch', () => {
+  const { repo, stateDir } = setup(undefined);
+  const messages = [];
+  const result = mergePublishFacts({ repoDir: repo, stateDir, env, log: (m) => messages.push(m) });
+  assert.equal(result.merged, false);
+  assert.match(messages.join('\n'), /Could not merge .*local store is empty, starting from scratch/);
+});
+
+test('failed records: the newer attempt wins and keeps its own try count and retry time', () => {
+  const failed = (at, tries, retry) => ({ url: 'https://a/1.ipa', status: 'failed', lastTriedAt: at, tries, retryAfter: retry });
+  for (const [localAt, publishAt, winner] of [['2026-12-24', '2026-12-20', 'local'], ['2026-12-20', '2026-12-24', 'publish']]) {
+    const { repo, stateDir } = setup(lines(failed(publishAt, 1, 'publish-retry')));
+    writeFileSync(join(stateDir, 'ipa-facts.jsonl'), lines(failed(localAt, 2, 'local-retry')));
+    mergePublishFacts({ repoDir: repo, stateDir, env });
+    const record = readFactsFile(join(stateDir, 'ipa-facts.jsonl')).get('https://a/1.ipa');
+    assert.equal(record.retryAfter, `${winner}-retry`);
+    assert.equal(record.tries, winner === 'local' ? 2 : 1);
+  }
+});
+
+test('records that share a Facts key (an old and a new token) combine into one', () => {
+  const { repo, stateDir } = setup(lines(ok('https://fastsign.dev/d/NEW/1.ipa', '2026-12-25')));
+  writeFileSync(join(stateDir, 'ipa-facts.jsonl'), lines(ok('https://fastsign.dev/d/OLD/1.ipa', '2026-12-20')));
+  const result = mergePublishFacts({ repoDir: repo, stateDir, env });
+  assert.equal(result.records, 1);
+  assert.equal(readFactsFile(join(stateDir, 'ipa-facts.jsonl')).size, 1);
+});

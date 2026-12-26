@@ -126,12 +126,12 @@ const COMMANDS = {
     }
   },
 
-  async seed(args, { out, err }) {
+  async seed(args, { out, err, download }) {
     const { values } = parseArgs({ args, options: { aggregate: { type: 'string' }, 'recheck-hosts': { type: 'boolean', default: false }, 'no-download': { type: 'boolean', default: false } } });
     const config = await loadConfig();
     mkdirSync(CACHE, { recursive: true });
     const stateDir = join(CACHE, '_state');
-    mergePublishFacts({ repoDir: ROOT, stateDir, noDownload: values['no-download'], log: (m) => err(m) });
+    mergePublishFacts({ repoDir: ROOT, stateDir, noDownload: values['no-download'], log: (m) => err(m), ...(download && { download }) });
     const signals = interruptHandling(err);
     const printer = progressPrinter(err);
     try {
@@ -178,7 +178,7 @@ const COMMANDS = {
 };
 
 /** Runs the CLI and returns the exit code. */
-export async function main(argv, { out = console.log, err = console.error } = {}) {
+export async function main(argv, { out = console.log, err = console.error, download } = {}) {
   const [command, ...rest] = argv;
   if (!command || command === '-h' || command === '--help' || rest.includes('--help')) {
     out(HELP);
@@ -191,7 +191,7 @@ export async function main(argv, { out = console.log, err = console.error } = {}
     return 1;
   }
   try {
-    return await run(rest, { out, err });
+    return await run(rest, { out, err, download });
   } catch (error) {
     err(`Error: ${error.message}`);
     return 1;
