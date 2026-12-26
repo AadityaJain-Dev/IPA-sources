@@ -31,7 +31,7 @@ A snapshot of `https://fastsign.dev/repo.json` as of 2026-12-21 (about 20 MB). T
   - 14 Telegram channels
   - 1 website (ipaomtk.com)
 - **Download Origins** that identify **Sources** reliably:
-  - `fastsign.dev/d/<id>/<handle>/…`: Telegram channels proxied by fastsign. The handle maps 1:1 to the channel:
+  - `fastsign.dev/d/<id>/<handle>/…`: Telegram channels proxied by fastsign. The `<id>` is a token that changes over time. The `token-log` branch (written by the hourly token monitor, see [docs/design.md](design.md) *Workflow*) records each change and whether the previous token still downloaded, so read the real interval there. The handle maps 1:1 to the channel:
     - `iosdecrypted` 597
     - `sa1y0miii` 410
     - `kamohacks` 374

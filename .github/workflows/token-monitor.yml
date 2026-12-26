@@ -1,6 +1,6 @@
 # Hourly: read the current fastsign.dev download token and log it when it changes, together with whether the
 # previous token still downloads. The log lives on the `token-log` branch, which nothing deploys.
-# Never touches `publish`. See .scratch/token-monitor/spec.md.
+# Never touches `publish`. See docs/design.md.
 name: Token monitor
 
 on:

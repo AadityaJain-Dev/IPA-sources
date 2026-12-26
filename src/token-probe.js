@@ -1,4 +1,4 @@
-// Watches the `<token>` in fastsign.dev/d/<token>/<handle>/<file> links (see .scratch/token-monitor/spec.md).
+// Watches the `<token>` in fastsign.dev/d/<token>/<handle>/<file> links (see docs/design.md, Workflow).
 // Pure and fetch-injected: no files, no clock of its own.
 const MAX_BYTES = 64 * 1024;
 const TOKEN_URL = /https?:\/\/fastsign\.dev\/d\/([^/"\s]+)\/[^"\s]*(?=")/;

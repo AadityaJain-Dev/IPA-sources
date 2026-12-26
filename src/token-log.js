@@ -1,4 +1,4 @@
-// The git-free file logic of the token monitor (see .scratch/token-monitor/spec.md): read the last log line,
+// The git-free file logic of the token monitor (see docs/design.md, Workflow): read the last log line,
 // probe the current token, append one entry only when the token changed.
 import { readFileSync, appendFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
