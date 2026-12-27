@@ -441,6 +441,11 @@ Watches the `<token>` in `fastsign.dev/d/<token>/<handle>/<file>` links, which c
   - app icon converter (`cgbi.js`): turns Apple's altered CgBI PNG into a standard PNG and returns a standard PNG as is. Anything else gives `null`: a broken file, one over 1024×1024 or 4 MB (read or written), or an interlaced or non-RGB(A) 8-bit CgBI. Each row keeps its PNG filter type, so the result is about as small as the input. Not wired in yet
   - extension point labels (`extension-points.js`: what each app extension is, from its extension point identifier, and one line that lists a build's extensions)
   - App Store facts from `iTunesMetadata.plist` (`itunes-metadata.js`, not read by the inspector yet). The file also holds the downloader's Apple ID, name and purchase details, so it is read through an allowlist: `itemId`, `softwareVersionBundleId`, `itemName`, `artistName`, `artistId`, `genre`, `genreId`, `subgenres` (`{ genreId, genre }`, in the plist's order, at most 16) and `releaseDate`. Every key is present, `null` when missing or of the wrong type (a string of digits counts as a number; a string over 256 characters is `null`). Apple's genre names are kept as they are. A file that is broken, not a dictionary or over 128 KiB gives `null`, and no error is raised
+  - strings file reader (`strings-file.js`, not yet used by the pipeline): a `.strings` file as keys and text, in the file's order. It reads old-style `"key" = "value";` in UTF-8 or UTF-16 (with or without a BOM), with comments and escapes, and XML or binary plists through the plist reader. A file over 1 MiB or a broken plist gives nothing; a key over 256 characters or a value over 1,000 is left out; at most 5,000 entries are kept. In an old-style file, a string or comment that never closes ends the reading
+  - **Settings Bundle** feature names (`settings-bundle.js`, not yet used by the pipeline):
+    - with a `Root.plist` (`settingsLabels`): the `label` of each item, translated through the English strings when the label is a key there; a label with no translation is shown as written. Group titles (`PSGroupCell`) are left out
+    - without one (`featureLabelsFromStrings`): the English values of at most 6 words that do not end in `.`, `?`, `!` or `…`, hold no format placeholder (`%@`, `%d`) or link, are on one line and are not a common interface word (`OK`, `Cancel`, `Settings`, `Error`…, listed in the module)
+    - in both, each name is one line without control characters or a closing colon, at most 80 characters. Blanks, bare keys (one word with an underscore, such as `HIDE_SHORTS`) and repeats (ignoring case) are left out, and at most 300 names are kept, in the file's order
   - **Fingerprint**
   - **Variant** grouping and **Variant ID** registry
   - **Source File** builder and validation
@@ -473,6 +478,7 @@ Watches the `<token>` in `fastsign.dev/d/<token>/<handle>/<file>` links, which c
   - single files from a zip: stored, deflated, a cut stream, the size caps and hostile offsets and sizes
   - a binary plist
   - hostile plists: shared references, loops, deep nesting, impossible counts and unclosed XML, each refused at once
+  - `.strings` files in every encoding, and the feature names taken from a `Root.plist` or from the strings alone
   - resume after a partial facts store
   - host backoff and the offline stop
 - `publish.yml` runs `npm test` before building, and nothing is published if tests fail. The token monitor runs no tests, deliberately.

@@ -40,6 +40,10 @@ _Avoid_: duplicate, fork
 What an **Entry**'s IPA actually contains that identifies its tweak: the injected tweak libraries and whether it has app extensions. **Entries** of one **App** with the same **Fingerprint** belong to the same **Variant**.
 _Avoid_: hash, signature
 
+**Settings Bundle**:
+A tweak's own `*.bundle` folder in the app, holding its settings screen (`Root.plist`) or its English strings, which give the feature list. Apple's `Settings.bundle` is not one.
+_Avoid_: preference bundle, settings folder
+
 **Variant ID**:
 The bundle identifier a **Source File** gives a **Variant**: the real one for one **Variant** per **App**, a derived one for the others. Once given, it never changes.
 _Avoid_: fake bundle ID, alias
