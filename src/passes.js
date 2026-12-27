@@ -6,14 +6,16 @@
 //   {
 //     name: 'tweakFiles',           // its budget is config.passes.<name>.maxPerRun
 //     store: 'tweak-files.jsonl',   // in the state folder, .jsonl or .json; listed with passStoreRows (state-files.js)
-//     keys(builds) {…},             // builds: [{ url, facts }], every published IPA read ok, newest first. Returns one
+//     keys(builds, { config }) {…}, // builds: [{ url, facts }], every published IPA read ok, newest first. Returns one
 //                                   // item { key, url, … } for every place a key can be read from, best first
 //     stale?(record, item) {…},     // true when an `ok` record must be read again; `item` is the key's first one
 //     async read(item, helpers) {…} // the record's data, a plain object
+//     tidy?(records, { stateDir }) {…} // called before the store is written: may delete records, and files none names
 //   }
 //
 // `helpers`: `readFile(path, options)` reads a file by its path inside the app folder, with the options and errors of
-// `readZipEntry`; `ipa` is the opened IPA and `appFolder` its `Payload/<name>.app/`; `stateDir` is the state folder.
+// `readZipEntry`; `ipa` is the opened IPA and `appFolder` its `Payload/<name>.app/`; `stateDir` is the state folder;
+// `previous` is the key's record so far, if it has one.
 // Throwing fails the key, which is retried later. A HostTroubleError must not be caught: it backs the host off.
 import { join } from 'node:path';
 import { STATUS } from './facts-store.js';
@@ -34,10 +36,10 @@ const MAX_PLACES = 8;
  * on `skipHosts` are left out, and a key with no other is `held`. Keys of one IPA come together.
  * With `part` (a split seed) only the keys of that part are looked at and counted.
  */
-function selectKeys(pass, builds, records, { now, budget, recheckAfterDays, skipHosts, part }) {
+function selectKeys(pass, builds, records, { config, now, budget, recheckAfterDays, skipHosts, part }) {
   const seen = new Map(); // key → { list, tries, places: Map url → item }, or null when there is nothing to read
   let waiting = 0;
-  for (const item of pass.keys(builds)) {
+  for (const item of pass.keys(builds, { config })) {
     if (!inPart(item.key, part)) continue;
     let entry = seen.get(item.key);
     if (entry === undefined) {
@@ -102,7 +104,7 @@ async function runPass(pass, { builds, stateDir, config, readIpa, budget, rules,
   try {
     const startedAt = clock.now();
     const skipHosts = new Set(unreachableHosts(rules.hostState, startedAt).keys());
-    const { work, keys, waiting, held, overBudget } = selectKeys(pass, builds, store.records, { now: startedAt, budget, recheckAfterDays, skipHosts, part });
+    const { work, keys, waiting, held, overBudget } = selectKeys(pass, builds, store.records, { config, now: startedAt, budget, recheckAfterDays, skipHosts, part });
     const summary = { name: pass.name, keys, total: work.length, done: 0, ok: 0, failed: 0, unreadable: 0, waiting, held, overBudget, notAttempted: 0, skippedHosts: [], unreachableHosts: [], stoppedReason: null };
     if (!work.length) return summary;
 
@@ -127,7 +129,7 @@ async function runPass(pass, { builds, stateDir, config, readIpa, budget, rules,
         if (error instanceof HostTroubleError && opened.get(url) === shared) opened.delete(url);
         throw error;
       }
-      return pass.read(item, helpersFor(context, stateDir));
+      return pass.read(item, { ...helpersFor(context, stateDir), previous: store.records.get(item.key) });
     };
 
     const done = ({ key, url }, data) => {
@@ -156,6 +158,7 @@ async function runPass(pass, { builds, stateDir, config, readIpa, budget, rules,
     const run = await runByHost(work, { urlOf: (job) => job.url, read, done, failed, rules, clock, stopSignal, onProgress: progress });
     return { ...summary, ...run, notAttempted: summary.total - summary.done };
   } finally {
+    pass.tidy?.(store.records, { stateDir });
     store.compact();
   }
 }

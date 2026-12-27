@@ -90,7 +90,6 @@ Everything below has no open blocker. Each item is one agent; check the shared-f
 
 **Agents, Track A, when there is room:**
 - entry-archive 02, per-source-files 01, contributing 07
-- shared-bundle-ids 01 is built, on its own branch (2026-12-28)
 
 **You (the maintainer):**
 - ipa-reread 24 (`needs-triage`): confirm which Facts Summary lines go.

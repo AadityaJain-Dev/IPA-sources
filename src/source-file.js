@@ -1,6 +1,7 @@
 // Builds one Source File from a Source's grouped Variants: AltSource + legacy ESign fields, Facts Summary,
 // name labels and clash resolution, and validation so one bad app never breaks the file (spec "Source File format").
 import { normalizeLibraryName } from './ipa-contents.js';
+import { fingerprintOf } from './variants.js';
 import { STATUS, factsKey } from './facts-store.js';
 import { mainTweaks, tweakUpdated, features, extensionKinds } from './summary-facts.js';
 
@@ -263,8 +264,11 @@ function appFor(variant, context) {
   if (text(entry.subtitle)) app.subtitle = text(entry.subtitle);
   app.localizedDescription = describe(newest.summary, entry.localizedDescription);
   let iconURL = cleanURL(entry.iconURL ?? entry.icon);
-  // Only an Entry without an icon gets the one read from its App's IPA; a Source's own is never replaced.
-  const ours = iconURL ? null : context.appIcon(newest.build.bundleID);
+  // The Fingerprint of the Variant's newest verified build; null for one that has none.
+  const verified = variant.builds.find((build) => build.verified);
+  const fingerprint = verified ? fingerprintOf(verified.facts, context.ignoredLibraries).key : null;
+  // Only an Entry without an icon gets the one read from an IPA of this tweak; a Source's own is never replaced.
+  const ours = iconURL || !verified ? null : context.appIcon(verified.bundleID, fingerprint);
   if (ours) iconURL = cleanURL(entry.icon) ?? ours;
   app.iconURL = iconURL;
   app.icon = iconURL;
@@ -288,8 +292,8 @@ function appFor(variant, context) {
   if (newest.trollStoreOnly && !/trollstore/i.test(app.name)) labels.push('TrollStore');
   const device = deviceLabel(newest.build.facts);
   if (device) labels.push(device);
-  const ownIcon = ours && iconURL === ours ? newest.build.bundleID : null;
-  return { app, labels, variant, newestTime: newest.build.time, problems, ownIcon };
+  const ownIcon = ours && iconURL === ours ? [verified.bundleID, fingerprint] : null;
+  return { app, labels, variant, fingerprint, newestTime: newest.build.time, problems, ownIcon };
 }
 
 /** Checks one app against the rules every Store relies on. Returns a list of problems (empty when valid). */
@@ -378,12 +382,13 @@ function defaultWebsite(source) {
 }
 
 /**
- * Builds a Source File. `grouped` comes from groupVariants, `iconURL` from publishIcons, `appIcon(bundleID)` gives the
- * address of an App's stored icon or null, and `passStores` is what factsSummary takes. Returns
- * { file, stats, dropped, ownIcons }. `dropped` lists apps and versions
- * left out by validation, for the report; `ownIcons` the bundle ID of each app published with the stored icon.
+ * Builds a Source File. `grouped` comes from groupVariants, `iconURL` from publishIcons, `appIcon(bundleID,
+ * fingerprintKey)` gives the address of the stored icon or null, and `passStores` is what factsSummary takes. Returns
+ * { file, stats, dropped, ownIcons, published }. `dropped` lists apps and versions left out by validation, for the
+ * report; `ownIcons` the `[bundleID, fingerprintKey]` of each app published with the stored icon; `published` each
+ * app's `{ bundleIdentifier, fingerprint }`, the Fingerprint key null when the Variant is unverified.
  */
-export function buildSourceFile(source, grouped, { config, facts, iconURL: published, appIcon = () => null, passStores = {} }) {
+export function buildSourceFile(source, grouped, { config, facts, iconURL: sourceIcon, appIcon = () => null, passStores = {} }) {
   const context = { source, facts, appIcon, passStores, ignoredLibraries: config.ignoredLibraries ?? [], host: new URL(config.baseURL).host };
   const items = [];
   const dropped = [];
@@ -416,7 +421,7 @@ export function buildSourceFile(source, grouped, { config, facts, iconURL: publi
   }
   finishNames(items, context.ignoredLibraries);
 
-  const iconURL = cleanURL(source.iconURL) ?? cleanURL(published);
+  const iconURL = cleanURL(source.iconURL) ?? cleanURL(sourceIcon);
   const website = defaultWebsite(source);
   const file = {
     name: source.name,
@@ -436,5 +441,6 @@ export function buildSourceFile(source, grouped, { config, facts, iconURL: publi
     unverified: items.reduce((sum, item) => sum + item.variant.builds.filter((b) => !b.verified).length, 0),
     duplicateVersions: grouped.apps.reduce((sum, app) => sum + app.variants.reduce((s, v) => s + v.duplicates.length, 0), 0),
   };
-  return { file, stats, dropped, ownIcons: items.map((item) => item.ownIcon).filter(Boolean) };
+  const published = items.map((item) => ({ bundleIdentifier: item.app.bundleIdentifier, fingerprint: item.fingerprint }));
+  return { file, stats, dropped, ownIcons: items.map((item) => item.ownIcon).filter(Boolean), published };
 }
