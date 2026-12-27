@@ -1,0 +1,25 @@
+{
+  "name": "Example Feather Repo",
+  "identifier": "com.example.feather",
+  "iconURL": "https://example.com/feather/icon.png",
+  "website": "https://example.com/feather",
+  "news": [],
+  "apps": [
+    {
+      "name": "Notes Pro",
+      "bundleIdentifier": "com.example.notes",
+      "developerName": "Example Dev",
+      "subtitle": "Unlocked",
+      "localizedDescription": "Notes.",
+      "iconURL": "https://example.com/feather/notes.png",
+      "category": "utilities",
+      "version": "3.4",
+      "versionDate": "2026-12-05",
+      "downloadURL": "https://example.com/feather/NotesPro-3.4.ipa",
+      "size": "15000000",
+      "screenshotURLs": ["https://example.com/feather/n1.png"],
+      "appPermissions": { "entitlements": [], "privacy": [{ "name": "NSCameraUsageDescription", "usageDescription": "Scans." }] },
+      "permissions": [{ "type": "camera", "usageDescription": "Scans." }]
+    }
+  ]
+}

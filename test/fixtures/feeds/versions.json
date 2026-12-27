@@ -1,0 +1,65 @@
+{
+  "name": "Example Torrent Source",
+  "identifier": "com.example.torrent.source",
+  "subtitle": "Official builds",
+  "iconURL": "https://example.com/torrent/icon.png",
+  "website": "https://example.com/torrent",
+  "tintColor": "D03E43",
+  "featuredApps": ["com.example.torrent"],
+  "news": [{ "identifier": "n1", "title": "News", "caption": "Ignored", "date": "2026-12-01", "notify": false }],
+  "apps": [
+    {
+      "name": "ExampleTorrent",
+      "bundleIdentifier": "com.example.torrent",
+      "developerName": "Example Dev",
+      "subtitle": "Torrent client",
+      "localizedDescription": "Downloads torrents.\r\nRuns in the background.",
+      "iconURL": "https://example.com/torrent/app.png",
+      "tintColor": "#F19E69",
+      "category": "utilities",
+      "beta": true,
+      "screenshots": ["https://example.com/torrent/1.png"],
+      "screenshotURLs": ["https://example.com/torrent/1.png"],
+      "appPermissions": { "entitlements": ["get-task-allow"], "privacy": {} },
+      "versions": [
+        {
+          "version": "2.1.0",
+          "buildVersion": "21",
+          "date": "2026-12-20T10:15:00Z",
+          "localizedDescription": "Fixes crashes.",
+          "downloadURL": "https://github.com/example/torrent/releases/download/v2.1.0/ExampleTorrent.ipa",
+          "size": 24000000,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.0.0",
+          "buildVersion": "20",
+          "date": "2026-11-02T08:00:00Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/example/torrent/releases/download/v2.0.0/ExampleTorrent.ipa",
+          "size": 23000000,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "Example Game",
+      "bundleIdentifier": "com.example.game",
+      "developerName": "",
+      "subtitle": "",
+      "localizedDescription": "A game.",
+      "iconURL": "https://example.com/game.png",
+      "tintColor": "#ffffff",
+      "screenshots": [],
+      "appPermissions": {},
+      "versions": [
+        {
+          "version": "1.12.1.",
+          "date": "2026-10-09T00:00:00-00:00",
+          "downloadURL": "https://github.com/example/games/releases/download/ipas/Game%201.12.1.ipa",
+          "size": 90000000
+        }
+      ]
+    }
+  ]
+}

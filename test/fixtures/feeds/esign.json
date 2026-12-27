@@ -1,0 +1,29 @@
+{
+  "name": "Example TrollStore Library",
+  "identifier": "com.example.trollstore.esign",
+  "sourceURL": "https://example.com/trollstore/apps.json",
+  "apps": [
+    {
+      "name": "Music++",
+      "bundleIdentifier": "com.example.music",
+      "version": "9.0.2",
+      "versionDate": "2026-12-11",
+      "size": 98000000,
+      "downloadURL": "https://github.com/example/trollstore-ipas/releases/download/ipas/Music%2B%2B-9.0.2.ipa",
+      "developerName": "",
+      "localizedDescription": "Premium unlocked.\nLast updated: 12-11-2026",
+      "iconURL": "https://example.com/trollstore/music.png"
+    },
+    {
+      "name": "Emulator",
+      "bundleIdentifier": "com.example.emulator",
+      "version": "2.8-15.",
+      "versionDate": "2026-09-30",
+      "size": 51000000,
+      "downloadURL": "https://github.com/example/trollstore-ipas/releases/download/ipas/Emulator-2.8-15.ipa",
+      "developerName": "Example Dev",
+      "localizedDescription": "",
+      "iconURL": "https://example.com/trollstore/emulator.png"
+    }
+  ]
+}

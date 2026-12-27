@@ -563,6 +563,12 @@ The one setting kept out of it is `BACKEND_REPO`, which is secret (see *Local se
     - with a `Root.plist` (`settingsLabels`): the `label` of each item, translated through the English strings when the label is a key there; a label with no translation is shown as written. Group titles (`PSGroupCell`) are left out
     - without one (`featureLabelsFromStrings`): the English values of at most 6 words that do not end in `.`, `?`, `!` or `…`, hold no format placeholder (`%@`, `%d`) or link, are on one line and are not a common interface word (`OK`, `Cancel`, `Settings`, `Error`…, listed in the module)
     - in both, each name is one line without control characters or a closing colon, at most 80 characters. Blanks, bare keys (one word with an underscore, such as `HIDE_SHORTS`) and repeats (ignoring case) are left out, and at most 300 names are kept, in the file's order
+  - feed parser (`feed-parser.js`, not yet used by the pipeline): `parseFeed(text)` turns one AltStore-format feed into `{ entries, meta, skipped }`, with no network:
+    - `entries`: one **Entry** per version, in feed order and in the **Aggregate Repo**'s shape (app fields, one item in `versions[]`, the same values in the flat fields). An app without a `versions` list is read from its flat `version`, `versionDate`, `versionDescription`, `downloadURL`, `size` and `minOSVersion`. That is the only difference between the two shapes, and no format (ESign, Feather) has code of its own. SideStore's `releaseChannels` are not read
+    - `meta`: the feed's `name`, `identifier`, `iconURL` and `website`, each `null` when missing
+    - `skipped`: `[{ reason, count }]`, for versions without an HTTPS `downloadURL`, apps or versions that are not objects, and versions over the limit. A reason never quotes the feed
+    - a document that is not a feed (not JSON, no `apps` list, over 40 MB) throws `FeedError`, whose message never quotes it, so a private feed's URL cannot reach a log
+    - a feed is untrusted data: only the AltStore fields used to build a **Source File** are copied, each with its type checked (`appPermissions`, `marketplaceID` and ESign's own fields are not), links must be http(s), at most 50,000 **Entries** and 50 screenshots a list are kept, names and subtitles are cut at 512 characters and descriptions at 20,000, and an over-long bundle ID, version, date or URL is left out
   - **Fingerprint**
   - **Variant** grouping and **Variant ID** registry
   - **Source File** builder and validation
@@ -594,6 +600,7 @@ The one setting kept out of it is `BACKEND_REPO`, which is secret (see *Local se
   - a repeated version
   - an invalid app
   - an unverified **Entry**
+  - hand-trimmed feeds in `test/fixtures/feeds/`: a `versions[]` feed, a flat one, an ESign file and a Feather file, and hostile or odd feeds built in the test
   - ZIP64
   - single files from a zip: stored, deflated, a cut stream, the size caps and hostile offsets and sizes
   - the main program: stored, deflated, fat within and beyond the cap, missing, not Mach-O
