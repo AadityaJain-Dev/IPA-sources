@@ -6,6 +6,16 @@ import { dirname } from 'node:path';
 
 export const STATUS = Object.freeze({ OK: 'ok', FAILED: 'failed', UNREADABLE: 'unreadable' });
 
+/**
+ * The **Facts version** of the records written now: which set of facts a read collects. It goes up when a read
+ * starts collecting more, and `seed` then reads the `ok` records below it again. It becomes 2 only when both the
+ * main program and `iTunesMetadata.plist` are read.
+ */
+export const FACTS_VERSION = 1;
+
+/** A record written before versions were stored is version 1. */
+export const factsVersionOf = (record) => record.factsVersion ?? 1;
+
 const DAY = 24 * 60 * 60 * 1000;
 
 /**
@@ -35,10 +45,17 @@ export class FactsMap extends Map {
 
 const attemptTime = (record) => Date.parse(record.checkedAt ?? record.lastTriedAt ?? '') || 0;
 
-/** Which of two records for one IPA to keep: an `ok` record wins, otherwise the more recent attempt (a tie goes to `incoming`). */
+/**
+ * Which of two records for one IPA to keep: an `ok` record wins; between two `ok` records the higher Facts version
+ * wins; otherwise the more recent attempt (a tie goes to `incoming`).
+ */
 export function pickRecord(current, incoming) {
   if (current.status === STATUS.OK && incoming.status !== STATUS.OK) return current;
   if (incoming.status === STATUS.OK && current.status !== STATUS.OK) return incoming;
+  if (current.status === STATUS.OK) {
+    const newer = factsVersionOf(incoming) - factsVersionOf(current);
+    if (newer !== 0) return newer > 0 ? incoming : current;
+  }
   return attemptTime(incoming) >= attemptTime(current) ? incoming : current;
 }
 

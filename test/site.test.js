@@ -51,14 +51,14 @@ test('the seed report shows where every IPA stands, per host', () => {
     done: 2, total: 3, ok: 1, failed: 1, unreadable: 0, stoppedReason: null, skippedHosts: [],
     unreachableHosts: [{ host: 'github.com', notRead: 5, nextCheckAt: '2026-12-29T00:00:00Z', reason: 'HEAD: timed out' }],
     totals: {
-      urls: 10, ok: 8, failed: 1, unreadable: 0, neverTried: 1,
+      urls: 10, ok: 8, failed: 1, unreadable: 0, neverTried: 1, outdated: 0, factsVersion: 1,
       damaged: [{ url: 'https://x.com/a.ipa', damaged: 'Info.plist is not where the file list says' }],
       problems: [{ url: 'https://x.com/b.ipa', status: 'failed', reason: 'Not a zip', tries: 1, nextTryAt: '2026-12-23T00:00:00Z' }],
-      byHost: { 'github.com': { ok: 5, failed: 1, unreadable: 0, neverTried: 1 }, 'x.com': { ok: 3, failed: 0, unreadable: 0, neverTried: 0 } },
+      byHost: { 'github.com': { ok: 5, failed: 1, unreadable: 0, neverTried: 1, outdated: 0 }, 'x.com': { ok: 3, failed: 0, unreadable: 0, neverTried: 0, outdated: 0 } },
     },
   }, { generatedAt: '2026-12-22T00:00:00Z' });
   assert.match(report, /- ok: 8 \(damaged zips among them: 1; unchecked: 0\)/);
-  assert.match(report, /\| github\.com \| 5 \| 1 \| 0 \| 1 \|/);
+  assert.match(report, /\| github\.com \| 5 \| 1 \| 0 \| 1 \| 0 \|/);
   assert.doesNotMatch(report, /\| x\.com/, 'finished hosts are left out of the table');
   assert.match(report, /github\.com: 5 not read, next check 2026-12-29/);
   assert.match(report, /failed \(try 1, next 2026-12-23\): Not a zip/);
