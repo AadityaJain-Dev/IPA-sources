@@ -10,10 +10,10 @@ export const STATUS = Object.freeze({ OK: 'ok', FAILED: 'failed', UNREADABLE: 'u
 
 /**
  * The **Facts version** of the records written now: which set of facts a read collects. It goes up when a read
- * starts collecting more, and `seed` then reads the `ok` records below it again. It becomes 2 only when both the
- * main program and `iTunesMetadata.plist` are read.
+ * starts collecting more, and `seed` then reads the `ok` records below it again. Version 2 (ipa-reread 10 and
+ * 11) adds the main program and `iTunesMetadata.plist`.
  */
-export const FACTS_VERSION = 1;
+export const FACTS_VERSION = 2;
 
 /** A record written before versions were stored is version 1. */
 export const factsVersionOf = (record) => record.factsVersion ?? 1;

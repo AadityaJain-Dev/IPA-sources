@@ -38,8 +38,8 @@ const entry = (url, name = 'App') => ({ name, bundleIdentifier: 'com.example.app
 const aggregate = (urls) => ({ name: 'Aggregate', apps: urls.map((url, i) => entry(url, `App ${i}`)) });
 const requested = (fetch) => [...new Set(fetch.requests.map((r) => r.url))].filter((url) => url.endsWith('.ipa'));
 
-test('the Facts version is still 1; it becomes 2 only when both new reads have landed', () => {
-  assert.equal(FACTS_VERSION, 1);
+test('the Facts version is 2 once the main program and iTunesMetadata.plist are both read', () => {
+  assert.equal(FACTS_VERSION, 2);
   assert.equal(factsVersionOf({ url: gh(1), status: 'ok' }), 1, 'a record without factsVersion is version 1');
   assert.equal(factsVersionOf({ url: gh(1), status: 'ok', factsVersion: 2 }), 2);
 });
@@ -79,7 +79,7 @@ test('selectWork with upgrade: never tried, due retries, upgrades, then due rech
   assert.equal(held.upgrades, 0);
   assert.equal(held.heldByHost.get('github.com'), 5);
 
-  assert.equal(selectWork(urls, facts, { now, upgrade: true }).upgrades, 0, 'nothing is below the current version 1');
+  assert.equal(selectWork(urls, facts, { now, upgrade: true, factsVersion: 1 }).upgrades, 0, 'nothing is below version 1');
 });
 
 test('selectWork without upgrade, and the daily build, skip records below the current version', async () => {
@@ -96,7 +96,7 @@ test('selectWork without upgrade, and the daily build, skip records below the cu
     [other(2)]: makeIpa(),
   };
   const sourcesFile = JSON.parse(readFileSync(new URL('../sources.json', import.meta.url), 'utf8'));
-  await runBuild({ config, out, sourcesFile, fetch: fakeFetch(files), clock: fakeClock(), budget: 1 });
+  await runBuild({ config, out, sourcesFile, fetch: fakeFetch(files), clock: fakeClock(), budget: 1, factsVersion: 1 });
   const path = join(out, '_state', 'ipa-facts');
   const first = [...readFacts(path).values()];
   assert.equal(first.length, 1);
@@ -187,6 +187,6 @@ test('seed re-reads records below the current version, and its report counts the
   assert.doesNotMatch(report, /\| files\.example\.com/, 'finished hosts are left out of the table');
   assert.match(report, /## Upgrades that failed \(old facts kept, tried again next seed\)\n\n- HEAD: HTTP 404/);
 
-  const daily = factTotals(readFacts(join(stateDir, 'ipa-facts')), urls);
-  assert.equal(daily.outdated, 0, 'nothing is below the current version 1');
+  const daily = factTotals(readFacts(join(stateDir, 'ipa-facts')), urls, { factsVersion: 1 });
+  assert.equal(daily.outdated, 0, 'nothing is below version 1');
 });
