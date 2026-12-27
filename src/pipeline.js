@@ -12,6 +12,10 @@ import { createIpaReader } from './ipa-reader.js';
 import { inspect, realClock, hostKey } from './inspector.js';
 import { createHostRules } from './polite-fetch.js';
 import { runPasses } from './passes.js';
+import { tweakFilesPass } from './tweak-files.js';
+import { settingsBundlesPass } from './settings-pass.js';
+import { extensionTypesPass } from './extension-pass.js';
+import { appIconsPass, openAppIcons } from './icon-pass.js';
 import { loadHostState, saveHostState, internetCheck, HOSTS_FILE } from './host-state.js';
 import { loadRegistry, saveRegistry, groupVariants, validateOverrides, resolveEntry } from './variants.js';
 import { buildSourceFile } from './source-file.js';
@@ -26,7 +30,12 @@ const LEGACY_SITE_FILES = ['index.html', 'index.json', 'sources'];
 export const REGISTRY_FILE = 'variants.json';
 export { HOSTS_FILE };
 /** The passes over distinct things many IPAs share (src/passes.js). Each step that builds one adds it here. */
-export const PASSES = Object.freeze([]);
+export const PASSES = Object.freeze([
+  tweakFilesPass,
+  settingsBundlesPass,
+  extensionTypesPass,
+  appIconsPass,
+]);
 const ICONS_DIR = fileURLToPath(new URL('../icons', import.meta.url));
 
 /**
@@ -191,6 +200,8 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
   mkdirSync(join(site, 'sources'), { recursive: true });
   const avatars = await refreshAvatars([...developers.values()], { dir: join(stateDir, AVATARS_DIR), fetch, userAgent: config.ipaReads.userAgent, delayMs: config.ipaReads.delayMs, clock, now, stopSignal, log });
   const icons = publishIcons(new Map([...sources.bySlug, ...developers]), { iconsDir, site, baseURL: config.baseURL, avatars });
+  const appIcons = openAppIcons({ stateDir, site, baseURL: config.baseURL });
+  let ownIconApps = 0;
   const registry = loadRegistry(registryPath);
   const records = [];
   const newVariants = [];
@@ -202,7 +213,9 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
     const grouped = groupVariants(slug, entries, { facts: store.facts, registry, config, overrides });
     newVariants.push(...grouped.newVariants);
     grouped.unknownLibraries.forEach((name) => unknownLibraries.add(name));
-    const { file, stats, dropped: left } = buildSourceFile(source, grouped, { config, facts: store.facts, iconURL: icons.get(slug)?.url });
+    const { file, stats, dropped: left, ownIcons } = buildSourceFile(source, grouped, { config, facts: store.facts, iconURL: icons.get(slug)?.url, appIcon: appIcons.urlFor });
+    appIcons.publish(ownIcons);
+    ownIconApps += ownIcons.length;
     dropped.push(...left.map((d) => ({ ...d, source: slug })));
     writeJSON(join(site, 'sources', `${slug}.json`), file);
     records.push({ slug, name: source.name, kind: source.kind, url: file.sourceURL, ...stats, ...trust.of(slug), icon: icons.get(slug)?.path ?? null });
@@ -221,6 +234,7 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
     generatedAt,
     entryCount,
     sources: records,
+    ownIcons: ownIconApps,
     unclassified: bySlug.get('unclassified')?.length ?? 0,
     developerSources: {
       total: developers.size,

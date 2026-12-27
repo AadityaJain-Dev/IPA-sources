@@ -30,4 +30,4 @@ This makes about 190 small **Source Files**, most with one app. The index page l
 
 [ADR-0004](0004-read-only-json.md) reopens the first rejected option above: this repository will read AltStore-format feeds directly, mainly so that it does not depend on the **Aggregate Repo** alone, and so that contributors can add **Sources**.
 
-Attribution by **Download Origin** stands for every named **Source**, meaning one in `sources.json`. An **Entry** no named **Source** claims goes to the **Source** of the feed that first listed it. An **Entry** first seen only through the **Aggregate Repo** has no such feed, so it is attributed as before.
+Attribution by **Download Origin** stands for every named **Source**, meaning one in `sources.json`. An **Entry** no named **Source** claims goes to its **Developer Source** when it is a GitHub release, and otherwise to the **Source** of the feed that first listed it. An **Entry** first seen only through the **Aggregate Repo** has no such feed, so it is attributed as before.

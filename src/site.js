@@ -83,6 +83,7 @@ export function renderReport(run) {
   lines.push(`# Run report, ${run.generatedAt}`, '');
   lines.push(`- Aggregate Repo: ${run.entryCount} Entries`);
   lines.push(`- Source Files written: ${run.sources.length}, with ${run.sources.reduce((s, x) => s + x.apps, 0)} apps`);
+  if (run.ownIcons) lines.push(`- Apps published with our icon: ${run.ownIcons}`);
   lines.push(`- Unclassified Entries: ${run.unclassified}`);
   if (run.developerSources) {
     const { total, added } = run.developerSources;

@@ -78,7 +78,7 @@ The vocabulary is in [GLOSSARY.md](GLOSSARY.md). The reasons behind the big deci
 | `docs/` | ADRs, Store research, data notes, GitHub limits |
 | `.scratch/` | Open specs, tickets and parked ideas, plus `closed.md` (local issue tracker) |
 
-The `publish` branch is written only by the workflow. It holds the public site in `site/` (`index.html` with `styles.css`, `app.js`, `logic.js` and `favicon.svg`, `index.json`, `sources/`, `icons/`) and `wrangler.jsonc`, copied from [`deploy/`](deploy/) on `main`, which tells Cloudflare what to serve. The data the runs collect (the IPA facts store, the Variant registry, cached Developer Source avatars, and the hosts GitHub Actions couldn't reach) is kept in a private repository (the **Backend**), which the workflow reaches with the repository secrets `BACKEND_REPO` and `BACKEND_TOKEN`, and the local seed commands with your own git login ([ADR-0005](docs/adr/0005-private-state-public-code.md)).
+The `publish` branch is written only by the workflow. It holds the public site in `site/` (`index.html` with `styles.css`, `app.js`, `logic.js` and `favicon.svg`, `index.json`, `sources/`, `icons/`, and `app-icons/` when an app uses one) and `wrangler.jsonc`, copied from [`deploy/`](deploy/) on `main`, which tells Cloudflare what to serve. The data the runs collect (the IPA facts store, the Variant registry, cached Developer Source avatars, and the hosts GitHub Actions couldn't reach) is kept in a private repository (the **Backend**), which the workflow reaches with the repository secrets `BACKEND_REPO` and `BACKEND_TOKEN`, and the local seed commands with your own git login ([ADR-0005](docs/adr/0005-private-state-public-code.md)).
 
 ## Running it
 
