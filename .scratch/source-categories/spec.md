@@ -2,7 +2,7 @@
 
 Status: ready-for-agent
 
-Step 02 (the website) is on hold until the IPA re-read and the move to the **Backend** are done (roadmap decision 23). Step 01 is ready.
+Step 02 (the website) is on hold (roadmap decision 23). Step 01 waits for [app-store-lookup 01](../app-store-lookup/issues/01-lookup-step.md): the re-read found an `iTunesMetadata.plist` in only 1 of 16,569 IPAs, so genres come from Apple's lookup API instead (decided 2026-12-28).
 
 Written 2026-12-27. Part of the [roadmap](../roadmap.md). Vocabulary: [GLOSSARY.md](../../GLOSSARY.md). How each Store reads `category`: [docs/store-compatibility.md](../../docs/store-compatibility.md), "`category` and `appPermissions` across Stores".
 
@@ -33,7 +33,7 @@ Every app in a **Source File** carries a `category` that each **Store** puts on 
 
 Decided per published app (**Variant**), in this order:
 
-1. **The IPA's genre**: the `genreId` from `iTunesMetadata.plist` of the newest build of the **Variant** that has one, mapped by the table below. When no build of this **Variant** has one, take the newest build of any **Variant** of the same **App**, across all **Sources**, by real bundle ID: a tweak does not change what an app is. The pipeline builds a map of real bundle ID → newest genre from the facts store once per run, and passes it to `buildSourceFile` through its context (roadmap decision 22). The genre is a fact from the IPA, and the IPA's facts win.
+1. **The App Store genre**: the `genreId` from `iTunesMetadata.plist` of the newest build of the **Variant** that has one, mapped by the table below. When no build of this **Variant** has one, take the newest build of any **Variant** of the same **App**, across all **Sources**, by real bundle ID: a tweak does not change what an app is. When no build has one (nearly always), take the `primaryGenreId` of the real bundle ID's record in the **Backend**'s `app-store.jsonl` ([app-store-lookup](../app-store-lookup/spec.md)). The pipeline builds a map of real bundle ID → newest genre from the facts store once per run, and passes it to `buildSourceFile` through its context (roadmap decision 22). The genre is a fact from the IPA, and the IPA's facts win.
 2. **The Entry's own `category`**, when it maps onto the eight values by the alias rule below.
 3. **Nothing**: write no `category`. AltStore, SideStore and BariStore then show the app under Other, the same as an explicit `other`, and Feather and Ksign show no Category row instead of "Other". `other` is written only when a genre maps to it.
 
@@ -98,7 +98,7 @@ The site is built from our own records (the facts store and the **Variants**), n
 
 | # | Step | Blocked by | Status |
 | --- | --- | --- | --- |
-| 01 | [Category from the IPA's genre or the Entry](issues/01-category-in-source-files.md) | ipa-reread/11 | needs-triage (only 1 build has a genre; see the ticket) |
+| 01 | [Category from the App Store genre or the Entry](issues/01-category-in-source-files.md) | app-store-lookup/01 | ready-for-agent |
 | 02 | [Genres and categories on the website](issues/02-categories-on-the-site.md) | 01, the website redesign (on hold) | needs-triage |
 
 ## Comments
