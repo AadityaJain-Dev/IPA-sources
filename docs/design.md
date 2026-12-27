@@ -110,16 +110,26 @@ The IPA itself is the only trustworthy record of what a build is. An IPA is a zi
 
 Per download URL:
 
-1. `HEAD` gives the real size (`Content-Length`). GitHub needs explicit ranges (`bytes=a-b`); it rejects suffix ranges with 501. A host that ignores ranges (fastsign.dev's own builds) is read in full when the file is at most 100 MB, otherwise the IPA is recorded as failed.
+1. `HEAD` gives the real size (`Content-Length`) and, from a `Last-Modified` header, `lastModified` (ISO 8601, else `null`; an upload time on GitHub, while some proxies give the fetch time). A `HEAD` that fails gives no date. GitHub needs explicit ranges (`bytes=a-b`); it rejects suffix ranges with 501. A host that ignores ranges (fastsign.dev's own builds) is read in full when the file is at most 100 MB, otherwise the IPA is recorded as failed.
 2. Read the last 128 KB, find the end-of-central-directory record (and the ZIP64 records when sizes or offsets overflow), then read the central directory.
 3. From the file list:
    - **Extensions**: `Payload/*.app/PlugIns/*.appex` and `Payload/*.app/Extensions/*.appex`. Record the count and names.
-   - **Injected libraries**: `Payload/*.app/*.dylib` and `Payload/*.app/Frameworks/*.dylib`, excluding `libswift*`.
+   - **Injected libraries** (`libraries`, which the **Fingerprint** uses): `Payload/*.app/*.dylib` and `Payload/*.app/Frameworks/*.dylib`, excluding `libswift*`.
+   - `frameworks`: the names of `Payload/*.app/Frameworks/*.framework`. `bundles`: the names of the `*.bundle` folders directly in the app folder.
+   - `tweakFiles`: the **Tweak Files**, each as its `path` inside the app folder, `crc32` and uncompressed `size`. These are every `.dylib` anywhere in the app except `libswift*`, and, from a tweak's own bundle, `Root.plist` and the `.strings` files in `en.lproj` or `Base.lproj`. A tweak's own bundle is any `*.bundle` that holds a `Root.plist` or has the name of one of those `.dylib` files (`YTLite.dylib` and `YTLite.bundle`, ignoring case). Apple's `Settings.bundle` and anything inside a `.framework` never count. Framework and resource bundles, and bundle `Info.plist` files, are left out, so the store stays small. An SDK's bundle that holds a `Root.plist` cannot be told apart and counts.
+   - `hasITunesMetadata`: whether `iTunesMetadata.plist` is at the zip's root (the file is not read here).
+   - `packedAt`: the newest file time in the whole list, as local time with no zone (`YYYY-MM-DDTHH:MM:SS`, 2-second steps). `null` when every date is zero, 1980-01-01 or not a real date.
+   - The list comes from a third party, so `frameworks`, `bundles` and `tweakFiles` each keep at most 1,000 items, and a name or path over 1,024 characters is left out. Real IPAs are far below this.
 4. Read `Payload/*.app/Info.plist` (4–11 KB) through its local file header, inflate it (raw deflate), and parse it as either XML or binary plist with no dependencies. Take:
    - `CFBundleIdentifier` (the real bundle ID)
    - `MinimumOSVersion`
    - `UIDeviceFamily` (1 iPhone, 2 iPad, 3 Apple TV, 4 Apple Watch, 6 Mac)
    - `CFBundleShortVersionString` and `CFBundleVersion`
+   - `displayName` (`CFBundleDisplayName`, else `CFBundleName`) and `executable` (`CFBundleExecutable`)
+   - `iconFiles`: the names in `CFBundleIcons` → `CFBundlePrimaryIcon` → `CFBundleIconFiles`, else in the older `CFBundleIconFiles` or `CFBundleIconFile`
+   - `requiredCapabilities`: `UIRequiredDeviceCapabilities`, a list or the `true` keys of a dictionary
+   - `permissions`: the names of the `NS…UsageDescription` keys, sorted. Their texts are not kept
+   - A value of an unexpected type is left out. A string over 256 characters counts as missing, and each list keeps at most 100 items.
 
    A plist is untrusted data and one that hangs would stop the daily run, so the plist reader refuses, with its own error:
 
@@ -144,10 +154,10 @@ The store used to be the single file `_state/ipa-facts.jsonl`. Whatever opens th
 **Damaged zips.** Some patched IPAs have wrong offsets in their zip index (seen on AppTesters builds that carry an injected dylib: Python's zipfile and `unzip -t` reject them too). They are read as far as possible instead of failing:
 
 - A file list that starts a little later than the end record says is found by scanning for the next `PK\1\2` record that yields the expected number of entries.
-- An Info.plist whose local header is not at its recorded offset is looked for in the bytes already fetched. If it is found, the build is read in full. If not, the record keeps only the file list facts (size, extensions, libraries) and leaves bundle ID, minimum iOS, devices and version empty, so those come from the JSON.
+- An Info.plist whose local header is not at its recorded offset is looked for in the bytes already fetched. If it is found, the build is read in full. If not, the record keeps only the facts from the `HEAD` request and the file list, and leaves everything from Info.plist (bundle ID, minimum iOS, devices, version, display name and so on) `null`, so what the **Source File** needs comes from the JSON.
 - The record is `ok` with a `damaged` note, and the **Facts Summary** shows it (see *Facts Summary*). A valid header for a different file is never taken for Info.plist.
 
-**Unchecked IPAs.** An Info.plist packed with a compression other than stored or deflate (LZMA, method 14: all 44 seen so far come from one TrollStore **Source**) is not read. The record is `ok` with an `unchecked` note and only the file list facts. It is not called damaged, and it is not retried.
+**Unchecked IPAs.** An Info.plist packed with a compression other than stored or deflate (LZMA, method 14: all 44 seen so far come from one TrollStore **Source**) is not read. The record is `ok` with an `unchecked` note and only the facts from the `HEAD` request and the file list. It is not called damaged, and it is not retried.
 
 A build counts as verified only when its Info.plist was read (the IPA gave a bundle ID). Damaged-zip builds without Info.plist and unchecked builds stay unverified for grouping, so no **Variant ID** is pinned from the JSON's bundle ID.
 

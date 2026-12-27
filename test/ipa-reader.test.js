@@ -2,8 +2,9 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { createIpaReader, FileError, HostTroubleError, ConnectionError, parseRetryAfter, WHOLE_FILE_LIMIT } from '../src/ipa-reader.js';
 import { fakeFetch, makeIpa, serve } from './helpers/fake-host.js';
-import { buildZip } from './helpers/zip-builder.js';
-import { arrayObject, buildBplist, stringObject } from './helpers/bplist-builder.js';
+import { buildZip, dos } from './helpers/zip-builder.js';
+import { arrayObject, buildBplist, stringObject, encodeBplist } from './helpers/bplist-builder.js';
+import { crc32 } from 'node:zlib';
 import { findLocalHeader } from '../src/zip.js';
 import { randomBytes } from 'node:crypto';
 
@@ -22,6 +23,17 @@ test('reads the facts of an IPA with explicit ranges only', async () => {
     buildVersion: '21.50.4',
     extensions: ['Widget'],
     libraries: ['YTKACE.dylib'],
+    frameworks: [],
+    bundles: [],
+    tweakFiles: [{ path: 'Frameworks/YTKACE.dylib', crc32: crc32('lib'), size: 3 }],
+    hasITunesMetadata: false,
+    packedAt: null,
+    lastModified: null,
+    displayName: null,
+    executable: null,
+    iconFiles: [],
+    requiredCapabilities: [],
+    permissions: [],
   });
   assert.equal(fetch.requests[0].method, 'HEAD');
   assert.ok(fetch.requests.slice(1).every((r) => /^bytes=\d+-\d+$/.test(r.range)), 'never a suffix range');
@@ -161,6 +173,84 @@ test('an Info.plist packed with LZMA is not read: the file list is kept and the 
   assert.equal(facts.bundleID, null);
   assert.deepEqual(facts.libraries, ['Tweak.dylib']);
   assert.equal(facts.size, zip.length);
+});
+
+// The facts from the file list and Info.plist, which need no request of their own.
+function richIpa() {
+  const plist = encodeBplist({
+    CFBundleIdentifier: 'com.google.ios.youtube',
+    CFBundleDisplayName: 'YouTube',
+    CFBundleExecutable: 'YouTube',
+    CFBundleIcons: { CFBundlePrimaryIcon: { CFBundleIconFiles: ['AppIcon60x60'] } },
+    UIRequiredDeviceCapabilities: ['arm64'],
+    NSCameraUsageDescription: 'Record.',
+  });
+  return buildZip([
+    { name: 'iTunesMetadata.plist', data: 'private', ...dos(2026, 5, 6, 7, 8, 10) },
+    { name: 'Payload/App.app/Info.plist', data: plist },
+    { name: 'Payload/App.app/Frameworks/CydiaSubstrate.framework/CydiaSubstrate', data: 'x' },
+    { name: 'Payload/App.app/YTLite.bundle/en.lproj/Localizable.strings', data: 'strings' },
+    { name: 'Payload/App.app/YTLite.dylib', data: 'tweak' },
+  ]);
+}
+const RICH_LIST_FACTS = {
+  frameworks: ['CydiaSubstrate'],
+  bundles: ['YTLite'],
+  tweakFiles: [
+    { path: 'YTLite.bundle/en.lproj/Localizable.strings', crc32: crc32('strings'), size: 7 },
+    { path: 'YTLite.dylib', crc32: crc32('tweak'), size: 5 },
+  ],
+  hasITunesMetadata: true,
+  packedAt: '2026-05-06T07:08:10',
+};
+const pick = (object, keys) => Object.fromEntries(keys.map((key) => [key, object[key]]));
+
+/** Serves `zip`, adding `headers` to the HEAD answer. */
+const withHead = (zip, headers, status = 200) => fakeFetch({
+  [URL_A]: (r) => (r.method === 'HEAD' ? new Response(null, { status, headers: { 'content-length': String(zip.length), ...headers } }) : r.serve(zip)),
+});
+
+test('keeps the facts from the file list, Info.plist and Last-Modified, with no extra request', async () => {
+  const zip = richIpa();
+  const fetch = withHead(zip, { 'last-modified': 'Wed, 06 May 2026 09:30:00 GMT' });
+  const facts = await createIpaReader({ fetch })(URL_A);
+  assert.deepEqual(pick(facts, Object.keys(RICH_LIST_FACTS)), RICH_LIST_FACTS);
+  assert.equal(facts.lastModified, '2026-05-06T09:30:00.000Z');
+  assert.equal(facts.displayName, 'YouTube');
+  assert.equal(facts.executable, 'YouTube');
+  assert.deepEqual(facts.iconFiles, ['AppIcon60x60']);
+  assert.deepEqual(facts.requiredCapabilities, ['arm64']);
+  assert.deepEqual(facts.permissions, ['NSCameraUsageDescription']);
+  assert.deepEqual(facts.libraries, ['YTLite.dylib']);
+  assert.equal(fetch.requests.length, 3, 'HEAD, the tail and Info.plist');
+});
+
+test('lastModified is null without a readable Last-Modified header on a good HEAD', async () => {
+  const zip = richIpa();
+  for (const fetch of [
+    withHead(zip, {}),
+    withHead(zip, { 'last-modified': 'yesterday' }),
+    withHead(zip, { 'last-modified': 'Wed, 06 May 2026 09:30:00 GMT' }, 405),
+  ]) {
+    const facts = await createIpaReader({ fetch })(URL_A);
+    assert.equal(facts.lastModified, null);
+    assert.equal(facts.size, zip.length);
+  }
+});
+
+test('a build whose Info.plist is not read still keeps the file list facts', async () => {
+  const zip = richIpa();
+  zip.writeUInt16LE(14, findLocalHeader(zip, PLIST) + 8);
+  patchCentral(zip, PLIST, (buffer, at) => buffer.writeUInt16LE(14, at + 10));
+  const unchecked = await createIpaReader({ fetch: withHead(zip, {}) })(URL_A);
+  const lost = richIpa();
+  patchCentral(lost, PLIST, (buffer, at) => buffer.writeUInt32LE(findLocalHeader(buffer, 'Payload/App.app/YTLite.dylib'), at + 42));
+  const partial = await createIpaReader({ fetch: withHead(lost, {}) })(URL_A);
+  assert.ok(unchecked.unchecked && partial.damaged);
+  for (const facts of [unchecked, partial]) {
+    assert.deepEqual(pick(facts, Object.keys(RICH_LIST_FACTS)), RICH_LIST_FACTS);
+    for (const key of ['bundleID', 'displayName', 'executable', 'iconFiles', 'requiredCapabilities', 'permissions']) assert.equal(facts[key], null, key);
+  }
 });
 
 // Single files (readZipEntry): later steps read the program, iTunesMetadata.plist, tweak files and so on.

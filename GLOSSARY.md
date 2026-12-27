@@ -60,6 +60,10 @@ _Avoid_: URL key, cache key
 Which set of facts an IPA's record holds. It goes up when a read starts collecting more; a record below the current version stays in use until the local seed run reads that IPA again.
 _Avoid_: schema version, format version
 
+**Tweak File**:
+A file inside an IPA that can belong to its tweak: a `.dylib` anywhere in the app (Swift's own libraries not counted), or the `Root.plist` or an English `.strings` file of a tweak's own bundle. A bundle is a tweak's own when it holds a `Root.plist` or is named after one of those `.dylib` files; Apple's `Settings.bundle` and a framework's bundles never are. The CRC32 and size that the zip lists for a **Tweak File** identify it without downloading it.
+_Avoid_: mod file, payload
+
 **Build Marker**:
 A label saying how an **Entry**'s build differs from others of the same tweak (for example "No Plugins", "Not Patched", "iOS 15+", "TrollStore only"); it may appear in the name, the file name, the subtitle or the description.
 _Avoid_: tag, flavor
