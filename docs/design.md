@@ -224,7 +224,7 @@ A build counts as verified only when its Info.plist was read (the IPA gave a bun
 
 ### Passes
 
-Some things are shared by many IPAs: a tweak's library, a settings bundle, an app's extensions and icon. A **pass** reads each distinct one once, by its key, not once per IPA. The passes run one after another, after the IPA reads, in `build` and `seed` (`src/passes.js`). No pass is built yet; [.scratch/ipa-reread](../.scratch/ipa-reread/spec.md) 13–16 add one each to `PASSES` in `pipeline.js`.
+Some things are shared by many IPAs: a tweak's library, a settings bundle, an app's extensions and icon. A **pass** reads each distinct one once, by its key, not once per IPA. The passes run one after another, after the IPA reads, in `build` and `seed` (`src/passes.js`). The passes are listed in `PASSES` in `pipeline.js`: the *Tweak files pass* below, with more to come from [.scratch/ipa-reread](../.scratch/ipa-reread/spec.md) 14–16.
 
 A pass declares:
 
@@ -250,6 +250,21 @@ One record per key: `{ "key": …, "status": "ok", "checkedAt": …, <the pass's
 - A `.jsonl` store is one record per line; a `.json` store is one object keyed by key. Both are sorted by key.
 - Records are appended as they are read, so a crash loses at most one, and the file is compacted at the end of the pass. A `.json` file cannot be appended to, so its new records go to `<file>.journal` first; whatever a crashed run left there is read with the store and folded in at the next open.
 - Nothing removes a record.
+
+#### Tweak files pass
+
+`tweakFiles` (`src/tweak-files.js`, store `tweak-files.jsonl`) reads each distinct tweak `.dylib` once: what it loads, its install name and the strings that say what it is and which version. The IPA's file list cannot tell a main tweak from a helper; this and `main.loads` can.
+
+- **Key** `<crc32>:<size>`, both from the file list, for every `.dylib` in a record's `tweakFiles`. It is read from any IPA that holds it. A file over 64 MiB unpacked is left out, and one over 32 MiB compressed is not downloaded and counts as a failure (the biggest in the 50-IPA sample was 39 MiB unpacked, 18 MB compressed).
+- The bytes read must have the key's CRC32 and size, else the read fails.
+- **Record:**
+  - `sha256`
+  - `names`: the file names the key is seen under in the published IPAs when it is read, at most 20. A name seen only later does not cause another read
+  - `installName` and `loads`, from the load commands (`macho.js`; without system and Swift libraries, at most 100, each at most 256 characters). A path holding `/Users/` or another home path is kept only as its last part, because build paths carry people's names
+  - `strings`, from the file's runs of printable ASCII, each once: the `https://` URLs (at most 20, up to 200 characters each), then strings of up to 100 characters that hold one of the file's names (without `.dylib` and a version at the end; names under 3 characters match nothing), then those holding a version number such as `1.2.3` (at most 20 of each). A run holding `/Users/`, another home path or an email address is dropped whole. The install name and load paths are not repeated here, as they have their own fields
+- A file that is not Mach-O, or whose load commands cannot be read, has `sha256`, `names` and `unread` (the reason), and no strings. It is not read again.
+- The file is never kept or run. Its strings are written only to the store in the **Backend**, never to a log, an error or a report.
+- **Cost:** about 10,000–15,000 distinct files in the 16,933 IPAs of 2026-12-27 (estimated), 816 kB compressed on average (median 20 kB), so 9–13 GB in a full re-read, plus opening the IPAs that hold them.
 
 ### Budget and politeness
 
@@ -497,7 +512,8 @@ The **Backend** is a private repository, on its `main` branch ([ADR-0005](adr/00
 - `hosts.json`: hosts unreachable from GitHub Actions, with the date of their next check
 - `avatars/`: cached **Developer Source** avatars and `avatars.json`, their download dates
 - `bridges.json`: **Source** slug → URL of a feed shared privately, edited by hand (the build does not read it yet)
-- one store per pass, and for some a folder of files (see *Pass stores*)
+- one store per pass, and for some a folder of files (see *Pass stores*):
+  - `tweak-files.jsonl`: one record per distinct tweak `.dylib` (see *Tweak files pass*)
 
 Nothing from it goes into a public output: the run summary and artifact keep counts, URLs and names, never state records.
 
@@ -618,6 +634,7 @@ The one setting kept out of it is `BACKEND_REPO`, which is secret (see *Local se
   - the index page (its HTML, and filtering, sorting and the URL hash)
   - IPA inspector with backoff (network behind an injectable fetch); its queue loop (`runByHost`) also runs the passes
   - the pass runner (`passes.js`) and the pass stores (`pass-store.js`), tested with a fake pass
+  - the Tweak files pass (`tweak-files.js`; see *Tweak files pass*)
   - token monitor: `token-probe.js` (reads the token, probes the old one, builds the log entry; fetch injected) and `token-log.js` (the log file and one check run)
   - the state-file list and merge rules (`state-files.js`) and the git sync of a state folder (`backend.js`), tested against local bare repositories
   - the seed commands' merge into and out of the **Backend** (`seed-upload.js`), tested the same way
