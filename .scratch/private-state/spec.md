@@ -77,18 +77,18 @@ The code stays public, so people can see what the site does and trust it. The in
 
 | # | Step | Blocked by | Status |
 | --- | --- | --- | --- |
-| 01 | [ADR](issues/01-adr-and-docs.md) | nothing | ready-for-agent |
-| 02 | [A `--state` folder for every command](issues/02-state-folder-option.md) | nothing | ready-for-agent |
-| 03 | [The state-file list and the Backend sync module](issues/03-data-repo-sync.md) | nothing | ready-for-agent |
+| 01 | ADR | nothing | done 2026-12-27 ([closed](../closed.md)) |
+| 02 | A `--state` folder for every command | nothing | done 2026-12-27 ([closed](../closed.md)) |
+| 03 | The state-file list and the Backend sync module | nothing | done 2026-12-27 ([closed](../closed.md)) |
 | 04 | [Switch the workflow to the Backend](issues/04-workflow-switch.md) | 02, 03 (merges only after 06) | ready-for-agent |
-| 05 | [Seed commands use the Backend](issues/05-seed-commands.md) | 02, 03 | ready-for-agent |
+| 05 | [Seed commands use the Backend](issues/05-seed-commands.md) | ipa-reread/21 | ready-for-agent |
 | 06 | [Fill the Backend from `publish`, then merge 04](issues/06-migrate-state.md) | 04 approved, not merged | ready-for-human |
-| 07 | [Archive old facts records instead of deleting them](issues/07-archive-instead-of-prune.md) | 03, 04 | ready-for-agent |
+| 07 | [Archive old facts records instead of deleting them](issues/07-archive-instead-of-prune.md) | 04, ipa-reread/21 | ready-for-agent |
 | 08 | [Decide: rewrite `publish` history without `_state`](issues/08-rewrite-publish-history.md) | 04 | ready-for-human |
 
 **Parallel work:**
 - 01, 02 and 03 can start at once (02 and 03 both touch `src/cli.js`; see the roadmap's shared-files table).
-- [ipa-reread/02](../ipa-reread/issues/02-sample-ipa-contents.md) reads `publish/_state`, so it runs before 04 merges.
+- ipa-reread/02 (the sample read, done 2026-12-27) read `publish/_state` before 04.
 - 06 is the maintainer's merge gate for 04: once 04 is approved, the maintainer fills the **Backend**, merges 04 and runs it by hand, so nothing written in between is lost.
 - 05 can go beside 04, and lands before [entry-archive/03](../entry-archive/issues/03-archive-seed-commands.md).
 - 07 waits for 04, so `ipa-facts-archive.jsonl` never lands on the public branch.

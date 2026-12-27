@@ -1,7 +1,7 @@
 # 05: Seed commands use the Backend
 
 Status: ready-for-agent
-Blocked by: 02, 03
+Blocked by: ipa-reread/21 (the store becomes a folder of 16 files; 02 and 03 are done)
 
 Spec: [../spec.md](../spec.md), *Access* and *The state files are one list*
 

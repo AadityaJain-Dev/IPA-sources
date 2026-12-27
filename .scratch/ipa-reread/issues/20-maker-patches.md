@@ -1,6 +1,8 @@
 # 20: Maker patches and `tweak-overrides.json`
 
-Status: ready-for-agent
+Status: needs-triage
+
+On hold (2026-12-27, roadmap decision 29): no maker-patch rule for now. Step 02 found `blatantspatch` with only 2 distinct contents across 11 **Apps**, so the 20/20 rule below misses it. Revisit with the full re-read's data (step 17).
 Blocked by: 13
 
 Spec: [../spec.md](../spec.md), *How the new facts are used* (Tweaks)

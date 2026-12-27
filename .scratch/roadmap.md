@@ -38,19 +38,18 @@ Two tracks run side by side and meet only at the shared files listed below. **Tr
 | [website-features](website-features/spec.md) | **On hold** (`needs-triage`): app, tweak and developer pages, search, quality figures, "what's new" feed | the redesign discussion |
 
 ```
-private-state 01 ADR, 02 --state, 03 state-file list + sync   (now)
-private-state 02 + 03 ─┬─> 04 workflow ──(merge gate: 06 fill the Backend, you)─┬─> 07 archive orphans
-                       │                                                          └─> 08 rewrite publish history (you)
-                       └─> 05 seed commands ─┬─> entry-archive 03
-                                             └─> ipa-reread 12 pass runner (also needs 03)
-ipa-reread 02 sample: run before private-state 04 merges
-ipa-reread 01, 05, 06, 07, 08, 09, 19 readZipEntry, 03 facts version   (now)
-ipa-reread 03 ─> 04 v2 facts
-ipa-reread 04 + 19 ─┬─> 10 main program (+02, 05), 11 iTunesMetadata (+09)
-                    └─> 13 tweak files, 14 settings, 15 extensions, 16 icons (+12, and 02/05–08 as each needs)
-ipa-reread 13 ─> 20 maker patches and tweak-overrides.json
+Done 2026-12-27: private-state 01, 02, 03; ipa-reread 02, 03, 05, 07, 08, 09, 19.
+
+private-state 04 workflow ──(merge gate: 06 fill the Backend, you)─┬─> 07 archive orphans (+ ipa-reread 21)
+                                                                   └─> 08 rewrite publish history (you)
+ipa-reread 21 split facts store ─> private-state 05 seed commands ─┬─> entry-archive 03
+                                                                   └─> ipa-reread 12 pass runner
+ipa-reread 01 layout, 04 v2 facts, 06 strings and labels, 21   (now)
+ipa-reread 04 ─┬─> 10 main program, 11 iTunesMetadata
+               └─> 13 tweak files, 14 settings, 15 extensions, 16 icons (+12; 14 also needs 06)
+ipa-reread 20 maker patches: on hold (decision 29)
 ipa-reread 10, 11, 13–16 + private-state 04 ─> 17 re-read run (you)
-ipa-reread 01, 10, 13–15, 20 ─> 18 Facts Summary with new facts
+ipa-reread 01, 10, 13–15 ─> 18 Facts Summary with new facts
 ipa-reread 11 ─> source-categories 01
 ```
 
@@ -87,14 +86,14 @@ contributing 07 Wanted Lists (now) ─┬─> 01 guides (+ collect-step 02) ─�
 Everything below has no open blocker. Each item is one agent; check the shared-files table before running two agents on the same file.
 
 **Agents, Track B first:**
-- private-state: 01 (ADR-0005), 02 (`--state` folder), 03 (state-file list and sync)
-- ipa-reread: 01 (Facts Summary layout), 02 (sample, before private-state 04 merges), 03 (facts version), 05 (Mach-O), 06 (settings labels), 07 (CgBI PNG), 08 (extension labels), 09 (iTunesMetadata allowlist), 19 (read one zip entry)
+- private-state: 04 (workflow switch; merges only after you fill the **Backend**, 06)
+- ipa-reread: 01 (Facts Summary layout), 04 (version 2 facts), 06 (strings and feature labels), 21 (split the facts store)
 
 **Agents, Track A, when there is room:**
 - per-source-files 01, entry-archive 01, collect-step 01, 02 and 06, feed-collector 01, contributing 07
 
 **You (the maintainer):**
-- Create the `BACKEND_REPO` and `BACKEND_TOKEN` secrets (a fine-grained token for the **Backend** only, *Contents: Read and write*). Keep the **Backend** empty until private-state 06.
+- Keep the **Backend** empty until private-state 06 (the secrets are set).
 - telegram-bridge 01 (`needs-info`): research the four decisions and how fastsign does it.
 - Later: private-state 06 (fill the **Backend**) and 08 (rewrite `publish` history), ipa-reread 17 (the re-read run), leave-aggregate-repo 04 (switch), moving the three Bridge specs to their own repositories, and the website redesign.
 
@@ -104,18 +103,18 @@ Two agents editing the same file at the same time will conflict. Run these one a
 
 | File | Touched by |
 | --- | --- |
-| `src/cli.js` | private-state 02, 03, 05; ipa-reread 03, 12; per-source-files 01; entry-archive 03 |
-| `src/pipeline.js` | ipa-reread 12; private-state 02; per-source-files 01; source-categories 01; entry-archive 02, 03; collect-step 03–05; feed-collector 02; leave-aggregate-repo 01, 02; contributing 06 |
+| `src/cli.js` | private-state 05; ipa-reread 12; per-source-files 01; entry-archive 03 |
+| `src/pipeline.js` | ipa-reread 12; per-source-files 01; source-categories 01; entry-archive 02, 03; collect-step 03–05; feed-collector 02; leave-aggregate-repo 01, 02; contributing 06 |
 | `src/collect.js` (new) | collect-step 03–05; feed-collector 02; leave-aggregate-repo 01 |
-| `src/state-files.js` (new) | private-state 03, 07; ipa-reread 12–16; entry-archive 03; collect-step 05; feed-collector 04; leave-aggregate-repo 02 |
+| `src/state-files.js` | ipa-reread 21; private-state 07; ipa-reread 12–16; entry-archive 03; collect-step 05; feed-collector 04; leave-aggregate-repo 02 |
 | `src/source-file.js` | ipa-reread 01, 16, 18; source-categories 01 |
 | `src/site.js` (report, `index.json`) | source-categories 01; collect-step 05; entry-archive 02; leave-aggregate-repo 02; contributing 06 |
-| `src/facts-store.js` | ipa-reread 03; private-state 07 |
-| `src/zip.js`, `src/ipa-reader.js` | ipa-reread 04, 19; `ipa-reader.js` also 10, 11 |
+| `src/facts-store.js` | ipa-reread 04, 21; private-state 07 |
+| `src/zip.js`, `src/ipa-reader.js` | ipa-reread 04; `ipa-reader.js` also 10, 11 |
 | `src/inspector.js`, `src/limited-fetch.js` | collect-step 06; ipa-reread 12 |
 | `src/sources.js` | per-source-files 01; collect-step 04 |
 | `src/config.js`, `config.json` | private-state 05; ipa-reread 12; leave-aggregate-repo 01 |
-| `src/seed-upload.js` | private-state 05; entry-archive 03 |
+| `src/seed-upload.js` | ipa-reread 21; private-state 05; entry-archive 03 |
 | `src/page/` | contributing 06 (one label; the website is otherwise on hold) |
 | `feeds.json` | collect-step 02; feed-collector 03, 05 |
 | `.github/workflows/publish.yml` | private-state 04 |
@@ -165,7 +164,7 @@ The maintainer's answers when every spec was triaged. Specs and tickets were rew
 17. `FACTS_VERSION` stays 1 until ipa-reread 10 and 11 have both landed; tests inject the version.
 18. Every version 2 record carries `appStore`, `null` when there is no `iTunesMetadata.plist` or it is broken. It is read on every IPA. A version 1 record, `appStore: null` and `genreId: null` all mean "no genre".
 19. Facts Summary: no Extensions line when there are none; unchecked builds get the ⚠ line and a "Partly verified" footer; the bundle ID note names *Settings → Advanced → User Customizations → Bundle Identifier Check* and does not say other Stores need a change.
-20. Maker patches are found automatically (the same file name with different contents in many apps). `tweak-overrides.json` at the root, not `config.json`, has `ignore` and `include` maps, each entry with a reason, matched by file name or by `sha256:<hash>`. The file always wins over the rule.
+20. ~~Maker patches are found automatically~~ Replaced by decision 29: no maker-patch rule for now. The design (`tweak-overrides.json` with `ignore`/`include` maps, by file name or `sha256:<hash>`, kept out of `config.json`) waits in ipa-reread 20.
 21. Tweak names, categories and descriptions are automatic; nothing waits on the maintainer to fill a file.
 
 **Categories**
@@ -178,5 +177,17 @@ The maintainer's answers when every spec was triaged. Specs and tickets were rew
 24. per-source-files keeps only step 01 (`variant-overrides.json`); `sources.json` stays one file, the maintainer's list for the **Aggregate Repo**.
 25. contributing drops requested **Sources** (03), open feeds and **Bridges** (04) and open GitHub (05).
 26. Ticket format stays as it is (files may be named); every ready ticket has testable acceptance and its `docs/design.md` update.
+
+**After the sample read (ipa-reread 02, 2026-12-27)**
+27. The facts store keeps less and is split: `tweakFiles` holds every `.dylib` plus the `Root.plist` and English `.strings` of a tweak's own bundle (about 43 MB instead of 109 MB), and the store becomes a folder of 16 files chosen by a hash of the **Facts key** (ipa-reread 21), so no file nears GitHub's 100 MiB limit.
+28. The Features line stays. It comes from a tweak's own bundle: `Root.plist` labels when there is one, otherwise the feature names in its English `.strings`.
+29. No maker-patch rule for now; ipa-reread 20 is on hold, and every main tweak is listed.
+30. `iTunesMetadata.plist` is still read on every IPA, although almost no IPA has one.
+31. The main program is read up to 32 KB.
+32. Private feed URLs arrive by email to the address on the maintainer's GitHub profile.
+
+## Future ideas (no spec yet)
+
+- **App Store lookup by bundle ID.** Apple's public JSON lookup returns an app's genre, developer and App Store ID from its bundle ID. It could fill categories, developer pages and App Store link search, which the IPAs almost never can (decision 30). It is a new input, so the boundary rule would need a small change first.
 
 ## Comments

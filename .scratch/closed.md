@@ -19,6 +19,15 @@ Check here before proposing a feature. When a spec or ticket is built or rejecte
   - contributed-sources → [contributing](contributing/spec.md), [per-source-files](per-source-files/spec.md)
   - the shared "How it plugs into the pipeline" section → [collect-step](collect-step/spec.md)
 
+## Built in wave 1 (2026-12-27)
+
+Tickets deleted once merged; the behaviour is in [docs/design.md](../docs/design.md).
+
+- **private-state 01–03**: ADR-0005 (private **Backend**, public code); `--state` for `build` and `seed`, refusing a build whose state folder lost `variants.json`; the state-file list with merge rules, `pullState`/`pushState` and `state-push`.
+- **ipa-reread 02**: a sample of 50 IPAs measured the re-read (about 11 hours; numbers in the spec's comments) and led to roadmap decisions 27–31.
+- **ipa-reread 03**: the **Facts version**, still 1; a seed re-reads records below the current version.
+- **ipa-reread 05, 07, 08, 09, 19**: standalone modules for the re-read, not wired in yet: Mach-O parser, CgBI PNG converter, extension point labels, the `iTunesMetadata.plist` allowlist, and `readZipEntry`.
+
 ## Dropped in triage (2026-12-27)
 
 Removed when every spec was triaged; the decisions are in the [roadmap](roadmap.md) *Triage decisions*.
