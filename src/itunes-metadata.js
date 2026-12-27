@@ -1,8 +1,8 @@
 // Takes the App Store facts from an IPA's iTunesMetadata.plist. See .scratch/ipa-reread/spec.md, "Small extra reads".
 //
 // The file also holds the downloader's Apple ID, name and purchase details. That is why this is an allowlist: only
-// the keys below are ever returned, and nothing here throws, so no error message can quote the file. (The plist
-// reader's own messages do quote it, so read the bytes through parseAppStore, not parsePlist.)
+// the keys below are ever returned, and nothing here throws. Read the bytes through parseAppStore, not parsePlist,
+// which returns the whole file.
 
 import { parsePlist } from './plist.js';
 

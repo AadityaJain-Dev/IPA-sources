@@ -1,14 +1,48 @@
 // Parses Apple property lists (an app's Info.plist) in XML or binary (bplist00) form. No dependencies.
+//
+// The files are third-party and untrusted, and one that hangs would stop the daily run. So every limit below is far
+// past what a real Info.plist needs (a few KB, under 10 levels deep), and time and memory stay bounded. No error
+// message quotes the file: an iTunesMetadata.plist holds the downloader's Apple ID.
 
 export class PlistError extends Error {}
 
+const MAX_FILE_BYTES = 8 * 1024 * 1024;
+/** Containers inside containers. */
+const MAX_DEPTH = 64;
+/** Values in the result. A binary plist value that is referenced twice counts twice. */
+const MAX_OBJECTS = 100_000;
+/** Bytes of binary plist strings and data in the result, again counted for every reference. */
+const MAX_EXPANDED_BYTES = 16 * 1024 * 1024;
+const MAX_INTEGER_LENGTH = 40;
+
 /** Parses a plist buffer into plain JS values (dict -> object, array -> array, data -> Buffer, date -> string). */
 export function parsePlist(buffer) {
+  try {
+    return parse(buffer);
+  } catch (error) {
+    if (error instanceof PlistError) throw error;
+    // A built-in error can quote the file (BigInt, String.fromCodePoint), so its message is dropped.
+    throw new PlistError('Plist could not be read.');
+  }
+}
+
+function parse(buffer) {
+  if (buffer.length > MAX_FILE_BYTES) throw new PlistError('Plist is too large.');
   if (buffer.length >= 8 && buffer.toString('latin1', 0, 8) === 'bplist00') return parseBinary(buffer);
   let text = buffer.toString('utf8');
   if (text.charCodeAt(0) === 0xfeff) text = text.slice(1);
   if (!/<plist[\s>]/.test(text)) throw new PlistError('Not a plist.');
   return parseXml(text);
+}
+
+/** Call once for every value read, with the number of containers around it. */
+function valueCounter() {
+  let count = 0;
+  return (depth) => {
+    if (depth > MAX_DEPTH) throw new PlistError('Plist is nested too deeply.');
+    count += 1;
+    if (count > MAX_OBJECTS) throw new PlistError('Plist has too many values.');
+  };
 }
 
 // ---- Binary ----------------------------------------------------------------
@@ -21,7 +55,7 @@ function parseBinary(buffer) {
   const objectCount = Number(buffer.readBigUInt64BE(trailer + 8));
   const top = Number(buffer.readBigUInt64BE(trailer + 16));
   const tableOffset = Number(buffer.readBigUInt64BE(trailer + 24));
-  if (!offsetSize || !refSize || tableOffset + objectCount * offsetSize > trailer || top >= objectCount) {
+  if (!offsetSize || !refSize || offsetSize > 8 || refSize > 8 || tableOffset + objectCount * offsetSize > trailer || top >= objectCount) {
     throw new PlistError('Binary plist trailer is invalid.');
   }
   const readUInt = (position, size) => {
@@ -30,10 +64,14 @@ function parseBinary(buffer) {
   };
   const offsetOf = (index) => readUInt(tableOffset + index * offsetSize, offsetSize);
 
+  // The objects being read, from the top one down: a reference back into it is a loop, and its size is the depth.
   const parsing = new Set();
+  const countValue = valueCounter();
+  let expandedBytes = 0;
   const readObject = (index) => {
     if (index >= objectCount) throw new PlistError('Binary plist reference is out of range.');
     if (parsing.has(index)) throw new PlistError('Binary plist contains a reference loop.');
+    countValue(parsing.size);
     parsing.add(index);
     try {
       return readAt(offsetOf(index));
@@ -48,6 +86,23 @@ function parseBinary(buffer) {
     if (marker >> 4 !== 0x1) throw new PlistError('Binary plist length is not an integer.');
     const size = 1 << (marker & 0x0f);
     return { length: readUInt(position + 2, size), start: position + 2 + size };
+  };
+
+  /** The bytes of a string or data object, `unit` bytes for each of its characters. */
+  const contentAt = (position, low, unit = 1) => {
+    const { length, start } = lengthAt(position, low);
+    const bytes = slice(start, length * unit);
+    expandedBytes += bytes.length;
+    if (expandedBytes > MAX_EXPANDED_BYTES) throw new PlistError('Binary plist expands to too much data.');
+    return bytes;
+  };
+
+  /** A reader of an array's or dictionary's references. The claimed length is checked before anything uses it. */
+  const referencesAt = (position, low, perEntry) => {
+    const { length, start } = lengthAt(position, low);
+    slice(start, length * perEntry * refSize);
+    if (length * perEntry > MAX_OBJECTS) throw new PlistError('Plist has too many values.');
+    return { length, at: (i) => readObject(readUInt(start + i * refSize, refSize)) };
   };
 
   const readAt = (position) => {
@@ -76,35 +131,30 @@ function parseBinary(buffer) {
         const seconds = buffer.readDoubleBE(position + 1);
         return new Date(Date.UTC(2001, 0, 1) + seconds * 1000).toISOString();
       }
-      case 0x4: {
-        const { length, start } = lengthAt(position, low);
-        return Buffer.from(slice(start, length));
-      }
-      case 0x5: {
-        const { length, start } = lengthAt(position, low);
-        return slice(start, length).toString('latin1');
-      }
-      case 0x6: {
-        const { length, start } = lengthAt(position, low);
-        return Buffer.from(slice(start, length * 2)).swap16().toString('utf16le');
-      }
+      case 0x4:
+        return Buffer.from(contentAt(position, low));
+      case 0x5:
+        return contentAt(position, low).toString('latin1');
+      case 0x6:
+        return Buffer.from(contentAt(position, low, 2)).swap16().toString('utf16le');
       case 0x8:
         return { UID: buffer.readUIntBE(position + 1, low + 1) };
       case 0xa: {
-        const { length, start } = lengthAt(position, low);
-        return Array.from({ length }, (_, i) => readObject(readUInt(start + i * refSize, refSize)));
+        const { length, at } = referencesAt(position, low, 1);
+        return Array.from({ length }, (_, i) => at(i));
       }
       case 0xd: {
-        const { length, start } = lengthAt(position, low);
+        const { length, at } = referencesAt(position, low, 2);
         const result = {};
         for (let i = 0; i < length; i += 1) {
-          const key = readObject(readUInt(start + i * refSize, refSize));
-          result[String(key)] = readObject(readUInt(start + (length + i) * refSize, refSize));
+          const key = at(i);
+          if (typeof key !== 'string') throw new PlistError('Binary plist dictionary key is not a string.');
+          result[key] = at(length + i);
         }
         return result;
       }
       default:
-        throw new PlistError(`Unsupported binary plist marker 0x${marker.toString(16)}.`);
+        throw new PlistError('Unsupported binary plist object type.');
     }
   };
 
@@ -130,16 +180,20 @@ function decodeEntities(text) {
   });
 }
 
+// Every pattern here must take linear time, also on input that never closes what it opens. So a declaration or a
+// comment matches to the end of the file when it is unclosed (and is then kept), and a tag stops at the next `<`.
+const dropIfClosed = (match, close) => (close ? '' : match);
+
 function parseXml(source) {
   const text = source
-    .replace(/<\?[\s\S]*?\?>/g, '')
-    .replace(/<!--[\s\S]*?-->/g, '')
-    .replace(/<!DOCTYPE[\s\S]*?>/gi, '');
+    .replace(/<\?[\s\S]*?(\?>|$)/g, dropIfClosed)
+    .replace(/<!--[\s\S]*?(-->|$)/g, dropIfClosed)
+    .replace(/<!DOCTYPE[^>]*(>?)/gi, dropIfClosed);
   const tokens = [];
-  const pattern = /<(\/?)([A-Za-z]+)[^>]*?(\/?)>|([^<]+)/g;
+  const pattern = /<(\/?)([A-Za-z]+)(?![A-Za-z])([^<>]*)>|([^<]+)/g;
   for (const match of text.matchAll(pattern)) {
     if (match[4] !== undefined) tokens.push({ text: match[4] });
-    else tokens.push({ close: match[1] === '/', name: match[2], selfClosing: match[3] === '/' });
+    else tokens.push({ close: match[1] === '/', name: match[2], selfClosing: match[3].endsWith('/') });
   }
   let i = 0;
   const skipWhitespace = () => {
@@ -158,7 +212,9 @@ function parseXml(source) {
     return decodeEntities(value);
   };
 
-  const readValue = () => {
+  const countValue = valueCounter();
+  const readValue = (depth) => {
+    countValue(depth);
     skipWhitespace();
     const token = tokens[i++];
     if (!token || token.close || token.text !== undefined) throw new PlistError('Unexpected content in XML plist.');
@@ -176,8 +232,8 @@ function parseXml(source) {
           const key = next.selfClosing ? '' : readText('key');
           skipWhitespace();
           const following = tokens[i];
-          if (!following || following.close) throw new PlistError(`Missing value for key "${key}" in XML plist.`);
-          result[key] = readValue();
+          if (!following || following.close) throw new PlistError('Missing value for a key in XML plist.');
+          result[key] = readValue(depth + 1);
         }
       }
       case 'array': {
@@ -187,13 +243,14 @@ function parseXml(source) {
           skipWhitespace();
           if (tokens[i]?.close && tokens[i].name === 'array') { i += 1; return result; }
           if (i >= tokens.length) throw new PlistError('Unclosed <array> in XML plist.');
-          result.push(readValue());
+          result.push(readValue(depth + 1));
         }
       }
       case 'string':
         return selfClosing ? '' : readText('string');
       case 'integer': {
         const value = readText('integer').trim();
+        if (value.length > MAX_INTEGER_LENGTH) throw new PlistError('XML plist integer is too long.');
         const number = Number(value);
         return Number.isSafeInteger(number) ? number : BigInt(value);
       }
@@ -208,11 +265,11 @@ function parseXml(source) {
       case 'date':
         return readText('date').trim();
       case 'plist':
-        return readValue();
+        return readValue(depth + 1);
       default:
-        throw new PlistError(`Unknown XML plist element <${name}>.`);
+        throw new PlistError('Unknown XML plist element.');
     }
   };
 
-  return readValue();
+  return readValue(0);
 }
