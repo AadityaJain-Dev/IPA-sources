@@ -69,7 +69,7 @@ The vocabulary is in [GLOSSARY.md](GLOSSARY.md). The reasons behind the big deci
 | `docs/` | ADRs, Store research, data notes, GitHub limits |
 | `.scratch/` | Open specs, tickets and parked ideas, plus `closed.md` (local issue tracker) |
 
-The `publish` branch is written only by the workflow, plus by `npm run seed:upload`, which adds a full IPA read to `_state/`. It holds the public site in `site/` (`index.html` with `styles.css`, `app.js`, `logic.js` and `favicon.svg`, `index.json`, `sources/`, `icons/`), an internal `_state/` folder, which is never served (the IPA facts store, the Variant registry, cached Developer Source avatars, and the hosts GitHub Actions couldn't reach in `hosts.json`), and `wrangler.jsonc`, copied from [`deploy/`](deploy/) on `main`, which tells Cloudflare what to serve.
+The `publish` branch is written only by the workflow. It holds the public site in `site/` (`index.html` with `styles.css`, `app.js`, `logic.js` and `favicon.svg`, `index.json`, `sources/`, `icons/`) and `wrangler.jsonc`, copied from [`deploy/`](deploy/) on `main`, which tells Cloudflare what to serve. The data the runs collect (the IPA facts store, the Variant registry, cached Developer Source avatars, and the hosts GitHub Actions couldn't reach) is kept in a private repository, which the workflow reaches with the repository secrets `BACKEND_REPO` and `BACKEND_TOKEN` ([ADR-0005](docs/adr/0005-private-state-public-code.md)).
 
 ## Running it
 
@@ -81,7 +81,7 @@ npm test               # run the tests
 npm run icons:check    # compare each saved Source Icon with the Source's current picture (report only)
 npm run build          # one full run: fetch, inspect up to the per-run limit, write output
 npm run seed           # read every IPA with no per-run limit (several hours); resumable
-npm run seed:upload    # push the seed results to the publish branch's _state/
+npm run seed:upload    # push the seed results to the publish branch's _state/ (not at the moment, see below)
 npm run seed:download  # merge the publish branch's seed results into .cache/_state/
 npm run build -- --out .cache/trial --budget 40   # a small local trial: 40 IPA reads, output under .cache/
 ```
@@ -102,7 +102,9 @@ Some internet providers block GitHub's download host (`release-assets.githubuser
 
 ### Continuing the seed on another computer
 
-The seed results are not in git on `main`, so move them through the `publish` branch:
+**Not usable at the moment.** These commands still move the results through `_state/` on the `publish` branch, which the workflow no longer keeps. Don't run `seed:upload`: it would put the facts store back on the public branch. They are being moved to the private repository ([.scratch/private-state](.scratch/private-state/spec.md), step 05).
+
+The seed results are not in git on `main`, so they moved through the `publish` branch:
 
 1. On the first computer: `npm run seed:upload -- --force` (`--force` because some IPAs are still unread).
 2. On the other computer (Node 22 or later, and git signed in to GitHub so it can push): clone the repository, then run `npm run seed`. It first merges the results from the `publish` branch, then reads only what is left. `npm run seed:download` does the same merge by hand and stops.
@@ -119,7 +121,7 @@ The site is a static-assets Worker named `ipa-sources`, built by Cloudflare's Wo
 3. In *Settings → Build → Branch control*, set the production branch to `publish` and turn off preview builds, so pushes to `main` don't build.
 4. In *Settings → Domains & Routes*, add the custom domain `ipa-sources.aadityajain.dev`. A new custom domain can show an error for a few minutes while Cloudflare issues its certificate.
 
-Every push to `publish` deploys: the daily workflow, and `npm run seed:upload`. Workers static assets allow 20,000 files and 25 MiB per file on the free plan; there are about 270 files, and the largest Source File is about 11 MB.
+Every push to `publish` deploys. Workers static assets allow 20,000 files and 25 MiB per file on the free plan; there are about 270 files, and the largest Source File is about 11 MB.
 
 ### Custom domain
 

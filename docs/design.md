@@ -34,7 +34,7 @@ It must work in every common **Store**: AltStore, SideStore, Feather, Ksign, Bar
 5. **Inspect IPAs** that have no saved facts yet, within this run's budget (see *IPA inspection*).
 6. **Group** each **Source**'s **Entries** into **Apps** (by real bundle ID), then into **Variants** (by **Fingerprint**), and give each **Variant** its **Variant ID** (see *Variants*).
 7. **Build** each **Source File** (see *Source File format*), plus `index.json`, `index.html` and the run report.
-8. **Publish** to the `publish` branch: commit only if something changed, keeping history.
+8. **Save** the state to the **Backend**, then **publish** to the `publish` branch: commit only if something changed, keeping history.
 
 ## Sources
 
@@ -95,7 +95,7 @@ Each **Source File** has its own icon, so none borrows the **Aggregate Repo**'s.
   - It exits with code 1 when anything is `changed` or `no iconFrom`. `unreachable` alone is not a failure: hosts go down.
   - Requests run one at a time, `ipaReads.delayMs` apart, with the bot User-Agent and a 15 s timeout, over HTTPS only (redirects included, at most 5). A picture or t.me page may be at most 5 MB, a catalog file 40 MB (the AppTesters catalog is 11 MB). Downloads are untrusted data: hashed and saved, never decoded or run.
   - A host that answers 403, 429 or 503 is not requested again in that run. The other **Sources** that need it are `unreachable`, with the host and status as the reason.
-- A **Developer Source** is made by the build, so the build saves its picture too: its owner's GitHub avatar (`https://github.com/<owner>.png?size=256`). The copy is cached in `_state/avatars/`, with the download dates in `avatars.json` there, published in `site/icons/` as `<slug>.png` or `.jpg`, and its **Source File**'s `iconURL` points at that copy.
+- A **Developer Source** is made by the build, so the build saves its picture too: its owner's GitHub avatar (`https://github.com/<owner>.png?size=256`). The copy is cached in `avatars/` in the state folder, with the download dates in `avatars.json` there, published in `site/icons/` as `<slug>.png` or `.jpg`, and its **Source File**'s `iconURL` points at that copy.
   - A new **Developer Source** gets its avatar on its first run. A copy is downloaded again after 7 days.
   - A failed download keeps the cached copy and is tried again on the next run.
   - A redirect is followed only to `github.com` or `*.githubusercontent.com` over HTTPS.
@@ -120,7 +120,7 @@ Per download URL:
    - `MinimumOSVersion`
    - `UIDeviceFamily` (1 iPhone, 2 iPad, 3 Apple TV, 4 Apple Watch, 6 Mac)
    - `CFBundleShortVersionString` and `CFBundleVersion`
-5. Save one record per IPA in the **facts store** (`_state/ipa-facts.jsonl`, see *Outputs on the `publish` branch*). An IPA is found by its **Facts key**, not by its raw URL: `fastsign.dev/d/<token>/<handle>/<file>` URLs carry a token that changes about daily, and the same file under another token is the same IPA. The key replaces that token with `*`; every other URL is its own key. Each record keeps the latest real URL, which is what a re-read downloads. Reading a facts file combines records that share a key (an `ok` record wins; between two `ok` records the higher **Facts version**, then the newer read; otherwise the newer attempt), so a store written before this rule migrates itself on the next run.
+5. Save one record per IPA in the **facts store** (`ipa-facts.jsonl` in the state folder, see *The state, in the Backend*). An IPA is found by its **Facts key**, not by its raw URL: `fastsign.dev/d/<token>/<handle>/<file>` URLs carry a token that changes about daily, and the same file under another token is the same IPA. The key replaces that token with `*`; every other URL is its own key. Each record keeps the latest real URL, which is what a re-read downloads. Reading a facts file combines records that share a key (an `ok` record wins; between two `ok` records the higher **Facts version**, then the newer read; otherwise the newer attempt), so a store written before this rule migrates itself on the next run.
 
 Every record carries `factsVersion`, the **Facts version** it was written with; a record without it is version 1. The current version is `FACTS_VERSION` (`src/facts-store.js`), still 1. It becomes 2 only when both the main program and `iTunesMetadata.plist` are read, so no record is marked version 2 before it has those facts. The daily build reads new IPAs at the current version and never reads an `ok` one again; only `seed` upgrades old records (see *Local seed run*).
 
@@ -167,6 +167,7 @@ Re-running the same command resumes: URLs already `ok`, and `unreadable` ones no
 ### Local seed run
 
 - `npm run seed`: inspects every IPA with no per-run limit, including each `ok` one below the current **Facts version**. An old record stays in use until the new one replaces it, so a re-read stopped half way loses nothing. The first one (2026-12-21/22) took about 9 hours across two computers, at about 100 GitHub reads a minute; its results are in [docs/aggregate-repo.md](aggregate-repo.md). It writes the facts store and `hosts.json` under `.cache/_state/` (gitignored), and at the end of every run `.cache/seed-report.md`: this run's counts, where every IPA stands (ok, damaged, failed, unreadable, never tried), how many `ok` records are still below the current **Facts version**, a per-host table of what is left (those included), unreachable hosts, upgrades that failed this run, and every failed or unreadable IPA with its reason.
+- The two commands below still use `_state/` on the `publish` branch, not the **Backend** ([.scratch/private-state](../.scratch/private-state/spec.md) 05 moves them). The workflow no longer writes that folder and deletes it, so there is nothing to download, and an upload would put the facts store back on the public branch: **don't run `seed:upload` until then.**
 - `npm run seed:upload`: commits the facts store into `_state/` on the `publish` branch (creating the branch if it does not exist) and pushes. It never uploads `hosts.json`: reachability depends on the network. It refuses while some IPAs were never attempted, and says how many remain; `--force` overrides. Failed IPAs still waiting for a retry do not block it, because the daily runs retry them.
 - `npm run seed:download`: merges the facts store from `_state/` on the `publish` branch into the local one (an `ok` record wins; between two `ok` records the higher **Facts version**, then the newer read; otherwise the newer attempt; records that share a Facts key are combined) and pushes nothing. `seed:upload` merges the same way. `npm run seed` does the same merge at the start of every run, so an IPA that `publish` already has a record for is read again only for a newer **Facts version** (or a due retry or recheck), and a seed continues on another computer after a fresh clone. It says `Merged N IPA records from origin/publish (now M).` on stderr. A record `publish` marked `missingSince` comes along; a seed never prunes. If the branch cannot be reached (each git call of the merge has a 30 s timeout), the seed says so and continues from the local store (an empty store starts from scratch). `--no-download` skips the merge and makes no git call; for a clean re-read, delete `.cache/_state/ipa-facts.jsonl` and pass `--no-download`. `hosts.json` is never merged.
 
@@ -216,7 +217,7 @@ A **Fingerprint** is written as the sorted library names joined by `+` (or `none
   7. a clash inside the same **App** → `-2`, `-3`…
 
   Lowercase output also avoids the `Beta` suffix checks in Feather, Ksign and BariStore.
-- **Pinned**: the **Variant** registry (`_state/variants.json`) maps (Source slug, real bundle ID, **Fingerprint**) to its **Variant ID**, records which **Variant** keeps the real ID, and lists each **Variant**'s current **Entry** download URLs. A **Variant** that disappears from the **Aggregate Repo** stays in the registry, so its ID is never reused. A **Variant ID** is computed once, then always looked up. If the **Fingerprint** rules change (for example `ignoredLibraries` grows), existing **Variants** carry their **Variant ID** over through **Entry** membership: the new group inherits the ID of the old, now-absent **Variant** that holds most of its **Entries**.
+- **Pinned**: the **Variant** registry (`variants.json` in the state folder) maps (Source slug, real bundle ID, **Fingerprint**) to its **Variant ID**, records which **Variant** keeps the real ID, and lists each **Variant**'s current **Entry** download URLs. A **Variant** that disappears from the **Aggregate Repo** stays in the registry, so its ID is never reused. A **Variant ID** is computed once, then always looked up. If the **Fingerprint** rules change (for example `ignoredLibraries` grows), existing **Variants** carry their **Variant ID** over through **Entry** membership: the new group inherits the ID of the old, now-absent **Variant** that holds most of its **Entries**.
 - **Provisional IDs**: before any build of an **App** is verified, its largest name group borrows the real ID; other unverified groups get a derived ID computed from their name. Neither is stored.
 
 ### Versions inside a Variant
@@ -309,13 +310,11 @@ site/styles.css, app.js, logic.js, favicon.svg   the page's stylesheet (compiled
 site/index.json            run summary + one record per Source
 site/sources/<slug>.json   one Source File per Source (including github-<owner>.json and unclassified.json)
 site/icons/<slug>.png|jpg  one icon per Source (Developer Sources: a copy of their GitHub avatar)
-_state/ipa-facts.jsonl   facts store, one line per download URL (internal)
-_state/variants.json     Variant registry (internal)
-_state/avatars/          cached Developer Source avatars and avatars.json, their download dates (internal)
-_state/hosts.json        hosts unreachable from GitHub Actions, with the date of their next check (internal)
+wrangler.jsonc             the Worker config, copied from deploy/
 ```
 
-- Only `site/` is served (the Worker's `assets.directory`). `_state/` is internal and never deployed. A build writes `sources/` and `icons/` from nothing, so a removed **Source** disappears. A build removes the `index.html`, `index.json` and `sources/` that builds before the move left at the root; the sanity check reads the old root `index.json` once if `site/index.json` does not exist yet.
+- The branch holds nothing else: the run's state is in the **Backend**. A `_state/` folder left from before the move is deleted by the workflow's next commit; it stays in the branch's history.
+- Only `site/` is served (the Worker's `assets.directory`). A build writes `sources/` and `icons/` from nothing, so a removed **Source** disappears. A build removes the `index.html`, `index.json` and `sources/` that builds before the move left at the root; the sanity check reads the old root `index.json` once if `site/index.json` does not exist yet.
 - `index.json` contains `generatedAt`, the **Aggregate Repo**'s **Entry** count, and per **Source**: `slug`, `name`, `kind`, `url`, `apps` (**Variants**), `entries`, `unverified`, `trust` (the **Trust Level**), `trustReason` (its reason, `null` when none), `cautionReason` (`null` unless Caution; kept for older readers), `icon` (the published icon's path relative to the site root, such as `icons/ipavault.jpg`; `null` for a **Source** with no published icon).
 - `index.html` (static; every row is written into the HTML, so it needs no data request). Built on 2026-12-22. Light theme, for a first-time visitor:
   - a short introduction, three steps, and a card defining **Source**, Apps, Versions (the **Entry** count), Unverified, Developer, Mixed and the **Trust Levels**
@@ -351,9 +350,21 @@ _state/hosts.json        hosts unreachable from GitHub Actions, with the date of
 - **AltStore**: only the real-ID **Variant** of each **App** installs. The others fail with "bundle ID does not match", and there is no setting to skip that check.
 - **Variant IDs** never change once published. A **Source**'s URL never changes unless `baseURL` changes (moving to a custom domain changes every URL; existing users must re-add). `baseURL` moved from `aadityajain-dev.github.io/IPA-sources` to `ipa-sources.aadityajain.dev` on 2026-12-22, the day the Sources first went live. `identifierPrefix` stays `io.github.aadityajain-dev.ipa-sources` for good.
 
+## The state, in the Backend
+
+The **Backend** is a private repository, on its `main` branch ([ADR-0005](adr/0005-private-state-public-code.md)). Its `owner/name` is the repository secret `BACKEND_REPO` and is never written into code, config or docs. Its root is the state folder. It holds the files of the state-file list (see *Code and tests*):
+
+- `ipa-facts.jsonl`: the facts store, one line per download URL
+- `variants.json`: the **Variant** registry
+- `hosts.json`: hosts unreachable from GitHub Actions, with the date of their next check
+- `avatars/`: cached **Developer Source** avatars and `avatars.json`, their download dates
+- `bridges.json`: **Source** slug → URL of a feed shared privately, edited by hand (the build does not read it yet)
+
+Nothing from it goes into a public output: the run summary and artifact keep counts, URLs and names, never state records.
+
 ## State folder sync
 
-A state folder that is a git clone is kept in step with its remote by `backend.js`. The remote and its credentials come from the caller (a checkout made by the workflow, or the user's own git login). No workflow or seed command pulls one yet; the only command that uses it is `state-push`.
+A state folder that is a git clone is kept in step with its remote by `backend.js`. The remote and its credentials come from the caller (a checkout made by the workflow, or the user's own git login). The workflow checks the **Backend** out with `actions/checkout` and pushes it with `state-push`. No seed command uses the **Backend** yet (see *Local seed run*).
 
 - **Pull** clones or fetches, and makes the folder's state files the remote's. Other untracked files are left alone.
 - **Push** commits only paths in the state-file list, and only when something changed. `bridges.json` is never committed.
@@ -366,14 +377,20 @@ A state folder that is a git clone is kept in step with its remote by `backend.j
 
 - Triggers: `schedule` daily at 03:00 UTC, and `workflow_dispatch`.
 - `permissions: contents: write`; a `concurrency` group so runs never overlap.
+- Secrets: `BACKEND_REPO` (the **Backend**'s `owner/name`; a secret, so Actions masks it in public logs) and `BACKEND_TOKEN` (a fine-grained token for that repository only, *Contents: Read and write*). Workflows run from a fork's pull request never get them.
 - Steps:
-  1. check out `main`
-  2. check out `publish` into a work folder (create it as an orphan branch if it does not exist)
+  1. stop with `BACKEND_TOKEN or BACKEND_REPO missing` when either secret is empty (an empty repository name would make `actions/checkout` check out this repository)
+  2. check out `main`
   3. set up Node 22
   4. `npm ci`, then `npm test`
-  5. build into the work folder
-  6. upload the raw `repo.json` and the report as artifacts (14-day retention)
-  7. commit and push to `publish` if anything changed
+  5. check out `publish` into a work folder (create it as an orphan branch if it does not exist)
+  6. check out the **Backend** into `./backend` (gitignored), after the tests so the token is not on disk while they run; if that fails, stop with `BACKEND_TOKEN missing or expired`
+  7. build into the work folder with `--state backend`
+  8. upload the raw `repo.json` and the report as artifacts (14-day retention), and nothing from `backend/`
+  9. push the **Backend** with `state-push --state backend`
+  10. only if that succeeded: delete `_state/` from the work folder if it is still there, then commit and push to `publish` if anything changed
+- **The Backend is pushed first.** Otherwise a run could publish new **Variant IDs** that the registry never saved, and the next run would choose different ones. When the **Backend** push succeeds and the `publish` push fails, the next run publishes with the saved IDs.
+- The bot's name and email are set on both repositories.
 - The repo is public, so Actions minutes are free. A job can run at most 6 h. The per-run IPA budget keeps daily runs to minutes.
 - Cloudflare serves the site as a static-assets Worker named `ipa-sources` (Cloudflare recommends Workers over Pages for new Git-connected sites). Workers Builds deploys the `publish` branch on every push: production branch `publish`, preview builds off, no build command, deploy command `npx wrangler deploy`. `deploy/wrangler.jsonc` on `main` (`name`, `compatibility_date`, `assets.directory: ./site`, no `main` script) is copied to the root of `publish` by every build; `name` must match the Worker's name. Custom domain `ipa-sources.aadityajain.dev`. Free plan: 20,000 files, 25 MiB per file.
 
@@ -464,6 +481,7 @@ Watches the `<token>` in `fastsign.dev/d/<token>/<handle>/<file>` links, which c
   - resume after a partial facts store
   - host backoff and the offline stop
 - `publish.yml` runs `npm test` before building, and nothing is published if tests fail. The token monitor runs no tests, deliberately.
+- The workflows are tested from their YAML: for `publish.yml`, the order of the secret check, the **Backend** checkout and the two pushes, and what the run artifact holds.
 - `scripts/sample-ipa-contents.js` is a one-off measurement for [.scratch/ipa-reread](../.scratch/ipa-reread/spec.md) 02, not part of the pipeline: it reads about 50 IPAs from a copy of the facts store and writes `.cache/sample-report.md`. It asks a host for one thing at a time, `ipaReads.delayMs` apart, stops asking a host that answers 403, 429 or 503, and never requests `iTunesMetadata.plist`.
 
 ## Comments

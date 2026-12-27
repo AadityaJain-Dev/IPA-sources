@@ -37,3 +37,10 @@ Docs, now that the **Backend** is in use (roadmap decision 12; these moved here 
 - `npm test` passes. The manual run is in step 06.
 
 ## Comments
+
+> *Built by an agent on 2026-12-27.*
+
+- Also edited, beyond the list above: `README.md` (it described `_state/` on `publish`; the roadmap's shared-files table gives it to this step) and a comment in `deploy/wrangler.jsonc`.
+- The **Backend** is checked out after `npm ci` and the tests, so the token is not on disk while they run, and with `ref: main`.
+- Until step 05, `seed:upload` would put `_state/` back on `publish`. The docs say not to run it; the command itself is unchanged.
+- For step 06: GitHub cannot run a disabled workflow by hand, so enable it again before the manual run. On Windows PowerShell, don't pipe `git archive` into `tar` (the pipe corrupts binary data); write the archive to a file with `-o`, outside this repository.

@@ -162,6 +162,8 @@ vite.config.ts.timestamp-*
 # Local seed-run state and the publish-branch work folder
 .cache/
 /publish/
+# A clone of the Backend (the workflow checks it out here); its contents never enter this repository
+/backend/
 /report.md
 # Agent-written PR title and description for the maintainer (never committed)
 /PR.md

@@ -1,5 +1,6 @@
 # Daily: fetch Alan's Gigantic Repo, read new IPAs (up to the per-run limit), rebuild every Source File
 # and push the result to the `publish` branch. Cloudflare Workers Builds deploys its `site/` folder on every push to it.
+# The state the run collects lives in a private repository, the Backend, named by the secret BACKEND_REPO.
 # See docs/design.md "Workflow".
 name: Publish sources
 
@@ -20,6 +21,16 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 180
     steps:
+      - name: Check the Backend secrets
+        env:
+          BACKEND_REPO: ${{ secrets.BACKEND_REPO }}
+          BACKEND_TOKEN: ${{ secrets.BACKEND_TOKEN }}
+        run: |
+          if [ -z "$BACKEND_REPO" ] || [ -z "$BACKEND_TOKEN" ]; then
+            echo "::error::BACKEND_TOKEN or BACKEND_REPO missing"
+            exit 1
+          fi
+
       - name: Check out main
         uses: actions/checkout@v4
 
@@ -46,8 +57,24 @@ jobs:
             git -C publish rm -r -f -q .
           fi
 
+      # After npm ci and the tests, so the token is not on disk while they run.
+      - name: Check out the Backend into ./backend
+        id: backend
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ secrets.BACKEND_REPO }}
+          token: ${{ secrets.BACKEND_TOKEN }}
+          ref: main
+          path: backend
+
+      - name: Explain a failed Backend checkout
+        if: failure() && steps.backend.outcome == 'failure'
+        run: |
+          echo "::error::BACKEND_TOKEN missing or expired"
+          exit 1
+
       - name: Build
-        run: node src/cli.js build --out publish --report report.md --save-aggregate repo.json
+        run: node src/cli.js build --out publish --state backend --report report.md --save-aggregate repo.json
 
       - name: Run report
         if: always()
@@ -66,11 +93,19 @@ jobs:
           retention-days: 14
           if-no-files-found: ignore
 
+      # The Backend goes first: publishing Variant IDs the registry never saved would change them on the next run.
+      - name: Save the state to the Backend
+        run: |
+          git -C backend config user.name 'github-actions[bot]'
+          git -C backend config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          node src/cli.js state-push --state backend
+
       - name: Commit and push
         working-directory: publish
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm -r -q --ignore-unmatch _state
           git add -A
           if git diff --cached --quiet; then
             echo "Nothing changed."
