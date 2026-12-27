@@ -96,6 +96,8 @@ test('a Developer Source whose Entries left the Aggregate Repo keeps its Source 
     aggregate: { entries: withoutUTM.apps.length },
     sources: [{ slug: 'github-utmapp', name: 'osy', kind: 'developer' }],
   }));
+  mkdirSync(join(out, '_state'));
+  writeFileSync(join(out, '_state', 'variants.json'), JSON.stringify({ version: 1, sources: {} }));
   const fetch = async (url, init) => (url === config.aggregateURL ? new Response(JSON.stringify(withoutUTM), { status: 200 }) : network()(url, init));
   await runBuild({ config, out, sourcesFile, fetch, clock: fakeClock(), budget: 0 });
   const utm = JSON.parse(readFileSync(join(out, 'site', 'sources', 'github-utmapp.json'), 'utf8'));
