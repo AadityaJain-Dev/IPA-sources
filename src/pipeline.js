@@ -12,6 +12,7 @@ import { createIpaReader } from './ipa-reader.js';
 import { inspect, realClock, hostKey } from './inspector.js';
 import { createHostRules } from './polite-fetch.js';
 import { runPasses } from './passes.js';
+import { settingsBundlesPass } from './settings-pass.js';
 import { loadHostState, saveHostState, internetCheck, HOSTS_FILE } from './host-state.js';
 import { loadRegistry, saveRegistry, groupVariants, validateOverrides, resolveEntry } from './variants.js';
 import { buildSourceFile } from './source-file.js';
@@ -26,7 +27,9 @@ const LEGACY_SITE_FILES = ['index.html', 'index.json', 'sources'];
 export const REGISTRY_FILE = 'variants.json';
 export { HOSTS_FILE };
 /** The passes over distinct things many IPAs share (src/passes.js). Each step that builds one adds it here. */
-export const PASSES = Object.freeze([]);
+export const PASSES = Object.freeze([
+  settingsBundlesPass,
+]);
 const ICONS_DIR = fileURLToPath(new URL('../icons', import.meta.url));
 
 /**

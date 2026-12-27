@@ -152,7 +152,7 @@ Per download URL:
    - **Extensions**: `Payload/*.app/PlugIns/*.appex` and `Payload/*.app/Extensions/*.appex`. Record the count and names.
    - **Injected libraries** (`libraries`, which the **Fingerprint** uses): `Payload/*.app/*.dylib` and `Payload/*.app/Frameworks/*.dylib`, excluding `libswift*`.
    - `frameworks`: the names of `Payload/*.app/Frameworks/*.framework`. `bundles`: the names of the `*.bundle` folders directly in the app folder.
-   - `tweakFiles`: the **Tweak Files**, each as its `path` inside the app folder, `crc32` and uncompressed `size`. These are every `.dylib` anywhere in the app except `libswift*`, and, from a tweak's own bundle, `Root.plist` and the `.strings` files in `en.lproj` or `Base.lproj`. A tweak's own bundle is any `*.bundle` that holds a `Root.plist` or has the name of one of those `.dylib` files (`YTLite.dylib` and `YTLite.bundle`, ignoring case). Apple's `Settings.bundle` and anything inside a `.framework` never count. Framework and resource bundles, and bundle `Info.plist` files, are left out, so the store stays small. An SDK's bundle that holds a `Root.plist` cannot be told apart and counts.
+   - `tweakFiles`: the **Tweak Files**, each as its `path` inside the app folder, `crc32` and uncompressed `size`. These are every `.dylib` anywhere in the app except `libswift*`, and, from a tweak's own bundle, `Root.plist` and the `.strings` files in `en.lproj` or `Base.lproj`. A tweak's own bundle is any `*.bundle` that holds a `Root.plist` or has the name of one of those `.dylib` files (`YTLite.dylib` and `YTLite.bundle`, ignoring case). Apple's `Settings.bundle` and anything inside a `.framework` never count. Framework and resource bundles, and bundle `Info.plist` files, are left out, so the store stays small. An SDK's bundle that holds a `Root.plist` cannot be told apart here and counts; the *Settings bundles pass* leaves it out for a build with no tweak library.
    - `hasITunesMetadata`: whether `iTunesMetadata.plist` is at the zip's root (see *App Store facts* for the read).
    - `packedAt`: the newest file time in the whole list, as local time with no zone (`YYYY-MM-DDTHH:MM:SS`, 2-second steps). `null` when every date is zero, 1980-01-01 or not a real date.
    - The list comes from a third party, so `frameworks`, `bundles` and `tweakFiles` each keep at most 1,000 items, and a name or path over 1,024 characters is left out. Real IPAs are far below this.
@@ -224,7 +224,7 @@ A build counts as verified only when its Info.plist was read (the IPA gave a bun
 
 ### Passes
 
-Some things are shared by many IPAs: a tweak's library, a settings bundle, an app's extensions and icon. A **pass** reads each distinct one once, by its key, not once per IPA. The passes run one after another, after the IPA reads, in `build` and `seed` (`src/passes.js`). No pass is built yet; [.scratch/ipa-reread](../.scratch/ipa-reread/spec.md) 13–16 add one each to `PASSES` in `pipeline.js`.
+Some things are shared by many IPAs: a tweak's library, a settings bundle, an app's extensions and icon. A **pass** reads each distinct one once, by its key, not once per IPA. The passes run one after another, after the IPA reads, in `build` and `seed` (`src/passes.js`). Each is listed in `PASSES` in `pipeline.js`. Built so far: the *Settings bundles pass*; [.scratch/ipa-reread](../.scratch/ipa-reread/spec.md) 13, 15 and 16 add one each.
 
 A pass declares:
 
@@ -250,6 +250,18 @@ One record per key: `{ "key": …, "status": "ok", "checkedAt": …, <the pass's
 - A `.jsonl` store is one record per line; a `.json` store is one object keyed by key. Both are sorted by key.
 - Records are appended as they are read, so a crash loses at most one, and the file is compacted at the end of the pass. A `.json` file cannot be appended to, so its new records go to `<file>.journal` first; whatever a crashed run left there is read with the store and folded in at the next open.
 - Nothing removes a record.
+
+#### Settings bundles pass
+
+`settingsBundles` (`src/settings-pass.js`, store `settings-bundles.jsonl`) reads the setting names of each distinct **Settings Bundle** and keeps them as its record's `features`. The **Facts Summary** does not show them yet.
+
+- **Which builds.** Only a build with a tweak library: one in `libraries`. An app's SDK can ship a bundle with a `Root.plist` that looks like a tweak's (`ALBBAdress.bundle`, in an untweaked build of the 50-IPA sample), so without a library there are no Features, whatever the bundles hold. `settingsBundlesOf(facts, ignoredLibraries)` gives the bundles that count for a build, and whatever shows Features asks it with `config.ignoredLibraries`, which are no tweak. The pass itself asks without them, so it may read a bundle that no build shows. A tweaked build of an app that has such an SDK bundle cannot be told apart, and gets its names too.
+- **Which bundles.** The `*.bundle` folders that `tweakFiles` holds a `Root.plist` or an English `.strings` file of. The English files are those in `en.lproj`, or in `Base.lproj` when there is no `en.lproj`.
+- **Key.** The `crc32:size` of the bundle's `Root.plist`; without one, the `crc32:size` of each English `.strings` file, in path order, joined with commas. So a bundle whose `Root.plist` is unchanged is not read again when only its strings change.
+- **Reading.** At most the first 16 English `.strings` files (one over 1 MiB is not downloaded), and the `Root.plist` (at most 1 MiB). With a `Root.plist` the names come from `settingsLabels`, otherwise from `featureLabelsFromStrings` (see *Code and tests*).
+- **Child panes.** An item whose `cell` or `Type` is `PSLinkCell` or `PSChildPaneSpecifier` opens the plists in the same bundle that any of its values names, with or without `.plist`. Their items follow those of `Root.plist`, breadth first, at most 3 panes deep and 20 in all. A pane that is over 1 MiB or is no plist is left out.
+- **Failures.** A `Root.plist` that is no plist, or a `Root.plist` or strings file whose size or CRC32 is no longer what the facts list, fails the key, so names are never stored under another file's key. Any other failed request fails it too and it is retried.
+- A key takes a request for each file read, though the delay between requests counts it as one.
 
 ### Budget and politeness
 
@@ -592,8 +604,8 @@ The one setting kept out of it is `BACKEND_REPO`, which is secret (see *Local se
   - app icon converter (`cgbi.js`): turns Apple's altered CgBI PNG into a standard PNG and returns a standard PNG as is. Anything else gives `null`: a broken file, one over 1024×1024 or 4 MB (read or written), or an interlaced or non-RGB(A) 8-bit CgBI. Each row keeps its PNG filter type, so the result is about as small as the input. Not wired in yet
   - extension point labels (`extension-points.js`: what each app extension is, from its extension point identifier, and one line that lists a build's extensions)
   - App Store facts from `iTunesMetadata.plist` (`itunes-metadata.js`, not read by the inspector yet). The file also holds the downloader's Apple ID, name and purchase details, so it is read through an allowlist: `itemId`, `softwareVersionBundleId`, `itemName`, `artistName`, `artistId`, `genre`, `genreId`, `subgenres` (`{ genreId, genre }`, in the plist's order, at most 16) and `releaseDate`. Every key is present, `null` when missing or of the wrong type (a string of digits counts as a number; a string over 256 characters is `null`). Apple's genre names are kept as they are. A file that is broken, not a dictionary or over 128 KiB gives `null`, and no error is raised
-  - strings file reader (`strings-file.js`, not yet used by the pipeline): a `.strings` file as keys and text, in the file's order. It reads old-style `"key" = "value";` in UTF-8 or UTF-16 (with or without a BOM), with comments and escapes, and XML or binary plists through the plist reader. A file over 1 MiB or a broken plist gives nothing; a key over 256 characters or a value over 1,000 is left out; at most 5,000 entries are kept. In an old-style file, a string or comment that never closes ends the reading
-  - **Settings Bundle** feature names (`settings-bundle.js`, not yet used by the pipeline):
+  - strings file reader (`strings-file.js`, used by the settings bundles pass): a `.strings` file as keys and text, in the file's order. It reads old-style `"key" = "value";` in UTF-8 or UTF-16 (with or without a BOM), with comments and escapes, and XML or binary plists through the plist reader. A file over 1 MiB or a broken plist gives nothing; a key over 256 characters or a value over 1,000 is left out; at most 5,000 entries are kept. In an old-style file, a string or comment that never closes ends the reading
+  - **Settings Bundle** feature names (`settings-bundle.js`, used by the settings bundles pass):
     - with a `Root.plist` (`settingsLabels`): the `label` of each item, translated through the English strings when the label is a key there; a label with no translation is shown as written. Group titles (`PSGroupCell`) are left out
     - without one (`featureLabelsFromStrings`): the English values of at most 6 words that do not end in `.`, `?`, `!` or `…`, hold no format placeholder (`%@`, `%d`) or link, are on one line and are not a common interface word (`OK`, `Cancel`, `Settings`, `Error`…, listed in the module)
     - in both, each name is one line without control characters or a closing colon, at most 80 characters. Blanks, bare keys (one word with an underscore, such as `HIDE_SHORTS`) and repeats (ignoring case) are left out, and at most 300 names are kept, in the file's order
@@ -618,6 +630,7 @@ The one setting kept out of it is `BACKEND_REPO`, which is secret (see *Local se
   - the index page (its HTML, and filtering, sorting and the URL hash)
   - IPA inspector with backoff (network behind an injectable fetch); its queue loop (`runByHost`) also runs the passes
   - the pass runner (`passes.js`) and the pass stores (`pass-store.js`), tested with a fake pass
+  - the settings bundles pass (`settings-pass.js`)
   - token monitor: `token-probe.js` (reads the token, probes the old one, builds the log entry; fetch injected) and `token-log.js` (the log file and one check run)
   - the state-file list and merge rules (`state-files.js`) and the git sync of a state folder (`backend.js`), tested against local bare repositories
   - the seed commands' merge into and out of the **Backend** (`seed-upload.js`), tested the same way
@@ -650,6 +663,7 @@ The one setting kept out of it is `BACKEND_REPO`, which is secret (see *Local se
   - a binary plist
   - hostile plists: shared references, loops, deep nesting, impossible counts and unclosed XML, each refused at once
   - `.strings` files in every encoding, and the feature names taken from a `Root.plist` or from the strings alone
+  - the settings bundles pass: which builds and bundles count (the SDK bundle included), the keys, child panes and their caps, and a changed or broken file
   - resume after a partial facts store
   - the facts store's 16 files, and the move from the old single file
   - archiving records no published **Entry** points to, and taking them back
