@@ -1,6 +1,7 @@
 // Reads one IPA's facts over HTTP with range requests: size, date, file list, Info.plist (spec "IPA inspection").
 // The IPA is untrusted: it is only parsed, and every read is capped in size.
 import { findCentralDirectory, parseCentralDirectoryLenient, findLocalHeader, localFileRange, readLocalFile, inflateEntry, shownName, MAX_ENTRY_BYTES, TAIL_BYTES, ZipError, ZipNeedMoreError } from './zip.js';
+import { parseAppStore, MAX_PLIST_BYTES } from './itunes-metadata.js';
 
 const LOCAL_HEADER = 0x04034b50;
 const COMPRESSION_NAMES = { 12: 'bzip2', 14: 'LZMA', 93: 'Zstandard', 95: 'XZ', 98: 'PPMd' };
@@ -54,6 +55,19 @@ export function parseRetryAfter(value, now = Date.now()) {
   if (/^\d+$/.test(value.trim())) return Number(value.trim()) * 1000;
   const date = Date.parse(value);
   return Number.isNaN(date) ? null : Math.max(0, date - now);
+}
+
+/**
+ * The record's `appStore`, from an opened IPA's iTunesMetadata.plist: null when the file is broken or over the
+ * cap. The file holds the downloader's Apple ID, so its bytes go only to parseAppStore, which keeps an allowlist.
+ */
+async function readAppStore(ipa) {
+  try {
+    return parseAppStore(await ipa.readZipEntry('iTunesMetadata.plist', { maxCompressed: MAX_PLIST_BYTES, maxBytes: MAX_PLIST_BYTES }));
+  } catch (error) {
+    if (!(error instanceof FileError)) throw error;
+    return null;
+  }
 }
 
 function classifyStatus(response, what, now) {
@@ -266,7 +280,8 @@ export function createIpaReader({ fetch = globalThis.fetch, userAgent, timeoutMs
       throw new FileError(error.message);
     }
     const { appFolder, infoPlist: entry, ...inList } = contents;
-    const listFacts = { size: totalLength, ...inList, lastModified };
+    const appStore = inList.hasITunesMetadata ? await readAppStore(ipa) : null;
+    const listFacts = { size: totalLength, ...inList, lastModified, appStore };
     // What only Info.plist can say is null when it was not read.
     const noPlist = {
       ...listFacts,

@@ -117,7 +117,7 @@ Per download URL:
    - **Injected libraries** (`libraries`, which the **Fingerprint** uses): `Payload/*.app/*.dylib` and `Payload/*.app/Frameworks/*.dylib`, excluding `libswift*`.
    - `frameworks`: the names of `Payload/*.app/Frameworks/*.framework`. `bundles`: the names of the `*.bundle` folders directly in the app folder.
    - `tweakFiles`: the **Tweak Files**, each as its `path` inside the app folder, `crc32` and uncompressed `size`. These are every `.dylib` anywhere in the app except `libswift*`, and, from a tweak's own bundle, `Root.plist` and the `.strings` files in `en.lproj` or `Base.lproj`. A tweak's own bundle is any `*.bundle` that holds a `Root.plist` or has the name of one of those `.dylib` files (`YTLite.dylib` and `YTLite.bundle`, ignoring case). Apple's `Settings.bundle` and anything inside a `.framework` never count. Framework and resource bundles, and bundle `Info.plist` files, are left out, so the store stays small. An SDK's bundle that holds a `Root.plist` cannot be told apart and counts.
-   - `hasITunesMetadata`: whether `iTunesMetadata.plist` is at the zip's root (the file is not read here).
+   - `hasITunesMetadata`: whether `iTunesMetadata.plist` is at the zip's root (see *App Store facts* for the read).
    - `packedAt`: the newest file time in the whole list, as local time with no zone (`YYYY-MM-DDTHH:MM:SS`, 2-second steps). `null` when every date is zero, 1980-01-01 or not a real date.
    - The list comes from a third party, so `frameworks`, `bundles` and `tweakFiles` each keep at most 1,000 items, and a name or path over 1,024 characters is left out. Real IPAs are far below this.
 4. Read `Payload/*.app/Info.plist` (4–11 KB) through its local file header, inflate it (raw deflate), and parse it as either XML or binary plist with no dependencies. Take:
@@ -166,6 +166,13 @@ The store used to be the single file `ipa-facts.jsonl` beside it. Whatever opens
 **Unchecked IPAs.** An Info.plist packed with a compression other than stored or deflate (LZMA, method 14: all 44 seen so far come from one TrollStore **Source**) is not read. The record is `ok` with an `unchecked` note and only the facts from the `HEAD` request and the file list. It is not called damaged, and it is not retried.
 
 A build counts as verified only when its Info.plist was read (the IPA gave a bundle ID). Damaged-zip builds without Info.plist and unchecked builds stay unverified for grouping, so no **Variant ID** is pinned from the JSON's bundle ID.
+
+**App Store facts.** Some decrypted IPAs still carry Apple's `iTunesMetadata.plist` at the zip's root, with App Store details. Each record written now has `appStore`, on damaged and unchecked builds too.
+
+- The file is read only when the file list has it (`hasITunesMetadata`), with one `readZipEntry` capped at 128 KB, so an IPA without it costs no extra request.
+- It also holds the downloader's Apple ID, name and purchase details, so only an allowlist is kept (`src/itunes-metadata.js`): `itemId`, `softwareVersionBundleId`, `itemName`, `artistName`, `artistId`, `genre`, `genreId`, `subgenres` (each only `genreId` and `genre`, at most 16, in the plist's order) and `releaseDate`. A key that is missing or of the wrong type is `null`, and so is a string over 256 characters. The file itself is never stored, logged or quoted in an error.
+- `appStore` is `null` when the file is not there, is not a plist dictionary, is over the cap or cannot be unpacked. A host in trouble during the read is not a missing file: it is handled like any other (see the errors table).
+- A version 1 record, `appStore: null` and `genreId: null` all mean "no genre".
 
 **Single files.** Any other file inside an IPA is read with `readZipEntry(name, { maxCompressed, maxBytes, partial })`, on an IPA opened with the reader's `open(url)` (its size and file list).
 
