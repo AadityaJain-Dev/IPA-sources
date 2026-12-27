@@ -42,6 +42,7 @@ export const STATE_FILES = Object.freeze([
   { path: 'bridges.json', rule: 'theirs', seed: { download: true, upload: false } },
   // One `...passStoreRows(…)` per pass, added by the step that builds it.
   ...passStoreRows('tweak-files.jsonl'),
+  ...passStoreRows('settings-bundles.jsonl'),
 ]);
 
 function copyOrRemove(from, to) {

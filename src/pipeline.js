@@ -13,6 +13,7 @@ import { inspect, realClock, hostKey } from './inspector.js';
 import { createHostRules } from './polite-fetch.js';
 import { runPasses } from './passes.js';
 import { tweakFilesPass } from './tweak-files.js';
+import { settingsBundlesPass } from './settings-pass.js';
 import { loadHostState, saveHostState, internetCheck, HOSTS_FILE } from './host-state.js';
 import { loadRegistry, saveRegistry, groupVariants, validateOverrides, resolveEntry } from './variants.js';
 import { buildSourceFile } from './source-file.js';
@@ -29,6 +30,7 @@ export { HOSTS_FILE };
 /** The passes over distinct things many IPAs share (src/passes.js). Each step that builds one adds it here. */
 export const PASSES = Object.freeze([
   tweakFilesPass,
+  settingsBundlesPass,
 ]);
 const ICONS_DIR = fileURLToPath(new URL('../icons', import.meta.url));
 
