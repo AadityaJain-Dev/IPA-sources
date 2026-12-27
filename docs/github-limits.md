@@ -1,6 +1,6 @@
 # GitHub limits that apply here
 
-Read from docs.github.com on 2026-12-22. The repository is public.
+Read from docs.github.com on 2026-12-22. The repository is public. The state is kept in a second, private repository, the **Backend**.
 
 - **Actions minutes**: "GitHub Actions usage is free for standard GitHub-hosted runners in public repositories". No minute cap is stated for public repos.
 - **Job time**: at most 6 hours per job; a job that hits the limit is cancelled.
@@ -13,5 +13,6 @@ Read from docs.github.com on 2026-12-22. The repository is public.
 - **Pages**: no longer used. The site is served by a Cloudflare Worker (limits in the README, "Setting up Cloudflare").
 - **Repository size**: "ideally less than 1 GB, and less than 5 GB is strongly recommended". Files over 50 MiB give a warning, and files over 100 MiB are blocked.
   - The `publish` branch keeps history, so each run's report prints the repository size. If it nears 1 GB, squash the `publish` history.
-  - The facts store (`_state/ipa-facts/`, 8.8 MB for 18,215 IPAs after the seed) is split into 16 files, so none nears the file limit as it grows, and each is written in a stable sorted order so git stores only small daily differences.
+  - A private repository has the same size guidance, so the **Backend** should stay under 1 GB. The run report does not print its size; check it on GitHub.
+  - The facts store (`ipa-facts/` in the **Backend**, 8.8 MB for 18,215 IPAs after the seed) is split into 16 files, so none nears the file limit as it grows, and each is written in a stable sorted order so git stores only small daily differences.
   - A full build's publish folder was 33 MB (33 Source Files, 4,478 apps), well under the limits.

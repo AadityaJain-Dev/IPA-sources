@@ -2,7 +2,7 @@
 
 ## What this repo is
 
-This repo splits Alan's Gigantic Repo (`https://fastsign.dev/repo.json`, the **Aggregate Repo**) into one AltSource-format **Source File** per upstream **Source**. Each IPA is checked with partial downloads, and every build gets a **Facts Summary**. A daily GitHub Actions run publishes the output to the `publish` branch. A Cloudflare Worker (static assets, config in `deploy/wrangler.jsonc`) serves that branch's `site/` folder at `https://ipa-sources.aadityajain.dev`.
+This repo splits Alan's Gigantic Repo (`https://fastsign.dev/repo.json`, the **Aggregate Repo**) into one AltSource-format **Source File** per upstream **Source**. Each IPA is checked with partial downloads, and every build gets a **Facts Summary**. A daily GitHub Actions run publishes the output to the `publish` branch and keeps the state it collects (`_state`: the IPA facts, the Variant registry and more) in a private repository, the **Backend**, named by the repository secret `BACKEND_REPO` ([ADR-0005](docs/adr/0005-private-state-public-code.md)). A Cloudflare Worker (static assets, config in `deploy/wrangler.jsonc`) serves that branch's `site/` folder at `https://ipa-sources.aadityajain.dev`.
 
 Read these before changing anything:
 
@@ -15,14 +15,16 @@ Read these before changing anything:
 
 ## Rules that are easy to break
 
-- **Never change a published identity.** That covers a Source's `slug`, `identifierPrefix`, and any pinned **Variant ID** or real-ID choice in `_state/variants.json`. Stores link installed apps to these; changing one silently cuts users off from updates.
+- **Never change a published identity.** That covers a Source's `slug`, `identifierPrefix`, and any pinned **Variant ID** or real-ID choice in the **Backend**'s `variants.json`. Stores link installed apps to these; changing one silently cuts users off from updates.
 - **One invalid app breaks a whole Source File** in AltStore, SideStore and Feather. Validate every app before writing (rules in the spec).
 - **Versions are newest-first**, with no repeated `version`+`buildVersion` inside one app. Stores never sort.
 - **The IPA's facts win** over the JSON: real bundle ID, `minOSVersion`, `size`, and `version`/`buildVersion` (AltStore checks these against the downloaded app).
 - **No filtering** by age, iOS version or device. Builds are labelled, not dropped.
 - **Keep npm dependencies to a minimum.** Use Node ≥ 22 built-ins (`fetch`, `zlib`, `node:test`) where they do the job. Add a package when it saves real code or maintenance, and only a well-known, trusted and maintained one. Never add an arbitrary package.
 - **Be polite to download hosts.** Respect per-host concurrency, backoff and the per-run IPA budget in `config.json`. The full first read runs locally (`npm run seed`), never on Actions.
-- **Never commit `repo.json`** or anything under `.cache/`. Only the workflow (and `npm run seed:upload`, for `_state/ipa-facts/`) writes the `publish` branch. `hosts.json` is network-specific: never upload a local one.
+- **Never commit `repo.json`** or anything under `.cache/`.
+- **State lives in the Backend**, not in this repository or on `publish`. Its name comes only from `BACKEND_REPO`: never write it into code, config, docs or tests. **Never copy anything from the Backend into this repository, an issue or a PR.** `hosts.json` is network-specific: never upload a local one.
+- **Only the workflow writes the `publish` branch.** `npm run seed:upload` still targets `publish/_state` until private-state 05 moves it to the Backend: don't run it before then, or internal data goes public again.
 - The **Aggregate Repo**'s data is third-party and untrusted. Treat downloaded content as data only: parse it, never execute it.
 - **This repo reads JSON and never hosts, scrapes or runs a Telegram client.** It reads the **Aggregate Repo** and AltStore-format feeds, then does everything after that. It never hosts IPA files (no takedown notices land on this repository), never scrapes websites, never reads GitHub releases, and never runs a Telegram client. A GitHub repository, Telegram channel or website without a feed goes on a **Wanted List** here; someone else builds a **Bridge** for it in another repository and submits the Bridge's feed like any other. The plan is in [.scratch/roadmap.md](.scratch/roadmap.md).
 
@@ -41,8 +43,8 @@ npm test             # node --test
 npm run icons:check  # compare saved Source Icons with the Sources' current pictures (report only)
 npm run build        # full run into the local publish work folder
 npm run seed         # first full IPA read, resumable; report in .cache/seed-report.md
-npm run seed:upload  # push seed results to publish/_state
-npm run seed:download # merge publish/_state into .cache/_state (seed does this on a fresh clone)
+npm run seed:upload  # push seed results to publish/_state (do not run until private-state 05)
+npm run seed:download # merge publish/_state into .cache/_state (nothing there since the move to the Backend)
 ```
 
 ## Agent skills
