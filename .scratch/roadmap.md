@@ -89,7 +89,7 @@ Everything below has no open blocker. Each item is one agent; check the shared-f
 - none: the re-read ran on 2026-12-28, and step 20 is on hold
 
 **Agents, Track A, when there is room:**
-- entry-archive 02, per-source-files 01, contributing 07
+- entry-archive 02, per-source-files 01, contributing 07, shared-bundle-ids 01
 
 **You (the maintainer):**
 - Finish ipa-reread 17: the run is done (2026-12-28). Post its numbers and decide the parked items.
@@ -104,11 +104,12 @@ Two agents editing the same file at the same time will conflict. Run these one a
 | File | Touched by |
 | --- | --- |
 | `src/cli.js` | private-state 05; ipa-reread 12; per-source-files 01; entry-archive 03 |
-| `src/pipeline.js` | ipa-reread 12; per-source-files 01; source-categories 01; entry-archive 02, 03; collect-step 03–05; feed-collector 02; leave-aggregate-repo 01, 02; contributing 06 |
+| `src/pipeline.js` | ipa-reread 12; per-source-files 01; source-categories 01; entry-archive 02, 03; collect-step 03–05; feed-collector 02; leave-aggregate-repo 01, 02; contributing 06; shared-bundle-ids 01 |
 | `src/collect.js` (new) | collect-step 03–05; feed-collector 02; leave-aggregate-repo 01 |
 | `src/state-files.js` | ipa-reread 21; private-state 07; ipa-reread 12–16; entry-archive 03; collect-step 05; feed-collector 04; leave-aggregate-repo 02 |
-| `src/source-file.js` | ipa-reread 01, 16, 18; source-categories 01 |
-| `src/site.js` (report, `index.json`) | source-categories 01; collect-step 05; entry-archive 02; leave-aggregate-repo 02; contributing 06 |
+| `src/source-file.js` | ipa-reread 01, 16, 18; source-categories 01; shared-bundle-ids 01 |
+| `src/icon-pass.js` | shared-bundle-ids 01 |
+| `src/site.js` (report, `index.json`) | source-categories 01; collect-step 05; entry-archive 02; leave-aggregate-repo 02; contributing 06; shared-bundle-ids 01 |
 | `src/facts-store.js` | ipa-reread 04, 21; private-state 07 |
 | `src/zip.js`, `src/ipa-reader.js` | ipa-reread 04; `ipa-reader.js` also 10, 11 |
 | `src/inspector.js`, `src/limited-fetch.js` | collect-step 06; ipa-reread 12 |
