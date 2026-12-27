@@ -448,5 +448,6 @@ Watches the `<token>` in `fastsign.dev/d/<token>/<handle>/<file>` links, which c
   - resume after a partial facts store
   - host backoff and the offline stop
 - `publish.yml` runs `npm test` before building, and nothing is published if tests fail. The token monitor runs no tests, deliberately.
+- `scripts/sample-ipa-contents.js` is a one-off measurement for [.scratch/ipa-reread](../.scratch/ipa-reread/spec.md) 02, not part of the pipeline: it reads about 50 IPAs from a copy of the facts store and writes `.cache/sample-report.md`. It asks a host for one thing at a time, `ipaReads.delayMs` apart, stops asking a host that answers 403, 429 or 503, and never requests `iTunesMetadata.plist`.
 
 ## Comments
