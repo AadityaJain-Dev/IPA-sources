@@ -112,8 +112,8 @@ One file at the root of `main` (decisions 2 and 3):
 
 | # | Step | Blocked by | Status |
 | --- | --- | --- | --- |
-| 01 | [ADR-0004 and the new terms](issues/01-adr-and-glossary.md) | nothing | ready-for-agent |
-| 02 | [feeds.json and the slug rules](issues/02-feeds-file.md) | nothing | ready-for-agent |
+| 01 | ADR-0004 and the new terms | nothing | done 2026-12-27 ([closed](../closed.md)) |
+| 02 | feeds.json and the slug rules | nothing | done 2026-12-27 ([closed](../closed.md)) |
 | 03 | [The Aggregate Repo as the first Collector](issues/03-aggregate-collector.md) | entry-archive/02 | ready-for-agent |
 | 04 | [Merge by Facts key, sourceSlug, and Sources named by feeds](issues/04-merge-and-source-slug.md) | 02, 03 | ready-for-agent |
 | 05 | [Per-input failures and upstreams.json](issues/05-per-upstream-failures.md) | 04, private-state/03 | ready-for-agent |

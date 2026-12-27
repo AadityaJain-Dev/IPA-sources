@@ -47,6 +47,16 @@ Tickets deleted once merged; the behaviour is in [docs/design.md](../docs/design
 - **ipa-reread 10 and 11**: each read keeps `main` (the first 32 KB of the main program) and `appStore` (allowlisted `iTunesMetadata.plist` keys, no personal data). `FACTS_VERSION` is now 2.
 - **collect-step 06**: one set of host rules in `src/polite-fetch.js`, used by inspection and by the new `get` that feeds will use.
 
+## Built in wave 4 (2026-12-27)
+
+Tickets deleted once merged; the behaviour is in [docs/design.md](../docs/design.md).
+
+- **ipa-reread 12**: the pass runner (`src/passes.js`): each distinct key read once, sharing the IPA reads' host queues and backoff, with pass stores merged by the `newer` rule. No pass is registered yet.
+- **collect-step 01**: ADR-0004 (read-only JSON) and the glossary terms **Backend**, **Bridge**, **Collector**, **Upstream**, **Wanted List**.
+- **collect-step 02**: `feeds.json` (empty) and `src/feeds.js` with the slug rules; nothing reads feeds yet.
+- **feed-collector 01**: `parseFeed` turns one AltStore feed (both shapes) into **Entries** and counted skips, never quoting the feed.
+- **entry-archive 01**: the **Entry** archive store, `entry-archive/` in 16 files keyed by **Facts key**, with its own `entries` merge rule; nothing publishes from it yet.
+
 ## Dropped in triage (2026-12-27)
 
 Removed when every spec was triaged; the decisions are in the [roadmap](roadmap.md) *Triage decisions*.

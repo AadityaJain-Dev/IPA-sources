@@ -87,7 +87,7 @@ Private feeds are read from `bridges.json` in the **Backend**.
 
 | # | Step | Blocked by | Status |
 | --- | --- | --- | --- |
-| 01 | [Parse both feed shapes into Entries](issues/01-feed-parser.md) | nothing | ready-for-agent |
+| 01 | Parse both feed shapes into Entries | nothing | done 2026-12-27 ([closed](../closed.md)) |
 | 02 | [The Feed Collector](issues/02-feed-collector.md) | 01, collect-step/05, collect-step/06 | ready-for-agent |
 | 03 | [Measure, then add the four feeds with gaps](issues/03-gap-feeds.md) | 02 | ready-for-agent |
 | 04 | [Private feeds from the Backend's bridges.json](issues/04-private-feeds.md) | 02, private-state/04 | ready-for-agent |

@@ -14,7 +14,7 @@ This repository reads JSON (the **Aggregate Repo** and AltStore-format feeds) an
 
 ## Terms these specs use before the glossary has them
 
-The glossary is updated when the first of these is built (step [collect-step/01](collect-step/issues/01-adr-and-glossary.md)), not before.
+The glossary is updated when the first of these is built (collect-step/01, done 2026-12-27), not before.
 
 - **Upstream**: a place **Entries** come from: the **Aggregate Repo** or an AltStore-format feed listed in `feeds.json`. _Avoid_: source (that is who published the **Entry**).
 - **Collector**: code that reads one kind of **Upstream** and returns **Entries** in the **Aggregate Repo**'s shape. There are two: the **Aggregate Repo** and feeds.
@@ -86,10 +86,10 @@ contributing 07 Wanted Lists (now) ─┬─> 01 guides (+ collect-step 02) ─�
 Everything below has no open blocker. Each item is one agent; check the shared-files table before running two agents on the same file.
 
 **Agents, Track B first:**
-- ipa-reread: 12 (the distinct-key pass runner); then 13–16 (the passes) once it lands
+- ipa-reread: 13 (tweak files), 14 (settings bundles), 15 (extension types), 16 (app icons), all plugging into the pass runner; then 18 (Facts Summary with the new facts)
 
 **Agents, Track A, when there is room:**
-- per-source-files 01, entry-archive 01, collect-step 01 and 02, feed-collector 01, contributing 07
+- entry-archive 02, per-source-files 01, contributing 07
 
 **You (the maintainer):**
 - The seed now works through the **Backend** (`BACKEND_REPO` in `.env`); hold the re-read (ipa-reread 17) until 13–16 land.
