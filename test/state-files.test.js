@@ -33,7 +33,8 @@ test('the list names every state file with its merge rule and what the seed move
   assert.deepEqual(
     STATE_FILES.map(({ path, rule, seed }) => [path, rule, seed.download, seed.upload]),
     [
-      ['ipa-facts.jsonl', 'facts', true, true],
+      ['ipa-facts/', 'facts', true, true],
+      ['ipa-facts.jsonl', 'retired', false, false],
       ['variants.json', 'registry', false, false],
       ['hosts.json', 'ours', false, false],
       ['avatars/', 'ours', false, false],
@@ -51,6 +52,8 @@ test('ours keeps the writer\'s copy and theirs the remote\'s, a missing file inc
   assert.equal(merge('ours', { theirs: 'remote' }), null);
   assert.equal(merge('theirs', { ours: 'mine', theirs: 'remote' }), 'remote');
   assert.equal(merge('theirs', { ours: 'mine' }), null);
+  assert.equal(merge('retired', { ours: 'mine', theirs: 'remote' }), 'remote', 'a retired file another writer changed is kept');
+  assert.equal(merge('retired', { base: 'was', theirs: 'remote' }), 'remote');
 });
 
 test('facts: records are combined, with pickRecord for one both writers changed', () => {

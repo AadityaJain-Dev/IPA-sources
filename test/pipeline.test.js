@@ -1,13 +1,14 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, readFileSync, readdirSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
+import { mkdtempSync, readFileSync, readdirSync, writeFileSync, existsSync, mkdirSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { execFileSync } from 'node:child_process';
 import { validateConfig } from '../src/config.js';
 import { runBuild, runSeed, mergeFacts, neverAttempted, ipaURLs } from '../src/pipeline.js';
 import { seedUpload, seedDownload, SeedUploadError } from '../src/seed-upload.js';
-import { readFactsFile } from '../src/facts-store.js';
+import { openFactsStore, readFacts } from '../src/facts-store.js';
+import { storeLines } from './helpers/facts.js';
 import { tilePNG } from '../src/icons.js';
 import { fakeFetch, fakeClock, makeIpa } from './helpers/fake-host.js';
 
@@ -58,7 +59,7 @@ test('build writes the whole publish tree, and a second run keeps every ID', asy
   assert.equal(utm.website, 'https://github.com/utmapp');
   assert.deepEqual(first.index.sources.slice(-2).map((s) => [s.slug, s.kind]), [['github-utmapp', 'developer'], ['unclassified', 'mixed']]);
   assert.match(first.report, /Developer Sources: 1, new this run: osy \(utmapp\)/);
-  for (const name of ['site/index.json', 'site/index.html', '_state/ipa-facts.jsonl', '_state/variants.json']) assert.ok(existsSync(join(out, name)), name);
+  for (const name of ['site/index.json', 'site/index.html', '_state/ipa-facts', '_state/variants.json']) assert.ok(existsSync(join(out, name)), name);
   for (const name of ['app.js', 'logic.js', 'favicon.svg']) assert.ok(existsSync(join(out, 'site', name)), name);
   const styles = readFileSync(join(out, 'site', 'styles.css'), 'utf8');
   assert.match(styles, /\.pill-green/, 'the stylesheet is compiled');
@@ -74,8 +75,11 @@ test('build writes the whole publish tree, and a second run keeps every ID', asy
   assert.equal(first.run.inspection.failed, 1);
   assert.match(first.report, /HTTP 404/);
   assert.equal(first.index.aggregate.entries, fixture.apps.length);
-  const facts = readFileSync(join(out, '_state/ipa-facts.jsonl'), 'utf8').trim().split('\n').map((l) => JSON.parse(l).url);
-  assert.deepEqual(facts, [...facts].sort(), 'facts store is compacted and sorted');
+  for (const name of readdirSync(join(out, '_state/ipa-facts'))) {
+    const urls = readFileSync(join(out, '_state/ipa-facts', name), 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l).url);
+    assert.deepEqual(urls, [...urls].sort(), `facts store is compacted and sorted: ${name}`);
+  }
+  assert.equal(storeLines(join(out, '_state/ipa-facts')).length, fixture.apps.length);
 
   const allIDs = () => readdirSync(join(out, 'site', 'sources')).flatMap((f) => JSON.parse(readFileSync(join(out, 'site', 'sources', f), 'utf8')).apps.map((a) => a.bundleIdentifier)).sort();
   const before = allIDs();
@@ -210,14 +214,16 @@ test('seed then seed-upload pushes the facts store to a new publish branch, merg
   assert.equal(summary.totals.neverTried, 0);
   assert.equal(summary.totals.problems.length, 1);
   assert.ok(existsSync(join(stateDir, 'hosts.json')));
-  assert.equal(neverAttempted(fixture.apps, readFactsFile(join(stateDir, 'ipa-facts.jsonl'))).length, 0);
+  assert.equal(neverAttempted(fixture.apps, readFacts(join(stateDir, 'ipa-facts'))).length, 0);
 
   const first = seedUpload({ repoDir: repo, stateDir, aggregateFile, env });
   assert.equal(first.pushed, true);
-  const published = git(['show', 'origin/publish:_state/ipa-facts.jsonl'], repo);
-  assert.equal(published.split('\n').length, fixture.apps.length);
+  const publishedFiles = git(['ls-tree', '--name-only', 'origin/publish:_state/ipa-facts'], repo).split('\n');
+  assert.equal(publishedFiles.length, 16);
+  const published = publishedFiles.flatMap((name) => git(['show', `origin/publish:_state/ipa-facts/${name}`], repo).split('\n').filter(Boolean));
+  assert.equal(published.length, fixture.apps.length);
   assert.equal(git(['ls-tree', '--name-only', 'origin/publish'], repo), '_state', 'the publish branch holds only _state');
-  assert.equal(git(['ls-tree', '--name-only', 'origin/publish:_state'], repo), 'ipa-facts.jsonl', 'hosts.json stays local');
+  assert.equal(git(['ls-tree', '--name-only', 'origin/publish:_state'], repo), 'ipa-facts', 'hosts.json stays local');
   assert.equal(git(['branch', '--list', 'publish*'], repo), '', 'no leftover local branch');
   assert.equal(seedUpload({ repoDir: repo, stateDir, aggregateFile, env }).pushed, false, 'nothing new to push');
 
@@ -226,14 +232,20 @@ test('seed then seed-upload pushes the facts store to a new publish branch, merg
   git(['clone', '-q', remote, clone], root);
   const cloneState = join(clone, '.cache', '_state');
   assert.deepEqual(seedDownload({ repoDir: clone, stateDir: cloneState, env }), { downloaded: fixture.apps.length, records: fixture.apps.length });
-  assert.equal(readFactsFile(join(cloneState, 'ipa-facts.jsonl')).size, fixture.apps.length);
+  assert.equal(readFacts(join(cloneState, 'ipa-facts')).size, fixture.apps.length);
+  rmSync(join(cloneState, 'ipa-facts'), { recursive: true });
   writeFileSync(join(cloneState, 'ipa-facts.jsonl'), `${JSON.stringify({ url: 'https://example.com/new.ipa', status: 'ok' })}\n`);
   assert.equal(seedDownload({ repoDir: clone, stateDir: cloneState, env }).records, fixture.apps.length + 1);
   assert.equal(seedDownload({ repoDir: clone, stateDir: cloneState, env, branch: 'missing' }).downloaded, 0);
 
-  writeFileSync(join(stateDir, 'ipa-facts.jsonl'), '');
-  assert.throws(() => seedUpload({ repoDir: repo, stateDir, aggregateFile, env }), SeedUploadError);
+  // An old single file, not yet moved into the folder, is not uploaded.
+  rmSync(join(stateDir, 'ipa-facts'), { recursive: true });
   writeFileSync(join(stateDir, 'ipa-facts.jsonl'), `${JSON.stringify({ url: fixture.apps[0].downloadURL, status: 'ok' })}\n`);
+  assert.throws(() => seedUpload({ repoDir: repo, stateDir, aggregateFile, env }), /Run "npm run seed" once first/);
+  assert.ok(existsSync(join(stateDir, 'ipa-facts.jsonl')), 'and is left as it is');
+  rmSync(join(stateDir, 'ipa-facts.jsonl'));
+  assert.throws(() => seedUpload({ repoDir: repo, stateDir, aggregateFile, env }), SeedUploadError);
+  openFactsStore(join(stateDir, 'ipa-facts')).append({ url: fixture.apps[0].downloadURL, status: 'ok' });
   assert.throws(() => seedUpload({ repoDir: repo, stateDir, aggregateFile, env }), /never attempted/);
 });
 

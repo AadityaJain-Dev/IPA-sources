@@ -5,7 +5,7 @@ import { mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { validateConfig } from '../src/config.js';
-import { FACTS_VERSION, factsVersionOf, openFactsStore, readFactsFile, pickRecord } from '../src/facts-store.js';
+import { FACTS_VERSION, factsVersionOf, openFactsStore, readFacts, pickRecord } from '../src/facts-store.js';
 import { createIpaReader } from '../src/ipa-reader.js';
 import { inspect, selectWork } from '../src/inspector.js';
 import { runBuild, runSeed, mergeFacts, factTotals } from '../src/pipeline.js';
@@ -25,8 +25,8 @@ const other = (n) => `https://files.example.com/App${n}.ipa`;
 const okRecord = (url, extra = {}) => ({ url, status: 'ok', checkedAt: '2026-12-01T00:00:00.000Z', bundleID: 'com.example.app', size: 1, ...extra });
 
 function setup(files, records = []) {
-  const path = join(temp('facts-version-'), 'ipa-facts.jsonl');
-  writeFileSync(path, records.map((r) => `${JSON.stringify(r)}\n`).join(''));
+  const path = join(temp('facts-version-'), 'ipa-facts');
+  writeFileSync(`${path}.jsonl`, records.map((r) => `${JSON.stringify(r)}\n`).join(''));
   const fetch = fakeFetch(files);
   const clock = fakeClock();
   const store = openFactsStore(path);
@@ -52,7 +52,7 @@ test('new records carry the Facts version, failed ones too', async () => {
 
   const injected = setup({ [gh(1)]: makeIpa() });
   await injected.run([gh(1)], { factsVersion: 2 });
-  assert.equal(readFactsFile(injected.path).get(gh(1)).factsVersion, 2);
+  assert.equal(readFacts(injected.path).get(gh(1)).factsVersion, 2);
 });
 
 test('selectWork with upgrade: never tried, due retries, upgrades, then due rechecks', () => {
@@ -97,14 +97,14 @@ test('selectWork without upgrade, and the daily build, skip records below the cu
   };
   const sourcesFile = JSON.parse(readFileSync(new URL('../sources.json', import.meta.url), 'utf8'));
   await runBuild({ config, out, sourcesFile, fetch: fakeFetch(files), clock: fakeClock(), budget: 1 });
-  const path = join(out, '_state', 'ipa-facts.jsonl');
-  const first = [...readFactsFile(path).values()];
+  const path = join(out, '_state', 'ipa-facts');
+  const first = [...readFacts(path).values()];
   assert.equal(first.length, 1);
 
   const fetch = fakeFetch(files);
   await runBuild({ config, out, sourcesFile, fetch, clock: fakeClock(), factsVersion: 2 });
   assert.deepEqual(requested(fetch), urls.filter((url) => url !== first[0].url), 'only the new IPA is read');
-  const records = readFactsFile(path);
+  const records = readFacts(path);
   assert.equal(records.get(first[0].url).factsVersion, 1, 'the daily build never upgrades');
   assert.equal(records.get(requested(fetch)[0]).factsVersion, 2, 'it reads new IPAs at the current version');
 });
@@ -114,7 +114,7 @@ test('an upgrade replaces the version 1 record', async () => {
   const summary = await run([gh(1)], { upgrade: true, factsVersion: 2 });
   assert.equal(summary.ok, 1);
   assert.equal(store.facts.get(gh(1)).version, '2.0');
-  assert.equal(readFactsFile(path).get(gh(1)).factsVersion, 2);
+  assert.equal(readFacts(path).get(gh(1)).factsVersion, 2);
 });
 
 test('a failed upgrade keeps the version 1 record and is tried again on the next seed', async () => {
@@ -127,7 +127,7 @@ test('a failed upgrade keeps the version 1 record and is tried again on the next
   assert.deepEqual(summary.failedUpgrades, [{ url: gh(1), reason: 'HEAD: HTTP 404' }]);
   assert.deepEqual(store.facts.get(gh(1)), old);
   store.compact();
-  assert.deepEqual(readFactsFile(path).get(gh(1)), old);
+  assert.deepEqual(readFacts(path).get(gh(1)), old);
 
   fetch.requests.length = 0;
   const again = await run([gh(1)], { upgrade: true, factsVersion: 2 });
@@ -189,6 +189,6 @@ test('seed re-reads records below the current version, and its report counts the
   assert.doesNotMatch(report, /\| files\.example\.com/, 'finished hosts are left out of the table');
   assert.match(report, /## Upgrades that failed \(old facts kept, tried again next seed\)\n\n- HEAD: HTTP 404/);
 
-  const daily = factTotals(readFactsFile(join(stateDir, 'ipa-facts.jsonl')), urls);
+  const daily = factTotals(readFacts(join(stateDir, 'ipa-facts')), urls);
   assert.equal(daily.outdated, 0, 'nothing is below the current version 1');
 });

@@ -1,8 +1,10 @@
 // The facts store: one JSON line per download URL with what its IPA contains (spec "State" and
-// "Failure handling"). Append-only during a run so a crash loses at most one line; compacted at the end.
-import { appendFileSync, mkdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs';
-import { replaceFile } from './fs-safe.js';
-import { dirname } from 'node:path';
+// "Failure handling"), in a folder of 16 files. Append-only during a run so a crash loses at most one line;
+// compacted at the end.
+import { appendFileSync, mkdirSync, readFileSync, writeFileSync, existsSync, rmSync, statSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { replaceFile, renameRetrying } from './fs-safe.js';
+import { dirname, join } from 'node:path';
 
 export const STATUS = Object.freeze({ OK: 'ok', FAILED: 'failed', UNREADABLE: 'unreadable' });
 
@@ -59,14 +61,25 @@ export function pickRecord(current, incoming) {
   return attemptTime(incoming) >= attemptTime(current) ? incoming : current;
 }
 
+/** The store is a folder, so that no file nears GitHub's 100 MiB limit (roadmap decision 27). */
+export const FACTS_DIR = 'ipa-facts';
+/** The single file the store used to be. It is moved into the folder once. */
+export const LEGACY_FACTS_FILE = `${FACTS_DIR}.jsonl`;
+export const SHARD_FILES = Object.freeze([...'0123456789abcdef'].map((digit) => `${digit}.jsonl`));
+
+/** The file a record belongs in: the first hex digit of the SHA-1 of its Facts key, so the files stay even. */
+export const shardFileOf = (url) => `${createHash('sha1').update(factsKey(url)).digest('hex')[0]}.jsonl`;
+
+/** The old single file beside the store folder `dir`. */
+export const legacyFileOf = (dir) => `${dir}.jsonl`;
+
 /**
- * Reads every parseable line; later lines win. Broken lines (an interrupted write) are skipped. Records saved under
- * different URLs with one Facts key (the same file under an old and a new token) are combined with `pickRecord`.
+ * Adds every parseable line of `text` to `facts`; later lines win. Broken lines (an interrupted write) are skipped.
+ * Records saved under different URLs with one Facts key (the same file under an old and a new token) are combined
+ * with `pickRecord`.
  */
-export function readFactsFile(path) {
-  const facts = new FactsMap();
-  if (!existsSync(path)) return facts;
-  for (const line of readFileSync(path, 'utf8').split('\n')) {
+export function addFactsText(facts, text) {
+  for (const line of text.split('\n')) {
     if (line.trim() === '') continue;
     let record;
     try {
@@ -80,6 +93,29 @@ export function readFactsFile(path) {
     }
   }
   return facts;
+}
+
+/** The records of one file; none when there is no file. */
+export function readFactsFile(path) {
+  return addFactsText(new FactsMap(), existsSync(path) ? readFileSync(path, 'utf8') : '');
+}
+
+function readFactsFolder(dir) {
+  const facts = new FactsMap();
+  for (const name of SHARD_FILES) {
+    const path = join(dir, name);
+    if (existsSync(path)) addFactsText(facts, readFileSync(path, 'utf8'));
+  }
+  return facts;
+}
+
+/**
+ * The records at `path`, changing nothing. `path` is a store folder, read from the old single file beside it while
+ * there is no folder yet; the path of one file is read as that file.
+ */
+export function readFacts(path) {
+  if (!existsSync(path)) return readFactsFile(legacyFileOf(path));
+  return statSync(path).isDirectory() ? readFactsFolder(path) : readFactsFile(path);
 }
 
 /**
@@ -109,34 +145,83 @@ export function markAndPrune(facts, liveURLs, { now, pruneAfterDays }) {
   return counts;
 }
 
-/** Opens a store: `facts` is the in-memory map, `append` writes one record immediately. */
-export function openFactsStore(path) {
-  mkdirSync(dirname(path), { recursive: true });
-  const facts = readFactsFile(path);
+/**
+ * Moves the old single file beside `dir` into the store folder. The folder is built under another name and renamed
+ * into place before the old file is removed, so a run stopped at any point loses nothing. When both are there, the
+ * folder is the store and the old file is reported as left over.
+ */
+export function migrateFacts(dir, { log = () => {} } = {}) {
+  const legacy = legacyFileOf(dir);
+  if (!existsSync(legacy)) return;
+  if (existsSync(dir)) {
+    log(`Left over: ${legacy} is not read, because the facts store is ${dir}. Delete it once nothing in it is needed.`);
+    return;
+  }
+  const building = `${dir}.new`;
+  rmSync(building, { recursive: true, force: true });
+  writeFactsFolder(building, readFactsFile(legacy));
+  renameRetrying(building, dir);
+  rmSync(legacy);
+  log(`Moved the facts store from ${legacy} into ${dir}.`);
+}
+
+/**
+ * Opens the store folder `dir`, moving the old single file into it first: `facts` is the in-memory map, `append`
+ * writes one record immediately, `compact` rewrites the files whose records changed.
+ */
+export function openFactsStore(dir, { log } = {}) {
+  mkdirSync(dirname(dir), { recursive: true });
+  migrateFacts(dir, { log });
+  mkdirSync(dir, { recursive: true });
   // A crash can leave a half-written last line without a newline; start the next record on a fresh line.
-  if (existsSync(path)) {
+  for (const name of SHARD_FILES) {
+    const path = join(dir, name);
+    if (!existsSync(path)) continue;
     const text = readFileSync(path, 'utf8');
     if (text.length > 0 && !text.endsWith('\n')) appendFileSync(path, '\n');
   }
+  const facts = readFactsFolder(dir);
   return {
-    path,
+    path: dir,
     facts,
     append(record) {
       facts.set(record.url, record);
-      appendFileSync(path, `${JSON.stringify(record)}\n`);
+      appendFileSync(join(dir, shardFileOf(record.url)), `${JSON.stringify(record)}\n`);
     },
     compact() {
-      compactFactsFile(path, facts);
+      writeFactsFolder(dir, facts);
     },
   };
 }
 
-/** Rewrites the file with the latest record per URL, sorted by URL, through a temporary file. */
+/** One line per record, sorted by URL. */
+function factsText(facts, keys = [...facts.keys()]) {
+  return keys.sort().map((key) => `${JSON.stringify(facts.get(key))}\n`).join('');
+}
+
+/** Rewrites one file with the latest record per URL, sorted by URL, through a temporary file. */
 export function compactFactsFile(path, facts = readFactsFile(path)) {
-  const urls = [...facts.keys()].sort();
-  const text = urls.map((url) => JSON.stringify(facts.get(url))).join('\n');
   mkdirSync(dirname(path), { recursive: true });
   const temporary = `${path}.tmp`;
-  writeFileSync(temporary, text === '' ? '' : `${text}\n`);
+  writeFileSync(temporary, factsText(facts));
   replaceFile(temporary, path);
+}
+
+/**
+ * Writes `facts` as the store folder `dir`: every record in its file, sorted by URL. A file that already holds exactly
+ * that is not touched, so one changed record rewrites one file.
+ */
+export function writeFactsFolder(dir, facts) {
+  mkdirSync(dir, { recursive: true });
+  const keys = new Map(SHARD_FILES.map((name) => [name, []]));
+  for (const key of facts.keys()) keys.get(shardFileOf(key)).push(key);
+  for (const [name, own] of keys) {
+    const path = join(dir, name);
+    const text = factsText(facts, own);
+    if (existsSync(path) && readFileSync(path, 'utf8') === text) continue;
+    // Outside the folder, so that one left by a crash is never committed as part of the store.
+    const temporary = `${dir}.${name}.tmp`;
+    writeFileSync(temporary, text);
+    replaceFile(temporary, path);
+  }
 }
