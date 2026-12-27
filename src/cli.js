@@ -31,6 +31,7 @@ Commands:
 
 build options:
   --out <dir>             Publish work folder (default: publish)
+  --state <dir>           Folder for the facts store, Variant registry and other state (default: <out>/_state)
   --budget <n>            Most IPAs to read this run (default: config ipaReads.maxPerRun)
   --aggregate <file>      Use a saved repo.json instead of downloading it
   --save-aggregate <file> Save the downloaded repo.json here (for the run artifact)
@@ -38,12 +39,13 @@ build options:
   --recheck-hosts         Try hosts marked unreachable now instead of waiting a week
 
 seed options:
+  --state <dir>           Folder for the facts store and other state (default: .cache/_state)
   --aggregate <file>      Use a saved repo.json instead of downloading it
   --recheck-hosts         Try hosts marked unreachable now (e.g. on another network or a VPN)
   --no-download           Do not merge the publish branch's IPA facts first (seed from the local store
                           alone; no git call). For a clean re-read, also delete .cache/_state/ipa-facts.jsonl
 
-The seed writes its report to .cache/seed-report.md and its state to .cache/_state/.
+The seed writes its report to .cache/seed-report.md. seed-upload and seed-download use .cache/_state/.
 
 seed-upload options:
   --force                 Upload even though some IPAs were never attempted
@@ -95,9 +97,10 @@ function stoppedMessage(summary) {
 }
 
 const COMMANDS = {
-  async build(args, { out, err }) {
+  async build(args, { out, err, fetch }) {
     const { values } = parseArgs({ args, options: {
       out: { type: 'string', default: 'publish' },
+      state: { type: 'string' },
       budget: { type: 'string' },
       aggregate: { type: 'string' },
       'save-aggregate': { type: 'string' },
@@ -113,7 +116,7 @@ const COMMANDS = {
     const printer = progressPrinter(err);
     try {
       const result = await runBuild({
-        config, out: resolve(values.out), sourcesFile, trustFile, aggregateFile: values.aggregate, budget, deployDir: join(ROOT, 'deploy'),
+        config, out: resolve(values.out), stateDir: values.state ? resolve(values.state) : undefined, fetch, sourcesFile, trustFile, aggregateFile: values.aggregate, budget, deployDir: join(ROOT, 'deploy'),
         saveAggregate: values['save-aggregate'], recheckHosts: values['recheck-hosts'], stopSignal: signals.graceful, hardSignal: signals.hard,
         log: printer.log, onProgress: printer.onProgress,
       });
@@ -132,17 +135,17 @@ const COMMANDS = {
     }
   },
 
-  async seed(args, { out, err, download }) {
-    const { values } = parseArgs({ args, options: { aggregate: { type: 'string' }, 'recheck-hosts': { type: 'boolean', default: false }, 'no-download': { type: 'boolean', default: false } } });
+  async seed(args, { out, err, fetch, download }) {
+    const { values } = parseArgs({ args, options: { state: { type: 'string' }, aggregate: { type: 'string' }, 'recheck-hosts': { type: 'boolean', default: false }, 'no-download': { type: 'boolean', default: false } } });
     const config = await loadConfig();
     mkdirSync(CACHE, { recursive: true });
-    const stateDir = join(CACHE, '_state');
+    const stateDir = values.state ? resolve(values.state) : join(CACHE, '_state');
     mergePublishFacts({ repoDir: ROOT, stateDir, noDownload: values['no-download'], log: (m) => err(m), ...(download && { download }) });
     const signals = interruptHandling(err);
     const printer = progressPrinter(err);
     try {
       const summary = await runSeed({
-        config, stateDir, aggregateFile: values.aggregate,
+        config, stateDir, fetch, aggregateFile: values.aggregate,
         saveAggregate: values.aggregate ? undefined : join(CACHE, 'repo.json'), recheckHosts: values['recheck-hosts'],
         stopSignal: signals.graceful, hardSignal: signals.hard, log: printer.log, onProgress: printer.onProgress,
       });
