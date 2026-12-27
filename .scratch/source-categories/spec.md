@@ -1,6 +1,8 @@
 # Source categories: one App Store category per app, in every Store and on the site
 
-Status: needs-triage
+Status: ready-for-agent
+
+Step 02 (the website) is on hold until the IPA re-read and the move to the **Backend** are done (roadmap decision 23). Step 01 is ready.
 
 Written 2026-12-27. Part of the [roadmap](../roadmap.md). Vocabulary: [GLOSSARY.md](../../GLOSSARY.md). How each Store reads `category`: [docs/store-compatibility.md](../../docs/store-compatibility.md), "`category` and `appPermissions` across Stores".
 
@@ -10,7 +12,9 @@ Every app in a **Source File** carries a `category` that each **Store** puts on 
 
 ## What is true today
 
-- `src/source-file.js` copies an **Entry**'s own `category` unchanged (`text(entry.category)`). In the **Aggregate Repo** only FastSign's own app has one ([docs/aggregate-repo.md](../../docs/aggregate-repo.md)), and no published app has a `category` today.
+- `src/source-file.js` (~232) copies an **Entry**'s own `category` unchanged (`text(entry.category)`): any string passes through. In the **Aggregate Repo** only FastSign's own app has one ([docs/aggregate-repo.md](../../docs/aggregate-repo.md)), and no published app has a `category` today.
+- `docs/design.md` *Source File format* disagrees with itself: one bullet (~238) says `category` is copied unchanged, the next (~239) says it is always one of the eight. Step 01 rewrites both into one bullet.
+- `buildSourceFile` sees only one **Source**'s apps (`src/source-file.js` ~342–347), so it cannot look at other **Sources** on its own.
 - The facts store has no genre. A planned one-time IPA re-read will read `iTunesMetadata.plist` (official name, developer, genre) and each app's `NS*UsageDescription` keys. This spec needs the genre from that re-read, specced in [ipa-reread](../ipa-reread/spec.md).
 - Many decrypted IPAs have no `iTunesMetadata.plist`, so some apps will have no genre even after the re-read.
 
@@ -29,7 +33,7 @@ Every app in a **Source File** carries a `category` that each **Store** puts on 
 
 Decided per published app (**Variant**), in this order:
 
-1. **The IPA's genre**: the `genreId` from `iTunesMetadata.plist` of the newest build of the **Variant** that has one, mapped by the table below. When no build of this **Variant** has one, take the newest build of any **Variant** of the same **App** (the same real bundle ID): a tweak does not change what an app is. The genre is a fact from the IPA, and the IPA's facts win.
+1. **The IPA's genre**: the `genreId` from `iTunesMetadata.plist` of the newest build of the **Variant** that has one, mapped by the table below. When no build of this **Variant** has one, take the newest build of any **Variant** of the same **App**, across all **Sources**, by real bundle ID: a tweak does not change what an app is. The pipeline builds a map of real bundle ID → newest genre from the facts store once per run, and passes it to `buildSourceFile` through its context (roadmap decision 22). The genre is a fact from the IPA, and the IPA's facts win.
 2. **The Entry's own `category`**, when it maps onto the eight values by the alias rule below.
 3. **Nothing**: write no `category`. AltStore, SideStore and BariStore then show the app under Other, the same as an explicit `other`, and Feather and Ksign show no Category row instead of "Other". `other` is written only when a genre maps to it.
 
@@ -50,7 +54,7 @@ Mapped by the numeric `genreId` (it does not change with the store's language), 
 | `utilities` | Utilities (6002), Productivity (6007), Business (6000), Finance (6015), Weather (6001), Reference (6006), Navigation (6010), Education (6017), Catalogs (6022) |
 | `other` | Stickers (6025), and any other `genreId` |
 
-The table lives in one place in the code, with a test per row. The maintainer should confirm the rows that are judgment calls before step 01 is built: News, Books, Finance, Education, Travel and Sports could each go to another category.
+The table lives in one place in the code, with a test per row. It is accepted as written (roadmap decision 22).
 
 ### An Entry's own `category`
 
@@ -60,11 +64,14 @@ The table lives in one place in the code, with a test per row. The maintainer sh
 ### The facts store
 
 - The re-read adds these fields from `iTunesMetadata.plist` to each IPA's record, inside its `appStore` object ([ipa-reread](../ipa-reread/spec.md) steps 09 and 11): `genreId` (a number), `genre` (a string, the English name), and `subgenres` (a list of `{ genreId, genre }`, in the plist's order). All are `null` when the file is missing or has no genre. This spec only reads them. Reading the plist is the re-read's job.
-- A record without these fields (read before the re-read) means "not known yet", not "no genre".
+- A version 1 record (read before the re-read), `appStore: null` and `genreId: null` all mean "no genre" (roadmap decision 18). Then the next step of *The category of an app* applies.
+- The facts store keeps Apple's original `genre` and `subgenres`. Only the **Source Files** get one of the eight categories (roadmap decision 22).
 
 ### The website
 
-The site is built from our own records (the facts store and the **Variants**), not from the **Source Files**, so it is not limited to the eight Store values.
+On hold (roadmap decision 23): step 02 will target whatever page the website redesign produces. What follows is the agreed intent, not a page design.
+
+The site is built from our own records (the facts store and the **Variants**), not from the **Source Files**, so it is not limited to the eight Store values. It keeps Apple's original genre and subgenres (roadmap decision 22).
 
 - **The full genre** is shown for each app: the App Store `genre`, then its first subgenre after ` › ` when there is one ("Photo & Video", "Games › Puzzle"). It comes from the same build the Store category comes from (step 1 of *The category of an app*). An app with no genre in any build shows no genre, never the **Entry**'s own `category`: that is the **Source**'s text, not a fact from the IPA.
 - **The eight Store categories are coarse filters**: `index.html` gets a category filter next to the type filter, using AltStore's names ("Photo & Video", "Developer"…). It shows the **Sources** that have at least one app in any chosen category, and it is kept in the URL hash like the other filters. Apps without a category count as Other, as in the Stores.
@@ -91,7 +98,16 @@ The site is built from our own records (the facts store and the **Variants**), n
 
 | # | Step | Blocked by | Status |
 | --- | --- | --- | --- |
-| 01 | [Category from the IPA's genre or the Entry](issues/01-category-in-source-files.md) | the IPA re-read that stores `genreId` and `genre` | needs-triage |
-| 02 | [Genres and categories on the website](issues/02-categories-on-the-site.md) | 01 | needs-triage |
+| 01 | [Category from the IPA's genre or the Entry](issues/01-category-in-source-files.md) | ipa-reread/11 | ready-for-agent |
+| 02 | [Genres and categories on the website](issues/02-categories-on-the-site.md) | 01, the website redesign (on hold) | needs-triage |
 
 ## Comments
+
+> *This was generated by AI during triage.*
+
+- Status → `ready-for-agent` for the spec and step 01. Step 02 → `needs-triage`, on hold with the website (roadmap decision 23).
+- The genre table is accepted as written; the "maintainer should confirm" line is gone (decision 22).
+- "Any **Variant** of the same **App**" means across all **Sources**, by real bundle ID. `buildSourceFile` sees one **Source** only, so the pipeline builds a real bundle ID → newest genre map and passes it in. Step 01 therefore also touches `src/pipeline.js` (decision 22).
+- A version 1 record, `appStore: null` and `genreId: null` all mean "no genre" (decision 18). This replaces "not known yet".
+- The facts store and the website keep Apple's original genre and subgenres; only **Source Files** get the eight categories (decision 22).
+- `docs/design.md` ~238 and ~239 disagree; step 01 rewrites them into one bullet.

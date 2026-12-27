@@ -1,6 +1,6 @@
 # 03: iOSObscura through archive.org's API
 
-Status: needs-triage
+Status: ready-for-human
 Blocked by: 01
 
 Spec: [../spec.md](../spec.md)

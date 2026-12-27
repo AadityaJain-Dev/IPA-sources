@@ -1,15 +1,27 @@
-# 03: Add the four feeds with gaps
+# 03: Measure, then add the four feeds with gaps
 
 Status: ready-for-agent
 Blocked by: 02
 
-Spec: [../spec.md](../spec.md)
+Spec: [../spec.md](../spec.md), *Which feeds*
 
-- `upstreams/` files for AppTesters, Neoncat-OG, CyPwn and driftywinds.
-- Run a trial build and record in the pull request: new **Entries** per **Source**, and that no published **Entry** moved.
+- Measure first. Run `npm run seed:download` (or private-state/05's copy from the **Backend**), then two trial builds with `--budget 0` from the same state:
+  - one with `feeds.json` as it is
+  - one with the four feeds added: AppTesters, Neoncat-OG, CyPwn, driftywinds
+
+  The report's "IPAs never tried before this run" shows the new IPA URLs (new **Facts keys**) the four feeds bring. Record both numbers, per host, in `PR.md`.
+- Add the four to `feeds.json`:
+  - under their existing `sources.json` slugs (`apptesters-ipa-repo`, `neoncat-og-trollstore-ipas`, `cypwn-ipa-library`)
+  - driftywinds under a new slug from `suggestSlug` that passes the slug rules
+- Compare the two trial builds' Source Files. Every **Facts key** published in a **Source** before is still in that **Source**.
+- If the four bring more than 1,000 new IPA URLs, leave them out of `feeds.json` in this pull request. Say in `PR.md` that the maintainer seeds them locally first (contributing's decision 15).
+- `docs/design.md` *Feeds*: list the four feeds and the date they were added.
 
 **Acceptance**
 
-- VSCO, VSCOPremium, the 6 CyPwn apps and Elgato Stream Deck Mobile appear in their **Sources** with verified facts; the newest-build gap for these feeds is closed.
+- `PR.md` holds the measured count of new IPA URLs, per host.
+- With `--budget 0`, the trial build lists VSCO, VSCOPremium, the 6 CyPwn apps and Elgato Stream Deck Mobile in their **Sources** (as Unverified until read).
+- The comparison shows no published **Facts key** in a different **Source**.
+- `npm test` passes, including the real `feeds.json` check.
 
 ## Comments

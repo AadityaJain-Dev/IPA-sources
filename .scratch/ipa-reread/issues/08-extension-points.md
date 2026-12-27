@@ -20,6 +20,7 @@ A pure module, `src/extension-points.js`, test-first. Step 15 wires it in, and s
 
   Unknown points become "Other".
 - `describeExtensions(labels)`: "2 widgets, Share, Notifications". Counts merge, and singular and plural are handled.
+- `docs/design.md` *Code and tests* lists the module.
 
 **Acceptance**
 

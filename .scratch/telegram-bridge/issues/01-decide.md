@@ -5,10 +5,13 @@ Blocked by: nothing
 
 Spec: [../spec.md](../spec.md)
 
-- Answer the four open decisions above, and write the answers into this spec.
+The maintainer researches this one.
+
+- Look at how fastsign (the Aggregate Repo) reads its 14 channels and serves their files through `fastsign.dev/d/<id>/<handle>/…`.
+- Answer the four open decisions in the spec, and write the answers into it.
 
 **Acceptance**
 
-- The account owner, the host and the MTProto approach are named.
+- The account owner, the host and the MTProto approach are named in the spec, or the spec says an existing service makes this project unnecessary.
 
 ## Comments

@@ -19,6 +19,17 @@ Check here before proposing a feature. When a spec or ticket is built or rejecte
   - contributed-sources → [contributing](contributing/spec.md), [per-source-files](per-source-files/spec.md)
   - the shared "How it plugs into the pipeline" section → [collect-step](collect-step/spec.md)
 
+## Dropped in triage (2026-12-27)
+
+Removed when every spec was triaged; the decisions are in the [roadmap](roadmap.md) *Triage decisions*.
+
+- **Per-Source files in `sources/`** (per-source-files ticket 02). Contributors add a feed as one line in `feeds.json`, so clash-free "add a Source" pull requests no longer need one file per **Source**. `sources.json` stays one file, the maintainer's list for the **Aggregate Repo**. Step 01 (`variant-overrides.json`) stays.
+- **Contributors adding GitHub repositories, Telegram channels or websites** (contributing tickets 03 requested Sources, 04 open feeds and Bridges, 05 open GitHub). Contributors submit only an AltStore-format feed; everything else goes on a **Wanted List** for someone to build a **Bridge** in another repository.
+- **`upstreams/<id>.json` and the `github`, `telegram` and `website` Upstream kinds** (collect-step ticket 02 *upstream files*, feed-collector ticket 04 *bridges*, leave-aggregate-repo ticket 03 *telegram upstreams*). Replaced by `feeds.json`, private feeds in the **Backend**'s `bridges.json`, and `wanted/telegram.json`.
+- **Reading GitHub releases in this repository** (github-collector). It becomes a separate project, a **Bridge** that publishes a feed; the spec stays here, `ready-for-human`, until it is moved. Its old ticket 04 (*seventeen apps*) became 04 *publish the feed*.
+- **A Bridge approval list and the "File mirrored by" / "Listed by" labels.** A submitted **Bridge** is an ordinary feed.
+- **A maintainer-written `tweaks.json`.** Tweak names, categories and descriptions are automatic; `tweak-overrides.json` only corrects them.
+
 ## Rejected
 
 Decisions made while building, with details in [docs/design.md](../docs/design.md):

@@ -1,6 +1,6 @@
 # 02: VyseTV and Fly Stream
 
-Status: needs-triage
+Status: ready-for-human
 Blocked by: 01
 
 Spec: [../spec.md](../spec.md)

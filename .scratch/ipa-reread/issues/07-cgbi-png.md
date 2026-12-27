@@ -14,6 +14,7 @@ A pure module, `src/cgbi.js`, test-first, using `zlib` only. Step 16 wires it in
   - swap BGRA to RGBA and un-premultiply alpha
   - re-filter (filter 0 is fine), deflate with a zlib header, and write fresh CRCs
 - Caps on width, height and output size. Anything else returns `null`.
+- `docs/design.md` *Code and tests* lists the module.
 
 **Acceptance**
 

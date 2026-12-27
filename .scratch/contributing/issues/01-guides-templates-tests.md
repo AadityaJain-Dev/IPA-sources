@@ -1,21 +1,25 @@
 # 01: Guides, issue forms, PR template and PR tests
 
 Status: ready-for-agent
-Blocked by: nothing
+Blocked by: 07, collect-step/02
 
 Spec: [../spec.md](../spec.md)
 
-Ships only what works the day it lands. At that point a **Source** can be added in two ways, and the guides say so: a pull request with a `match` rule for **Entries** that are in the **Aggregate Repo** but land in **Unclassified** (show how to find the **Download Origin** in `repo.json` and the run report), or an "Add a Source" issue for anything else, which waits for its **Collector** or a **Bridge** (link the roadmap). A developer whose GitHub releases are in the **Aggregate Repo** already has a **Developer Source**; a better name is a "Fix a Source" issue.
+Ships only what works the day it lands. The guides describe `sources.json` (the maintainer's list for the **Aggregate Repo**, which contributors do not edit), `feeds.json` with its slug rules (from collect-step/02) and the **Wanted Lists** (from 07). If feeds are not read yet when this lands (feed-collector/02), the guide says so in one line and links the roadmap.
 
-- `CONTRIBUTING.md`, `CONTRIBUTING-AGENTS.md`, the one-line pointer in `AGENTS.md`, a "Contributing" line in `README.md`.
-- The issue forms and `config.yml`; the pull request template (until step 02, the check line reads "quote the matching `repo.json` **Entries**: count and two example download URLs").
+- `CONTRIBUTING.md`, `CONTRIBUTING-AGENTS.md`, the one-line pointer in `AGENTS.md`, a "Contributing" line in `README.md`, all as the spec's *The guides*.
+- The issue forms and `config.yml`, as the spec's *Issue forms*; the pull request template. Until step 02, the template's check line reads "paste the feed URL and its `name` and `identifier`".
 - `test.yml` without the check step.
-- A short *Contributing* section in `docs/design.md`, and `test.yml` under *Workflow*.
+- `test/contributing.test.js`, reading the files as text (no YAML parser, no new dependency):
+  - `test.yml` triggers on `pull_request`, never `pull_request_target`; has `contents: read`; uses `node-version-file: .nvmrc`, `npm ci` and `npm test`; names no `secrets.`.
+  - every form in `.github/ISSUE_TEMPLATE/` except `config.yml` has top-level `name:`, `description:` and `body:`; every `- type:` is one of `markdown`, `textarea`, `input`, `dropdown`, `checkboxes`; every item that is not `markdown` has an `id:` and a `label:`.
+  - `config.yml` has `blank_issues_enabled: false`.
+- `docs/design.md`: a short *Contributing* section (the three kinds of pull request, the guides, the forms), and `test.yml` under *Workflow*.
 
 **Acceptance**
 
-- Neither guide describes anything not built; both use the glossary's terms and link instead of repeating.
-- `test.yml` triggers on `pull_request` only, has `contents: read`, and passes on its own pull request.
-- The issue forms are valid GitHub issue-form YAML.
+- `npm test` passes, including `test/contributing.test.js`; removing `contents: read` from `test.yml`, or the `id:` of one form field, makes it fail.
+- Neither guide describes anything not built; both use the glossary's terms and link instead of repeating. Neither mentions `upstreams/`, requested **Sources** or Bridge approval.
+- Maintainer checks after the pull request is opened (an agent cannot): `test.yml` runs green on it, and every form shows on GitHub's "New issue" page.
 
 ## Comments

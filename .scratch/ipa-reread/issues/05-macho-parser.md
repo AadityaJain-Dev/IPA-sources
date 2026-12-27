@@ -17,6 +17,7 @@ A pure module, `src/macho.js`, test-first. No network or reader change: step 10 
   - `LC_BUILD_VERSION` or `LC_VERSION_MIN_IPHONEOS` → `minOS`
 - `loads` leaves out `/System/`, `/usr/lib/` and `libswift*`.
 - Every count, size and offset is checked against the buffer and capped. Bad input gives `unread`, never an exception.
+- `docs/design.md` *Code and tests* lists the module.
 
 **Acceptance**
 

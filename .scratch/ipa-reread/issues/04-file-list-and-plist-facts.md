@@ -5,8 +5,9 @@ Blocked by: 03
 
 Spec: [../spec.md](../spec.md), *New facts kept*, first group
 
-Test-first, in `src/ipa-contents.js` and `src/ipa-reader.js`. No new request.
+Test-first, in `src/zip.js`, `src/ipa-contents.js` and `src/ipa-reader.js`. No new request.
 
+- `src/zip.js`: `parseCentralDirectory` also returns each entry's `crc32` and its DOS date and time. Today it drops both.
 - From the file list:
   - `frameworks` (names)
   - `bundles` (names)
@@ -15,14 +16,15 @@ Test-first, in `src/ipa-contents.js` and `src/ipa-reader.js`. No new request.
   - `packedAt`: the newest DOS date and time in the central directory, written as a local time with no zone; `null` when every date is zero or 1980-01-01
 - From the `HEAD` response the reader already gets: `lastModified` (the `Last-Modified` header as ISO 8601, or `null`)
 - `libraries` stays exactly as today, so the **Fingerprint** does not change.
-- Add one reader helper, `readZipEntry(name, { maxCompressed, maxBytes, partial })`, that fetches and inflates one file from the zip (with `partial` for a truncated deflate stream). Steps 10, 11, 13–16 use it instead of each writing their own range logic.
 - From `Info.plist`: `displayName`, `executable`, `iconFiles`, `requiredCapabilities`, `permissions` (key names only).
-- Records get `factsVersion: 2`.
+- Records get `factsVersion: FACTS_VERSION` (still 1 after this step; see step 03).
+- Reading single files from the zip is step 19, not this one.
 - `docs/design.md` *IPA inspection* updated. **Tweak File** added to `GLOSSARY.md`.
+- Touches `src/zip.js` and `src/ipa-reader.js`, as does step 19: whichever lands second merges.
 
 **Acceptance**
 
-- Tests from file lists and plists cover: tweak dylibs in subfolders, framework and bundle names, an app with none, `iTunesMetadata.plist` present and absent, odd plist value types.
+- Tests from file lists and plists cover: CRC32 and DOS times parsed (including ZIP64 entries), tweak dylibs in subfolders, framework and bundle names, an app with none, `iTunesMetadata.plist` present and absent, zero dates giving `packedAt: null`, odd plist value types.
 - An existing Fingerprint test proves grouping is unchanged.
 
 ## Comments
