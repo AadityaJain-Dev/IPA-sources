@@ -244,7 +244,10 @@ function appFor(variant, context) {
   };
   if (text(entry.subtitle)) app.subtitle = text(entry.subtitle);
   app.localizedDescription = describe(newest.summary, entry.localizedDescription);
-  const iconURL = cleanURL(entry.iconURL ?? entry.icon);
+  let iconURL = cleanURL(entry.iconURL ?? entry.icon);
+  // Only an Entry without an icon gets the one read from its App's IPA; a Source's own is never replaced.
+  const ours = iconURL ? null : context.appIcon(newest.build.bundleID);
+  if (ours) iconURL = cleanURL(entry.icon) ?? ours;
   app.iconURL = iconURL;
   app.icon = iconURL;
   const tint = cleanTint(entry.tintColor);
@@ -267,7 +270,8 @@ function appFor(variant, context) {
   if (newest.trollStoreOnly && !/trollstore/i.test(app.name)) labels.push('TrollStore');
   const device = deviceLabel(newest.build.facts);
   if (device) labels.push(device);
-  return { app, labels, variant, newestTime: newest.build.time, problems };
+  const ownIcon = ours && iconURL === ours ? newest.build.bundleID : null;
+  return { app, labels, variant, newestTime: newest.build.time, problems, ownIcon };
 }
 
 /** Checks one app against the rules every Store relies on. Returns a list of problems (empty when valid). */
@@ -356,11 +360,12 @@ function defaultWebsite(source) {
 }
 
 /**
- * Builds a Source File. `grouped` comes from groupVariants, `iconURL` from publishIcons. Returns { file, stats, dropped }.
- * `dropped` lists apps and versions left out by validation, for the report.
+ * Builds a Source File. `grouped` comes from groupVariants, `iconURL` from publishIcons, `appIcon(bundleID)` gives the
+ * address of an App's stored icon or null. Returns { file, stats, dropped, ownIcons }. `dropped` lists apps and versions
+ * left out by validation, for the report; `ownIcons` the bundle ID of each app published with the stored icon.
  */
-export function buildSourceFile(source, grouped, { config, facts, iconURL: published }) {
-  const context = { source, facts, ignoredLibraries: config.ignoredLibraries ?? [], host: new URL(config.baseURL).host };
+export function buildSourceFile(source, grouped, { config, facts, iconURL: published, appIcon = () => null }) {
+  const context = { source, facts, appIcon, ignoredLibraries: config.ignoredLibraries ?? [], host: new URL(config.baseURL).host };
   const items = [];
   const dropped = [];
   for (const appGroup of grouped.apps) {
@@ -412,5 +417,5 @@ export function buildSourceFile(source, grouped, { config, facts, iconURL: publi
     unverified: items.reduce((sum, item) => sum + item.variant.builds.filter((b) => !b.verified).length, 0),
     duplicateVersions: grouped.apps.reduce((sum, app) => sum + app.variants.reduce((s, v) => s + v.duplicates.length, 0), 0),
   };
-  return { file, stats, dropped };
+  return { file, stats, dropped, ownIcons: items.map((item) => item.ownIcon).filter(Boolean) };
 }

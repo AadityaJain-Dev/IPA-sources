@@ -138,7 +138,7 @@ Each **Source File** has its own icon, so none borrows the **Aggregate Repo**'s.
   - A download is untrusted data: only a whole PNG or JPEG, 16 to 1024 pixels on each side and at most 1 MB, is kept.
   - Downloads run one at a time, `ipaReads.delayMs` apart, with a 15 s timeout. The rest wait for the next run after a 403, 429 or 503, or after 5 failures in a row (no answer or a server error).
 - Any **Source** with no picture, including a newly added one, **Unclassified** and a **Developer Source** whose avatar was never downloaded, gets a generated 256×256 tile: its initial on a colour picked from its slug.
-- The download links and app icons in a **Source File** still point where the **Aggregate Repo** points, `fastsign.dev` included: this project hosts neither.
+- The download links and app icons in a **Source File** point where the **Aggregate Repo** points, `fastsign.dev` included: this project hosts no IPA and replaces no icon a **Source** gives. Only an **Entry** without an icon gets one read from its IPA and served from `<baseURL>/app-icons/` (see *App icons pass*).
 
 ## IPA inspection
 
@@ -224,7 +224,7 @@ A build counts as verified only when its Info.plist was read (the IPA gave a bun
 
 ### Passes
 
-Some things are shared by many IPAs: a tweak's library, a settings bundle, an app's extensions and icon. A **pass** reads each distinct one once, by its key, not once per IPA. The passes run one after another, after the IPA reads, in `build` and `seed` (`src/passes.js`). No pass is built yet; [.scratch/ipa-reread](../.scratch/ipa-reread/spec.md) 13–16 add one each to `PASSES` in `pipeline.js`.
+Some things are shared by many IPAs: a tweak's library, a settings bundle, an app's extensions and icon. A **pass** reads each distinct one once, by its key, not once per IPA. The passes run one after another, after the IPA reads, in `build` and `seed` (`src/passes.js`). Each is listed in `PASSES` in `pipeline.js` ([.scratch/ipa-reread](../.scratch/ipa-reread/spec.md) 13–16). Built: the *App icons pass*.
 
 A pass declares:
 
@@ -250,6 +250,19 @@ One record per key: `{ "key": …, "status": "ok", "checkedAt": …, <the pass's
 - A `.jsonl` store is one record per line; a `.json` store is one object keyed by key. Both are sorted by key.
 - Records are appended as they are read, so a crash loses at most one, and the file is compacted at the end of the pass. A `.json` file cannot be appended to, so its new records go to `<file>.journal` first; whatever a crashed run left there is read with the store and folded in at the next open.
 - Nothing removes a record.
+
+#### App icons pass
+
+`appIcons` (`src/icon-pass.js`) reads one icon per **App**, into `app-icons.json` and the folder `app-icons/`.
+
+- **Key:** the real bundle ID, so **Sources** that hold the same app share one icon. The icon comes from the newest verified build whose record has `iconFiles` (a version 1 record has none). When that build names no icon, nothing is read.
+- **Which picture:** among the PNG files directly in the app folder that `iconFiles` names (also with `@2x`, `@3x` or `~iphone`, never `~ipad`), the largest by size. A file over 4 MB is not downloaded. The picture goes through `cgbi.js`, and only the standard PNG it returns is stored; when it returns none, the next largest is tried, at most 3 in all.
+- **No icon:** an icon that is only in `Assets.car`, or that cannot be converted, gives a record with `file: null` and no error.
+- **Changed icons:** a key is read again when the newest build's `iconFiles` differ from the record's, in any order. A redrawn icon under the same names is not noticed. A re-read that finds no picture keeps the one already stored.
+- **Record:** `{ file, url, iconFiles }`: the PNG's name in `app-icons/` or `null`, the build last read, and the newest build's icon names (also when a dead link made an older build give the picture, so it is not asked for on every run).
+- **File name:** `<bundle ID>.png`. A bundle ID comes from the IPA, so only letters, digits, `.`, `_` and `-` are taken, at most 155 characters, not starting with a dot or a symbol and not a Windows device name; any other gets no icon. Windows ignores case in file names, so an ID with capitals is stored as `<lowercased ID>~<8 hex of its SHA-256>.png`.
+- **In the output:** see *Source File format*. A build writes `site/app-icons/` from nothing and copies only the icons an app uses; with none, the folder is not made.
+- **Cost:** per **App**, the requests of an IPA read without the `Info.plist` and main program, plus one for the picture: about 3.7 requests and 0.46 MB. For the about 3,400 **Apps** that is some 12,600 requests and 1.6 GB, and about 100 MB of PNGs in the **Backend** (median 8 kB, mean 31 kB as stored in the zips; step 02's sample). At 200 a run the backlog takes 17 daily runs; a `seed` reads it at once.
 
 ### Budget and politeness
 
@@ -369,7 +382,8 @@ Each app (**Variant**):
   - Small labels are added: "(TrollStore)" when the **Source**'s text says TrollStore or jailbreak only (in the name, subtitle, description or file name, for example `_TS`), and "(iPad)" or "(Apple TV)" when `UIDeviceFamily` lacks iPhone.
   - Names are otherwise left as the **Source** wrote them.
 - `bundleIdentifier` and `bundleID`: the **Variant ID**
-- `developerName`, `subtitle`, `iconURL`, `icon`, `category`: from the newest **Entry**, unchanged (`category` is to be mapped onto AltStore's list: [.scratch/source-categories](../.scratch/source-categories/spec.md))
+- `iconURL` and `icon`: the newest **Entry**'s `iconURL`, else its `icon`. Only when the **Entry** has neither as an http(s) URL, they are the **App**'s stored icon, `<baseURL>/app-icons/<file>` (see *App icons pass*), looked up by the **App**'s bundle ID (for an unverified **Entry**, the one the **Source** gives). A **Source**'s own icon is never replaced. An **App** with no icon from either is left out (see *Validation*)
+- `developerName`, `subtitle`, `category`: from the newest **Entry**, unchanged (`category` is to be mapped onto AltStore's list: [.scratch/source-categories](../.scratch/source-categories/spec.md))
 - `category` (decided 2026-12-27): always one of AltStore's eight lowercase values (`developer`, `entertainment`, `games`, `lifestyle`, `photo-video`, `social`, `utilities`, `other`), or absent. Never a free-form genre: AltStore, SideStore and BariStore would file the app under Other. Until the mapping is built, the **Entry**'s own value is still copied as it is (only FastSign's own app has one)
 - `tintColor`: from the newest **Entry**, as six hex digits without `#`. Three digits are widened (`f80` → `ff8800`); eight are left out, because AltStore reads them as ARGB and Feather as RGBA
 - `screenshots` and `screenshotURLs`: from the newest **Entry**, rewritten into one shape (see [store-compatibility.md](store-compatibility.md)):
@@ -392,7 +406,7 @@ Each app (**Variant**):
 AltStore, SideStore and Feather fail the **entire** source if any one app is invalid. So every app is checked before writing:
 
 - required non-empty strings: `name`, `bundleIdentifier`, `developerName`, `localizedDescription`
-- `iconURL` must be a valid URL
+- `iconURL` must be a valid URL: the **Entry**'s, or else the stored one (see *Source File format*), so an app whose **Entry** has no icon is published once its icon has been read. The run report counts the apps published this way
 - each version needs a string `version`, a `date` as `YYYY-MM-DD` or `YYYY-MM-DDTHH:MM:SS` with `Z` or `±HH:MM` (no fractional seconds), a valid `downloadURL` and an integer `size`
 - `minOSVersion` must be a string
 - `tintColor`, when present, must be six hex digits
@@ -445,11 +459,12 @@ site/styles.css, app.js, logic.js, favicon.svg   the page's stylesheet (compiled
 site/index.json            run summary + one record per Source
 site/sources/<slug>.json   one Source File per Source (including github-<owner>.json and unclassified.json)
 site/icons/<slug>.png|jpg  one icon per Source (Developer Sources: a copy of their GitHub avatar)
+site/app-icons/<file>.png  the app icons Source Files use in place of a missing one (absent when none)
 wrangler.jsonc             the Worker config, copied from deploy/
 ```
 
 - The branch holds nothing else: the run's state is in the **Backend**. A `_state/` folder left from before the move is deleted by the workflow's next commit; it stays in the branch's history.
-- Only `site/` is served (the Worker's `assets.directory`). A build writes `sources/` and `icons/` from nothing, so a removed **Source** disappears. A build removes the `index.html`, `index.json` and `sources/` that builds before the move left at the root; the sanity check reads the old root `index.json` once if `site/index.json` does not exist yet.
+- Only `site/` is served (the Worker's `assets.directory`). A build writes `sources/`, `icons/` and `app-icons/` from nothing, so a removed **Source** disappears. A build removes the `index.html`, `index.json` and `sources/` that builds before the move left at the root; the sanity check reads the old root `index.json` once if `site/index.json` does not exist yet.
 - `index.json` contains `generatedAt`, the **Aggregate Repo**'s **Entry** count, and per **Source**: `slug`, `name`, `kind`, `url`, `apps` (**Variants**), `entries`, `unverified`, `trust` (the **Trust Level**), `trustReason` (its reason, `null` when none), `cautionReason` (`null` unless Caution; kept for older readers), `icon` (the published icon's path relative to the site root, such as `icons/ipavault.jpg`; `null` for a **Source** with no published icon).
 - `index.html` (static; every row is written into the HTML, so it needs no data request). Built on 2026-12-22. Light theme, for a first-time visitor:
   - a short introduction, three steps, and a card defining **Source**, Apps, Versions (the **Entry** count), Unverified, Developer, Mixed and the **Trust Levels**
@@ -477,6 +492,7 @@ wrangler.jsonc             the Worker config, copied from deploy/
   - unknown libraries
   - new **Variants** and **Variant IDs**
   - apps dropped by validation
+  - apps published with our icon, when there are any
   - repo size
 
 ## Store compatibility notes (for index.html and README)
@@ -589,7 +605,8 @@ The one setting kept out of it is `BACKEND_REPO`, which is secret (see *Local se
   - plist reader (XML and binary)
   - the host rules and the polite fetcher (`polite-fetch.js`, `get` not yet used by the pipeline)
   - Mach-O reader (`macho.js`, used for the main program): from the start of a program or tweak dylib, the libraries it loads (without system and Swift ones), its install name, whether it is encrypted and its minimum iOS. A fat file is read from its arm64 slice. A file it cannot read within its byte cap gives a reason, never an error
-  - app icon converter (`cgbi.js`): turns Apple's altered CgBI PNG into a standard PNG and returns a standard PNG as is. Anything else gives `null`: a broken file, one over 1024×1024 or 4 MB (read or written), or an interlaced or non-RGB(A) 8-bit CgBI. Each row keeps its PNG filter type, so the result is about as small as the input. Not wired in yet
+  - app icon converter (`cgbi.js`): turns Apple's altered CgBI PNG into a standard PNG and returns a standard PNG as is. Anything else gives `null`: a broken file, one over 1024×1024 or 4 MB (read or written), or an interlaced or non-RGB(A) 8-bit CgBI. Each row keeps its PNG filter type, so the result is about as small as the input. Used by the app icons pass
+  - app icons (`icon-pass.js`): the pass, and the copies a build publishes
   - extension point labels (`extension-points.js`: what each app extension is, from its extension point identifier, and one line that lists a build's extensions)
   - App Store facts from `iTunesMetadata.plist` (`itunes-metadata.js`, not read by the inspector yet). The file also holds the downloader's Apple ID, name and purchase details, so it is read through an allowlist: `itemId`, `softwareVersionBundleId`, `itemName`, `artistName`, `artistId`, `genre`, `genreId`, `subgenres` (`{ genreId, genre }`, in the plist's order, at most 16) and `releaseDate`. Every key is present, `null` when missing or of the wrong type (a string of digits counts as a number; a string over 256 characters is `null`). Apple's genre names are kept as they are. A file that is broken, not a dictionary or over 128 KiB gives `null`, and no error is raised
   - strings file reader (`strings-file.js`, not yet used by the pipeline): a `.strings` file as keys and text, in the file's order. It reads old-style `"key" = "value";` in UTF-8 or UTF-16 (with or without a BOM), with comments and escapes, and XML or binary plists through the plist reader. A file over 1 MiB or a broken plist gives nothing; a key over 256 characters or a value over 1,000 is left out; at most 5,000 entries are kept. In an old-style file, a string or comment that never closes ends the reading
@@ -634,7 +651,7 @@ The one setting kept out of it is `BACKEND_REPO`, which is secret (see *Local se
   | `avatars/` | `ours`, file by file | neither |
   | `bridges.json` | `theirs`: edited by hand on the remote, never committed by a push | download only |
   | a pass's store | `newer`: union by key; for one both writers changed, an `ok` record wins over a failure, otherwise the newer `checkedAt` | download and upload |
-  | a pass's folder | `follows`, file by file: with two copies, the one whose record in the index (naming it in `file`) `newer` would keep | download and upload |
+  | a pass's folder | `follows`, file by file: with two differing copies, the one whose record in the index (naming it in `file`) `newer` would keep | download and upload |
 
 - Tests run against a small hand-made `repo.json` fixture plus tiny zip, plist and Mach-O fixtures. Together they cover:
   - several **Sources** and an unknown origin

@@ -41,6 +41,8 @@ test('the list names every state file with its merge rule and what the seed move
       ['hosts.json', 'ours', false, false],
       ['avatars/', 'ours', false, false],
       ['bridges.json', 'theirs', true, false],
+      ['app-icons/', 'follows', true, true],
+      ['app-icons.json', 'newer', true, true],
     ],
   );
 });

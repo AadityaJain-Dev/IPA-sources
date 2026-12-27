@@ -212,7 +212,7 @@ test('seed then seed-upload puts the facts store in the Backend, and another com
   assert.deepEqual(first, { records: fixture.apps.length, pushed: true });
   const tracked = git(['ls-tree', '-r', '--name-only', 'main'], remote).split('\n');
   assert.equal(tracked.filter((path) => path.startsWith('ipa-facts/')).length, 16);
-  assert.deepEqual(tracked.filter((path) => !path.startsWith('ipa-facts/')), ['variants.json'], 'hosts.json stays local');
+  assert.deepEqual(tracked.filter((path) => !path.startsWith('ipa-facts/')), ['app-icons.json', 'variants.json'], 'hosts.json stays local');
 
   // Another computer: a fresh clone gets the uploaded facts.
   const cloneState = join(root, 'two', '_state');
