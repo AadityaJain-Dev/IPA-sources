@@ -86,14 +86,13 @@ contributing 07 Wanted Lists (now) ─┬─> 01 guides (+ collect-step 02) ─�
 Everything below has no open blocker. Each item is one agent; check the shared-files table before running two agents on the same file.
 
 **Agents, Track B first:**
-- private-state: 05 (seed commands use the **Backend**), 07 (archive old facts records)
-- ipa-reread: 10 (main program read), 11 (`iTunesMetadata.plist` read); 12 waits for private-state 05
+- ipa-reread: 12 (the distinct-key pass runner); then 13–16 (the passes) once it lands
 
 **Agents, Track A, when there is room:**
-- collect-step 06 (polite fetcher), per-source-files 01, entry-archive 01, collect-step 01 and 02, feed-collector 01, contributing 07
+- per-source-files 01, entry-archive 01, collect-step 01 and 02, feed-collector 01, contributing 07
 
 **You (the maintainer):**
-- Don't run `seed` or `seed:upload` until private-state 05 is merged.
+- The seed now works through the **Backend** (`BACKEND_REPO` in `.env`); hold the re-read (ipa-reread 17) until 13–16 land.
 - telegram-bridge 01 (`needs-info`): research the four decisions and how fastsign does it.
 - Later: private-state 08 (rewrite `publish` history), ipa-reread 17 (the re-read run), leave-aggregate-repo 04 (switch), moving the three Bridge specs to their own repositories, and the website redesign.
 

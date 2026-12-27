@@ -195,8 +195,8 @@ Pure modules (05–09) have no network code and no shared files, so they can be 
 | 07 | Apple's altered PNG to a standard PNG | nothing | done 2026-12-27 ([closed](../closed.md)) |
 | 08 | Extension point labels | nothing | done 2026-12-27 ([closed](../closed.md)) |
 | 09 | Safe keys from iTunesMetadata.plist | nothing | done 2026-12-27 ([closed](../closed.md)) |
-| 10 | [Read the start of the main program](issues/10-main-program-read.md) | 02, 04, 05, 19 | ready-for-agent |
-| 11 | [Read iTunesMetadata.plist in the reader](issues/11-itunes-metadata-read.md) | 04, 09, 19 | ready-for-agent |
+| 10 | Read the start of the main program | 02, 04, 05, 19 | done 2026-12-27 ([closed](../closed.md)) |
+| 11 | Read iTunesMetadata.plist in the reader | 04, 09, 19 | done 2026-12-27 ([closed](../closed.md)) |
 | 12 | [The distinct-key pass runner](issues/12-pass-runner.md) | 03, private-state/05 | ready-for-agent |
 | 13 | [Tweak files pass](issues/13-tweak-files-pass.md) | 02, 04, 05, 12, 19 | ready-for-agent |
 | 14 | [Settings bundles pass](issues/14-settings-bundles-pass.md) | 02, 04, 06, 12, 19 | ready-for-agent |

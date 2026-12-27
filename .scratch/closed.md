@@ -38,6 +38,15 @@ Tickets deleted once merged; the behaviour is in [docs/design.md](../docs/design
 - **ipa-reread 06**: `.strings` and settings-label readers for the Features line, not wired in yet.
 - **ipa-reread 21**: the facts store is the folder `ipa-facts/` of 16 files; the old single file migrates itself and is `retired` in the state-file list.
 
+## Built in wave 3 (2026-12-27)
+
+Tickets deleted once merged; the behaviour is in [docs/design.md](../docs/design.md).
+
+- **private-state 05**: `seed`, `seed:upload` and `seed:download` work through a clone of the **Backend** in `.cache/backend`, named by `BACKEND_REPO` in the environment or `.env`; nothing writes `_state/` to `publish` again.
+- **private-state 07**: facts records no published **Entry** points to for 30 days move to `ipa-facts-archive/` (16 files like the store, because the archive only grows) and come back when listed again.
+- **ipa-reread 10 and 11**: each read keeps `main` (the first 32 KB of the main program) and `appStore` (allowlisted `iTunesMetadata.plist` keys, no personal data). `FACTS_VERSION` is now 2.
+- **collect-step 06**: one set of host rules in `src/polite-fetch.js`, used by inspection and by the new `get` that feeds will use.
+
 ## Dropped in triage (2026-12-27)
 
 Removed when every spec was triaged; the decisions are in the [roadmap](roadmap.md) *Triage decisions*.
