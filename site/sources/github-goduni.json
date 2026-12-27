@@ -17,7 +17,7 @@
       "bundleID": "me.goduni.unissh",
       "developerName": "goduni",
       "subtitle": "UniSSH is an SSH client that keeps your connection details in end-to-end encrypted vaults, which sync through a server you host yourself.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: me.goduni.unissh\n• Size: 13 MB\n──────────\nUniSSH is an SSH client that keeps your connection details in end-to-end encrypted vaults, which sync through a server you host yourself.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: me.goduni.unissh\n• Size: 13 MB\n──────────\nUniSSH is an SSH client that keeps your connection details in end-to-end encrypted vaults, which sync through a server you host yourself.",
       "iconURL": "https://raw.githubusercontent.com/goduni/unissh/93504a1dd16810fc1c24f0cf9347b321034250d9/client/src-tauri/icons/ios/AppIcon-512@2x.png",
       "icon": "https://raw.githubusercontent.com/goduni/unissh/93504a1dd16810fc1c24f0cf9347b321034250d9/client/src-tauri/icons/ios/AppIcon-512@2x.png",
       "tintColor": "000000",

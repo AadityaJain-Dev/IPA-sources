@@ -17,7 +17,7 @@
       "bundleID": "com.rileytestut.AltStore",
       "developerName": "Riley & Shane",
       "subtitle": "AltStore is an alternative app store for non-jailbroken devices, letting you install Delta, an all-in-one emulator, and sideload other .ipa files…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (AltWidgetExtension)\n• Devices: iPhone · Minimum iOS 17.4\n• Installs as: com.rileytestut.AltStore\n• Size: 41 MB\n──────────\nAltStore is an alternative app store for non-jailbroken devices, letting you install Delta, an all-in-one emulator, and sideload other .ipa files straight from the Files app.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (AltWidgetExtension)\n• Devices: iPhone · Minimum iOS 17.4\n• Installs as: com.rileytestut.AltStore\n• Size: 41 MB\n──────────\nAltStore is an alternative app store for non-jailbroken devices, letting you install Delta, an all-in-one emulator, and sideload other .ipa files straight from the Files app.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AltStore/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AltStore/icon.webp",
       "tintColor": "000000",

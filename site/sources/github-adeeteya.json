@@ -17,7 +17,7 @@
       "bundleID": "com.adeeteya.classipod",
       "developerName": "adeeteya",
       "subtitle": "ClassiPod is a music player that recreates the iPod Classic look and click-wheel feel for your local library, and it can also stream from Subsonic…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.adeeteya.classipod\n• Size: 11 MB\n──────────\nClassiPod is a music player that recreates the iPod Classic look and click-wheel feel for your local library, and it can also stream from Subsonic or Navidrome servers.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.adeeteya.classipod\n• Size: 11 MB\n──────────\nClassiPod is a music player that recreates the iPod Classic look and click-wheel feel for your local library, and it can also stream from Subsonic or Navidrome servers.",
       "iconURL": "https://raw.githubusercontent.com/adeeteya/Classipod/c92125d79afec31c9f1cca9e14dab05fd360d823/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
       "icon": "https://raw.githubusercontent.com/adeeteya/Classipod/c92125d79afec31c9f1cca9e14dab05fd360d823/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
       "tintColor": "000000",

@@ -17,28 +17,28 @@
       "bundleID": "com.tiebalite.app",
       "developerName": "toamdou",
       "subtitle": "TiebaLite is a native client for browsing Baidu Tieba forums, with sign-in support and filtering options. It is in Chinese and can browse and read…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (TiebaLiveActivity)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.tiebalite.app\n• Size: 5 MB\n──────────\nTiebaLite is a native client for browsing Baidu Tieba forums, with sign-in support and filtering options. It is in Chinese and can browse and read content but cannot post.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (TiebaLiveActivity)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.tiebalite.app\n• Size: 7 MB\n──────────\nTiebaLite is a native client for browsing Baidu Tieba forums, with sign-in support and filtering options. It is in Chinese and can browse and read content but cannot post.",
       "iconURL": "https://raw.githubusercontent.com/toamdou/TiebaLite-IOS/bc180fc5184a07fad08ce6e9d1c0abfad6a9afdc/TiebaLite/Images.xcassets/AppIcon.appiconset/icon-1024.png",
       "icon": "https://raw.githubusercontent.com/toamdou/TiebaLite-IOS/bc180fc5184a07fad08ce6e9d1c0abfad6a9afdc/TiebaLite/Images.xcassets/AppIcon.appiconset/icon-1024.png",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "2.2.0",
-          "buildVersion": "6",
-          "date": "2026-10-22",
-          "downloadURL": "https://github.com/toamdou/TiebaLite-IOS/releases/download/v2.2.0/TiebaLite-v2.2.0.ipa",
-          "size": 4560839,
+          "version": "3.0",
+          "buildVersion": "7",
+          "date": "2026-12-27",
+          "downloadURL": "https://github.com/toamdou/TiebaLite-IOS/releases/download/v3.0/TiebaLite-v3.0.ipa",
+          "size": 6591185,
           "minOSVersion": "17.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (TiebaLiveActivity)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.tiebalite.app\n• Size: 5 MB\n──────────\nTiebaLite is a native client for browsing Baidu Tieba forums, with sign-in support and filtering options. It is in Chinese and can browse and read…"
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (TiebaLiveActivity)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.tiebalite.app\n• Size: 7 MB\n──────────\nTiebaLite is a native client for browsing Baidu Tieba forums, with sign-in support and filtering options. It is in Chinese and can browse and read…"
         }
       ],
-      "version": "2.2.0",
-      "versionDate": "2026-10-22",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (TiebaLiveActivity)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.tiebalite.app\n• Size: 5 MB\n──────────\nTiebaLite is a native client for browsing Baidu Tieba forums, with sign-in support and filtering options. It is in Chinese and can browse and read…",
-      "downloadURL": "https://github.com/toamdou/TiebaLite-IOS/releases/download/v2.2.0/TiebaLite-v2.2.0.ipa",
-      "size": 4560839,
+      "version": "3.0",
+      "versionDate": "2026-12-27",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (TiebaLiveActivity)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.tiebalite.app\n• Size: 7 MB\n──────────\nTiebaLite is a native client for browsing Baidu Tieba forums, with sign-in support and filtering options. It is in Chinese and can browse and read…",
+      "downloadURL": "https://github.com/toamdou/TiebaLite-IOS/releases/download/v3.0/TiebaLite-v3.0.ipa",
+      "size": 6591185,
       "minOSVersion": "17.0",
-      "fullDate": "20261022000000",
+      "fullDate": "20261227000000",
       "type": 1
     }
   ]

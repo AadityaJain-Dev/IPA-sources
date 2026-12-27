@@ -17,7 +17,7 @@
       "bundleID": "com.obsidianirc.dev",
       "developerName": "obbyworld",
       "subtitle": "Obby is an IRC chat client with avatars, threaded replies, reactions, encrypted direct messages, and searchable message history.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.obsidianirc.dev\n• Size: 12 MB\n──────────\nObby is an IRC chat client with avatars, threaded replies, reactions, encrypted direct messages, and searchable message history.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.obsidianirc.dev\n• Size: 12 MB\n──────────\nObby is an IRC chat client with avatars, threaded replies, reactions, encrypted direct messages, and searchable message history.",
       "iconURL": "https://raw.githubusercontent.com/obbyworld/obby/82b0709d186c28802c5430eef1d7da8baeea3dd7/src-tauri/gen/apple/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
       "icon": "https://raw.githubusercontent.com/obbyworld/obby/82b0709d186c28802c5430eef1d7da8baeea3dd7/src-tauri/gen/apple/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
       "tintColor": "000000",

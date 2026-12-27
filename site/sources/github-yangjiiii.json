@@ -17,7 +17,7 @@
       "bundleID": "com.yangjiii.EnsWilde",
       "developerName": "YangJiiii",
       "subtitle": "EnsWilde is an on-device tool that uses sparserestore exploits to write system files on recent iOS versions. It can silence the call recording…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: EnsWilde.debug, __preview\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.yangjiii.EnsWilde\n• Size: 14 MB\n──────────\nEnsWilde is an on-device tool that uses sparserestore exploits to write system files on recent iOS versions. It can silence the call recording alert, change the Wallet background, edit MobileGestalt values, and restyle the passcode keypad. Back up first, as a bootloop is possible.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: EnsWilde.debug, __preview\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.yangjiii.EnsWilde\n• Size: 14 MB\n──────────\nEnsWilde is an on-device tool that uses sparserestore exploits to write system files on recent iOS versions. It can silence the call recording alert, change the Wallet background, edit MobileGestalt values, and restyle the passcode keypad. Back up first, as a bootloop is possible.",
       "iconURL": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/com.yangjiii.EnsWilde.png",
       "icon": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/com.yangjiii.EnsWilde.png",
       "tintColor": "000000",

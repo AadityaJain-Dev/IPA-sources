@@ -17,28 +17,28 @@
       "bundleID": "com.shipofharkinian.ios",
       "developerName": "linkzenic",
       "subtitle": "Ship of Harkinian is an iOS port of the Ocarina of Time decompilation project, letting you play the classic Zelda adventure with modern…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.shipofharkinian.ios\n• Size: 40 MB\n──────────\nShip of Harkinian is an iOS port of the Ocarina of Time decompilation project, letting you play the classic Zelda adventure with modern enhancements. You must supply your own ROM to run it.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.shipofharkinian.ios\n• Size: 40 MB\n──────────\nShip of Harkinian is an iOS port of the Ocarina of Time decompilation project, letting you play the classic Zelda adventure with modern enhancements. You must supply your own ROM to run it.",
       "iconURL": "https://raw.githubusercontent.com/linkzenic/Shipwright-Ports/58cfc33f2efbebd28d726f77a6adaa13bccd4920/soh/macosx/sohIcon.png",
       "icon": "https://raw.githubusercontent.com/linkzenic/Shipwright-Ports/58cfc33f2efbebd28d726f77a6adaa13bccd4920/soh/macosx/sohIcon.png",
       "tintColor": "000000",
       "versions": [
         {
           "version": "9.3.3",
-          "buildVersion": "25",
-          "date": "2026-12-20",
-          "downloadURL": "https://github.com/linkzenic/Shipwright-Ports/releases/download/v9.3.3-ports.1/Ship-of-Harkinian-9.3.3-ports.1-iOS-unsigned.ipa",
-          "size": 40125774,
+          "buildVersion": "28",
+          "date": "2026-12-27",
+          "downloadURL": "https://github.com/linkzenic/Shipwright-Ports/releases/download/v9.3.3-ports.4/Ship-of-Harkinian-9.3.3-ports.4-iOS-unsigned.ipa",
+          "size": 40337065,
           "minOSVersion": "15.0",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.shipofharkinian.ios\n• Size: 40 MB\n──────────\nShip of Harkinian is an iOS port of the Ocarina of Time decompilation project, letting you play the classic Zelda adventure with modern…"
         }
       ],
       "version": "9.3.3",
-      "versionDate": "2026-12-20",
+      "versionDate": "2026-12-27",
       "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.shipofharkinian.ios\n• Size: 40 MB\n──────────\nShip of Harkinian is an iOS port of the Ocarina of Time decompilation project, letting you play the classic Zelda adventure with modern…",
-      "downloadURL": "https://github.com/linkzenic/Shipwright-Ports/releases/download/v9.3.3-ports.1/Ship-of-Harkinian-9.3.3-ports.1-iOS-unsigned.ipa",
-      "size": 40125774,
+      "downloadURL": "https://github.com/linkzenic/Shipwright-Ports/releases/download/v9.3.3-ports.4/Ship-of-Harkinian-9.3.3-ports.4-iOS-unsigned.ipa",
+      "size": 40337065,
       "minOSVersion": "15.0",
-      "fullDate": "20261220000000",
+      "fullDate": "20261227000000",
       "type": 1
     }
   ]

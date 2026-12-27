@@ -17,7 +17,7 @@
       "bundleID": "com.example.piliplus",
       "developerName": "bggRGjQaUbCoE",
       "subtitle": "PiliPlus is a community-built third-party Bilibili client with a Flutter interface, letting you browse a Bilibili feed and play videos in its own…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.example.piliplus\n• Size: 25 MB\n──────────\nPiliPlus is a community-built third-party Bilibili client with a Flutter interface, letting you browse a Bilibili feed and play videos in its own player. It is an independent app, not affiliated with Bilibili.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.example.piliplus\n• Size: 25 MB\n──────────\nPiliPlus is a community-built third-party Bilibili client with a Flutter interface, letting you browse a Bilibili feed and play videos in its own player. It is an independent app, not affiliated with Bilibili.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliPlus/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliPlus/icon.webp",
       "tintColor": "000000",

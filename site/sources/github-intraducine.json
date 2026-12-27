@@ -17,7 +17,7 @@
       "bundleID": "software.iridium",
       "developerName": "intraducine",
       "subtitle": "Iridium is an experimental iPhone and iPad runtime for running Windows games, with a native game library plus touch, keyboard, mouse, and controller…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (IridiumJITHelper)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: software.iridium\n• Size: 400 MB\n──────────\nIridium is an experimental iPhone and iPad runtime for running Windows games, with a native game library plus touch, keyboard, mouse, and controller support. It requires iOS 18 or later, JIT, and your own game files, and compatibility varies by game and device.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (IridiumJITHelper)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: software.iridium\n• Size: 400 MB\n──────────\nIridium is an experimental iPhone and iPad runtime for running Windows games, with a native game library plus touch, keyboard, mouse, and controller support. It requires iOS 18 or later, JIT, and your own game files, and compatibility varies by game and device.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Iridium/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Iridium/icon.webp",
       "tintColor": "000000",

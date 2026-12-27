@@ -17,7 +17,7 @@
       "bundleID": "com.amgiapp.AmgiApp",
       "developerName": "antigluten",
       "subtitle": "Amgi is an offline flashcard app that uses the official Anki engine, so your existing decks and cards work as expected. Sync is optional and…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (AmgiWidget)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.amgiapp.AmgiApp\n• Size: 40 MB\n──────────\nAmgi is an offline flashcard app that uses the official Anki engine, so your existing decks and cards work as expected. Sync is optional and connects to your own server rather than a hosted service.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (AmgiWidget)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.amgiapp.AmgiApp\n• Size: 40 MB\n──────────\nAmgi is an offline flashcard app that uses the official Anki engine, so your existing decks and cards work as expected. Sync is optional and connects to your own server rather than a hosted service.",
       "iconURL": "https://raw.githubusercontent.com/antigluten/amgi/22ba98f73ca71b5602e13277e5e82b48ef2635ad/AmgiApp/Resources/Assets.xcassets/Handwritten.appiconset/AppIcon-1024.png",
       "icon": "https://raw.githubusercontent.com/antigluten/amgi/22ba98f73ca71b5602e13277e5e82b48ef2635ad/AmgiApp/Resources/Assets.xcassets/Handwritten.appiconset/AppIcon-1024.png",
       "tintColor": "000000",

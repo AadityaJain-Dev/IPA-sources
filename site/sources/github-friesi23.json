@@ -17,7 +17,7 @@
       "bundleID": "io.github.friesi23.mhabit",
       "developerName": "FriesI23",
       "subtitle": "A habit tracker that scores your daily routines, charts your progress, and syncs through WebDAV while keeping your data on the device.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (HabitWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: io.github.friesi23.mhabit\n• Size: 18 MB\n──────────\nA habit tracker that scores your daily routines, charts your progress, and syncs through WebDAV while keeping your data on the device.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (HabitWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: io.github.friesi23.mhabit\n• Size: 18 MB\n──────────\nA habit tracker that scores your daily routines, charts your progress, and syncs through WebDAV while keeping your data on the device.",
       "iconURL": "https://raw.githubusercontent.com/FriesI23/mhabit/620d2c4cca0291f728f65ebc4390be896b0e771d/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/FriesI23/mhabit/620d2c4cca0291f728f65ebc4390be896b0e771d/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "000000",

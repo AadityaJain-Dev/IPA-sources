@@ -17,7 +17,7 @@
       "bundleID": "com.lumina.ereader",
       "developerName": "MilkFeng",
       "subtitle": "Lumina is a lightweight EPUB reader with bookshelf grouping and light and dark themes.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.lumina.ereader\n• Size: 13 MB\n──────────\nLumina is a lightweight EPUB reader with bookshelf grouping and light and dark themes.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.lumina.ereader\n• Size: 13 MB\n──────────\nLumina is a lightweight EPUB reader with bookshelf grouping and light and dark themes.",
       "iconURL": "https://raw.githubusercontent.com/MilkFeng/lumina/32f2aa42c4a8efe153061076a7dac1f5bfdf979b/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/MilkFeng/lumina/32f2aa42c4a8efe153061076a7dac1f5bfdf979b/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "000000",

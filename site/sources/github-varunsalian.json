@@ -17,7 +17,7 @@
       "bundleID": "com.varunsalian.debrify",
       "developerName": "varunsalian",
       "subtitle": "Debrify is a media hub and player that pulls together your own cloud storage, WebDAV servers, IPTV playlists and add-on catalogues in one place…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.varunsalian.debrify\n• Size: 40 MB\n──────────\nDebrify is a media hub and player that pulls together your own cloud storage, WebDAV servers, IPTV playlists and add-on catalogues in one place. This build is unmodified, so you get the app as its developer intended.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.varunsalian.debrify\n• Size: 40 MB\n──────────\nDebrify is a media hub and player that pulls together your own cloud storage, WebDAV servers, IPTV playlists and add-on catalogues in one place. This build is unmodified, so you get the app as its developer intended.",
       "iconURL": "https://raw.githubusercontent.com/varunsalian/debrify/a8dfae25fc1d5b45ed700baea7e0164ef99f127d/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/varunsalian/debrify/a8dfae25fc1d5b45ed700baea7e0164ef99f127d/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "000000",

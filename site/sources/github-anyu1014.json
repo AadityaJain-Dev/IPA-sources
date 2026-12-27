@@ -17,9 +17,9 @@
       "bundleID": "com.antunes.app",
       "developerName": "Anyu1014",
       "subtitle": "Antunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.antunes.app\n• Size: 14 MB\n──────────\nAntunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android. It offers cross-platform search, favorites and playlists, offline playback, lyrics and custom audio sources.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/Anyu1014/Antunes/c20d6ecbe5c6d5af7c4ac61294261e06c639369e/ios/KumoneIOS/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "icon": "https://raw.githubusercontent.com/Anyu1014/Antunes/c20d6ecbe5c6d5af7c4ac61294261e06c639369e/ios/KumoneIOS/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.antunes.app\n• Size: 14 MB\n──────────\nAntunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android. It offers cross-platform search, favorites and playlists, offline playback, lyrics and custom audio sources.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
       "tintColor": "000000",
       "versions": [
         {
@@ -30,15 +30,6 @@
           "size": 14012136,
           "minOSVersion": "16.0",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.antunes.app\n• Size: 14 MB\n──────────\nAntunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android…"
-        },
-        {
-          "version": "5.2",
-          "buildVersion": "69",
-          "date": "2026-12-25",
-          "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/5.2/Antunes-5.2.ipa",
-          "size": 13104387,
-          "minOSVersion": "16.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.antunes.app\n• Size: 13 MB\n──────────\nAntunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android…"
         }
       ],
       "version": "5.3",

@@ -17,7 +17,7 @@
       "bundleID": "com.termoso.ios",
       "developerName": "termoso",
       "subtitle": "Termoso is an SSH and SFTP client for iOS, with optional end-to-end encrypted sync through a server you can host yourself.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.termoso.ios\n• Size: 9 MB\n──────────\nTermoso is an SSH and SFTP client for iOS, with optional end-to-end encrypted sync through a server you can host yourself.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.termoso.ios\n• Size: 9 MB\n──────────\nTermoso is an SSH and SFTP client for iOS, with optional end-to-end encrypted sync through a server you can host yourself.",
       "iconURL": "https://raw.githubusercontent.com/termoso/termoso/7970a9ca9366b658c109799ea00c7c2ab0d991f4/apps/ios/Termoso/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "icon": "https://raw.githubusercontent.com/termoso/termoso/7970a9ca9366b658c109799ea00c7c2ab0d991f4/apps/ios/Termoso/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "000000",

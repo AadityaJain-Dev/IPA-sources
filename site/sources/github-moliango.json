@@ -17,7 +17,7 @@
       "bundleID": "com.naine.doer",
       "developerName": "moliango",
       "subtitle": "Doer is a native iOS client for the Linux.do community forum, built with UIKit and Swift rather than SwiftUI. It gives you a fast, lightweight way…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (DoerShare, DoerWidget)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.naine.doer\n• Size: 29 MB\n──────────\nDoer is a native iOS client for the Linux.do community forum, built with UIKit and Swift rather than SwiftUI. It gives you a fast, lightweight way to browse and take part in discussions on the go.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (DoerShare, DoerWidget)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.naine.doer\n• Size: 29 MB\n──────────\nDoer is a native iOS client for the Linux.do community forum, built with UIKit and Swift rather than SwiftUI. It gives you a fast, lightweight way to browse and take part in discussions on the go.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/icon.webp",
       "tintColor": "000000",

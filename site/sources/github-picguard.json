@@ -17,7 +17,7 @@
       "bundleID": "com.kjxbyz.picguard",
       "developerName": "picguard",
       "subtitle": "PicGuard adds watermarks and signatures to your pictures, letting you stamp text or a signature onto photos before sharing them. This build keeps…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.kjxbyz.picguard\n• Size: 34 MB\n──────────\nPicGuard adds watermarks and signatures to your pictures, letting you stamp text or a signature onto photos before sharing them. This build keeps things simple with no extra tweaks or modifications.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.kjxbyz.picguard\n• Size: 34 MB\n──────────\nPicGuard adds watermarks and signatures to your pictures, letting you stamp text or a signature onto photos before sharing them. This build keeps things simple with no extra tweaks or modifications.",
       "iconURL": "https://raw.githubusercontent.com/picguard/picguard/2a228ac510d83155b16035f19d6d1bdf1db7f653/ios/Runner/Assets.xcassets/AppIcon-pro.appiconset/1024.png",
       "icon": "https://raw.githubusercontent.com/picguard/picguard/2a228ac510d83155b16035f19d6d1bdf1db7f653/ios/Runner/Assets.xcassets/AppIcon-pro.appiconset/1024.png",
       "tintColor": "000000",

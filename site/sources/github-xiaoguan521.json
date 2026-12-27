@@ -17,7 +17,7 @@
       "bundleID": "com.duanju.duanjuApp",
       "developerName": "xiaoguan521",
       "subtitle": "真果鉴 is a Flutter-based short drama app, formerly known as 短剧库 APP, that handles source requests, parsing, downloads and playback entirely on your…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: com.duanju.duanjuApp\n• Size: 32 MB\n──────────\n真果鉴 is a Flutter-based short drama app, formerly known as 短剧库 APP, that handles source requests, parsing, downloads and playback entirely on your device.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: com.duanju.duanjuApp\n• Size: 32 MB\n──────────\n真果鉴 is a Flutter-based short drama app, formerly known as 短剧库 APP, that handles source requests, parsing, downloads and playback entirely on your device.",
       "iconURL": "https://raw.githubusercontent.com/xiaoguan521/guoapp/7d31dacc206c696cdf279fb32b0950d09b9ef9ba/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/xiaoguan521/guoapp/7d31dacc206c696cdf279fb32b0950d09b9ef9ba/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "000000",

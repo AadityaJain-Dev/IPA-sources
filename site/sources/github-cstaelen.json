@@ -17,7 +17,7 @@
       "bundleID": "com.shazarr.app",
       "developerName": "cstaelen",
       "subtitle": "Shazarr identifies songs using your device's microphone and can send the results to Lidarr, Tidarr, or Soulsync for further handling.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.shazarr.app\n• Size: 2 MB\n──────────\nShazarr identifies songs using your device's microphone and can send the results to Lidarr, Tidarr, or Soulsync for further handling.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.shazarr.app\n• Size: 2 MB\n──────────\nShazarr identifies songs using your device's microphone and can send the results to Lidarr, Tidarr, or Soulsync for further handling.",
       "iconURL": "https://raw.githubusercontent.com/cstaelen/shazarr/b32192b5a430f8ea7b23fbf13e38c47cc72bfae2/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
       "icon": "https://raw.githubusercontent.com/cstaelen/shazarr/b32192b5a430f8ea7b23fbf13e38c47cc72bfae2/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
       "tintColor": "000000",

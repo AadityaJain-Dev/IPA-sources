@@ -17,7 +17,7 @@
       "bundleID": "com.eltavine.zhihuhyperion",
       "developerName": "eltavine",
       "subtitle": "A third-party client for Zhihu, the Chinese question-and-answer platform, that strips out adverts and paid content and can optionally generate AI…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.eltavine.zhihuhyperion\n• Size: 24 MB\n──────────\nA third-party client for Zhihu, the Chinese question-and-answer platform, that strips out adverts and paid content and can optionally generate AI summaries of answers. The interface is in Chinese.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.eltavine.zhihuhyperion\n• Size: 24 MB\n──────────\nA third-party client for Zhihu, the Chinese question-and-answer platform, that strips out adverts and paid content and can optionally generate AI summaries of answers. The interface is in Chinese.",
       "iconURL": "https://raw.githubusercontent.com/eltavine/Zhihu-Hyperion/1c43582346e4a110ec20ddccfdab24c32e213509/iosApp/ZhihuHyperion/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "icon": "https://raw.githubusercontent.com/eltavine/Zhihu-Hyperion/1c43582346e4a110ec20ddccfdab24c32e213509/iosApp/ZhihuHyperion/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "000000",

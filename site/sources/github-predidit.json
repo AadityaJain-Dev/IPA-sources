@@ -17,7 +17,7 @@
       "bundleID": "com.example.kazumi",
       "developerName": "Predidit",
       "subtitle": "Kazumi is a Flutter-based anime streaming app that uses custom XPath rules to gather shows from multiple sources, with catalog browsing, search…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.example.kazumi\n• Size: 32 MB\n──────────\nKazumi is a Flutter-based anime streaming app that uses custom XPath rules to gather shows from multiple sources, with catalog browsing, search, episode playback, danmaku comments, watchlists, history, and speed controls. It also supports rule import and sharing plus real-time Anime4K upscaling.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.example.kazumi\n• Size: 32 MB\n──────────\nKazumi is a Flutter-based anime streaming app that uses custom XPath rules to gather shows from multiple sources, with catalog browsing, search, episode playback, danmaku comments, watchlists, history, and speed controls. It also supports rule import and sharing plus real-time Anime4K upscaling.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/icon.webp",
       "tintColor": "000000",

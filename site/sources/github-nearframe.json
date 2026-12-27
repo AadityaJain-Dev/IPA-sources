@@ -17,28 +17,28 @@
       "bundleID": "com.aigch.OpenParsec",
       "developerName": "hugeBlack",
       "subtitle": "OpenParsec is an open-source client for Parsec, the game streaming service, letting you connect to a remote PC from your iPhone or iPad. It supports…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.aigch.OpenParsec\n• Size: 4 MB\n──────────\nOpenParsec is an open-source client for Parsec, the game streaming service, letting you connect to a remote PC from your iPhone or iPad. It supports mouse, keyboard, and touch-screen input for controlling the host machine.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.aigch.OpenParsec\n• Size: 2 MB\n──────────\nOpenParsec is an open-source client for Parsec, the game streaming service, letting you connect to a remote PC from your iPhone or iPad. It supports mouse, keyboard, and touch-screen input for controlling the host machine.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenParsec/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenParsec/icon.webp",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "2.0.0",
-          "buildVersion": "262",
-          "date": "2026-11-13",
-          "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/2.0.0/OpenParsec.ipa",
-          "size": 4445097,
-          "minOSVersion": "14.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.aigch.OpenParsec\n• Size: 4 MB\n──────────\nOpenParsec is an open-source client for Parsec, the game streaming service, letting you connect to a remote PC from your iPhone or iPad. It supports…"
+          "version": "2.1.0",
+          "buildVersion": "347",
+          "date": "2026-12-26",
+          "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/2.1.0/OpenParsec.ipa",
+          "size": 2015703,
+          "minOSVersion": "15.0",
+          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.aigch.OpenParsec\n• Size: 2 MB\n──────────\nOpenParsec is an open-source client for Parsec, the game streaming service, letting you connect to a remote PC from your iPhone or iPad. It supports…"
         }
       ],
-      "version": "2.0.0",
-      "versionDate": "2026-11-13",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.aigch.OpenParsec\n• Size: 4 MB\n──────────\nOpenParsec is an open-source client for Parsec, the game streaming service, letting you connect to a remote PC from your iPhone or iPad. It supports…",
-      "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/2.0.0/OpenParsec.ipa",
-      "size": 4445097,
-      "minOSVersion": "14.0",
-      "fullDate": "20261113000000",
+      "version": "2.1.0",
+      "versionDate": "2026-12-26",
+      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.aigch.OpenParsec\n• Size: 2 MB\n──────────\nOpenParsec is an open-source client for Parsec, the game streaming service, letting you connect to a remote PC from your iPhone or iPad. It supports…",
+      "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/2.1.0/OpenParsec.ipa",
+      "size": 2015703,
+      "minOSVersion": "15.0",
+      "fullDate": "20261226000000",
       "type": 1
     }
   ]

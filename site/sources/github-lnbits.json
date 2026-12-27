@@ -17,7 +17,7 @@
       "bundleID": "com.nostr.anagram",
       "developerName": "lnbits",
       "subtitle": "A private messaging app built on Nostr, supporting direct messages, group chats, and audio or video calls.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.nostr.anagram\n• Size: 9 MB\n──────────\nA private messaging app built on Nostr, supporting direct messages, group chats, and audio or video calls.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.nostr.anagram\n• Size: 9 MB\n──────────\nA private messaging app built on Nostr, supporting direct messages, group chats, and audio or video calls.",
       "iconURL": "https://raw.githubusercontent.com/lnbits/anagram/5ece6cb33d7575685db7989d5ca8b1494b920265/static/pwa/icon-512.png",
       "icon": "https://raw.githubusercontent.com/lnbits/anagram/5ece6cb33d7575685db7989d5ca8b1494b920265/static/pwa/icon-512.png",
       "tintColor": "000000",

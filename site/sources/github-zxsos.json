@@ -17,28 +17,28 @@
       "bundleID": "com.hghubx.app",
       "developerName": "zxsos",
       "subtitle": "HGhubX is a cross-platform video client built on Tauri 2 that ships with no video sources of its own. You add content yourself through HGhubX v1…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.hghubx.app\n• Size: 8 MB\n──────────\nHGhubX is a cross-platform video client built on Tauri 2 that ships with no video sources of its own. You add content yourself through HGhubX v1 plugins or MacCMS and TVBox site subscriptions.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.hghubx.app\n• Size: 8 MB\n──────────\nHGhubX is a cross-platform video client built on Tauri 2 that ships with no video sources of its own. You add content yourself through HGhubX v1 plugins or MacCMS and TVBox site subscriptions.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/icon.webp",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "3.9.3",
-          "buildVersion": "3.9.3",
-          "date": "2026-12-23",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.9.3/HGhubX_3.9.3_ios.ipa",
-          "size": 8208212,
+          "version": "3.10.0",
+          "buildVersion": "3.10.0",
+          "date": "2026-12-26",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.0/HGhubX_3.10.0_ios.ipa",
+          "size": 8290643,
           "minOSVersion": "15.0",
           "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.hghubx.app\n• Size: 8 MB\n──────────\nHGhubX is a cross-platform video client built on Tauri 2 that ships with no video sources of its own. You add content yourself through HGhubX v1…"
         }
       ],
-      "version": "3.9.3",
-      "versionDate": "2026-12-23",
+      "version": "3.10.0",
+      "versionDate": "2026-12-26",
       "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.hghubx.app\n• Size: 8 MB\n──────────\nHGhubX is a cross-platform video client built on Tauri 2 that ships with no video sources of its own. You add content yourself through HGhubX v1…",
-      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.9.3/HGhubX_3.9.3_ios.ipa",
-      "size": 8208212,
+      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.0/HGhubX_3.10.0_ios.ipa",
+      "size": 8290643,
       "minOSVersion": "15.0",
-      "fullDate": "20261223000000",
+      "fullDate": "20261226000000",
       "type": 1
     }
   ]

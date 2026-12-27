@@ -17,7 +17,7 @@
       "bundleID": "it.ned.appdb-ios",
       "developerName": "n3d1117",
       "subtitle": "appdb is a web-based service for installing apps and tweaked builds onto your device, the successor to the older appaddict site. It was rebuilt by…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.0\n• Installs as: it.ned.appdb-ios\n• Size: 24 MB\n──────────\nappdb is a web-based service for installing apps and tweaked builds onto your device, the successor to the older appaddict site. It was rebuilt by former staff with a focus on simplicity, offering a straightforward interface that installs apps without needing a dedicated app.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.0\n• Installs as: it.ned.appdb-ios\n• Size: 24 MB\n──────────\nappdb is a web-based service for installing apps and tweaked builds onto your device, the successor to the older appaddict site. It was rebuilt by former staff with a focus on simplicity, offering a straightforward interface that installs apps without needing a dedicated app.",
       "iconURL": "https://static.appdb.to/images/cydia-1900000538-icon.png",
       "icon": "https://static.appdb.to/images/cydia-1900000538-icon.png",
       "tintColor": "000000",

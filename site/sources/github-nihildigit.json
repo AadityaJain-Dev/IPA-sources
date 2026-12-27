@@ -17,7 +17,7 @@
       "bundleID": "dev.piko.pikpak.ios",
       "developerName": "NihilDigit",
       "subtitle": "Piko is a third-party client for the PikPak cloud drive, letting you browse your files, play videos, and manage transfers from your iPhone.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: dev.piko.pikpak.ios\n• Size: 77 MB\n──────────\nPiko is a third-party client for the PikPak cloud drive, letting you browse your files, play videos, and manage transfers from your iPhone.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: dev.piko.pikpak.ios\n• Size: 77 MB\n──────────\nPiko is a third-party client for the PikPak cloud drive, letting you browse your files, play videos, and manage transfers from your iPhone.",
       "iconURL": "https://raw.githubusercontent.com/NihilDigit/piko/4fa9b249b1686929f52aa24a84995e7312ac7f4b/iosApp/Piko/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "icon": "https://raw.githubusercontent.com/NihilDigit/piko/4fa9b249b1686929f52aa24a84995e7312ac7f4b/iosApp/Piko/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "tintColor": "000000",

@@ -17,7 +17,7 @@
       "bundleID": "com.zephyr.breeze",
       "developerName": "deretame",
       "subtitle": "Breeze is a cross-platform manga reader built with Flutter, where manga sources are added as plugins through a built-in plugin store. It also…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.zephyr.breeze\n• Size: 30 MB\n──────────\nBreeze is a cross-platform manga reader built with Flutter, where manga sources are added as plugins through a built-in plugin store. It also supports local and cloud favorites for keeping track of what you read.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.zephyr.breeze\n• Size: 30 MB\n──────────\nBreeze is a cross-platform manga reader built with Flutter, where manga sources are added as plugins through a built-in plugin store. It also supports local and cloud favorites for keeping track of what you read.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Breeze/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Breeze/icon.webp",
       "tintColor": "000000",

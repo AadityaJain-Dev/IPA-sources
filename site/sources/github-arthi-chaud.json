@@ -17,7 +17,7 @@
       "bundleID": "com.arthichaud.meelo",
       "developerName": "Arthi-chaud",
       "subtitle": "Meelo is a music player for your own self-hosted Meelo server, built for people who collect and manage their own music libraries. It streams your…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: com.arthichaud.meelo\n• Size: 39 MB\n──────────\nMeelo is a music player for your own self-hosted Meelo server, built for people who collect and manage their own music libraries. It streams your collection from your server rather than from a commercial catalog.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.4\n• Installs as: com.arthichaud.meelo\n• Size: 39 MB\n──────────\nMeelo is a music player for your own self-hosted Meelo server, built for people who collect and manage their own music libraries. It streams your collection from your server rather than from a commercial catalog.",
       "iconURL": "https://raw.githubusercontent.com/Arthi-chaud/Meelo/5af49b128cb09e5cc6d9f45fc1504666cff2cf35/front/assets/icon-black.png",
       "icon": "https://raw.githubusercontent.com/Arthi-chaud/Meelo/5af49b128cb09e5cc6d9f45fc1504666cff2cf35/front/assets/icon-black.png",
       "tintColor": "000000",

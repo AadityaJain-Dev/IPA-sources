@@ -17,7 +17,7 @@
       "bundleID": "app.bluebox.Bluebox",
       "developerName": "aloosely",
       "subtitle": "Bluebox is a media player for streaming films and shows from Jellyfin, Emby, and Plex servers, plus add-ons and your own local files.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (BlueboxWidgets)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: app.bluebox.Bluebox\n• Size: 44 MB\n──────────\nBluebox is a media player for streaming films and shows from Jellyfin, Emby, and Plex servers, plus add-ons and your own local files.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (BlueboxWidgets)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: app.bluebox.Bluebox\n• Size: 44 MB\n──────────\nBluebox is a media player for streaming films and shows from Jellyfin, Emby, and Plex servers, plus add-ons and your own local files.",
       "iconURL": "https://raw.githubusercontent.com/BCYAYAY14/bluebox/83edfa2cac85c254651cd5f92a09b4412d7ad1cf/Bluebox/Apps/Shared/Assets.xcassets/AppIcon-Purple.appiconset/icon-1024.png",
       "icon": "https://raw.githubusercontent.com/BCYAYAY14/bluebox/83edfa2cac85c254651cd5f92a09b4412d7ad1cf/Bluebox/Apps/Shared/Assets.xcassets/AppIcon-Purple.appiconset/icon-1024.png",
       "tintColor": "000000",
