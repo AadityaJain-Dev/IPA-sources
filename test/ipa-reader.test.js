@@ -4,6 +4,7 @@ import { createIpaReader, FileError, HostTroubleError, ConnectionError, parseRet
 import { fakeFetch, makeIpa, serve } from './helpers/fake-host.js';
 import { buildZip } from './helpers/zip-builder.js';
 import { findLocalHeader } from '../src/zip.js';
+import { randomBytes } from 'node:crypto';
 
 const URL_A = 'https://github.com/o/r/releases/download/v1/App.ipa';
 
@@ -149,4 +150,134 @@ test('an Info.plist packed with LZMA is not read: the file list is kept and the 
   assert.equal(facts.bundleID, null);
   assert.deepEqual(facts.libraries, ['Tweak.dylib']);
   assert.equal(facts.size, zip.length);
+});
+
+// Single files (readZipEntry): later steps read the program, iTunesMetadata.plist, tweak files and so on.
+const TEXT = Buffer.from(Array.from({ length: 4000 }, (_, i) => `line ${i} ${(i * 7919) % 10007}`).join('\n'));
+const NOISE = randomBytes(300_000); // does not compress, so a partial read has to stop early
+const ENTRIES = [
+  { name: 'iTunesMetadata.plist', data: TEXT, method: 8 },
+  { name: 'Payload/App.app/Tweak.dylib', data: TEXT, method: 0 },
+  { name: 'Payload/App.app/App', data: NOISE, method: 8 },
+  { name: 'Payload/App.app/last', data: 'end', method: 0 },
+];
+const PROGRAM = 'Payload/App.app/App';
+const CAPS = { maxCompressed: 1_000_000, maxBytes: 1_000_000 };
+const fileError = (pattern) => (error) => error instanceof FileError && pattern.test(error.message);
+// Far enough from the end that no entry is inside the tail already downloaded.
+const bigZip = () => buildZip(ENTRIES, { prefix: Buffer.alloc(200_000) });
+
+/** Opens `zip` on a fake host; `ranges()` is what was asked for since then. */
+async function openZip(zip) {
+  const fetch = fakeFetch({ [URL_A]: zip });
+  const ipa = await createIpaReader({ fetch }).open(URL_A);
+  const opened = fetch.requests.length;
+  const ranges = () => fetch.requests.slice(opened).map((r) => r.range.slice(6).split('-').map(Number));
+  return { ipa, ranges };
+}
+
+/** Changes `name`'s record in the central directory: write(zip, recordStart). */
+function patchCentral(zip, name, write) {
+  const signature = Buffer.from('504b0102', 'hex');
+  for (let i = zip.indexOf(signature); i !== -1; i = zip.indexOf(signature, i + 1)) {
+    if (zip.subarray(i + 46, i + 46 + zip.readUInt16LE(i + 28)).toString() === name) write(zip, i);
+  }
+  return zip;
+}
+
+test('readZipEntry reads a stored and a deflated entry, with exactly one range each', async () => {
+  const { ipa, ranges } = await openZip(bigZip());
+  assert.deepEqual(await ipa.readZipEntry('Payload/App.app/Tweak.dylib', CAPS), TEXT);
+  assert.equal(ranges().length, 1);
+  assert.deepEqual(await ipa.readZipEntry('iTunesMetadata.plist', CAPS), TEXT);
+  assert.equal(ranges().length, 2);
+  assert.deepEqual(await ipa.readZipEntry(PROGRAM, CAPS), NOISE);
+  assert.equal(ranges().length, 3);
+});
+
+test('readZipEntry: partial reads only the capped start of a large entry', async () => {
+  const { ipa, ranges } = await openZip(bigZip());
+  const start = await ipa.readZipEntry(PROGRAM, { maxCompressed: 32_000, maxBytes: 1_000_000, partial: true });
+  assert.ok(start.length > 30_000 && start.length <= 32_000);
+  assert.deepEqual(start, NOISE.subarray(0, start.length));
+  assert.equal(ranges().length, 1);
+  const [[from, to]] = ranges();
+  assert.ok(to - from < 32_000 + 2000);
+  assert.deepEqual(await ipa.readZipEntry(PROGRAM, { maxCompressed: 32_000, maxBytes: 100, partial: true }), NOISE.subarray(0, 100));
+});
+
+test('readZipEntry: an entry over a cap is an error, not a cut file', async () => {
+  const { ipa, ranges } = await openZip(bigZip());
+  await assert.rejects(ipa.readZipEntry(PROGRAM, { maxCompressed: 32_000, maxBytes: 1_000_000 }), fileError(/over the 32000 byte cap/));
+  assert.equal(ranges().length, 0, 'nothing downloaded');
+  await assert.rejects(ipa.readZipEntry('iTunesMetadata.plist', { maxCompressed: 1_000_000, maxBytes: 100 }), fileError(/more than 100 bytes/));
+});
+
+test('readZipEntry: a local header with a longer extra field than the central one', async () => {
+  for (const [extra, requests] of [[200, 1], [5000, 2]]) {
+    const files = [{ name: 'a.bin', data: TEXT, method: 0, localExtra: Buffer.alloc(extra, 1) }, { name: 'b', data: NOISE, method: 0 }];
+    const { ipa, ranges } = await openZip(buildZip(files, { prefix: Buffer.alloc(200_000) }));
+    assert.deepEqual(await ipa.readZipEntry('a.bin', CAPS), TEXT);
+    assert.equal(ranges().length, requests, `${extra} extra bytes`);
+  }
+});
+
+test('readZipEntry: a missing entry is a clear error and downloads nothing', async () => {
+  const { ipa, ranges } = await openZip(bigZip());
+  await assert.rejects(ipa.readZipEntry('Payload/App.app/Nope', CAPS), fileError(/Nope is not in the zip/));
+  assert.equal(ranges().length, 0);
+});
+
+test('readZipEntry: offsets and sizes from the file are never trusted', async () => {
+  const name = 'Payload/App.app/last';
+  const length = bigZip().length;
+  const patched = (write) => openZip(patchCentral(bigZip(), name, write));
+
+  const outside = await patched((zip, at) => zip.writeUInt32LE(0xfffffff0, at + 42));
+  await assert.rejects(outside.ipa.readZipEntry(name, CAPS), fileError(/points outside the file/));
+  assert.equal(outside.ranges().length, 0);
+
+  // Another file's header: never that file's data.
+  const other = await patched((zip, at) => zip.writeUInt32LE(200_000, at + 42));
+  await assert.rejects(other.ipa.readZipEntry(name, CAPS), fileError(/not where the zip's file list says/));
+
+  // A size far past the end of the file: only what the caps and the file allow is asked for.
+  const huge = await patched((zip, at) => zip.writeUInt32LE(0xfffffff0, at + 20));
+  await assert.rejects(huge.ipa.readZipEntry(name, CAPS), fileError(/over the 1000000 byte cap/));
+  assert.equal(huge.ranges().length, 0);
+  const start = await huge.ipa.readZipEntry(name, { ...CAPS, partial: true });
+  assert.equal(start.subarray(0, 3).toString(), 'end');
+  await assert.rejects(huge.ipa.readZipEntry(name, { maxCompressed: 0xffffffff, maxBytes: 1_000_000 }), fileError(/cut short/));
+  assert.ok(huge.ranges().every(([, to]) => to < length));
+
+  const lzma = await patched((zip, at) => zip.writeUInt16LE(14, at + 10));
+  await assert.rejects(lzma.ipa.readZipEntry(name, CAPS), fileError(/Unsupported compression method 14/));
+  assert.equal(lzma.ranges().length, 0);
+});
+
+test('readZipEntry: a header a little after its recorded offset is found', async () => {
+  const zip = patchCentral(bigZip(), 'iTunesMetadata.plist', (buffer, at) => buffer.writeUInt32LE(199_900, at + 42));
+  const { ipa } = await openZip(zip);
+  assert.deepEqual(await ipa.readZipEntry('iTunesMetadata.plist', CAPS), TEXT);
+});
+
+test('readZipEntry: a UTF-8 name without the UTF-8 flag (macOS zips) is found', async () => {
+  const zip = buildZip([{ name: 'Payload/App.app/Ünï.txt', data: 'hello' }, ENTRIES[3]]);
+  zip.writeUInt16LE(0, zip.indexOf(Buffer.from('504b0102', 'hex')) + 8);
+  const { ipa } = await openZip(zip);
+  assert.equal((await ipa.readZipEntry(ipa.entries[0].name, CAPS)).toString(), 'hello');
+});
+
+test('readZipEntry: host trouble is reported as such, and a host without ranges is read once', async () => {
+  const zip = bigZip();
+  let limited = false;
+  const fetch = fakeFetch({ [URL_A]: (r) => (limited ? new Response('', { status: 429 }) : r.serve(zip)) });
+  const ipa = await createIpaReader({ fetch }).open(URL_A);
+  limited = true;
+  await assert.rejects(ipa.readZipEntry(PROGRAM, CAPS), (e) => e instanceof HostTroubleError && e.status === 429);
+
+  const whole = fakeFetch({ [URL_A]: (r) => (r.method === 'HEAD' ? serve(zip, 'HEAD') : serve(zip, 'GET', null)) });
+  const opened = await createIpaReader({ fetch: whole }).open(URL_A);
+  assert.deepEqual(await opened.readZipEntry(PROGRAM, CAPS), NOISE);
+  assert.equal(whole.requests.filter((r) => r.method === 'GET').length, 1);
 });

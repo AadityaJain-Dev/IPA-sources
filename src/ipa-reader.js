@@ -1,6 +1,6 @@
 // Reads one IPA's facts over HTTP with range requests: size, file list, Info.plist (spec "IPA inspection").
 // The IPA is untrusted: it is only parsed, and every read is capped in size.
-import { findCentralDirectory, parseCentralDirectoryLenient, findLocalHeader, localFileRange, readLocalFile, TAIL_BYTES, ZipNeedMoreError } from './zip.js';
+import { findCentralDirectory, parseCentralDirectoryLenient, findLocalHeader, localFileRange, readLocalFile, inflateEntry, shownName, MAX_ENTRY_BYTES, TAIL_BYTES, ZipError, ZipNeedMoreError } from './zip.js';
 
 const LOCAL_HEADER = 0x04034b50;
 const COMPRESSION_NAMES = { 12: 'bzip2', 14: 'LZMA', 93: 'Zstandard', 95: 'XZ', 98: 'PPMd' };
@@ -9,7 +9,9 @@ const COMPRESSION_NAMES = { 12: 'bzip2', 14: 'LZMA', 93: 'Zstandard', 95: 'XZ', 
 function isHeaderFor(buffer, name) {
   if (buffer.readUInt32LE(0) !== LOCAL_HEADER) return false;
   const length = buffer.readUInt16LE(26);
-  return buffer.subarray(30, 30 + length).toString('utf8') === name;
+  const found = buffer.subarray(30, 30 + length);
+  // macOS zips hold UTF-8 names without the UTF-8 flag, which the file list then reads as latin1.
+  return found.toString('utf8') === name || found.toString('latin1') === name;
 }
 import { parsePlist } from './plist.js';
 import { describeFileList, infoPlistFacts } from './ipa-contents.js';
@@ -144,8 +146,11 @@ export function createIpaReader({ fetch = globalThis.fetch, userAgent, timeoutMs
     return body;
   }
 
-  /** Returns the facts for one IPA URL, or throws HostTroubleError / ConnectionError / FileError. */
-  return async function readIpa(url) {
+  /**
+   * Reads one IPA's size and file list. Returns { size, entries, shift, cache, readZipEntry(name, options) }
+   * (shift: how much later than recorded the file list starts), or throws as readIpa does.
+   */
+  async function open(url) {
     const cache = { whole: null };
     const totalLength = await size(url, cache);
     if (totalLength < 22) throw new FileError('Not a zip: the file is too small.');
@@ -164,12 +169,63 @@ export function createIpaReader({ fetch = globalThis.fetch, userAgent, timeoutMs
       ? tail.subarray(directory.offset - tailStart, directory.offset - tailStart + directory.size)
       : await range(url, directory.offset, directory.offset + directory.size - 1, totalLength, 'Zip file list', cache);
 
+    let list;
+    try {
+      list = parseCentralDirectoryLenient(directoryBytes, directory.count);
+    } catch (error) {
+      throw new FileError(error.message);
+    }
+    const ipa = { size: totalLength, entries: list.entries, shift: list.shift, cache };
+    ipa.readZipEntry = (name, options) => readZipEntry(url, ipa, name, options);
+    return ipa;
+  }
+
+  /**
+   * One file of an opened IPA, in one range request (two when its local header is unusually long). At most
+   * `maxCompressed` bytes of its data are downloaded and at most `maxBytes` returned. Without `partial` an
+   * entry over either cap is a FileError; with it, the result is the start of the entry, as far as the caps reach.
+   */
+  async function readZipEntry(url, { size: totalLength, entries, cache }, name, { maxCompressed = MAX_ENTRY_BYTES, maxBytes = MAX_ENTRY_BYTES, partial = false } = {}) {
+    const shown = shownName(name);
+    const what = `Zip entry ${shown}`;
+    const entry = entries.find((candidate) => candidate.name === name);
+    if (!entry) throw new FileError(`${shown} is not in the zip.`);
+    const { method, compressedSize, localHeaderOffset } = entry;
+    // Everything the file list says is checked before it is used to ask for bytes.
+    if (localHeaderOffset + 30 > totalLength) throw new FileError(`${what}: the file list points outside the file.`);
+    if (method !== 0 && method !== 8) throw new FileError(`Unsupported compression method ${method} for ${shown}.`);
+    if (!partial && compressedSize > maxCompressed) throw new FileError(`${what}: over the ${maxCompressed} byte cap.`);
+    const wanted = Math.min(compressedSize, maxCompressed);
+
+    let start = localHeaderOffset;
+    const first = localFileRange({ ...entry, compressedSize: wanted });
+    let local = await range(url, start, Math.min(first.end, totalLength - 1), totalLength, what, cache);
+    if (!isHeaderFor(local, name)) {
+      const found = findLocalHeader(local, name);
+      if (found === -1) throw new FileError(`${what}: not where the zip's file list says.`);
+      start += found;
+      local = local.subarray(found);
+    }
+    const dataStart = 30 + local.readUInt16LE(26) + local.readUInt16LE(28);
+    const stop = Math.min(start + dataStart + wanted, totalLength);
+    if (start + local.length < stop) {
+      local = Buffer.concat([local, await range(url, start + local.length, stop - 1, totalLength, what, cache)]);
+    }
+    try {
+      return inflateEntry({ name, method, compressedSize }, local.subarray(dataStart, dataStart + wanted), { maxBytes, partial });
+    } catch (error) {
+      if (error instanceof ZipError) throw new FileError(error.message);
+      throw error;
+    }
+  }
+
+  /** Returns the facts for one IPA URL, or throws HostTroubleError / ConnectionError / FileError. */
+  async function readIpa(url) {
+    const { size: totalLength, entries, shift, cache } = await open(url);
     // Some patched IPAs record slightly wrong offsets. Read what can be read, and say so (`damaged`).
-    const damage = [];
+    const damage = shift ? [`its file list starts ${shift} bytes later than the archive says`] : [];
     let contents;
     try {
-      const { entries, shift } = parseCentralDirectoryLenient(directoryBytes, directory.count);
-      if (shift) damage.push(`its file list starts ${shift} bytes later than the archive says`);
       contents = describeFileList(entries);
     } catch (error) {
       throw new FileError(error.message);
@@ -208,12 +264,14 @@ export function createIpaReader({ fetch = globalThis.fetch, userAgent, timeoutMs
         local = await range(url, start, start + error.needed - 1, totalLength, 'Info.plist', cache);
         plistBytes = readLocalFile(local, entry, { maxBytes: MAX_INFO_PLIST });
       }
-      if (plistBytes.length > MAX_INFO_PLIST) throw new FileError('Info.plist is implausibly large.');
       const facts = infoPlistFacts(parsePlist(plistBytes));
       return { ...listFacts, ...facts, ...(damage.length ? { damaged: damage.join('; ') } : {}) };
     } catch (error) {
       if (error instanceof HostTroubleError || error instanceof FileError) throw error;
       throw new FileError(`Info.plist: ${error.message}`);
     }
-  };
+  }
+
+  readIpa.open = open;
+  return readIpa;
 }

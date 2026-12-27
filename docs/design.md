@@ -134,6 +134,14 @@ Every record carries `factsVersion`, the **Facts version** it was written with; 
 
 A build counts as verified only when its Info.plist was read (the IPA gave a bundle ID). Damaged-zip builds without Info.plist and unchecked builds stay unverified for grouping, so no **Variant ID** is pinned from the JSON's bundle ID.
 
+**Single files.** Any other file inside an IPA is read with `readZipEntry(name, { maxCompressed, maxBytes, partial })`, on an IPA opened with the reader's `open(url)` (its size and file list).
+
+- It makes one range request for the file's local header and data, and a second only when the local header's extra field is over 1 KB.
+- `maxCompressed` limits what is downloaded and `maxBytes` what is returned (8 MB each unless the caller says otherwise). A file over either cap is an error. With `partial` the result is instead the start of the file, as far as the caps reach; a deflated file's cut stream is inflated with `Z_SYNC_FLUSH`.
+- Only stored and deflated files are read.
+- Offsets and sizes from the zip are checked against the file size and the caps. A header for another file is never used, and one a little after its recorded offset is found, as for Info.plist. Its name matches as UTF-8 or latin1, because macOS zips hold UTF-8 names without the UTF-8 flag.
+- A bad entry is a file error whose message never quotes file contents. Requests use the same fetch and User-Agent as the rest of the read and report host trouble the same way, so per-host queues and backoff apply.
+
 ### Budget and politeness
 
 - `ipaReads.maxPerRun`: 1,000 on GitHub Actions; no limit for the local seed run.
@@ -416,7 +424,7 @@ Watches the `<token>` in `fastsign.dev/d/<token>/<handle>/<file>` links, which c
 - Modules (`src/`), each testable without the network:
   - aggregate fetch and sanity check
   - **Source** classification
-  - zip central-directory reader
+  - zip reader (central directory and single files)
   - plist reader (XML and binary)
   - Mach-O reader (`macho.js`, not yet used by the pipeline): from the start of a program or tweak dylib, the libraries it loads (without system and Swift ones), its install name, whether it is encrypted and its minimum iOS. A fat file is read from its arm64 slice. A file it cannot read within its byte cap gives a reason, never an error
   - app icon converter (`cgbi.js`): turns Apple's altered CgBI PNG into a standard PNG and returns a standard PNG as is. Anything else gives `null`: a broken file, one over 1024×1024 or 4 MB (read or written), or an interlaced or non-RGB(A) 8-bit CgBI. Each row keeps its PNG filter type, so the result is about as small as the input. Not wired in yet
@@ -451,6 +459,7 @@ Watches the `<token>` in `fastsign.dev/d/<token>/<handle>/<file>` links, which c
   - an invalid app
   - an unverified **Entry**
   - ZIP64
+  - single files from a zip: stored, deflated, a cut stream, the size caps and hostile offsets and sizes
   - a binary plist
   - resume after a partial facts store
   - host backoff and the offline stop
