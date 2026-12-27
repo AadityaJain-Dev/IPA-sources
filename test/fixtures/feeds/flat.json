@@ -1,0 +1,38 @@
+{
+  "name": "Example IPA Library",
+  "identifier": "com.example.ipalibrary",
+  "subtitle": "Tweaked apps",
+  "iconURL": "https://example.com/library/icon.png",
+  "website": "https://example.com/library",
+  "sourceURL": "https://example.com/library/apps.json",
+  "tintColor": "FFC300",
+  "apps": [
+    {
+      "name": "Stream-2.0.7",
+      "bundleIdentifier": "com.example.stream",
+      "developerName": "Example x Library",
+      "version": "2.0.7",
+      "versionDate": "2026-12-18",
+      "versionDescription": "Now with plugins.",
+      "downloadURL": "https:\/\/example.com\/library\/ipas\/Stream-2.0.7.ipa",
+      "localizedDescription": "A player.",
+      "iconURL": "https://example.com/library/stream.png",
+      "tintColor": "FFC300",
+      "size": 45000000,
+      "screenshotURLs": ["https://example.com/library/s1.png", "https://example.com/library/s2.png"],
+      "beta": false
+    },
+    {
+      "name": "Stream-2.0.6",
+      "bundleIdentifier": "com.example.stream",
+      "developerName": "Example x Library",
+      "version": "2.0.6",
+      "versionDate": "2026-12-01",
+      "downloadURL": "https://example.com/library/ipas/Stream-2.0.6.ipa",
+      "localizedDescription": "",
+      "iconURL": "https://example.com/library/stream.png",
+      "tintColor": "FFC300",
+      "size": 44000000
+    }
+  ]
+}
