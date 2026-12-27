@@ -59,13 +59,19 @@ export function findCentralDirectory(tail, totalLength) {
   return { offset, size, count };
 }
 
-/** Parses central directory bytes into entries. */
+/**
+ * Parses central directory bytes into entries. `crc32`, `dosDate` and `dosTime` are as the archive records them
+ * (the DOS date and time are two 16-bit values, in local time).
+ */
 export function parseCentralDirectory(buffer) {
   const entries = [];
   let p = 0;
   while (p + 46 <= buffer.length && buffer.readUInt32LE(p) === CENTRAL) {
     const flags = buffer.readUInt16LE(p + 8);
     const method = buffer.readUInt16LE(p + 10);
+    const dosTime = buffer.readUInt16LE(p + 12);
+    const dosDate = buffer.readUInt16LE(p + 14);
+    const crc32 = buffer.readUInt32LE(p + 16);
     let compressedSize = buffer.readUInt32LE(p + 20);
     let uncompressedSize = buffer.readUInt32LE(p + 24);
     const nameLength = buffer.readUInt16LE(p + 28);
@@ -89,7 +95,7 @@ export function parseCentralDirectory(buffer) {
       e += 4 + length;
     }
 
-    entries.push({ name, method, compressedSize, uncompressedSize, localHeaderOffset });
+    entries.push({ name, method, crc32, dosDate, dosTime, compressedSize, uncompressedSize, localHeaderOffset });
     p += 46 + nameLength + extraLength + commentLength;
   }
   if (entries.length === 0 && buffer.length > 0) throw new ZipError('Could not read the central directory.');
