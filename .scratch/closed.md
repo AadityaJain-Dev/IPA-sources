@@ -57,6 +57,13 @@ Tickets deleted once merged; the behaviour is in [docs/design.md](../docs/design
 - **feed-collector 01**: `parseFeed` turns one AltStore feed (both shapes) into **Entries** and counted skips, never quoting the feed.
 - **entry-archive 01**: the **Entry** archive store, `entry-archive/` in 16 files keyed by **Facts key**, with its own `entries` merge rule; nothing publishes from it yet.
 
+## Built in wave 5 (2026-12-27)
+
+Tickets deleted once merged; the behaviour is in [docs/design.md](../docs/design.md).
+
+- **ipa-reread 13–16**: the four passes, each read once per distinct key into its store in the **Backend**: tweak `.dylib` files (`tweak-files.jsonl`), **Settings Bundle** names (`settings-bundles.jsonl`; a build with no tweak library gets none), extension types (`extension-types.json`), and one converted icon per **App** (`app-icons.json` and `app-icons/`, used only when an **Entry** gives no icon).
+- **Decision 33** recorded in ADR-0004: GitHub releases stay in their **Developer Source** even when a feed lists them first.
+
 ## Dropped in triage (2026-12-27)
 
 Removed when every spec was triaged; the decisions are in the [roadmap](roadmap.md) *Triage decisions*.

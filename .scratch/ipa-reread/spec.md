@@ -198,10 +198,10 @@ Pure modules (05–09) have no network code and no shared files, so they can be 
 | 10 | Read the start of the main program | 02, 04, 05, 19 | done 2026-12-27 ([closed](../closed.md)) |
 | 11 | Read iTunesMetadata.plist in the reader | 04, 09, 19 | done 2026-12-27 ([closed](../closed.md)) |
 | 12 | The distinct-key pass runner | 03, private-state/05 | done 2026-12-27 ([closed](../closed.md)) |
-| 13 | [Tweak files pass](issues/13-tweak-files-pass.md) | 02, 04, 05, 12, 19 | ready-for-agent |
-| 14 | [Settings bundles pass](issues/14-settings-bundles-pass.md) | 02, 04, 06, 12, 19 | ready-for-agent |
-| 15 | [Extension types pass](issues/15-extension-types-pass.md) | 04, 08, 12, 19 | ready-for-agent |
-| 16 | [App icons pass](issues/16-app-icons-pass.md) | 02, 04, 07, 12, 19 | ready-for-agent |
+| 13 | Tweak files pass | 02, 04, 05, 12, 19 | done 2026-12-27 ([closed](../closed.md)) |
+| 14 | Settings bundles pass | 02, 04, 06, 12, 19 | done 2026-12-27 ([closed](../closed.md)) |
+| 15 | Extension types pass | 04, 08, 12, 19 | done 2026-12-27 ([closed](../closed.md)) |
+| 16 | App icons pass | 02, 04, 07, 12, 19 | done 2026-12-27 ([closed](../closed.md)) |
 | 17 | [Run the re-read and upload it](issues/17-run-reread.md) | 10, 11, 13–16, private-state/04 | ready-for-human |
 | 18 | [Facts Summary with the new facts](issues/18-facts-summary-new-facts.md) | 01, 10, 13, 14, 15 | ready-for-agent |
 | 19 | Read one file from the zip | nothing | done 2026-12-27 ([closed](../closed.md)) |

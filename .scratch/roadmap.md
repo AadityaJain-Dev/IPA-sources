@@ -86,7 +86,7 @@ contributing 07 Wanted Lists (now) ─┬─> 01 guides (+ collect-step 02) ─�
 Everything below has no open blocker. Each item is one agent; check the shared-files table before running two agents on the same file.
 
 **Agents, Track B first:**
-- ipa-reread: 13 (tweak files), 14 (settings bundles), 15 (extension types), 16 (app icons), all plugging into the pass runner; then 18 (Facts Summary with the new facts)
+- ipa-reread 18 (Facts Summary with the new facts); then the maintainer runs 17 (the re-read)
 
 **Agents, Track A, when there is room:**
 - entry-archive 02, per-source-files 01, contributing 07
