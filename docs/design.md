@@ -401,6 +401,7 @@ Watches the `<token>` in `fastsign.dev/d/<token>/<handle>/<file>` links, which c
   - **Source** classification
   - zip central-directory reader
   - plist reader (XML and binary)
+  - Mach-O reader (`macho.js`, not yet used by the pipeline): from the start of a program or tweak dylib, the libraries it loads (without system and Swift ones), its install name, whether it is encrypted and its minimum iOS. A fat file is read from its arm64 slice. A file it cannot read within its byte cap gives a reason, never an error
   - **Fingerprint**
   - **Variant** grouping and **Variant ID** registry
   - **Source File** builder and validation
@@ -411,7 +412,7 @@ Watches the `<token>` in `fastsign.dev/d/<token>/<handle>/<file>` links, which c
   - the index page (its HTML, and filtering, sorting and the URL hash)
   - IPA inspector with backoff (network behind an injectable fetch)
   - token monitor: `token-probe.js` (reads the token, probes the old one, builds the log entry; fetch injected) and `token-log.js` (the log file and one check run)
-- Tests run against a small hand-made `repo.json` fixture plus tiny zip and plist fixtures. Together they cover:
+- Tests run against a small hand-made `repo.json` fixture plus tiny zip, plist and Mach-O fixtures. Together they cover:
   - several **Sources** and an unknown origin
   - a **Variant** with a hidden "No Plugins" build
   - an **App** with several **Variants**
