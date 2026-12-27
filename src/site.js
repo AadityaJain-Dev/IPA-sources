@@ -1,5 +1,6 @@
 // index.json and the run report (spec "Outputs on the publish branch"). The page is in page/.
 // Source names and other text come from third parties: everything is escaped.
+import { partName, partFlag } from './seed-part.js';
 
 /** A run reads "never tried" URLs; above this share of all URLs the report warns that something is off. */
 const NEW_URL_WARNING_RATIO = 0.03;
@@ -44,13 +45,14 @@ function passLines(passes) {
 export function renderSeedReport(summary, { generatedAt }) {
   const t = summary.totals;
   const lines = [`# Seed report, ${generatedAt}`, ''];
+  if (summary.part) lines.push(`This seed read ${partName(summary.part)} (\`${partFlag(summary.part)}\`). Every count below covers that part only.`, '');
   lines.push('## This run', '');
   lines.push(`- Read: ${summary.done} of ${summary.total} (ok ${summary.ok}, failed ${summary.failed}, unreadable ${summary.unreadable})`);
   if (summary.stoppedReason) lines.push(`- **Stopped early: ${escapeMarkdown(summary.stoppedReason)}**`);
   lines.push('');
   if (summary.passes?.length) lines.push('## Passes', '', ...passLines(summary.passes), '');
-  lines.push('## All IPAs', '');
-  lines.push(`- URLs in the Aggregate Repo: ${t.urls}`);
+  lines.push(summary.part ? `## IPAs of ${partName(summary.part)}` : '## All IPAs', '');
+  lines.push(`- URLs in ${summary.part ? partName(summary.part) : 'the Aggregate Repo'}: ${t.urls}`);
   lines.push(`- ok: ${t.ok} (damaged zips among them: ${t.damaged.length}; unchecked: ${t.unchecked?.length ?? 0})`);
   lines.push(`- failed, retried later: ${t.failed}`);
   lines.push(`- unreadable, rechecked weekly: ${t.unreadable}`);

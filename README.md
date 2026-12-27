@@ -101,7 +101,7 @@ npm ci                 # install the packages from package-lock.json
 npm test               # run the tests
 npm run icons:check    # compare each saved Source Icon with the Source's current picture (report only)
 npm run build          # one full run: fetch, inspect up to the per-run limit, write output
-npm run seed           # read every IPA with no per-run limit (several hours); resumable
+npm run seed           # read every IPA with no per-run limit (several hours); resumable, and can be split
 npm run seed:upload    # merge the seed results into the private repository and push (see "Running the seed")
 npm run seed:download  # merge the private repository's results into .cache/_state/
 npm run build -- --out .cache/trial --budget 40   # a small local trial: 40 IPA reads, output under .cache/
@@ -179,9 +179,81 @@ What the upload can say, and what to do:
 | `git clone …` or `git fetch …` failed | Repeat step 3; check the network and the login. |
 | `Could not push the state` | Check that your login can write to the **Backend**, then run the upload again. |
 | `is a clone of another repository` | `BACKEND_REPO` changed: delete `.cache\backend`. |
-| `IPAs were never attempted` | Run `npm run seed` again, or use `--force`. |
+| `IPAs were never attempted` | Run `npm run seed` again, or use `--force`. In a split seed, give both commands the same `--part`. |
+| `--part must be i/n` | Give this computer's number and the number of computers, such as `--part 1/2`. |
+| `npm kept --part for itself` | The `--` was lost. Run `node src/cli.js seed --part 1/2` (or `seed-upload`) instead. |
 | `The Backend has no variants.json` | `BACKEND_REPO` names the wrong repository, or the **Backend** was never filled. |
 | `The Variant registry changed while this run was using it` | The daily run pushed at the same moment. Run the upload again. |
+
+#### Splitting the seed across two computers
+
+Two computers on different networks can each read half, so a long seed finishes about twice as fast. Call them computer 1 and computer 2. On **each**, do steps 1 to 3 above. Both must run the same version of the code, so on an existing clone run `git pull` on both before you start.
+
+Each command takes this computer's number: `1/2` means computer 1 of 2.
+
+**Round 1.** The two computers can run at the same time. Before the first progress line each must say `Merged N IPA records from the Backend`, as in step 4.
+
+On computer 1:
+
+```powershell
+npm run seed -- --part 1/2
+```
+
+```powershell
+npm run seed:upload -- --part 1/2
+```
+
+On computer 2:
+
+```powershell
+npm run seed -- --part 2/2
+```
+
+```powershell
+npm run seed:upload -- --part 2/2
+```
+
+**Round 2.** Start it only when **both** computers have uploaded (`Uploaded: …` or `Nothing to push: …`). Each now gets the other's IPA facts and reads its half of what they share (tweak files, settings bundles, extensions, icons). It reads few IPAs or none.
+
+On computer 1:
+
+```powershell
+npm run seed -- --part 1/2
+```
+
+```powershell
+npm run seed:upload -- --part 1/2
+```
+
+On computer 2:
+
+```powershell
+npm run seed -- --part 2/2
+```
+
+```powershell
+npm run seed:upload -- --part 2/2
+```
+
+**Leftovers.** A host that one network blocks is never tried by the other computer for that half. After round 2, run a whole seed on the computer with the better network (or on a VPN, with `--recheck-hosts`). It reads only what is still missing:
+
+```powershell
+npm run seed
+```
+
+```powershell
+npm run seed:upload
+```
+
+- Ctrl+C, sleep or a lost connection: run the same command again, with the same `--part`.
+- If an upload refuses because of IPAs on hosts this network cannot reach, upload what you have; the leftovers step reads them:
+
+  ```powershell
+  npm run seed:upload -- --part 1/2 --force
+  ```
+
+  (`2/2` on computer 2.)
+- `.cache/seed-report.md` and the progress line say which part ran; the report counts only that part.
 
 ### Continuing the seed on another computer
 

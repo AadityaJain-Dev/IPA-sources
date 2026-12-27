@@ -37,3 +37,7 @@ Touches `src/cli.js`, `src/pipeline.js` (`runSeed`, the work selection), `src/pa
 - No test touches the real **Backend**.
 
 ## Comments
+
+- Built. Two points differ from, or go beyond, the text above:
+  - "The same facts and pass stores as a single seed" holds when builds under one key agree (the tests' case). A computer reads a key from the best build it knows at the time, so where builds differ (the names a tweak file is seen under and the strings matched by them; the newest build with an icon), a split seed can record an older build's data. See `docs/design.md` *Local seed run*.
+  - Added: the README ends with a whole `npm run seed` for leftovers (a host one network blocks is never tried for that half); `seed` and `seed-upload` stop when npm kept `--part` for itself (a lost `--`); the upload's "never attempted" message without `--part` now mentions `--part`.
