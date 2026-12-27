@@ -24,6 +24,8 @@ const KINDS = [
   { label: 'VPN', points: ['com.apple.networkextension.packet-tunnel', 'com.apple.networkextension.app-proxy'] },
   { label: 'Caller ID', points: ['com.apple.callkit.call-directory'] },
   { label: 'Message filter', points: ['com.apple.identitylookup.message-filter'] },
+  { label: 'Lock Screen camera', points: ['com.apple.securecapture'] },
+  { label: 'AR viewer', points: ['com.apple.ar.viewer'] },
   { label: 'Other', plural: 'others', points: [] },
 ];
 

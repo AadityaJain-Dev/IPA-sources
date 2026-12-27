@@ -32,6 +32,8 @@ const MAPPED = [
   ['com.apple.networkextension.app-proxy', 'VPN'],
   ['com.apple.callkit.call-directory', 'Caller ID'],
   ['com.apple.identitylookup.message-filter', 'Message filter'],
+  ['com.apple.securecapture', 'Lock Screen camera'],
+  ['com.apple.ar.viewer', 'AR viewer'],
 ];
 
 for (const [point, label] of MAPPED) {

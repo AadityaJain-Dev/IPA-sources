@@ -1,7 +1,8 @@
 // Builds one Source File from a Source's grouped Variants: AltSource + legacy ESign fields, Facts Summary,
 // name labels and clash resolution, and validation so one bad app never breaks the file (spec "Source File format").
 import { normalizeLibraryName } from './ipa-contents.js';
-import { STATUS } from './facts-store.js';
+import { STATUS, factsKey } from './facts-store.js';
+import { mainTweaks, tweakUpdated, features, extensionKinds } from './summary-facts.js';
 
 const SEPARATOR = '──────────';
 const KIND_LABELS = { telegram: 'Telegram channel', repository: 'Repository', website: 'Website', developer: 'Developer’s own releases', mixed: 'Mixed Sources' };
@@ -88,14 +89,7 @@ const text = (value) => (typeof value === 'string' ? value.trim() : typeof value
 
 /** Library names as shown to people: basename without `.dylib`, generic helpers left out. */
 export function tweakNames(libraries = [], ignoredLibraries = []) {
-  const ignored = new Set(ignoredLibraries);
-  const names = [];
-  for (const library of libraries) {
-    if (ignored.has(normalizeLibraryName(library))) continue;
-    const name = library.split('/').pop().replace(/\.dylib$/i, '');
-    if (!names.includes(name)) names.push(name);
-  }
-  return names;
+  return mainTweaks({ libraries }, { ignoredLibraries }).map(({ name }) => name);
 }
 
 // ---- Labels ------------------------------------------------------------------
@@ -149,18 +143,28 @@ function summaryWarnings({ facts }, { record, trollStoreOnly, changedBundleID })
   return lines;
 }
 
-/** Tweaks, extensions, then iOS and devices. A build that was not read has only the Source's minimum iOS. */
-function summaryBullets({ facts, entry }, { ignoredLibraries }) {
+/**
+ * Tweaks, Features, extensions, then iOS and devices. A build that was not read has only the Source's minimum iOS.
+ * What the passes have not read (summary-facts.js) keeps its plain form or has no line.
+ */
+function summaryBullets({ facts, entry }, { ignoredLibraries, passStores, previous }) {
   if (!facts) {
     const minOS = sourceMinOS(entry);
     return minOS ? [`• iOS ${minOS} or later`] : [];
   }
-  const tweaks = tweakNames(facts.libraries, ignoredLibraries);
-  const lines = [`• Tweaks: ${tweaks.length ? tweaks.join(', ') : 'none (unmodified app)'}`];
+  const tweakRead = { ignoredLibraries, store: passStores.tweakFiles };
+  const tweaks = mainTweaks(facts, tweakRead);
+  const shown = tweaks.map(({ name, version }) => (version ? `${name} ${version}` : name));
+  const lines = [`• Tweaks: ${shown.length ? shown.join(', ') : 'none (unmodified app)'}`];
+  if (tweakUpdated(facts, previous?.facts, tweakRead)) lines.push('• Tweak updated');
+  const found = features(facts, { ignoredLibraries, store: passStores.settingsBundles, tweaks });
+  if (found) lines.push(`• Features: ${found.names.join(', ')}${found.more ? `… and ${found.more} more` : ''}`);
   const extensions = facts.extensions ?? [];
   if (extensions.length) {
+    const kinds = extensionKinds(facts, { store: passStores.extensionTypes })
+      ?? `${extensions.length} (${extensions.slice(0, 3).join(', ')}${extensions.length > 3 ? '…' : ''})`;
     // Each extension takes an App ID of its own, besides the app's: a free Apple ID gets 10 in 7 days.
-    lines.push(`• Extensions: ${extensions.length} (${extensions.slice(0, 3).join(', ')}${extensions.length > 3 ? '…' : ''}) · uses ${extensions.length + 1} App IDs`);
+    lines.push(`• Extensions: ${kinds} · uses ${extensions.length + 1} App IDs`);
   }
   // Without the Info.plist (no bundle ID), the minimum iOS can only be what the Source says.
   const minOS = facts.minOSVersion ?? (facts.bundleID ? null : sourceMinOS(entry));
@@ -177,9 +181,13 @@ function summaryFooter({ facts }, { host }) {
   return [host ? `${verified} · ${host}` : verified];
 }
 
-/** The Facts Summary that goes at the top of a description (spec "Facts Summary"). `host` is the site's, for the footer. */
-export function factsSummary(build, { record = null, trollStoreOnly = false, changedBundleID = false, ignoredLibraries = [], host = null } = {}) {
-  const options = { record, trollStoreOnly, changedBundleID, ignoredLibraries, host };
+/**
+ * The Facts Summary that goes at the top of a description (spec "Facts Summary"). `host` is the site's, for the
+ * footer. `passStores` are the passes' records by key, `{ tweakFiles, settingsBundles, extensionTypes }`, each
+ * optional; `previous` is the older build that "Tweak updated" compares with.
+ */
+export function factsSummary(build, { record = null, trollStoreOnly = false, changedBundleID = false, ignoredLibraries = [], host = null, passStores = {}, previous = null } = {}) {
+  const options = { record, trollStoreOnly, changedBundleID, ignoredLibraries, host, passStores, previous };
   return [summaryWarnings, summaryBullets, summaryFooter].flatMap((part) => part(build, options)).join('\n');
 }
 
@@ -189,6 +197,14 @@ function describe(summary, original) {
 }
 
 // ---- Apps --------------------------------------------------------------------
+
+/**
+ * The next older file of the same Variant under the same app version and build. Only the newest of a version is
+ * published, so it is among the duplicates.
+ */
+function previousBuild(build, variant) {
+  return variant.duplicates.find((older) => older.version === build.version && older.buildVersion === build.buildVersion && factsKey(older.url) !== factsKey(build.url));
+}
 
 /**
  * One published version per kept build; a build that cannot be made valid is dropped (and reported).
@@ -213,6 +229,8 @@ function versionFor(build, variant, context) {
     changedBundleID: !variant.keepsRealID,
     ignoredLibraries: context.ignoredLibraries,
     host: context.host,
+    passStores: context.passStores,
+    previous: previousBuild(build, variant),
   });
   const published = { version, ...(build.buildVersion ? { buildVersion: text(build.buildVersion) } : {}), date, downloadURL, size };
   if (minOSVersion) published.minOSVersion = minOSVersion;
@@ -361,11 +379,12 @@ function defaultWebsite(source) {
 
 /**
  * Builds a Source File. `grouped` comes from groupVariants, `iconURL` from publishIcons, `appIcon(bundleID)` gives the
- * address of an App's stored icon or null. Returns { file, stats, dropped, ownIcons }. `dropped` lists apps and versions
+ * address of an App's stored icon or null, and `passStores` is what factsSummary takes. Returns
+ * { file, stats, dropped, ownIcons }. `dropped` lists apps and versions
  * left out by validation, for the report; `ownIcons` the bundle ID of each app published with the stored icon.
  */
-export function buildSourceFile(source, grouped, { config, facts, iconURL: published, appIcon = () => null }) {
-  const context = { source, facts, appIcon, ignoredLibraries: config.ignoredLibraries ?? [], host: new URL(config.baseURL).host };
+export function buildSourceFile(source, grouped, { config, facts, iconURL: published, appIcon = () => null, passStores = {} }) {
+  const context = { source, facts, appIcon, passStores, ignoredLibraries: config.ignoredLibraries ?? [], host: new URL(config.baseURL).host };
   const items = [];
   const dropped = [];
   for (const appGroup of grouped.apps) {

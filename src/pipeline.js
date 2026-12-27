@@ -16,6 +16,7 @@ import { tweakFilesPass } from './tweak-files.js';
 import { settingsBundlesPass } from './settings-pass.js';
 import { extensionTypesPass } from './extension-pass.js';
 import { appIconsPass, openAppIcons } from './icon-pass.js';
+import { readPassStore } from './pass-store.js';
 import { loadHostState, saveHostState, internetCheck, HOSTS_FILE } from './host-state.js';
 import { loadRegistry, saveRegistry, groupVariants, validateOverrides, resolveEntry } from './variants.js';
 import { buildSourceFile } from './source-file.js';
@@ -202,6 +203,8 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
   const icons = publishIcons(new Map([...sources.bySlug, ...developers]), { iconsDir, site, baseURL: config.baseURL, avatars });
   const appIcons = openAppIcons({ stateDir, site, baseURL: config.baseURL });
   let ownIconApps = 0;
+  // What the Facts Summary shows from the passes, as far as they have read.
+  const passStores = Object.fromEntries([tweakFilesPass, settingsBundlesPass, extensionTypesPass].map((pass) => [pass.name, readPassStore(join(stateDir, pass.store))]));
   const registry = loadRegistry(registryPath);
   const records = [];
   const newVariants = [];
@@ -213,7 +216,7 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
     const grouped = groupVariants(slug, entries, { facts: store.facts, registry, config, overrides });
     newVariants.push(...grouped.newVariants);
     grouped.unknownLibraries.forEach((name) => unknownLibraries.add(name));
-    const { file, stats, dropped: left, ownIcons } = buildSourceFile(source, grouped, { config, facts: store.facts, iconURL: icons.get(slug)?.url, appIcon: appIcons.urlFor });
+    const { file, stats, dropped: left, ownIcons } = buildSourceFile(source, grouped, { config, facts: store.facts, iconURL: icons.get(slug)?.url, appIcon: appIcons.urlFor, passStores });
     appIcons.publish(ownIcons);
     ownIconApps += ownIcons.length;
     dropped.push(...left.map((d) => ({ ...d, source: slug })));
