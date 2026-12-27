@@ -23,22 +23,22 @@
       "tintColor": "000000",
       "versions": [
         {
-          "version": "2.0.6",
-          "buildVersion": "45",
-          "date": "2026-12-25",
-          "downloadURL": "https://github.com/ashshay/hobo/releases/download/v2.0.6/Hobo-2.0.6-45-unsigned.ipa",
-          "size": 9784556,
+          "version": "2.0.9",
+          "buildVersion": "47",
+          "date": "2026-12-27",
+          "downloadURL": "https://github.com/ashshay/hobo/releases/download/v2.0.9/Hobo-2.0.9-47-unsigned.ipa",
+          "size": 10026666,
           "minOSVersion": "15.0",
           "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHobo is a third-party client for Weibo, the Chinese social network, with its interface in Chinese."
         }
       ],
-      "version": "2.0.6",
-      "versionDate": "2026-12-25",
+      "version": "2.0.9",
+      "versionDate": "2026-12-27",
       "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHobo is a third-party client for Weibo, the Chinese social network, with its interface in Chinese.",
-      "downloadURL": "https://github.com/ashshay/hobo/releases/download/v2.0.6/Hobo-2.0.6-45-unsigned.ipa",
-      "size": 9784556,
+      "downloadURL": "https://github.com/ashshay/hobo/releases/download/v2.0.9/Hobo-2.0.9-47-unsigned.ipa",
+      "size": 10026666,
       "minOSVersion": "15.0",
-      "fullDate": "20261225000000",
+      "fullDate": "20261227000000",
       "type": 1
     },
     {

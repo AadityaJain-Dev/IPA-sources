@@ -17,7 +17,7 @@
       "bundleID": "com.dtl21.Recon-Bolt",
       "developerName": "TMaume",
       "subtitle": "Recon Bolt Revived is a utility app that adds 12 interactive widgets for your Home and Lock Screen, giving you quick access to controls and…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (Recon_Bolt_Widgets) · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRecon Bolt Revived is a utility app that adds 12 interactive widgets for your Home and Lock Screen, giving you quick access to controls and information without opening the app.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRecon Bolt Revived is a utility app that adds 12 interactive widgets for your Home and Lock Screen, giving you quick access to controls and information without opening the app.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/icon.webp",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.7.1/Recon_Bolt-v2.7.1-Widgets.ipa",
           "size": 26433572,
           "minOSVersion": "16.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (Recon_Bolt_Widgets) · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRecon Bolt Revived is a utility app that adds 12 interactive widgets for your Home and Lock Screen, giving you quick access to controls and…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRecon Bolt Revived is a utility app that adds 12 interactive widgets for your Home and Lock Screen, giving you quick access to controls and…"
         }
       ],
       "version": "2.7.1",
       "versionDate": "2026-12-26",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (Recon_Bolt_Widgets) · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRecon Bolt Revived is a utility app that adds 12 interactive widgets for your Home and Lock Screen, giving you quick access to controls and…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRecon Bolt Revived is a utility app that adds 12 interactive widgets for your Home and Lock Screen, giving you quick access to controls and…",
       "downloadURL": "https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.7.1/Recon_Bolt-v2.7.1-Widgets.ipa",
       "size": 26433572,
       "minOSVersion": "16.0",

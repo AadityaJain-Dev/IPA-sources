@@ -17,26 +17,26 @@
       "bundleID": "io.nekohasekai.swipterm.unmodified",
       "developerName": "swipt-automation",
       "subtitle": "Swipterm runs ARM64 Linux distributions in a terminal on iPhone and iPad, giving you a portable Linux environment.",
-      "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: none (unmodified app)\n• Extensions: 1 (DarwinWorker) · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSwipterm runs ARM64 Linux distributions in a terminal on iPhone and iPad, giving you a portable Linux environment.",
+      "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: none (unmodified app)\n• Extensions: AR viewer · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSwipterm runs ARM64 Linux distributions in a terminal on iPhone and iPad, giving you a portable Linux environment.",
       "iconURL": "https://fastsign.dev/icon.png",
       "icon": "https://fastsign.dev/icon.png",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "0.2.1",
-          "buildVersion": "72",
+          "version": "0.2.2",
+          "buildVersion": "76",
           "date": "2026-12-27",
-          "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.2.1/Swipterm.ipa",
-          "size": 51620183,
+          "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.2.2/Swipterm.ipa",
+          "size": 45367246,
           "minOSVersion": "15.0",
-          "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: none (unmodified app)\n• Extensions: 1 (DarwinWorker) · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSwipterm runs ARM64 Linux distributions in a terminal on iPhone and iPad, giving you a portable Linux environment."
+          "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: none (unmodified app)\n• Extensions: AR viewer · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSwipterm runs ARM64 Linux distributions in a terminal on iPhone and iPad, giving you a portable Linux environment."
         }
       ],
-      "version": "0.2.1",
+      "version": "0.2.2",
       "versionDate": "2026-12-27",
-      "versionDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: none (unmodified app)\n• Extensions: 1 (DarwinWorker) · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSwipterm runs ARM64 Linux distributions in a terminal on iPhone and iPad, giving you a portable Linux environment.",
-      "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.2.1/Swipterm.ipa",
-      "size": 51620183,
+      "versionDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: none (unmodified app)\n• Extensions: AR viewer · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSwipterm runs ARM64 Linux distributions in a terminal on iPhone and iPad, giving you a portable Linux environment.",
+      "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.2.2/Swipterm.ipa",
+      "size": 45367246,
       "minOSVersion": "15.0",
       "fullDate": "20261227000000",
       "type": 1
@@ -54,10 +54,10 @@
       "versions": [
         {
           "version": "0.1.0",
-          "buildVersion": "114",
+          "buildVersion": "121",
           "date": "2026-11-13",
           "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
-          "size": 65666672,
+          "size": 71176231,
           "minOSVersion": "16.4",
           "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 16.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSwipt lets you automate your iPhone or iPad with JavaScript swiplets, bundling a TypeScript SDK built on CoreDevice and the accessibility services…"
         }
@@ -66,7 +66,7 @@
       "versionDate": "2026-11-13",
       "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 16.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSwipt lets you automate your iPhone or iPad with JavaScript swiplets, bundling a TypeScript SDK built on CoreDevice and the accessibility services…",
       "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
-      "size": 65666672,
+      "size": 71176231,
       "minOSVersion": "16.4",
       "fullDate": "20261113000000",
       "type": 1

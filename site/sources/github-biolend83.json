@@ -17,7 +17,7 @@
       "bundleID": "io.github.biolend83.tubehaus",
       "developerName": "biolend83",
       "subtitle": "TubeHaus is a privacy-focused YouTube client that works without a Google account and blocks adverts. Subscriptions and watch history stay on your…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (TubeHausShare) · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTubeHaus is a privacy-focused YouTube client that works without a Google account and blocks adverts. Subscriptions and watch history stay on your device or sync to your own server.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Share · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTubeHaus is a privacy-focused YouTube client that works without a Google account and blocks adverts. Subscriptions and watch history stay on your device or sync to your own server.",
       "iconURL": "https://raw.githubusercontent.com/biolend83/tubehaus/fb5f5c77fc169259deed488634e334353c898375/web/y/icon-512.png",
       "icon": "https://raw.githubusercontent.com/biolend83/tubehaus/fb5f5c77fc169259deed488634e334353c898375/web/y/icon-512.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/biolend83/tubehaus/releases/download/app-v3.1.0/TubeHaus-3.1.0-ipad.ipa",
           "size": 27213149,
           "minOSVersion": "16.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (TubeHausShare) · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTubeHaus is a privacy-focused YouTube client that works without a Google account and blocks adverts. Subscriptions and watch history stay on your…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Share · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTubeHaus is a privacy-focused YouTube client that works without a Google account and blocks adverts. Subscriptions and watch history stay on your…"
         }
       ],
       "version": "3.1.0",
       "versionDate": "2026-12-25",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (TubeHausShare) · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTubeHaus is a privacy-focused YouTube client that works without a Google account and blocks adverts. Subscriptions and watch history stay on your…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Share · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTubeHaus is a privacy-focused YouTube client that works without a Google account and blocks adverts. Subscriptions and watch history stay on your…",
       "downloadURL": "https://github.com/biolend83/tubehaus/releases/download/app-v3.1.0/TubeHaus-3.1.0-ipad.ipa",
       "size": 27213149,
       "minOSVersion": "16.0",

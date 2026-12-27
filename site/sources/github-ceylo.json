@@ -17,7 +17,7 @@
       "bundleID": "ceylo.FurAffinity.fur-affinity",
       "developerName": "Ceylo",
       "subtitle": "A native iOS client for Fur Affinity, letting you browse submissions from artists you follow, favorite and comment, read journals, and check notes…",
-      "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: none (unmodified app)\n• Extensions: 1 (NotificationContent) · uses 2 App IDs\n• iOS 26.5 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA native iOS client for Fur Affinity, letting you browse submissions from artists you follow, favorite and comment, read journals, and check notes and notifications. It is an open source project that signs in with your own furaffinity.net account.",
+      "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: none (unmodified app)\n• Extensions: Notifications · uses 2 App IDs\n• iOS 26.5 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA native iOS client for Fur Affinity, letting you browse submissions from artists you follow, favorite and comment, read journals, and check notes and notifications. It is an open source project that signs in with your own furaffinity.net account.",
       "iconURL": "https://get.furaffinity.app/altstore/AppIconLG.heic",
       "icon": "https://get.furaffinity.app/altstore/AppIconLG.heic",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/Ceylo/FurAffinityApp/releases/download/1.20/FurAffinity-1.20-be37089.ipa",
           "size": 17084681,
           "minOSVersion": "26.5",
-          "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: none (unmodified app)\n• Extensions: 1 (NotificationContent) · uses 2 App IDs\n• iOS 26.5 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA native iOS client for Fur Affinity, letting you browse submissions from artists you follow, favorite and comment, read journals, and check notes…"
+          "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: none (unmodified app)\n• Extensions: Notifications · uses 2 App IDs\n• iOS 26.5 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA native iOS client for Fur Affinity, letting you browse submissions from artists you follow, favorite and comment, read journals, and check notes…"
         }
       ],
       "version": "1.20",
       "versionDate": "2026-11-19",
-      "versionDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: none (unmodified app)\n• Extensions: 1 (NotificationContent) · uses 2 App IDs\n• iOS 26.5 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA native iOS client for Fur Affinity, letting you browse submissions from artists you follow, favorite and comment, read journals, and check notes…",
+      "versionDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: none (unmodified app)\n• Extensions: Notifications · uses 2 App IDs\n• iOS 26.5 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA native iOS client for Fur Affinity, letting you browse submissions from artists you follow, favorite and comment, read journals, and check notes…",
       "downloadURL": "https://github.com/Ceylo/FurAffinityApp/releases/download/1.20/FurAffinity-1.20-be37089.ipa",
       "size": 17084681,
       "minOSVersion": "26.5",

@@ -17,7 +17,7 @@
       "bundleID": "com.growpixel.blackbox.store.Thermometer",
       "developerName": "Ryan McLeod",
       "subtitle": "Thermometer is a simple utility that shows your iPhone's thermal state as a cucumber or one to three fire emojis, so you can tell whether slow…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (Today Widget) · uses 2 App IDs\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nThermometer is a simple utility that shows your iPhone's thermal state as a cucumber or one to three fire emojis, so you can tell whether slow animations are caused by throttling or just a hot device. A Today widget is included for quick checks.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nThermometer is a simple utility that shows your iPhone's thermal state as a cucumber or one to three fire emojis, so you can tell whether slow animations are caused by throttling or just a hot device. A Today widget is included for quick checks.",
       "iconURL": "https://raw.githubusercontent.com/warpling/Thermometer/master/iOS/AppIcon.appiconset/Thermometer-83.5@2x.png",
       "icon": "https://raw.githubusercontent.com/warpling/Thermometer/master/iOS/AppIcon.appiconset/Thermometer-83.5@2x.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/burritosoftware/Thermometer/raw/master/Thermometer.ipa",
           "size": 377245,
           "minOSVersion": "13.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (Today Widget) · uses 2 App IDs\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nThermometer is a simple utility that shows your iPhone's thermal state as a cucumber or one to three fire emojis, so you can tell whether slow…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nThermometer is a simple utility that shows your iPhone's thermal state as a cucumber or one to three fire emojis, so you can tell whether slow…"
         }
       ],
       "version": "1.0",
       "versionDate": "2020-02-06",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (Today Widget) · uses 2 App IDs\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nThermometer is a simple utility that shows your iPhone's thermal state as a cucumber or one to three fire emojis, so you can tell whether slow…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nThermometer is a simple utility that shows your iPhone's thermal state as a cucumber or one to three fire emojis, so you can tell whether slow…",
       "downloadURL": "https://github.com/burritosoftware/Thermometer/raw/master/Thermometer.ipa",
       "size": 377245,
       "minOSVersion": "13.0",

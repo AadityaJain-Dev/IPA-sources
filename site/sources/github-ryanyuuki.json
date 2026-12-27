@@ -23,22 +23,22 @@
       "tintColor": "000000",
       "versions": [
         {
-          "version": "3.2.3",
-          "buildVersion": "45",
-          "date": "2026-12-20",
-          "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.3/AnymeX-iOS-v3.2.3.ipa",
-          "size": 91007343,
+          "version": "3.2.4",
+          "buildVersion": "46",
+          "date": "2026-12-27",
+          "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.4/AnymeX-iOS-v3.2.4.ipa",
+          "size": 91474697,
           "minOSVersion": "15.0",
           "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAnymeX tracks your anime and manga progress across AniList, MyAnimeList and Simkl in one place, keeping your watch and reading lists in sync between…"
         }
       ],
-      "version": "3.2.3",
-      "versionDate": "2026-12-20",
+      "version": "3.2.4",
+      "versionDate": "2026-12-27",
       "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAnymeX tracks your anime and manga progress across AniList, MyAnimeList and Simkl in one place, keeping your watch and reading lists in sync between…",
-      "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.3/AnymeX-iOS-v3.2.3.ipa",
-      "size": 91007343,
+      "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.4/AnymeX-iOS-v3.2.4.ipa",
+      "size": 91474697,
       "minOSVersion": "15.0",
-      "fullDate": "20261220000000",
+      "fullDate": "20261227000000",
       "type": 1
     }
   ]

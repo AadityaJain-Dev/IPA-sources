@@ -17,7 +17,7 @@
       "bundleID": "net.yuandev.onexray",
       "developerName": "YuanDevTeam",
       "subtitle": "OneXray is a proxy client built on Xray-core, with routing rules and subscription support for managing your own servers. It does not include any…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 2 (tunnel, widgetExtension) · uses 3 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOneXray is a proxy client built on Xray-core, with routing rules and subscription support for managing your own servers. It does not include any servers, so you bring your own configuration.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget, VPN · uses 3 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOneXray is a proxy client built on Xray-core, with routing rules and subscription support for managing your own servers. It does not include any servers, so you bring your own configuration.",
       "iconURL": "https://raw.githubusercontent.com/YuanDevTeam/OneXray/febf6ddca8b6f5e2566386d6822b76bdf7437930/assets/logo.png",
       "icon": "https://raw.githubusercontent.com/YuanDevTeam/OneXray/febf6ddca8b6f5e2566386d6822b76bdf7437930/assets/logo.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/YuanDevTeam/OneXray/releases/download/v26.12.5/OneXray-ios.ipa",
           "size": 93506560,
           "minOSVersion": "16.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 2 (tunnel, widgetExtension) · uses 3 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOneXray is a proxy client built on Xray-core, with routing rules and subscription support for managing your own servers. It does not include any…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget, VPN · uses 3 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOneXray is a proxy client built on Xray-core, with routing rules and subscription support for managing your own servers. It does not include any…"
         }
       ],
       "version": "26.12.5",
       "versionDate": "2026-12-27",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 2 (tunnel, widgetExtension) · uses 3 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOneXray is a proxy client built on Xray-core, with routing rules and subscription support for managing your own servers. It does not include any…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget, VPN · uses 3 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOneXray is a proxy client built on Xray-core, with routing rules and subscription support for managing your own servers. It does not include any…",
       "downloadURL": "https://github.com/YuanDevTeam/OneXray/releases/download/v26.12.5/OneXray-ios.ipa",
       "size": 93506560,
       "minOSVersion": "16.0",

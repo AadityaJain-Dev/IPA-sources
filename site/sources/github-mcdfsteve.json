@@ -23,22 +23,22 @@
       "tintColor": "000000",
       "versions": [
         {
-          "version": "0.7.6",
-          "buildVersion": "0.7.6",
-          "date": "2026-12-26",
-          "downloadURL": "https://github.com/MCDFsteve/Enji/releases/download/v0.7.6/Enji-0.7.6-ios.ipa",
-          "size": 15313721,
+          "version": "0.7.7",
+          "buildVersion": "0.7.7",
+          "date": "2026-12-27",
+          "downloadURL": "https://github.com/MCDFsteve/Enji/releases/download/v0.7.7/Enji-0.7.7-ios.ipa",
+          "size": 15540202,
           "minOSVersion": "16.0",
           "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nEnji Music is a third-party music player for NetEase Cloud Music that also plays your local audio files. The interface is in Chinese."
         }
       ],
-      "version": "0.7.6",
-      "versionDate": "2026-12-26",
+      "version": "0.7.7",
+      "versionDate": "2026-12-27",
       "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nEnji Music is a third-party music player for NetEase Cloud Music that also plays your local audio files. The interface is in Chinese.",
-      "downloadURL": "https://github.com/MCDFsteve/Enji/releases/download/v0.7.6/Enji-0.7.6-ios.ipa",
-      "size": 15313721,
+      "downloadURL": "https://github.com/MCDFsteve/Enji/releases/download/v0.7.7/Enji-0.7.7-ios.ipa",
+      "size": 15540202,
       "minOSVersion": "16.0",
-      "fullDate": "20261226000000",
+      "fullDate": "20261227000000",
       "type": 1
     }
   ]

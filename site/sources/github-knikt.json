@@ -23,20 +23,20 @@
       "tintColor": "000000",
       "versions": [
         {
-          "version": "3.5.1",
-          "buildVersion": "30501",
+          "version": "3.7.1",
+          "buildVersion": "30701",
           "date": "2026-12-27",
-          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.5.1/apl-tv-ios.ipa",
-          "size": 23876232,
+          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.7.1/apl-tv-ios.ipa",
+          "size": 24022758,
           "minOSVersion": "16.0",
           "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAPL TV is a media player for your own M3U, Xtream, or Stalker playlists, plus Plex, Jellyfin, Emby, and Stremio sources, with a built-in TV guide."
         }
       ],
-      "version": "3.5.1",
+      "version": "3.7.1",
       "versionDate": "2026-12-27",
       "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAPL TV is a media player for your own M3U, Xtream, or Stalker playlists, plus Plex, Jellyfin, Emby, and Stremio sources, with a built-in TV guide.",
-      "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.5.1/apl-tv-ios.ipa",
-      "size": 23876232,
+      "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.7.1/apl-tv-ios.ipa",
+      "size": 24022758,
       "minOSVersion": "16.0",
       "fullDate": "20261227000000",
       "type": 1

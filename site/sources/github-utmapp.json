@@ -17,7 +17,7 @@
       "bundleID": "com.utmapp.UTM",
       "developerName": "osy",
       "subtitle": "UTM is a virtual machine host for iPhone and iPad that runs Windows, Linux, Android and more, with support for over 30 processors via QEMU. This…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (iOSHelper) · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUTM is a virtual machine host for iPhone and iPad that runs Windows, Linux, Android and more, with support for over 30 processors via QEMU. This build requires AltJIT, so install UTM SE instead if you need slower emulation without JIT.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Other · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUTM is a virtual machine host for iPhone and iPad that runs Windows, Linux, Android and more, with support for over 30 processors via QEMU. This build requires AltJIT, so install UTM SE instead if you need slower emulation without JIT.",
       "iconURL": "https://alt.getutm.app/icon.png",
       "icon": "https://alt.getutm.app/icon.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM.ipa",
           "size": 150730029,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (iOSHelper) · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUTM is a virtual machine host for iPhone and iPad that runs Windows, Linux, Android and more, with support for over 30 processors via QEMU. This…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Other · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUTM is a virtual machine host for iPhone and iPad that runs Windows, Linux, Android and more, with support for over 30 processors via QEMU. This…"
         }
       ],
       "version": "5.0.9",
       "versionDate": "2026-11-18",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (iOSHelper) · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUTM is a virtual machine host for iPhone and iPad that runs Windows, Linux, Android and more, with support for over 30 processors via QEMU. This…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Other · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUTM is a virtual machine host for iPhone and iPad that runs Windows, Linux, Android and more, with support for over 30 processors via QEMU. This…",
       "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM.ipa",
       "size": 150730029,
       "minOSVersion": "15.0",
@@ -47,7 +47,7 @@
       "bundleID": "com.utmapp.UTM-SE",
       "developerName": "osy",
       "subtitle": "UTM SE is a virtual machine host that lets you run Windows, Linux, and other operating systems on your iPhone or iPad. This build works on all iOS…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (iOSHelper-SE) · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUTM SE is a virtual machine host that lets you run Windows, Linux, and other operating systems on your iPhone or iPad. This build works on all iOS 14+ devices without a jailbreak, but it lacks JIT support and runs slower than regular UTM.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Other · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUTM SE is a virtual machine host that lets you run Windows, Linux, and other operating systems on your iPhone or iPad. This build works on all iOS 14+ devices without a jailbreak, but it lacks JIT support and runs slower than regular UTM.",
       "iconURL": "https://alt.getutm.app/icon.png",
       "icon": "https://alt.getutm.app/icon.png",
       "tintColor": "000000",
@@ -59,12 +59,12 @@
           "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-SE.ipa",
           "size": 237418770,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (iOSHelper-SE) · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUTM SE is a virtual machine host that lets you run Windows, Linux, and other operating systems on your iPhone or iPad. This build works on all iOS…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Other · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUTM SE is a virtual machine host that lets you run Windows, Linux, and other operating systems on your iPhone or iPad. This build works on all iOS…"
         }
       ],
       "version": "5.0.9",
       "versionDate": "2026-11-18",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (iOSHelper-SE) · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUTM SE is a virtual machine host that lets you run Windows, Linux, and other operating systems on your iPhone or iPad. This build works on all iOS…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Other · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUTM SE is a virtual machine host that lets you run Windows, Linux, and other operating systems on your iPhone or iPad. This build works on all iOS…",
       "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-SE.ipa",
       "size": 237418770,
       "minOSVersion": "15.0",

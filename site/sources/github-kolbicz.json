@@ -47,7 +47,7 @@
       "bundleID": "com.zeroxjf.ios-cyanide1",
       "developerName": "kolbicz",
       "subtitle": "Cyanide applies system tweaks on supported iOS versions using the DarkSword kernel exploit, with no jailbreak required. It is aimed at users who…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (CyanideControls) · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nContains kernel exploit code, the kind jailbreak tools use.\n\nCyanide applies system tweaks on supported iOS versions using the DarkSword kernel exploit, with no jailbreak required. It is aimed at users who want jailbreak-style customization while staying on a stock, unjailbroken device.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nContains kernel exploit code, the kind jailbreak tools use.\n\nCyanide applies system tweaks on supported iOS versions using the DarkSword kernel exploit, with no jailbreak required. It is aimed at users who want jailbreak-style customization while staying on a stock, unjailbroken device.",
       "iconURL": "https://raw.githubusercontent.com/kolbicz/Cyanide/d4e0c34681d78e9c31415d6dc72cc1fcab2606e1/Cyanide/Assets.xcassets/AppIcon.appiconset/icon-ios-1024x1024.png",
       "icon": "https://raw.githubusercontent.com/kolbicz/Cyanide/d4e0c34681d78e9c31415d6dc72cc1fcab2606e1/Cyanide/Assets.xcassets/AppIcon.appiconset/icon-ios-1024x1024.png",
       "tintColor": "000000",
@@ -59,12 +59,12 @@
           "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.42.0/Cyanide-1.42.0.ipa",
           "size": 7389946,
           "minOSVersion": "16.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (CyanideControls) · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nContains kernel exploit code, the kind jailbreak tools use.\n\nCyanide applies system tweaks on supported iOS versions using the DarkSword kernel exploit, with no jailbreak required. It is aimed at users who…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nContains kernel exploit code, the kind jailbreak tools use.\n\nCyanide applies system tweaks on supported iOS versions using the DarkSword kernel exploit, with no jailbreak required. It is aimed at users who…"
         }
       ],
       "version": "1.42.0",
       "versionDate": "2026-12-14",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (CyanideControls) · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nContains kernel exploit code, the kind jailbreak tools use.\n\nCyanide applies system tweaks on supported iOS versions using the DarkSword kernel exploit, with no jailbreak required. It is aimed at users who…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nContains kernel exploit code, the kind jailbreak tools use.\n\nCyanide applies system tweaks on supported iOS versions using the DarkSword kernel exploit, with no jailbreak required. It is aimed at users who…",
       "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.42.0/Cyanide-1.42.0.ipa",
       "size": 7389946,
       "minOSVersion": "16.0",

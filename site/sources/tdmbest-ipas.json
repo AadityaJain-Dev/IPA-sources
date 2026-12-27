@@ -47,7 +47,7 @@
       "bundleID": "app.ish.iSH-AOK",
       "developerName": "@tdmbest_ipas",
       "subtitle": "iSH-AOK is a Unix-style command line for iPhone and iPad, bundling a shell and around 140 everyday commands like ssh, git, curl and coreutils so…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (iSH-AOK.FileProvider) · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niSH-AOK is a Unix-style command line for iPhone and iPad, bundling a shell and around 140 everyday commands like ssh, git, curl and coreutils so they run locally with nothing to download. This build is technically an x86_64 Linux virtual machine.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Files · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niSH-AOK is a Unix-style command line for iPhone and iPad, bundling a shell and around 140 everyday commands like ssh, git, curl and coreutils so they run locally with nothing to download. This build is technically an x86_64 Linux virtual machine.",
       "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/150.png",
       "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/150.png",
       "tintColor": "000000",
@@ -59,12 +59,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/tdmbest-ipas/150-ISH-AOK_1.3-TDMbest.ipa",
           "size": 8387650,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (iSH-AOK.FileProvider) · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niSH-AOK is a Unix-style command line for iPhone and iPad, bundling a shell and around 140 everyday commands like ssh, git, curl and coreutils so…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Files · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niSH-AOK is a Unix-style command line for iPhone and iPad, bundling a shell and around 140 everyday commands like ssh, git, curl and coreutils so…"
         }
       ],
       "version": "1.3",
       "versionDate": "2025-05-26",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (iSH-AOK.FileProvider) · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niSH-AOK is a Unix-style command line for iPhone and iPad, bundling a shell and around 140 everyday commands like ssh, git, curl and coreutils so…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Files · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niSH-AOK is a Unix-style command line for iPhone and iPad, bundling a shell and around 140 everyday commands like ssh, git, curl and coreutils so…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/tdmbest-ipas/150-ISH-AOK_1.3-TDMbest.ipa",
       "size": 8387650,
       "minOSVersion": "15.0",
@@ -887,7 +887,7 @@
       "bundleID": "com.liteup.getgains",
       "developerName": "@tdmbest_ipas",
       "subtitle": "Tweaks: SatellaJailed",
-      "localizedDescription": "• Tweaks: SatellaJailed, autoRevenuecat 3\n• Extensions: 1 (GravlWidgets) · uses 2 App IDs\n• iOS 10.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGravl is an AI personal trainer that builds your strength training plan and coaches you through each set. This build includes Satella Jailed to unlock in-app purchases, and you may need to tap Buy then Cancel to trigger it.",
+      "localizedDescription": "• Tweaks: SatellaJailed, autoRevenuecat 3\n• Extensions: Widget · uses 2 App IDs\n• iOS 10.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGravl is an AI personal trainer that builds your strength training plan and coaches you through each set. This build includes Satella Jailed to unlock in-app purchases, and you may need to tap Buy then Cancel to trigger it.",
       "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/35.png",
       "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/35.png",
       "tintColor": "000000",
@@ -899,12 +899,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/tdmbest-ipas/35-Gravl_1.12.5-TDMbest.ipa",
           "size": 44389602,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: SatellaJailed, autoRevenuecat 3\n• Extensions: 1 (GravlWidgets) · uses 2 App IDs\n• iOS 10.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGravl is an AI personal trainer that builds your strength training plan and coaches you through each set. This build includes Satella Jailed to…"
+          "localizedDescription": "• Tweaks: SatellaJailed, autoRevenuecat 3\n• Extensions: Widget · uses 2 App IDs\n• iOS 10.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGravl is an AI personal trainer that builds your strength training plan and coaches you through each set. This build includes Satella Jailed to…"
         }
       ],
       "version": "1.12.5",
       "versionDate": "2024-08-21",
-      "versionDescription": "• Tweaks: SatellaJailed, autoRevenuecat 3\n• Extensions: 1 (GravlWidgets) · uses 2 App IDs\n• iOS 10.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGravl is an AI personal trainer that builds your strength training plan and coaches you through each set. This build includes Satella Jailed to…",
+      "versionDescription": "• Tweaks: SatellaJailed, autoRevenuecat 3\n• Extensions: Widget · uses 2 App IDs\n• iOS 10.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGravl is an AI personal trainer that builds your strength training plan and coaches you through each set. This build includes Satella Jailed to…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/tdmbest-ipas/35-Gravl_1.12.5-TDMbest.ipa",
       "size": 44389602,
       "minOSVersion": "10.0",
@@ -917,7 +917,7 @@
       "bundleID": "com.bjoernbartels.MyLove",
       "developerName": "@tdmbest_ipas",
       "subtitle": "Tweaks: SatellaJailed",
-      "localizedDescription": "• Tweaks: SatellaJailed\n• Extensions: 1 (WidgetExtension) · uses 2 App IDs\n• iOS 15.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMy Love tracks how long you and your partner have been together and creates milestone anniversaries like the 333rd day or 50th month. This build includes Satella to unlock the premium purchase, and the uploader notes that tapping Buy and then Cancel is the way to get it working.",
+      "localizedDescription": "• Tweaks: SatellaJailed\n• Extensions: Widget · uses 2 App IDs\n• iOS 15.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMy Love tracks how long you and your partner have been together and creates milestone anniversaries like the 333rd day or 50th month. This build includes Satella to unlock the premium purchase, and the uploader notes that tapping Buy and then Cancel is the way to get it working.",
       "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/22.png",
       "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/22.png",
       "tintColor": "000000",
@@ -929,12 +929,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/tdmbest-ipas/22-My%20Love_2.3.2-TDMbest.ipa",
           "size": 2475254,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: SatellaJailed\n• Extensions: 1 (WidgetExtension) · uses 2 App IDs\n• iOS 15.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMy Love tracks how long you and your partner have been together and creates milestone anniversaries like the 333rd day or 50th month. This build…"
+          "localizedDescription": "• Tweaks: SatellaJailed\n• Extensions: Widget · uses 2 App IDs\n• iOS 15.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMy Love tracks how long you and your partner have been together and creates milestone anniversaries like the 333rd day or 50th month. This build…"
         }
       ],
       "version": "2.3.2",
       "versionDate": "2024-08-19",
-      "versionDescription": "• Tweaks: SatellaJailed\n• Extensions: 1 (WidgetExtension) · uses 2 App IDs\n• iOS 15.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMy Love tracks how long you and your partner have been together and creates milestone anniversaries like the 333rd day or 50th month. This build…",
+      "versionDescription": "• Tweaks: SatellaJailed\n• Extensions: Widget · uses 2 App IDs\n• iOS 15.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMy Love tracks how long you and your partner have been together and creates milestone anniversaries like the 333rd day or 50th month. This build…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/tdmbest-ipas/22-My%20Love_2.3.2-TDMbest.ipa",
       "size": 2475254,
       "minOSVersion": "15.0",

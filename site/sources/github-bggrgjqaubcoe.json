@@ -24,21 +24,21 @@
       "versions": [
         {
           "version": "2.2.2",
-          "buildVersion": "5717",
-          "date": "2026-12-26",
-          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_ios_2.2.2+5717.ipa",
-          "size": 25152372,
+          "buildVersion": "5726",
+          "date": "2026-12-27",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre2/PiliPlus_ios_2.2.2+5726.ipa",
+          "size": 25155285,
           "minOSVersion": "15.0",
           "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPiliPlus is a community-built third-party Bilibili client with a Flutter interface, letting you browse a Bilibili feed and play videos in its own…"
         }
       ],
       "version": "2.2.2",
-      "versionDate": "2026-12-26",
+      "versionDate": "2026-12-27",
       "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPiliPlus is a community-built third-party Bilibili client with a Flutter interface, letting you browse a Bilibili feed and play videos in its own…",
-      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_ios_2.2.2+5717.ipa",
-      "size": 25152372,
+      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre2/PiliPlus_ios_2.2.2+5726.ipa",
+      "size": 25155285,
       "minOSVersion": "15.0",
-      "fullDate": "20261226000000",
+      "fullDate": "20261227000000",
       "type": 1
     }
   ]

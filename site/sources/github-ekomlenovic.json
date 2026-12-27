@@ -17,7 +17,7 @@
       "bundleID": "com.rushhours.app",
       "developerName": "ekomlenovic",
       "subtitle": "Rush Hours is a free sliding-block traffic puzzle where you slide cars and trucks along their lanes to clear a path for the red car. It includes…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (widget) · uses 2 App IDs\n• iOS 16.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRush Hours is a free sliding-block traffic puzzle where you slide cars and trucks along their lanes to clear a path for the red car. It includes 700+ campaign levels, daily and weekly challenges, a level creator, and optional self-hosted multiplayer, with no ads, in-app purchases, or tracking.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 16.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRush Hours is a free sliding-block traffic puzzle where you slide cars and trucks along their lanes to clear a path for the red car. It includes 700+ campaign levels, daily and weekly challenges, a level creator, and optional self-hosted multiplayer, with no ads, in-app purchases, or tracking.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RushHours/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RushHours/icon.webp",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/ekomlenovic/rush_hour_ios_android/releases/download/v2.2.2-b70/rush-hours-unsigned.ipa",
           "size": 19091977,
           "minOSVersion": "16.4",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (widget) · uses 2 App IDs\n• iOS 16.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRush Hours is a free sliding-block traffic puzzle where you slide cars and trucks along their lanes to clear a path for the red car. It includes…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 16.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRush Hours is a free sliding-block traffic puzzle where you slide cars and trucks along their lanes to clear a path for the red car. It includes…"
         }
       ],
       "version": "2.2.2",
       "versionDate": "2026-11-10",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (widget) · uses 2 App IDs\n• iOS 16.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRush Hours is a free sliding-block traffic puzzle where you slide cars and trucks along their lanes to clear a path for the red car. It includes…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 16.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRush Hours is a free sliding-block traffic puzzle where you slide cars and trucks along their lanes to clear a path for the red car. It includes…",
       "downloadURL": "https://github.com/ekomlenovic/rush_hour_ios_android/releases/download/v2.2.2-b70/rush-hours-unsigned.ipa",
       "size": 19091977,
       "minOSVersion": "16.4",

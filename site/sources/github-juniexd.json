@@ -23,22 +23,22 @@
       "tintColor": "000000",
       "versions": [
         {
-          "version": "1.6.1425",
-          "buildVersion": "1425",
-          "date": "2026-12-26",
-          "downloadURL": "https://github.com/JunieXD/NextTodo/releases/download/v1.6.1425/NextTodo-ios.ipa",
-          "size": 12973381,
+          "version": "1.7.1448",
+          "buildVersion": "1448",
+          "date": "2026-12-27",
+          "downloadURL": "https://github.com/JunieXD/NextTodo/releases/download/v1.7.1448/NextTodo-ios.ipa",
+          "size": 13219739,
           "minOSVersion": "16.4",
           "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 16.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNextTodo is a to-do app built around task dependencies, showing you what you can start now. It works offline with optional self-hosted sync and…"
         }
       ],
-      "version": "1.6.1425",
-      "versionDate": "2026-12-26",
+      "version": "1.7.1448",
+      "versionDate": "2026-12-27",
       "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 16.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNextTodo is a to-do app built around task dependencies, showing you what you can start now. It works offline with optional self-hosted sync and…",
-      "downloadURL": "https://github.com/JunieXD/NextTodo/releases/download/v1.6.1425/NextTodo-ios.ipa",
-      "size": 12973381,
+      "downloadURL": "https://github.com/JunieXD/NextTodo/releases/download/v1.7.1448/NextTodo-ios.ipa",
+      "size": 13219739,
       "minOSVersion": "16.4",
-      "fullDate": "20261226000000",
+      "fullDate": "20261227000000",
       "type": 1
     }
   ]

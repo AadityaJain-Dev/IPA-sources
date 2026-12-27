@@ -17,7 +17,7 @@
       "bundleID": "lo.cafe.winston",
       "developerName": "Kinark",
       "subtitle": "Winston is a free, open-source Reddit client for iOS with a native, user-friendly interface built for easy navigation. It is still in development…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (winston-everywhere) · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWinston is a free, open-source Reddit client for iOS with a native, user-friendly interface built for easy navigation. It is still in development, so expect rough edges.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Safari extension · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWinston is a free, open-source Reddit client for iOS with a native, user-friendly interface built for easy navigation. It is still in development, so expect rough edges.",
       "iconURL": "https://raw.githubusercontent.com/lo-cafe/winston-altstore/main/images/0.png",
       "icon": "https://raw.githubusercontent.com/lo-cafe/winston-altstore/main/images/0.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/lo-cafe/winston/releases/download/v1.1.5/winston.ipa",
           "size": 50003343,
           "minOSVersion": "17.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (winston-everywhere) · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWinston is a free, open-source Reddit client for iOS with a native, user-friendly interface built for easy navigation. It is still in development…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Safari extension · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWinston is a free, open-source Reddit client for iOS with a native, user-friendly interface built for easy navigation. It is still in development…"
         }
       ],
       "version": "1.1.5",
       "versionDate": "2024-06-24",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (winston-everywhere) · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWinston is a free, open-source Reddit client for iOS with a native, user-friendly interface built for easy navigation. It is still in development…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Safari extension · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWinston is a free, open-source Reddit client for iOS with a native, user-friendly interface built for easy navigation. It is still in development…",
       "downloadURL": "https://github.com/lo-cafe/winston/releases/download/v1.1.5/winston.ipa",
       "size": 50003343,
       "minOSVersion": "17.0",

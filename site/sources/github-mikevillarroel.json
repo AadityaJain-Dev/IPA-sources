@@ -47,7 +47,7 @@
       "bundleID": "com.tendiemaker.app",
       "developerName": "MikeBuilds",
       "subtitle": "TendieMaker converts your videos into .tendie live wallpapers directly on your iPhone, and it includes a built-in gallery of community tendies. It…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (TunnelProvider) · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTendieMaker converts your videos into .tendie live wallpapers directly on your iPhone, and it includes a built-in gallery of community tendies. It ships as an unsigned IPA, so you will need to sign it with a sideloading tool before installing.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: VPN · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTendieMaker converts your videos into .tendie live wallpapers directly on your iPhone, and it includes a built-in gallery of community tendies. It ships as an unsigned IPA, so you will need to sign it with a sideloading tool before installing.",
       "iconURL": "https://mikevillarroel.github.io/mikebuilds-source/icons/tendiemaker.png",
       "icon": "https://mikevillarroel.github.io/mikebuilds-source/icons/tendiemaker.png",
       "tintColor": "000000",
@@ -57,16 +57,16 @@
           "buildVersion": "21",
           "date": "2026-11-28",
           "downloadURL": "https://github.com/mikevillarroel/tendiemaker/releases/download/v1.1.1/TendieMaker-1.1.1.ipa",
-          "size": 108570045,
+          "size": 108153656,
           "minOSVersion": "17.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (TunnelProvider) · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTendieMaker converts your videos into .tendie live wallpapers directly on your iPhone, and it includes a built-in gallery of community tendies. It…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: VPN · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTendieMaker converts your videos into .tendie live wallpapers directly on your iPhone, and it includes a built-in gallery of community tendies. It…"
         }
       ],
       "version": "1.1.1",
       "versionDate": "2026-11-28",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (TunnelProvider) · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTendieMaker converts your videos into .tendie live wallpapers directly on your iPhone, and it includes a built-in gallery of community tendies. It…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: VPN · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTendieMaker converts your videos into .tendie live wallpapers directly on your iPhone, and it includes a built-in gallery of community tendies. It…",
       "downloadURL": "https://github.com/mikevillarroel/tendiemaker/releases/download/v1.1.1/TendieMaker-1.1.1.ipa",
-      "size": 108570045,
+      "size": 108153656,
       "minOSVersion": "17.0",
       "fullDate": "20261128000000",
       "type": 1

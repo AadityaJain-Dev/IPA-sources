@@ -17,7 +17,7 @@
       "bundleID": "GetzemaniCruz.sumee.lite",
       "developerName": "getzemani63",
       "subtitle": "SUMEE! Lite is a stylized iOS launcher and frontend inspired by the PS Vita interface and Frutiger Aero design, with streamlined English and Spanish…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 2 (ShareToSumee, SumeeWidgetsExtension) · uses 3 App IDs\n• iOS 18.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSUMEE! Lite is a stylized iOS launcher and frontend inspired by the PS Vita interface and Frutiger Aero design, with streamlined English and Spanish translation support. This Lite fork reorganizes the original into smaller, more modular components while keeping the same look and behavior.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget, Share · uses 3 App IDs\n• iOS 18.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSUMEE! Lite is a stylized iOS launcher and frontend inspired by the PS Vita interface and Frutiger Aero design, with streamlined English and Spanish translation support. This Lite fork reorganizes the original into smaller, more modular components while keeping the same look and behavior.",
       "iconURL": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/GetzemaniCruz.sumee.lite.png",
       "icon": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/GetzemaniCruz.sumee.lite.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/getzemani63/sumee-lite/releases/download/v1.0.5/SUMEE.ipa",
           "size": 161031879,
           "minOSVersion": "18.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 2 (ShareToSumee, SumeeWidgetsExtension) · uses 3 App IDs\n• iOS 18.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSUMEE! Lite is a stylized iOS launcher and frontend inspired by the PS Vita interface and Frutiger Aero design, with streamlined English and Spanish…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget, Share · uses 3 App IDs\n• iOS 18.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSUMEE! Lite is a stylized iOS launcher and frontend inspired by the PS Vita interface and Frutiger Aero design, with streamlined English and Spanish…"
         }
       ],
       "version": "1.1",
       "versionDate": "2026-02-16",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 2 (ShareToSumee, SumeeWidgetsExtension) · uses 3 App IDs\n• iOS 18.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSUMEE! Lite is a stylized iOS launcher and frontend inspired by the PS Vita interface and Frutiger Aero design, with streamlined English and Spanish…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget, Share · uses 3 App IDs\n• iOS 18.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSUMEE! Lite is a stylized iOS launcher and frontend inspired by the PS Vita interface and Frutiger Aero design, with streamlined English and Spanish…",
       "downloadURL": "https://github.com/getzemani63/sumee-lite/releases/download/v1.0.5/SUMEE.ipa",
       "size": 161031879,
       "minOSVersion": "18.0",

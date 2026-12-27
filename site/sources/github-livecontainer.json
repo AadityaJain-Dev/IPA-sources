@@ -17,26 +17,26 @@
       "bundleID": "com.kdt.livecontainer",
       "developerName": "LiveContainer Team",
       "subtitle": "LiveContainer is an app launcher that runs iOS apps inside it without installing them, letting you keep unlimited apps and multiple versions of the…",
-      "localizedDescription": "• Tweaks: TestJITLess, TweakLoader\n• Extensions: 4 (LaunchAppExtension, LiveProcess, LiveWidgetExtension…) · uses 5 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLiveContainer is an app launcher that runs iOS apps inside it without installing them, letting you keep unlimited apps and multiple versions of the same app using just one app ID. This build also bundles SideStore support.",
+      "localizedDescription": "• Tweaks: LCSourceManagerAddOn, TestJITLess, TweakLoader\n• Extensions: Widget, 2 Share extensions, AR viewer · uses 5 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLiveContainer is an app launcher that runs iOS apps inside it without installing them, letting you keep unlimited apps and multiple versions of the same app using just one app ID. This build also bundles SideStore support.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/master/apps/LiveContainer+SideStore/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/master/apps/LiveContainer+SideStore/icon.webp",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "3.8.16",
-          "buildVersion": "3.8.16",
+          "version": "3.8.18",
+          "buildVersion": "3.8.18",
           "date": "2026-10-20",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer+SideStore.ipa",
-          "size": 22029601,
+          "size": 22045396,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: TestJITLess, TweakLoader\n• Extensions: 4 (LaunchAppExtension, LiveProcess, LiveWidgetExtension…) · uses 5 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLiveContainer is an app launcher that runs iOS apps inside it without installing them, letting you keep unlimited apps and multiple versions of the…"
+          "localizedDescription": "• Tweaks: LCSourceManagerAddOn, TestJITLess, TweakLoader\n• Extensions: Widget, 2 Share extensions, AR viewer · uses 5 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLiveContainer is an app launcher that runs iOS apps inside it without installing them, letting you keep unlimited apps and multiple versions of the…"
         }
       ],
-      "version": "3.8.16",
+      "version": "3.8.18",
       "versionDate": "2026-10-20",
-      "versionDescription": "• Tweaks: TestJITLess, TweakLoader\n• Extensions: 4 (LaunchAppExtension, LiveProcess, LiveWidgetExtension…) · uses 5 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLiveContainer is an app launcher that runs iOS apps inside it without installing them, letting you keep unlimited apps and multiple versions of the…",
+      "versionDescription": "• Tweaks: LCSourceManagerAddOn, TestJITLess, TweakLoader\n• Extensions: Widget, 2 Share extensions, AR viewer · uses 5 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLiveContainer is an app launcher that runs iOS apps inside it without installing them, letting you keep unlimited apps and multiple versions of the…",
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer+SideStore.ipa",
-      "size": 22029601,
+      "size": 22045396,
       "minOSVersion": "15.0",
       "fullDate": "20261020000000",
       "type": 1
@@ -47,7 +47,7 @@
       "bundleID": "com.kdt.livecontainer.testjitless-tweakloader-zsign",
       "developerName": "DuyTranKhanh",
       "subtitle": "LiveContainer lets you run iOS apps without actually installing them, keeping your home screen clean and letting you launch apps from inside the…",
-      "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: TestJITLess, TweakLoader, ZSign\n• Extensions: 3 (LaunchAppExtension, LiveProcess, ShareExtension) · uses 4 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLiveContainer lets you run iOS apps without actually installing them, keeping your home screen clean and letting you launch apps from inside the container.",
+      "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: TestJITLess, TweakLoader, ZSign\n• Extensions: 2 Share extensions, AR viewer · uses 4 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLiveContainer lets you run iOS apps without actually installing them, keeping your home screen clean and letting you launch apps from inside the container.",
       "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/AppIcon1024.png",
       "icon": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/AppIcon1024.png",
       "tintColor": "000000",
@@ -59,12 +59,12 @@
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
           "size": 4707271,
           "minOSVersion": "15.0",
-          "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: TestJITLess, TweakLoader, ZSign\n• Extensions: 3 (LaunchAppExtension, LiveProcess, ShareExtension) · uses 4 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLiveContainer lets you run iOS apps without actually installing them, keeping your home screen clean and letting you launch apps from inside the…"
+          "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: TestJITLess, TweakLoader, ZSign\n• Extensions: 2 Share extensions, AR viewer · uses 4 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLiveContainer lets you run iOS apps without actually installing them, keeping your home screen clean and letting you launch apps from inside the…"
         }
       ],
       "version": "3.8.0",
       "versionDate": "2026-08-07",
-      "versionDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: TestJITLess, TweakLoader, ZSign\n• Extensions: 3 (LaunchAppExtension, LiveProcess, ShareExtension) · uses 4 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLiveContainer lets you run iOS apps without actually installing them, keeping your home screen clean and letting you launch apps from inside the…",
+      "versionDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: TestJITLess, TweakLoader, ZSign\n• Extensions: 2 Share extensions, AR viewer · uses 4 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLiveContainer lets you run iOS apps without actually installing them, keeping your home screen clean and letting you launch apps from inside the…",
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
       "size": 4707271,
       "minOSVersion": "15.0",

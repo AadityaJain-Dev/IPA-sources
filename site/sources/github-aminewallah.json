@@ -17,7 +17,7 @@
       "bundleID": "com.aminewallah.colon3",
       "developerName": "AmineWallah",
       "subtitle": "A Soulseek client and music player that downloads tracks straight to your device and plays your local music library.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (TransfersWidget) · uses 2 App IDs\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA Soulseek client and music player that downloads tracks straight to your device and plays your local music library.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA Soulseek client and music player that downloads tracks straight to your device and plays your local music library.",
       "iconURL": "https://raw.githubusercontent.com/AmineWallah/colon3/258a0e660b743f88f700ca971a51c97938aaf788/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "icon": "https://raw.githubusercontent.com/AmineWallah/colon3/258a0e660b743f88f700ca971a51c97938aaf788/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/AmineWallah/colon3/releases/download/v1.4.0/colon3-1.4.0-unsigned.ipa",
           "size": 6300212,
           "minOSVersion": "18.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (TransfersWidget) · uses 2 App IDs\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA Soulseek client and music player that downloads tracks straight to your device and plays your local music library."
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA Soulseek client and music player that downloads tracks straight to your device and plays your local music library."
         }
       ],
       "version": "1.4.0",
       "versionDate": "2026-11-11",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (TransfersWidget) · uses 2 App IDs\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA Soulseek client and music player that downloads tracks straight to your device and plays your local music library.",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA Soulseek client and music player that downloads tracks straight to your device and plays your local music library.",
       "downloadURL": "https://github.com/AmineWallah/colon3/releases/download/v1.4.0/colon3-1.4.0-unsigned.ipa",
       "size": 6300212,
       "minOSVersion": "18.0",

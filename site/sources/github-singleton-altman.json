@@ -17,7 +17,7 @@
       "bundleID": "com.altman.moviepilot",
       "developerName": "singleton-altman",
       "subtitle": "MoviePilotLite is a Flutter client for MoviePilot v2 that lets you manage your media server from your phone, covering subscriptions, search…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (MoviePilotWidgets) · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMoviePilotLite is a Flutter client for MoviePilot v2 that lets you manage your media server from your phone, covering subscriptions, search, downloads, file organization, and system maintenance.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMoviePilotLite is a Flutter client for MoviePilot v2 that lets you manage your media server from your phone, covering subscriptions, search, downloads, file organization, and system maintenance.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilotLite/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilotLite/icon.webp",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/singleton-altman/MoviePilotLite/releases/download/release-v1.3.3-2026-12-04/ios-v1.3.3-2026-12-04.ipa",
           "size": 37758545,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (MoviePilotWidgets) · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMoviePilotLite is a Flutter client for MoviePilot v2 that lets you manage your media server from your phone, covering subscriptions, search…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMoviePilotLite is a Flutter client for MoviePilot v2 that lets you manage your media server from your phone, covering subscriptions, search…"
         }
       ],
       "version": "1.3.3",
       "versionDate": "2026-12-04",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (MoviePilotWidgets) · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMoviePilotLite is a Flutter client for MoviePilot v2 that lets you manage your media server from your phone, covering subscriptions, search…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMoviePilotLite is a Flutter client for MoviePilot v2 that lets you manage your media server from your phone, covering subscriptions, search…",
       "downloadURL": "https://github.com/singleton-altman/MoviePilotLite/releases/download/release-v1.3.3-2026-12-04/ios-v1.3.3-2026-12-04.ipa",
       "size": 37758545,
       "minOSVersion": "15.0",

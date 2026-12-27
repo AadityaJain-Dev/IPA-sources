@@ -17,7 +17,7 @@
       "bundleID": "com.sngx.getipa",
       "developerName": "公众号少年歌行pro",
       "subtitle": "Getipa is a lightweight IPA store client that lets you browse and search IPA projects hosted on GitHub Releases, with local downloads and update…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (GetipaShareExtension) · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGetipa is a lightweight IPA store client that lets you browse and search IPA projects hosted on GitHub Releases, with local downloads and update monitoring. Download links can be sent straight to LCSign for signing and installing with your own certificate.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Share · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGetipa is a lightweight IPA store client that lets you browse and search IPA projects hosted on GitHub Releases, with local downloads and update monitoring. Download links can be sent straight to LCSign for signing and installing with your own certificate.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/icon.webp",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.9/Getipa-unsigned.ipa",
           "size": 3355627,
           "minOSVersion": "16.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (GetipaShareExtension) · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGetipa is a lightweight IPA store client that lets you browse and search IPA projects hosted on GitHub Releases, with local downloads and update…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Share · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGetipa is a lightweight IPA store client that lets you browse and search IPA projects hosted on GitHub Releases, with local downloads and update…"
         }
       ],
       "version": "1.5.9",
       "versionDate": "2026-12-24",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (GetipaShareExtension) · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGetipa is a lightweight IPA store client that lets you browse and search IPA projects hosted on GitHub Releases, with local downloads and update…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Share · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGetipa is a lightweight IPA store client that lets you browse and search IPA projects hosted on GitHub Releases, with local downloads and update…",
       "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.9/Getipa-unsigned.ipa",
       "size": 3355627,
       "minOSVersion": "16.0",

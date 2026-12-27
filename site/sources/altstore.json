@@ -17,7 +17,7 @@
       "bundleID": "com.rileytestut.AltStore",
       "developerName": "Riley Testut",
       "subtitle": "AltStore is an alternative app store for non-jailbroken devices, letting you install Delta, an all-in-one emulator, and sideload other .ipa files…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (AltWidgetExtension) · uses 2 App IDs\n• iOS 17.4 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAltStore is an alternative app store for non-jailbroken devices, letting you install Delta, an all-in-one emulator, and sideload other .ipa files straight from the Files app.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 17.4 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAltStore is an alternative app store for non-jailbroken devices, letting you install Delta, an all-in-one emulator, and sideload other .ipa files straight from the Files app.",
       "iconURL": "https://user-images.githubusercontent.com/705880/65270980-1eb96f80-dad1-11e9-9367-78ccd25ceb02.png",
       "icon": "https://user-images.githubusercontent.com/705880/65270980-1eb96f80-dad1-11e9-9367-78ccd25ceb02.png",
       "tintColor": "000000",
@@ -29,7 +29,7 @@
           "downloadURL": "https://cdn.altstore.io/file/altstore/apps/altstore/2_3_4.ipa",
           "size": 40617151,
           "minOSVersion": "17.4",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (AltWidgetExtension) · uses 2 App IDs\n• iOS 17.4 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAltStore is an alternative app store for non-jailbroken devices, letting you install Delta, an all-in-one emulator, and sideload other .ipa files…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 17.4 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAltStore is an alternative app store for non-jailbroken devices, letting you install Delta, an all-in-one emulator, and sideload other .ipa files…"
         },
         {
           "version": "2.2.1",
@@ -38,12 +38,12 @@
           "downloadURL": "https://cdn.altstore.io/file/altstore/apps/altstore/2_2_1.ipa",
           "size": 32862407,
           "minOSVersion": "14.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (AltWidgetExtension) · uses 2 App IDs\n• iOS 14.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAltStore is an alternative app store for non-jailbroken devices, letting you install Delta, an all-in-one emulator, and sideload other .ipa files…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 14.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAltStore is an alternative app store for non-jailbroken devices, letting you install Delta, an all-in-one emulator, and sideload other .ipa files…"
         }
       ],
       "version": "2.3.4",
       "versionDate": "2026-12-10",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (AltWidgetExtension) · uses 2 App IDs\n• iOS 17.4 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAltStore is an alternative app store for non-jailbroken devices, letting you install Delta, an all-in-one emulator, and sideload other .ipa files…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 17.4 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAltStore is an alternative app store for non-jailbroken devices, letting you install Delta, an all-in-one emulator, and sideload other .ipa files…",
       "downloadURL": "https://cdn.altstore.io/file/altstore/apps/altstore/2_3_4.ipa",
       "size": 40617151,
       "minOSVersion": "17.4",
@@ -56,7 +56,7 @@
       "bundleID": "com.rileytestut.AltStore.Beta",
       "developerName": "Riley Testut",
       "subtitle": "This beta build adds support for third party sources, so you can download apps from other developers directly through AltStore.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (AltWidgetExtension) · uses 2 App IDs\n• iOS 17.4 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nThis beta build adds support for third party sources, so you can download apps from other developers directly through AltStore.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 17.4 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nThis beta build adds support for third party sources, so you can download apps from other developers directly through AltStore.",
       "iconURL": "https://user-images.githubusercontent.com/705880/65270980-1eb96f80-dad1-11e9-9367-78ccd25ceb02.png",
       "icon": "https://user-images.githubusercontent.com/705880/65270980-1eb96f80-dad1-11e9-9367-78ccd25ceb02.png",
       "tintColor": "000000",
@@ -68,7 +68,7 @@
           "downloadURL": "https://cdn.altstore.io/file/altstore/apps/altstore/2_3_4_b.ipa",
           "size": 40617259,
           "minOSVersion": "17.4",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (AltWidgetExtension) · uses 2 App IDs\n• iOS 17.4 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nThis beta build adds support for third party sources, so you can download apps from other developers directly through AltStore."
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 17.4 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nThis beta build adds support for third party sources, so you can download apps from other developers directly through AltStore."
         },
         {
           "version": "2.0.2b",
@@ -77,12 +77,12 @@
           "downloadURL": "https://cdn.altstore.io/file/altstore/apps/altstore/2_0_2_b.ipa",
           "size": 33093551,
           "minOSVersion": "14.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (AltWidgetExtension) · uses 2 App IDs\n• iOS 14.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAltStore is an alternative app store for non-jailbroken devices, letting you sideload and refresh apps with your own Apple ID. This beta build adds…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 14.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAltStore is an alternative app store for non-jailbroken devices, letting you sideload and refresh apps with your own Apple ID. This beta build adds…"
         }
       ],
       "version": "2.3.4b",
       "versionDate": "2026-12-10",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (AltWidgetExtension) · uses 2 App IDs\n• iOS 17.4 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nThis beta build adds support for third party sources, so you can download apps from other developers directly through AltStore.",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 17.4 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nThis beta build adds support for third party sources, so you can download apps from other developers directly through AltStore.",
       "downloadURL": "https://cdn.altstore.io/file/altstore/apps/altstore/2_3_4_b.ipa",
       "size": 40617259,
       "minOSVersion": "17.4",
@@ -182,7 +182,7 @@
       "bundleID": "com.rileytestut.Clip",
       "developerName": "Riley Testut",
       "subtitle": "Clip is a clipboard manager that keeps saving text, URLs, and images even while running in the background, so you don't have to open an app before…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 2 (ClipBoard, ClipboardReader) · uses 3 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nClip is a clipboard manager that keeps saving text, URLs, and images even while running in the background, so you don't have to open an app before copying. You can copy, delete, or share any saved clipping and set your own history limit.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Notifications, Keyboard · uses 3 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nClip is a clipboard manager that keeps saving text, URLs, and images even while running in the background, so you don't have to open an app before copying. You can copy, delete, or share any saved clipping and set your own history limit.",
       "iconURL": "https://user-images.githubusercontent.com/705880/63391981-5326f800-c37a-11e9-99d8-760fd06bb601.png",
       "icon": "https://user-images.githubusercontent.com/705880/63391981-5326f800-c37a-11e9-99d8-760fd06bb601.png",
       "tintColor": "000000",
@@ -194,7 +194,7 @@
           "downloadURL": "https://cdn.altstore.io/file/altstore/apps/clip/1_2.ipa",
           "size": 765019,
           "minOSVersion": "16.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 2 (ClipBoard, ClipboardReader) · uses 3 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nClip is a clipboard manager that keeps saving text, URLs, and images even while running in the background, so you don't have to open an app before…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Notifications, Keyboard · uses 3 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nClip is a clipboard manager that keeps saving text, URLs, and images even while running in the background, so you don't have to open an app before…"
         },
         {
           "version": "1.1",
@@ -203,12 +203,12 @@
           "downloadURL": "https://cdn.altstore.io/file/altstore/apps/clip/1_1.ipa",
           "size": 578213,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (ClipboardReader) · uses 2 App IDs\n• iOS 15.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nClip is a clipboard manager that keeps saving text, URLs, and images even while running in the background, so you don't have to open an app before…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Notifications · uses 2 App IDs\n• iOS 15.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nClip is a clipboard manager that keeps saving text, URLs, and images even while running in the background, so you don't have to open an app before…"
         }
       ],
       "version": "1.2",
       "versionDate": "2025-06-19",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 2 (ClipBoard, ClipboardReader) · uses 3 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nClip is a clipboard manager that keeps saving text, URLs, and images even while running in the background, so you don't have to open an app before…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Notifications, Keyboard · uses 3 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nClip is a clipboard manager that keeps saving text, URLs, and images even while running in the background, so you don't have to open an app before…",
       "downloadURL": "https://cdn.altstore.io/file/altstore/apps/clip/1_2.ipa",
       "size": 765019,
       "minOSVersion": "16.0",
@@ -221,7 +221,7 @@
       "bundleID": "com.rileytestut.Clip.Beta",
       "developerName": "Riley Testut",
       "subtitle": "Clip is a clipboard manager that keeps saving text, URLs, and images even while running in the background, so you never lose something you copied…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 2 (ClipBoard, ClipboardReader) · uses 3 App IDs\n• iOS 15.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nClip is a clipboard manager that keeps saving text, URLs, and images even while running in the background, so you never lose something you copied. It lets you copy, delete, or share saved clippings and set a custom history limit.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Notifications, Keyboard · uses 3 App IDs\n• iOS 15.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nClip is a clipboard manager that keeps saving text, URLs, and images even while running in the background, so you never lose something you copied. It lets you copy, delete, or share saved clippings and set a custom history limit.",
       "iconURL": "https://user-images.githubusercontent.com/705880/63391981-5326f800-c37a-11e9-99d8-760fd06bb601.png",
       "icon": "https://user-images.githubusercontent.com/705880/63391981-5326f800-c37a-11e9-99d8-760fd06bb601.png",
       "tintColor": "000000",
@@ -233,7 +233,7 @@
           "downloadURL": "https://cdn.altstore.io/file/altstore/apps/clip/1_2_b.ipa",
           "size": 601183,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 2 (ClipBoard, ClipboardReader) · uses 3 App IDs\n• iOS 15.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nClip is a clipboard manager that keeps saving text, URLs, and images even while running in the background, so you never lose something you copied…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Notifications, Keyboard · uses 3 App IDs\n• iOS 15.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nClip is a clipboard manager that keeps saving text, URLs, and images even while running in the background, so you never lose something you copied…"
         },
         {
           "version": "1.0b",
@@ -242,12 +242,12 @@
           "downloadURL": "https://f000.backblazeb2.com/file/altstore/clip-beta.ipa",
           "size": 462771,
           "minOSVersion": "12.2",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (ClipboardReader) · uses 2 App IDs\n• iOS 12.2 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nClip is a clipboard manager that keeps saving text, URLs, and images even while running in the background, so you never lose something you copied…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Notifications · uses 2 App IDs\n• iOS 12.2 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nClip is a clipboard manager that keeps saving text, URLs, and images even while running in the background, so you never lose something you copied…"
         }
       ],
       "version": "1.2b",
       "versionDate": "2024-06-05",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 2 (ClipBoard, ClipboardReader) · uses 3 App IDs\n• iOS 15.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nClip is a clipboard manager that keeps saving text, URLs, and images even while running in the background, so you never lose something you copied…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Notifications, Keyboard · uses 3 App IDs\n• iOS 15.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nClip is a clipboard manager that keeps saving text, URLs, and images even while running in the background, so you never lose something you copied…",
       "downloadURL": "https://cdn.altstore.io/file/altstore/apps/clip/1_2_b.ipa",
       "size": 601183,
       "minOSVersion": "15.0",

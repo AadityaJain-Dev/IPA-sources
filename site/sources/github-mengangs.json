@@ -47,7 +47,7 @@
       "bundleID": "com.mengangs.Cloudn",
       "developerName": "mengangs",
       "subtitle": "Cloudn lets you paste a share link to browse and download files from cloud drives and short videos, with all parsing done locally on your phone. No…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 2 (CloudnShare, CloudnWidget) · uses 3 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCloudn lets you paste a share link to browse and download files from cloud drives and short videos, with all parsing done locally on your phone. No servers are involved and no data is collected.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget, Share · uses 3 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCloudn lets you paste a share link to browse and download files from cloud drives and short videos, with all parsing done locally on your phone. No servers are involved and no data is collected.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Cloudn/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Cloudn/icon.webp",
       "tintColor": "000000",
@@ -59,12 +59,12 @@
           "downloadURL": "https://github.com/mengangs/Cloudn/releases/download/v1.4.2/Cloudn-v1.4.2.ipa",
           "size": 9034290,
           "minOSVersion": "17.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 2 (CloudnShare, CloudnWidget) · uses 3 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCloudn lets you paste a share link to browse and download files from cloud drives and short videos, with all parsing done locally on your phone. No…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget, Share · uses 3 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCloudn lets you paste a share link to browse and download files from cloud drives and short videos, with all parsing done locally on your phone. No…"
         }
       ],
       "version": "1.4.2",
       "versionDate": "2026-11-14",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 2 (CloudnShare, CloudnWidget) · uses 3 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCloudn lets you paste a share link to browse and download files from cloud drives and short videos, with all parsing done locally on your phone. No…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget, Share · uses 3 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCloudn lets you paste a share link to browse and download files from cloud drives and short videos, with all parsing done locally on your phone. No…",
       "downloadURL": "https://github.com/mengangs/Cloudn/releases/download/v1.4.2/Cloudn-v1.4.2.ipa",
       "size": 9034290,
       "minOSVersion": "17.0",

@@ -23,20 +23,20 @@
       "tintColor": "000000",
       "versions": [
         {
-          "version": "0.1.94",
-          "buildVersion": "0.1.94",
+          "version": "0.1.95",
+          "buildVersion": "0.1.95",
           "date": "2026-12-27",
-          "downloadURL": "https://github.com/Decryptu/pokerecomp/releases/download/v0.1.94/pokerecomp-0.1.94-ios.ipa",
-          "size": 35818623,
+          "downloadURL": "https://github.com/Decryptu/pokerecomp/releases/download/v0.1.95/pokerecomp-0.1.95-ios.ipa",
+          "size": 36554073,
           "minOSVersion": "15.0",
           "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA native remake of the Game Boy era Pokémon games, rebuilt for modern devices. It does not include any game data, so you need to supply your own…"
         }
       ],
-      "version": "0.1.94",
+      "version": "0.1.95",
       "versionDate": "2026-12-27",
       "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA native remake of the Game Boy era Pokémon games, rebuilt for modern devices. It does not include any game data, so you need to supply your own…",
-      "downloadURL": "https://github.com/Decryptu/pokerecomp/releases/download/v0.1.94/pokerecomp-0.1.94-ios.ipa",
-      "size": 35818623,
+      "downloadURL": "https://github.com/Decryptu/pokerecomp/releases/download/v0.1.95/pokerecomp-0.1.95-ios.ipa",
+      "size": 36554073,
       "minOSVersion": "15.0",
       "fullDate": "20261227000000",
       "type": 1

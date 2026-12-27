@@ -17,7 +17,7 @@
       "bundleID": "app.yuyue.Yuyue.unmodified",
       "developerName": "inokoru",
       "subtitle": "A Chinese-language reader for EPUB, PDF and other book files stored on your device, with built-in notes and dictionary look-ups.",
-      "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: none (unmodified app)\n• Extensions: 1 (YuyueLiveActivity) · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA Chinese-language reader for EPUB, PDF and other book files stored on your device, with built-in notes and dictionary look-ups.",
+      "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA Chinese-language reader for EPUB, PDF and other book files stored on your device, with built-in notes and dictionary look-ups.",
       "iconURL": "https://raw.githubusercontent.com/inokoru/yuyue/439c09315d08e36f679f32ac86081be3cad9952a/apple/Yuyue/Assets.xcassets/AppIconFish.appiconset/icon_ios.png",
       "icon": "https://raw.githubusercontent.com/inokoru/yuyue/439c09315d08e36f679f32ac86081be3cad9952a/apple/Yuyue/Assets.xcassets/AppIconFish.appiconset/icon_ios.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/inokoru/yuyue/releases/download/v0.3.2/Yuyue-ios-unsigned.ipa",
           "size": 88145211,
           "minOSVersion": "17.0",
-          "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: none (unmodified app)\n• Extensions: 1 (YuyueLiveActivity) · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA Chinese-language reader for EPUB, PDF and other book files stored on your device, with built-in notes and dictionary look-ups."
+          "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA Chinese-language reader for EPUB, PDF and other book files stored on your device, with built-in notes and dictionary look-ups."
         }
       ],
       "version": "0.3.2",
       "versionDate": "2026-12-27",
-      "versionDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: none (unmodified app)\n• Extensions: 1 (YuyueLiveActivity) · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA Chinese-language reader for EPUB, PDF and other book files stored on your device, with built-in notes and dictionary look-ups.",
+      "versionDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA Chinese-language reader for EPUB, PDF and other book files stored on your device, with built-in notes and dictionary look-ups.",
       "downloadURL": "https://github.com/inokoru/yuyue/releases/download/v0.3.2/Yuyue-ios-unsigned.ipa",
       "size": 88145211,
       "minOSVersion": "17.0",

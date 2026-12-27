@@ -17,7 +17,7 @@
       "bundleID": "com.abvio.Cyclemeter",
       "developerName": "@ciesIPAs",
       "subtitle": "Cyclemeter turns your iPhone into a cycling computer, tracking rides with GPS, heart rate, and cadence while logging workouts and progress over…",
-      "localizedDescription": "• Tweaks: CyclemeterPatch, sideloadFixerLol\n• Extensions: 2 (CyclemeterSiri, com.abvio.Cyclemeter.CyclemeterToday) · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCyclemeter turns your iPhone into a cycling computer, tracking rides with GPS, heart rate, and cadence while logging workouts and progress over time. This build unlocks the subscription features. On iOS 26, use a signing setup with the Replace Substrate with ElleKit option if it crashes.",
+      "localizedDescription": "• Tweaks: CyclemeterPatch, sideloadFixerLol\n• Extensions: Widget, Siri · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCyclemeter turns your iPhone into a cycling computer, tracking rides with GPS, heart rate, and cadence while logging workouts and progress over time. This build unlocks the subscription features. On iOS 26, use a signing setup with the Replace Substrate with ElleKit option if it crashes.",
       "iconURL": "https://fastsign.dev/tg-icon/ciesipas/181.png",
       "icon": "https://fastsign.dev/tg-icon/ciesipas/181.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/ciesipas/181-com.abvio.Cyclemeter-12.1.36.ipa",
           "size": 47888265,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: CyclemeterPatch, sideloadFixerLol\n• Extensions: 2 (CyclemeterSiri, com.abvio.Cyclemeter.CyclemeterToday) · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCyclemeter turns your iPhone into a cycling computer, tracking rides with GPS, heart rate, and cadence while logging workouts and progress over…"
+          "localizedDescription": "• Tweaks: CyclemeterPatch, sideloadFixerLol\n• Extensions: Widget, Siri · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCyclemeter turns your iPhone into a cycling computer, tracking rides with GPS, heart rate, and cadence while logging workouts and progress over…"
         }
       ],
       "version": "12.1.36",
       "versionDate": "2026-06-13",
-      "versionDescription": "• Tweaks: CyclemeterPatch, sideloadFixerLol\n• Extensions: 2 (CyclemeterSiri, com.abvio.Cyclemeter.CyclemeterToday) · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCyclemeter turns your iPhone into a cycling computer, tracking rides with GPS, heart rate, and cadence while logging workouts and progress over…",
+      "versionDescription": "• Tweaks: CyclemeterPatch, sideloadFixerLol\n• Extensions: Widget, Siri · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCyclemeter turns your iPhone into a cycling computer, tracking rides with GPS, heart rate, and cadence while logging workouts and progress over…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/ciesipas/181-com.abvio.Cyclemeter-12.1.36.ipa",
       "size": 47888265,
       "minOSVersion": "10.0",
@@ -47,7 +47,7 @@
       "bundleID": "com.glidetalk.glideapp",
       "developerName": "@ciesIPAs",
       "subtitle": "Lloyd is an AI companion app for chatting with an assistant by text, voice, or video. This build unlocks the premium subscription features.",
-      "localizedDescription": "• Tweaks: Lloyd\n• Extensions: 4 (Glide Notification Content, Glide Notification Service, Glide Today Extension…) · uses 5 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLloyd is an AI companion app for chatting with an assistant by text, voice, or video. This build unlocks the premium subscription features.",
+      "localizedDescription": "• Tweaks: Lloyd\n• Extensions: 2 widgets, Notifications · uses 5 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLloyd is an AI companion app for chatting with an assistant by text, voice, or video. This build unlocks the premium subscription features.",
       "iconURL": "https://fastsign.dev/tg-icon/ciesipas/168.png",
       "icon": "https://fastsign.dev/tg-icon/ciesipas/168.png",
       "tintColor": "000000",
@@ -59,12 +59,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/ciesipas/168-com.glidetalk.glideapp-18.134.ipa",
           "size": 58671974,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: Lloyd\n• Extensions: 4 (Glide Notification Content, Glide Notification Service, Glide Today Extension…) · uses 5 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLloyd is an AI companion app for chatting with an assistant by text, voice, or video. This build unlocks the premium subscription features."
+          "localizedDescription": "• Tweaks: Lloyd\n• Extensions: 2 widgets, Notifications · uses 5 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLloyd is an AI companion app for chatting with an assistant by text, voice, or video. This build unlocks the premium subscription features."
         }
       ],
       "version": "18.134",
       "versionDate": "2026-06-13",
-      "versionDescription": "• Tweaks: Lloyd\n• Extensions: 4 (Glide Notification Content, Glide Notification Service, Glide Today Extension…) · uses 5 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLloyd is an AI companion app for chatting with an assistant by text, voice, or video. This build unlocks the premium subscription features.",
+      "versionDescription": "• Tweaks: Lloyd\n• Extensions: 2 widgets, Notifications · uses 5 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLloyd is an AI companion app for chatting with an assistant by text, voice, or video. This build unlocks the premium subscription features.",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/ciesipas/168-com.glidetalk.glideapp-18.134.ipa",
       "size": 58671974,
       "minOSVersion": "10.0",
@@ -197,7 +197,7 @@
       "bundleID": "imgurmobile",
       "developerName": "@ciesIPAs",
       "subtitle": "Imgur is a community image-sharing app for browsing memes, posting pictures, and making GIFs. This build unlocks the subscription features, and if…",
-      "localizedDescription": "• Tweaks: ImgurCrack, sideloadFixerLol\n• Extensions: 3 (Notification Service Extension, Share, Sticker Pack Extension) · uses 4 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nImgur is a community image-sharing app for browsing memes, posting pictures, and making GIFs. This build unlocks the subscription features, and if it crashes on iOS 26, reinstall it with ElleKit swapped in for Substrate.",
+      "localizedDescription": "• Tweaks: ImgurCrack, sideloadFixerLol\n• Extensions: Share, Notifications, iMessage · uses 4 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nImgur is a community image-sharing app for browsing memes, posting pictures, and making GIFs. This build unlocks the subscription features, and if it crashes on iOS 26, reinstall it with ElleKit swapped in for Substrate.",
       "iconURL": "https://fastsign.dev/tg-icon/ciesipas/180.png",
       "icon": "https://fastsign.dev/tg-icon/ciesipas/180.png",
       "tintColor": "000000",
@@ -209,12 +209,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/ciesipas/180-imgurmobile-2025.09.02.ipa",
           "size": 79060551,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: ImgurCrack, sideloadFixerLol\n• Extensions: 3 (Notification Service Extension, Share, Sticker Pack Extension) · uses 4 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nImgur is a community image-sharing app for browsing memes, posting pictures, and making GIFs. This build unlocks the subscription features, and if…"
+          "localizedDescription": "• Tweaks: ImgurCrack, sideloadFixerLol\n• Extensions: Share, Notifications, iMessage · uses 4 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nImgur is a community image-sharing app for browsing memes, posting pictures, and making GIFs. This build unlocks the subscription features, and if…"
         }
       ],
       "version": "2025.09.02",
       "versionDate": "2026-06-13",
-      "versionDescription": "• Tweaks: ImgurCrack, sideloadFixerLol\n• Extensions: 3 (Notification Service Extension, Share, Sticker Pack Extension) · uses 4 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nImgur is a community image-sharing app for browsing memes, posting pictures, and making GIFs. This build unlocks the subscription features, and if…",
+      "versionDescription": "• Tweaks: ImgurCrack, sideloadFixerLol\n• Extensions: Share, Notifications, iMessage · uses 4 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nImgur is a community image-sharing app for browsing memes, posting pictures, and making GIFs. This build unlocks the subscription features, and if…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/ciesipas/180-imgurmobile-2025.09.02.ipa",
       "size": 79060551,
       "minOSVersion": "10.0",

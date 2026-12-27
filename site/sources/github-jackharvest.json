@@ -23,20 +23,20 @@
       "tintColor": "000000",
       "versions": [
         {
-          "version": "0.14.34",
-          "buildVersion": "0.14.34",
+          "version": "0.15.0",
+          "buildVersion": "0.15.0",
           "date": "2026-12-27",
-          "downloadURL": "https://github.com/jackharvest/shapecraft/releases/download/v0.14.34/shapecraft-0.14.34-iphone-ipad-arm64.ipa",
-          "size": 34283937,
+          "downloadURL": "https://github.com/jackharvest/shapecraft/releases/download/v0.15.0/shapecraft-0.15.0-iphone-ipad-arm64.ipa",
+          "size": 34619135,
           "minOSVersion": "15.0",
           "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nShapeCraft is a simple 3D modelling tool for creating parts: sketch a profile, pull it into a solid, and round the edges. The full editor is…"
         }
       ],
-      "version": "0.14.34",
+      "version": "0.15.0",
       "versionDate": "2026-12-27",
       "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nShapeCraft is a simple 3D modelling tool for creating parts: sketch a profile, pull it into a solid, and round the edges. The full editor is…",
-      "downloadURL": "https://github.com/jackharvest/shapecraft/releases/download/v0.14.34/shapecraft-0.14.34-iphone-ipad-arm64.ipa",
-      "size": 34283937,
+      "downloadURL": "https://github.com/jackharvest/shapecraft/releases/download/v0.15.0/shapecraft-0.15.0-iphone-ipad-arm64.ipa",
+      "size": 34619135,
       "minOSVersion": "15.0",
       "fullDate": "20261227000000",
       "type": 1

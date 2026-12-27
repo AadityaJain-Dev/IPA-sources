@@ -17,7 +17,7 @@
       "bundleID": "com.shazan.AirBridge.iOS",
       "developerName": "ShazanZaidii",
       "subtitle": "AirBridge shares your clipboard, files, mouse and keyboard, notifications and screens between phones and computers.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 4 (AirBridgeBroadcast, AirBridgeKeyboard, AirBridgeShare…) · uses 5 App IDs\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAirBridge shares your clipboard, files, mouse and keyboard, notifications and screens between phones and computers.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget, Share, Keyboard, Screen broadcast · uses 5 App IDs\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAirBridge shares your clipboard, files, mouse and keyboard, notifications and screens between phones and computers.",
       "iconURL": "https://raw.githubusercontent.com/ShazanZaidii/AirBridge/4d8b228dd06b3253ef594472f70e51c993532196/iOS/AirBridge/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "icon": "https://raw.githubusercontent.com/ShazanZaidii/AirBridge/4d8b228dd06b3253ef594472f70e51c993532196/iOS/AirBridge/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/ShazanZaidii/AirBridge/releases/download/v3.6.3/AirBridge-iOS-unsigned.ipa",
           "size": 7896491,
           "minOSVersion": "18.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 4 (AirBridgeBroadcast, AirBridgeKeyboard, AirBridgeShare…) · uses 5 App IDs\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAirBridge shares your clipboard, files, mouse and keyboard, notifications and screens between phones and computers."
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget, Share, Keyboard, Screen broadcast · uses 5 App IDs\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAirBridge shares your clipboard, files, mouse and keyboard, notifications and screens between phones and computers."
         }
       ],
       "version": "3.6.3",
       "versionDate": "2026-12-21",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 4 (AirBridgeBroadcast, AirBridgeKeyboard, AirBridgeShare…) · uses 5 App IDs\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAirBridge shares your clipboard, files, mouse and keyboard, notifications and screens between phones and computers.",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget, Share, Keyboard, Screen broadcast · uses 5 App IDs\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAirBridge shares your clipboard, files, mouse and keyboard, notifications and screens between phones and computers.",
       "downloadURL": "https://github.com/ShazanZaidii/AirBridge/releases/download/v3.6.3/AirBridge-iOS-unsigned.ipa",
       "size": 7896491,
       "minOSVersion": "18.0",

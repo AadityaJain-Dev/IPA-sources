@@ -17,7 +17,7 @@
       "bundleID": "dev.playport.app",
       "developerName": "playportdev",
       "subtitle": "Playport runs Windows games, both 64-bit and 32-bit, directly on your iPhone's own CPU and GPU with no PC, cloud, or streaming involved. Install a…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (PlayportJIT) · uses 2 App IDs\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPlayport runs Windows games, both 64-bit and 32-bit, directly on your iPhone's own CPU and GPU with no PC, cloud, or streaming involved. Install a game from your library, connect a controller, and press Play. Requires iOS 26 or later with JIT enabled via LocalDevVPN or StikDebug.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: AR viewer · uses 2 App IDs\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPlayport runs Windows games, both 64-bit and 32-bit, directly on your iPhone's own CPU and GPU with no PC, cloud, or streaming involved. Install a game from your library, connect a controller, and press Play. Requires iOS 26 or later with JIT enabled via LocalDevVPN or StikDebug.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Playport/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Playport/icon.webp",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/playportdev/playport/releases/download/v0.5.0/Playport-0.5.0.ipa",
           "size": 413322913,
           "minOSVersion": "26.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (PlayportJIT) · uses 2 App IDs\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPlayport runs Windows games, both 64-bit and 32-bit, directly on your iPhone's own CPU and GPU with no PC, cloud, or streaming involved. Install a…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: AR viewer · uses 2 App IDs\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPlayport runs Windows games, both 64-bit and 32-bit, directly on your iPhone's own CPU and GPU with no PC, cloud, or streaming involved. Install a…"
         }
       ],
       "version": "0.5.0",
       "versionDate": "2026-11-02",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (PlayportJIT) · uses 2 App IDs\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPlayport runs Windows games, both 64-bit and 32-bit, directly on your iPhone's own CPU and GPU with no PC, cloud, or streaming involved. Install a…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: AR viewer · uses 2 App IDs\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPlayport runs Windows games, both 64-bit and 32-bit, directly on your iPhone's own CPU and GPU with no PC, cloud, or streaming involved. Install a…",
       "downloadURL": "https://github.com/playportdev/playport/releases/download/v0.5.0/Playport-0.5.0.ipa",
       "size": 413322913,
       "minOSVersion": "26.0",

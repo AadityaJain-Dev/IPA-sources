@@ -167,7 +167,7 @@
       "bundleID": "com.dchernenko.fasttothetable",
       "developerName": "@glesign",
       "subtitle": "A Russian banking app from BKS Bank that was pulled from TestFlight. This build preserves the app after its removal, so it can still be installed…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (FastToTheTablePushExtension) · uses 2 App IDs\n• iOS 15.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA Russian banking app from BKS Bank that was pulled from TestFlight. This build preserves the app after its removal, so it can still be installed and used.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Notifications · uses 2 App IDs\n• iOS 15.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA Russian banking app from BKS Bank that was pulled from TestFlight. This build preserves the app after its removal, so it can still be installed and used.",
       "iconURL": "https://fastsign.dev/tg-icon/glesign/1716.png",
       "icon": "https://fastsign.dev/tg-icon/glesign/1716.png",
       "tintColor": "000000",
@@ -179,12 +179,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/glesign/1716-%D0%91%D1%8B%D1%81%D1%82%D1%80%D0%BE%20%D0%BA%20%D0%A1%D1%82%D0%BE%D0%BB%D1%83%20v1.0.2%5Btg@glesign%5D.ipa",
           "size": 105168436,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (FastToTheTablePushExtension) · uses 2 App IDs\n• iOS 15.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA Russian banking app from BKS Bank that was pulled from TestFlight. This build preserves the app after its removal, so it can still be installed…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Notifications · uses 2 App IDs\n• iOS 15.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA Russian banking app from BKS Bank that was pulled from TestFlight. This build preserves the app after its removal, so it can still be installed…"
         }
       ],
       "version": "1.0.2",
       "versionDate": "2026-05-16",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (FastToTheTablePushExtension) · uses 2 App IDs\n• iOS 15.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA Russian banking app from BKS Bank that was pulled from TestFlight. This build preserves the app after its removal, so it can still be installed…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Notifications · uses 2 App IDs\n• iOS 15.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA Russian banking app from BKS Bank that was pulled from TestFlight. This build preserves the app after its removal, so it can still be installed…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/glesign/1716-%D0%91%D1%8B%D1%81%D1%82%D1%80%D0%BE%20%D0%BA%20%D0%A1%D1%82%D0%BE%D0%BB%D1%83%20v1.0.2%5Btg@glesign%5D.ipa",
       "size": 105168436,
       "minOSVersion": "15.0",
@@ -227,7 +227,7 @@
       "bundleID": "com.one.tap.journal.en.ios",
       "developerName": "@glesign",
       "subtitle": "OTJ is the Sovcom Investments app, a Russian brokerage client for managing investment accounts and trading. It has since been removed from the App…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (NotificationService) · uses 2 App IDs\n• iOS 16.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOTJ is the Sovcom Investments app, a Russian brokerage client for managing investment accounts and trading. It has since been removed from the App Store, so this build is the way to keep it installed.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Notifications · uses 2 App IDs\n• iOS 16.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOTJ is the Sovcom Investments app, a Russian brokerage client for managing investment accounts and trading. It has since been removed from the App Store, so this build is the way to keep it installed.",
       "iconURL": "https://fastsign.dev/tg-icon/glesign/1717.png",
       "icon": "https://fastsign.dev/tg-icon/glesign/1717.png",
       "tintColor": "000000",
@@ -239,12 +239,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/glesign/1717-OTJ%20v1.5.0%5Btg@glesign%5D.ipa",
           "size": 26501790,
           "minOSVersion": "16.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (NotificationService) · uses 2 App IDs\n• iOS 16.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOTJ is the Sovcom Investments app, a Russian brokerage client for managing investment accounts and trading. It has since been removed from the App…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Notifications · uses 2 App IDs\n• iOS 16.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOTJ is the Sovcom Investments app, a Russian brokerage client for managing investment accounts and trading. It has since been removed from the App…"
         }
       ],
       "version": "1.5.0",
       "versionDate": "2026-05-16",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (NotificationService) · uses 2 App IDs\n• iOS 16.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOTJ is the Sovcom Investments app, a Russian brokerage client for managing investment accounts and trading. It has since been removed from the App…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Notifications · uses 2 App IDs\n• iOS 16.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOTJ is the Sovcom Investments app, a Russian brokerage client for managing investment accounts and trading. It has since been removed from the App…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/glesign/1717-OTJ%20v1.5.0%5Btg@glesign%5D.ipa",
       "size": 26501790,
       "minOSVersion": "16.0",
@@ -257,7 +257,7 @@
       "bundleID": "ru.darmoros.EcoTracker",
       "developerName": "@glesign",
       "subtitle": "Помощник is a companion app for PSB Business customers. It has been pulled from TestFlight.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (ShareExtension) · uses 2 App IDs\n• iOS 15.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nПомощник is a companion app for PSB Business customers. It has been pulled from TestFlight.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Share · uses 2 App IDs\n• iOS 15.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nПомощник is a companion app for PSB Business customers. It has been pulled from TestFlight.",
       "iconURL": "https://fastsign.dev/tg-icon/glesign/1722.png",
       "icon": "https://fastsign.dev/tg-icon/glesign/1722.png",
       "tintColor": "000000",
@@ -269,12 +269,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/glesign/1722-%D0%9E%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD%20%D0%9F%D0%BE%D0%BC%D0%BE%D1%89%D0%BD%D0%B8%D0%BA%20v1.5%5Btg@glesign%5D.ipa",
           "size": 94509275,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (ShareExtension) · uses 2 App IDs\n• iOS 15.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nПомощник is a companion app for PSB Business customers. It has been pulled from TestFlight."
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Share · uses 2 App IDs\n• iOS 15.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nПомощник is a companion app for PSB Business customers. It has been pulled from TestFlight."
         }
       ],
       "version": "1.5",
       "versionDate": "2026-05-16",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (ShareExtension) · uses 2 App IDs\n• iOS 15.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nПомощник is a companion app for PSB Business customers. It has been pulled from TestFlight.",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Share · uses 2 App IDs\n• iOS 15.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nПомощник is a companion app for PSB Business customers. It has been pulled from TestFlight.",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/glesign/1722-%D0%9E%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD%20%D0%9F%D0%BE%D0%BC%D0%BE%D1%89%D0%BD%D0%B8%D0%BA%20v1.5%5Btg@glesign%5D.ipa",
       "size": 94509275,
       "minOSVersion": "15.0",
@@ -317,7 +317,7 @@
       "bundleID": "ru.insttek.kuperapp",
       "developerName": "@glesign",
       "subtitle": "Kuper is a Russian grocery delivery app for ordering food and household goods from local stores. This build is a copy of the app after it was…",
-      "localizedDescription": "• Tweaks: blatantsPatch\n• Extensions: 3 (KuperAppLiveExtension, MindboxNotificationContentExtension, MindboxNotificationServiceExtension) · uses 4 App IDs\n• iOS 15.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKuper is a Russian grocery delivery app for ordering food and household goods from local stores. This build is a copy of the app after it was removed from the App Store, so it can still be installed on devices where it is no longer available.",
+      "localizedDescription": "• Tweaks: blatantsPatch\n• Extensions: Widget, Notifications · uses 4 App IDs\n• iOS 15.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKuper is a Russian grocery delivery app for ordering food and household goods from local stores. This build is a copy of the app after it was removed from the App Store, so it can still be installed on devices where it is no longer available.",
       "iconURL": "https://fastsign.dev/tg-icon/glesign/1721.png",
       "icon": "https://fastsign.dev/tg-icon/glesign/1721.png",
       "tintColor": "000000",
@@ -329,12 +329,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/glesign/1721-%D0%9A%D1%83%D0%BF%D0%B5%D1%80%20v17.0%5Btg@glesign%5D.ipa",
           "size": 81105723,
           "minOSVersion": "15.1",
-          "localizedDescription": "• Tweaks: blatantsPatch\n• Extensions: 3 (KuperAppLiveExtension, MindboxNotificationContentExtension, MindboxNotificationServiceExtension) · uses 4 App IDs\n• iOS 15.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKuper is a Russian grocery delivery app for ordering food and household goods from local stores. This build is a copy of the app after it was…"
+          "localizedDescription": "• Tweaks: blatantsPatch\n• Extensions: Widget, Notifications · uses 4 App IDs\n• iOS 15.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKuper is a Russian grocery delivery app for ordering food and household goods from local stores. This build is a copy of the app after it was…"
         }
       ],
       "version": "17.0.515",
       "versionDate": "2026-05-16",
-      "versionDescription": "• Tweaks: blatantsPatch\n• Extensions: 3 (KuperAppLiveExtension, MindboxNotificationContentExtension, MindboxNotificationServiceExtension) · uses 4 App IDs\n• iOS 15.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKuper is a Russian grocery delivery app for ordering food and household goods from local stores. This build is a copy of the app after it was…",
+      "versionDescription": "• Tweaks: blatantsPatch\n• Extensions: Widget, Notifications · uses 4 App IDs\n• iOS 15.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKuper is a Russian grocery delivery app for ordering food and household goods from local stores. This build is a copy of the app after it was…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/glesign/1721-%D0%9A%D1%83%D0%BF%D0%B5%D1%80%20v17.0%5Btg@glesign%5D.ipa",
       "size": 81105723,
       "minOSVersion": "15.1",
@@ -347,7 +347,7 @@
       "bundleID": "COFFEE.MOOD",
       "developerName": "@glesign",
       "subtitle": "Coffee Mood is the Modulbank mobile banking app, which has since been pulled from the App Store. This build preserves the app for existing Modulbank…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 2 (MindboxNotificationContentExtension, Notifications) · uses 3 App IDs\n• iOS 15.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCoffee Mood is the Modulbank mobile banking app, which has since been pulled from the App Store. This build preserves the app for existing Modulbank customers.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Notifications · uses 3 App IDs\n• iOS 15.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCoffee Mood is the Modulbank mobile banking app, which has since been pulled from the App Store. This build preserves the app for existing Modulbank customers.",
       "iconURL": "https://fastsign.dev/tg-icon/glesign/1704.png",
       "icon": "https://fastsign.dev/tg-icon/glesign/1704.png",
       "tintColor": "000000",
@@ -359,12 +359,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/glesign/1704-Coffee%20Mood%20v1.19.0%5Btg@glesign%5D.ipa",
           "size": 54701629,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 2 (MindboxNotificationContentExtension, Notifications) · uses 3 App IDs\n• iOS 15.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCoffee Mood is the Modulbank mobile banking app, which has since been pulled from the App Store. This build preserves the app for existing Modulbank…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Notifications · uses 3 App IDs\n• iOS 15.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCoffee Mood is the Modulbank mobile banking app, which has since been pulled from the App Store. This build preserves the app for existing Modulbank…"
         }
       ],
       "version": "1.19.0",
       "versionDate": "2026-05-06",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 2 (MindboxNotificationContentExtension, Notifications) · uses 3 App IDs\n• iOS 15.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCoffee Mood is the Modulbank mobile banking app, which has since been pulled from the App Store. This build preserves the app for existing Modulbank…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Notifications · uses 3 App IDs\n• iOS 15.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCoffee Mood is the Modulbank mobile banking app, which has since been pulled from the App Store. This build preserves the app for existing Modulbank…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/glesign/1704-Coffee%20Mood%20v1.19.0%5Btg@glesign%5D.ipa",
       "size": 54701629,
       "minOSVersion": "15.0",
@@ -377,7 +377,7 @@
       "bundleID": "com.alfa-cabling.importdrive",
       "developerName": "@glesign",
       "subtitle": "ImportDrive is a BKS Bank app that has been pulled from TestFlight.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (ImportCalculatorPushExtension) · uses 2 App IDs\n• iOS 16.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nImportDrive is a BKS Bank app that has been pulled from TestFlight.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Notifications · uses 2 App IDs\n• iOS 16.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nImportDrive is a BKS Bank app that has been pulled from TestFlight.",
       "iconURL": "https://fastsign.dev/tg-icon/glesign/1703.png",
       "icon": "https://fastsign.dev/tg-icon/glesign/1703.png",
       "tintColor": "000000",
@@ -389,12 +389,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/glesign/1703-ImportDrive%20v1.0.0%5Btg@glesign%5D.ipa",
           "size": 106076874,
           "minOSVersion": "16.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (ImportCalculatorPushExtension) · uses 2 App IDs\n• iOS 16.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nImportDrive is a BKS Bank app that has been pulled from TestFlight."
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Notifications · uses 2 App IDs\n• iOS 16.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nImportDrive is a BKS Bank app that has been pulled from TestFlight."
         }
       ],
       "version": "1.0.0",
       "versionDate": "2026-05-06",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (ImportCalculatorPushExtension) · uses 2 App IDs\n• iOS 16.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nImportDrive is a BKS Bank app that has been pulled from TestFlight.",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Notifications · uses 2 App IDs\n• iOS 16.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nImportDrive is a BKS Bank app that has been pulled from TestFlight.",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/glesign/1703-ImportDrive%20v1.0.0%5Btg@glesign%5D.ipa",
       "size": 106076874,
       "minOSVersion": "16.0",
@@ -407,7 +407,7 @@
       "bundleID": "com.habittracker.josephine.app",
       "developerName": "@glesign",
       "subtitle": "M Habit is a habit tracking app from MKB Bank that has been pulled from TestFlight.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (PushService) · uses 2 App IDs\n• iOS 16.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nM Habit is a habit tracking app from MKB Bank that has been pulled from TestFlight.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Notifications · uses 2 App IDs\n• iOS 16.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nM Habit is a habit tracking app from MKB Bank that has been pulled from TestFlight.",
       "iconURL": "https://fastsign.dev/tg-icon/glesign/1702.png",
       "icon": "https://fastsign.dev/tg-icon/glesign/1702.png",
       "tintColor": "000000",
@@ -419,12 +419,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/glesign/1702-M%20Habit%20v1.0.0%5Btg@glesign%5D.ipa",
           "size": 247786652,
           "minOSVersion": "16.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (PushService) · uses 2 App IDs\n• iOS 16.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nM Habit is a habit tracking app from MKB Bank that has been pulled from TestFlight."
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Notifications · uses 2 App IDs\n• iOS 16.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nM Habit is a habit tracking app from MKB Bank that has been pulled from TestFlight."
         }
       ],
       "version": "1.0.0",
       "versionDate": "2026-05-06",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (PushService) · uses 2 App IDs\n• iOS 16.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nM Habit is a habit tracking app from MKB Bank that has been pulled from TestFlight.",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Notifications · uses 2 App IDs\n• iOS 16.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nM Habit is a habit tracking app from MKB Bank that has been pulled from TestFlight.",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/glesign/1702-M%20Habit%20v1.0.0%5Btg@glesign%5D.ipa",
       "size": 247786652,
       "minOSVersion": "16.0",
@@ -437,7 +437,7 @@
       "bundleID": "ru.fingram",
       "developerName": "@glesign",
       "subtitle": "FinGram is Sovcombank's mobile banking app, which has since been pulled from the App Store. This build preserves access to the app for existing users.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (NotificationService) · uses 2 App IDs\n• iOS 16.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFinGram is Sovcombank's mobile banking app, which has since been pulled from the App Store. This build preserves access to the app for existing users.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Notifications · uses 2 App IDs\n• iOS 16.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFinGram is Sovcombank's mobile banking app, which has since been pulled from the App Store. This build preserves access to the app for existing users.",
       "iconURL": "https://fastsign.dev/tg-icon/glesign/1701.png",
       "icon": "https://fastsign.dev/tg-icon/glesign/1701.png",
       "tintColor": "000000",
@@ -449,12 +449,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/glesign/1701-%D0%A4%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%BC%20v1.1.0%5Btg@glesign%5D.ipa",
           "size": 44574459,
           "minOSVersion": "16.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (NotificationService) · uses 2 App IDs\n• iOS 16.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFinGram is Sovcombank's mobile banking app, which has since been pulled from the App Store. This build preserves access to the app for existing users."
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Notifications · uses 2 App IDs\n• iOS 16.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFinGram is Sovcombank's mobile banking app, which has since been pulled from the App Store. This build preserves access to the app for existing users."
         }
       ],
       "version": "1.1",
       "versionDate": "2026-05-06",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (NotificationService) · uses 2 App IDs\n• iOS 16.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFinGram is Sovcombank's mobile banking app, which has since been pulled from the App Store. This build preserves access to the app for existing users.",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Notifications · uses 2 App IDs\n• iOS 16.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFinGram is Sovcombank's mobile banking app, which has since been pulled from the App Store. This build preserves access to the app for existing users.",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/glesign/1701-%D0%A4%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%BC%20v1.1.0%5Btg@glesign%5D.ipa",
       "size": 44574459,
       "minOSVersion": "16.0",
@@ -467,7 +467,7 @@
       "bundleID": "com.sleeptracker.mateusz.app",
       "developerName": "@glesign",
       "subtitle": "MKB-Online is a mobile banking app for MKB Bank, offering account access and everyday banking services. This build was pulled from TestFlight, so it…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (PushService) · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMKB-Online is a mobile banking app for MKB Bank, offering account access and everyday banking services. This build was pulled from TestFlight, so it is no longer available through Apple's testing program.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Notifications · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMKB-Online is a mobile banking app for MKB Bank, offering account access and everyday banking services. This build was pulled from TestFlight, so it is no longer available through Apple's testing program.",
       "iconURL": "https://fastsign.dev/tg-icon/glesign/1692.png",
       "icon": "https://fastsign.dev/tg-icon/glesign/1692.png",
       "tintColor": "000000",
@@ -479,12 +479,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/glesign/1692-MKB%20Online%20v1.0.0%5Btg@glesign%5D.ipa",
           "size": 186715299,
           "minOSVersion": "16.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (PushService) · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMKB-Online is a mobile banking app for MKB Bank, offering account access and everyday banking services. This build was pulled from TestFlight, so it…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Notifications · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMKB-Online is a mobile banking app for MKB Bank, offering account access and everyday banking services. This build was pulled from TestFlight, so it…"
         }
       ],
       "version": "1.0.0",
       "versionDate": "2026-04-29",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (PushService) · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMKB-Online is a mobile banking app for MKB Bank, offering account access and everyday banking services. This build was pulled from TestFlight, so it…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Notifications · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMKB-Online is a mobile banking app for MKB Bank, offering account access and everyday banking services. This build was pulled from TestFlight, so it…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/glesign/1692-MKB%20Online%20v1.0.0%5Btg@glesign%5D.ipa",
       "size": 186715299,
       "minOSVersion": "16.0",
@@ -557,7 +557,7 @@
       "bundleID": "ru.kirovvestnik",
       "developerName": "@glesign",
       "subtitle": "KirovVestnikMainTarget is the Xlynov Bank app, a mobile banking client for the Russian bank, preserved here after it was removed from TestFlight.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 2 (KirovVestnikNotificationServiceExtension, KirovVestnikWidgetExtension) · uses 3 App IDs\n• iOS 15.8 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKirovVestnikMainTarget is the Xlynov Bank app, a mobile banking client for the Russian bank, preserved here after it was removed from TestFlight.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget, Notifications · uses 3 App IDs\n• iOS 15.8 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKirovVestnikMainTarget is the Xlynov Bank app, a mobile banking client for the Russian bank, preserved here after it was removed from TestFlight.",
       "iconURL": "https://fastsign.dev/tg-icon/glesign/1664.png",
       "icon": "https://fastsign.dev/tg-icon/glesign/1664.png",
       "tintColor": "000000",
@@ -569,12 +569,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/glesign/1664-NewsFloww%20v1.0.0%5Btg@glesign%5D.ipa",
           "size": 29718119,
           "minOSVersion": "15.8",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 2 (KirovVestnikNotificationServiceExtension, KirovVestnikWidgetExtension) · uses 3 App IDs\n• iOS 15.8 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKirovVestnikMainTarget is the Xlynov Bank app, a mobile banking client for the Russian bank, preserved here after it was removed from TestFlight."
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget, Notifications · uses 3 App IDs\n• iOS 15.8 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKirovVestnikMainTarget is the Xlynov Bank app, a mobile banking client for the Russian bank, preserved here after it was removed from TestFlight."
         }
       ],
       "version": "1.0.0",
       "versionDate": "2026-04-18",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 2 (KirovVestnikNotificationServiceExtension, KirovVestnikWidgetExtension) · uses 3 App IDs\n• iOS 15.8 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKirovVestnikMainTarget is the Xlynov Bank app, a mobile banking client for the Russian bank, preserved here after it was removed from TestFlight.",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget, Notifications · uses 3 App IDs\n• iOS 15.8 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKirovVestnikMainTarget is the Xlynov Bank app, a mobile banking client for the Russian bank, preserved here after it was removed from TestFlight.",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/glesign/1664-NewsFloww%20v1.0.0%5Btg@glesign%5D.ipa",
       "size": 29718119,
       "minOSVersion": "15.8",
@@ -587,7 +587,7 @@
       "bundleID": "ru.scanner.coffeebean",
       "developerName": "@glesign",
       "subtitle": "PRO Зерно is a Russian app from RSXB for scanning and assessing grain quality.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (NotificationsService) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPRO Зерно is a Russian app from RSXB for scanning and assessing grain quality.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPRO Зерно is a Russian app from RSXB for scanning and assessing grain quality.",
       "iconURL": "https://fastsign.dev/tg-icon/glesign/1650.png",
       "icon": "https://fastsign.dev/tg-icon/glesign/1650.png",
       "tintColor": "000000",
@@ -599,12 +599,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/glesign/1650-Pro%20%D0%B7%D0%B5%D1%80%D0%BD%D0%BE%20v1.1%5Btg@glesign%5D.ipa",
           "size": 30921162,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (NotificationsService) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPRO Зерно is a Russian app from RSXB for scanning and assessing grain quality."
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPRO Зерно is a Russian app from RSXB for scanning and assessing grain quality."
         }
       ],
       "version": "1.1.1",
       "versionDate": "2026-04-15",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (NotificationsService) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPRO Зерно is a Russian app from RSXB for scanning and assessing grain quality.",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPRO Зерно is a Russian app from RSXB for scanning and assessing grain quality.",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/glesign/1650-Pro%20%D0%B7%D0%B5%D1%80%D0%BD%D0%BE%20v1.1%5Btg@glesign%5D.ipa",
       "size": 30921162,
       "minOSVersion": "10.0",
@@ -617,7 +617,7 @@
       "bundleID": "smquiz.smquiz.smquiz",
       "developerName": "@glesign",
       "subtitle": "Smart Quiz is a SberKids learning app for children, built around quizzes and educational activities. It has since been removed from the App Store…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (KidsNotificationServiceExtension) · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSmart Quiz is a SberKids learning app for children, built around quizzes and educational activities. It has since been removed from the App Store, so this build is the way to keep using it on your device.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Notifications · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSmart Quiz is a SberKids learning app for children, built around quizzes and educational activities. It has since been removed from the App Store, so this build is the way to keep using it on your device.",
       "iconURL": "https://fastsign.dev/tg-icon/glesign/1649.png",
       "icon": "https://fastsign.dev/tg-icon/glesign/1649.png",
       "tintColor": "000000",
@@ -629,12 +629,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/glesign/1649-SmartQuiz%20v5.10.1%5Btg@glesign%5D.ipa",
           "size": 98307189,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (KidsNotificationServiceExtension) · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSmart Quiz is a SberKids learning app for children, built around quizzes and educational activities. It has since been removed from the App Store…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Notifications · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSmart Quiz is a SberKids learning app for children, built around quizzes and educational activities. It has since been removed from the App Store…"
         }
       ],
       "version": "5.10.1",
       "versionDate": "2026-04-15",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (KidsNotificationServiceExtension) · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSmart Quiz is a SberKids learning app for children, built around quizzes and educational activities. It has since been removed from the App Store…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Notifications · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSmart Quiz is a SberKids learning app for children, built around quizzes and educational activities. It has since been removed from the App Store…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/glesign/1649-SmartQuiz%20v5.10.1%5Btg@glesign%5D.ipa",
       "size": 98307189,
       "minOSVersion": "15.0",

@@ -17,7 +17,7 @@
       "bundleID": "com.adobe.lrmobilephone",
       "developerName": "@kamohacks",
       "subtitle": "Adobe Lightroom is a photo and video editor with AI-powered tools for retouching, color grading, and presets. This build is injected with Satella to…",
-      "localizedDescription": "• Tweaks: Lightroom \n• Extensions: 5 (ActionThioPhone, HomeScreenWidgetPhone, ImportIntentsPhone…) · uses 6 App IDs\n• iOS 18.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAdobe Lightroom is a photo and video editor with AI-powered tools for retouching, color grading, and presets. This build is injected with Satella to unlock the premium features, so tap Buy and then Cancel when the purchase prompt appears.",
+      "localizedDescription": "• Tweaks: Lightroom \n• Extensions: Widget, Share, Notifications, Siri, Action · uses 6 App IDs\n• iOS 18.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAdobe Lightroom is a photo and video editor with AI-powered tools for retouching, color grading, and presets. This build is injected with Satella to unlock the premium features, so tap Buy and then Cancel when the purchase prompt appears.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17173.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17173.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/17173-Lightroom%20-%20KamoHacks%20%5B12.1.2%5D.ipa",
           "size": 212359006,
           "minOSVersion": "18.0",
-          "localizedDescription": "• Tweaks: Lightroom \n• Extensions: 5 (ActionThioPhone, HomeScreenWidgetPhone, ImportIntentsPhone…) · uses 6 App IDs\n• iOS 18.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAdobe Lightroom is a photo and video editor with AI-powered tools for retouching, color grading, and presets. This build is injected with Satella to…"
+          "localizedDescription": "• Tweaks: Lightroom \n• Extensions: Widget, Share, Notifications, Siri, Action · uses 6 App IDs\n• iOS 18.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAdobe Lightroom is a photo and video editor with AI-powered tools for retouching, color grading, and presets. This build is injected with Satella to…"
         }
       ],
       "version": "12.1.2",
       "versionDate": "2026-12-25",
-      "versionDescription": "• Tweaks: Lightroom \n• Extensions: 5 (ActionThioPhone, HomeScreenWidgetPhone, ImportIntentsPhone…) · uses 6 App IDs\n• iOS 18.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAdobe Lightroom is a photo and video editor with AI-powered tools for retouching, color grading, and presets. This build is injected with Satella to…",
+      "versionDescription": "• Tweaks: Lightroom \n• Extensions: Widget, Share, Notifications, Siri, Action · uses 6 App IDs\n• iOS 18.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAdobe Lightroom is a photo and video editor with AI-powered tools for retouching, color grading, and presets. This build is injected with Satella to…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/17173-Lightroom%20-%20KamoHacks%20%5B12.1.2%5D.ipa",
       "size": 212359006,
       "minOSVersion": "18.0",
@@ -77,7 +77,7 @@
       "bundleID": "com.kitkagames.fallbuddies",
       "developerName": "@kamohacks",
       "subtitle": "Tweaks: iGameGod",
-      "localizedDescription": "• Tweaks: libstumbleguys\n• Extensions: 1 (RichNotificationService) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nStumble Guys is a multiplayer party royale where up to 32 players race through chaotic obstacle courses and elimination rounds. This build adds iGameGod, a cheat toolkit with memory editing, speed control and touch recording, plus hacks like God Mode, move speed and jump height multipliers, fly up, gravity control and teleport.",
+      "localizedDescription": "• Tweaks: libstumbleguys\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nStumble Guys is a multiplayer party royale where up to 32 players race through chaotic obstacle courses and elimination rounds. This build adds iGameGod, a cheat toolkit with memory editing, speed control and touch recording, plus hacks like God Mode, move speed and jump height multipliers, fly up, gravity control and teleport.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17184.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17184.png",
       "tintColor": "000000",
@@ -89,12 +89,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/17184-Stumble%20Guys%20-%20KamoHacks%20%5B0.106%5D.ipa",
           "size": 1333780547,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: libstumbleguys\n• Extensions: 1 (RichNotificationService) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nStumble Guys is a multiplayer party royale where up to 32 players race through chaotic obstacle courses and elimination rounds. This build adds…"
+          "localizedDescription": "• Tweaks: libstumbleguys\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nStumble Guys is a multiplayer party royale where up to 32 players race through chaotic obstacle courses and elimination rounds. This build adds…"
         }
       ],
       "version": "0.106",
       "versionDate": "2026-12-25",
-      "versionDescription": "• Tweaks: libstumbleguys\n• Extensions: 1 (RichNotificationService) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nStumble Guys is a multiplayer party royale where up to 32 players race through chaotic obstacle courses and elimination rounds. This build adds…",
+      "versionDescription": "• Tweaks: libstumbleguys\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nStumble Guys is a multiplayer party royale where up to 32 players race through chaotic obstacle courses and elimination rounds. This build adds…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/17184-Stumble%20Guys%20-%20KamoHacks%20%5B0.106%5D.ipa",
       "size": 1333780547,
       "minOSVersion": "10.0",
@@ -107,7 +107,7 @@
       "bundleID": "com.mobile-softing.coinmaster",
       "developerName": "@kamohacks",
       "subtitle": "Tweaks: iGameGod",
-      "localizedDescription": "• Tweaks: libCoinMaster\n• Extensions: 1 (NotifyMeNotificationServiceExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCoin Master is a spin-based village builder where you raid friends and collect cards to upgrade each village. This build adds the iGameGod overlay, giving you memory editing, value locking and game speed control.",
+      "localizedDescription": "• Tweaks: libCoinMaster\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCoin Master is a spin-based village builder where you raid friends and collect cards to upgrade each village. This build adds the iGameGod overlay, giving you memory editing, value locking and game speed control.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17176.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17176.png",
       "tintColor": "000000",
@@ -119,7 +119,7 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/17176-Coin%20Master%20-%20KamoHacks%20%5B3.5.2830%5D.ipa",
           "size": 119515297,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: libCoinMaster\n• Extensions: 1 (NotifyMeNotificationServiceExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCoin Master is a spin-based village builder where you raid friends and collect cards to upgrade each village. This build adds the iGameGod overlay…"
+          "localizedDescription": "• Tweaks: libCoinMaster\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCoin Master is a spin-based village builder where you raid friends and collect cards to upgrade each village. This build adds the iGameGod overlay…"
         },
         {
           "version": "3.5.2820",
@@ -128,12 +128,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/17142-Coin%20Master%20-%20KamoHacks%20%5B3.5.2820%5D.ipa",
           "size": 118882577,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: libCoinMaster\n• Extensions: 1 (NotifyMeNotificationServiceExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCoin Master is a spin-based village builder where you raid friends and collect cards to upgrade each village. This build adds the iGameGod overlay…"
+          "localizedDescription": "• Tweaks: libCoinMaster\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCoin Master is a spin-based village builder where you raid friends and collect cards to upgrade each village. This build adds the iGameGod overlay…"
         }
       ],
       "version": "3.5.2830",
       "versionDate": "2026-12-25",
-      "versionDescription": "• Tweaks: libCoinMaster\n• Extensions: 1 (NotifyMeNotificationServiceExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCoin Master is a spin-based village builder where you raid friends and collect cards to upgrade each village. This build adds the iGameGod overlay…",
+      "versionDescription": "• Tweaks: libCoinMaster\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCoin Master is a spin-based village builder where you raid friends and collect cards to upgrade each village. This build adds the iGameGod overlay…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/17176-Coin%20Master%20-%20KamoHacks%20%5B3.5.2830%5D.ipa",
       "size": 119515297,
       "minOSVersion": "10.0",
@@ -323,7 +323,7 @@
       "bundleID": "com.WandaSoftware.TruckersofEurope3",
       "developerName": "@kamohacks",
       "subtitle": "Tweaks: iGameGod",
-      "localizedDescription": "• Tweaks: libTruckersofEurope3\n• Extensions: 1 (ToE3NotificationService) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTruckers of Europe 3 is a truck driving simulator where you haul cargo across European roads and grow your transport business. This build adds iGameGod for memory editing and speed control, plus unlimited cash and gold, all trailers unlocked and ads removed.",
+      "localizedDescription": "• Tweaks: libTruckersofEurope3\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTruckers of Europe 3 is a truck driving simulator where you haul cargo across European roads and grow your transport business. This build adds iGameGod for memory editing and speed control, plus unlimited cash and gold, all trailers unlocked and ads removed.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17182.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17182.png",
       "tintColor": "000000",
@@ -335,12 +335,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/17182-Truckers%20of%20Europe%203%20-%20KamoHacks%20%5B0.90.87%5D.ipa",
           "size": 1030379320,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: libTruckersofEurope3\n• Extensions: 1 (ToE3NotificationService) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTruckers of Europe 3 is a truck driving simulator where you haul cargo across European roads and grow your transport business. This build adds…"
+          "localizedDescription": "• Tweaks: libTruckersofEurope3\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTruckers of Europe 3 is a truck driving simulator where you haul cargo across European roads and grow your transport business. This build adds…"
         }
       ],
       "version": "0.90.87",
       "versionDate": "2026-12-25",
-      "versionDescription": "• Tweaks: libTruckersofEurope3\n• Extensions: 1 (ToE3NotificationService) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTruckers of Europe 3 is a truck driving simulator where you haul cargo across European roads and grow your transport business. This build adds…",
+      "versionDescription": "• Tweaks: libTruckersofEurope3\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTruckers of Europe 3 is a truck driving simulator where you haul cargo across European roads and grow your transport business. This build adds…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/17182-Truckers%20of%20Europe%203%20-%20KamoHacks%20%5B0.90.87%5D.ipa",
       "size": 1030379320,
       "minOSVersion": "10.0",
@@ -482,7 +482,7 @@
       "bundleID": "com.blockpuzzle.us.ios",
       "developerName": "@kamohacks",
       "subtitle": "Block Blast! is a colorful 8x8 block puzzle game where you place cube pieces to clear rows and columns. This build adds infinite revives, a score…",
-      "localizedDescription": "• Tweaks: libblockblast\n• Extensions: 1 (PushExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBlock Blast! is a colorful 8x8 block puzzle game where you place cube pieces to clear rows and columns. This build adds infinite revives, a score multiplier, and auto win.",
+      "localizedDescription": "• Tweaks: libblockblast\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBlock Blast! is a colorful 8x8 block puzzle game where you place cube pieces to clear rows and columns. This build adds infinite revives, a score multiplier, and auto win.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17164.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17164.png",
       "tintColor": "000000",
@@ -494,12 +494,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/17164-Block%20Blast%21%20-%20KamoHacks%20%5B7.7.6%5D.ipa",
           "size": 118942979,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: libblockblast\n• Extensions: 1 (PushExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBlock Blast! is a colorful 8x8 block puzzle game where you place cube pieces to clear rows and columns. This build adds infinite revives, a score…"
+          "localizedDescription": "• Tweaks: libblockblast\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBlock Blast! is a colorful 8x8 block puzzle game where you place cube pieces to clear rows and columns. This build adds infinite revives, a score…"
         }
       ],
       "version": "7.7.6",
       "versionDate": "2026-12-23",
-      "versionDescription": "• Tweaks: libblockblast\n• Extensions: 1 (PushExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBlock Blast! is a colorful 8x8 block puzzle game where you place cube pieces to clear rows and columns. This build adds infinite revives, a score…",
+      "versionDescription": "• Tweaks: libblockblast\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBlock Blast! is a colorful 8x8 block puzzle game where you place cube pieces to clear rows and columns. This build adds infinite revives, a score…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/17164-Block%20Blast%21%20-%20KamoHacks%20%5B7.7.6%5D.ipa",
       "size": 118942979,
       "minOSVersion": "10.0",
@@ -542,7 +542,7 @@
       "bundleID": "com.playrix.gardenscapes-sweethome",
       "developerName": "@kamohacks",
       "subtitle": "Tweaks: iGameGod",
-      "localizedDescription": "• Tweaks: libHomescapes\n• Extensions: 1 (Notifications) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA cozy match-3 puzzle game where you renovate a mansion and restore its gardens by completing levels. This build adds infinite moves, boosters and lives plus an unlocked Season Pass, which appears after you tap the purchase button, leave the Season Pass area and return.",
+      "localizedDescription": "• Tweaks: libHomescapes\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA cozy match-3 puzzle game where you renovate a mansion and restore its gardens by completing levels. This build adds infinite moves, boosters and lives plus an unlocked Season Pass, which appears after you tap the purchase button, leave the Season Pass area and return.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17168.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17168.png",
       "tintColor": "000000",
@@ -554,12 +554,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/17168-Homescapes%20-%20KamoHacks%20%5B9.4.100%5D.ipa",
           "size": 200800883,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: libHomescapes\n• Extensions: 1 (Notifications) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA cozy match-3 puzzle game where you renovate a mansion and restore its gardens by completing levels. This build adds infinite moves, boosters and…"
+          "localizedDescription": "• Tweaks: libHomescapes\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA cozy match-3 puzzle game where you renovate a mansion and restore its gardens by completing levels. This build adds infinite moves, boosters and…"
         }
       ],
       "version": "9.4.100",
       "versionDate": "2026-12-23",
-      "versionDescription": "• Tweaks: libHomescapes\n• Extensions: 1 (Notifications) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA cozy match-3 puzzle game where you renovate a mansion and restore its gardens by completing levels. This build adds infinite moves, boosters and…",
+      "versionDescription": "• Tweaks: libHomescapes\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA cozy match-3 puzzle game where you renovate a mansion and restore its gardens by completing levels. This build adds infinite moves, boosters and…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/17168-Homescapes%20-%20KamoHacks%20%5B9.4.100%5D.ipa",
       "size": 200800883,
       "minOSVersion": "10.0",
@@ -839,7 +839,7 @@
       "bundleID": "com.naturalmotion.customstreetracer2",
       "developerName": "@kamohacks",
       "subtitle": "Tweaks: iGameGod",
-      "localizedDescription": "• Tweaks: libCSR2\n• Extensions: 2 (BackgroundDownloadExtension, notifext) · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCSR Racing 2 is a drag racing game where you build and tune supercars and race live players worldwide. This build comes with boosted cash, gold and keys, plus the iGameGod overlay for memory editing and speed control. Avoid using it on your main account, as the ban risk is high.",
+      "localizedDescription": "• Tweaks: libCSR2\n• Extensions: Notifications, Other · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCSR Racing 2 is a drag racing game where you build and tune supercars and race live players worldwide. This build comes with boosted cash, gold and keys, plus the iGameGod overlay for memory editing and speed control. Avoid using it on your main account, as the ban risk is high.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17156.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17156.png",
       "tintColor": "000000",
@@ -851,12 +851,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/17156-CSR%20Racing%202%20-%20KamoHacks%20%5B6.9.2%5D.ipa",
           "size": 1395223559,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: libCSR2\n• Extensions: 2 (BackgroundDownloadExtension, notifext) · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCSR Racing 2 is a drag racing game where you build and tune supercars and race live players worldwide. This build comes with boosted cash, gold and…"
+          "localizedDescription": "• Tweaks: libCSR2\n• Extensions: Notifications, Other · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCSR Racing 2 is a drag racing game where you build and tune supercars and race live players worldwide. This build comes with boosted cash, gold and…"
         }
       ],
       "version": "6.9.2",
       "versionDate": "2026-12-18",
-      "versionDescription": "• Tweaks: libCSR2\n• Extensions: 2 (BackgroundDownloadExtension, notifext) · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCSR Racing 2 is a drag racing game where you build and tune supercars and race live players worldwide. This build comes with boosted cash, gold and…",
+      "versionDescription": "• Tweaks: libCSR2\n• Extensions: Notifications, Other · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCSR Racing 2 is a drag racing game where you build and tune supercars and race live players worldwide. This build comes with boosted cash, gold and…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/17156-CSR%20Racing%202%20-%20KamoHacks%20%5B6.9.2%5D.ipa",
       "size": 1395223559,
       "minOSVersion": "10.0",
@@ -1187,7 +1187,7 @@
       "bundleID": "com.gloop.deltamobile",
       "developerName": "@kamohacks",
       "subtitle": "A modified build of Roblox that adds performance upgrades and bug fixes, with the uploader claiming it remains undetected. No specific tweaks are…",
-      "localizedDescription": "• Tweaks: libgloop\n• Extensions: 2 (RBNotificationServiceExtension, RBWidgetExtension) · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified build of Roblox that adds performance upgrades and bug fixes, with the uploader claiming it remains undetected. No specific tweaks are listed, so the exact changes are unclear.",
+      "localizedDescription": "• Tweaks: libgloop\n• Extensions: Widget, Notifications · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified build of Roblox that adds performance upgrades and bug fixes, with the uploader claiming it remains undetected. No specific tweaks are listed, so the exact changes are unclear.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17141.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17141.png",
       "tintColor": "000000",
@@ -1199,12 +1199,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/17141-Roblox%20-%20KamoHacks%20%5B2.750.2040%5D.ipa",
           "size": 167904476,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: libgloop\n• Extensions: 2 (RBNotificationServiceExtension, RBWidgetExtension) · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified build of Roblox that adds performance upgrades and bug fixes, with the uploader claiming it remains undetected. No specific tweaks are…"
+          "localizedDescription": "• Tweaks: libgloop\n• Extensions: Widget, Notifications · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified build of Roblox that adds performance upgrades and bug fixes, with the uploader claiming it remains undetected. No specific tweaks are…"
         }
       ],
       "version": "2.750.2040",
       "versionDate": "2026-12-16",
-      "versionDescription": "• Tweaks: libgloop\n• Extensions: 2 (RBNotificationServiceExtension, RBWidgetExtension) · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified build of Roblox that adds performance upgrades and bug fixes, with the uploader claiming it remains undetected. No specific tweaks are…",
+      "versionDescription": "• Tweaks: libgloop\n• Extensions: Widget, Notifications · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified build of Roblox that adds performance upgrades and bug fixes, with the uploader claiming it remains undetected. No specific tweaks are…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/17141-Roblox%20-%20KamoHacks%20%5B2.750.2040%5D.ipa",
       "size": 167904476,
       "minOSVersion": "10.0",
@@ -1217,7 +1217,7 @@
       "bundleID": "com.iphonesoft3g.billiard",
       "developerName": "@kamohacks",
       "subtitle": "Tweaks: iGameGod",
-      "localizedDescription": "• Tweaks: lib8ballbypokerist\n• Extensions: 2 (8 Ball : NotificationContent, 8 Ball : NotificationService) · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\n8 Ball by Pokerist is a pool game where you sink balls against opponents. This build adds an aim guide length slider and aim assist to help line up shots, plus the iGameGod overlay for memory editing, speed control and touch recording.",
+      "localizedDescription": "• Tweaks: lib8ballbypokerist\n• Extensions: Notifications · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\n8 Ball by Pokerist is a pool game where you sink balls against opponents. This build adds an aim guide length slider and aim assist to help line up shots, plus the iGameGod overlay for memory editing, speed control and touch recording.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17137.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17137.png",
       "tintColor": "000000",
@@ -1229,12 +1229,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/17137-8%20Ball%20-%20KamoHacks%20%5B76.21.0%5D.ipa",
           "size": 332801456,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: lib8ballbypokerist\n• Extensions: 2 (8 Ball : NotificationContent, 8 Ball : NotificationService) · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\n8 Ball by Pokerist is a pool game where you sink balls against opponents. This build adds an aim guide length slider and aim assist to help line up…"
+          "localizedDescription": "• Tweaks: lib8ballbypokerist\n• Extensions: Notifications · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\n8 Ball by Pokerist is a pool game where you sink balls against opponents. This build adds an aim guide length slider and aim assist to help line up…"
         }
       ],
       "version": "76.21.0",
       "versionDate": "2026-12-16",
-      "versionDescription": "• Tweaks: lib8ballbypokerist\n• Extensions: 2 (8 Ball : NotificationContent, 8 Ball : NotificationService) · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\n8 Ball by Pokerist is a pool game where you sink balls against opponents. This build adds an aim guide length slider and aim assist to help line up…",
+      "versionDescription": "• Tweaks: lib8ballbypokerist\n• Extensions: Notifications · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\n8 Ball by Pokerist is a pool game where you sink balls against opponents. This build adds an aim guide length slider and aim assist to help line up…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/17137-8%20Ball%20-%20KamoHacks%20%5B76.21.0%5D.ipa",
       "size": 332801456,
       "minOSVersion": "10.0",
@@ -1487,7 +1487,7 @@
       "bundleID": "com.google.ios.youtube",
       "developerName": "@kamohacks",
       "subtitle": "Tweaks: YTLite, YouPiP, YouQuality +5",
-      "localizedDescription": "• Tweaks: DontEatMyContent, YTABConfig, YTLite, YTVideoOverlay, YouGroupSettings, YouPiP, YouQuality, YouTubeDislikesReturn\n• Extensions: 1 (OpenYoutubeSafariExtension) · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA tweaked YouTube build adding video, audio and thumbnail downloads, SponsorBlock, feed cleanup, tab reordering, OLED mode and player gestures, plus Picture in Picture, a quality button, dislike counts and notch-safe video. YouTube Plus settings live inside YouTube's settings screen.",
+      "localizedDescription": "• Tweaks: DontEatMyContent, YTABConfig, YTLite, YTVideoOverlay, YouGroupSettings, YouPiP, YouQuality, YouTubeDislikesReturn\n• Features: Zoom to almost fill (experimental), Advanced, Report an issue, Disable ambient mode in landscape, DontEatMyContent, Relaunch YouTube to apply changes, This device is not supported, View source code… and 324 more\n• Extensions: Safari extension · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA tweaked YouTube build adding video, audio and thumbnail downloads, SponsorBlock, feed cleanup, tab reordering, OLED mode and player gestures, plus Picture in Picture, a quality button, dislike counts and notch-safe video. YouTube Plus settings live inside YouTube's settings screen.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17130.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17130.png",
       "tintColor": "000000",
@@ -1499,7 +1499,7 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/17130-Youtube%20-%20KamoHacks%20%5B21.50.4%5D.ipa",
           "size": 156381888,
           "minOSVersion": "17.0",
-          "localizedDescription": "• Tweaks: DontEatMyContent, YTABConfig, YTLite, YTVideoOverlay, YouGroupSettings, YouPiP, YouQuality, YouTubeDislikesReturn\n• Extensions: 1 (OpenYoutubeSafariExtension) · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA tweaked YouTube build adding video, audio and thumbnail downloads, SponsorBlock, feed cleanup, tab reordering, OLED mode and player gestures, plus…"
+          "localizedDescription": "• Tweaks: DontEatMyContent, YTABConfig, YTLite, YTVideoOverlay, YouGroupSettings, YouPiP, YouQuality, YouTubeDislikesReturn\n• Features: Zoom to almost fill (experimental), Advanced, Report an issue, Disable ambient mode in landscape, DontEatMyContent, Relaunch YouTube to apply changes, This device is not supported, View source code… and 324 more\n• Extensions: Safari extension · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA tweaked YouTube build adding video, audio and thumbnail downloads, SponsorBlock, feed cleanup, tab reordering, OLED mode and player gestures, plus…"
         },
         {
           "version": "19.20.2",
@@ -1508,12 +1508,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/17129-YouTube%20-%20KamoHacks%20%5B19.20.2%5D.ipa",
           "size": 127400599,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: DontEatMyContent, YTABConfig, YTLite, YTVideoOverlay, YouGroupSettings, YouPiP, YouQuality, YouTubeDislikesReturn\n• Extensions: 1 (OpenYoutubeSafariExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA tweaked YouTube build adding video, audio and thumbnail downloads, SponsorBlock, feed cleanup, tab reordering, OLED mode and player gestures, plus…"
+          "localizedDescription": "• Tweaks: DontEatMyContent, YTABConfig, YTLite, YTVideoOverlay, YouGroupSettings, YouPiP, YouQuality, YouTubeDislikesReturn\n• Features: Zoom to almost fill (experimental), Advanced, Report an issue, Disable ambient mode in landscape, DontEatMyContent, Relaunch YouTube to apply changes, This device is not supported, View source code… and 324 more\n• Extensions: Safari extension · uses 2 App IDs\n• iOS 10.0 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA tweaked YouTube build adding video, audio and thumbnail downloads, SponsorBlock, feed cleanup, tab reordering, OLED mode and player gestures, plus…"
         }
       ],
       "version": "21.50.4",
       "versionDate": "2026-12-15",
-      "versionDescription": "• Tweaks: DontEatMyContent, YTABConfig, YTLite, YTVideoOverlay, YouGroupSettings, YouPiP, YouQuality, YouTubeDislikesReturn\n• Extensions: 1 (OpenYoutubeSafariExtension) · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA tweaked YouTube build adding video, audio and thumbnail downloads, SponsorBlock, feed cleanup, tab reordering, OLED mode and player gestures, plus…",
+      "versionDescription": "• Tweaks: DontEatMyContent, YTABConfig, YTLite, YTVideoOverlay, YouGroupSettings, YouPiP, YouQuality, YouTubeDislikesReturn\n• Features: Zoom to almost fill (experimental), Advanced, Report an issue, Disable ambient mode in landscape, DontEatMyContent, Relaunch YouTube to apply changes, This device is not supported, View source code… and 324 more\n• Extensions: Safari extension · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA tweaked YouTube build adding video, audio and thumbnail downloads, SponsorBlock, feed cleanup, tab reordering, OLED mode and player gestures, plus…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/17130-Youtube%20-%20KamoHacks%20%5B21.50.4%5D.ipa",
       "size": 156381888,
       "minOSVersion": "17.0",
@@ -1526,7 +1526,7 @@
       "bundleID": "com.battlecreek.nolimit2",
       "developerName": "@kamohacks",
       "subtitle": "Tweaks: iGameGod",
-      "localizedDescription": "• Tweaks: libNoLimitDragRacing2\n• Extensions: 1 (notificationservice) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNo Limit Drag Racing 2 is a drag racing sim built on real-world physics, where you tune, upgrade and race cars down the strip. This build unlocks free premium content, unlimited money, gold and XP, VIP status and no ads, with iGameGod available as an overlay for memory editing and speed control.",
+      "localizedDescription": "• Tweaks: libNoLimitDragRacing2\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNo Limit Drag Racing 2 is a drag racing sim built on real-world physics, where you tune, upgrade and race cars down the strip. This build unlocks free premium content, unlimited money, gold and XP, VIP status and no ads, with iGameGod available as an overlay for memory editing and speed control.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17126.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17126.png",
       "tintColor": "000000",
@@ -1538,12 +1538,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/17126-No%20Limit%202%20-%20KamoHacks%20%5B2.33.3%5D.ipa",
           "size": 1134242390,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: libNoLimitDragRacing2\n• Extensions: 1 (notificationservice) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNo Limit Drag Racing 2 is a drag racing sim built on real-world physics, where you tune, upgrade and race cars down the strip. This build unlocks…"
+          "localizedDescription": "• Tweaks: libNoLimitDragRacing2\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNo Limit Drag Racing 2 is a drag racing sim built on real-world physics, where you tune, upgrade and race cars down the strip. This build unlocks…"
         }
       ],
       "version": "2.33.3",
       "versionDate": "2026-12-14",
-      "versionDescription": "• Tweaks: libNoLimitDragRacing2\n• Extensions: 1 (notificationservice) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNo Limit Drag Racing 2 is a drag racing sim built on real-world physics, where you tune, upgrade and race cars down the strip. This build unlocks…",
+      "versionDescription": "• Tweaks: libNoLimitDragRacing2\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNo Limit Drag Racing 2 is a drag racing sim built on real-world physics, where you tune, upgrade and race cars down the strip. This build unlocks…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/17126-No%20Limit%202%20-%20KamoHacks%20%5B2.33.3%5D.ipa",
       "size": 1134242390,
       "minOSVersion": "10.0",
@@ -1736,7 +1736,7 @@
       "bundleID": "io.randomco.travel",
       "developerName": "@kamohacks",
       "subtitle": "Travel Town is a merge puzzle game where you combine items to complete tasks and help townsfolk as you travel the world. This build adds a freeze…",
-      "localizedDescription": "• Tweaks: libtraveltown\n• Extensions: 1 (OneSignalNotificationServiceExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTravel Town is a merge puzzle game where you combine items to complete tasks and help townsfolk as you travel the world. This build adds a freeze energy cheat so you can keep merging without running out.",
+      "localizedDescription": "• Tweaks: libtraveltown\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTravel Town is a merge puzzle game where you combine items to complete tasks and help townsfolk as you travel the world. This build adds a freeze energy cheat so you can keep merging without running out.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17121.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17121.png",
       "tintColor": "000000",
@@ -1748,12 +1748,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/17121-Travel%20Town%20-%20KamoHacks%20%5B2.12.1871%5D.ipa",
           "size": 160574007,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: libtraveltown\n• Extensions: 1 (OneSignalNotificationServiceExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTravel Town is a merge puzzle game where you combine items to complete tasks and help townsfolk as you travel the world. This build adds a freeze…"
+          "localizedDescription": "• Tweaks: libtraveltown\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTravel Town is a merge puzzle game where you combine items to complete tasks and help townsfolk as you travel the world. This build adds a freeze…"
         }
       ],
       "version": "2.12.1871",
       "versionDate": "2026-12-14",
-      "versionDescription": "• Tweaks: libtraveltown\n• Extensions: 1 (OneSignalNotificationServiceExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTravel Town is a merge puzzle game where you combine items to complete tasks and help townsfolk as you travel the world. This build adds a freeze…",
+      "versionDescription": "• Tweaks: libtraveltown\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTravel Town is a merge puzzle game where you combine items to complete tasks and help townsfolk as you travel the world. This build adds a freeze…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/17121-Travel%20Town%20-%20KamoHacks%20%5B2.12.1871%5D.ipa",
       "size": 160574007,
       "minOSVersion": "10.0",
@@ -1946,7 +1946,7 @@
       "bundleID": "com.playrix.township-ios",
       "developerName": "@kamohacks",
       "subtitle": "Tweaks: iGameGod",
-      "localizedDescription": "• Tweaks: libTownship\n• Extensions: 2 (NotificationContent, Stickers) · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTownship is a city-building and farming game where you grow crops, run factories and expand your town. This build adds iGameGod, an overlay toolkit for editing game memory, freezing currencies, changing game speed and recording touches.",
+      "localizedDescription": "• Tweaks: libTownship\n• Extensions: Notifications, iMessage · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTownship is a city-building and farming game where you grow crops, run factories and expand your town. This build adds iGameGod, an overlay toolkit for editing game memory, freezing currencies, changing game speed and recording touches.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17113.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17113.png",
       "tintColor": "000000",
@@ -1958,12 +1958,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/17113-Township%20-%20KamoHacks%20%5B41.0.0%5D.ipa",
           "size": 212096380,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: libTownship\n• Extensions: 2 (NotificationContent, Stickers) · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTownship is a city-building and farming game where you grow crops, run factories and expand your town. This build adds iGameGod, an overlay toolkit…"
+          "localizedDescription": "• Tweaks: libTownship\n• Extensions: Notifications, iMessage · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTownship is a city-building and farming game where you grow crops, run factories and expand your town. This build adds iGameGod, an overlay toolkit…"
         }
       ],
       "version": "41.0.0",
       "versionDate": "2026-12-12",
-      "versionDescription": "• Tweaks: libTownship\n• Extensions: 2 (NotificationContent, Stickers) · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTownship is a city-building and farming game where you grow crops, run factories and expand your town. This build adds iGameGod, an overlay toolkit…",
+      "versionDescription": "• Tweaks: libTownship\n• Extensions: Notifications, iMessage · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTownship is a city-building and farming game where you grow crops, run factories and expand your town. This build adds iGameGod, an overlay toolkit…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/17113-Township%20-%20KamoHacks%20%5B41.0.0%5D.ipa",
       "size": 212096380,
       "minOSVersion": "10.0",
@@ -2066,7 +2066,7 @@
       "bundleID": "com.burbn.instagram",
       "developerName": "@kamohacks",
       "subtitle": "Tweaks: RyukGram, FLEXing",
-      "localizedDescription": "• Tweaks: FLEXing, NoPluginsPatch, RyukGram, libflex\n• iOS 10.0 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRyukGram is a modified Instagram build that adds HD downloads for posts, reels and stories, feed filters, ad and suggested content blocking, anonymous live viewing, and a private media library. This version is backported to run on iOS 15.0 and later.",
+      "localizedDescription": "• Tweaks: FLEXing, NoPluginsPatch, RyukGram, libflex\n• Features: RyukGram Settings Info, Help translate, System default, Restart to apply everywhere, Available, Search settings, Show on its page, RyukGram Settings… and 292 more\n• iOS 10.0 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRyukGram is a modified Instagram build that adds HD downloads for posts, reels and stories, feed filters, ad and suggested content blocking, anonymous live viewing, and a private media library. This version is backported to run on iOS 15.0 and later.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17110.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17110.png",
       "tintColor": "000000",
@@ -2078,12 +2078,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/17110-Instagram%20-%20KamoHacks%20%5B458.0.0%5D.ipa",
           "size": 354695758,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: FLEXing, NoPluginsPatch, RyukGram, libflex\n• iOS 10.0 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRyukGram is a modified Instagram build that adds HD downloads for posts, reels and stories, feed filters, ad and suggested content blocking…"
+          "localizedDescription": "• Tweaks: FLEXing, NoPluginsPatch, RyukGram, libflex\n• Features: RyukGram Settings Info, Help translate, System default, Restart to apply everywhere, Available, Search settings, Show on its page, RyukGram Settings… and 292 more\n• iOS 10.0 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRyukGram is a modified Instagram build that adds HD downloads for posts, reels and stories, feed filters, ad and suggested content blocking…"
         }
       ],
       "version": "458.0.0",
       "versionDate": "2026-12-11",
-      "versionDescription": "• Tweaks: FLEXing, NoPluginsPatch, RyukGram, libflex\n• iOS 10.0 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRyukGram is a modified Instagram build that adds HD downloads for posts, reels and stories, feed filters, ad and suggested content blocking…",
+      "versionDescription": "• Tweaks: FLEXing, NoPluginsPatch, RyukGram, libflex\n• Features: RyukGram Settings Info, Help translate, System default, Restart to apply everywhere, Available, Search settings, Show on its page, RyukGram Settings… and 292 more\n• iOS 10.0 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRyukGram is a modified Instagram build that adds HD downloads for posts, reels and stories, feed filters, ad and suggested content blocking…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/17110-Instagram%20-%20KamoHacks%20%5B458.0.0%5D.ipa",
       "size": 354695758,
       "minOSVersion": "10.0",
@@ -2096,7 +2096,7 @@
       "bundleID": "com.dreamgames.royalmatch",
       "developerName": "@kamohacks",
       "subtitle": "Tweaks: iGameGod",
-      "localizedDescription": "• Tweaks: libRoyalMatch\n• Extensions: 1 (DreamLiveActivities) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRoyal Match is a match-3 puzzle game where you clear levels to rebuild King Robert's castle. This build adds iGameGod's overlay for memory editing, speed control and touch recording, plus cheats for unlimited coins, lives and moves, maxed boosters and unlocked VIP perks.",
+      "localizedDescription": "• Tweaks: libRoyalMatch\n• Extensions: Widget · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRoyal Match is a match-3 puzzle game where you clear levels to rebuild King Robert's castle. This build adds iGameGod's overlay for memory editing, speed control and touch recording, plus cheats for unlimited coins, lives and moves, maxed boosters and unlocked VIP perks.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17102.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17102.png",
       "tintColor": "000000",
@@ -2108,12 +2108,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/17102-Royal%20Match%20-%20KamoHacks%20%5B41304%5D.ipa",
           "size": 213347602,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: libRoyalMatch\n• Extensions: 1 (DreamLiveActivities) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRoyal Match is a match-3 puzzle game where you clear levels to rebuild King Robert's castle. This build adds iGameGod's overlay for memory editing…"
+          "localizedDescription": "• Tweaks: libRoyalMatch\n• Extensions: Widget · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRoyal Match is a match-3 puzzle game where you clear levels to rebuild King Robert's castle. This build adds iGameGod's overlay for memory editing…"
         }
       ],
       "version": "41304",
       "versionDate": "2026-12-10",
-      "versionDescription": "• Tweaks: libRoyalMatch\n• Extensions: 1 (DreamLiveActivities) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRoyal Match is a match-3 puzzle game where you clear levels to rebuild King Robert's castle. This build adds iGameGod's overlay for memory editing…",
+      "versionDescription": "• Tweaks: libRoyalMatch\n• Extensions: Widget · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRoyal Match is a match-3 puzzle game where you clear levels to rebuild King Robert's castle. This build adds iGameGod's overlay for memory editing…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/17102-Royal%20Match%20-%20KamoHacks%20%5B41304%5D.ipa",
       "size": 213347602,
       "minOSVersion": "10.0",
@@ -2216,7 +2216,7 @@
       "bundleID": "com.tactilegames.simonscatmatch",
       "developerName": "@kamohacks",
       "subtitle": "Tweaks: iGameGod",
-      "localizedDescription": "• Tweaks: libSimonsCatMatch\n• Extensions: 1 (NotificationServiceExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSimon's Cat Match is a relaxing match-3 puzzle game starring the famous cartoon cat, with hidden-object and coloring modes alongside the levels. This build adds iGameGod's overlay toolkit plus cheats that freeze coins, lives and boosters, preserve your moves, and auto-win levels.",
+      "localizedDescription": "• Tweaks: libSimonsCatMatch\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSimon's Cat Match is a relaxing match-3 puzzle game starring the famous cartoon cat, with hidden-object and coloring modes alongside the levels. This build adds iGameGod's overlay toolkit plus cheats that freeze coins, lives and boosters, preserve your moves, and auto-win levels.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17100.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17100.png",
       "tintColor": "000000",
@@ -2228,12 +2228,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/17100-SimonsCat%20Match%20-%20KamoHacks%20%5B1.65.1%5D.ipa",
           "size": 186721183,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: libSimonsCatMatch\n• Extensions: 1 (NotificationServiceExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSimon's Cat Match is a relaxing match-3 puzzle game starring the famous cartoon cat, with hidden-object and coloring modes alongside the levels…"
+          "localizedDescription": "• Tweaks: libSimonsCatMatch\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSimon's Cat Match is a relaxing match-3 puzzle game starring the famous cartoon cat, with hidden-object and coloring modes alongside the levels…"
         }
       ],
       "version": "1.65.1",
       "versionDate": "2026-12-10",
-      "versionDescription": "• Tweaks: libSimonsCatMatch\n• Extensions: 1 (NotificationServiceExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSimon's Cat Match is a relaxing match-3 puzzle game starring the famous cartoon cat, with hidden-object and coloring modes alongside the levels…",
+      "versionDescription": "• Tweaks: libSimonsCatMatch\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSimon's Cat Match is a relaxing match-3 puzzle game starring the famous cartoon cat, with hidden-object and coloring modes alongside the levels…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/17100-SimonsCat%20Match%20-%20KamoHacks%20%5B1.65.1%5D.ipa",
       "size": 186721183,
       "minOSVersion": "10.0",
@@ -2456,7 +2456,7 @@
       "bundleID": "com.playrix.cafescapes",
       "developerName": "@kamohacks",
       "subtitle": "Tweaks: iGameGod",
-      "localizedDescription": "• Tweaks: libcafescapesmatchstory\n• Extensions: 1 (Notifications) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCafescapes is a cozy match-3 game where you renovate an old cafe into the town's warmest spot. This build adds an iGameGod overlay for memory editing, speed control and touch recording, plus cheats that freeze moves, lives and stars and unlock coins, boosters and stars.",
+      "localizedDescription": "• Tweaks: libcafescapesmatchstory\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCafescapes is a cozy match-3 game where you renovate an old cafe into the town's warmest spot. This build adds an iGameGod overlay for memory editing, speed control and touch recording, plus cheats that freeze moves, lives and stars and unlock coins, boosters and stars.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17070.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17070.png",
       "tintColor": "000000",
@@ -2468,12 +2468,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/17070-Cafescapes%20-%20KamoHacks%20%5B1.0.0%5D.ipa",
           "size": 217135985,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: libcafescapesmatchstory\n• Extensions: 1 (Notifications) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCafescapes is a cozy match-3 game where you renovate an old cafe into the town's warmest spot. This build adds an iGameGod overlay for memory…"
+          "localizedDescription": "• Tweaks: libcafescapesmatchstory\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCafescapes is a cozy match-3 game where you renovate an old cafe into the town's warmest spot. This build adds an iGameGod overlay for memory…"
         }
       ],
       "version": "1.0.0",
       "versionDate": "2026-12-04",
-      "versionDescription": "• Tweaks: libcafescapesmatchstory\n• Extensions: 1 (Notifications) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCafescapes is a cozy match-3 game where you renovate an old cafe into the town's warmest spot. This build adds an iGameGod overlay for memory…",
+      "versionDescription": "• Tweaks: libcafescapesmatchstory\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCafescapes is a cozy match-3 game where you renovate an old cafe into the town's warmest spot. This build adds an iGameGod overlay for memory…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/17070-Cafescapes%20-%20KamoHacks%20%5B1.0.0%5D.ipa",
       "size": 217135985,
       "minOSVersion": "10.0",
@@ -2846,7 +2846,7 @@
       "bundleID": "com.ratel.subcap",
       "developerName": "@kamohacks",
       "subtitle": "Subcap is an AI-powered app for adding captions and subtitles to your videos. This build unlocks the Pro features.",
-      "localizedDescription": "• Tweaks: SubcapPro\n• Extensions: 1 (Share Extension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSubcap is an AI-powered app for adding captions and subtitles to your videos. This build unlocks the Pro features.",
+      "localizedDescription": "• Tweaks: SubcapPro\n• Extensions: Share · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSubcap is an AI-powered app for adding captions and subtitles to your videos. This build unlocks the Pro features.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17018.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17018.png",
       "tintColor": "000000",
@@ -2858,12 +2858,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/17018-Subcap%20-%20KamoHacks%20%5B4.1.0%5D.ipa",
           "size": 78516471,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: SubcapPro\n• Extensions: 1 (Share Extension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSubcap is an AI-powered app for adding captions and subtitles to your videos. This build unlocks the Pro features."
+          "localizedDescription": "• Tweaks: SubcapPro\n• Extensions: Share · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSubcap is an AI-powered app for adding captions and subtitles to your videos. This build unlocks the Pro features."
         }
       ],
       "version": "4.1.0",
       "versionDate": "2026-11-24",
-      "versionDescription": "• Tweaks: SubcapPro\n• Extensions: 1 (Share Extension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSubcap is an AI-powered app for adding captions and subtitles to your videos. This build unlocks the Pro features.",
+      "versionDescription": "• Tweaks: SubcapPro\n• Extensions: Share · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSubcap is an AI-powered app for adding captions and subtitles to your videos. This build unlocks the Pro features.",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/17018-Subcap%20-%20KamoHacks%20%5B4.1.0%5D.ipa",
       "size": 78516471,
       "minOSVersion": "10.0",
@@ -3026,7 +3026,7 @@
       "bundleID": "com.fingersoft.hillclimbracing2",
       "developerName": "@kamohacks",
       "subtitle": "Tweaks: iGameGod",
-      "localizedDescription": "• Tweaks: libHillClimbRacing2\n• Extensions: 1 (stickers) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHill Climb Racing 2 is a multiplayer racing game where you drive custom cars across bumpy tracks against other players online. This build adds iGameGod, an overlay cheat toolkit with memory editing, value locking, speed control and touch recording, plus frozen currencies.",
+      "localizedDescription": "• Tweaks: libHillClimbRacing2\n• Extensions: iMessage · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHill Climb Racing 2 is a multiplayer racing game where you drive custom cars across bumpy tracks against other players online. This build adds iGameGod, an overlay cheat toolkit with memory editing, value locking, speed control and touch recording, plus frozen currencies.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/16982.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/16982.png",
       "tintColor": "000000",
@@ -3038,12 +3038,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16982-Hill%20Climb%202%20-%20KamoHacks%20%5B1.76.1%5D.ipa",
           "size": 236076825,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: libHillClimbRacing2\n• Extensions: 1 (stickers) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHill Climb Racing 2 is a multiplayer racing game where you drive custom cars across bumpy tracks against other players online. This build adds…"
+          "localizedDescription": "• Tweaks: libHillClimbRacing2\n• Extensions: iMessage · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHill Climb Racing 2 is a multiplayer racing game where you drive custom cars across bumpy tracks against other players online. This build adds…"
         }
       ],
       "version": "1.76.1",
       "versionDate": "2026-11-16",
-      "versionDescription": "• Tweaks: libHillClimbRacing2\n• Extensions: 1 (stickers) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHill Climb Racing 2 is a multiplayer racing game where you drive custom cars across bumpy tracks against other players online. This build adds…",
+      "versionDescription": "• Tweaks: libHillClimbRacing2\n• Extensions: iMessage · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHill Climb Racing 2 is a multiplayer racing game where you drive custom cars across bumpy tracks against other players online. This build adds…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16982-Hill%20Climb%202%20-%20KamoHacks%20%5B1.76.1%5D.ipa",
       "size": 236076825,
       "minOSVersion": "10.0",
@@ -3146,7 +3146,7 @@
       "bundleID": "es.socialpoint.MonsterCity",
       "developerName": "@kamohacks",
       "subtitle": "Tweaks: iGameGod",
-      "localizedDescription": "• Tweaks: libMonsterLegends\n• Extensions: 1 (MonsterLegendWidget) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMonster Legends is a free-to-play RPG where you breed, evolve and battle with hundreds of monsters. This build adds an iGameGod overlay for memory editing, speed control and touch recording, plus cheats like one-hit kills, skipping enemy turns and always earning three stars.",
+      "localizedDescription": "• Tweaks: libMonsterLegends\n• Extensions: Widget · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMonster Legends is a free-to-play RPG where you breed, evolve and battle with hundreds of monsters. This build adds an iGameGod overlay for memory editing, speed control and touch recording, plus cheats like one-hit kills, skipping enemy turns and always earning three stars.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/16972.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/16972.png",
       "tintColor": "000000",
@@ -3158,12 +3158,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16972-Monsters%20-%20KamoHacks%20%5B20.4.7%5D.ipa",
           "size": 151376879,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: libMonsterLegends\n• Extensions: 1 (MonsterLegendWidget) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMonster Legends is a free-to-play RPG where you breed, evolve and battle with hundreds of monsters. This build adds an iGameGod overlay for memory…"
+          "localizedDescription": "• Tweaks: libMonsterLegends\n• Extensions: Widget · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMonster Legends is a free-to-play RPG where you breed, evolve and battle with hundreds of monsters. This build adds an iGameGod overlay for memory…"
         }
       ],
       "version": "20.4.7",
       "versionDate": "2026-11-15",
-      "versionDescription": "• Tweaks: libMonsterLegends\n• Extensions: 1 (MonsterLegendWidget) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMonster Legends is a free-to-play RPG where you breed, evolve and battle with hundreds of monsters. This build adds an iGameGod overlay for memory…",
+      "versionDescription": "• Tweaks: libMonsterLegends\n• Extensions: Widget · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMonster Legends is a free-to-play RPG where you breed, evolve and battle with hundreds of monsters. This build adds an iGameGod overlay for memory…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16972-Monsters%20-%20KamoHacks%20%5B20.4.7%5D.ipa",
       "size": 151376879,
       "minOSVersion": "10.0",
@@ -3176,7 +3176,7 @@
       "bundleID": "com.suversal.wrappin.selfsigned",
       "developerName": "@kamohacks",
       "subtitle": "WrapPin Tunnel lets you change your device's location to anywhere you want on iOS 18 and later. Note that it also shifts the device's date and time…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (WrapPinTunnel) · uses 2 App IDs\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWrapPin Tunnel lets you change your device's location to anywhere you want on iOS 18 and later. Note that it also shifts the device's date and time to match, so turn off Set Time Zone Automatically in Settings first if any app or game is sensitive to that.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: VPN · uses 2 App IDs\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWrapPin Tunnel lets you change your device's location to anywhere you want on iOS 18 and later. Note that it also shifts the device's date and time to match, so turn off Set Time Zone Automatically in Settings first if any app or game is sensitive to that.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/16971.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/16971.png",
       "tintColor": "000000",
@@ -3188,12 +3188,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16971-WrapPin%20Tunnel%20-%20KamoHacks%20%5B1.0.22%5D.ipa",
           "size": 9271399,
           "minOSVersion": "18.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (WrapPinTunnel) · uses 2 App IDs\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWrapPin Tunnel lets you change your device's location to anywhere you want on iOS 18 and later. Note that it also shifts the device's date and time…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: VPN · uses 2 App IDs\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWrapPin Tunnel lets you change your device's location to anywhere you want on iOS 18 and later. Note that it also shifts the device's date and time…"
         }
       ],
       "version": "1.0.22",
       "versionDate": "2026-11-13",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (WrapPinTunnel) · uses 2 App IDs\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWrapPin Tunnel lets you change your device's location to anywhere you want on iOS 18 and later. Note that it also shifts the device's date and time…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: VPN · uses 2 App IDs\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWrapPin Tunnel lets you change your device's location to anywhere you want on iOS 18 and later. Note that it also shifts the device's date and time…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16971-WrapPin%20Tunnel%20-%20KamoHacks%20%5B1.0.22%5D.ipa",
       "size": 9271399,
       "minOSVersion": "18.0",
@@ -3236,7 +3236,7 @@
       "bundleID": "trophy.hunter.hunting.games.sniper.shooting",
       "developerName": "@kamohacks",
       "subtitle": "Tweaks: iGameGod",
-      "localizedDescription": "• Tweaks: libtrophyhunter\n• Extensions: 1 (OneSignalNotificationServiceExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTrophy Hunter is a free-to-play sniper hunting game where you shoot animals in competitive social matches. This build adds an always-on animal vitals ESP that highlights target weak points, plus an iGameGod overlay for memory editing, speed control and touch recording.",
+      "localizedDescription": "• Tweaks: libtrophyhunter\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTrophy Hunter is a free-to-play sniper hunting game where you shoot animals in competitive social matches. This build adds an always-on animal vitals ESP that highlights target weak points, plus an iGameGod overlay for memory editing, speed control and touch recording.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/16957.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/16957.png",
       "tintColor": "000000",
@@ -3248,12 +3248,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16957-Trophy%20Hunter%20-%20KamoHacks%20%5B3.33.0%5D.ipa",
           "size": 242122708,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: libtrophyhunter\n• Extensions: 1 (OneSignalNotificationServiceExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTrophy Hunter is a free-to-play sniper hunting game where you shoot animals in competitive social matches. This build adds an always-on animal…"
+          "localizedDescription": "• Tweaks: libtrophyhunter\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTrophy Hunter is a free-to-play sniper hunting game where you shoot animals in competitive social matches. This build adds an always-on animal…"
         }
       ],
       "version": "3.33.0",
       "versionDate": "2026-11-10",
-      "versionDescription": "• Tweaks: libtrophyhunter\n• Extensions: 1 (OneSignalNotificationServiceExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTrophy Hunter is a free-to-play sniper hunting game where you shoot animals in competitive social matches. This build adds an always-on animal…",
+      "versionDescription": "• Tweaks: libtrophyhunter\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTrophy Hunter is a free-to-play sniper hunting game where you shoot animals in competitive social matches. This build adds an always-on animal…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16957-Trophy%20Hunter%20-%20KamoHacks%20%5B3.33.0%5D.ipa",
       "size": 242122708,
       "minOSVersion": "10.0",
@@ -3266,7 +3266,7 @@
       "bundleID": "com.centurygames.idlecourier",
       "developerName": "@kamohacks",
       "subtitle": "Tweaks: NetworkPrewarm, iGameGod",
-      "localizedDescription": "• Tweaks: libNetworkPrewarm, libidlecourier\n• Extensions: 1 (CGPushServerExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nIdleCourier is an idle game where you build a delivery business from scratch and grow it into an express empire. This build adds infinite currencies so you can expand without resource limits, removes ads, and includes an iGameGod overlay for memory editing and speed control.",
+      "localizedDescription": "• Tweaks: libNetworkPrewarm, libidlecourier\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nIdleCourier is an idle game where you build a delivery business from scratch and grow it into an express empire. This build adds infinite currencies so you can expand without resource limits, removes ads, and includes an iGameGod overlay for memory editing and speed control.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/16947.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/16947.png",
       "tintColor": "000000",
@@ -3278,12 +3278,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16947-IdleCourier%20-%20KamoHacks%20%5B1.31.36%5D.ipa",
           "size": 127791008,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: libNetworkPrewarm, libidlecourier\n• Extensions: 1 (CGPushServerExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nIdleCourier is an idle game where you build a delivery business from scratch and grow it into an express empire. This build adds infinite currencies…"
+          "localizedDescription": "• Tweaks: libNetworkPrewarm, libidlecourier\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nIdleCourier is an idle game where you build a delivery business from scratch and grow it into an express empire. This build adds infinite currencies…"
         }
       ],
       "version": "1.31.36",
       "versionDate": "2026-11-08",
-      "versionDescription": "• Tweaks: libNetworkPrewarm, libidlecourier\n• Extensions: 1 (CGPushServerExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nIdleCourier is an idle game where you build a delivery business from scratch and grow it into an express empire. This build adds infinite currencies…",
+      "versionDescription": "• Tweaks: libNetworkPrewarm, libidlecourier\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nIdleCourier is an idle game where you build a delivery business from scratch and grow it into an express empire. This build adds infinite currencies…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16947-IdleCourier%20-%20KamoHacks%20%5B1.31.36%5D.ipa",
       "size": 127791008,
       "minOSVersion": "10.0",
@@ -3416,7 +3416,7 @@
       "bundleID": "com.mobirate.deadaheadgo",
       "developerName": "@kamohacks",
       "subtitle": "Tweaks: iGameGod",
-      "localizedDescription": "• Tweaks: libDeadAheadRoadside\n• Extensions: 1 (SdkXUnityProjectNSExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRoadside is a zombie survival driving game where you fight through hordes to push further down the road. This build adds an iGameGod overlay for memory editing, value locking, speed control and touch recording, plus damage, defence, gold and XP multipliers and a god mode.",
+      "localizedDescription": "• Tweaks: libDeadAheadRoadside\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRoadside is a zombie survival driving game where you fight through hordes to push further down the road. This build adds an iGameGod overlay for memory editing, value locking, speed control and touch recording, plus damage, defence, gold and XP multipliers and a god mode.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/16925.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/16925.png",
       "tintColor": "000000",
@@ -3428,12 +3428,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16925-Roadside%20-%20KamoHacks%20%5B0.8.3029%5D.ipa",
           "size": 130090013,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: libDeadAheadRoadside\n• Extensions: 1 (SdkXUnityProjectNSExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRoadside is a zombie survival driving game where you fight through hordes to push further down the road. This build adds an iGameGod overlay for…"
+          "localizedDescription": "• Tweaks: libDeadAheadRoadside\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRoadside is a zombie survival driving game where you fight through hordes to push further down the road. This build adds an iGameGod overlay for…"
         }
       ],
       "version": "0.8.3029",
       "versionDate": "2026-11-05",
-      "versionDescription": "• Tweaks: libDeadAheadRoadside\n• Extensions: 1 (SdkXUnityProjectNSExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRoadside is a zombie survival driving game where you fight through hordes to push further down the road. This build adds an iGameGod overlay for…",
+      "versionDescription": "• Tweaks: libDeadAheadRoadside\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRoadside is a zombie survival driving game where you fight through hordes to push further down the road. This build adds an iGameGod overlay for…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16925-Roadside%20-%20KamoHacks%20%5B0.8.3029%5D.ipa",
       "size": 130090013,
       "minOSVersion": "10.0",
@@ -3956,7 +3956,7 @@
       "bundleID": "com.voidpet.dungeon",
       "developerName": "@kamohacks",
       "subtitle": "Voidpet Dungeon is a turn-based RPG where you hatch emotion-themed monsters, equip gear with legendary effects, and battle bosses through dungeon…",
-      "localizedDescription": "• Tweaks: libvoidpetdungeon\n• Extensions: 1 (notificationservice) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nVoidpet Dungeon is a turn-based RPG where you hatch emotion-themed monsters, equip gear with legendary effects, and battle bosses through dungeon runs. This build adds always-on critical hits, a 1x to 10x battle speed multiplier, and debuff immunity for your pets.",
+      "localizedDescription": "• Tweaks: libvoidpetdungeon\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nVoidpet Dungeon is a turn-based RPG where you hatch emotion-themed monsters, equip gear with legendary effects, and battle bosses through dungeon runs. This build adds always-on critical hits, a 1x to 10x battle speed multiplier, and debuff immunity for your pets.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/16855.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/16855.png",
       "tintColor": "000000",
@@ -3968,12 +3968,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16855-Voidpet%20Dungeon%20-%20KamoHacks%20%5B5.29.64%5D.ipa",
           "size": 112770379,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: libvoidpetdungeon\n• Extensions: 1 (notificationservice) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nVoidpet Dungeon is a turn-based RPG where you hatch emotion-themed monsters, equip gear with legendary effects, and battle bosses through dungeon…"
+          "localizedDescription": "• Tweaks: libvoidpetdungeon\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nVoidpet Dungeon is a turn-based RPG where you hatch emotion-themed monsters, equip gear with legendary effects, and battle bosses through dungeon…"
         }
       ],
       "version": "5.29.64",
       "versionDate": "2026-10-25",
-      "versionDescription": "• Tweaks: libvoidpetdungeon\n• Extensions: 1 (notificationservice) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nVoidpet Dungeon is a turn-based RPG where you hatch emotion-themed monsters, equip gear with legendary effects, and battle bosses through dungeon…",
+      "versionDescription": "• Tweaks: libvoidpetdungeon\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nVoidpet Dungeon is a turn-based RPG where you hatch emotion-themed monsters, equip gear with legendary effects, and battle bosses through dungeon…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16855-Voidpet%20Dungeon%20-%20KamoHacks%20%5B5.29.64%5D.ipa",
       "size": 112770379,
       "minOSVersion": "10.0",
@@ -4046,7 +4046,7 @@
       "bundleID": "com.nway.powerrangerslegacywars",
       "developerName": "@kamohacks",
       "subtitle": "Tweaks: iGameGod",
-      "localizedDescription": "• Tweaks: libpowerranger\n• Extensions: 1 (notificationservice) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPower Rangers: Legacy Wars is a real-time fighting game where you build a team of Rangers and villains and battle other players. This build adds damage and defense multipliers to boost your attacks and reduce incoming damage, plus an iGameGod overlay for memory editing, speed control and touch recording.",
+      "localizedDescription": "• Tweaks: libpowerranger\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPower Rangers: Legacy Wars is a real-time fighting game where you build a team of Rangers and villains and battle other players. This build adds damage and defense multipliers to boost your attacks and reduce incoming damage, plus an iGameGod overlay for memory editing, speed control and touch recording.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/16846.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/16846.png",
       "tintColor": "000000",
@@ -4058,12 +4058,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16846-Power%20Rangers%20-%20KamoHacks%20%5B3.8.11%5D.ipa",
           "size": 166258925,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: libpowerranger\n• Extensions: 1 (notificationservice) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPower Rangers: Legacy Wars is a real-time fighting game where you build a team of Rangers and villains and battle other players. This build adds…"
+          "localizedDescription": "• Tweaks: libpowerranger\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPower Rangers: Legacy Wars is a real-time fighting game where you build a team of Rangers and villains and battle other players. This build adds…"
         }
       ],
       "version": "3.8.11",
       "versionDate": "2026-10-24",
-      "versionDescription": "• Tweaks: libpowerranger\n• Extensions: 1 (notificationservice) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPower Rangers: Legacy Wars is a real-time fighting game where you build a team of Rangers and villains and battle other players. This build adds…",
+      "versionDescription": "• Tweaks: libpowerranger\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPower Rangers: Legacy Wars is a real-time fighting game where you build a team of Rangers and villains and battle other players. This build adds…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16846-Power%20Rangers%20-%20KamoHacks%20%5B3.8.11%5D.ipa",
       "size": 166258925,
       "minOSVersion": "10.0",
@@ -4196,7 +4196,7 @@
       "bundleID": "jp.goodsmile.grandsummonersglobal",
       "developerName": "@kamohacks",
       "subtitle": "Tweaks: iGameGod",
-      "localizedDescription": "• Tweaks: libgrandsummonersanimerpg\n• Extensions: 1 (NotificationService) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGrand Summoners is an anime RPG where you summon heroes and battle through story quests. This build adds an iGameGod overlay for memory editing, speed control and touch recording, plus cheats for massive damage, low enemy attack, instant art skills and no skill cooldowns.",
+      "localizedDescription": "• Tweaks: libgrandsummonersanimerpg\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGrand Summoners is an anime RPG where you summon heroes and battle through story quests. This build adds an iGameGod overlay for memory editing, speed control and touch recording, plus cheats for massive damage, low enemy attack, instant art skills and no skill cooldowns.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/16811.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/16811.png",
       "tintColor": "000000",
@@ -4208,12 +4208,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16811-Grand%20Summoners%20-%20KamoHacks%20%5B4.0.4%5D.ipa",
           "size": 62575296,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: libgrandsummonersanimerpg\n• Extensions: 1 (NotificationService) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGrand Summoners is an anime RPG where you summon heroes and battle through story quests. This build adds an iGameGod overlay for memory editing…"
+          "localizedDescription": "• Tweaks: libgrandsummonersanimerpg\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGrand Summoners is an anime RPG where you summon heroes and battle through story quests. This build adds an iGameGod overlay for memory editing…"
         }
       ],
       "version": "4.0.4",
       "versionDate": "2026-10-18",
-      "versionDescription": "• Tweaks: libgrandsummonersanimerpg\n• Extensions: 1 (NotificationService) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGrand Summoners is an anime RPG where you summon heroes and battle through story quests. This build adds an iGameGod overlay for memory editing…",
+      "versionDescription": "• Tweaks: libgrandsummonersanimerpg\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGrand Summoners is an anime RPG where you summon heroes and battle through story quests. This build adds an iGameGod overlay for memory editing…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16811-Grand%20Summoners%20-%20KamoHacks%20%5B4.0.4%5D.ipa",
       "size": 62575296,
       "minOSVersion": "10.0",
@@ -4226,7 +4226,7 @@
       "bundleID": "com.pocketgems.dragon",
       "developerName": "@kamohacks",
       "subtitle": "Tweaks: iGameGod",
-      "localizedDescription": "• Tweaks: libwardragons\n• Extensions: 1 (iMessageExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWar Dragons is a strategy game where you command dragons in battle. This build adds an iGameGod overlay for memory editing, speed control and touch recording, plus cheats for unlimited ammo, instant skills, invincibility and instant incubation.",
+      "localizedDescription": "• Tweaks: libwardragons\n• Extensions: iMessage · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWar Dragons is a strategy game where you command dragons in battle. This build adds an iGameGod overlay for memory editing, speed control and touch recording, plus cheats for unlimited ammo, instant skills, invincibility and instant incubation.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/16797.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/16797.png",
       "tintColor": "000000",
@@ -4238,12 +4238,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16797-War%20Dragons%20-%20KamoHacks%20%5B9.80%5D.ipa",
           "size": 103514646,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: libwardragons\n• Extensions: 1 (iMessageExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWar Dragons is a strategy game where you command dragons in battle. This build adds an iGameGod overlay for memory editing, speed control and touch…"
+          "localizedDescription": "• Tweaks: libwardragons\n• Extensions: iMessage · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWar Dragons is a strategy game where you command dragons in battle. This build adds an iGameGod overlay for memory editing, speed control and touch…"
         }
       ],
       "version": "9.80",
       "versionDate": "2026-10-16",
-      "versionDescription": "• Tweaks: libwardragons\n• Extensions: 1 (iMessageExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWar Dragons is a strategy game where you command dragons in battle. This build adds an iGameGod overlay for memory editing, speed control and touch…",
+      "versionDescription": "• Tweaks: libwardragons\n• Extensions: iMessage · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWar Dragons is a strategy game where you command dragons in battle. This build adds an iGameGod overlay for memory editing, speed control and touch…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16797-War%20Dragons%20-%20KamoHacks%20%5B9.80%5D.ipa",
       "size": 103514646,
       "minOSVersion": "10.0",
@@ -4316,7 +4316,7 @@
       "bundleID": "com.t4mag0.vidgrab",
       "developerName": "@kamohacks",
       "subtitle": "VidGrab downloads videos from YouTube and many other sites at up to 4K, extracts MP3 or M4A audio, and grabs whole playlists or channels. It plays…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (VGShare) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nVidGrab downloads videos from YouTube and many other sites at up to 4K, extracts MP3 or M4A audio, and grabs whole playlists or channels. It plays videos with picture-in-picture and background audio, blocks ads in its browser, and hides private videos behind a passcode or Face ID vault.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Share · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nVidGrab downloads videos from YouTube and many other sites at up to 4K, extracts MP3 or M4A audio, and grabs whole playlists or channels. It plays videos with picture-in-picture and background audio, blocks ads in its browser, and hides private videos behind a passcode or Face ID vault.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/16786.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/16786.png",
       "tintColor": "000000",
@@ -4328,12 +4328,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16786-VidGrab%20-%20KamoHacks%20%5B1.3.6c%5D.ipa",
           "size": 32666994,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (VGShare) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nVidGrab downloads videos from YouTube and many other sites at up to 4K, extracts MP3 or M4A audio, and grabs whole playlists or channels. It plays…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Share · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nVidGrab downloads videos from YouTube and many other sites at up to 4K, extracts MP3 or M4A audio, and grabs whole playlists or channels. It plays…"
         }
       ],
       "version": "1.3.6c",
       "versionDate": "2026-10-15",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (VGShare) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nVidGrab downloads videos from YouTube and many other sites at up to 4K, extracts MP3 or M4A audio, and grabs whole playlists or channels. It plays…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Share · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nVidGrab downloads videos from YouTube and many other sites at up to 4K, extracts MP3 or M4A audio, and grabs whole playlists or channels. It plays…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16786-VidGrab%20-%20KamoHacks%20%5B1.3.6c%5D.ipa",
       "size": 32666994,
       "minOSVersion": "10.0",
@@ -4436,7 +4436,7 @@
       "bundleID": "com.fomas.wallpaperapp",
       "developerName": "@kamohacks",
       "subtitle": "Wallpapers is an app for browsing HD and 4K wallpapers, live wallpapers, widgets and themes for your iPhone. This build unlocks the premium…",
-      "localizedDescription": "• Tweaks: WallpapersPremium\n• Extensions: 2 (Wallpapers Stickers, Wallpapers WidgetsExtension) · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWallpapers is an app for browsing HD and 4K wallpapers, live wallpapers, widgets and themes for your iPhone. This build unlocks the premium features, though the unlock can take a few seconds to kick in, so just dismiss the purchase popup if it appears.",
+      "localizedDescription": "• Tweaks: WallpapersPremium\n• Extensions: Widget, iMessage · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWallpapers is an app for browsing HD and 4K wallpapers, live wallpapers, widgets and themes for your iPhone. This build unlocks the premium features, though the unlock can take a few seconds to kick in, so just dismiss the purchase popup if it appears.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/16758.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/16758.png",
       "tintColor": "000000",
@@ -4448,12 +4448,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16758-Wallpapers%20-%20KamoHacks%20%5B3.8.1%5D.ipa",
           "size": 98282135,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: WallpapersPremium\n• Extensions: 2 (Wallpapers Stickers, Wallpapers WidgetsExtension) · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWallpapers is an app for browsing HD and 4K wallpapers, live wallpapers, widgets and themes for your iPhone. This build unlocks the premium…"
+          "localizedDescription": "• Tweaks: WallpapersPremium\n• Extensions: Widget, iMessage · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWallpapers is an app for browsing HD and 4K wallpapers, live wallpapers, widgets and themes for your iPhone. This build unlocks the premium…"
         }
       ],
       "version": "3.8.1",
       "versionDate": "2026-10-12",
-      "versionDescription": "• Tweaks: WallpapersPremium\n• Extensions: 2 (Wallpapers Stickers, Wallpapers WidgetsExtension) · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWallpapers is an app for browsing HD and 4K wallpapers, live wallpapers, widgets and themes for your iPhone. This build unlocks the premium…",
+      "versionDescription": "• Tweaks: WallpapersPremium\n• Extensions: Widget, iMessage · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWallpapers is an app for browsing HD and 4K wallpapers, live wallpapers, widgets and themes for your iPhone. This build unlocks the premium…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16758-Wallpapers%20-%20KamoHacks%20%5B3.8.1%5D.ipa",
       "size": 98282135,
       "minOSVersion": "10.0",
@@ -4466,7 +4466,7 @@
       "bundleID": "com.kyragames.AestheticSadWallppapers",
       "developerName": "@kamohacks",
       "subtitle": "Wallpics is a wallpaper app for live backgrounds, DIY wallpaper creation, charging animations, and photo widgets. This build unlocks the Pro…",
-      "localizedDescription": "• Tweaks: WallpicsPro\n• Extensions: 2 (WallpicsNotificationService, WallpicsWidgetExtension) · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWallpics is a wallpaper app for live backgrounds, DIY wallpaper creation, charging animations, and photo widgets. This build unlocks the Pro features, though the unlock can take a few seconds, so dismiss the purchase popup if it appears.",
+      "localizedDescription": "• Tweaks: WallpicsPro\n• Extensions: Widget, Notifications · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWallpics is a wallpaper app for live backgrounds, DIY wallpaper creation, charging animations, and photo widgets. This build unlocks the Pro features, though the unlock can take a few seconds, so dismiss the purchase popup if it appears.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/16759.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/16759.png",
       "tintColor": "000000",
@@ -4478,12 +4478,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16759-Wallpics%20-%20KamoHacks%20%5B4.1.5%5D.ipa",
           "size": 165717582,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: WallpicsPro\n• Extensions: 2 (WallpicsNotificationService, WallpicsWidgetExtension) · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWallpics is a wallpaper app for live backgrounds, DIY wallpaper creation, charging animations, and photo widgets. This build unlocks the Pro…"
+          "localizedDescription": "• Tweaks: WallpicsPro\n• Extensions: Widget, Notifications · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWallpics is a wallpaper app for live backgrounds, DIY wallpaper creation, charging animations, and photo widgets. This build unlocks the Pro…"
         }
       ],
       "version": "4.1.5",
       "versionDate": "2026-10-12",
-      "versionDescription": "• Tweaks: WallpicsPro\n• Extensions: 2 (WallpicsNotificationService, WallpicsWidgetExtension) · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWallpics is a wallpaper app for live backgrounds, DIY wallpaper creation, charging animations, and photo widgets. This build unlocks the Pro…",
+      "versionDescription": "• Tweaks: WallpicsPro\n• Extensions: Widget, Notifications · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWallpics is a wallpaper app for live backgrounds, DIY wallpaper creation, charging animations, and photo widgets. This build unlocks the Pro…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16759-Wallpics%20-%20KamoHacks%20%5B4.1.5%5D.ipa",
       "size": 165717582,
       "minOSVersion": "10.0",
@@ -4886,7 +4886,7 @@
       "bundleID": "monster.country.idle",
       "developerName": "@kamohacks",
       "subtitle": "Tweaks: iGameGod",
-      "localizedDescription": "• Tweaks: MonsterCountryIdleTycoon\n• Extensions: 1 (Unity-iPhone-Stickers) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMonster Country Idle is an idle tycoon game where you build a spooky town run by monster shopkeepers, recruit oddball staff and automate shops to grow your empire. This build adds iGameGod, an overlay toolkit for editing game memory, locking values, changing game speed and recording touches.",
+      "localizedDescription": "• Tweaks: MonsterCountryIdleTycoon\n• Extensions: iMessage · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMonster Country Idle is an idle tycoon game where you build a spooky town run by monster shopkeepers, recruit oddball staff and automate shops to grow your empire. This build adds iGameGod, an overlay toolkit for editing game memory, locking values, changing game speed and recording touches.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/16691.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/16691.png",
       "tintColor": "000000",
@@ -4898,12 +4898,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16691-Monster%20Country%20Idle%20-%20KamoHacks%20%5B1.63.0%5D.ipa",
           "size": 155597208,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: MonsterCountryIdleTycoon\n• Extensions: 1 (Unity-iPhone-Stickers) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMonster Country Idle is an idle tycoon game where you build a spooky town run by monster shopkeepers, recruit oddball staff and automate shops to…"
+          "localizedDescription": "• Tweaks: MonsterCountryIdleTycoon\n• Extensions: iMessage · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMonster Country Idle is an idle tycoon game where you build a spooky town run by monster shopkeepers, recruit oddball staff and automate shops to…"
         }
       ],
       "version": "1.63.0",
       "versionDate": "2026-10-01",
-      "versionDescription": "• Tweaks: MonsterCountryIdleTycoon\n• Extensions: 1 (Unity-iPhone-Stickers) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMonster Country Idle is an idle tycoon game where you build a spooky town run by monster shopkeepers, recruit oddball staff and automate shops to…",
+      "versionDescription": "• Tweaks: MonsterCountryIdleTycoon\n• Extensions: iMessage · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMonster Country Idle is an idle tycoon game where you build a spooky town run by monster shopkeepers, recruit oddball staff and automate shops to…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16691-Monster%20Country%20Idle%20-%20KamoHacks%20%5B1.63.0%5D.ipa",
       "size": 155597208,
       "minOSVersion": "10.0",
@@ -5036,7 +5036,7 @@
       "bundleID": "com.alexanderwinn.TerraGenesis",
       "developerName": "@kamohacks",
       "subtitle": "Tweaks: iGameGod",
-      "localizedDescription": "• Tweaks: terragenesis-spacesettlers\n• Extensions: 1 (NotificationService) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTerraGenesis is a space colonization sim where you terraform dead planets into living worlds using real NASA science. This build unlocks unlimited currencies and all premium bundles, plus an iGameGod overlay for memory editing, speed control and touch recording.",
+      "localizedDescription": "• Tweaks: terragenesis-spacesettlers\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTerraGenesis is a space colonization sim where you terraform dead planets into living worlds using real NASA science. This build unlocks unlimited currencies and all premium bundles, plus an iGameGod overlay for memory editing, speed control and touch recording.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/16653.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/16653.png",
       "tintColor": "000000",
@@ -5048,12 +5048,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16653-TerraGenesis%20-%20KamoHacks%20%5B6.51%5D.ipa",
           "size": 214685949,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: terragenesis-spacesettlers\n• Extensions: 1 (NotificationService) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTerraGenesis is a space colonization sim where you terraform dead planets into living worlds using real NASA science. This build unlocks unlimited…"
+          "localizedDescription": "• Tweaks: terragenesis-spacesettlers\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTerraGenesis is a space colonization sim where you terraform dead planets into living worlds using real NASA science. This build unlocks unlimited…"
         }
       ],
       "version": "6.51",
       "versionDate": "2026-09-25",
-      "versionDescription": "• Tweaks: terragenesis-spacesettlers\n• Extensions: 1 (NotificationService) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTerraGenesis is a space colonization sim where you terraform dead planets into living worlds using real NASA science. This build unlocks unlimited…",
+      "versionDescription": "• Tweaks: terragenesis-spacesettlers\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTerraGenesis is a space colonization sim where you terraform dead planets into living worlds using real NASA science. This build unlocks unlimited…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16653-TerraGenesis%20-%20KamoHacks%20%5B6.51%5D.ipa",
       "size": 214685949,
       "minOSVersion": "10.0",
@@ -5186,7 +5186,7 @@
       "bundleID": "com.tinycorp.familyguy",
       "developerName": "@kamohacks",
       "subtitle": "Family Guy: The Quest for Stuff is a city-building game where you rebuild Quahog with Peter and the gang. This build unlocks free store purchases…",
-      "localizedDescription": "• Tweaks: libFamilyGuy\n• Extensions: 1 (stickers) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFamily Guy: The Quest for Stuff is a city-building game where you rebuild Quahog with Peter and the gang. This build unlocks free store purchases, free character action speed-ups, and free land clearing and rent skipping.",
+      "localizedDescription": "• Tweaks: libFamilyGuy\n• Extensions: iMessage · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFamily Guy: The Quest for Stuff is a city-building game where you rebuild Quahog with Peter and the gang. This build unlocks free store purchases, free character action speed-ups, and free land clearing and rent skipping.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/16635.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/16635.png",
       "tintColor": "000000",
@@ -5198,12 +5198,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16635-Family%20Guy%20-%20KamoHacks%20%5B8.3.1%5D.ipa",
           "size": 92213828,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: libFamilyGuy\n• Extensions: 1 (stickers) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFamily Guy: The Quest for Stuff is a city-building game where you rebuild Quahog with Peter and the gang. This build unlocks free store purchases…"
+          "localizedDescription": "• Tweaks: libFamilyGuy\n• Extensions: iMessage · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFamily Guy: The Quest for Stuff is a city-building game where you rebuild Quahog with Peter and the gang. This build unlocks free store purchases…"
         }
       ],
       "version": "8.3.1",
       "versionDate": "2026-09-24",
-      "versionDescription": "• Tweaks: libFamilyGuy\n• Extensions: 1 (stickers) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFamily Guy: The Quest for Stuff is a city-building game where you rebuild Quahog with Peter and the gang. This build unlocks free store purchases…",
+      "versionDescription": "• Tweaks: libFamilyGuy\n• Extensions: iMessage · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFamily Guy: The Quest for Stuff is a city-building game where you rebuild Quahog with Peter and the gang. This build unlocks free store purchases…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16635-Family%20Guy%20-%20KamoHacks%20%5B8.3.1%5D.ipa",
       "size": 92213828,
       "minOSVersion": "10.0",
@@ -5336,7 +5336,7 @@
       "bundleID": "com.gameinsight.airportcity",
       "developerName": "@kamohacks",
       "subtitle": "Tweaks: iGameGod",
-      "localizedDescription": "• Tweaks: AirportCity\n• Extensions: 2 (notification, widget) · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAirport City is a city-building game where you grow a small town into a metropolis by running an airport, building runways and hangars, and flying planes worldwide. This build adds iGameGod, an overlay toolkit for editing game memory, locking values, changing game speed, and recording touches.",
+      "localizedDescription": "• Tweaks: AirportCity\n• Extensions: Widget, Notifications · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAirport City is a city-building game where you grow a small town into a metropolis by running an airport, building runways and hangars, and flying planes worldwide. This build adds iGameGod, an overlay toolkit for editing game memory, locking values, changing game speed, and recording touches.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/16616.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/16616.png",
       "tintColor": "000000",
@@ -5348,12 +5348,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16616-Airport%20City%20-%20KamoHacks%20%5B8.51.00%5D.ipa",
           "size": 236251546,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: AirportCity\n• Extensions: 2 (notification, widget) · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAirport City is a city-building game where you grow a small town into a metropolis by running an airport, building runways and hangars, and flying…"
+          "localizedDescription": "• Tweaks: AirportCity\n• Extensions: Widget, Notifications · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAirport City is a city-building game where you grow a small town into a metropolis by running an airport, building runways and hangars, and flying…"
         }
       ],
       "version": "8.51.00",
       "versionDate": "2026-09-20",
-      "versionDescription": "• Tweaks: AirportCity\n• Extensions: 2 (notification, widget) · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAirport City is a city-building game where you grow a small town into a metropolis by running an airport, building runways and hangars, and flying…",
+      "versionDescription": "• Tweaks: AirportCity\n• Extensions: Widget, Notifications · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAirport City is a city-building game where you grow a small town into a metropolis by running an airport, building runways and hangars, and flying…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16616-Airport%20City%20-%20KamoHacks%20%5B8.51.00%5D.ipa",
       "size": 236251546,
       "minOSVersion": "10.0",
@@ -5576,7 +5576,7 @@
       "bundleID": "com.playstudios.tetrisblockparty",
       "developerName": "@kamohacks",
       "subtitle": "Tweaks: iGameGod",
-      "localizedDescription": "• Tweaks: libtetrisblockparty\n• Extensions: 1 (KinoaNotificationServiceExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTetris Block Party is a real-time multiplayer block puzzle game. This build freezes coins and energy so neither depletes, and adds an iGameGod overlay for memory editing, speed control and touch recording. Skip the tutorial and avoid abusing the freezes, as bans are untested.",
+      "localizedDescription": "• Tweaks: libtetrisblockparty\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTetris Block Party is a real-time multiplayer block puzzle game. This build freezes coins and energy so neither depletes, and adds an iGameGod overlay for memory editing, speed control and touch recording. Skip the tutorial and avoid abusing the freezes, as bans are untested.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/16589.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/16589.png",
       "tintColor": "000000",
@@ -5588,12 +5588,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16589-Tetris%20Block%20Party%20-%20KamoHacks%20%5B1.10.0%5D.ipa",
           "size": 191193723,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: libtetrisblockparty\n• Extensions: 1 (KinoaNotificationServiceExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTetris Block Party is a real-time multiplayer block puzzle game. This build freezes coins and energy so neither depletes, and adds an iGameGod…"
+          "localizedDescription": "• Tweaks: libtetrisblockparty\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTetris Block Party is a real-time multiplayer block puzzle game. This build freezes coins and energy so neither depletes, and adds an iGameGod…"
         }
       ],
       "version": "1.10.0",
       "versionDate": "2026-09-17",
-      "versionDescription": "• Tweaks: libtetrisblockparty\n• Extensions: 1 (KinoaNotificationServiceExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTetris Block Party is a real-time multiplayer block puzzle game. This build freezes coins and energy so neither depletes, and adds an iGameGod…",
+      "versionDescription": "• Tweaks: libtetrisblockparty\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTetris Block Party is a real-time multiplayer block puzzle game. This build freezes coins and energy so neither depletes, and adds an iGameGod…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16589-Tetris%20Block%20Party%20-%20KamoHacks%20%5B1.10.0%5D.ipa",
       "size": 191193723,
       "minOSVersion": "10.0",
@@ -6236,7 +6236,7 @@
       "bundleID": "com.tensquaregames.letsfish2",
       "developerName": "@kamohacks",
       "subtitle": "Tweaks: iGameGod",
-      "localizedDescription": "• Tweaks: libFishingClash\n• Extensions: 1 (OneSignalNotificationServiceExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFishing Clash is a 3D fishing simulator where you travel to real-world fisheries, catch hundreds of species and duel other anglers in real-time PvP. This build adds cheats that keep your combo active, center the line and stop it from breaking, plus an iGameGod overlay for memory editing and speed control.",
+      "localizedDescription": "• Tweaks: libFishingClash\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFishing Clash is a 3D fishing simulator where you travel to real-world fisheries, catch hundreds of species and duel other anglers in real-time PvP. This build adds cheats that keep your combo active, center the line and stop it from breaking, plus an iGameGod overlay for memory editing and speed control.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/16473.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/16473.png",
       "tintColor": "000000",
@@ -6248,12 +6248,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16473-Fishing%20Clash%20-%20KamoHacks%20%5B1.0.492%5D.ipa",
           "size": 186906243,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: libFishingClash\n• Extensions: 1 (OneSignalNotificationServiceExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFishing Clash is a 3D fishing simulator where you travel to real-world fisheries, catch hundreds of species and duel other anglers in real-time PvP…"
+          "localizedDescription": "• Tweaks: libFishingClash\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFishing Clash is a 3D fishing simulator where you travel to real-world fisheries, catch hundreds of species and duel other anglers in real-time PvP…"
         }
       ],
       "version": "1.0.492",
       "versionDate": "2026-08-27",
-      "versionDescription": "• Tweaks: libFishingClash\n• Extensions: 1 (OneSignalNotificationServiceExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFishing Clash is a 3D fishing simulator where you travel to real-world fisheries, catch hundreds of species and duel other anglers in real-time PvP…",
+      "versionDescription": "• Tweaks: libFishingClash\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFishing Clash is a 3D fishing simulator where you travel to real-world fisheries, catch hundreds of species and duel other anglers in real-time PvP…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16473-Fishing%20Clash%20-%20KamoHacks%20%5B1.0.492%5D.ipa",
       "size": 186906243,
       "minOSVersion": "10.0",
@@ -6416,7 +6416,7 @@
       "bundleID": "com.troll.GuardianHunter",
       "developerName": "@kamohacks",
       "subtitle": "Tweaks: iGameGod",
-      "localizedDescription": "• Tweaks: guardianhunter\n• Extensions: 1 (OneSignalNotificationServiceExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGuardian Hunter is a fast-paced action RPG where you build a team of Guardians and battle through stages. This build adds cheat multipliers for damage, defense, attack speed and move speed, plus frozen mana and no skill cooldowns, with iGameGod available as an overlay for memory editing.",
+      "localizedDescription": "• Tweaks: guardianhunter\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGuardian Hunter is a fast-paced action RPG where you build a team of Guardians and battle through stages. This build adds cheat multipliers for damage, defense, attack speed and move speed, plus frozen mana and no skill cooldowns, with iGameGod available as an overlay for memory editing.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/16412.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/16412.png",
       "tintColor": "000000",
@@ -6428,12 +6428,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16412-GuardianHunter%20-%20KamoHacks%20%5B16.1.9%5D.ipa",
           "size": 68860656,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: guardianhunter\n• Extensions: 1 (OneSignalNotificationServiceExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGuardian Hunter is a fast-paced action RPG where you build a team of Guardians and battle through stages. This build adds cheat multipliers for…"
+          "localizedDescription": "• Tweaks: guardianhunter\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGuardian Hunter is a fast-paced action RPG where you build a team of Guardians and battle through stages. This build adds cheat multipliers for…"
         }
       ],
       "version": "16.1.9",
       "versionDate": "2026-08-16",
-      "versionDescription": "• Tweaks: guardianhunter\n• Extensions: 1 (OneSignalNotificationServiceExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGuardian Hunter is a fast-paced action RPG where you build a team of Guardians and battle through stages. This build adds cheat multipliers for…",
+      "versionDescription": "• Tweaks: guardianhunter\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGuardian Hunter is a fast-paced action RPG where you build a team of Guardians and battle through stages. This build adds cheat multipliers for…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16412-GuardianHunter%20-%20KamoHacks%20%5B16.1.9%5D.ipa",
       "size": 68860656,
       "minOSVersion": "10.0",
@@ -6476,7 +6476,7 @@
       "bundleID": "net.gameduo.vg",
       "developerName": "@kamohacks",
       "subtitle": "Tweaks: iGameGod",
-      "localizedDescription": "• Tweaks: SuperHeavyIronTank\n• Extensions: 1 (notificationservice) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSuper Heavy Iron Tank is a tank combat game where you fight through levels and upgrade your vehicle. This build adds an iGameGod overlay for memory editing, speed control and touch recording, plus damage and XP multipliers and a God Mode option.",
+      "localizedDescription": "• Tweaks: SuperHeavyIronTank\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSuper Heavy Iron Tank is a tank combat game where you fight through levels and upgrade your vehicle. This build adds an iGameGod overlay for memory editing, speed control and touch recording, plus damage and XP multipliers and a God Mode option.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/16408.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/16408.png",
       "tintColor": "000000",
@@ -6488,12 +6488,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16408-Super%20Heavy%20Iron%20Tank%20-%20KamoHacks%20%5B1.1.16%5D.ipa",
           "size": 158758009,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: SuperHeavyIronTank\n• Extensions: 1 (notificationservice) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSuper Heavy Iron Tank is a tank combat game where you fight through levels and upgrade your vehicle. This build adds an iGameGod overlay for memory…"
+          "localizedDescription": "• Tweaks: SuperHeavyIronTank\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSuper Heavy Iron Tank is a tank combat game where you fight through levels and upgrade your vehicle. This build adds an iGameGod overlay for memory…"
         }
       ],
       "version": "1.1.16",
       "versionDate": "2026-08-12",
-      "versionDescription": "• Tweaks: SuperHeavyIronTank\n• Extensions: 1 (notificationservice) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSuper Heavy Iron Tank is a tank combat game where you fight through levels and upgrade your vehicle. This build adds an iGameGod overlay for memory…",
+      "versionDescription": "• Tweaks: SuperHeavyIronTank\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSuper Heavy Iron Tank is a tank combat game where you fight through levels and upgrade your vehicle. This build adds an iGameGod overlay for memory…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16408-Super%20Heavy%20Iron%20Tank%20-%20KamoHacks%20%5B1.1.16%5D.ipa",
       "size": 158758009,
       "minOSVersion": "10.0",
@@ -7046,7 +7046,7 @@
       "bundleID": "com.crimsonpine.april",
       "developerName": "@kamohacks",
       "subtitle": "Tweaks: iGameGod",
-      "localizedDescription": "• Tweaks: April\n• Extensions: 2 (April Stickers, AprilRichNotification) · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nApril Coloring is a paint by number app where you color with swipes instead of taps, unlocking new paintings as you level up. This build unlocks premium and gives you infinite coins, with iGameGod available as an overlay for memory editing and speed control.",
+      "localizedDescription": "• Tweaks: April\n• Extensions: Notifications, iMessage · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nApril Coloring is a paint by number app where you color with swipes instead of taps, unlocking new paintings as you level up. This build unlocks premium and gives you infinite coins, with iGameGod available as an overlay for memory editing and speed control.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/16284.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/16284.png",
       "tintColor": "000000",
@@ -7058,12 +7058,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16284-April%20Coloring%20-%20KamoHacks%20%5B3.56.0%5D.ipa",
           "size": 141337731,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: April\n• Extensions: 2 (April Stickers, AprilRichNotification) · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nApril Coloring is a paint by number app where you color with swipes instead of taps, unlocking new paintings as you level up. This build unlocks…"
+          "localizedDescription": "• Tweaks: April\n• Extensions: Notifications, iMessage · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nApril Coloring is a paint by number app where you color with swipes instead of taps, unlocking new paintings as you level up. This build unlocks…"
         }
       ],
       "version": "3.56.0",
       "versionDate": "2026-07-15",
-      "versionDescription": "• Tweaks: April\n• Extensions: 2 (April Stickers, AprilRichNotification) · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nApril Coloring is a paint by number app where you color with swipes instead of taps, unlocking new paintings as you level up. This build unlocks…",
+      "versionDescription": "• Tweaks: April\n• Extensions: Notifications, iMessage · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nApril Coloring is a paint by number app where you color with swipes instead of taps, unlocking new paintings as you level up. This build unlocks…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16284-April%20Coloring%20-%20KamoHacks%20%5B3.56.0%5D.ipa",
       "size": 141337731,
       "minOSVersion": "10.0",
@@ -7376,7 +7376,7 @@
       "bundleID": "com.MallatEntertainment.UltimateXI",
       "developerName": "@kamohacks",
       "subtitle": "Tweaks: iGameGod",
-      "localizedDescription": "• Tweaks: ultimatexi\n• Extensions: 1 (notificationservice) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUltimate XI is a football club management game where you build a squad from unknown players and train them into stars. This build adds an iGameGod overlay with memory editing, speed control and touch recording, plus unlimited coins and gems that increase instead of decrease.",
+      "localizedDescription": "• Tweaks: ultimatexi\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUltimate XI is a football club management game where you build a squad from unknown players and train them into stars. This build adds an iGameGod overlay with memory editing, speed control and touch recording, plus unlimited coins and gems that increase instead of decrease.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/16197.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/16197.png",
       "tintColor": "000000",
@@ -7388,12 +7388,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16197-Ultimate%20XI%20-%20KamoHacks%20%5B1.0.3%5D.ipa",
           "size": 76950731,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: ultimatexi\n• Extensions: 1 (notificationservice) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUltimate XI is a football club management game where you build a squad from unknown players and train them into stars. This build adds an iGameGod…"
+          "localizedDescription": "• Tweaks: ultimatexi\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUltimate XI is a football club management game where you build a squad from unknown players and train them into stars. This build adds an iGameGod…"
         }
       ],
       "version": "1.0.3",
       "versionDate": "2026-06-24",
-      "versionDescription": "• Tweaks: ultimatexi\n• Extensions: 1 (notificationservice) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUltimate XI is a football club management game where you build a squad from unknown players and train them into stars. This build adds an iGameGod…",
+      "versionDescription": "• Tweaks: ultimatexi\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUltimate XI is a football club management game where you build a squad from unknown players and train them into stars. This build adds an iGameGod…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16197-Ultimate%20XI%20-%20KamoHacks%20%5B1.0.3%5D.ipa",
       "size": 76950731,
       "minOSVersion": "10.0",
@@ -7406,7 +7406,7 @@
       "bundleID": "com.ohbibi.sup",
       "developerName": "@kamohacks",
       "subtitle": "Tweaks: iGameGod",
-      "localizedDescription": "• Tweaks: SUPMultiplayerRacing\n• Extensions: 1 (OneSignalNotificationServiceExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSUP is a multiplayer racing game where you race other players in short, stunt-filled sprints. This build unlocks unlimited nitro and enables VIP, and includes an iGameGod overlay for memory editing, speed control and touch recording.",
+      "localizedDescription": "• Tweaks: SUPMultiplayerRacing\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSUP is a multiplayer racing game where you race other players in short, stunt-filled sprints. This build unlocks unlimited nitro and enables VIP, and includes an iGameGod overlay for memory editing, speed control and touch recording.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/16198.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/16198.png",
       "tintColor": "000000",
@@ -7418,12 +7418,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16198-SUP%20-%20KamoHacks%20%5B2.4.0%5D.ipa",
           "size": 197739161,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: SUPMultiplayerRacing\n• Extensions: 1 (OneSignalNotificationServiceExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSUP is a multiplayer racing game where you race other players in short, stunt-filled sprints. This build unlocks unlimited nitro and enables VIP…"
+          "localizedDescription": "• Tweaks: SUPMultiplayerRacing\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSUP is a multiplayer racing game where you race other players in short, stunt-filled sprints. This build unlocks unlimited nitro and enables VIP…"
         }
       ],
       "version": "2.4.0",
       "versionDate": "2026-06-24",
-      "versionDescription": "• Tweaks: SUPMultiplayerRacing\n• Extensions: 1 (OneSignalNotificationServiceExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSUP is a multiplayer racing game where you race other players in short, stunt-filled sprints. This build unlocks unlimited nitro and enables VIP…",
+      "versionDescription": "• Tweaks: SUPMultiplayerRacing\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSUP is a multiplayer racing game where you race other players in short, stunt-filled sprints. This build unlocks unlimited nitro and enables VIP…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16198-SUP%20-%20KamoHacks%20%5B2.4.0%5D.ipa",
       "size": 197739161,
       "minOSVersion": "10.0",
@@ -7616,7 +7616,7 @@
       "bundleID": "com.playrix.fishdom-freeplay",
       "developerName": "@kamohacks",
       "subtitle": "Tweaks: iGameGod",
-      "localizedDescription": "• Tweaks: libFishdom\n• Extensions: 2 (Fishdom_Notifications, Fishdom_Stickers) · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFishdom is a match-3 puzzle game where you clear levels to decorate aquariums. This build uses iGameGod for memory editing, speed control and touch recording, plus infinite moves, boosters and lives. Reach level 31 first, and turn off infinite moves if a level gets stuck.",
+      "localizedDescription": "• Tweaks: libFishdom\n• Extensions: Notifications, iMessage · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFishdom is a match-3 puzzle game where you clear levels to decorate aquariums. This build uses iGameGod for memory editing, speed control and touch recording, plus infinite moves, boosters and lives. Reach level 31 first, and turn off infinite moves if a level gets stuck.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/16078.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/16078.png",
       "tintColor": "000000",
@@ -7628,12 +7628,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16078-Fishdom%20-%20KamoHacks%20%5B9.8.3%5D.ipa",
           "size": 201864327,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: libFishdom\n• Extensions: 2 (Fishdom_Notifications, Fishdom_Stickers) · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFishdom is a match-3 puzzle game where you clear levels to decorate aquariums. This build uses iGameGod for memory editing, speed control and touch…"
+          "localizedDescription": "• Tweaks: libFishdom\n• Extensions: Notifications, iMessage · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFishdom is a match-3 puzzle game where you clear levels to decorate aquariums. This build uses iGameGod for memory editing, speed control and touch…"
         }
       ],
       "version": "9.8.3",
       "versionDate": "2026-05-26",
-      "versionDescription": "• Tweaks: libFishdom\n• Extensions: 2 (Fishdom_Notifications, Fishdom_Stickers) · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFishdom is a match-3 puzzle game where you clear levels to decorate aquariums. This build uses iGameGod for memory editing, speed control and touch…",
+      "versionDescription": "• Tweaks: libFishdom\n• Extensions: Notifications, iMessage · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFishdom is a match-3 puzzle game where you clear levels to decorate aquariums. This build uses iGameGod for memory editing, speed control and touch…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/16078-Fishdom%20-%20KamoHacks%20%5B9.8.3%5D.ipa",
       "size": 201864327,
       "minOSVersion": "10.0",
@@ -8246,7 +8246,7 @@
       "bundleID": "com.midasplayer.apps.candycrushsaga",
       "developerName": "@kamohacks",
       "subtitle": "Tweaks: iGameGod",
-      "localizedDescription": "• Tweaks: CandyCrushSaga\n• Extensions: 1 (braze-rich-media-service) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCandy Crush Saga is King's match-3 puzzler where you swap candies to clear jelly, toffees and jam across thousands of levels. This build adds iGameGod, an overlay toolkit for editing game memory, locking values, changing game speed and recording touches.",
+      "localizedDescription": "• Tweaks: CandyCrushSaga\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCandy Crush Saga is King's match-3 puzzler where you swap candies to clear jelly, toffees and jam across thousands of levels. This build adds iGameGod, an overlay toolkit for editing game memory, locking values, changing game speed and recording touches.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/15921.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/15921.png",
       "tintColor": "000000",
@@ -8258,12 +8258,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/15921-Candy%20Crush%20Saga%20-%20KamoHacks%20%5B1.324.3%5D.ipa",
           "size": 120245919,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: CandyCrushSaga\n• Extensions: 1 (braze-rich-media-service) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCandy Crush Saga is King's match-3 puzzler where you swap candies to clear jelly, toffees and jam across thousands of levels. This build adds…"
+          "localizedDescription": "• Tweaks: CandyCrushSaga\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCandy Crush Saga is King's match-3 puzzler where you swap candies to clear jelly, toffees and jam across thousands of levels. This build adds…"
         }
       ],
       "version": "1.324.3",
       "versionDate": "2026-04-08",
-      "versionDescription": "• Tweaks: CandyCrushSaga\n• Extensions: 1 (braze-rich-media-service) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCandy Crush Saga is King's match-3 puzzler where you swap candies to clear jelly, toffees and jam across thousands of levels. This build adds…",
+      "versionDescription": "• Tweaks: CandyCrushSaga\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCandy Crush Saga is King's match-3 puzzler where you swap candies to clear jelly, toffees and jam across thousands of levels. This build adds…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/15921-Candy%20Crush%20Saga%20-%20KamoHacks%20%5B1.324.3%5D.ipa",
       "size": 120245919,
       "minOSVersion": "10.0",
@@ -8546,7 +8546,7 @@
       "bundleID": "com.netmarble.nanatsunotaizai",
       "developerName": "@kamohacks",
       "subtitle": "Seven Deadly Sins: Grand Cross is a 3D anime adventure RPG built around turn-based battles and card-based skills. This modified build adds cheat…",
-      "localizedDescription": "• Tweaks: 7SinsJP\n• Extensions: 1 (NotificationService_グラクロ) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSeven Deadly Sins: Grand Cross is a 3D anime adventure RPG built around turn-based battles and card-based skills. This modified build adds cheat options including damage and defense multipliers, god mode, one hit kill, auto win, auto play, and max cards.",
+      "localizedDescription": "• Tweaks: 7SinsJP\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSeven Deadly Sins: Grand Cross is a 3D anime adventure RPG built around turn-based battles and card-based skills. This modified build adds cheat options including damage and defense multipliers, god mode, one hit kill, auto win, auto play, and max cards.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/15863.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/15863.png",
       "tintColor": "000000",
@@ -8558,12 +8558,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/15863-%E3%82%AF%E3%82%99%E3%83%A9%E3%82%AF%E3%83%AD%20-%20KamoHacks%20%5B2.98.1%5D.ipa",
           "size": 165017114,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: 7SinsJP\n• Extensions: 1 (NotificationService_グラクロ) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSeven Deadly Sins: Grand Cross is a 3D anime adventure RPG built around turn-based battles and card-based skills. This modified build adds cheat…"
+          "localizedDescription": "• Tweaks: 7SinsJP\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSeven Deadly Sins: Grand Cross is a 3D anime adventure RPG built around turn-based battles and card-based skills. This modified build adds cheat…"
         }
       ],
       "version": "2.98.1",
       "versionDate": "2026-03-26",
-      "versionDescription": "• Tweaks: 7SinsJP\n• Extensions: 1 (NotificationService_グラクロ) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSeven Deadly Sins: Grand Cross is a 3D anime adventure RPG built around turn-based battles and card-based skills. This modified build adds cheat…",
+      "versionDescription": "• Tweaks: 7SinsJP\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSeven Deadly Sins: Grand Cross is a 3D anime adventure RPG built around turn-based battles and card-based skills. This modified build adds cheat…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/15863-%E3%82%AF%E3%82%99%E3%83%A9%E3%82%AF%E3%83%AD%20-%20KamoHacks%20%5B2.98.1%5D.ipa",
       "size": 165017114,
       "minOSVersion": "10.0",
@@ -8756,7 +8756,7 @@
       "bundleID": "com.pakdata.QuranMajeed",
       "developerName": "@kamohacks",
       "subtitle": "QuranMajeed is a Quran reading app with recitations, translations and prayer tools, used by millions worldwide. This build unlocks the paid premium…",
-      "localizedDescription": "• Tweaks: QuranMajeed1, QuranMajeed2\n• Extensions: 4 (QuranMajeed HomeWidgetExtension, QuranMajeed NotificationService, QuranMajeed PrayerTimes Widget…) · uses 5 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nQuranMajeed is a Quran reading app with recitations, translations and prayer tools, used by millions worldwide. This build unlocks the paid premium features without a purchase.",
+      "localizedDescription": "• Tweaks: QuranMajeed1, QuranMajeed2\n• Extensions: 2 widgets, Notifications, iMessage · uses 5 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nQuranMajeed is a Quran reading app with recitations, translations and prayer tools, used by millions worldwide. This build unlocks the paid premium features without a purchase.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/15828.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/15828.png",
       "tintColor": "000000",
@@ -8768,12 +8768,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/15828-QuranMajeed%20-%20KamoHacks%20%5B11.5.1%5D.ipa",
           "size": 50498916,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: QuranMajeed1, QuranMajeed2\n• Extensions: 4 (QuranMajeed HomeWidgetExtension, QuranMajeed NotificationService, QuranMajeed PrayerTimes Widget…) · uses 5 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nQuranMajeed is a Quran reading app with recitations, translations and prayer tools, used by millions worldwide. This build unlocks the paid premium…"
+          "localizedDescription": "• Tweaks: QuranMajeed1, QuranMajeed2\n• Extensions: 2 widgets, Notifications, iMessage · uses 5 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nQuranMajeed is a Quran reading app with recitations, translations and prayer tools, used by millions worldwide. This build unlocks the paid premium…"
         }
       ],
       "version": "11.5.1",
       "versionDate": "2026-03-17",
-      "versionDescription": "• Tweaks: QuranMajeed1, QuranMajeed2\n• Extensions: 4 (QuranMajeed HomeWidgetExtension, QuranMajeed NotificationService, QuranMajeed PrayerTimes Widget…) · uses 5 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nQuranMajeed is a Quran reading app with recitations, translations and prayer tools, used by millions worldwide. This build unlocks the paid premium…",
+      "versionDescription": "• Tweaks: QuranMajeed1, QuranMajeed2\n• Extensions: 2 widgets, Notifications, iMessage · uses 5 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nQuranMajeed is a Quran reading app with recitations, translations and prayer tools, used by millions worldwide. This build unlocks the paid premium…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/15828-QuranMajeed%20-%20KamoHacks%20%5B11.5.1%5D.ipa",
       "size": 50498916,
       "minOSVersion": "10.0",
@@ -10196,7 +10196,7 @@
       "bundleID": "com.vincentb.MobControl",
       "developerName": "@kamohacks",
       "subtitle": "Mob Control is a tower defense game where you grow a mob, deploy Champions, and smash enemy bases. This build gives you unlimited coins, Skip'Its…",
-      "localizedDescription": "• Tweaks: MobControl\n• Extensions: 1 (OneSignalNotificationServiceExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMob Control is a tower defense game where you grow a mob, deploy Champions, and smash enemy bases. This build gives you unlimited coins, Skip'Its, bricks and cards, plus no card requirements, though stars still need to be earned.",
+      "localizedDescription": "• Tweaks: MobControl\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMob Control is a tower defense game where you grow a mob, deploy Champions, and smash enemy bases. This build gives you unlimited coins, Skip'Its, bricks and cards, plus no card requirements, though stars still need to be earned.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/15612.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/15612.png",
       "tintColor": "000000",
@@ -10208,12 +10208,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/15612-Mob%20Control%20-%20KamoHacks%20%5B3.12.0%5D.ipa",
           "size": 210102184,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: MobControl\n• Extensions: 1 (OneSignalNotificationServiceExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMob Control is a tower defense game where you grow a mob, deploy Champions, and smash enemy bases. This build gives you unlimited coins, Skip'Its…"
+          "localizedDescription": "• Tweaks: MobControl\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMob Control is a tower defense game where you grow a mob, deploy Champions, and smash enemy bases. This build gives you unlimited coins, Skip'Its…"
         }
       ],
       "version": "3.12.0",
       "versionDate": "2026-02-11",
-      "versionDescription": "• Tweaks: MobControl\n• Extensions: 1 (OneSignalNotificationServiceExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMob Control is a tower defense game where you grow a mob, deploy Champions, and smash enemy bases. This build gives you unlimited coins, Skip'Its…",
+      "versionDescription": "• Tweaks: MobControl\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMob Control is a tower defense game where you grow a mob, deploy Champions, and smash enemy bases. This build gives you unlimited coins, Skip'Its…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/15612-Mob%20Control%20-%20KamoHacks%20%5B3.12.0%5D.ipa",
       "size": 210102184,
       "minOSVersion": "10.0",
@@ -10256,7 +10256,7 @@
       "bundleID": "com.kanoapps.bz",
       "developerName": "@kamohacks",
       "subtitle": "Idle Distiller is an idle tycoon game where you brew beer, distill spirits and grow a small brewery into a factory empire. This build adds infinite…",
-      "localizedDescription": "• Tweaks: IdleDistiller\n• Extensions: 1 (Unity-iPhone-Stickers) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nIdle Distiller is an idle tycoon game where you brew beer, distill spirits and grow a small brewery into a factory empire. This build adds infinite diamonds to spend on upgrades and expansion.",
+      "localizedDescription": "• Tweaks: IdleDistiller\n• Extensions: iMessage · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nIdle Distiller is an idle tycoon game where you brew beer, distill spirits and grow a small brewery into a factory empire. This build adds infinite diamonds to spend on upgrades and expansion.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/15598.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/15598.png",
       "tintColor": "000000",
@@ -10268,12 +10268,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/15598-Idle%20Distiller%20-%20KamoHacks%20%5B3.33.12%5D.ipa",
           "size": 132093423,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: IdleDistiller\n• Extensions: 1 (Unity-iPhone-Stickers) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nIdle Distiller is an idle tycoon game where you brew beer, distill spirits and grow a small brewery into a factory empire. This build adds infinite…"
+          "localizedDescription": "• Tweaks: IdleDistiller\n• Extensions: iMessage · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nIdle Distiller is an idle tycoon game where you brew beer, distill spirits and grow a small brewery into a factory empire. This build adds infinite…"
         }
       ],
       "version": "3.33.12",
       "versionDate": "2026-02-09",
-      "versionDescription": "• Tweaks: IdleDistiller\n• Extensions: 1 (Unity-iPhone-Stickers) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nIdle Distiller is an idle tycoon game where you brew beer, distill spirits and grow a small brewery into a factory empire. This build adds infinite…",
+      "versionDescription": "• Tweaks: IdleDistiller\n• Extensions: iMessage · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nIdle Distiller is an idle tycoon game where you brew beer, distill spirits and grow a small brewery into a factory empire. This build adds infinite…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/15598-Idle%20Distiller%20-%20KamoHacks%20%5B3.33.12%5D.ipa",
       "size": 132093423,
       "minOSVersion": "10.0",
@@ -10586,7 +10586,7 @@
       "bundleID": "com.gree.shadow",
       "developerName": "@kamohacks",
       "subtitle": "League of War: Mercenaries is a 3D war strategy game where you deploy units and counter enemy moves on a tactical battlefield. This build adds…",
-      "localizedDescription": "• Tweaks: league\n• Extensions: 1 (OneSignalNotificationServiceExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLeague of War: Mercenaries is a 3D war strategy game where you deploy units and counter enemy moves on a tactical battlefield. This build adds damage and defense multipliers to give your forces the edge in battle.",
+      "localizedDescription": "• Tweaks: league\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLeague of War: Mercenaries is a 3D war strategy game where you deploy units and counter enemy moves on a tactical battlefield. This build adds damage and defense multipliers to give your forces the edge in battle.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/15514.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/15514.png",
       "tintColor": "000000",
@@ -10598,12 +10598,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/15514-LeagueOfWar%20-%20KamoHacks%20%5B11.0.009%5D.ipa",
           "size": 167824375,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: league\n• Extensions: 1 (OneSignalNotificationServiceExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLeague of War: Mercenaries is a 3D war strategy game where you deploy units and counter enemy moves on a tactical battlefield. This build adds…"
+          "localizedDescription": "• Tweaks: league\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLeague of War: Mercenaries is a 3D war strategy game where you deploy units and counter enemy moves on a tactical battlefield. This build adds…"
         }
       ],
       "version": "11.0.009",
       "versionDate": "2026-01-23",
-      "versionDescription": "• Tweaks: league\n• Extensions: 1 (OneSignalNotificationServiceExtension) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLeague of War: Mercenaries is a 3D war strategy game where you deploy units and counter enemy moves on a tactical battlefield. This build adds…",
+      "versionDescription": "• Tweaks: league\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLeague of War: Mercenaries is a 3D war strategy game where you deploy units and counter enemy moves on a tactical battlefield. This build adds…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/15514-LeagueOfWar%20-%20KamoHacks%20%5B11.0.009%5D.ipa",
       "size": 167824375,
       "minOSVersion": "10.0",
@@ -11576,7 +11576,7 @@
       "bundleID": "com.netmarble.nanakr",
       "developerName": "@kamohacks",
       "subtitle": "Seven Deadly Sins: Grand Cross is a turn-based RPG based on the anime, with card-based combat and a story mode. This build adds cheat options…",
-      "localizedDescription": "• Tweaks: 7SinsKR\n• Extensions: 1 (NotificationService_일곱개의대죄) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSeven Deadly Sins: Grand Cross is a turn-based RPG based on the anime, with card-based combat and a story mode. This build adds cheat options including damage and defense multipliers, god mode, one hit kill, auto win, auto play, and max cards.",
+      "localizedDescription": "• Tweaks: 7SinsKR\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSeven Deadly Sins: Grand Cross is a turn-based RPG based on the anime, with card-based combat and a story mode. This build adds cheat options including damage and defense multipliers, god mode, one hit kill, auto win, auto play, and max cards.",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/15375.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/15375.png",
       "tintColor": "000000",
@@ -11588,12 +11588,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/15375-%E1%84%8B%E1%85%B5%E1%86%AF%E1%84%80%E1%85%A9%E1%86%B8%E1%84%80%E1%85%A2%E1%84%8B%E1%85%B4%E1%84%83%E1%85%A2%E1%84%8C%E1%85%AC_KamoHacks_2_92_1.ipa",
           "size": 164115849,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: 7SinsKR\n• Extensions: 1 (NotificationService_일곱개의대죄) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSeven Deadly Sins: Grand Cross is a turn-based RPG based on the anime, with card-based combat and a story mode. This build adds cheat options…"
+          "localizedDescription": "• Tweaks: 7SinsKR\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSeven Deadly Sins: Grand Cross is a turn-based RPG based on the anime, with card-based combat and a story mode. This build adds cheat options…"
         }
       ],
       "version": "2.92.1",
       "versionDate": "2025-12-28",
-      "versionDescription": "• Tweaks: 7SinsKR\n• Extensions: 1 (NotificationService_일곱개의대죄) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSeven Deadly Sins: Grand Cross is a turn-based RPG based on the anime, with card-based combat and a story mode. This build adds cheat options…",
+      "versionDescription": "• Tweaks: 7SinsKR\n• Extensions: Notifications · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSeven Deadly Sins: Grand Cross is a turn-based RPG based on the anime, with card-based combat and a story mode. This build adds cheat options…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/kamohacks/15375-%E1%84%8B%E1%85%B5%E1%86%AF%E1%84%80%E1%85%A9%E1%86%B8%E1%84%80%E1%85%A2%E1%84%8B%E1%85%B4%E1%84%83%E1%85%A2%E1%84%8C%E1%85%AC_KamoHacks_2_92_1.ipa",
       "size": 164115849,
       "minOSVersion": "10.0",

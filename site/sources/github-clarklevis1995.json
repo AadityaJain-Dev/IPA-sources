@@ -17,7 +17,7 @@
       "bundleID": "com.lichaofan.dshmobile",
       "developerName": "Clarklevis1995",
       "subtitle": "Whaleness is a client for DeepSeek Harness that lets you view your workspaces, conversations and agent activity from your computer on your phone.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 3 (ActionExtension, AgentLiveActivityWidget, ShareExtension) · uses 4 App IDs\n• iOS 16.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWhaleness is a client for DeepSeek Harness that lets you view your workspaces, conversations and agent activity from your computer on your phone.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget, Share, Action · uses 4 App IDs\n• iOS 16.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWhaleness is a client for DeepSeek Harness that lets you view your workspaces, conversations and agent activity from your computer on your phone.",
       "iconURL": "https://raw.githubusercontent.com/Clarklevis1995/dsh-mobile/a0974c56747dc6c4d7f842a5d2791aac5c63b680/DeepSeekHarnessMobile/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-light.png",
       "icon": "https://raw.githubusercontent.com/Clarklevis1995/dsh-mobile/a0974c56747dc6c4d7f842a5d2791aac5c63b680/DeepSeekHarnessMobile/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-light.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/Clarklevis1995/dsh-mobile/releases/download/v1.9.1/Whaleness-iOS-v1.9.1-build51-adhoc.ipa",
           "size": 41810489,
           "minOSVersion": "16.1",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 3 (ActionExtension, AgentLiveActivityWidget, ShareExtension) · uses 4 App IDs\n• iOS 16.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWhaleness is a client for DeepSeek Harness that lets you view your workspaces, conversations and agent activity from your computer on your phone."
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget, Share, Action · uses 4 App IDs\n• iOS 16.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWhaleness is a client for DeepSeek Harness that lets you view your workspaces, conversations and agent activity from your computer on your phone."
         }
       ],
       "version": "1.9.1",
       "versionDate": "2026-12-20",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 3 (ActionExtension, AgentLiveActivityWidget, ShareExtension) · uses 4 App IDs\n• iOS 16.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWhaleness is a client for DeepSeek Harness that lets you view your workspaces, conversations and agent activity from your computer on your phone.",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget, Share, Action · uses 4 App IDs\n• iOS 16.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWhaleness is a client for DeepSeek Harness that lets you view your workspaces, conversations and agent activity from your computer on your phone.",
       "downloadURL": "https://github.com/Clarklevis1995/dsh-mobile/releases/download/v1.9.1/Whaleness-iOS-v1.9.1-build51-adhoc.ipa",
       "size": 41810489,
       "minOSVersion": "16.1",

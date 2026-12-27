@@ -17,7 +17,7 @@
       "bundleID": "com.zhiliaoapp.musically",
       "developerName": "ByteDance",
       "subtitle": "Tweaks: BHTikTok",
-      "localizedDescription": "• Tweaks: BHTikTok\n• Extensions: 8 (AWEVideoWidget, AwemeBroadcastExtension, AwemeNotificationService…) · uses 9 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTikTok with BHTikTok, which removes ads, adds video and music downloads, copies descriptions and links, and asks you to confirm likes, comments and follows.",
+      "localizedDescription": "• Tweaks: BHTikTok\n• Extensions: 2 widgets, Share, Notifications, Siri, Screen broadcast, iMessage, Other · uses 9 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTikTok with BHTikTok, which removes ads, adds video and music downloads, copies descriptions and links, and asks you to confirm likes, comments and follows.",
       "iconURL": "https://cdn.omnidev.org/Web_P_Image-iE.png",
       "icon": "https://cdn.omnidev.org/Web_P_Image-iE.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/raulsaeed/TikTokPlusPlus/releases/download/v.1.1.0/TikTok_36.4.0_BH_v1.1.0.ipa",
           "size": 308007331,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: BHTikTok\n• Extensions: 8 (AWEVideoWidget, AwemeBroadcastExtension, AwemeNotificationService…) · uses 9 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTikTok with BHTikTok, which removes ads, adds video and music downloads, copies descriptions and links, and asks you to confirm likes, comments and…"
+          "localizedDescription": "• Tweaks: BHTikTok\n• Extensions: 2 widgets, Share, Notifications, Siri, Screen broadcast, iMessage, Other · uses 9 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTikTok with BHTikTok, which removes ads, adds video and music downloads, copies descriptions and links, and asks you to confirm likes, comments and…"
         }
       ],
       "version": "36.4.0",
       "versionDate": "2024-09-24",
-      "versionDescription": "• Tweaks: BHTikTok\n• Extensions: 8 (AWEVideoWidget, AwemeBroadcastExtension, AwemeNotificationService…) · uses 9 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTikTok with BHTikTok, which removes ads, adds video and music downloads, copies descriptions and links, and asks you to confirm likes, comments and…",
+      "versionDescription": "• Tweaks: BHTikTok\n• Extensions: 2 widgets, Share, Notifications, Siri, Screen broadcast, iMessage, Other · uses 9 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTikTok with BHTikTok, which removes ads, adds video and music downloads, copies descriptions and links, and asks you to confirm likes, comments and…",
       "downloadURL": "https://github.com/raulsaeed/TikTokPlusPlus/releases/download/v.1.1.0/TikTok_36.4.0_BH_v1.1.0.ipa",
       "size": 308007331,
       "minOSVersion": "10.0",

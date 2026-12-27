@@ -17,26 +17,26 @@
       "bundleID": "com.frizzlem.sideinstaller",
       "developerName": "FrizzleM",
       "subtitle": "SideInstaller installs SideStore and LiveContainer directly on your iPhone, entirely on-device with no computer needed. It targets iOS 27, so it…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (SideInstallerLiveActivity) · uses 2 App IDs\n• iOS 17.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSideInstaller installs SideStore and LiveContainer directly on your iPhone, entirely on-device with no computer needed. It targets iOS 27, so it won't help on older firmware.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 17.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSideInstaller installs SideStore and LiveContainer directly on your iPhone, entirely on-device with no computer needed. It targets iOS 27, so it won't help on older firmware.",
       "iconURL": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/SideInstaller.png",
       "icon": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/SideInstaller.png",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "2.5.0",
+          "version": "2.6.0",
           "buildVersion": "1",
           "date": "2026-12-21",
           "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/SideInstaller.ipa",
-          "size": 12088921,
+          "size": 13030842,
           "minOSVersion": "17.4",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (SideInstallerLiveActivity) · uses 2 App IDs\n• iOS 17.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSideInstaller installs SideStore and LiveContainer directly on your iPhone, entirely on-device with no computer needed. It targets iOS 27, so it…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 17.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSideInstaller installs SideStore and LiveContainer directly on your iPhone, entirely on-device with no computer needed. It targets iOS 27, so it…"
         }
       ],
-      "version": "2.5.0",
+      "version": "2.6.0",
       "versionDate": "2026-12-21",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (SideInstallerLiveActivity) · uses 2 App IDs\n• iOS 17.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSideInstaller installs SideStore and LiveContainer directly on your iPhone, entirely on-device with no computer needed. It targets iOS 27, so it…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 17.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSideInstaller installs SideStore and LiveContainer directly on your iPhone, entirely on-device with no computer needed. It targets iOS 27, so it…",
       "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/SideInstaller.ipa",
-      "size": 12088921,
+      "size": 13030842,
       "minOSVersion": "17.4",
       "fullDate": "20261221000000",
       "type": 1
@@ -137,7 +137,7 @@
       "bundleID": "com.stossy11.MeloNX",
       "developerName": "Stossy11",
       "subtitle": "MeloNX is an open-source Nintendo Switch emulator for iPhone and iPad, letting you run Switch games on your device without a jailbreak.",
-      "localizedDescription": "• Tweaks: Ryujinx.Library, libMoltenVK, libavcodec, libavutil\n• Extensions: 1 (MeloNXRamDonor) · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMeloNX is an open-source Nintendo Switch emulator for iPhone and iPad, letting you run Switch games on your device without a jailbreak.",
+      "localizedDescription": "• Tweaks: Ryujinx.Library, libMoltenVK, libavcodec, libavutil\n• Extensions: AR viewer · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMeloNX is an open-source Nintendo Switch emulator for iPhone and iPad, letting you run Switch games on your device without a jailbreak.",
       "iconURL": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/MeloNX.png",
       "icon": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/MeloNX.png",
       "tintColor": "000000",
@@ -149,12 +149,12 @@
           "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/MeloNX.ipa",
           "size": 49196463,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Ryujinx.Library, libMoltenVK, libavcodec, libavutil\n• Extensions: 1 (MeloNXRamDonor) · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMeloNX is an open-source Nintendo Switch emulator for iPhone and iPad, letting you run Switch games on your device without a jailbreak."
+          "localizedDescription": "• Tweaks: Ryujinx.Library, libMoltenVK, libavcodec, libavutil\n• Extensions: AR viewer · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMeloNX is an open-source Nintendo Switch emulator for iPhone and iPad, letting you run Switch games on your device without a jailbreak."
         }
       ],
       "version": "2.7",
       "versionDate": "2026-10-11",
-      "versionDescription": "• Tweaks: Ryujinx.Library, libMoltenVK, libavcodec, libavutil\n• Extensions: 1 (MeloNXRamDonor) · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMeloNX is an open-source Nintendo Switch emulator for iPhone and iPad, letting you run Switch games on your device without a jailbreak.",
+      "versionDescription": "• Tweaks: Ryujinx.Library, libMoltenVK, libavcodec, libavutil\n• Extensions: AR viewer · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMeloNX is an open-source Nintendo Switch emulator for iPhone and iPad, letting you run Switch games on your device without a jailbreak.",
       "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/MeloNX.ipa",
       "size": 49196463,
       "minOSVersion": "15.0",
@@ -167,7 +167,7 @@
       "bundleID": "org.angelauramc.amethyst",
       "developerName": "AngelAuraMC",
       "subtitle": "Angel Aura Amethyst is an iOS launcher for Minecraft: Java Edition, built on PojavLauncher, running versions from early betas to recent snapshots…",
-      "localizedDescription": "• Tweaks: libAFNetworking, libAmethystAccountJNI, libMoltenVK, libOSMesa.8, libawt_xawt, libfreetype, libgl4es_114, libglapi.0, liblwjgl, liblwjgl_nanovg, liblwjgl_opengl, liblwjgl_stb, liblwjgl_tinyfd, liblwjgl_vma, libmobileglues, libopenal, libshaderc, libspirv-cross-c-shared.0, libtinygl4angle, libvirgl_test_server\n• iOS 14.0 or later · iPhone, iPad, Apple TV\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAngel Aura Amethyst is an iOS launcher for Minecraft: Java Edition, built on PojavLauncher, running versions from early betas to recent snapshots with mods, resource packs, shaders, multiple instances, and online servers. It needs JIT, auto-enabled via AltServer, TrollStore, or jailbreak.",
+      "localizedDescription": "• Tweaks: libAFNetworking, libAmethystAccountJNI, libOSMesa.8, libawt_xawt, libfreetype, libgl4es_114, liblwjgl, liblwjgl_nanovg, liblwjgl_opengl, liblwjgl_stb, liblwjgl_tinyfd, liblwjgl_vma, libmobileglues, libopenal, libshaderc, libtinygl4angle, libvirgl_test_server\n• iOS 14.0 or later · iPhone, iPad, Apple TV\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAngel Aura Amethyst is an iOS launcher for Minecraft: Java Edition, built on PojavLauncher, running versions from early betas to recent snapshots with mods, resource packs, shaders, multiple instances, and online servers. It needs JIT, auto-enabled via AltServer, TrollStore, or jailbreak.",
       "iconURL": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/Amethyst.png",
       "icon": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/Amethyst.png",
       "tintColor": "000000",
@@ -179,12 +179,12 @@
           "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/org.angelauramc.amethyst-1.0-ios.ipa",
           "size": 191972732,
           "minOSVersion": "14.0",
-          "localizedDescription": "• Tweaks: libAFNetworking, libAmethystAccountJNI, libMoltenVK, libOSMesa.8, libawt_xawt, libfreetype, libgl4es_114, libglapi.0, liblwjgl, liblwjgl_nanovg, liblwjgl_opengl, liblwjgl_stb, liblwjgl_tinyfd, liblwjgl_vma, libmobileglues, libopenal, libshaderc, libspirv-cross-c-shared.0, libtinygl4angle, libvirgl_test_server\n• iOS 14.0 or later · iPhone, iPad, Apple TV\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAngel Aura Amethyst is an iOS launcher for Minecraft: Java Edition, built on PojavLauncher, running versions from early betas to recent snapshots…"
+          "localizedDescription": "• Tweaks: libAFNetworking, libAmethystAccountJNI, libOSMesa.8, libawt_xawt, libfreetype, libgl4es_114, liblwjgl, liblwjgl_nanovg, liblwjgl_opengl, liblwjgl_stb, liblwjgl_tinyfd, liblwjgl_vma, libmobileglues, libopenal, libshaderc, libtinygl4angle, libvirgl_test_server\n• iOS 14.0 or later · iPhone, iPad, Apple TV\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAngel Aura Amethyst is an iOS launcher for Minecraft: Java Edition, built on PojavLauncher, running versions from early betas to recent snapshots…"
         }
       ],
       "version": "1.0",
       "versionDate": "2026-10-05",
-      "versionDescription": "• Tweaks: libAFNetworking, libAmethystAccountJNI, libMoltenVK, libOSMesa.8, libawt_xawt, libfreetype, libgl4es_114, libglapi.0, liblwjgl, liblwjgl_nanovg, liblwjgl_opengl, liblwjgl_stb, liblwjgl_tinyfd, liblwjgl_vma, libmobileglues, libopenal, libshaderc, libspirv-cross-c-shared.0, libtinygl4angle, libvirgl_test_server\n• iOS 14.0 or later · iPhone, iPad, Apple TV\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAngel Aura Amethyst is an iOS launcher for Minecraft: Java Edition, built on PojavLauncher, running versions from early betas to recent snapshots…",
+      "versionDescription": "• Tweaks: libAFNetworking, libAmethystAccountJNI, libOSMesa.8, libawt_xawt, libfreetype, libgl4es_114, liblwjgl, liblwjgl_nanovg, liblwjgl_opengl, liblwjgl_stb, liblwjgl_tinyfd, liblwjgl_vma, libmobileglues, libopenal, libshaderc, libtinygl4angle, libvirgl_test_server\n• iOS 14.0 or later · iPhone, iPad, Apple TV\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAngel Aura Amethyst is an iOS launcher for Minecraft: Java Edition, built on PojavLauncher, running versions from early betas to recent snapshots…",
       "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/org.angelauramc.amethyst-1.0-ios.ipa",
       "size": 191972732,
       "minOSVersion": "14.0",

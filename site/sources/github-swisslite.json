@@ -17,7 +17,7 @@
       "bundleID": "com.kryptos.app",
       "developerName": "swisslite",
       "subtitle": "Kryptos encrypts your messages through a custom keyboard, so you can send them over any messenger app. Everything runs fully offline, with no…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (KryptosKeyboard) · uses 2 App IDs\n• iOS 17.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKryptos encrypts your messages through a custom keyboard, so you can send them over any messenger app. Everything runs fully offline, with no network connection needed to encrypt.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Keyboard · uses 2 App IDs\n• iOS 17.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKryptos encrypts your messages through a custom keyboard, so you can send them over any messenger app. Everything runs fully offline, with no network connection needed to encrypt.",
       "iconURL": "https://raw.githubusercontent.com/swisslite/Kryptos/887ae22751c753a1347e129453b0890b7f0812a8/fastlane/metadata/android/en-US/images/icon.png",
       "icon": "https://raw.githubusercontent.com/swisslite/Kryptos/887ae22751c753a1347e129453b0890b7f0812a8/fastlane/metadata/android/en-US/images/icon.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/swisslite/Kryptos/releases/download/v3.0/Kryptos.ipa",
           "size": 30767108,
           "minOSVersion": "17.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (KryptosKeyboard) · uses 2 App IDs\n• iOS 17.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKryptos encrypts your messages through a custom keyboard, so you can send them over any messenger app. Everything runs fully offline, with no…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Keyboard · uses 2 App IDs\n• iOS 17.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKryptos encrypts your messages through a custom keyboard, so you can send them over any messenger app. Everything runs fully offline, with no…"
         }
       ],
       "version": "3.0",
       "versionDate": "2026-12-16",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (KryptosKeyboard) · uses 2 App IDs\n• iOS 17.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKryptos encrypts your messages through a custom keyboard, so you can send them over any messenger app. Everything runs fully offline, with no…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Keyboard · uses 2 App IDs\n• iOS 17.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKryptos encrypts your messages through a custom keyboard, so you can send them over any messenger app. Everything runs fully offline, with no…",
       "downloadURL": "https://github.com/swisslite/Kryptos/releases/download/v3.0/Kryptos.ipa",
       "size": 30767108,
       "minOSVersion": "17.0",

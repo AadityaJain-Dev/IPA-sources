@@ -17,7 +17,7 @@
       "bundleID": "com.nuvio.media",
       "developerName": "NuvioMedia",
       "subtitle": "Nuvio is a free, open-source media player that turns your own files into a browsable library with artwork, ratings, subtitles, and synced playback…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (DownloadsWidgetExtension) · uses 2 App IDs\n• iOS 16.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNuvio is a free, open-source media player that turns your own files into a browsable library with artwork, ratings, subtitles, and synced playback position across phone, desktop, and TV. It supports Stremio addons, and this Enhanced build is one of two variants offered alongside a Full Release.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 16.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNuvio is a free, open-source media player that turns your own files into a browsable library with artwork, ratings, subtitles, and synced playback position across phone, desktop, and TV. It supports Stremio addons, and this Enhanced build is one of two variants offered alongside a Full Release.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Nuvio/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Nuvio/icon.webp",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.0.1/nuvio-1.0.1-full-release.ipa",
           "size": 69936384,
           "minOSVersion": "16.1",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (DownloadsWidgetExtension) · uses 2 App IDs\n• iOS 16.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNuvio is a free, open-source media player that turns your own files into a browsable library with artwork, ratings, subtitles, and synced playback…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 16.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNuvio is a free, open-source media player that turns your own files into a browsable library with artwork, ratings, subtitles, and synced playback…"
         }
       ],
       "version": "1.0.1",
       "versionDate": "2026-11-21",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (DownloadsWidgetExtension) · uses 2 App IDs\n• iOS 16.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNuvio is a free, open-source media player that turns your own files into a browsable library with artwork, ratings, subtitles, and synced playback…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 16.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNuvio is a free, open-source media player that turns your own files into a browsable library with artwork, ratings, subtitles, and synced playback…",
       "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.0.1/nuvio-1.0.1-full-release.ipa",
       "size": 69936384,
       "minOSVersion": "16.1",

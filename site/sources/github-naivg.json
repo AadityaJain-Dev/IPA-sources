@@ -23,22 +23,22 @@
       "tintColor": "000000",
       "versions": [
         {
-          "version": "1.12.2",
-          "buildVersion": "421",
-          "date": "2026-12-20",
-          "downloadURL": "https://github.com/NaivG/bilimusic/releases/download/1.12.2+421/bilimusic_ios-nosign-arm64-1.12.2.421.ipa",
-          "size": 25930781,
+          "version": "1.12.3",
+          "buildVersion": "442",
+          "date": "2026-12-27",
+          "downloadURL": "https://github.com/NaivG/bilimusic/releases/download/1.12.3+442/bilimusic_ios-nosign-arm64-1.12.3.442.ipa",
+          "size": 26189122,
           "minOSVersion": "15.0",
           "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA Chinese-language music player for Bilibili with search, playlists, and sync between devices."
         }
       ],
-      "version": "1.12.2",
-      "versionDate": "2026-12-20",
+      "version": "1.12.3",
+      "versionDate": "2026-12-27",
       "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA Chinese-language music player for Bilibili with search, playlists, and sync between devices.",
-      "downloadURL": "https://github.com/NaivG/bilimusic/releases/download/1.12.2+421/bilimusic_ios-nosign-arm64-1.12.2.421.ipa",
-      "size": 25930781,
+      "downloadURL": "https://github.com/NaivG/bilimusic/releases/download/1.12.3+442/bilimusic_ios-nosign-arm64-1.12.3.442.ipa",
+      "size": 26189122,
       "minOSVersion": "15.0",
-      "fullDate": "20261220000000",
+      "fullDate": "20261227000000",
       "type": 1
     }
   ]

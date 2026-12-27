@@ -17,7 +17,7 @@
       "bundleID": "org.getlantern.lantern",
       "developerName": "getlantern",
       "subtitle": "Lantern is a nonprofit VPN built to get around censorship and keep your connection private, developed over years of work in heavily restricted…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 2 (LanternWidget, Tunnel) · uses 3 App IDs\n• iOS 15.6 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLantern is a nonprofit VPN built to get around censorship and keep your connection private, developed over years of work in heavily restricted networks. Pro subscriptions fund access for people who need it most.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget, VPN · uses 3 App IDs\n• iOS 15.6 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLantern is a nonprofit VPN built to get around censorship and keep your connection private, developed over years of work in heavily restricted networks. Pro subscriptions fund access for people who need it most.",
       "iconURL": "https://raw.githubusercontent.com/getlantern/lantern/3a90e59bdfb357ce0861c7395856a627d4b843f7/ios/Runner/Assets.xcassets/AppIcon.appiconset/ItunesArtwork@2x.png",
       "icon": "https://raw.githubusercontent.com/getlantern/lantern/3a90e59bdfb357ce0861c7395856a627d4b843f7/ios/Runner/Assets.xcassets/AppIcon.appiconset/ItunesArtwork@2x.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/getlantern/lantern/releases/download/v11.0.1/lantern-installer.ipa",
           "size": 92688162,
           "minOSVersion": "15.6",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 2 (LanternWidget, Tunnel) · uses 3 App IDs\n• iOS 15.6 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLantern is a nonprofit VPN built to get around censorship and keep your connection private, developed over years of work in heavily restricted…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget, VPN · uses 3 App IDs\n• iOS 15.6 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLantern is a nonprofit VPN built to get around censorship and keep your connection private, developed over years of work in heavily restricted…"
         }
       ],
       "version": "11.0.1",
       "versionDate": "2026-12-17",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 2 (LanternWidget, Tunnel) · uses 3 App IDs\n• iOS 15.6 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLantern is a nonprofit VPN built to get around censorship and keep your connection private, developed over years of work in heavily restricted…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget, VPN · uses 3 App IDs\n• iOS 15.6 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLantern is a nonprofit VPN built to get around censorship and keep your connection private, developed over years of work in heavily restricted…",
       "downloadURL": "https://github.com/getlantern/lantern/releases/download/v11.0.1/lantern-installer.ipa",
       "size": 92688162,
       "minOSVersion": "15.6",

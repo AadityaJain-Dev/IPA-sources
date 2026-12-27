@@ -77,7 +77,7 @@
       "bundleID": "com.prisma-ai.lensa-app",
       "developerName": "Prisma Labs, Inc.",
       "subtitle": "Lensa is a selfie editor that uses AI to retouch and enhance your photos, offering magic avatars and one-tap fixes instead of manual filters. To…",
-      "localizedDescription": "• Tweaks: Cycript, Lensa\n• Extensions: 1 (LensaImportExtension) · uses 2 App IDs\n• iOS 9.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLensa is a selfie editor that uses AI to retouch and enhance your photos, offering magic avatars and one-tap fixes instead of manual filters. To unlock unlimited photos, tap purchase and then cancel.",
+      "localizedDescription": "• Tweaks: Cycript 0.9, Lensa\n• Extensions: Share · uses 2 App IDs\n• iOS 9.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLensa is a selfie editor that uses AI to retouch and enhance your photos, offering magic avatars and one-tap fixes instead of manual filters. To unlock unlimited photos, tap purchase and then cancel.",
       "iconURL": "https://bunduuk.github.io/altstore-source/img/Lensa/icon.png",
       "icon": "https://bunduuk.github.io/altstore-source/img/Lensa/icon.png",
       "tintColor": "000000",
@@ -89,12 +89,12 @@
           "downloadURL": "https://bunduuk.github.io/altstore-source/ipa/Lensa/Lensa2.0.7.ipa?raw=true",
           "size": 50388385,
           "minOSVersion": "9.0",
-          "localizedDescription": "• Tweaks: Cycript, Lensa\n• Extensions: 1 (LensaImportExtension) · uses 2 App IDs\n• iOS 9.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLensa is a selfie editor that uses AI to retouch and enhance your photos, offering magic avatars and one-tap fixes instead of manual filters. To…"
+          "localizedDescription": "• Tweaks: Cycript 0.9, Lensa\n• Extensions: Share · uses 2 App IDs\n• iOS 9.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLensa is a selfie editor that uses AI to retouch and enhance your photos, offering magic avatars and one-tap fixes instead of manual filters. To…"
         }
       ],
       "version": "2.0.7",
       "versionDate": "2020-05-02",
-      "versionDescription": "• Tweaks: Cycript, Lensa\n• Extensions: 1 (LensaImportExtension) · uses 2 App IDs\n• iOS 9.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLensa is a selfie editor that uses AI to retouch and enhance your photos, offering magic avatars and one-tap fixes instead of manual filters. To…",
+      "versionDescription": "• Tweaks: Cycript 0.9, Lensa\n• Extensions: Share · uses 2 App IDs\n• iOS 9.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLensa is a selfie editor that uses AI to retouch and enhance your photos, offering magic avatars and one-tap fixes instead of manual filters. To…",
       "downloadURL": "https://bunduuk.github.io/altstore-source/ipa/Lensa/Lensa2.0.7.ipa?raw=true",
       "size": 50388385,
       "minOSVersion": "9.0",
@@ -167,7 +167,7 @@
       "bundleID": "com.fouadraheb.watusi",
       "developerName": "Fouad Raheb",
       "subtitle": "Watusi is a modified WhatsApp build that adds privacy and convenience features, including disabling read receipts, freezing your last seen status…",
-      "localizedDescription": "• Tweaks: Watusi, libWatusiToolsSL\n• Extensions: 6 (Intents, IntentsUI, NotificationExtension…) · uses 7 App IDs\n• iOS 9.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWatusi is a modified WhatsApp build that adds privacy and convenience features, including disabling read receipts, freezing your last seen status, hiding typing and delivery indicators, locking chats, password protection, a call recorder, and unlimited photo selection.",
+      "localizedDescription": "• Tweaks: Watusi, libWatusiToolsSL\n• Extensions: Widget, Share, Notifications, Siri · uses 7 App IDs\n• iOS 9.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWatusi is a modified WhatsApp build that adds privacy and convenience features, including disabling read receipts, freezing your last seen status, hiding typing and delivery indicators, locking chats, password protection, a call recorder, and unlimited photo selection.",
       "iconURL": "https://bunduuk.github.io/altstore-source/img/WhatsApp/icon.png",
       "icon": "https://bunduuk.github.io/altstore-source/img/WhatsApp/icon.png",
       "tintColor": "000000",
@@ -179,12 +179,12 @@
           "downloadURL": "https://bunduuk.github.io/altstore-source/ipa/WhatsAppDuplicate/WhatsAppDuplicate.ipa?raw=true",
           "size": 89695550,
           "minOSVersion": "9.0",
-          "localizedDescription": "• Tweaks: Watusi, libWatusiToolsSL\n• Extensions: 6 (Intents, IntentsUI, NotificationExtension…) · uses 7 App IDs\n• iOS 9.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWatusi is a modified WhatsApp build that adds privacy and convenience features, including disabling read receipts, freezing your last seen status…"
+          "localizedDescription": "• Tweaks: Watusi, libWatusiToolsSL\n• Extensions: Widget, Share, Notifications, Siri · uses 7 App IDs\n• iOS 9.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWatusi is a modified WhatsApp build that adds privacy and convenience features, including disabling read receipts, freezing your last seen status…"
         }
       ],
       "version": "2.20.51",
       "versionDate": "2020-03-24",
-      "versionDescription": "• Tweaks: Watusi, libWatusiToolsSL\n• Extensions: 6 (Intents, IntentsUI, NotificationExtension…) · uses 7 App IDs\n• iOS 9.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWatusi is a modified WhatsApp build that adds privacy and convenience features, including disabling read receipts, freezing your last seen status…",
+      "versionDescription": "• Tweaks: Watusi, libWatusiToolsSL\n• Extensions: Widget, Share, Notifications, Siri · uses 7 App IDs\n• iOS 9.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWatusi is a modified WhatsApp build that adds privacy and convenience features, including disabling read receipts, freezing your last seen status…",
       "downloadURL": "https://bunduuk.github.io/altstore-source/ipa/WhatsAppDuplicate/WhatsAppDuplicate.ipa?raw=true",
       "size": 89695550,
       "minOSVersion": "9.0",
@@ -197,7 +197,7 @@
       "bundleID": "com.google.ios.youtube",
       "developerName": "Unlimapps",
       "subtitle": "A modified YouTube build that unlocks Premium features at no cost, including ad-free viewing and background playback.",
-      "localizedDescription": "• Tweaks: MobileSubstrate, libuasharedanaltyics, libuasharedanaltyicsflurry, libuasharedtools, libuasharedtoolsgoogle\n• iOS 9.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified YouTube build that unlocks Premium features at no cost, including ad-free viewing and background playback.",
+      "localizedDescription": "• Tweaks: MobileSubstrate, libuasharedanaltyics, libuasharedanaltyicsflurry, libuasharedtools, libuasharedtoolsgoogle\n• Features: Ad Settings, Appearance Options, Change Password, Close App, Delete Passcode, Full Screen, Logout from, Missing Information… and 21 more\n• iOS 9.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified YouTube build that unlocks Premium features at no cost, including ad-free viewing and background playback.",
       "iconURL": "https://bunduuk.github.io/altstore-source/img/youtube/icon.png",
       "icon": "https://bunduuk.github.io/altstore-source/img/youtube/icon.png",
       "tintColor": "000000",
@@ -209,12 +209,12 @@
           "downloadURL": "https://bunduuk.github.io/altstore-source/ipa/youtube/youtube.ipa?raw=true",
           "size": 96887732,
           "minOSVersion": "9.0",
-          "localizedDescription": "• Tweaks: MobileSubstrate, libuasharedanaltyics, libuasharedanaltyicsflurry, libuasharedtools, libuasharedtoolsgoogle\n• iOS 9.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified YouTube build that unlocks Premium features at no cost, including ad-free viewing and background playback."
+          "localizedDescription": "• Tweaks: MobileSubstrate, libuasharedanaltyics, libuasharedanaltyicsflurry, libuasharedtools, libuasharedtoolsgoogle\n• Features: Ad Settings, Appearance Options, Change Password, Close App, Delete Passcode, Full Screen, Logout from, Missing Information… and 21 more\n• iOS 9.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified YouTube build that unlocks Premium features at no cost, including ad-free viewing and background playback."
         }
       ],
       "version": "13.02.9",
       "versionDate": "2020-03-24",
-      "versionDescription": "• Tweaks: MobileSubstrate, libuasharedanaltyics, libuasharedanaltyicsflurry, libuasharedtools, libuasharedtoolsgoogle\n• iOS 9.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified YouTube build that unlocks Premium features at no cost, including ad-free viewing and background playback.",
+      "versionDescription": "• Tweaks: MobileSubstrate, libuasharedanaltyics, libuasharedanaltyicsflurry, libuasharedtools, libuasharedtoolsgoogle\n• Features: Ad Settings, Appearance Options, Change Password, Close App, Delete Passcode, Full Screen, Logout from, Missing Information… and 21 more\n• iOS 9.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified YouTube build that unlocks Premium features at no cost, including ad-free viewing and background playback.",
       "downloadURL": "https://bunduuk.github.io/altstore-source/ipa/youtube/youtube.ipa?raw=true",
       "size": 96887732,
       "minOSVersion": "9.0",
@@ -257,7 +257,7 @@
       "bundleID": "net.whatsapp.WhatsApp",
       "developerName": "Fouad Raheb",
       "subtitle": "Watusi adds privacy and convenience features to WhatsApp: hide read receipts, freeze last seen, disable typing and delivery indicators, lock chats…",
-      "localizedDescription": "• Tweaks: Stalky, Watusi, libWatusiToolsSL\n• Extensions: 6 (Intents, IntentsUI, NotificationExtension…) · uses 7 App IDs\n• iOS 9.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWatusi adds privacy and convenience features to WhatsApp: hide read receipts, freeze last seen, disable typing and delivery indicators, lock chats, password-protect the app, record calls, send unlimited photos, and customize the interface.",
+      "localizedDescription": "• Tweaks: Stalky, Watusi, libWatusiToolsSL\n• Extensions: Widget, Share, Notifications, Siri · uses 7 App IDs\n• iOS 9.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWatusi adds privacy and convenience features to WhatsApp: hide read receipts, freeze last seen, disable typing and delivery indicators, lock chats, password-protect the app, record calls, send unlimited photos, and customize the interface.",
       "iconURL": "https://bunduuk.github.io/altstore-source/img/WhatsApp/icon.png",
       "icon": "https://bunduuk.github.io/altstore-source/img/WhatsApp/icon.png",
       "tintColor": "000000",
@@ -269,12 +269,12 @@
           "downloadURL": "https://bunduuk.github.io/altstore-source/ipa/WhatsApp/WhatsApp.ipa?raw=true",
           "size": 95082496,
           "minOSVersion": "9.0",
-          "localizedDescription": "• Tweaks: Stalky, Watusi, libWatusiToolsSL\n• Extensions: 6 (Intents, IntentsUI, NotificationExtension…) · uses 7 App IDs\n• iOS 9.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWatusi adds privacy and convenience features to WhatsApp: hide read receipts, freeze last seen, disable typing and delivery indicators, lock chats…"
+          "localizedDescription": "• Tweaks: Stalky, Watusi, libWatusiToolsSL\n• Extensions: Widget, Share, Notifications, Siri · uses 7 App IDs\n• iOS 9.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWatusi adds privacy and convenience features to WhatsApp: hide read receipts, freeze last seen, disable typing and delivery indicators, lock chats…"
         }
       ],
       "version": "2.20.51",
       "versionDate": "2020-03-24",
-      "versionDescription": "• Tweaks: Stalky, Watusi, libWatusiToolsSL\n• Extensions: 6 (Intents, IntentsUI, NotificationExtension…) · uses 7 App IDs\n• iOS 9.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWatusi adds privacy and convenience features to WhatsApp: hide read receipts, freeze last seen, disable typing and delivery indicators, lock chats…",
+      "versionDescription": "• Tweaks: Stalky, Watusi, libWatusiToolsSL\n• Extensions: Widget, Share, Notifications, Siri · uses 7 App IDs\n• iOS 9.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWatusi adds privacy and convenience features to WhatsApp: hide read receipts, freeze last seen, disable typing and delivery indicators, lock chats…",
       "downloadURL": "https://bunduuk.github.io/altstore-source/ipa/WhatsApp/WhatsApp.ipa?raw=true",
       "size": 95082496,
       "minOSVersion": "9.0",

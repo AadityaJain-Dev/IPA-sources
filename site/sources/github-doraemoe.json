@@ -17,7 +17,7 @@
       "bundleID": "com.jif.LANreader.3",
       "developerName": "Doraemoe",
       "subtitle": "LANreader is a native manga and comic reader that connects to your self-hosted LANraragi server, letting you browse and read your archive from your…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (Action) · uses 2 App IDs\n• iOS 17.2 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLANreader is a native manga and comic reader that connects to your self-hosted LANraragi server, letting you browse and read your archive from your device.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Action · uses 2 App IDs\n• iOS 17.2 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLANreader is a native manga and comic reader that connects to your self-hosted LANraragi server, letting you browse and read your archive from your device.",
       "iconURL": "https://raw.githubusercontent.com/Doraemoe/LANreader/419a4a1f514ff6de5929b0f03425f7d5869941d6/LANreader/Assets.xcassets/AppIcon.appiconset/icon.png",
       "icon": "https://raw.githubusercontent.com/Doraemoe/LANreader/419a4a1f514ff6de5929b0f03425f7d5869941d6/LANreader/Assets.xcassets/AppIcon.appiconset/icon.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/Doraemoe/LANreader/releases/download/3.11.10-326/LANreader.ipa",
           "size": 12434523,
           "minOSVersion": "17.2",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (Action) · uses 2 App IDs\n• iOS 17.2 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLANreader is a native manga and comic reader that connects to your self-hosted LANraragi server, letting you browse and read your archive from your…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Action · uses 2 App IDs\n• iOS 17.2 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLANreader is a native manga and comic reader that connects to your self-hosted LANraragi server, letting you browse and read your archive from your…"
         }
       ],
       "version": "3.11.10",
       "versionDate": "2026-12-24",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (Action) · uses 2 App IDs\n• iOS 17.2 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLANreader is a native manga and comic reader that connects to your self-hosted LANraragi server, letting you browse and read your archive from your…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Action · uses 2 App IDs\n• iOS 17.2 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLANreader is a native manga and comic reader that connects to your self-hosted LANraragi server, letting you browse and read your archive from your…",
       "downloadURL": "https://github.com/Doraemoe/LANreader/releases/download/3.11.10-326/LANreader.ipa",
       "size": 12434523,
       "minOSVersion": "17.2",

@@ -17,7 +17,7 @@
       "bundleID": "org.torproject.orbot",
       "developerName": "guardianproject",
       "subtitle": "Orbot routes your device's traffic through the Tor network using a VPN connection, helping protect your privacy and bypass censorship. This build is…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 3 (ContentBlocker, StatusWidget, TorVPN) · uses 4 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOrbot routes your device's traffic through the Tor network using a VPN connection, helping protect your privacy and bypass censorship. This build is a clean, unmodified release of the open-source Tor proxy app.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget, Content blocker, VPN · uses 4 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOrbot routes your device's traffic through the Tor network using a VPN connection, helping protect your privacy and bypass censorship. This build is a clean, unmodified release of the open-source Tor proxy app.",
       "iconURL": "https://raw.githubusercontent.com/guardianproject/orbot-apple/e8477de9444c8abc0082577a6e56ccd0748f8ab3/Shared/Assets.xcassets/App%20Icons/AppIcon.appiconset/orbot-ios-1024.png",
       "icon": "https://raw.githubusercontent.com/guardianproject/orbot-apple/e8477de9444c8abc0082577a6e56ccd0748f8ab3/Shared/Assets.xcassets/App%20Icons/AppIcon.appiconset/orbot-ios-1024.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/guardianproject/orbot-apple/releases/download/v1.14.3/Orbot.ipa",
           "size": 44292715,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 3 (ContentBlocker, StatusWidget, TorVPN) · uses 4 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOrbot routes your device's traffic through the Tor network using a VPN connection, helping protect your privacy and bypass censorship. This build is…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget, Content blocker, VPN · uses 4 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOrbot routes your device's traffic through the Tor network using a VPN connection, helping protect your privacy and bypass censorship. This build is…"
         }
       ],
       "version": "1.14.3",
       "versionDate": "2026-12-05",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 3 (ContentBlocker, StatusWidget, TorVPN) · uses 4 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOrbot routes your device's traffic through the Tor network using a VPN connection, helping protect your privacy and bypass censorship. This build is…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget, Content blocker, VPN · uses 4 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOrbot routes your device's traffic through the Tor network using a VPN connection, helping protect your privacy and bypass censorship. This build is…",
       "downloadURL": "https://github.com/guardianproject/orbot-apple/releases/download/v1.14.3/Orbot.ipa",
       "size": 44292715,
       "minOSVersion": "15.0",
