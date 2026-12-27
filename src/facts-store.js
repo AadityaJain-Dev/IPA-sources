@@ -66,6 +66,8 @@ export const FACTS_DIR = 'ipa-facts';
 /** The single file the store used to be. It is moved into the folder once. */
 export const LEGACY_FACTS_FILE = `${FACTS_DIR}.jsonl`;
 export const SHARD_FILES = Object.freeze([...'0123456789abcdef'].map((digit) => `${digit}.jsonl`));
+/** Records no published Entry points to any more, kept instead of deleted: a second store folder of the same shape. */
+export const ARCHIVE_DIR = `${FACTS_DIR}-archive`;
 
 /** The file a record belongs in: the first hex digit of the SHA-1 of its Facts key, so the files stay even. */
 export const shardFileOf = (url) => `${createHash('sha1').update(factsKey(url)).digest('hex')[0]}.jsonl`;
@@ -119,14 +121,16 @@ export function readFacts(path) {
 }
 
 /**
- * Keeps the facts store from growing for ever (spec "State"). A record whose URL is not in `liveURLs` gets
- * `missingSince`; one that is back loses it; one missing for more than `pruneAfterDays` days is removed.
- * Only records that change are touched, so a normal day rewrites few lines. Returns { marked, cleared, pruned }.
+ * Keeps the facts store small (spec "Failure handling"). `publishedURLs` are the download URLs of every Entry the build
+ * publishes, whatever input it came from. A record of another URL gets `missingSince`; one that is back loses it; one
+ * missing for more than `pruneAfterDays` days moves to `archive`, a store opened on the archive folder. The archive is
+ * on disk when this returns, so the caller rewrites the store only afterwards and no record is ever in neither.
+ * Only records that change are touched, so a normal day rewrites few lines. Returns { marked, cleared, archived }.
  */
-export function markAndPrune(facts, liveURLs, { now, pruneAfterDays }) {
-  const live = new Set([...liveURLs].map(factsKey));
+export function markAndPrune(facts, publishedURLs, { now, pruneAfterDays, archive }) {
+  const live = new Set([...publishedURLs].map(factsKey));
   const today = new Date(now).toISOString();
-  const counts = { marked: 0, cleared: 0, pruned: 0 };
+  const counts = { marked: 0, cleared: 0, archived: 0 };
   for (const [key, record] of [...facts]) {
     if (live.has(key)) {
       if (record.missingSince) {
@@ -138,11 +142,34 @@ export function markAndPrune(facts, liveURLs, { now, pruneAfterDays }) {
       facts.set(record.url, { ...record, missingSince: today });
       counts.marked += 1;
     } else if (now - Date.parse(record.missingSince) > pruneAfterDays * DAY) {
+      const archived = archive.facts.get(record.url);
+      archive.append(archived ? pickRecord(archived, record) : record);
       facts.delete(record.url);
-      counts.pruned += 1;
+      counts.archived += 1;
     }
   }
+  if (counts.archived > 0) archive.compact();
   return counts;
+}
+
+/**
+ * Moves the archived records of published URLs back into the store, so an IPA that returns is not read again. Run it
+ * before choosing what to read. Each record is on disk in the store before the archive gives it up. Returns how many.
+ */
+export function restoreArchived(store, archive, publishedURLs) {
+  let restored = 0;
+  for (const url of publishedURLs) {
+    const archived = archive.facts.get(url);
+    if (!archived) continue;
+    // Both can hold one after a run stopped half way, or after two writers.
+    const live = store.facts.get(url);
+    const { missingSince, ...record } = live ? pickRecord(archived, live) : archived;
+    store.append(record);
+    archive.facts.delete(url);
+    restored += 1;
+  }
+  if (restored > 0) archive.compact();
+  return restored;
 }
 
 /**

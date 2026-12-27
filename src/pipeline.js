@@ -7,7 +7,7 @@ import { publishIcons } from './icons.js';
 import { refreshAvatars, AVATARS_DIR } from './avatars.js';
 import { loadTrust } from './trust.js';
 import { loadSources, classifyEntries, orderedSources } from './sources.js';
-import { openFactsStore, markAndPrune, FactsMap, pickRecord, factsVersionOf, STATUS, FACTS_VERSION, FACTS_DIR } from './facts-store.js';
+import { openFactsStore, markAndPrune, restoreArchived, FactsMap, pickRecord, factsVersionOf, STATUS, FACTS_VERSION, FACTS_DIR, ARCHIVE_DIR } from './facts-store.js';
 import { createIpaReader } from './ipa-reader.js';
 import { inspect, realClock, hostKey } from './inspector.js';
 import { loadHostState, saveHostState, internetCheck, HOSTS_FILE } from './host-state.js';
@@ -107,6 +107,7 @@ export async function runSeed({ config, stateDir, aggregateFile, fetch = globalT
   const store = openFactsStore(join(stateDir, FACTS_DIR), { log });
   const readIpa = createIpaReader({ fetch, userAgent: config.ipaReads.userAgent, timeoutMs: config.ipaReads.timeoutMs, signal: hardSignal });
   const urls = ipaURLs(includedEntries(data.apps, config.excludedOrigins));
+  restoreArchived(store, openFactsStore(join(stateDir, ARCHIVE_DIR), { log }), urls);
   try {
     const inspection = await inspectWithHostState(urls, { stateDir, config, fetch, recheckHosts, store, readIpa, budget: Infinity, upgrade: true, factsVersion, stopSignal, clock, log, onProgress });
     return { ...inspection, totals: factTotals(store.facts, urls, { factsVersion }) };
@@ -152,18 +153,24 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
 
   // 3. IPA facts, within the per-run budget.
   const store = openFactsStore(join(stateDir, FACTS_DIR), { log });
+  const archive = openFactsStore(join(stateDir, ARCHIVE_DIR), { log });
+  // The download URL of every Entry this build publishes: a new input of Entries is added here.
+  const publishedURLs = ipaURLs(aggregate.apps);
+  // Before the reads, so that an IPA listed again is not downloaded again.
+  const restored = restoreArchived(store, archive, publishedURLs);
   const readIpa = createIpaReader({ fetch, userAgent: config.ipaReads.userAgent, timeoutMs: config.ipaReads.timeoutMs, signal: hardSignal });
   let inspection;
   try {
-    inspection = await inspectWithHostState(ipaURLs(aggregate.apps), { stateDir, config, fetch, recheckHosts, store, readIpa, budget, factsVersion, stopSignal, clock, log, onProgress });
+    inspection = await inspectWithHostState(publishedURLs, { stateDir, config, fetch, recheckHosts, store, readIpa, budget, factsVersion, stopSignal, clock, log, onProgress });
   } finally {
     store.compact();
   }
   if (inspection.stoppedReason === 'interrupted') {
     return { interrupted: true, inspection };
   }
-  // Records of IPAs the Aggregate Repo no longer lists are marked, then removed after config.ipaReads.pruneAfterDays.
-  const pruned = markAndPrune(store.facts, ipaURLs(aggregate.apps), { now: now().getTime(), pruneAfterDays: config.ipaReads.pruneAfterDays });
+  // Records no published Entry points to are marked, then archived after config.ipaReads.pruneAfterDays.
+  const { pruneAfterDays } = config.ipaReads;
+  const pruned = { ...markAndPrune(store.facts, publishedURLs, { now: now().getTime(), pruneAfterDays, archive }), restored, pruneAfterDays };
   store.compact();
 
   // 4. Variants and Source Files. The site lives in `site/`; copies left at the root by older builds go.
