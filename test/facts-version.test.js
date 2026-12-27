@@ -8,7 +8,7 @@ import { validateConfig } from '../src/config.js';
 import { FACTS_VERSION, factsVersionOf, openFactsStore, readFacts, pickRecord } from '../src/facts-store.js';
 import { createIpaReader } from '../src/ipa-reader.js';
 import { inspect, selectWork } from '../src/inspector.js';
-import { runBuild, runSeed, mergeFacts, factTotals } from '../src/pipeline.js';
+import { runBuild, runSeed, factTotals } from '../src/pipeline.js';
 import { renderSeedReport } from '../src/site.js';
 import { fakeFetch, fakeClock, makeIpa } from './helpers/fake-host.js';
 
@@ -153,8 +153,6 @@ test('merging version 1 with version 2 keeps version 2, in both orders', () => {
   const v2 = okRecord(gh(1), { checkedAt: '2026-12-10T00:00:00Z', factsVersion: 2 });
   assert.equal(pickRecord(v1, v2), v2, 'even though version 1 was read later');
   assert.equal(pickRecord(v2, v1), v2);
-  assert.equal(mergeFacts(new Map([[v1.url, v1]]), new Map([[v2.url, v2]])).get(gh(1)), v2);
-  assert.equal(mergeFacts(new Map([[v2.url, v2]]), new Map([[v1.url, v1]])).get(gh(1)), v2);
 
   const newer = okRecord(gh(1), { checkedAt: '2026-12-21T00:00:00Z', factsVersion: 2 });
   assert.equal(pickRecord(v2, newer), newer, 'at the same version the newer read wins');

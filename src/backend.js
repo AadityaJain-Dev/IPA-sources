@@ -1,7 +1,7 @@
 // Keeps a state folder that is a git clone in step with its remote (spec "Outputs", "State folder sync").
 // Both the remote and its credentials come from the caller. Only the files in STATE_FILES are ever committed.
 import { execFileSync } from 'node:child_process';
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { tmpdir } from 'node:os';
 import { STATE_FILES, MERGE_RULES } from './state-files.js';
@@ -51,7 +51,14 @@ export function pullState({ remoteURL, dir, branch = 'main', env = {}, timeoutMs
   const git = gitRunner(target, env, timeoutMs);
   if (!isClone(target)) {
     mkdirSync(target, { recursive: true });
-    git(['clone', '-q', '--', remoteURL, '.']);
+    const wasEmpty = readdirSync(target).length === 0;
+    try {
+      git(['clone', '-q', '--', remoteURL, '.']);
+    } catch (error) {
+      // A clone cut off by the timeout can leave half a repository, which the next run would take for a clone.
+      if (wasEmpty) rmSync(target, { recursive: true, force: true });
+      throw error;
+    }
     git(['remote', 'set-url', 'origin', remoteURL]);
   } else if (withoutCredentials(git(['config', '--get', 'remote.origin.url'], { allowFail: true })) !== withoutCredentials(remoteURL)) {
     throw new BackendError(`${target} is a clone of another repository; delete it or choose another folder.`);
