@@ -22,3 +22,5 @@ Test-first, in `src/facts-store.js`, `src/inspector.js` and `src/cli.js`.
 - A test pins `FACTS_VERSION` at 1, so the step that changes it changes the test.
 
 ## Comments
+
+- Added beyond the ticket: an upgrade read that succeeds but no longer gets the bundle ID the old record has (a damaged or unchecked IPA) counts as a failed upgrade, so the old record stays. Without it, a verified build could turn unverified.

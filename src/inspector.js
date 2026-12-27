@@ -1,7 +1,7 @@
 // Inspects many IPAs politely: per-host queues and concurrency, a per-run budget, per-host backoff,
-// an offline stop, retries spaced over days, weekly rechecks, hosts unreachable for a week, and a graceful stop
-// (spec "Budget and politeness", "Failure handling").
-import { STATUS } from './facts-store.js';
+// an offline stop, retries spaced over days, weekly rechecks, upgrades to a newer Facts version, hosts
+// unreachable for a week, and a graceful stop (spec "Budget and politeness", "Failure handling").
+import { STATUS, FACTS_VERSION, factsVersionOf } from './facts-store.js';
 import { HostTroubleError, FileError } from './ipa-reader.js';
 
 const MINUTE = 60_000;
@@ -45,12 +45,14 @@ function recheckAt(record, recheckAfterDays) {
 
 /**
  * Chooses what to read this run: never-tried URLs first (in the given order), then failed ones whose
- * retry is due, then `unreadable` ones due for their weekly recheck. `ok` URLs are skipped, which is
- * what makes a re-run resume. URLs on `skipHosts` (unreachable hosts) are held back and counted per host.
+ * retry is due, then (with `upgrade`, the seed run) `ok` ones below `factsVersion`, then `unreadable` ones
+ * due for their weekly recheck. Other `ok` URLs are skipped, which is what makes a re-run resume.
+ * URLs on `skipHosts` (unreachable hosts) are held back and counted per host.
  */
-export function selectWork(urls, facts, { now, budget = Infinity, recheckAfterDays = 7, skipHosts = new Set() }) {
+export function selectWork(urls, facts, { now, budget = Infinity, recheckAfterDays = 7, skipHosts = new Set(), upgrade = false, factsVersion = FACTS_VERSION }) {
   const fresh = [];
   const due = [];
+  const upgrades = [];
   const urlCount = new Set(urls).size;
   const rechecks = [];
   let waiting = 0;
@@ -66,13 +68,13 @@ export function selectWork(urls, facts, { now, budget = Infinity, recheckAfterDa
     } else if (record.status === STATUS.UNREADABLE) {
       if (recheckAt(record, recheckAfterDays) <= now) list = rechecks;
       else waitingRechecks += 1;
-    }
+    } else if (upgrade && factsVersionOf(record) < factsVersion) list = upgrades;
     if (!list) continue;
     const host = hostKey(url);
     if (skipHosts.has(host)) held.set(host, (held.get(host) ?? 0) + 1);
     else list.push(url);
   }
-  const all = [...fresh, ...due, ...rechecks];
+  const all = [...fresh, ...due, ...upgrades, ...rechecks];
   return {
     work: all.slice(0, budget),
     urlCount,
@@ -80,6 +82,7 @@ export function selectWork(urls, facts, { now, budget = Infinity, recheckAfterDa
     neverTriedByHost: countByHost(fresh),
     dueRetries: due.length,
     waitingRetries: waiting,
+    upgrades: upgrades.length,
     dueRechecks: rechecks.length,
     waitingRechecks,
     heldByHost: held,
@@ -108,15 +111,17 @@ export function unreachableHosts(hostState, now) {
  * - store: from openFactsStore; readIpa: from createIpaReader; config: validated config
  * - budget: most IPAs to attempt (default config.ipaReads.maxPerRun; Infinity for the seed run)
  * - stopSignal: abort to stop gracefully (finish in-flight reads, start nothing new)
+ * - upgrade: also read `ok` records below factsVersion again (the seed run only)
+ * - factsVersion: the Facts version new records get (default FACTS_VERSION)
  * - hostState: Map host → { reason, since, nextCheckAt } of unreachable hosts; updated in place, the caller saves it
  * - checkInternet(): resolves true when the internet works (asked before a host is marked unreachable)
  * - clock: { now, sleep(ms, signal) }; onProgress(progress); log(message)
  */
-export async function inspect(urls, { store, readIpa, config, budget = config.ipaReads.maxPerRun, stopSignal, hostState = new Map(), checkInternet = async () => false, clock = realClock, onProgress = () => {}, log = () => {} }) {
+export async function inspect(urls, { store, readIpa, config, budget = config.ipaReads.maxPerRun, stopSignal, upgrade = false, factsVersion = FACTS_VERSION, hostState = new Map(), checkInternet = async () => false, clock = realClock, onProgress = () => {}, log = () => {} }) {
   const { ipaReads, hostBackoff, offline } = config;
   const startedAt = clock.now();
   const stillUnreachable = unreachableHosts(hostState, startedAt);
-  const selection = selectWork(urls, store.facts, { now: startedAt, budget, recheckAfterDays: ipaReads.recheckAfterDays, skipHosts: new Set(stillUnreachable.keys()) });
+  const selection = selectWork(urls, store.facts, { now: startedAt, budget, recheckAfterDays: ipaReads.recheckAfterDays, skipHosts: new Set(stillUnreachable.keys()), upgrade, factsVersion });
   const summary = {
     ...selection,
     total: selection.work.length,
@@ -125,6 +130,7 @@ export async function inspect(urls, { store, readIpa, config, budget = config.ip
     failed: 0,
     unreadable: 0,
     failures: [],
+    failedUpgrades: [],
     skippedHosts: [],
     unreachableHosts: [...selection.heldByHost].map(([host, notRead]) => ({ host, notRead, ...stillUnreachable.get(host), markedThisRun: false })),
     stoppedReason: null,
@@ -261,13 +267,21 @@ export async function inspect(urls, { store, readIpa, config, budget = config.ip
   };
 
   const save = (url, record) => {
-    store.append(record);
+    store.append({ ...record, factsVersion });
     summary.done += 1;
     if (record.status === STATUS.OK) summary.ok += 1;
     else {
       summary[record.status] += 1;
       summary.failures.push({ url, status: record.status, reason: record.reason, tries: record.tries });
     }
+    progress();
+  };
+
+  // A failure never replaces facts that exist: the old record stays, and the next seed tries the upgrade again.
+  const keepOld = (url, reason) => {
+    summary.done += 1;
+    summary.failed += 1;
+    summary.failedUpgrades.push({ url, reason });
     progress();
   };
 
@@ -289,7 +303,10 @@ export async function inspect(urls, { store, readIpa, config, budget = config.ip
         gotAnswer(host);
         host.troubleSince = null;
         host.attempt = 0;
-        save(url, { url, status: STATUS.OK, checkedAt: new Date(clock.now()).toISOString(), ...facts });
+        const previous = store.facts.get(url);
+        // A read that lost the bundle ID (a damaged or unchecked IPA) knows less than the record it would replace.
+        if (previous?.status === STATUS.OK && previous.bundleID && !facts.bundleID) keepOld(url, facts.damaged ?? facts.unchecked);
+        else save(url, { url, status: STATUS.OK, checkedAt: new Date(clock.now()).toISOString(), ...facts });
       } catch (error) {
         if (error instanceof HostTroubleError) {
           host.queue.unshift(url);
@@ -304,7 +321,9 @@ export async function inspect(urls, { store, readIpa, config, budget = config.ip
         } else {
           gotAnswer(host);
           const reason = error instanceof FileError ? error.message : `Unexpected error: ${error?.message ?? error}`;
-          save(url, failureRecord(url, reason, store.facts.get(url), { now: clock.now(), maxTries: ipaReads.maxTries, recheckAfterDays: ipaReads.recheckAfterDays }));
+          const previous = store.facts.get(url);
+          if (previous?.status === STATUS.OK) keepOld(url, reason);
+          else save(url, failureRecord(url, reason, previous, { now: clock.now(), maxTries: ipaReads.maxTries, recheckAfterDays: ipaReads.recheckAfterDays }));
         }
       } finally {
         host.inFlight -= 1;

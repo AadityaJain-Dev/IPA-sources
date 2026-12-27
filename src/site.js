@@ -41,20 +41,22 @@ export function renderSeedReport(summary, { generatedAt }) {
   lines.push(`- ok: ${t.ok} (damaged zips among them: ${t.damaged.length}; unchecked: ${t.unchecked?.length ?? 0})`);
   lines.push(`- failed, retried later: ${t.failed}`);
   lines.push(`- unreadable, rechecked weekly: ${t.unreadable}`);
-  lines.push(`- never tried: ${t.neverTried}`, '');
+  lines.push(`- never tried: ${t.neverTried}`);
+  lines.push(`- ok records below facts version ${t.factsVersion} (the next seed reads them again): ${t.outdated}`, '');
   const open = Object.entries(t.byHost)
-    .filter(([, r]) => r.failed + r.unreadable + r.neverTried > 0)
+    .filter(([, r]) => r.failed + r.unreadable + r.neverTried + r.outdated > 0)
     .sort((a, b) => b[1].neverTried - a[1].neverTried || a[0].localeCompare(b[0]));
   lines.push('## Hosts with IPAs left', '');
   if (!open.length) lines.push('_None._', '');
   else {
-    lines.push('| Host | ok | failed | unreadable | never tried |', '| --- | ---: | ---: | ---: | ---: |');
-    for (const [host, r] of open) lines.push(`| ${escapeMarkdown(host)} | ${r.ok} | ${r.failed} | ${r.unreadable} | ${r.neverTried} |`);
+    lines.push(`| Host | ok | failed | unreadable | never tried | below version ${t.factsVersion} |`, '| --- | ---: | ---: | ---: | ---: | ---: |');
+    for (const [host, r] of open) lines.push(`| ${escapeMarkdown(host)} | ${r.ok} | ${r.failed} | ${r.unreadable} | ${r.neverTried} | ${r.outdated} |`);
     lines.push('');
   }
   const day = (iso) => String(iso).slice(0, 10);
   lines.push('## Unreachable hosts (checked again a week later)', '', list(summary.unreachableHosts ?? [], (h) => `${escapeMarkdown(h.host)}: ${h.notRead} not read, next check ${day(h.nextCheckAt)} (${escapeMarkdown(h.reason)})`));
   if (summary.skippedHosts?.length) lines.push('## Hosts skipped this run', '', list(summary.skippedHosts, (h) => `${escapeMarkdown(h.host)}: ${h.notRead} not read (${escapeMarkdown(h.reason)})`));
+  if (summary.failedUpgrades?.length) lines.push('## Upgrades that failed (old facts kept, tried again next seed)', '', list(summary.failedUpgrades, (f) => `${escapeMarkdown(f.reason)} · ${escapeMarkdown(f.url)}`, 1000));
   lines.push('## Failed or unreadable IPAs', '', list(t.problems, (f) => `${f.status} (try ${f.tries}${f.nextTryAt ? `, next ${day(f.nextTryAt)}` : ''}): ${escapeMarkdown(f.reason)} · ${escapeMarkdown(f.url)}`, 1000));
   lines.push('## Damaged zips (published with a note)', '', list(t.damaged, (d) => `${escapeMarkdown(d.damaged)} · ${escapeMarkdown(d.url)}`, 1000));
   lines.push('## Unchecked IPAs (Info.plist not read; published as unchecked)', '', list(t.unchecked ?? [], (d) => `${escapeMarkdown(d.unchecked)} · ${escapeMarkdown(d.url)}`, 1000));

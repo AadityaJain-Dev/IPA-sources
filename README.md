@@ -88,7 +88,7 @@ npm run build -- --out .cache/trial --budget 40   # a small local trial: 40 IPA 
 
 `npm run seed` saves after every IPA. If your internet drops, a host blocks you, or you press Ctrl+C, run it again and it continues where it stopped.
 
-Every `npm run seed` starts by merging the `publish` branch's IPA facts into the local ones, so nothing `publish` already knows is read again (offline, it says so and continues from the local facts). `npm run seed -- --no-download` skips that. For a clean re-read, delete `.cache/_state/ipa-facts.jsonl` and pass `--no-download`.
+Every `npm run seed` starts by merging the `publish` branch's IPA facts into the local ones, so nothing `publish` already knows is read again, unless its facts are from an older facts version (offline, it says so and continues from the local facts). `npm run seed -- --no-download` skips that. For a clean re-read, delete `.cache/_state/ipa-facts.jsonl` and pass `--no-download`.
 
 Where the seed keeps its results (all under `.cache/` in the repository folder, which is hidden and never committed):
 
