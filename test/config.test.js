@@ -53,3 +53,35 @@ for (const [label, patch] of [
 test('loadConfig reports an unreadable file clearly', async () => {
   await assert.rejects(loadConfig(new URL('file:///definitely/missing/config.json')), /Could not read config/);
 });
+
+test('passes: missing means the four built-in budgets, and each can be overridden', () => {
+  assert.deepEqual(validateConfig(minimal).passes, {
+    tweakFiles: { maxPerRun: 300 },
+    settingsBundles: { maxPerRun: 300 },
+    extensionTypes: { maxPerRun: 500 },
+    appIcons: { maxPerRun: 200 },
+  });
+  const config = validateConfig({ ...minimal, passes: { tweakFiles: { maxPerRun: 0 } } });
+  assert.equal(config.passes.tweakFiles.maxPerRun, 0);
+  assert.equal(config.passes.appIcons.maxPerRun, 200);
+});
+
+test('the real config.json names the budget of each pass', async () => {
+  const { passes } = await loadConfig();
+  assert.deepEqual(Object.keys(passes), ['tweakFiles', 'settingsBundles', 'extensionTypes', 'appIcons']);
+});
+
+for (const [label, passes] of [
+  ['passes that is not an object', 5],
+  ['null passes', null],
+  ['a list of passes', []],
+  ['a pass that is not an object', { tweakFiles: 3 }],
+  ['a pass without maxPerRun', { other: {} }],
+  ['a negative maxPerRun', { tweakFiles: { maxPerRun: -1 } }],
+  ['a fractional maxPerRun', { tweakFiles: { maxPerRun: 1.5 } }],
+  ['a maxPerRun that is a string', { tweakFiles: { maxPerRun: '3' } }],
+]) {
+  test(`rejects ${label}`, () => {
+    assert.throws(() => validateConfig({ ...minimal, passes }), ConfigError);
+  });
+}

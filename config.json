@@ -19,6 +19,12 @@
     "pruneAfterDays": 30,
     "userAgent": "ipa-sources-bot"
   },
+  "passes": {
+    "tweakFiles": { "maxPerRun": 300 },
+    "settingsBundles": { "maxPerRun": 300 },
+    "extensionTypes": { "maxPerRun": 500 },
+    "appIcons": { "maxPerRun": 200 }
+  },
   "hostBackoff": {
     "maxWaitMinutes": 30,
     "giveUpAfterMinutes": 60,
