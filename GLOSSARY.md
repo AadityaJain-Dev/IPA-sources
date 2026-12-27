@@ -1,6 +1,6 @@
 # IPA Sources
 
-Splits one large aggregated sideloading catalog into one catalog per upstream **Source**, so each can be trusted, added or left out on its own in a **Store**.
+Splits one large aggregated sideloading catalog into one catalog per **Source**, so each can be trusted, added or left out on its own in a **Store**.
 
 ## Language
 
@@ -8,8 +8,28 @@ Splits one large aggregated sideloading catalog into one catalog per upstream **
 Alan's Gigantic Repo (`https://fastsign.dev/repo.json`): one catalog that combines the **Entries** of many **Sources**.
 _Avoid_: gigantic repo, fastsign repo, the JSON
 
+**Backend**:
+The private repository that holds the run's state (`_state`). Its name is the repository secret `BACKEND_REPO` (a secret, so Actions masks the name in public logs).
+_Avoid_: data repository, state repository, server
+
+**Bridge**:
+A feed someone builds, in another repository, for an entry on a **Wanted List**. Once submitted it is an ordinary feed.
+_Avoid_: scraper, adapter
+
+**Collector**:
+Code that reads one kind of **Upstream** and returns **Entries** in the **Aggregate Repo**'s shape. There are two: the **Aggregate Repo** and feeds.
+_Avoid_: reader, fetcher, scraper
+
+**Upstream**:
+A place **Entries** come from: the **Aggregate Repo** or an AltStore-format feed listed in `feeds.json`.
+_Avoid_: source (that is who published the **Entry**)
+
+**Wanted List**:
+A list in `wanted/` of GitHub repositories, Telegram channels or websites that have no feed yet. Anyone may add to it; this repository never fetches from it.
+_Avoid_: request list, requested Sources
+
 **Source**:
-An upstream feed the **Aggregate Repo** collects **Entries** from: an app repository, a Telegram channel or a website.
+Who published an **Entry**: an app repository, a Telegram channel or a website, whether its **Entries** reach us through the **Aggregate Repo** or an **Upstream**.
 _Avoid_: repo (ambiguous with **Aggregate Repo**), developer, maintainer
 
 **Developer**:
@@ -17,7 +37,7 @@ The person or team named in an **Entry**'s `developerName`; sometimes the **Sour
 _Avoid_: source, author
 
 **Entry**:
-One item in the **Aggregate Repo**'s app list; it describes exactly one version of one app. Visitors to the public page see **Entries** counted as "versions".
+One version of one app, as an **Upstream** lists it; in the **Aggregate Repo**, one item of its app list. Visitors to the public page see **Entries** counted as "versions".
 _Avoid_: app (one app can have many **Entries**), IPA
 
 **Unverified**:
@@ -69,7 +89,7 @@ A label saying how an **Entry**'s build differs from others of the same tweak (f
 _Avoid_: tag, flavor
 
 **Download Origin**:
-Where an **Entry**'s download link points (a Telegram channel handle, a repository, or a host); the evidence used to decide which **Source** an **Entry** came from.
+Where an **Entry**'s download link points (a Telegram channel handle, a repository, or a host); the first evidence used to decide which **Source** an **Entry** came from.
 _Avoid_: URL, host
 
 **Developer Source**:
@@ -77,7 +97,7 @@ A **Source** made for one **Developer** from the **Entries** that link to that *
 _Avoid_: GitHub source, author source
 
 **Unclassified**:
-The bucket for **Entries** whose **Download Origin** matches no known **Source** and is not a **Developer**'s own GitHub releases.
+The bucket for **Entries** that no **Source** claims: the **Download Origin** matches no known **Source** and is not a **Developer**'s own GitHub releases, and no feed listed the **Entry** when it was first kept.
 _Avoid_: misc, other, unknown source
 
 **Source File**:

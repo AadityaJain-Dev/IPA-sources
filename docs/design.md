@@ -10,6 +10,7 @@ It must work in every common **Store**: AltStore, SideStore, Feather, Ksign, Bar
 
 ## Non-goals (decided)
 
+- **Entries** come only from the **Aggregate Repo** and AltStore-format feeds (decided 2026-12-27, [ADR-0004](adr/0004-read-only-json.md)). This repository never hosts an IPA, scrapes a website, reads GitHub releases or runs a Telegram client. Feeds are not read yet.
 - No filtering by age, by iOS version (no floor and no ceiling) or by device. Everything is kept.
 - No per-device **Source Files** for now: rejected, see [closed](../.scratch/closed.md).
 - No change to BariStore: rejected, see [closed](../.scratch/closed.md).
