@@ -224,7 +224,7 @@ A build counts as verified only when its Info.plist was read (the IPA gave a bun
 
 ### Passes
 
-Some things are shared by many IPAs: a tweak's library, a settings bundle, an app's extensions and icon. A **pass** reads each distinct one once, by its key, not once per IPA. The passes run one after another, after the IPA reads, in `build` and `seed` (`src/passes.js`). No pass is built yet; [.scratch/ipa-reread](../.scratch/ipa-reread/spec.md) 13–16 add one each to `PASSES` in `pipeline.js`.
+Some things are shared by many IPAs: a tweak's library, a settings bundle, an app's extensions and icon. A **pass** reads each distinct one once, by its key, not once per IPA. The passes run one after another, after the IPA reads, in `build` and `seed` (`src/passes.js`). Each pass is in `PASSES` in `pipeline.js`; [.scratch/ipa-reread](../.scratch/ipa-reread/spec.md) 13–16 add them, and each built one is described below.
 
 A pass declares:
 
@@ -250,6 +250,17 @@ One record per key: `{ "key": …, "status": "ok", "checkedAt": …, <the pass's
 - A `.jsonl` store is one record per line; a `.json` store is one object keyed by key. Both are sorted by key.
 - Records are appended as they are read, so a crash loses at most one, and the file is compacted at the end of the pass. A `.json` file cannot be appended to, so its new records go to `<file>.journal` first; whatever a crashed run left there is read with the store and folded in at the next open.
 - Nothing removes a record.
+
+#### Extension types
+
+The pass `extensionTypes` (`extension-pass.js`, store `extension-types.json`) reads what each app extension is: a widget, a share extension, a notification service and so on. The extensions of one app stay the same across versions and **Sources**, so each is read once.
+
+- **Key:** `<real bundle ID>/<extension folder name>` (the name without `.appex`), for example `com.example.app/ShareExtension`. A folder name holds no `/`, so the last one splits the two. Only verified builds (with a bundle ID) count.
+- **Read:** the extension's own `Info.plist`, under `PlugIns/` or, if it is not there, under `Extensions/`, from the newest build holding the key. It costs one range request per key on top of opening the IPA, and at most 1 MiB is read.
+- **Record:** `extensionPoint` is `NSExtension.NSExtensionPointIdentifier`, or `EXAppExtensionAttributes.EXExtensionPointIdentifier`, the only one an ExtensionKit extension (in `Extensions/`) declares. It is kept as written, and is `null` when neither is a string of at most 256 characters. `label` is what `extension-points.js` calls it.
+- **Unknown identifiers** get the label `Other`. The identifier stays in the record, and the run that reads it prints it once; one not shaped like an identifier is printed as `(not shown)`, because run logs are public.
+- A plist that is missing, over the cap, broken or not a dictionary fails the key, which is retried like any other.
+- Measured on the facts store of 2026-12-26: 3,799 keys in 1,575 apps, so the daily budget of 500 is only for new ones. In a sample of 60 apps (141 keys, none failed): widgets 48, notification service 19, share 18, Siri 18, action 13, VPN 6, all others 19, of them 2 unknown.
 
 ### Budget and politeness
 
@@ -618,6 +629,7 @@ The one setting kept out of it is `BACKEND_REPO`, which is secret (see *Local se
   - the index page (its HTML, and filtering, sorting and the URL hash)
   - IPA inspector with backoff (network behind an injectable fetch); its queue loop (`runByHost`) also runs the passes
   - the pass runner (`passes.js`) and the pass stores (`pass-store.js`), tested with a fake pass
+  - the extension types pass (`extension-pass.js`, see *Extension types*), tested with the real runner over small IPAs
   - token monitor: `token-probe.js` (reads the token, probes the old one, builds the log entry; fetch injected) and `token-log.js` (the log file and one check run)
   - the state-file list and merge rules (`state-files.js`) and the git sync of a state folder (`backend.js`), tested against local bare repositories
   - the seed commands' merge into and out of the **Backend** (`seed-upload.js`), tested the same way
