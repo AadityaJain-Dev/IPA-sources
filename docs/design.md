@@ -66,6 +66,41 @@ It must work in every common **Store**: AltStore, SideStore, Feather, Ksign, Bar
 - **Entries** that match no rule and are not on GitHub go to the **Unclassified** **Source File** (slug `unclassified`): on 2026-12-22, 18 **Entries** on shared hosts (catbox, Dropbox, SharePoint, archive.org, ipaspot…), where the host can't tell who uploaded a file and `developerName` often names the original author ("Supercell" on hacked Brawl Stars builds). Their **Download Origins** are listed in the report and do **not** fail the run.
 - **Excluded origins**: `excludedOrigins` in `config.json` lists **Download Origins** that are not published at all, not even as **Unclassified**, and whose IPAs are not read. Today that is `host:fastsign.dev`, the aggregator's own app. It was published as the `fastsign` **Source** until 2026-12-22 and was removed to keep the aggregator's branding out of the output. This is a deliberate, one-off exception to "a published identity never changes" and to "no filtering": anyone who had added `sources/fastsign.json` stops getting updates.
 
+## Feeds
+
+Contributors add an AltStore-format feed with one line in **`feeds.json`** on `main`, by pull request. **Nothing reads the feeds yet**: the build neither loads the file nor fetches from it, so only the tests check it.
+
+```json
+{
+  "apptesters-ipa-repo": "https://repository.apptesters.org/",
+  "some-bridge": "private"
+}
+```
+
+- An object of **Source** slug → value, sorted by slug in plain character order (`-` before digits, digits before letters). It starts as `{}`.
+- A value is an HTTPS feed URL, or `"private"` when the URL is kept in `bridges.json` in the **Backend**, under the same slug (see *The state, in the Backend*). A private URL never appears in this repository, the report, logs or `index.json`.
+- A slug that `sources.json` already has means "this feed is read for that **Source**". A **Source** the **Aggregate Repo** already carries keeps its existing slug.
+- A slug is part of a published URL, so it is never renamed once published.
+
+`loadFeeds` (`src/feeds.js`) reads the file and refuses it with a message naming the line and the slug. It refuses:
+
+- broken JSON, or anything but an object
+- a slug listed twice (found in the raw text, because `JSON.parse` keeps only one of two equal keys)
+- keys out of slug order
+- a value that is neither an HTTPS URL nor `"private"`
+- the same URL twice, or the **Aggregate Repo**'s URL (both compared as parsed URLs without their fragment)
+- a slug that breaks a slug rule
+
+**Slug rules** (`checkSlug`), for the ones a file can show:
+
+- lowercase letters, digits and single dashes, 3 to 40 characters
+- not only the generic words `repo`, `ipa`, `ipas`, `source`, `store` and `library` (`repo-ipa` is refused, `owo-source` is fine)
+- `unclassified` and anything starting with `github-` are reserved, so a feed never takes a slug the build makes
+
+`suggestSlug(name)` makes a slug from a feed's `name`: accents folded, apostrophes dropped, other characters turned into dashes, then cut at a dash to 40 characters ("Blatant's IPA Library" → `blatants-ipa-library`). It gives nothing when no slug passing the rules is left. `duplicateIdentifiers` finds the feeds whose AltStore `identifier` repeats an earlier one in slug order, for when the feeds are read.
+
+The other rules need the feed itself or the published files, so `source:check` will check them ([.scratch/contributing](../.scratch/contributing/spec.md), not built yet): that the slug was made from the feed's `name`; that a slug shared with `sources.json` really is that **Source**; that its `identifier` is not already listed; and that no published slug was renamed.
+
 ## Trust Levels
 
 - `trust.json` on `main`, maintained by the maintainer: one object keyed by `slug`, for example `{ "ipavault": { "level": "trusted" }, "glesign": { "level": "caution", "reason": "…" } }`.
@@ -515,6 +550,7 @@ The one setting kept out of it is `BACKEND_REPO`, which is secret (see *Local se
 - Modules (`src/`), each testable without the network:
   - aggregate fetch and sanity check
   - **Source** classification
+  - `feeds.json` and the slug rules (`feeds.js`, not yet used by the pipeline; see *Feeds*)
   - zip reader (central directory and single files)
   - plist reader (XML and binary)
   - the host rules and the polite fetcher (`polite-fetch.js`, `get` not yet used by the pipeline)
