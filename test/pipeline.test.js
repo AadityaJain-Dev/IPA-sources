@@ -5,9 +5,9 @@ import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { execFileSync } from 'node:child_process';
 import { validateConfig } from '../src/config.js';
-import { runBuild, runSeed, mergeFacts, neverAttempted, ipaURLs } from '../src/pipeline.js';
-import { seedUpload, seedDownload, SeedUploadError } from '../src/seed-upload.js';
-import { openFactsStore, readFacts } from '../src/facts-store.js';
+import { runBuild, runSeed, neverAttempted, ipaURLs } from '../src/pipeline.js';
+import { seedUpload, seedDownload } from '../src/seed-upload.js';
+import { readFacts } from '../src/facts-store.js';
 import { storeLines } from './helpers/facts.js';
 import { tilePNG } from '../src/icons.js';
 import { fakeFetch, fakeClock, makeIpa } from './helpers/fake-host.js';
@@ -182,31 +182,22 @@ test('ipaURLs puts the newest Entries first', () => {
   assert.match(urls.at(-1), /UTM/, 'the 2024 UTM build is last');
 });
 
-test('mergeFacts prefers ok records, then the latest attempt', () => {
-  const a = new Map([['u1', { url: 'u1', status: 'ok' }], ['u2', { url: 'u2', status: 'failed', lastTriedAt: '2026-01-01' }]]);
-  const b = new Map([['u1', { url: 'u1', status: 'failed', lastTriedAt: '2026-12-01' }], ['u2', { url: 'u2', status: 'failed', lastTriedAt: '2026-02-01' }], ['u3', { url: 'u3', status: 'ok' }]]);
-  const merged = mergeFacts(a, b);
-  assert.equal(merged.get('u1').status, 'ok');
-  assert.equal(merged.get('u2').lastTriedAt, '2026-02-01');
-  assert.equal(merged.size, 3);
-});
-
-test('seed then seed-upload pushes the facts store to a new publish branch, merging on later uploads', async () => {
+test('seed then seed-upload puts the facts store in the Backend, and another computer gets it', async () => {
   const root = temp('seed-');
-  const remote = join(root, 'remote.git');
-  const repo = join(root, 'repo');
+  const remote = join(root, 'backend.git');
   const env = { GIT_AUTHOR_NAME: 'Test', GIT_AUTHOR_EMAIL: 'test@example.invalid', GIT_COMMITTER_NAME: 'Test', GIT_COMMITTER_EMAIL: 'test@example.invalid' };
   const git = (args, cwd) => execFileSync('git', args, { cwd, env: { ...process.env, ...env }, encoding: 'utf8' }).trim();
-  git(['init', '-q', '--bare', remote], root);
-  git(['init', '-q', '-b', 'main', repo], root);
-  writeFileSync(join(repo, 'README.md'), 'x');
-  git(['add', '.'], repo);
-  git(['commit', '-q', '-m', 'init'], repo);
-  git(['remote', 'add', 'origin', remote], repo);
-  git(['push', '-q', 'origin', 'main'], repo);
+  git(['init', '-q', '--bare', '-b', 'main', remote], root);
+  const setup = join(root, 'setup');
+  git(['clone', '-q', remote, setup], root);
+  git(['checkout', '-q', '-B', 'main'], setup);
+  writeFileSync(join(setup, 'variants.json'), JSON.stringify({ version: 1, sources: {} }));
+  git(['add', '.'], setup);
+  git(['commit', '-q', '-m', 'filled'], setup);
+  git(['push', '-q', 'origin', 'main'], setup);
 
-  const stateDir = join(repo, '.cache', '_state');
-  const aggregateFile = join(repo, '.cache', 'repo.json');
+  const stateDir = join(root, 'one', '_state');
+  const aggregateFile = join(root, 'one', 'repo.json');
   // The seed has no budget: every IPA is attempted (the 404 one is recorded as failed).
   const summary = await runSeed({ config, stateDir, fetch: network(), clock: fakeClock(), saveAggregate: aggregateFile });
   assert.equal(summary.ok, fixture.apps.length - 1);
@@ -216,37 +207,18 @@ test('seed then seed-upload pushes the facts store to a new publish branch, merg
   assert.ok(existsSync(join(stateDir, 'hosts.json')));
   assert.equal(neverAttempted(fixture.apps, readFacts(join(stateDir, 'ipa-facts'))).length, 0);
 
-  const first = seedUpload({ repoDir: repo, stateDir, aggregateFile, env });
-  assert.equal(first.pushed, true);
-  const publishedFiles = git(['ls-tree', '--name-only', 'origin/publish:_state/ipa-facts'], repo).split('\n');
-  assert.equal(publishedFiles.length, 16);
-  const published = publishedFiles.flatMap((name) => git(['show', `origin/publish:_state/ipa-facts/${name}`], repo).split('\n').filter(Boolean));
-  assert.equal(published.length, fixture.apps.length);
-  assert.equal(git(['ls-tree', '--name-only', 'origin/publish'], repo), '_state', 'the publish branch holds only _state');
-  assert.equal(git(['ls-tree', '--name-only', 'origin/publish:_state'], repo), 'ipa-facts', 'hosts.json stays local');
-  assert.equal(git(['branch', '--list', 'publish*'], repo), '', 'no leftover local branch');
-  assert.equal(seedUpload({ repoDir: repo, stateDir, aggregateFile, env }).pushed, false, 'nothing new to push');
+  const backend = { repo: 'owner/backend', url: remote };
+  const first = seedUpload({ backend, backendDir: join(root, 'one', 'backend'), stateDir, aggregateFile, env });
+  assert.deepEqual(first, { records: fixture.apps.length, pushed: true });
+  const tracked = git(['ls-tree', '-r', '--name-only', 'main'], remote).split('\n');
+  assert.equal(tracked.filter((path) => path.startsWith('ipa-facts/')).length, 16);
+  assert.deepEqual(tracked.filter((path) => !path.startsWith('ipa-facts/')), ['variants.json'], 'hosts.json stays local');
 
-  // Another computer: a fresh clone gets the uploaded facts and keeps its own newer ones.
-  const clone = join(root, 'clone');
-  git(['clone', '-q', remote, clone], root);
-  const cloneState = join(clone, '.cache', '_state');
-  assert.deepEqual(seedDownload({ repoDir: clone, stateDir: cloneState, env }), { downloaded: fixture.apps.length, records: fixture.apps.length });
+  // Another computer: a fresh clone gets the uploaded facts.
+  const cloneState = join(root, 'two', '_state');
+  const downloaded = seedDownload({ backend, backendDir: join(root, 'two', 'backend'), stateDir: cloneState, env });
+  assert.deepEqual(downloaded, { downloaded: fixture.apps.length, records: fixture.apps.length });
   assert.equal(readFacts(join(cloneState, 'ipa-facts')).size, fixture.apps.length);
-  rmSync(join(cloneState, 'ipa-facts'), { recursive: true });
-  writeFileSync(join(cloneState, 'ipa-facts.jsonl'), `${JSON.stringify({ url: 'https://example.com/new.ipa', status: 'ok' })}\n`);
-  assert.equal(seedDownload({ repoDir: clone, stateDir: cloneState, env }).records, fixture.apps.length + 1);
-  assert.equal(seedDownload({ repoDir: clone, stateDir: cloneState, env, branch: 'missing' }).downloaded, 0);
-
-  // An old single file, not yet moved into the folder, is not uploaded.
-  rmSync(join(stateDir, 'ipa-facts'), { recursive: true });
-  writeFileSync(join(stateDir, 'ipa-facts.jsonl'), `${JSON.stringify({ url: fixture.apps[0].downloadURL, status: 'ok' })}\n`);
-  assert.throws(() => seedUpload({ repoDir: repo, stateDir, aggregateFile, env }), /Run "npm run seed" once first/);
-  assert.ok(existsSync(join(stateDir, 'ipa-facts.jsonl')), 'and is left as it is');
-  rmSync(join(stateDir, 'ipa-facts.jsonl'));
-  assert.throws(() => seedUpload({ repoDir: repo, stateDir, aggregateFile, env }), SeedUploadError);
-  openFactsStore(join(stateDir, 'ipa-facts')).append({ url: fixture.apps[0].downloadURL, status: 'ok' });
-  assert.throws(() => seedUpload({ repoDir: repo, stateDir, aggregateFile, env }), /never attempted/);
 });
 
 test('seed: a host that never answers is saved as unreachable, skipped next time, and --recheck-hosts tries it again', async () => {

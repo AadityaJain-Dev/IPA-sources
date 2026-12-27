@@ -6,7 +6,7 @@ import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { factsKey, FactsMap, readFactsFile, markAndPrune, openFactsStore } from '../src/facts-store.js';
 import { selectWork } from '../src/inspector.js';
-import { mergeFacts, neverAttempted, runBuild } from '../src/pipeline.js';
+import { neverAttempted, runBuild } from '../src/pipeline.js';
 import { validateConfig } from '../src/config.js';
 import { renderReport } from '../src/site.js';
 import { fakeFetch, fakeClock, makeIpa } from './helpers/fake-host.js';
@@ -70,12 +70,6 @@ test('selectWork and neverAttempted treat the same file under a new token as alr
   assert.equal(sel.neverTried, 1);
   assert.deepEqual(sel.neverTriedByHost, [{ host: 'fastsign.dev', count: 1 }]);
   assert.deepEqual(neverAttempted([{ downloadURL: tg('new') }], facts), []);
-});
-
-test('mergeFacts collapses tokens too', () => {
-  const merged = mergeFacts(new FactsMap([[tg('a'), { url: tg('a'), status: 'ok', checkedAt: '2026-12-21T00:00:00Z' }]]), new Map([[tg('b'), { url: tg('b'), status: 'failed', lastTriedAt: '2026-12-25T00:00:00Z' }]]));
-  assert.equal(merged.size, 1);
-  assert.equal(merged.get(tg('c')).status, 'ok');
 });
 
 test('markAndPrune: marks missing records, clears returning ones, archives after the grace period', () => {

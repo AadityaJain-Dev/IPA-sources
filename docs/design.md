@@ -216,9 +216,16 @@ Re-running the same command resumes: URLs already `ok`, and `unreadable` ones no
 ### Local seed run
 
 - `npm run seed`: inspects every IPA with no per-run limit, including each `ok` one below the current **Facts version**. An IPA in the local facts archive is moved back to the store instead of read. An old record stays in use until the new one replaces it, so a re-read stopped half way loses nothing. The first one (2026-12-21/22) took about 9 hours across two computers, at about 100 GitHub reads a minute; its results are in [docs/aggregate-repo.md](aggregate-repo.md). It writes the facts store and `hosts.json` under `.cache/_state/` (gitignored), and at the end of every run `.cache/seed-report.md`: this run's counts, where every IPA stands (ok, damaged, failed, unreadable, never tried), how many `ok` records are still below the current **Facts version**, a per-host table of what is left (those included), unreachable hosts, upgrades that failed this run, and every failed or unreadable IPA with its reason.
-- The two commands below still use `_state/` on the `publish` branch, not the **Backend** ([.scratch/private-state](../.scratch/private-state/spec.md) 05 moves them). The workflow no longer writes that folder and deletes it, so there is nothing to download, and an upload would put the facts store back on the public branch: **don't run `seed:upload` until then.**
-- `npm run seed:upload`: commits the facts store into `_state/ipa-facts/` on the `publish` branch (creating the branch if it does not exist) and pushes; a branch still holding the old single file is moved into the folder in the same commit. It refuses a local store that is still the old single file, and says to run `seed` once first. It never uploads `hosts.json`: reachability depends on the network. It refuses while some IPAs were never attempted, and says how many remain; `--force` overrides. Failed IPAs still waiting for a retry do not block it, because the daily runs retry them.
-- `npm run seed:download`: merges the facts store from `_state/` on the `publish` branch into the local one (an `ok` record wins; between two `ok` records the higher **Facts version**, then the newer read; otherwise the newer attempt; records that share a Facts key are combined) and pushes nothing. `seed:upload` merges the same way. `npm run seed` does the same merge at the start of every run, so an IPA that `publish` already has a record for is read again only for a newer **Facts version** (or a due retry or recheck), and a seed continues on another computer after a fresh clone. A branch still holding the old single file is read from it, and a local old file is moved into the folder. It says `Merged N IPA records from origin/publish (now M).` on stderr. A record `publish` marked `missingSince` comes along; a seed never prunes. If the branch cannot be reached (each git call of the merge has a 30 s timeout), the seed says so and continues from the local store (an empty store starts from scratch). `--no-download` skips the merge and makes no git call; for a clean re-read, delete `.cache/_state/ipa-facts/` and pass `--no-download`. `hosts.json` is never merged.
+- **Which Backend.** The seed commands read its `owner/name` from `BACKEND_REPO`, in the environment or else in a gitignored `.env` in the repository folder (the environment wins). It is checked like a config value: missing, or not `owner/name`, stops the command before any git call with a message that does not repeat the value. The name is never written into `config.json`, a log line or a report: it is taken out of git's own error messages too. The remote is `https://github.com/<BACKEND_REPO>.git`, reached with the user's own git login.
+- The commands keep a clone of the **Backend** in `.cache/backend` (see *State folder sync*) and move state between it and `.cache/_state`. Which files move, and how two copies are merged, comes from the state-file list (see *Code and tests*): today the facts store and its archive go both ways and `bridges.json` only comes down, so a local seed can read private feeds. `hosts.json`, the avatars and `variants.json` are never copied into `.cache/_state` or out of it (the clone, being a full one, holds them).
+- When two facts records meet, an `ok` one wins; between two `ok` records the higher **Facts version**, then the newer read; otherwise the newer attempt. Records that share a **Facts key** are combined. Of two records of the same read, the **Backend**'s is kept, with the build's `missingSince`. A seed never prunes. A store still in its old single file, local or in the **Backend**, is moved into the folder.
+- `npm run seed:download`: merges the **Backend** into `.cache/_state` and pushes nothing. It says `Merged N IPA records from the Backend (now M).`, or that the **Backend** has no IPA records yet.
+- `npm run seed` does the same merge at the start of every run, so an IPA that the **Backend** already has a record for is read again only for a newer **Facts version** (or a due retry or recheck), and a seed continues on another computer after a fresh clone. If the **Backend** cannot be reached, the seed says so and continues from the local store (an empty store starts from scratch). `--no-download` skips the merge, needs no `BACKEND_REPO` and makes no git call; for a clean re-read, delete `.cache/_state/ipa-facts/` and pass `--no-download`.
+- `npm run seed:upload`: pulls the **Backend**, merges the local facts store into it and pushes it (see *State folder sync*). It refuses, and pushes nothing:
+  - a local store that is still the old single file (it says to run `seed` once first), or an empty one
+  - while some IPAs were never attempted; it says how many remain, and `--force` overrides. Failed IPAs still waiting for a retry do not block it, because the daily runs retry them.
+  - a **Backend** with no `variants.json`: it has not been filled from `publish` yet, or `BACKEND_REPO` names another repository
+- No seed command writes this repository or its `publish` branch.
 
 ## Variants
 
@@ -427,14 +434,14 @@ Nothing from it goes into a public output: the run summary and artifact keep cou
 
 ## State folder sync
 
-A state folder that is a git clone is kept in step with its remote by `backend.js`. The remote and its credentials come from the caller (a checkout made by the workflow, or the user's own git login). The workflow checks the **Backend** out with `actions/checkout` and pushes it with `state-push`. No seed command uses the **Backend** yet (see *Local seed run*).
+A state folder that is a git clone is kept in step with its remote by `backend.js`. The remote and its credentials come from the caller (a checkout made by the workflow, or the user's own git login). The workflow checks the **Backend** out with `actions/checkout` and pushes it with `state-push`; the seed commands pull and push their own clone (see *Local seed run*). Apart from the maintainer's hand edits of `bridges.json`, only these two write the **Backend**.
 
-- **Pull** clones or fetches, and makes the folder's state files the remote's. Other untracked files are left alone.
+- **Pull** clones or fetches, and makes the folder's state files the remote's. Other untracked files are left alone. A failed clone into an empty folder is removed again, so half a clone is never reused.
 - **Push** commits only paths in the state-file list, and only when something changed. `bridges.json` is never committed. Of a retired file, only its removal is committed.
 - When the remote has moved on, or a push fails, the writer fetches and rebuilds its commit on the new tip, then tries again, up to 3 times. After that it fails loudly.
 - A file only one writer changed keeps that change, removals included. A file both changed is merged by its rule (see *Code and tests*).
 - **A pin is never changed under a writer.** If the `variants.json` merge would change a **Variant ID** or a real-ID choice this writer's registry holds (or give two new **Variants** one ID), nothing is pushed and the command fails, so the run stops before it publishes.
-- Each git call has a 30 s timeout. A token or `user:pass@` in a URL is replaced by `***` in logs and errors, and no state file's contents are ever logged.
+- Each git call has a 30 s timeout (5 minutes for the seed commands, whose first clone brings the whole **Backend**). A token or `user:pass@` in a URL is replaced by `***` in logs and errors, and no state file's contents are ever logged.
 
 ## Workflow (`.github/workflows/publish.yml`)
 
@@ -481,13 +488,16 @@ Watches the `<token>` in `fastsign.dev/d/<token>/<handle>/<file>` links, which c
 - `build`: `--out <dir>` (default `publish`), `--state <dir>` (default `<out>/_state`), `--budget <n>` (default `ipaReads.maxPerRun`), `--aggregate <file>` (use a saved repo.json), `--save-aggregate <file>` (keep the download, for the artifact), `--report <file>` (Markdown run report), `--recheck-hosts`
   - The state folder holds the facts store, the **Variant** registry (`variants.json`), the avatars and `hosts.json`. When `--state` points elsewhere, nothing is written under `<out>/_state`.
   - `build` stops with exit code 1, before fetching anything, when the state folder has no `variants.json` but `<out>/site/index.json` exists: an empty or wrong folder would choose published **Variant IDs** again. A first build into an empty `<out>` needs no registry.
-- `seed`: `--state <dir>` (default `.cache/_state`), `--aggregate <file>`, `--recheck-hosts`, `--no-download` (skip the merge of the publish branch's facts). The downloaded repo.json and `seed-report.md` go under `.cache/`. `seed-upload` and `seed-download` always use `.cache/_state`
+- `seed`: `--state <dir>` (default `.cache/_state`), `--aggregate <file>`, `--recheck-hosts`, `--no-download` (skip the merge of the **Backend**). The downloaded repo.json and `seed-report.md` go under `.cache/`. `seed-upload` and `seed-download` always use `.cache/_state`
 - `seed-upload`: `--force` uploads even when some IPAs were never attempted
 - `seed-download`: no options
+- `seed` (without `--no-download`), `seed-upload` and `seed-download` need `BACKEND_REPO` (see *Local seed run*)
 - `state-push`: `--state <dir>` (required), a state folder that is a git clone; `--message <text>` (default `Update state`). Commits the changed state files and pushes them (see *State folder sync*). Prints `State pushed.` or `Nothing to push.`; exit 1 when it cannot push.
 - `token-check`: `--log-dir <dir>` (required), the folder holding `token-log.jsonl`. Prints one line: `unchanged since <date>`, or `changed: <old> -> <new> after <n> min; old token answered <status>` (`changed: none -> <token>` on the first run; `old token answered no response` when the old-token request failed). Exit 0 for every outcome, including a failed old-token check; exit 1 when the current token cannot be read or `--log-dir` is missing.
 
 ## Config (`config.json` on `main`)
+
+The one setting kept out of it is `BACKEND_REPO`, which is secret (see *Local seed run*).
 
 - `aggregateURL`, `baseURL`, `identifierPrefix`
 - `minEntryRatio`
@@ -527,6 +537,7 @@ Watches the `<token>` in `fastsign.dev/d/<token>/<handle>/<file>` links, which c
   - IPA inspector with backoff (network behind an injectable fetch)
   - token monitor: `token-probe.js` (reads the token, probes the old one, builds the log entry; fetch injected) and `token-log.js` (the log file and one check run)
   - the state-file list and merge rules (`state-files.js`) and the git sync of a state folder (`backend.js`), tested against local bare repositories
+  - the seed commands' merge into and out of the **Backend** (`seed-upload.js`), tested the same way
 - **The state-file list** (`STATE_FILES` in `state-files.js`) names every state file with its merge rule and whether the seed commands move it. A new store is added there; a test fails when a rule has no implementation.
 
   | Path | Merge rule | Seed commands |

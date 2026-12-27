@@ -1,5 +1,9 @@
-// Loads and validates config.json. See README "Repository layout" and the spec's "Config" section.
+// Loads and validates config.json, and the one setting that is not in it: BACKEND_REPO.
+// See README "Repository layout" and the spec's "Config" section.
 import { readFile } from 'node:fs/promises';
+import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { parseEnv } from 'node:util';
 
 const DEFAULTS = {
   minEntryRatio: 0.5,
@@ -126,4 +130,39 @@ export async function loadConfig(path = new URL('../config.json', import.meta.ur
     throw new ConfigError(`Could not read config from ${path}: ${error.message}`);
   }
   return validateConfig(merge(raw, overrides));
+}
+
+const ENV_FILE = fileURLToPath(new URL('../.env', import.meta.url));
+const githubURL = (repo) => `https://github.com/${repo}.git`;
+// A GitHub owner and a repository name. A URL or a ".git" suffix would give a remote that does not exist.
+const REPOSITORY = /^[A-Za-z0-9][A-Za-z0-9-]*\/(?!\.\.?$)(?!.*\.git$)[A-Za-z0-9._-]+$/i;
+
+/** BACKEND_REPO as the .env file gives it; undefined without the file or the line. */
+function fromEnvFile(path) {
+  let bytes;
+  try {
+    bytes = readFileSync(path);
+  } catch (error) {
+    if (error.code === 'ENOENT') return undefined;
+    throw new ConfigError(`Could not read ${path} (${error.code}).`);
+  }
+  // Windows PowerShell 5.1 writes UTF-16 with `>`, and UTF-8 with a BOM with `-Encoding utf8`.
+  const text = bytes.toString(bytes[0] === 0xff && bytes[1] === 0xfe ? 'utf16le' : 'utf8');
+  return parseEnv(text.replace(/^\uFEFF/, '')).BACKEND_REPO;
+}
+
+/**
+ * The **Backend** the seed commands use: { repo, url }. `repo` is BACKEND_REPO (`owner/name`), from the environment
+ * or else the gitignored .env; it is secret, so it is never in config.json, a log line, a report or an error.
+ * `url` turns it into the remote; tests give a local repository instead.
+ */
+export function loadBackend({ env = process.env, envFile = ENV_FILE, url = githubURL } = {}) {
+  const repo = (env.BACKEND_REPO?.trim() || fromEnvFile(envFile)?.trim()) ?? '';
+  if (repo === '') {
+    throw new ConfigError('BACKEND_REPO is not set. Set it to the Backend repository\'s owner/name, in the environment or in a .env file in the repository folder (see README "Running the seed"). Only "seed --no-download" works without it.');
+  }
+  if (!REPOSITORY.test(repo)) {
+    throw new ConfigError('BACKEND_REPO must be owner/name: no URL and no ".git". Its value is not shown here; correct it in the environment or in .env.');
+  }
+  return { repo, url: url(repo) };
 }

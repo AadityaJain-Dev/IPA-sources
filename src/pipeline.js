@@ -7,7 +7,7 @@ import { publishIcons } from './icons.js';
 import { refreshAvatars, AVATARS_DIR } from './avatars.js';
 import { loadTrust } from './trust.js';
 import { loadSources, classifyEntries, orderedSources } from './sources.js';
-import { openFactsStore, markAndPrune, restoreArchived, FactsMap, pickRecord, factsVersionOf, STATUS, FACTS_VERSION, FACTS_DIR, ARCHIVE_DIR } from './facts-store.js';
+import { openFactsStore, markAndPrune, restoreArchived, factsVersionOf, STATUS, FACTS_VERSION, FACTS_DIR, ARCHIVE_DIR } from './facts-store.js';
 import { createIpaReader } from './ipa-reader.js';
 import { inspect, realClock, hostKey } from './inspector.js';
 import { loadHostState, saveHostState, internetCheck, HOSTS_FILE } from './host-state.js';
@@ -255,14 +255,4 @@ export function factTotals(facts, urls, { factsVersion = FACTS_VERSION } = {}) {
 /** URLs in the Aggregate Repo that the facts store has never attempted. */
 export function neverAttempted(entries, facts) {
   return ipaURLs(entries).filter((url) => !facts.has(url));
-}
-
-/** Combines two facts maps: an `ok` record wins, otherwise the more recent attempt. */
-export function mergeFacts(base, incoming) {
-  const merged = new FactsMap(base);
-  for (const [url, record] of incoming) {
-    const current = merged.get(url);
-    merged.set(url, current ? pickRecord(current, record) : record);
-  }
-  return merged;
 }

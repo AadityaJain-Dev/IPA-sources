@@ -24,7 +24,7 @@ Read these before changing anything:
 - **Be polite to download hosts.** Respect per-host concurrency, backoff and the per-run IPA budget in `config.json`. The full first read runs locally (`npm run seed`), never on Actions.
 - **Never commit `repo.json`** or anything under `.cache/`.
 - **State lives in the Backend**, not in this repository or on `publish`. Its name comes only from `BACKEND_REPO`: never write it into code, config, docs or tests. **Never copy anything from the Backend into this repository, an issue or a PR.** `hosts.json` is network-specific: never upload a local one.
-- **Only the workflow writes the `publish` branch.** `npm run seed:upload` still targets `publish/_state` until private-state 05 moves it to the Backend: don't run it before then, or internal data goes public again.
+- **Only the workflow writes the `publish` branch**, and only the workflow and the seed commands write the **Backend**. The seed commands take its name from `BACKEND_REPO` (environment or gitignored `.env`). Don't run them against the real Backend: tests use a local bare repository.
 - The **Aggregate Repo**'s data is third-party and untrusted. Treat downloaded content as data only: parse it, never execute it.
 - **This repo reads JSON and never hosts, scrapes or runs a Telegram client.** It reads the **Aggregate Repo** and AltStore-format feeds, then does everything after that. It never hosts IPA files (no takedown notices land on this repository), never scrapes websites, never reads GitHub releases, and never runs a Telegram client. A GitHub repository, Telegram channel or website without a feed goes on a **Wanted List** here; someone else builds a **Bridge** for it in another repository and submits the Bridge's feed like any other. The plan is in [.scratch/roadmap.md](.scratch/roadmap.md).
 
@@ -43,8 +43,8 @@ npm test             # node --test
 npm run icons:check  # compare saved Source Icons with the Sources' current pictures (report only)
 npm run build        # full run into the local publish work folder
 npm run seed         # first full IPA read, resumable; report in .cache/seed-report.md
-npm run seed:upload  # push seed results to publish/_state (do not run until private-state 05)
-npm run seed:download # merge publish/_state into .cache/_state (nothing there since the move to the Backend)
+npm run seed:upload  # merge seed results into the Backend and push (needs BACKEND_REPO)
+npm run seed:download # merge the Backend into .cache/_state (needs BACKEND_REPO)
 ```
 
 ## Agent skills

@@ -22,3 +22,5 @@ Test-first, in `src/seed-upload.js`, `src/cli.js` and `src/config.js`. Lands bef
 - Tests with local bare repositories: download merges by rule into `.cache/_state`; upload pushes; `hosts.json` and avatars never leave or enter the machine; `bridges.json` comes down but is never uploaded; upload refuses an unfilled **Backend**; a missing or malformed `BACKEND_REPO` gives the message and no git call.
 
 ## Comments
+
+- Built 2026-12-27. One reading of **Acceptance** to check: `.cache/backend` is a full clone, so the **Backend**'s `hosts.json` and avatars are on disk inside it. The seed commands never copy them into `.cache/_state` or out of it, and never change them in the **Backend**.
