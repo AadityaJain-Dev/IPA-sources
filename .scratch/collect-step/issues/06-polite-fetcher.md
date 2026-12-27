@@ -33,3 +33,5 @@ Test-first, with the fake host in `test/helpers/fake-host.js` and a fake clock.
   - with `label` set, no log line or error holds the URL or host
 
 ## Comments
+
+- Built with one optional addition to the signatures above: `rules`. For a feed and IPA inspection to share a pause, the caller (feed-collector/02) makes one `createHostRules({ config, hostState, clock, checkInternet, log })` and passes it as `rules` to both `createPoliteFetch` and `inspect()`; without it each keeps its own. `src/limited-fetch.js` needed no change.
