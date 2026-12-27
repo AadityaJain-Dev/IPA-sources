@@ -33,3 +33,9 @@ Test-first. Two small modules and one command, built on the git runner pattern o
 - A `state-push` test runs the command against a local bare repository.
 
 ## Comments
+
+> *Implemented by AI (2026-12-27). Where the code reads the ticket more narrowly:*
+
+- A merge rule applies only to a file both writers changed. A file one writer did not touch keeps the other's copy, so a stale clone cannot undo a newer `hosts.json` or bring back a pruned facts record.
+- `bridges.json` is in the list but `pushState` never stages it.
+- A "pin" covers a **Variant ID**, the real-ID keeper, and two new **Variants** not getting one ID.
