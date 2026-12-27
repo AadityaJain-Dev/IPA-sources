@@ -35,6 +35,7 @@ test('the list names every state file with its merge rule and what the seed move
     [
       ['ipa-facts/', 'facts', true, true],
       ['ipa-facts.jsonl', 'retired', false, false],
+      ['ipa-facts-archive/', 'facts', true, true],
       ['variants.json', 'registry', false, false],
       ['hosts.json', 'ours', false, false],
       ['avatars/', 'ours', false, false],

@@ -6,7 +6,7 @@
 // writers' copies are simply combined. State is internal: no rule logs a file or puts its contents in an error.
 import { copyFileSync, existsSync, rmSync } from 'node:fs';
 import { isDeepStrictEqual } from 'node:util';
-import { readFactsFile, compactFactsFile, pickRecord, FactsMap, FACTS_DIR, LEGACY_FACTS_FILE } from './facts-store.js';
+import { readFactsFile, compactFactsFile, pickRecord, FactsMap, FACTS_DIR, ARCHIVE_DIR, LEGACY_FACTS_FILE } from './facts-store.js';
 import { loadRegistry, saveRegistry } from './variants.js';
 
 export class PinConflictError extends Error {}
@@ -16,6 +16,7 @@ export const STATE_FILES = Object.freeze([
   { path: `${FACTS_DIR}/`, rule: 'facts', seed: { download: true, upload: true } },
   // The facts store's old single file. A writer only ever removes it, after moving its records into the folder.
   { path: LEGACY_FACTS_FILE, rule: 'retired', seed: { download: false, upload: false } },
+  { path: `${ARCHIVE_DIR}/`, rule: 'facts', seed: { download: true, upload: true } },
   { path: 'variants.json', rule: 'registry', seed: { download: false, upload: false } },
   // hosts.json and avatars describe the network GitHub Actions runs on, so they never reach a local machine.
   { path: 'hosts.json', rule: 'ours', seed: { download: false, upload: false } },

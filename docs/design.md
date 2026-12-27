@@ -155,6 +155,10 @@ Every record carries `factsVersion`, the **Facts version** it was written with; 
 
 The store is a folder, `ipa-facts/` in the state folder, of 16 files, `0.jsonl` … `f.jsonl`, one JSON record per line, so that no file nears GitHub's 100 MiB limit as the records grow. A record goes to the file named by the first hex digit of the SHA-1 of its **Facts key**, so the files stay even whatever the URLs look like. Every file is read; compacting rewrites only the files whose content changes, so one changed record rewrites one file.
 
+**The facts archive.** A record no published **Entry** points to is moved, not deleted (see *Failure handling*): what took hours to read stays, with the day it went missing, for a returning IPA and for later statistics. The archive is a second folder of the same shape, `ipa-facts-archive/`, written by the same code. It is split because it only ever grows: at about 1.7 kB a record, one file would reach GitHub's 100 MiB limit at about 60,000 records, and one large **Source** changing its URLs could archive 10,000 at once.
+
+A move writes the copy before it removes the original (archiving: archive, then store; coming back: store, then archive), so a run stopped half way leaves the record in one of them or in both. A record in both becomes one again, the better of the two (an `ok` record wins, then the higher **Facts version**, then the newer attempt).
+
 The store used to be the single file `ipa-facts.jsonl` beside it. Whatever opens the store (`build`, `seed`) finds that file and no folder, writes the records into the folder under a temporary name, renames it into place and only then deletes the old file, so a run stopped half way loses nothing. It happens on its own, on the first daily run too. When both exist the folder is the store, and the old file is left alone and reported as left over in the log.
 
 **Damaged zips.** Some patched IPAs have wrong offsets in their zip index (seen on AppTesters builds that carry an injected dylib: Python's zipfile and `unzip -t` reject them too). They are read as far as possible instead of failing:
@@ -203,14 +207,15 @@ A build counts as verified only when its Info.plist was read (the IPA gave a bun
 | One file is broken (404, not a zip, no Info.plist) | Record `failed` with the reason and the try count. Retry after 1, then 2 days. After `ipaReads.maxTries` (3) mark it `unreadable` and recheck it every `ipaReads.recheckAfterDays` (7) days, forever; a failed recheck stays `unreadable`, a good one makes it `ok`. That **Entry** stays unverified meanwhile and is listed in the report. |
 | An upgrade fails (the URL already has an `ok` record below the current **Facts version**) | A failure never replaces facts that exist: the old record stays as it is, with no try count, and the next `seed` tries again. A read that succeeds but no longer gets the bundle ID the old record has (a damaged or unchecked IPA) counts as failed too. The seed report lists these with their reasons. A host in trouble is handled as above. |
 | Ctrl+C or sleep | First Ctrl+C: finish in-flight reads, save, exit. Second Ctrl+C: exit at once. |
-| An IPA leaves the **Aggregate Repo** | Its record is kept, with `missingSince` set to the day the build first found it missing; if it comes back the field is removed. After `ipaReads.pruneAfterDays` (30) days missing, the build deletes the record. Only the daily build prunes, after the sanity check passed (never `seed`), and only records that change are rewritten. A short outage of one upstream feed therefore costs nothing; a fastsign build is read in full, so it would cost up to 100 MB each. |
+| No published **Entry** points to a record's IPA any more | The record is kept, with `missingSince` set to the day the build first found it missing; if the IPA comes back the field is removed. After `ipaReads.pruneAfterDays` (30) days missing, the build moves the record to the facts archive (see *Facts store files*). Published means every **Entry** the build publishes, whatever it came from: today the **Aggregate Repo**'s. Only the daily build marks and archives, after the sanity check passed (never `seed`), and only records that change are rewritten. A short outage of one upstream feed therefore costs nothing. |
+| An archived IPA is published again | `build` and `seed` move its record back to the facts store before they choose what to read, so it is not downloaded again. |
 | Crash mid-write | During a run the facts store is append-only: one JSON line per result, written right away to its file. An unparseable last line is ignored on the next start. At the end of each run (and in `seed:upload`) it is compacted: the latest record per URL is kept and each file's lines are sorted by URL, so git stores only small daily differences. |
 
 Re-running the same command resumes: URLs already `ok`, and `unreadable` ones not yet due for their weekly recheck, are skipped. The one exception is that `seed` reads `ok` records below the current **Facts version** again. Work order: never-tried URLs, then due retries, then upgrades (`seed` only), then due rechecks. A live progress line shows: done / total · failed · paused hosts · estimated time left.
 
 ### Local seed run
 
-- `npm run seed`: inspects every IPA with no per-run limit, including each `ok` one below the current **Facts version**. An old record stays in use until the new one replaces it, so a re-read stopped half way loses nothing. The first one (2026-12-21/22) took about 9 hours across two computers, at about 100 GitHub reads a minute; its results are in [docs/aggregate-repo.md](aggregate-repo.md). It writes the facts store and `hosts.json` under `.cache/_state/` (gitignored), and at the end of every run `.cache/seed-report.md`: this run's counts, where every IPA stands (ok, damaged, failed, unreadable, never tried), how many `ok` records are still below the current **Facts version**, a per-host table of what is left (those included), unreachable hosts, upgrades that failed this run, and every failed or unreadable IPA with its reason.
+- `npm run seed`: inspects every IPA with no per-run limit, including each `ok` one below the current **Facts version**. An IPA in the local facts archive is moved back to the store instead of read. An old record stays in use until the new one replaces it, so a re-read stopped half way loses nothing. The first one (2026-12-21/22) took about 9 hours across two computers, at about 100 GitHub reads a minute; its results are in [docs/aggregate-repo.md](aggregate-repo.md). It writes the facts store and `hosts.json` under `.cache/_state/` (gitignored), and at the end of every run `.cache/seed-report.md`: this run's counts, where every IPA stands (ok, damaged, failed, unreadable, never tried), how many `ok` records are still below the current **Facts version**, a per-host table of what is left (those included), unreachable hosts, upgrades that failed this run, and every failed or unreadable IPA with its reason.
 - The two commands below still use `_state/` on the `publish` branch, not the **Backend** ([.scratch/private-state](../.scratch/private-state/spec.md) 05 moves them). The workflow no longer writes that folder and deletes it, so there is nothing to download, and an upload would put the facts store back on the public branch: **don't run `seed:upload` until then.**
 - `npm run seed:upload`: commits the facts store into `_state/ipa-facts/` on the `publish` branch (creating the branch if it does not exist) and pushes; a branch still holding the old single file is moved into the folder in the same commit. It refuses a local store that is still the old single file, and says to run `seed` once first. It never uploads `hosts.json`: reachability depends on the network. It refuses while some IPAs were never attempted, and says how many remain; `--force` overrides. Failed IPAs still waiting for a retry do not block it, because the daily runs retry them.
 - `npm run seed:download`: merges the facts store from `_state/` on the `publish` branch into the local one (an `ok` record wins; between two `ok` records the higher **Facts version**, then the newer read; otherwise the newer attempt; records that share a Facts key are combined) and pushes nothing. `seed:upload` merges the same way. `npm run seed` does the same merge at the start of every run, so an IPA that `publish` already has a record for is read again only for a newer **Facts version** (or a due retry or recheck), and a seed continues on another computer after a fresh clone. A branch still holding the old single file is read from it, and a local old file is moved into the folder. It says `Merged N IPA records from origin/publish (now M).` on stderr. A record `publish` marked `missingSince` comes along; a seed never prunes. If the branch cannot be reached (each git call of the merge has a 30 s timeout), the seed says so and continues from the local store (an empty store starts from scratch). `--no-download` skips the merge and makes no git call; for a clean re-read, delete `.cache/_state/ipa-facts/` and pass `--no-download`. `hosts.json` is never merged.
@@ -392,7 +397,7 @@ wrangler.jsonc             the Worker config, copied from deploy/
   - the number of **Developer Sources**, and the ones new this run
   - IPAs failed or unreadable, retries and weekly rechecks due or waiting
   - IPAs never tried before this run, by host, with a warning when they are more than 3% of all IPA URLs (a host that changes its URLs, like the fastsign token, shows up here first)
-  - facts records newly missing from the **Aggregate Repo**, back, and removed after 30 days
+  - facts records newly missing from the **Aggregate Repo**, back (and how many of those came from the archive), and archived after 30 days
   - unreachable hosts and their next check
   - values corrected by the IPA (min iOS, size, bundle ID, version)
   - unknown libraries
@@ -412,6 +417,7 @@ wrangler.jsonc             the Worker config, copied from deploy/
 The **Backend** is a private repository, on its `main` branch ([ADR-0005](adr/0005-private-state-public-code.md)). Its `owner/name` is the repository secret `BACKEND_REPO` and is never written into code, config or docs. Its root is the state folder. It holds the files of the state-file list (see *Code and tests*):
 
 - `ipa-facts/`: the facts store, 16 files of one line per download URL (see *Facts store files*)
+- `ipa-facts-archive/`: the facts archive, records no published **Entry** points to, in the same 16 files
 - `variants.json`: the **Variant** registry
 - `hosts.json`: hosts unreachable from GitHub Actions, with the date of their next check
 - `avatars/`: cached **Developer Source** avatars and `avatars.json`, their download dates
@@ -527,6 +533,7 @@ Watches the `<token>` in `fastsign.dev/d/<token>/<handle>/<file>` links, which c
   |---|---|---|
   | `ipa-facts/` | `facts`, file by file: by record, `pickRecord` for one both writers changed | download and upload |
   | `ipa-facts.jsonl` | `retired`: the old single file. A push commits its removal after the records moved into the folder; if another writer changed it meanwhile it stays, and is reported as left over | neither |
+  | `ipa-facts-archive/` | `facts`, as `ipa-facts/` | download and upload |
   | `variants.json` | `registry`: union by key; the pin already on the remote wins | neither |
   | `hosts.json` | `ours`: the pushing writer's copy | neither |
   | `avatars/` | `ours`, file by file | neither |
@@ -547,6 +554,7 @@ Watches the `<token>` in `fastsign.dev/d/<token>/<handle>/<file>` links, which c
   - `.strings` files in every encoding, and the feature names taken from a `Root.plist` or from the strings alone
   - resume after a partial facts store
   - the facts store's 16 files, and the move from the old single file
+  - archiving records no published **Entry** points to, and taking them back
   - host backoff and the offline stop
   - the polite fetcher: redirects, size and HTTPS limits, a pause shared with IPA inspection, and a `label` keeping the URL out of logs and errors
 - `publish.yml` runs `npm test` before building, and nothing is published if tests fail. The token monitor runs no tests, deliberately.
