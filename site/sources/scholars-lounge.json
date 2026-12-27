@@ -17,7 +17,7 @@
       "bundleID": "com.husk.app",
       "developerName": "scholars lounge",
       "subtitle": "Husk runs Android apps on iOS: drop in an APK, tap it, and it opens full-screen in a QEMU guest with hardware-accelerated display and audio. It…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libANGLE-shared, libFilePickerFix, libhuskps4, libqemu-aarch64-softmmu\n• Extensions: 2 (HuskDownloadsWidget, HuskJITHelper)\n• Devices: iPhone, iPad · Minimum iOS 15.5\n• Installs as: com.husk.app\n• Size: 316 MB\n──────────\nHusk runs Android apps on iOS: drop in an APK, tap it, and it opens full-screen in a QEMU guest with hardware-accelerated display and audio. It needs JIT and a debugger attached, so your sideloading setup must provide get-task-allow.",
+      "localizedDescription": "• Tweaks: libANGLE-shared, libFilePickerFix, libhuskps4, libqemu-aarch64-softmmu\n• Extensions: 2 (HuskDownloadsWidget, HuskJITHelper) · uses 3 App IDs\n• iOS 15.5 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHusk runs Android apps on iOS: drop in an APK, tap it, and it opens full-screen in a QEMU guest with hardware-accelerated display and audio. It needs JIT and a debugger attached, so your sideloading setup must provide get-task-allow.",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/93755.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/93755.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/93755-Husk.ipa",
           "size": 316417852,
           "minOSVersion": "15.5",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libANGLE-shared, libFilePickerFix, libhuskps4, libqemu-aarch64-softmmu\n• Extensions: 2 (HuskDownloadsWidget, HuskJITHelper)\n• Devices: iPhone, iPad · Minimum iOS 15.5\n• Installs as: com.husk.app\n• Size: 316 MB\n──────────\nHusk runs Android apps on iOS: drop in an APK, tap it, and it opens full-screen in a QEMU guest with hardware-accelerated display and audio. It…"
+          "localizedDescription": "• Tweaks: libANGLE-shared, libFilePickerFix, libhuskps4, libqemu-aarch64-softmmu\n• Extensions: 2 (HuskDownloadsWidget, HuskJITHelper) · uses 3 App IDs\n• iOS 15.5 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHusk runs Android apps on iOS: drop in an APK, tap it, and it opens full-screen in a QEMU guest with hardware-accelerated display and audio. It…"
         }
       ],
       "version": "3.5",
       "versionDate": "2026-12-27",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: libANGLE-shared, libFilePickerFix, libhuskps4, libqemu-aarch64-softmmu\n• Extensions: 2 (HuskDownloadsWidget, HuskJITHelper)\n• Devices: iPhone, iPad · Minimum iOS 15.5\n• Installs as: com.husk.app\n• Size: 316 MB\n──────────\nHusk runs Android apps on iOS: drop in an APK, tap it, and it opens full-screen in a QEMU guest with hardware-accelerated display and audio. It…",
+      "versionDescription": "• Tweaks: libANGLE-shared, libFilePickerFix, libhuskps4, libqemu-aarch64-softmmu\n• Extensions: 2 (HuskDownloadsWidget, HuskJITHelper) · uses 3 App IDs\n• iOS 15.5 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHusk runs Android apps on iOS: drop in an APK, tap it, and it opens full-screen in a QEMU guest with hardware-accelerated display and audio. It…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/93755-Husk.ipa",
       "size": 316417852,
       "minOSVersion": "15.5",
@@ -47,7 +47,7 @@
       "bundleID": "com.christianselig.Apollo",
       "developerName": "scholars lounge",
       "subtitle": "Apollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: ApolloOpenInFix, ApolloReborn, libFLEX\n• Extensions: 7 (ApolloIntentions, ApolloRebornWidgets, Apollofari…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.christianselig.Apollo\n• Size: 138 MB\n──────────\nApollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own Reddit and Imgur API keys, unlocks several Ultra features, and adds inline media, translation, avatars, saved categories and an iOS 26 Liquid Glass refresh. Needs a paid certificate.",
+      "localizedDescription": "• Tweaks: ApolloOpenInFix, ApolloReborn, libFLEX\n• Extensions: 7 (ApolloIntentions, ApolloRebornWidgets, Apollofari…) · uses 8 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nApollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own Reddit and Imgur API keys, unlocks several Ultra features, and adds inline media, translation, avatars, saved categories and an iOS 26 Liquid Glass refresh. Needs a paid certificate.",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/93278.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/93278.png",
       "tintColor": "000000",
@@ -59,12 +59,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/93278-Apollo-Reborn-4.3.0.ipa",
           "size": 138390526,
           "minOSVersion": "15.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: ApolloOpenInFix, ApolloReborn, libFLEX\n• Extensions: 7 (ApolloIntentions, ApolloRebornWidgets, Apollofari…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.christianselig.Apollo\n• Size: 138 MB\n──────────\nApollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own…"
+          "localizedDescription": "• Tweaks: ApolloOpenInFix, ApolloReborn, libFLEX\n• Extensions: 7 (ApolloIntentions, ApolloRebornWidgets, Apollofari…) · uses 8 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nApollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own…"
         }
       ],
       "version": "4.3.0",
       "versionDate": "2026-12-24",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: ApolloOpenInFix, ApolloReborn, libFLEX\n• Extensions: 7 (ApolloIntentions, ApolloRebornWidgets, Apollofari…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.christianselig.Apollo\n• Size: 138 MB\n──────────\nApollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own…",
+      "versionDescription": "• Tweaks: ApolloOpenInFix, ApolloReborn, libFLEX\n• Extensions: 7 (ApolloIntentions, ApolloRebornWidgets, Apollofari…) · uses 8 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nApollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/93278-Apollo-Reborn-4.3.0.ipa",
       "size": 138390526,
       "minOSVersion": "15.0",
@@ -77,7 +77,7 @@
       "bundleID": "com.christianselig.Apollo.noextensions",
       "developerName": "scholars lounge",
       "subtitle": "Apollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: ApolloOpenInFix, ApolloReborn, libFLEX\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.christianselig.Apollo\n• Size: 128 MB\n──────────\nApollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own Reddit and Imgur API keys, unlocks several Ultra features, and adds inline media, translation, avatars, saved categories and an iOS 26 Liquid Glass refresh. Needs a paid certificate.",
+      "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: ApolloOpenInFix, ApolloReborn, libFLEX\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nApollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own Reddit and Imgur API keys, unlocks several Ultra features, and adds inline media, translation, avatars, saved categories and an iOS 26 Liquid Glass refresh. Needs a paid certificate.",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/93279.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/93279.png",
       "tintColor": "000000",
@@ -89,12 +89,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/93279-Apollo-Reborn-4.3.0-NOEXTENSIONS.ipa",
           "size": 128107798,
           "minOSVersion": "15.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: ApolloOpenInFix, ApolloReborn, libFLEX\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.christianselig.Apollo\n• Size: 128 MB\n──────────\nApollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own…"
+          "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: ApolloOpenInFix, ApolloReborn, libFLEX\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nApollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own…"
         }
       ],
       "version": "4.3.0",
       "versionDate": "2026-12-24",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: ApolloOpenInFix, ApolloReborn, libFLEX\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.christianselig.Apollo\n• Size: 128 MB\n──────────\nApollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own…",
+      "versionDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: ApolloOpenInFix, ApolloReborn, libFLEX\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nApollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/93279-Apollo-Reborn-4.3.0-NOEXTENSIONS.ipa",
       "size": 128107798,
       "minOSVersion": "15.0",
@@ -107,7 +107,7 @@
       "bundleID": "app.vesper",
       "developerName": "scholars lounge",
       "subtitle": "Vesper is a native iOS content hub that brings movie and TV discovery, Stremio add-ons, and playback together on iPhone and iPad. Find something to…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (VesperWidgets)\n• Devices: iPhone, iPad · Minimum iOS 27.0\n• Installs as: app.vesper\n• Size: 18 MB\n──────────\nVesper is a native iOS content hub that brings movie and TV discovery, Stremio add-ons, and playback together on iPhone and iPad. Find something to watch, save titles for later, and pick up where you left off. For Dolby Vision and HDR playback, choose AVPlayer.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (VesperWidgets) · uses 2 App IDs\n• iOS 27.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nVesper is a native iOS content hub that brings movie and TV discovery, Stremio add-ons, and playback together on iPhone and iPad. Find something to watch, save titles for later, and pick up where you left off. For Dolby Vision and HDR playback, choose AVPlayer.",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/93075.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/93075.png",
       "tintColor": "000000",
@@ -119,7 +119,7 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/93075-Vesper.ipa",
           "size": 18092871,
           "minOSVersion": "27.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (VesperWidgets)\n• Devices: iPhone, iPad · Minimum iOS 27.0\n• Installs as: app.vesper\n• Size: 18 MB\n──────────\nVesper is a native iOS content hub that brings movie and TV discovery, Stremio add-ons, and playback together on iPhone and iPad. Find something to…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (VesperWidgets) · uses 2 App IDs\n• iOS 27.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nVesper is a native iOS content hub that brings movie and TV discovery, Stremio add-ons, and playback together on iPhone and iPad. Find something to…"
         },
         {
           "version": "0.6",
@@ -128,12 +128,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/92396-Vesper.ipa",
           "size": 17891615,
           "minOSVersion": "27.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (VesperWidgets)\n• Devices: iPhone, iPad · Minimum iOS 27.0\n• Installs as: app.vesper\n• Size: 18 MB\n──────────\nVesper is a native iOS content hub that brings movie and TV discovery, Stremio add-ons, and playback together on iPhone and iPad. Find something to…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (VesperWidgets) · uses 2 App IDs\n• iOS 27.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nVesper is a native iOS content hub that brings movie and TV discovery, Stremio add-ons, and playback together on iPhone and iPad. Find something to…"
         }
       ],
       "version": "0.7",
       "versionDate": "2026-12-23",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (VesperWidgets)\n• Devices: iPhone, iPad · Minimum iOS 27.0\n• Installs as: app.vesper\n• Size: 18 MB\n──────────\nVesper is a native iOS content hub that brings movie and TV discovery, Stremio add-ons, and playback together on iPhone and iPad. Find something to…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (VesperWidgets) · uses 2 App IDs\n• iOS 27.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nVesper is a native iOS content hub that brings movie and TV discovery, Stremio add-ons, and playback together on iPhone and iPad. Find something to…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/93075-Vesper.ipa",
       "size": 18092871,
       "minOSVersion": "27.0",
@@ -146,7 +146,7 @@
       "bundleID": "com.atebits.Tweetie2",
       "developerName": "scholars lounge",
       "subtitle": "Tweaks: bhFLEX, BHTwitter, CallessKit",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: BHTwitter, CallessKit, libbhFLEX\n• Extensions: 5 (OpenTwitterSafariExtension, ShareExtension, TwitterNotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.4\n• Installs as: com.atebits.Tweetie2\n• Size: 328 MB\n──────────\nA modified X (Twitter) build that restores classic Twitter branding and adds BHTwitter extras like video downloads, ad removal, premium features, themes and custom tab bar options. To open the NeoFreeBird settings, hold the Twitter/X icon at the top of the main feed.",
+      "localizedDescription": "• Tweaks: BHTwitter, CallessKit, libbhFLEX\n• Extensions: 5 (OpenTwitterSafariExtension, ShareExtension, TwitterNotificationContentExtension…) · uses 6 App IDs\n• iOS 15.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified X (Twitter) build that restores classic Twitter branding and adds BHTwitter extras like video downloads, ad removal, premium features, themes and custom tab bar options. To open the NeoFreeBird settings, hold the Twitter/X icon at the top of the main feed.",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/93021.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/93021.png",
       "tintColor": "000000",
@@ -158,7 +158,7 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/93021-Twitter_12.54.1-NeoFreeBird_7.5.0.ipa",
           "size": 327884374,
           "minOSVersion": "15.4",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: BHTwitter, CallessKit, libbhFLEX\n• Extensions: 5 (OpenTwitterSafariExtension, ShareExtension, TwitterNotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.4\n• Installs as: com.atebits.Tweetie2\n• Size: 328 MB\n──────────\nA modified X (Twitter) build that restores classic Twitter branding and adds BHTwitter extras like video downloads, ad removal, premium features…"
+          "localizedDescription": "• Tweaks: BHTwitter, CallessKit, libbhFLEX\n• Extensions: 5 (OpenTwitterSafariExtension, ShareExtension, TwitterNotificationContentExtension…) · uses 6 App IDs\n• iOS 15.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified X (Twitter) build that restores classic Twitter branding and adds BHTwitter extras like video downloads, ad removal, premium features…"
         },
         {
           "version": "12.52",
@@ -167,12 +167,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/92006-Twitter_12.52-NeoFreeBird_7.4.2.ipa",
           "size": 297118204,
           "minOSVersion": "15.4",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: BHTwitter, CallessKit, libbhFLEX\n• Extensions: 5 (OpenTwitterSafariExtension, ShareExtension, TwitterNotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.4\n• Installs as: com.atebits.Tweetie2\n• Size: 297 MB\n──────────\nA modified X (Twitter) build that restores classic Twitter branding and adds BHTwitter extras like video downloads, ad removal, premium features…"
+          "localizedDescription": "• Tweaks: BHTwitter, CallessKit, libbhFLEX\n• Extensions: 5 (OpenTwitterSafariExtension, ShareExtension, TwitterNotificationContentExtension…) · uses 6 App IDs\n• iOS 15.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified X (Twitter) build that restores classic Twitter branding and adds BHTwitter extras like video downloads, ad removal, premium features…"
         }
       ],
       "version": "12.54.1",
       "versionDate": "2026-12-23",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: BHTwitter, CallessKit, libbhFLEX\n• Extensions: 5 (OpenTwitterSafariExtension, ShareExtension, TwitterNotificationContentExtension…)\n• Devices: iPhone, iPad · Minimum iOS 15.4\n• Installs as: com.atebits.Tweetie2\n• Size: 328 MB\n──────────\nA modified X (Twitter) build that restores classic Twitter branding and adds BHTwitter extras like video downloads, ad removal, premium features…",
+      "versionDescription": "• Tweaks: BHTwitter, CallessKit, libbhFLEX\n• Extensions: 5 (OpenTwitterSafariExtension, ShareExtension, TwitterNotificationContentExtension…) · uses 6 App IDs\n• iOS 15.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified X (Twitter) build that restores classic Twitter branding and adds BHTwitter extras like video downloads, ad removal, premium features…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/93021-Twitter_12.54.1-NeoFreeBird_7.5.0.ipa",
       "size": 327884374,
       "minOSVersion": "15.4",
@@ -185,7 +185,7 @@
       "bundleID": "com.nuvio.media",
       "developerName": "scholars lounge",
       "subtitle": "Nuvio is a free, open-source media player that turns your own files into a browsable library with artwork, ratings, subtitles, and synced playback…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (DownloadsWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.1\n• Installs as: com.nuvio.media\n• Size: 101 MB\n──────────\nNuvio is a free, open-source media player that turns your own files into a browsable library with artwork, ratings, subtitles, and synced playback position across phone, desktop, and TV. It supports Stremio addons, and this Enhanced build is one of two variants offered alongside a Full Release.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (DownloadsWidgetExtension) · uses 2 App IDs\n• iOS 16.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNuvio is a free, open-source media player that turns your own files into a browsable library with artwork, ratings, subtitles, and synced playback position across phone, desktop, and TV. It supports Stremio addons, and this Enhanced build is one of two variants offered alongside a Full Release.",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/92887.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/92887.png",
       "tintColor": "000000",
@@ -197,7 +197,7 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/92887-nuvio-1.1.0-beta.10-enhanced-release.ipa",
           "size": 100512854,
           "minOSVersion": "16.1",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (DownloadsWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.1\n• Installs as: com.nuvio.media\n• Size: 101 MB\n──────────\nNuvio is a free, open-source media player that turns your own files into a browsable library with artwork, ratings, subtitles, and synced playback…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (DownloadsWidgetExtension) · uses 2 App IDs\n• iOS 16.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNuvio is a free, open-source media player that turns your own files into a browsable library with artwork, ratings, subtitles, and synced playback…"
         },
         {
           "version": "1.1.0-beta.9",
@@ -206,7 +206,7 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/92144-nuvio-1.1.0-beta.9-enhanced-release.ipa",
           "size": 100298399,
           "minOSVersion": "16.1",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (DownloadsWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.1\n• Installs as: com.nuvio.media\n• Size: 100 MB\n──────────\nNuvio is a free, open-source media player that turns your own files into a browsable library with artwork, ratings, subtitles, and synced playback…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (DownloadsWidgetExtension) · uses 2 App IDs\n• iOS 16.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNuvio is a free, open-source media player that turns your own files into a browsable library with artwork, ratings, subtitles, and synced playback…"
         },
         {
           "version": "1.1.0-beta.8",
@@ -215,7 +215,7 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/91742-nuvio-1.1.0-beta.8-enhanced-release.ipa",
           "size": 98455798,
           "minOSVersion": "16.1",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (DownloadsWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.1\n• Installs as: com.nuvio.media\n• Size: 98 MB\n──────────\nNuvio is a free, open-source media player that turns your own files into a browsable library with artwork, ratings, subtitles, and synced playback…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (DownloadsWidgetExtension) · uses 2 App IDs\n• iOS 16.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNuvio is a free, open-source media player that turns your own files into a browsable library with artwork, ratings, subtitles, and synced playback…"
         },
         {
           "version": "1.1.0-beta.7",
@@ -224,12 +224,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/91284-nuvio-1.1.0-beta.7-enhanced-release.ipa",
           "size": 98027691,
           "minOSVersion": "16.1",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (DownloadsWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.1\n• Installs as: com.nuvio.media\n• Size: 98 MB\n──────────\nNuvio is a free, open-source media player that turns your own files into a browsable library with artwork, ratings, subtitles, and synced playback…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (DownloadsWidgetExtension) · uses 2 App IDs\n• iOS 16.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNuvio is a free, open-source media player that turns your own files into a browsable library with artwork, ratings, subtitles, and synced playback…"
         }
       ],
       "version": "1.1.0-beta.10",
       "versionDate": "2026-12-22",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (DownloadsWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.1\n• Installs as: com.nuvio.media\n• Size: 101 MB\n──────────\nNuvio is a free, open-source media player that turns your own files into a browsable library with artwork, ratings, subtitles, and synced playback…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (DownloadsWidgetExtension) · uses 2 App IDs\n• iOS 16.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNuvio is a free, open-source media player that turns your own files into a browsable library with artwork, ratings, subtitles, and synced playback…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/92887-nuvio-1.1.0-beta.10-enhanced-release.ipa",
       "size": 100512854,
       "minOSVersion": "16.1",
@@ -242,7 +242,7 @@
       "bundleID": "com.google.ios.youtube",
       "developerName": "scholars lounge",
       "subtitle": "Tweaks: DontEatMyContent, YouTubeDislikesReturn, VolumeBoostYT +11",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: DontEatMyContent, LowContrastMode, VolumeBoostYT, YTABConfig, YTLite, YTUHD, YTVideoOverlay, YTweaks, YouChooseQuality, YouGetCaption, YouGroupSettings, YouPiP, YouQuality, YouTubeDislikesReturn\n• Extensions: 1 (OpenYouTubeSafariExtension)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.google.ios.youtube\n• Size: 158 MB\n──────────\nYouTubePlus is a tweaked build of YouTube that adds Return YouTube Dislike counts, native Picture in Picture, a player quality button, automatic quality selection, caption viewing and copying, and volume boost up to 2000% via an edge swipe. It also keeps videos clear of the notch or Dynamic Island and requires iOS 17 or later.",
+      "localizedDescription": "• Tweaks: DontEatMyContent, LowContrastMode, VolumeBoostYT, YTABConfig, YTLite, YTUHD, YTVideoOverlay, YTweaks, YouChooseQuality, YouGetCaption, YouGroupSettings, YouPiP, YouQuality, YouTubeDislikesReturn\n• Extensions: 1 (OpenYouTubeSafariExtension) · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nYouTubePlus is a tweaked build of YouTube that adds Return YouTube Dislike counts, native Picture in Picture, a player quality button, automatic quality selection, caption viewing and copying, and volume boost up to 2000% via an edge swipe. It also keeps videos clear of the notch or Dynamic Island and requires iOS 17 or later.",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/92800.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/92800.png",
       "tintColor": "000000",
@@ -254,7 +254,7 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/92800-YouTubePlus_21.51.1_6.0.3.ipa",
           "size": 158453359,
           "minOSVersion": "17.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: DontEatMyContent, LowContrastMode, VolumeBoostYT, YTABConfig, YTLite, YTUHD, YTVideoOverlay, YTweaks, YouChooseQuality, YouGetCaption, YouGroupSettings, YouPiP, YouQuality, YouTubeDislikesReturn\n• Extensions: 1 (OpenYouTubeSafariExtension)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.google.ios.youtube\n• Size: 158 MB\n──────────\nYouTubePlus is a tweaked build of YouTube that adds Return YouTube Dislike counts, native Picture in Picture, a player quality button, automatic…"
+          "localizedDescription": "• Tweaks: DontEatMyContent, LowContrastMode, VolumeBoostYT, YTABConfig, YTLite, YTUHD, YTVideoOverlay, YTweaks, YouChooseQuality, YouGetCaption, YouGroupSettings, YouPiP, YouQuality, YouTubeDislikesReturn\n• Extensions: 1 (OpenYouTubeSafariExtension) · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nYouTubePlus is a tweaked build of YouTube that adds Return YouTube Dislike counts, native Picture in Picture, a player quality button, automatic…"
         },
         {
           "version": "21.33.6",
@@ -263,12 +263,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/92799-YouTubePlus_21.33.6_6.0.3.ipa",
           "size": 146040990,
           "minOSVersion": "16.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: DontEatMyContent, LowContrastMode, VolumeBoostYT, YTABConfig, YTLite, YTUHD, YTVideoOverlay, YTweaks, YouChooseQuality, YouGetCaption, YouGroupSettings, YouPiP, YouQuality, YouTubeDislikesReturn\n• Extensions: 1 (OpenYouTubeSafariExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.google.ios.youtube\n• Size: 146 MB\n──────────\nYouTubePlus is a tweaked build of YouTube that adds Return YouTube Dislike counts, native Picture in Picture, a player quality button, automatic…"
+          "localizedDescription": "• Tweaks: DontEatMyContent, LowContrastMode, VolumeBoostYT, YTABConfig, YTLite, YTUHD, YTVideoOverlay, YTweaks, YouChooseQuality, YouGetCaption, YouGroupSettings, YouPiP, YouQuality, YouTubeDislikesReturn\n• Extensions: 1 (OpenYouTubeSafariExtension) · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nYouTubePlus is a tweaked build of YouTube that adds Return YouTube Dislike counts, native Picture in Picture, a player quality button, automatic…"
         }
       ],
       "version": "21.51.1",
       "versionDate": "2026-12-21",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: DontEatMyContent, LowContrastMode, VolumeBoostYT, YTABConfig, YTLite, YTUHD, YTVideoOverlay, YTweaks, YouChooseQuality, YouGetCaption, YouGroupSettings, YouPiP, YouQuality, YouTubeDislikesReturn\n• Extensions: 1 (OpenYouTubeSafariExtension)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.google.ios.youtube\n• Size: 158 MB\n──────────\nYouTubePlus is a tweaked build of YouTube that adds Return YouTube Dislike counts, native Picture in Picture, a player quality button, automatic…",
+      "versionDescription": "• Tweaks: DontEatMyContent, LowContrastMode, VolumeBoostYT, YTABConfig, YTLite, YTUHD, YTVideoOverlay, YTweaks, YouChooseQuality, YouGetCaption, YouGroupSettings, YouPiP, YouQuality, YouTubeDislikesReturn\n• Extensions: 1 (OpenYouTubeSafariExtension) · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nYouTubePlus is a tweaked build of YouTube that adds Return YouTube Dislike counts, native Picture in Picture, a player quality button, automatic…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/92800-YouTubePlus_21.51.1_6.0.3.ipa",
       "size": 158453359,
       "minOSVersion": "17.0",
@@ -281,7 +281,7 @@
       "bundleID": "com.google.ios.youtube.ytkace",
       "developerName": "scholars lounge",
       "subtitle": "Tweaks: YTKACE",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: YTKACE\n• Extensions: 6 (IntentsExtension, NotificationContentExtension, NotificationServiceExtension…)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.google.ios.youtube\n• Size: 147 MB\n──────────\nA modified YouTube build that blocks ads across videos, feeds and Shorts, adds video and playlist downloads, background audio and Picture in Picture, plus SponsorBlock and Return YouTube Dislike. This release extends support back to iOS 15.",
+      "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: YTKACE\n• Extensions: 6 (IntentsExtension, NotificationContentExtension, NotificationServiceExtension…) · uses 7 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified YouTube build that blocks ads across videos, feeds and Shorts, adds video and playlist downloads, background audio and Picture in Picture, plus SponsorBlock and Return YouTube Dislike. This release extends support back to iOS 15.",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/92802.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/92802.png",
       "tintColor": "000000",
@@ -293,7 +293,7 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/92802-YTKACE_1.3.0_YouTube_21.51.1.ipa",
           "size": 146933347,
           "minOSVersion": "17.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: YTKACE\n• Extensions: 6 (IntentsExtension, NotificationContentExtension, NotificationServiceExtension…)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.google.ios.youtube\n• Size: 147 MB\n──────────\nA modified YouTube build that blocks ads across videos, feeds and Shorts, adds video and playlist downloads, background audio and Picture in…"
+          "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: YTKACE\n• Extensions: 6 (IntentsExtension, NotificationContentExtension, NotificationServiceExtension…) · uses 7 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified YouTube build that blocks ads across videos, feeds and Shorts, adds video and playlist downloads, background audio and Picture in…"
         },
         {
           "version": "21.33.6",
@@ -302,12 +302,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/92801-YTKACE_1.3.0_YouTube_iOS16_21.33.6.ipa",
           "size": 135074394,
           "minOSVersion": "16.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: YTKACE\n• Extensions: 6 (IntentsExtension, NotificationContentExtension, NotificationServiceExtension…)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.google.ios.youtube\n• Size: 135 MB\n──────────\nA modified YouTube build that blocks ads across videos, feeds and Shorts, adds video and playlist downloads, background audio and Picture in…"
+          "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: YTKACE\n• Extensions: 6 (IntentsExtension, NotificationContentExtension, NotificationServiceExtension…) · uses 7 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified YouTube build that blocks ads across videos, feeds and Shorts, adds video and playlist downloads, background audio and Picture in…"
         }
       ],
       "version": "21.51.1",
       "versionDate": "2026-12-21",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: YTKACE\n• Extensions: 6 (IntentsExtension, NotificationContentExtension, NotificationServiceExtension…)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.google.ios.youtube\n• Size: 147 MB\n──────────\nA modified YouTube build that blocks ads across videos, feeds and Shorts, adds video and playlist downloads, background audio and Picture in…",
+      "versionDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: YTKACE\n• Extensions: 6 (IntentsExtension, NotificationContentExtension, NotificationServiceExtension…) · uses 7 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified YouTube build that blocks ads across videos, feeds and Shorts, adds video and playlist downloads, background audio and Picture in…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/92802-YTKACE_1.3.0_YouTube_21.51.1.ipa",
       "size": 146933347,
       "minOSVersion": "17.0",
@@ -320,7 +320,7 @@
       "bundleID": "com.google.ios.youtube.donteatmycontent-lowcontrastmode-volumeb",
       "developerName": "scholars lounge",
       "subtitle": "Tweaks: DontEatMyContent, YouTubeNativeShare, YouTubeDislikesReturn +12",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: DontEatMyContent, LowContrastMode, VolumeBoostYT, YTABConfig, YTHoldForSpeed, YTLite, YTVideoOverlay, YTweaks, YouChooseQuality, YouGetCaption, YouGroupSettings, YouPiP, YouQuality, YouTubeDislikesReturn, YouTubeNativeShare\n• Extensions: 1 (OpenYouTubeSafariExtension)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.google.ios.youtube\n• Size: 157 MB\n──────────\nA modified YouTube build bundling YTLite with tweaks for Picture in Picture, dislike counts, caption copying, swipe volume boost, automatic quality selection, and a cleaner share sheet. It also keeps videos clear of the notch or Dynamic Island and adds a Safari extension for opening links in YouTube.",
+      "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: DontEatMyContent, LowContrastMode, VolumeBoostYT, YTABConfig, YTHoldForSpeed, YTLite, YTVideoOverlay, YTweaks, YouChooseQuality, YouGetCaption, YouGroupSettings, YouPiP, YouQuality, YouTubeDislikesReturn, YouTubeNativeShare\n• Extensions: 1 (OpenYouTubeSafariExtension) · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified YouTube build bundling YTLite with tweaks for Picture in Picture, dislike counts, caption copying, swipe volume boost, automatic quality selection, and a cleaner share sheet. It also keeps videos clear of the notch or Dynamic Island and adds a Safari extension for opening links in YouTube.",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/92077.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/92077.png",
       "tintColor": "000000",
@@ -332,7 +332,7 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/92077-YouTubePlus_21.50.4_6.0.2.ipa",
           "size": 157269119,
           "minOSVersion": "17.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: DontEatMyContent, LowContrastMode, VolumeBoostYT, YTABConfig, YTHoldForSpeed, YTLite, YTVideoOverlay, YTweaks, YouChooseQuality, YouGetCaption, YouGroupSettings, YouPiP, YouQuality, YouTubeDislikesReturn, YouTubeNativeShare\n• Extensions: 1 (OpenYouTubeSafariExtension)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.google.ios.youtube\n• Size: 157 MB\n──────────\nA modified YouTube build bundling YTLite with tweaks for Picture in Picture, dislike counts, caption copying, swipe volume boost, automatic quality…"
+          "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: DontEatMyContent, LowContrastMode, VolumeBoostYT, YTABConfig, YTHoldForSpeed, YTLite, YTVideoOverlay, YTweaks, YouChooseQuality, YouGetCaption, YouGroupSettings, YouPiP, YouQuality, YouTubeDislikesReturn, YouTubeNativeShare\n• Extensions: 1 (OpenYouTubeSafariExtension) · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified YouTube build bundling YTLite with tweaks for Picture in Picture, dislike counts, caption copying, swipe volume boost, automatic quality…"
         },
         {
           "version": "21.33.6",
@@ -341,12 +341,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/92076-YouTubePlus_21.33.6_6.0.2.ipa",
           "size": 145471990,
           "minOSVersion": "16.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: DontEatMyContent, LowContrastMode, VolumeBoostYT, YTABConfig, YTHoldForSpeed, YTLite, YTVideoOverlay, YTweaks, YouChooseQuality, YouGetCaption, YouGroupSettings, YouPiP, YouQuality, YouTubeDislikesReturn, YouTubeNativeShare\n• Extensions: 1 (OpenYouTubeSafariExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.google.ios.youtube\n• Size: 145 MB\n──────────\nA modified YouTube build bundling YTLite with tweaks for Picture in Picture, dislike counts, caption copying, swipe volume boost, automatic quality…"
+          "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: DontEatMyContent, LowContrastMode, VolumeBoostYT, YTABConfig, YTHoldForSpeed, YTLite, YTVideoOverlay, YTweaks, YouChooseQuality, YouGetCaption, YouGroupSettings, YouPiP, YouQuality, YouTubeDislikesReturn, YouTubeNativeShare\n• Extensions: 1 (OpenYouTubeSafariExtension) · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified YouTube build bundling YTLite with tweaks for Picture in Picture, dislike counts, caption copying, swipe volume boost, automatic quality…"
         }
       ],
       "version": "21.50.4",
       "versionDate": "2026-12-16",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: DontEatMyContent, LowContrastMode, VolumeBoostYT, YTABConfig, YTHoldForSpeed, YTLite, YTVideoOverlay, YTweaks, YouChooseQuality, YouGetCaption, YouGroupSettings, YouPiP, YouQuality, YouTubeDislikesReturn, YouTubeNativeShare\n• Extensions: 1 (OpenYouTubeSafariExtension)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: com.google.ios.youtube\n• Size: 157 MB\n──────────\nA modified YouTube build bundling YTLite with tweaks for Picture in Picture, dislike counts, caption copying, swipe volume boost, automatic quality…",
+      "versionDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: DontEatMyContent, LowContrastMode, VolumeBoostYT, YTABConfig, YTHoldForSpeed, YTLite, YTVideoOverlay, YTweaks, YouChooseQuality, YouGetCaption, YouGroupSettings, YouPiP, YouQuality, YouTubeDislikesReturn, YouTubeNativeShare\n• Extensions: 1 (OpenYouTubeSafariExtension) · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified YouTube build bundling YTLite with tweaks for Picture in Picture, dislike counts, caption copying, swipe volume boost, automatic quality…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/92077-YouTubePlus_21.50.4_6.0.2.ipa",
       "size": 157269119,
       "minOSVersion": "17.0",
@@ -359,7 +359,7 @@
       "bundleID": "com.reddit.Reddit",
       "developerName": "scholars lounge",
       "subtitle": "Tweaks: MoesReddit",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MoesReddit\n• Extensions: 7 (NotificationServiceExtension, OpenRedditSafariExtension, RedditCrashReportExtension…)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.reddit.Reddit\n• Size: 151 MB\n──────────\nRedditFilter adds feed filters to Reddit, letting you hide promoted and recommended posts, NSFW content, spoilers, and AI boxes, plus block keywords and subreddits. Open its settings by pressing and holding anywhere with three fingers for a couple of seconds.",
+      "localizedDescription": "• Tweaks: MoesReddit\n• Extensions: 7 (NotificationServiceExtension, OpenRedditSafariExtension, RedditCrashReportExtension…) · uses 8 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRedditFilter adds feed filters to Reddit, letting you hide promoted and recommended posts, NSFW content, spoilers, and AI boxes, plus block keywords and subreddits. Open its settings by pressing and holding anywhere with three fingers for a couple of seconds.",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/92003.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/92003.png",
       "tintColor": "000000",
@@ -371,7 +371,7 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/92003-RedditDeluxes_2026.50.0_Jacks_Apps.ipa",
           "size": 150757691,
           "minOSVersion": "16.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MoesReddit\n• Extensions: 7 (NotificationServiceExtension, OpenRedditSafariExtension, RedditCrashReportExtension…)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.reddit.Reddit\n• Size: 151 MB\n──────────\nRedditFilter adds feed filters to Reddit, letting you hide promoted and recommended posts, NSFW content, spoilers, and AI boxes, plus block keywords…"
+          "localizedDescription": "• Tweaks: MoesReddit\n• Extensions: 7 (NotificationServiceExtension, OpenRedditSafariExtension, RedditCrashReportExtension…) · uses 8 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRedditFilter adds feed filters to Reddit, letting you hide promoted and recommended posts, NSFW content, spoilers, and AI boxes, plus block keywords…"
         },
         {
           "version": "2026.49.0",
@@ -380,12 +380,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/91318-RedditDeluxes_2026.49.0_Jacks_Apps.ipa",
           "size": 149592621,
           "minOSVersion": "16.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: MoesReddit\n• Extensions: 7 (NotificationServiceExtension, OpenRedditSafariExtension, RedditCrashReportExtension…)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.reddit.Reddit\n• Size: 150 MB\n──────────\nRedditFilter adds feed filters to Reddit, letting you hide promoted and recommended posts, NSFW content, spoilers, and AI boxes, plus block keywords…"
+          "localizedDescription": "• Tweaks: MoesReddit\n• Extensions: 7 (NotificationServiceExtension, OpenRedditSafariExtension, RedditCrashReportExtension…) · uses 8 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRedditFilter adds feed filters to Reddit, letting you hide promoted and recommended posts, NSFW content, spoilers, and AI boxes, plus block keywords…"
         }
       ],
       "version": "2026.50.0",
       "versionDate": "2026-12-16",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: MoesReddit\n• Extensions: 7 (NotificationServiceExtension, OpenRedditSafariExtension, RedditCrashReportExtension…)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.reddit.Reddit\n• Size: 151 MB\n──────────\nRedditFilter adds feed filters to Reddit, letting you hide promoted and recommended posts, NSFW content, spoilers, and AI boxes, plus block keywords…",
+      "versionDescription": "• Tweaks: MoesReddit\n• Extensions: 7 (NotificationServiceExtension, OpenRedditSafariExtension, RedditCrashReportExtension…) · uses 8 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRedditFilter adds feed filters to Reddit, letting you hide promoted and recommended posts, NSFW content, spoilers, and AI boxes, plus block keywords…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/92003-RedditDeluxes_2026.50.0_Jacks_Apps.ipa",
       "size": 150757691,
       "minOSVersion": "16.0",
@@ -398,7 +398,7 @@
       "bundleID": "com.mxfia19.TwitchUnblock",
       "developerName": "scholars lounge",
       "subtitle": "TwitchUnblock is an open-source Twitch client for watching live streams and VODs at full quality without a subscription. This build adds a Liquid…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (TwitchUnblockWidgets)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.mxfia19.TwitchUnblock\n• Size: 5 MB\n──────────\nTwitchUnblock is an open-source Twitch client for watching live streams and VODs at full quality without a subscription. This build adds a Liquid Glass look, which you enable by tapping your profile picture, then General, and toggling Liquid Glass on.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (TwitchUnblockWidgets) · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTwitchUnblock is an open-source Twitch client for watching live streams and VODs at full quality without a subscription. This build adds a Liquid Glass look, which you enable by tapping your profile picture, then General, and toggling Liquid Glass on.",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/91506.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/91506.png",
       "tintColor": "000000",
@@ -410,12 +410,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/91506-TwitchUnblock.ipa",
           "size": 5404488,
           "minOSVersion": "16.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (TwitchUnblockWidgets)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.mxfia19.TwitchUnblock\n• Size: 5 MB\n──────────\nTwitchUnblock is an open-source Twitch client for watching live streams and VODs at full quality without a subscription. This build adds a Liquid…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (TwitchUnblockWidgets) · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTwitchUnblock is an open-source Twitch client for watching live streams and VODs at full quality without a subscription. This build adds a Liquid…"
         }
       ],
       "version": "1.7.4",
       "versionDate": "2026-12-12",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (TwitchUnblockWidgets)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.mxfia19.TwitchUnblock\n• Size: 5 MB\n──────────\nTwitchUnblock is an open-source Twitch client for watching live streams and VODs at full quality without a subscription. This build adds a Liquid…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (TwitchUnblockWidgets) · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTwitchUnblock is an open-source Twitch client for watching live streams and VODs at full quality without a subscription. This build adds a Liquid…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/91506-TwitchUnblock.ipa",
       "size": 5404488,
       "minOSVersion": "16.0",
@@ -428,7 +428,7 @@
       "bundleID": "com.zhiliaoapp.musically",
       "developerName": "scholars lounge",
       "subtitle": "Tweaks: ASJTikTok",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: ASJTikTok\n• Extensions: 10 (AWEVideoWidget, AwemeBroadcastExtension, AwemeNotificationService…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.zhiliaoapp.musically\n• Size: 536 MB\n──────────\nThis TikTok build adds ASJTikTok, which strips watermarks and ads, shows each video's country, and adds auto click and auto scroll options for hands-free browsing.",
+      "localizedDescription": "• Tweaks: ASJTikTok\n• Extensions: 10 (AWEVideoWidget, AwemeBroadcastExtension, AwemeNotificationService…) · uses 11 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nThis TikTok build adds ASJTikTok, which strips watermarks and ads, shows each video's country, and adds auto click and auto scroll options for hands-free browsing.",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/91507.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/91507.png",
       "tintColor": "000000",
@@ -440,12 +440,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/91507-ASJTikTok_48.1.0_Jacks_Apps.ipa",
           "size": 536295435,
           "minOSVersion": "15.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: ASJTikTok\n• Extensions: 10 (AWEVideoWidget, AwemeBroadcastExtension, AwemeNotificationService…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.zhiliaoapp.musically\n• Size: 536 MB\n──────────\nThis TikTok build adds ASJTikTok, which strips watermarks and ads, shows each video's country, and adds auto click and auto scroll options for…"
+          "localizedDescription": "• Tweaks: ASJTikTok\n• Extensions: 10 (AWEVideoWidget, AwemeBroadcastExtension, AwemeNotificationService…) · uses 11 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nThis TikTok build adds ASJTikTok, which strips watermarks and ads, shows each video's country, and adds auto click and auto scroll options for…"
         }
       ],
       "version": "48.1.0",
       "versionDate": "2026-12-12",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: ASJTikTok\n• Extensions: 10 (AWEVideoWidget, AwemeBroadcastExtension, AwemeNotificationService…)\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.zhiliaoapp.musically\n• Size: 536 MB\n──────────\nThis TikTok build adds ASJTikTok, which strips watermarks and ads, shows each video's country, and adds auto click and auto scroll options for…",
+      "versionDescription": "• Tweaks: ASJTikTok\n• Extensions: 10 (AWEVideoWidget, AwemeBroadcastExtension, AwemeNotificationService…) · uses 11 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nThis TikTok build adds ASJTikTok, which strips watermarks and ads, shows each video's country, and adds auto click and auto scroll options for…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/91507-ASJTikTok_48.1.0_Jacks_Apps.ipa",
       "size": 536295435,
       "minOSVersion": "15.0",
@@ -458,7 +458,7 @@
       "bundleID": "com.zarz.spotiflac",
       "developerName": "scholars lounge",
       "subtitle": "SpotiFLAC Mobile is an open-source music utility for managing high-quality audio in your personal library, with no ads or subscriptions. Extensions…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (PlayerWidget)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.zarz.spotiflac\n• Size: 35 MB\n──────────\nSpotiFLAC Mobile is an open-source music utility for managing high-quality audio in your personal library, with no ads or subscriptions. Extensions require a separate setup tutorial to install.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (PlayerWidget) · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpotiFLAC Mobile is an open-source music utility for managing high-quality audio in your personal library, with no ads or subscriptions. Extensions require a separate setup tutorial to install.",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/80645.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/80645.png",
       "tintColor": "000000",
@@ -470,12 +470,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/80645-SpotiFLAC-v5.2.0-ios-unsigned.ipa",
           "size": 34659653,
           "minOSVersion": "16.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (PlayerWidget)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.zarz.spotiflac\n• Size: 35 MB\n──────────\nSpotiFLAC Mobile is an open-source music utility for managing high-quality audio in your personal library, with no ads or subscriptions. Extensions…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (PlayerWidget) · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpotiFLAC Mobile is an open-source music utility for managing high-quality audio in your personal library, with no ads or subscriptions. Extensions…"
         }
       ],
       "version": "5.2.0",
       "versionDate": "2026-10-19",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (PlayerWidget)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.zarz.spotiflac\n• Size: 35 MB\n──────────\nSpotiFLAC Mobile is an open-source music utility for managing high-quality audio in your personal library, with no ads or subscriptions. Extensions…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (PlayerWidget) · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpotiFLAC Mobile is an open-source music utility for managing high-quality audio in your personal library, with no ads or subscriptions. Extensions…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/80645-SpotiFLAC-v5.2.0-ios-unsigned.ipa",
       "size": 34659653,
       "minOSVersion": "16.0",
@@ -488,7 +488,7 @@
       "bundleID": "com.aone.Keka-iOS",
       "developerName": "scholars lounge",
       "subtitle": "Keka is a file archiver for iOS that compresses and extracts files across many formats, with optional encryption for secure sharing. This beta build…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 4 (KekaBrowseAction, KekaCompressionAction, KekaExtractionAction…)\n• Devices: iPhone, iPad\n• Installs as: com.aone.Keka-iOS\n• Size: 26 MB\n──────────\nKeka is a file archiver for iOS that compresses and extracts files across many formats, with optional encryption for secure sharing. This beta build is distributed through TestFlight and is injected with zxPluginsInject.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 4 (KekaBrowseAction, KekaCompressionAction, KekaExtractionAction…) · uses 5 App IDs\n• iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKeka is a file archiver for iOS that compresses and extracts files across many formats, with optional encryption for secure sharing. This beta build is distributed through TestFlight and is injected with zxPluginsInject.",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/74128.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/74128.png",
       "tintColor": "000000",
@@ -500,12 +500,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/74128-Keka-1.6.7.ipa",
           "size": 25944660,
           "minOSVersion": "10.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 4 (KekaBrowseAction, KekaCompressionAction, KekaExtractionAction…)\n• Devices: iPhone, iPad\n• Installs as: com.aone.Keka-iOS\n• Size: 26 MB\n──────────\nKeka is a file archiver for iOS that compresses and extracts files across many formats, with optional encryption for secure sharing. This beta build…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 4 (KekaBrowseAction, KekaCompressionAction, KekaExtractionAction…) · uses 5 App IDs\n• iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKeka is a file archiver for iOS that compresses and extracts files across many formats, with optional encryption for secure sharing. This beta build…"
         }
       ],
       "version": "1.6.7",
       "versionDate": "2026-09-11",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 4 (KekaBrowseAction, KekaCompressionAction, KekaExtractionAction…)\n• Devices: iPhone, iPad\n• Installs as: com.aone.Keka-iOS\n• Size: 26 MB\n──────────\nKeka is a file archiver for iOS that compresses and extracts files across many formats, with optional encryption for secure sharing. This beta build…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 4 (KekaBrowseAction, KekaCompressionAction, KekaExtractionAction…) · uses 5 App IDs\n• iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKeka is a file archiver for iOS that compresses and extracts files across many formats, with optional encryption for secure sharing. This beta build…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/74128-Keka-1.6.7.ipa",
       "size": 25944660,
       "minOSVersion": "10.0",
@@ -518,7 +518,7 @@
       "bundleID": "org.emexlabs.nyxian",
       "developerName": "scholars lounge",
       "subtitle": "Nyxian is an on-device IDE for building native iOS apps on unjailbroken devices, using a certificate and a kernel virtualization layer to run them…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (LiveProcess)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: org.emexlabs.nyxian\n• Size: 111 MB\n──────────\nNyxian is an on-device IDE for building native iOS apps on unjailbroken devices, using a certificate and a kernel virtualization layer to run them. It officially supports iOS 18.4 through the latest releases, including iOS and iPadOS 27 beta.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (LiveProcess) · uses 2 App IDs\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNyxian is an on-device IDE for building native iOS apps on unjailbroken devices, using a certificate and a kernel virtualization layer to run them. It officially supports iOS 18.4 through the latest releases, including iOS and iPadOS 27 beta.",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/73977.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/73977.png",
       "tintColor": "000000",
@@ -530,12 +530,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/73977-Nyxian.ipa",
           "size": 111250101,
           "minOSVersion": "18.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (LiveProcess)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: org.emexlabs.nyxian\n• Size: 111 MB\n──────────\nNyxian is an on-device IDE for building native iOS apps on unjailbroken devices, using a certificate and a kernel virtualization layer to run them…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (LiveProcess) · uses 2 App IDs\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNyxian is an on-device IDE for building native iOS apps on unjailbroken devices, using a certificate and a kernel virtualization layer to run them…"
         }
       ],
       "version": "0.11.4",
       "versionDate": "2026-09-10",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (LiveProcess)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: org.emexlabs.nyxian\n• Size: 111 MB\n──────────\nNyxian is an on-device IDE for building native iOS apps on unjailbroken devices, using a certificate and a kernel virtualization layer to run them…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (LiveProcess) · uses 2 App IDs\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNyxian is an on-device IDE for building native iOS apps on unjailbroken devices, using a certificate and a kernel virtualization layer to run them…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/73977-Nyxian.ipa",
       "size": 111250101,
       "minOSVersion": "18.0",
@@ -548,7 +548,7 @@
       "bundleID": "com.zarz.spotiflacAndroid",
       "developerName": "scholars lounge",
       "subtitle": "SpotiFLAC Mobile is a Flutter app with a Go backend that downloads Spotify tracks as true FLAC sourced from Tidal, Qobuz, and Amazon Music. It needs…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.zarz.spotiflacAndroid\n• Size: 34 MB\n──────────\nSpotiFLAC Mobile is a Flutter app with a Go backend that downloads Spotify tracks as true FLAC sourced from Tidal, Qobuz, and Amazon Music. It needs no account, ads, or subscription.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpotiFLAC Mobile is a Flutter app with a Go backend that downloads Spotify tracks as true FLAC sourced from Tidal, Qobuz, and Amazon Music. It needs no account, ads, or subscription.",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/73560.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/73560.png",
       "tintColor": "000000",
@@ -560,12 +560,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/73560-SpotiFLAC-v4.9.6-ios-unsigned.ipa",
           "size": 34171700,
           "minOSVersion": "16.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.zarz.spotiflacAndroid\n• Size: 34 MB\n──────────\nSpotiFLAC Mobile is a Flutter app with a Go backend that downloads Spotify tracks as true FLAC sourced from Tidal, Qobuz, and Amazon Music. It needs…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpotiFLAC Mobile is a Flutter app with a Go backend that downloads Spotify tracks as true FLAC sourced from Tidal, Qobuz, and Amazon Music. It needs…"
         }
       ],
       "version": "4.9.6",
       "versionDate": "2026-09-07",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.zarz.spotiflacAndroid\n• Size: 34 MB\n──────────\nSpotiFLAC Mobile is a Flutter app with a Go backend that downloads Spotify tracks as true FLAC sourced from Tidal, Qobuz, and Amazon Music. It needs…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpotiFLAC Mobile is a Flutter app with a Go backend that downloads Spotify tracks as true FLAC sourced from Tidal, Qobuz, and Amazon Music. It needs…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/73560-SpotiFLAC-v4.9.6-ios-unsigned.ipa",
       "size": 34171700,
       "minOSVersion": "16.0",
@@ -578,7 +578,7 @@
       "bundleID": "me.cranci.sigma6741",
       "developerName": "scholars lounge",
       "subtitle": "Luna is a small indie app distributed through TestFlight, and nothing in the notes describes what it does or what this build changes.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad\n• Installs as: me.cranci.sigma6741\n• Size: 17 MB\n──────────\nLuna is a small indie app distributed through TestFlight, and nothing in the notes describes what it does or what this build changes.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLuna is a small indie app distributed through TestFlight, and nothing in the notes describes what it does or what this build changes.",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/71061.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/71061.png",
       "tintColor": "000000",
@@ -590,12 +590,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/71061-Luna-1.1.0.ipa",
           "size": 16924161,
           "minOSVersion": "10.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad\n• Installs as: me.cranci.sigma6741\n• Size: 17 MB\n──────────\nLuna is a small indie app distributed through TestFlight, and nothing in the notes describes what it does or what this build changes."
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLuna is a small indie app distributed through TestFlight, and nothing in the notes describes what it does or what this build changes."
         }
       ],
       "version": "1.1.0",
       "versionDate": "2026-08-20",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad\n• Installs as: me.cranci.sigma6741\n• Size: 17 MB\n──────────\nLuna is a small indie app distributed through TestFlight, and nothing in the notes describes what it does or what this build changes.",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLuna is a small indie app distributed through TestFlight, and nothing in the notes describes what it does or what this build changes.",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/71061-Luna-1.1.0.ipa",
       "size": 16924161,
       "minOSVersion": "10.0",
@@ -608,7 +608,7 @@
       "bundleID": "me.cranci.sulfur",
       "developerName": "scholars lounge",
       "subtitle": "Sora is a modular media player for iOS and macOS that lets you browse and play your media through a customizable, plugin-based setup.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: me.cranci.sulfur\n• Size: 3 MB\n──────────\nSora is a modular media player for iOS and macOS that lets you browse and play your media through a customizable, plugin-based setup.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSora is a modular media player for iOS and macOS that lets you browse and play your media through a customizable, plugin-based setup.",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/71062.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/71062.png",
       "tintColor": "000000",
@@ -620,12 +620,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/71062-Sulfur.ipa",
           "size": 3112338,
           "minOSVersion": "15.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: me.cranci.sulfur\n• Size: 3 MB\n──────────\nSora is a modular media player for iOS and macOS that lets you browse and play your media through a customizable, plugin-based setup."
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSora is a modular media player for iOS and macOS that lets you browse and play your media through a customizable, plugin-based setup."
         }
       ],
       "version": "1.3.0",
       "versionDate": "2026-08-20",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: me.cranci.sulfur\n• Size: 3 MB\n──────────\nSora is a modular media player for iOS and macOS that lets you browse and play your media through a customizable, plugin-based setup.",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSora is a modular media player for iOS and macOS that lets you browse and play your media through a customizable, plugin-based setup.",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/71062-Sulfur.ipa",
       "size": 3112338,
       "minOSVersion": "15.0",
@@ -638,7 +638,7 @@
       "bundleID": "dev.fusionapp.Fusion",
       "developerName": "scholars lounge",
       "subtitle": "Fusion is a scholars lounge app that was pulled from the App Store, and this unsigned build lets you sideload it yourself. The developer is working…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: dev.fusionapp.Fusion\n• Size: 27 MB\n──────────\nFusion is a scholars lounge app that was pulled from the App Store, and this unsigned build lets you sideload it yourself. The developer is working on a v3 release for the App Store, so this is the interim way to get it.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFusion is a scholars lounge app that was pulled from the App Store, and this unsigned build lets you sideload it yourself. The developer is working on a v3 release for the App Store, so this is the interim way to get it.",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/70452.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/70452.png",
       "tintColor": "000000",
@@ -650,12 +650,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/70452-Fusion-unsigned-ios.ipa",
           "size": 26747714,
           "minOSVersion": "26.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: dev.fusionapp.Fusion\n• Size: 27 MB\n──────────\nFusion is a scholars lounge app that was pulled from the App Store, and this unsigned build lets you sideload it yourself. The developer is working…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFusion is a scholars lounge app that was pulled from the App Store, and this unsigned build lets you sideload it yourself. The developer is working…"
         }
       ],
       "version": "1.2026.192",
       "versionDate": "2026-08-16",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: dev.fusionapp.Fusion\n• Size: 27 MB\n──────────\nFusion is a scholars lounge app that was pulled from the App Store, and this unsigned build lets you sideload it yourself. The developer is working…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFusion is a scholars lounge app that was pulled from the App Store, and this unsigned build lets you sideload it yourself. The developer is working…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/70452-Fusion-unsigned-ios.ipa",
       "size": 26747714,
       "minOSVersion": "26.0",
@@ -668,7 +668,7 @@
       "bundleID": "com.fengeon.respriteapp",
       "developerName": "scholars lounge",
       "subtitle": "Resprite is a pixel art editor built for touch and stylus, with desktop-class tools for drawing and animating sprites. This build unlocks the…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: RespritePatch, blatantsPatch\n• Extensions: 1 (Thumbnail)\n• Devices: iPhone, iPad · Minimum iOS 10.0\n• Installs as: com.fengeon.respriteapp\n• Size: 13 MB\n──────────\nResprite is a pixel art editor built for touch and stylus, with desktop-class tools for drawing and animating sprites. This build unlocks the subscription features, so the premium tools are available without a purchase.",
+      "localizedDescription": "• Tweaks: RespritePatch, blatantsPatch\n• Extensions: 1 (Thumbnail) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nResprite is a pixel art editor built for touch and stylus, with desktop-class tools for drawing and animating sprites. This build unlocks the subscription features, so the premium tools are available without a purchase.",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/69784.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/69784.png",
       "tintColor": "000000",
@@ -680,12 +680,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/69784-com.fengeon.respriteapp-1.59.ipa",
           "size": 12669533,
           "minOSVersion": "10.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: RespritePatch, blatantsPatch\n• Extensions: 1 (Thumbnail)\n• Devices: iPhone, iPad · Minimum iOS 10.0\n• Installs as: com.fengeon.respriteapp\n• Size: 13 MB\n──────────\nResprite is a pixel art editor built for touch and stylus, with desktop-class tools for drawing and animating sprites. This build unlocks the…"
+          "localizedDescription": "• Tweaks: RespritePatch, blatantsPatch\n• Extensions: 1 (Thumbnail) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nResprite is a pixel art editor built for touch and stylus, with desktop-class tools for drawing and animating sprites. This build unlocks the…"
         }
       ],
       "version": "59",
       "versionDate": "2026-08-10",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: RespritePatch, blatantsPatch\n• Extensions: 1 (Thumbnail)\n• Devices: iPhone, iPad · Minimum iOS 10.0\n• Installs as: com.fengeon.respriteapp\n• Size: 13 MB\n──────────\nResprite is a pixel art editor built for touch and stylus, with desktop-class tools for drawing and animating sprites. This build unlocks the…",
+      "versionDescription": "• Tweaks: RespritePatch, blatantsPatch\n• Extensions: 1 (Thumbnail) · uses 2 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nResprite is a pixel art editor built for touch and stylus, with desktop-class tools for drawing and animating sprites. This build unlocks the…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/69784-com.fengeon.respriteapp-1.59.ipa",
       "size": 12669533,
       "minOSVersion": "10.0",
@@ -698,7 +698,7 @@
       "bundleID": "com.cr4zy.nyxian",
       "developerName": "scholars lounge",
       "subtitle": "Nyxian is an on-device IDE for writing and building native iOS apps without a jailbreak, using a kernel virtualization layer to run them. It works…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (LiveProcess)\n• Devices: iPhone, iPad · Minimum iOS 18.4\n• Installs as: com.cr4zy.nyxian\n• Size: 106 MB\n──────────\nNyxian is an on-device IDE for writing and building native iOS apps without a jailbreak, using a kernel virtualization layer to run them. It works with just a certificate and officially supports iOS 18.4 through the latest releases.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (LiveProcess) · uses 2 App IDs\n• iOS 18.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNyxian is an on-device IDE for writing and building native iOS apps without a jailbreak, using a kernel virtualization layer to run them. It works with just a certificate and officially supports iOS 18.4 through the latest releases.",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/69702.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/69702.png",
       "tintColor": "000000",
@@ -710,12 +710,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/69702-Nyxian.ipa",
           "size": 105838991,
           "minOSVersion": "18.4",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (LiveProcess)\n• Devices: iPhone, iPad · Minimum iOS 18.4\n• Installs as: com.cr4zy.nyxian\n• Size: 106 MB\n──────────\nNyxian is an on-device IDE for writing and building native iOS apps without a jailbreak, using a kernel virtualization layer to run them. It works…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (LiveProcess) · uses 2 App IDs\n• iOS 18.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNyxian is an on-device IDE for writing and building native iOS apps without a jailbreak, using a kernel virtualization layer to run them. It works…"
         }
       ],
       "version": "0.11.0",
       "versionDate": "2026-08-09",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (LiveProcess)\n• Devices: iPhone, iPad · Minimum iOS 18.4\n• Installs as: com.cr4zy.nyxian\n• Size: 106 MB\n──────────\nNyxian is an on-device IDE for writing and building native iOS apps without a jailbreak, using a kernel virtualization layer to run them. It works…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (LiveProcess) · uses 2 App IDs\n• iOS 18.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNyxian is an on-device IDE for writing and building native iOS apps without a jailbreak, using a kernel virtualization layer to run them. It works…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/69702-Nyxian.ipa",
       "size": 105838991,
       "minOSVersion": "18.4",
@@ -728,7 +728,7 @@
       "bundleID": "io.fitplan.momentus.1",
       "developerName": "scholars lounge",
       "subtitle": "Fitplan is a workout app offering training programs from elite coaches and athletes for home or gym sessions. This build has the subscription…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Fitplan, blatantsPatch\n• Extensions: 2 (FitplanNotificationContent, FitplanNotificationService)\n• Devices: iPhone · Minimum iOS 10.0\n• Installs as: io.fitplan.momentus.1\n• Size: 51 MB\n──────────\nFitplan is a workout app offering training programs from elite coaches and athletes for home or gym sessions. This build has the subscription unlocked, so premium programs and features are available without paying.",
+      "localizedDescription": "• Tweaks: Fitplan, blatantsPatch\n• Extensions: 2 (FitplanNotificationContent, FitplanNotificationService) · uses 3 App IDs\n• iOS 10.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFitplan is a workout app offering training programs from elite coaches and athletes for home or gym sessions. This build has the subscription unlocked, so premium programs and features are available without paying.",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/69510.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/69510.png",
       "tintColor": "000000",
@@ -740,12 +740,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/69510-io.fitplan.momentus.1-8.0.1.ipa",
           "size": 51178361,
           "minOSVersion": "10.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: Fitplan, blatantsPatch\n• Extensions: 2 (FitplanNotificationContent, FitplanNotificationService)\n• Devices: iPhone · Minimum iOS 10.0\n• Installs as: io.fitplan.momentus.1\n• Size: 51 MB\n──────────\nFitplan is a workout app offering training programs from elite coaches and athletes for home or gym sessions. This build has the subscription…"
+          "localizedDescription": "• Tweaks: Fitplan, blatantsPatch\n• Extensions: 2 (FitplanNotificationContent, FitplanNotificationService) · uses 3 App IDs\n• iOS 10.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFitplan is a workout app offering training programs from elite coaches and athletes for home or gym sessions. This build has the subscription…"
         }
       ],
       "version": "8.0.1",
       "versionDate": "2026-08-07",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: Fitplan, blatantsPatch\n• Extensions: 2 (FitplanNotificationContent, FitplanNotificationService)\n• Devices: iPhone · Minimum iOS 10.0\n• Installs as: io.fitplan.momentus.1\n• Size: 51 MB\n──────────\nFitplan is a workout app offering training programs from elite coaches and athletes for home or gym sessions. This build has the subscription…",
+      "versionDescription": "• Tweaks: Fitplan, blatantsPatch\n• Extensions: 2 (FitplanNotificationContent, FitplanNotificationService) · uses 3 App IDs\n• iOS 10.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFitplan is a workout app offering training programs from elite coaches and athletes for home or gym sessions. This build has the subscription…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/69510-io.fitplan.momentus.1-8.0.1.ipa",
       "size": 51178361,
       "minOSVersion": "10.0",
@@ -758,7 +758,7 @@
       "bundleID": "com.voidlinkextreme.iOS",
       "developerName": "scholars lounge",
       "subtitle": "VoidLink is a game streaming client built on the Sunshine and Moonlight community's work, letting you stream games from your own PC to your iPhone…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.voidlinkextreme.iOS\n• Size: 9 MB\n──────────\nVoidLink is a game streaming client built on the Sunshine and Moonlight community's work, letting you stream games from your own PC to your iPhone or iPad. This build is the paid Extreme edition, which unlocks the app's full feature set.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 12.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nVoidLink is a game streaming client built on the Sunshine and Moonlight community's work, letting you stream games from your own PC to your iPhone or iPad. This build is the paid Extreme edition, which unlocks the app's full feature set.",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/62290.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/62290.png",
       "tintColor": "000000",
@@ -770,12 +770,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/62290-VoidLink%20Extreme-3.4.4.ipa",
           "size": 9332772,
           "minOSVersion": "12.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.voidlinkextreme.iOS\n• Size: 9 MB\n──────────\nVoidLink is a game streaming client built on the Sunshine and Moonlight community's work, letting you stream games from your own PC to your iPhone…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 12.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nVoidLink is a game streaming client built on the Sunshine and Moonlight community's work, letting you stream games from your own PC to your iPhone…"
         }
       ],
       "version": "3.4.4",
       "versionDate": "2026-06-16",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 12.0\n• Installs as: com.voidlinkextreme.iOS\n• Size: 9 MB\n──────────\nVoidLink is a game streaming client built on the Sunshine and Moonlight community's work, letting you stream games from your own PC to your iPhone…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 12.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nVoidLink is a game streaming client built on the Sunshine and Moonlight community's work, letting you stream games from your own PC to your iPhone…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/62290-VoidLink%20Extreme-3.4.4.ipa",
       "size": 9332772,
       "minOSVersion": "12.0",
@@ -788,7 +788,7 @@
       "bundleID": "com.kfirapps.testi",
       "developerName": "scholars lounge",
       "subtitle": "Testi helps UK learner drivers book a driving test and find earlier cancellation slots. This build is injected with Satella, and the app is no…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed\n• Extensions: 1 (TestiExtension)\n• Devices: iPhone\n• Installs as: com.kfirapps.testi\n• Size: 8 MB\n──────────\nTesti helps UK learner drivers book a driving test and find earlier cancellation slots. This build is injected with Satella, and the app is no longer available on the App Store.",
+      "localizedDescription": "• Tweaks: SatellaJailed\n• Extensions: 1 (TestiExtension) · uses 2 App IDs\n• iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTesti helps UK learner drivers book a driving test and find earlier cancellation slots. This build is injected with Satella, and the app is no longer available on the App Store.",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/61739.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/61739.png",
       "tintColor": "000000",
@@ -800,12 +800,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/61739-Testi-2.8.7.ipa",
           "size": 8468958,
           "minOSVersion": "10.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed\n• Extensions: 1 (TestiExtension)\n• Devices: iPhone\n• Installs as: com.kfirapps.testi\n• Size: 8 MB\n──────────\nTesti helps UK learner drivers book a driving test and find earlier cancellation slots. This build is injected with Satella, and the app is no…"
+          "localizedDescription": "• Tweaks: SatellaJailed\n• Extensions: 1 (TestiExtension) · uses 2 App IDs\n• iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTesti helps UK learner drivers book a driving test and find earlier cancellation slots. This build is injected with Satella, and the app is no…"
         }
       ],
       "version": "2.8.7",
       "versionDate": "2026-06-13",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: SatellaJailed\n• Extensions: 1 (TestiExtension)\n• Devices: iPhone\n• Installs as: com.kfirapps.testi\n• Size: 8 MB\n──────────\nTesti helps UK learner drivers book a driving test and find earlier cancellation slots. This build is injected with Satella, and the app is no…",
+      "versionDescription": "• Tweaks: SatellaJailed\n• Extensions: 1 (TestiExtension) · uses 2 App IDs\n• iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTesti helps UK learner drivers book a driving test and find earlier cancellation slots. This build is injected with Satella, and the app is no…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/61739-Testi-2.8.7.ipa",
       "size": 8468958,
       "minOSVersion": "10.0",
@@ -818,7 +818,7 @@
       "bundleID": "net.obdsoftware.obdfusion",
       "developerName": "scholars lounge",
       "subtitle": "OBD Fusion connects to a Bluetooth or Wi-Fi OBD2 adapter to read live vehicle data, clear check engine lights, pull diagnostic trouble codes, and…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: net.obdsoftware.obdfusion\n• Size: 23 MB\n──────────\nOBD Fusion connects to a Bluetooth or Wi-Fi OBD2 adapter to read live vehicle data, clear check engine lights, pull diagnostic trouble codes, and build custom dashboards. This build is the paid app unlocked, with no tweaks applied.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOBD Fusion connects to a Bluetooth or Wi-Fi OBD2 adapter to read live vehicle data, clear check engine lights, pull diagnostic trouble codes, and build custom dashboards. This build is the paid app unlocked, with no tweaks applied.",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/59748.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/59748.png",
       "tintColor": "000000",
@@ -830,12 +830,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/59748-OBD%20Fusion-7.3.0.ipa",
           "size": 23464524,
           "minOSVersion": "15.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: net.obdsoftware.obdfusion\n• Size: 23 MB\n──────────\nOBD Fusion connects to a Bluetooth or Wi-Fi OBD2 adapter to read live vehicle data, clear check engine lights, pull diagnostic trouble codes, and…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOBD Fusion connects to a Bluetooth or Wi-Fi OBD2 adapter to read live vehicle data, clear check engine lights, pull diagnostic trouble codes, and…"
         }
       ],
       "version": "7.3.0",
       "versionDate": "2026-05-31",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: net.obdsoftware.obdfusion\n• Size: 23 MB\n──────────\nOBD Fusion connects to a Bluetooth or Wi-Fi OBD2 adapter to read live vehicle data, clear check engine lights, pull diagnostic trouble codes, and…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOBD Fusion connects to a Bluetooth or Wi-Fi OBD2 adapter to read live vehicle data, clear check engine lights, pull diagnostic trouble codes, and…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/59748-OBD%20Fusion-7.3.0.ipa",
       "size": 23464524,
       "minOSVersion": "15.0",
@@ -848,7 +848,7 @@
       "bundleID": "com.nuvio.hub",
       "developerName": "scholars lounge",
       "subtitle": "Nuvio is a cross-platform media hub for discovering and managing your library, with a playback-focused interface that can pull in the Stremio addon…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (LiveActivity)\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: com.nuvio.hub\n• Size: 39 MB\n──────────\nNuvio is a cross-platform media hub for discovering and managing your library, with a playback-focused interface that can pull in the Stremio addon ecosystem through user-installed extensions. This build is the GitHub version, which supports plugins.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (LiveActivity) · uses 2 App IDs\n• iOS 15.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNuvio is a cross-platform media hub for discovering and managing your library, with a playback-focused interface that can pull in the Stremio addon ecosystem through user-installed extensions. This build is the GitHub version, which supports plugins.",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/54806.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/54806.png",
       "tintColor": "000000",
@@ -860,12 +860,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/54806-Stable_1-4-2.ipa",
           "size": 38765502,
           "minOSVersion": "15.1",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (LiveActivity)\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: com.nuvio.hub\n• Size: 39 MB\n──────────\nNuvio is a cross-platform media hub for discovering and managing your library, with a playback-focused interface that can pull in the Stremio addon…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (LiveActivity) · uses 2 App IDs\n• iOS 15.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNuvio is a cross-platform media hub for discovering and managing your library, with a playback-focused interface that can pull in the Stremio addon…"
         }
       ],
       "version": "1.4.2",
       "versionDate": "2026-05-02",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (LiveActivity)\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: com.nuvio.hub\n• Size: 39 MB\n──────────\nNuvio is a cross-platform media hub for discovering and managing your library, with a playback-focused interface that can pull in the Stremio addon…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (LiveActivity) · uses 2 App IDs\n• iOS 15.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNuvio is a cross-platform media hub for discovering and managing your library, with a playback-focused interface that can pull in the Stremio addon…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/54806-Stable_1-4-2.ipa",
       "size": 38765502,
       "minOSVersion": "15.1",
@@ -878,7 +878,7 @@
       "bundleID": "com.monochrome-music.monochrome",
       "developerName": "scholars lounge",
       "subtitle": "Monochrome is a native music app for iOS, built as an open-source alternative client. This build is the unsigned release from the project's own…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.monochrome-music.monochrome\n• Size: 2 MB\n──────────\nMonochrome is a native music app for iOS, built as an open-source alternative client. This build is the unsigned release from the project's own repository, so it installs and runs without any tweaks or modifications applied.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMonochrome is a native music app for iOS, built as an open-source alternative client. This build is the unsigned release from the project's own repository, so it installs and runs without any tweaks or modifications applied.",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/49662.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/49662.png",
       "tintColor": "000000",
@@ -890,12 +890,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/49662-monochrome.ipa",
           "size": 2233713,
           "minOSVersion": "15.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.monochrome-music.monochrome\n• Size: 2 MB\n──────────\nMonochrome is a native music app for iOS, built as an open-source alternative client. This build is the unsigned release from the project's own…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMonochrome is a native music app for iOS, built as an open-source alternative client. This build is the unsigned release from the project's own…"
         }
       ],
       "version": "0.1",
       "versionDate": "2026-03-29",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.monochrome-music.monochrome\n• Size: 2 MB\n──────────\nMonochrome is a native music app for iOS, built as an open-source alternative client. This build is the unsigned release from the project's own…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMonochrome is a native music app for iOS, built as an open-source alternative client. This build is the unsigned release from the project's own…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/49662-monochrome.ipa",
       "size": 2233713,
       "minOSVersion": "15.0",
@@ -908,7 +908,7 @@
       "bundleID": "com.x.chat.beta.testflight",
       "developerName": "scholars lounge",
       "subtitle": "xChat is a chat app, and this beta build requires iOS 26 to run. It comes prepatched, so no extra tweaks are needed.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ChatNotificationServiceExtension)\n• Devices: iPhone · Minimum iOS 26.0\n• Installs as: com.x.chat.beta.testflight\n• Size: 40 MB\n──────────\nxChat is a chat app, and this beta build requires iOS 26 to run. It comes prepatched, so no extra tweaks are needed.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (ChatNotificationServiceExtension) · uses 2 App IDs\n• iOS 26.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nxChat is a chat app, and this beta build requires iOS 26 to run. It comes prepatched, so no extra tweaks are needed.",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/45983.png?rev=20260309a",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/45983.png?rev=20260309a",
       "tintColor": "000000",
@@ -920,12 +920,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/45983-xChat_Beta.ipa",
           "size": 39840510,
           "minOSVersion": "26.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ChatNotificationServiceExtension)\n• Devices: iPhone · Minimum iOS 26.0\n• Installs as: com.x.chat.beta.testflight\n• Size: 40 MB\n──────────\nxChat is a chat app, and this beta build requires iOS 26 to run. It comes prepatched, so no extra tweaks are needed."
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (ChatNotificationServiceExtension) · uses 2 App IDs\n• iOS 26.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nxChat is a chat app, and this beta build requires iOS 26 to run. It comes prepatched, so no extra tweaks are needed."
         }
       ],
       "version": "11.71",
       "versionDate": "2026-03-04",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ChatNotificationServiceExtension)\n• Devices: iPhone · Minimum iOS 26.0\n• Installs as: com.x.chat.beta.testflight\n• Size: 40 MB\n──────────\nxChat is a chat app, and this beta build requires iOS 26 to run. It comes prepatched, so no extra tweaks are needed.",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (ChatNotificationServiceExtension) · uses 2 App IDs\n• iOS 26.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nxChat is a chat app, and this beta build requires iOS 26 to run. It comes prepatched, so no extra tweaks are needed.",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/45983-xChat_Beta.ipa",
       "size": 39840510,
       "minOSVersion": "26.0",
@@ -938,7 +938,7 @@
       "bundleID": "com.nuvio.app",
       "developerName": "scholars lounge",
       "subtitle": "Nuvio Media Hub is a cross-platform media manager and discovery app with a playback-focused interface. It can connect to the Stremio addon ecosystem…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (LiveActivity)\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: com.nuvio.app\n• Size: 38 MB\n──────────\nNuvio Media Hub is a cross-platform media manager and discovery app with a playback-focused interface. It can connect to the Stremio addon ecosystem through user-installed extensions.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (LiveActivity) · uses 2 App IDs\n• iOS 15.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNuvio Media Hub is a cross-platform media manager and discovery app with a playback-focused interface. It can connect to the Stremio addon ecosystem through user-installed extensions.",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/45301.png?rev=20260309a",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/45301.png?rev=20260309a",
       "tintColor": "000000",
@@ -950,12 +950,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/45301-Stable_1-4-1.ipa",
           "size": 37611976,
           "minOSVersion": "15.1",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (LiveActivity)\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: com.nuvio.app\n• Size: 38 MB\n──────────\nNuvio Media Hub is a cross-platform media manager and discovery app with a playback-focused interface. It can connect to the Stremio addon ecosystem…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (LiveActivity) · uses 2 App IDs\n• iOS 15.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNuvio Media Hub is a cross-platform media manager and discovery app with a playback-focused interface. It can connect to the Stremio addon ecosystem…"
         }
       ],
       "version": "1.4.1",
       "versionDate": "2026-02-28",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (LiveActivity)\n• Devices: iPhone, iPad · Minimum iOS 15.1\n• Installs as: com.nuvio.app\n• Size: 38 MB\n──────────\nNuvio Media Hub is a cross-platform media manager and discovery app with a playback-focused interface. It can connect to the Stremio addon ecosystem…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (LiveActivity) · uses 2 App IDs\n• iOS 15.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNuvio Media Hub is a cross-platform media manager and discovery app with a playback-focused interface. It can connect to the Stremio addon ecosystem…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/45301-Stable_1-4-1.ipa",
       "size": 37611976,
       "minOSVersion": "15.1",
@@ -968,7 +968,7 @@
       "bundleID": "me.cranci.AnimeGen",
       "developerName": "scholars lounge",
       "subtitle": "Sora is a modular media player for iOS that lets you add custom modules to stream media from your own sources. This build is the latest decrypted…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad\n• Installs as: me.cranci.AnimeGen\n• Size: 3 MB\n──────────\nSora is a modular media player for iOS that lets you add custom modules to stream media from your own sources. This build is the latest decrypted release, since the TestFlight beta is currently full.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSora is a modular media player for iOS that lets you add custom modules to stream media from your own sources. This build is the latest decrypted release, since the TestFlight beta is currently full.",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/39040.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/39040.png",
       "tintColor": "000000",
@@ -980,12 +980,12 @@
           "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/39040-Sora-3.0.0.ipa",
           "size": 2857627,
           "minOSVersion": "10.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad\n• Installs as: me.cranci.AnimeGen\n• Size: 3 MB\n──────────\nSora is a modular media player for iOS that lets you add custom modules to stream media from your own sources. This build is the latest decrypted…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSora is a modular media player for iOS that lets you add custom modules to stream media from your own sources. This build is the latest decrypted…"
         }
       ],
       "version": "3.0.0",
       "versionDate": "2026-01-25",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad\n• Installs as: me.cranci.AnimeGen\n• Size: 3 MB\n──────────\nSora is a modular media player for iOS that lets you add custom modules to stream media from your own sources. This build is the latest decrypted…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSora is a modular media player for iOS that lets you add custom modules to stream media from your own sources. This build is the latest decrypted…",
       "downloadURL": "https://fastsign.dev/d/n4ja2de2/scholars-lounge/39040-Sora-3.0.0.ipa",
       "size": 2857627,
       "minOSVersion": "10.0",

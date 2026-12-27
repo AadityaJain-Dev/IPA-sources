@@ -17,7 +17,7 @@
       "bundleID": "net.nerd.iNDS",
       "developerName": "iNDS Team",
       "subtitle": "iNDS is a Nintendo DS emulator for iOS, built on the DeSmuME ARM interpreter and running at nearly full speed on iPhone 5 and newer. Devices with…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.0\n• Installs as: net.nerd.iNDS\n• Size: 9 MB\n──────────\niNDS is a Nintendo DS emulator for iOS, built on the DeSmuME ARM interpreter and running at nearly full speed on iPhone 5 and newer. Devices with only 256MB of RAM, such as the iPod Touch 4, iPad 1, and iPhone 3GS, are not supported.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 9.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niNDS is a Nintendo DS emulator for iOS, built on the DeSmuME ARM interpreter and running at nearly full speed on iPhone 5 and newer. Devices with only 256MB of RAM, such as the iPod Touch 4, iPad 1, and iPhone 3GS, are not supported.",
       "iconURL": "https://i.imgur.com/DbWJeF8.png",
       "icon": "https://i.imgur.com/DbWJeF8.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/iNDS-Team/iNDS/releases/download/v1.10.8/iNDS.ipa",
           "size": 8553596,
           "minOSVersion": "9.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.0\n• Installs as: net.nerd.iNDS\n• Size: 9 MB\n──────────\niNDS is a Nintendo DS emulator for iOS, built on the DeSmuME ARM interpreter and running at nearly full speed on iPhone 5 and newer. Devices with…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 9.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niNDS is a Nintendo DS emulator for iOS, built on the DeSmuME ARM interpreter and running at nearly full speed on iPhone 5 and newer. Devices with…"
         }
       ],
       "version": "1.10.8",
       "versionDate": "2021-03-01",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 9.0\n• Installs as: net.nerd.iNDS\n• Size: 9 MB\n──────────\niNDS is a Nintendo DS emulator for iOS, built on the DeSmuME ARM interpreter and running at nearly full speed on iPhone 5 and newer. Devices with…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 9.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niNDS is a Nintendo DS emulator for iOS, built on the DeSmuME ARM interpreter and running at nearly full speed on iPhone 5 and newer. Devices with…",
       "downloadURL": "https://github.com/iNDS-Team/iNDS/releases/download/v1.10.8/iNDS.ipa",
       "size": 8553596,
       "minOSVersion": "9.0",

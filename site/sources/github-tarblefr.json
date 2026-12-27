@@ -17,7 +17,7 @@
       "bundleID": "com.neogamelab.neostation",
       "developerName": "TarbleFR",
       "subtitle": "RewindBox is an iOS and iPadOS fork of NeoStation that turns your device into a gamepad-friendly, console-style retro game library. It bundles…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libRPCS3Core\n• Extensions: 10 (ARMSX2JITHelper, DolphinJITHelper, LibretroJITHelper…)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.neogamelab.neostation\n• Size: 373 MB\n──────────\nRewindBox is an iOS and iPadOS fork of NeoStation that turns your device into a gamepad-friendly, console-style retro game library. It bundles Libretro cores plus MeloNX, Dolphin, ARMSX2 and RPCS3 runtimes, with JIT workflows and support for your own firmware, keys and BIOS.",
+      "localizedDescription": "• Tweaks: libRPCS3Core\n• Extensions: 10 (ARMSX2JITHelper, DolphinJITHelper, LibretroJITHelper…) · uses 11 App IDs\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRewindBox is an iOS and iPadOS fork of NeoStation that turns your device into a gamepad-friendly, console-style retro game library. It bundles Libretro cores plus MeloNX, Dolphin, ARMSX2 and RPCS3 runtimes, with JIT workflows and support for your own firmware, keys and BIOS.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RewindBox/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RewindBox/icon.webp",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.12/RewindBox-0.0.12.ipa",
           "size": 373145082,
           "minOSVersion": "18.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: libRPCS3Core\n• Extensions: 10 (ARMSX2JITHelper, DolphinJITHelper, LibretroJITHelper…)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.neogamelab.neostation\n• Size: 373 MB\n──────────\nRewindBox is an iOS and iPadOS fork of NeoStation that turns your device into a gamepad-friendly, console-style retro game library. It bundles…"
+          "localizedDescription": "• Tweaks: libRPCS3Core\n• Extensions: 10 (ARMSX2JITHelper, DolphinJITHelper, LibretroJITHelper…) · uses 11 App IDs\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRewindBox is an iOS and iPadOS fork of NeoStation that turns your device into a gamepad-friendly, console-style retro game library. It bundles…"
         }
       ],
       "version": "0.0.12",
       "versionDate": "2026-12-23",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: libRPCS3Core\n• Extensions: 10 (ARMSX2JITHelper, DolphinJITHelper, LibretroJITHelper…)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.neogamelab.neostation\n• Size: 373 MB\n──────────\nRewindBox is an iOS and iPadOS fork of NeoStation that turns your device into a gamepad-friendly, console-style retro game library. It bundles…",
+      "versionDescription": "• Tweaks: libRPCS3Core\n• Extensions: 10 (ARMSX2JITHelper, DolphinJITHelper, LibretroJITHelper…) · uses 11 App IDs\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRewindBox is an iOS and iPadOS fork of NeoStation that turns your device into a gamepad-friendly, console-style retro game library. It bundles…",
       "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.12/RewindBox-0.0.12.ipa",
       "size": 373145082,
       "minOSVersion": "18.0",

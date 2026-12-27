@@ -17,7 +17,7 @@
       "bundleID": "software.iridium",
       "developerName": "intraducine",
       "subtitle": "Iridium is an experimental iPhone and iPad runtime for running Windows games, with a native game library plus touch, keyboard, mouse, and controller…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (IridiumJITHelper)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: software.iridium\n• Size: 400 MB\n──────────\nIridium is an experimental iPhone and iPad runtime for running Windows games, with a native game library plus touch, keyboard, mouse, and controller support. It requires iOS 18 or later, JIT, and your own game files, and compatibility varies by game and device.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (IridiumJITHelper) · uses 2 App IDs\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nIridium is an experimental iPhone and iPad runtime for running Windows games, with a native game library plus touch, keyboard, mouse, and controller support. It requires iOS 18 or later, JIT, and your own game files, and compatibility varies by game and device.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Iridium/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Iridium/icon.webp",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/intraducine/iridium/releases/download/v0.2.0/Iridium-unsigned.ipa",
           "size": 399916792,
           "minOSVersion": "18.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (IridiumJITHelper)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: software.iridium\n• Size: 400 MB\n──────────\nIridium is an experimental iPhone and iPad runtime for running Windows games, with a native game library plus touch, keyboard, mouse, and controller…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (IridiumJITHelper) · uses 2 App IDs\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nIridium is an experimental iPhone and iPad runtime for running Windows games, with a native game library plus touch, keyboard, mouse, and controller…"
         }
       ],
       "version": "0.2.0",
       "versionDate": "2026-10-04",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (IridiumJITHelper)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: software.iridium\n• Size: 400 MB\n──────────\nIridium is an experimental iPhone and iPad runtime for running Windows games, with a native game library plus touch, keyboard, mouse, and controller…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (IridiumJITHelper) · uses 2 App IDs\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nIridium is an experimental iPhone and iPad runtime for running Windows games, with a native game library plus touch, keyboard, mouse, and controller…",
       "downloadURL": "https://github.com/intraducine/iridium/releases/download/v0.2.0/Iridium-unsigned.ipa",
       "size": 399916792,
       "minOSVersion": "18.0",

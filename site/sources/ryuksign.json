@@ -17,7 +17,7 @@
       "bundleID": "com.burbn.instagram",
       "developerName": "Ryuk",
       "subtitle": "Tweaks: RyukGram, FLEXing",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: FLEXing, NoPluginsPatch, RyukGram, libflex, libryg15act, libryg15compat\n• Extensions: none\n• Devices: iPad, iPhone · Minimum iOS 15.0\n• Installs as: com.burbn.instagram\n• Size: 341 MB\n──────────\nRyukGram is a modified Instagram build with the plugin loader disabled, keeping only the core tweaks for a lighter, more stable install. It adds HD downloads, feed filters, ad and suggested content blocking, privacy options, and a private media library, and is backported to run on iOS 15.0 and up.",
+      "localizedDescription": "• Tweaks: FLEXing, NoPluginsPatch, RyukGram, libflex, libryg15act, libryg15compat\n• iOS 15.0 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRyukGram is a modified Instagram build with the plugin loader disabled, keeping only the core tweaks for a lighter, more stable install. It adds HD downloads, feed filters, ad and suggested content blocking, privacy options, and a private media library, and is backported to run on iOS 15.0 and up.",
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://source.ryuksign.com/ipas/bacc32d320c774c5f06c.ipa",
           "size": 341018693,
           "minOSVersion": "15.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: FLEXing, NoPluginsPatch, RyukGram, libflex, libryg15act, libryg15compat\n• Extensions: none\n• Devices: iPad, iPhone · Minimum iOS 15.0\n• Installs as: com.burbn.instagram\n• Size: 341 MB\n──────────\nRyukGram is a modified Instagram build with the plugin loader disabled, keeping only the core tweaks for a lighter, more stable install. It adds HD…"
+          "localizedDescription": "• Tweaks: FLEXing, NoPluginsPatch, RyukGram, libflex, libryg15act, libryg15compat\n• iOS 15.0 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRyukGram is a modified Instagram build with the plugin loader disabled, keeping only the core tweaks for a lighter, more stable install. It adds HD…"
         }
       ],
       "version": "460.0.0",
       "versionDate": "2026-12-24",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: FLEXing, NoPluginsPatch, RyukGram, libflex, libryg15act, libryg15compat\n• Extensions: none\n• Devices: iPad, iPhone · Minimum iOS 15.0\n• Installs as: com.burbn.instagram\n• Size: 341 MB\n──────────\nRyukGram is a modified Instagram build with the plugin loader disabled, keeping only the core tweaks for a lighter, more stable install. It adds HD…",
+      "versionDescription": "• Tweaks: FLEXing, NoPluginsPatch, RyukGram, libflex, libryg15act, libryg15compat\n• iOS 15.0 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRyukGram is a modified Instagram build with the plugin loader disabled, keeping only the core tweaks for a lighter, more stable install. It adds HD…",
       "downloadURL": "https://source.ryuksign.com/ipas/bacc32d320c774c5f06c.ipa",
       "size": 341018693,
       "minOSVersion": "15.0",
@@ -47,7 +47,7 @@
       "bundleID": "com.burbn.instagram.ryukgram",
       "developerName": "Ryuk",
       "subtitle": "Tweaks: RyukGram, FLEXing",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: FLEXing, RYGExtensionKit, RyukGram, libflex, libryg15act, libryg15compat\n• Extensions: 5 (InstagramBroadcastSampleHandlerExtension, InstagramNotificationContentExtension, InstagramNotificationExtension…)\n• Devices: iPad, iPhone · Minimum iOS 15.0\n• Installs as: com.burbn.instagram\n• Size: 365 MB\n──────────\nRyukGram is a modified Instagram build that adds HD downloads for posts, reels and stories, feed filters, ad and suggested content blocking, anonymous live viewing, and a private media library. This version is backported to run on iOS 15.0 and later.",
+      "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: FLEXing, RYGExtensionKit, RyukGram, libflex, libryg15act, libryg15compat\n• Extensions: 5 (InstagramBroadcastSampleHandlerExtension, InstagramNotificationContentExtension, InstagramNotificationExtension…) · uses 6 App IDs\n• iOS 15.0 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRyukGram is a modified Instagram build that adds HD downloads for posts, reels and stories, feed filters, ad and suggested content blocking, anonymous live viewing, and a private media library. This version is backported to run on iOS 15.0 and later.",
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
       "tintColor": "000000",
@@ -59,12 +59,12 @@
           "downloadURL": "https://source.ryuksign.com/ipas/c46f004ebafb42ca1b3e.ipa",
           "size": 365438207,
           "minOSVersion": "15.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: FLEXing, RYGExtensionKit, RyukGram, libflex, libryg15act, libryg15compat\n• Extensions: 5 (InstagramBroadcastSampleHandlerExtension, InstagramNotificationContentExtension, InstagramNotificationExtension…)\n• Devices: iPad, iPhone · Minimum iOS 15.0\n• Installs as: com.burbn.instagram\n• Size: 365 MB\n──────────\nRyukGram is a modified Instagram build that adds HD downloads for posts, reels and stories, feed filters, ad and suggested content blocking…"
+          "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: FLEXing, RYGExtensionKit, RyukGram, libflex, libryg15act, libryg15compat\n• Extensions: 5 (InstagramBroadcastSampleHandlerExtension, InstagramNotificationContentExtension, InstagramNotificationExtension…) · uses 6 App IDs\n• iOS 15.0 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRyukGram is a modified Instagram build that adds HD downloads for posts, reels and stories, feed filters, ad and suggested content blocking…"
         }
       ],
       "version": "460.0.0",
       "versionDate": "2026-12-24",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: FLEXing, RYGExtensionKit, RyukGram, libflex, libryg15act, libryg15compat\n• Extensions: 5 (InstagramBroadcastSampleHandlerExtension, InstagramNotificationContentExtension, InstagramNotificationExtension…)\n• Devices: iPad, iPhone · Minimum iOS 15.0\n• Installs as: com.burbn.instagram\n• Size: 365 MB\n──────────\nRyukGram is a modified Instagram build that adds HD downloads for posts, reels and stories, feed filters, ad and suggested content blocking…",
+      "versionDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: FLEXing, RYGExtensionKit, RyukGram, libflex, libryg15act, libryg15compat\n• Extensions: 5 (InstagramBroadcastSampleHandlerExtension, InstagramNotificationContentExtension, InstagramNotificationExtension…) · uses 6 App IDs\n• iOS 15.0 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRyukGram is a modified Instagram build that adds HD downloads for posts, reels and stories, feed filters, ad and suggested content blocking…",
       "downloadURL": "https://source.ryuksign.com/ipas/c46f004ebafb42ca1b3e.ipa",
       "size": 365438207,
       "minOSVersion": "15.0",
@@ -77,7 +77,7 @@
       "bundleID": "com.burbn.instagram.ryukgram-2",
       "developerName": "Ryuk",
       "subtitle": "Tweaks: RyukGram, FLEXing",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: FLEXing, RYGExtensionKit, RyukGram, libflex\n• Extensions: 9 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramNotificationContentExtension…)\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.burbn.instagram\n• Size: 417 MB\n──────────\nRyukGram is a modified Instagram build that adds HD downloads for posts, reels and stories, feed filters, ad and suggested content blocking, anonymous live viewing, and a private media library. This version is backported to run on iOS 15.0 and later.",
+      "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: FLEXing, RYGExtensionKit, RyukGram, libflex\n• Extensions: 9 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramNotificationContentExtension…) · uses 10 App IDs\n• iOS 16.3 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRyukGram is a modified Instagram build that adds HD downloads for posts, reels and stories, feed filters, ad and suggested content blocking, anonymous live viewing, and a private media library. This version is backported to run on iOS 15.0 and later.",
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
       "tintColor": "000000",
@@ -89,12 +89,12 @@
           "downloadURL": "https://source.ryuksign.com/ipas/13fa3011757ddaced8d6.ipa",
           "size": 417310576,
           "minOSVersion": "16.3",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: FLEXing, RYGExtensionKit, RyukGram, libflex\n• Extensions: 9 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramNotificationContentExtension…)\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.burbn.instagram\n• Size: 417 MB\n──────────\nRyukGram is a modified Instagram build that adds HD downloads for posts, reels and stories, feed filters, ad and suggested content blocking…"
+          "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: FLEXing, RYGExtensionKit, RyukGram, libflex\n• Extensions: 9 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramNotificationContentExtension…) · uses 10 App IDs\n• iOS 16.3 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRyukGram is a modified Instagram build that adds HD downloads for posts, reels and stories, feed filters, ad and suggested content blocking…"
         }
       ],
       "version": "460.0.0",
       "versionDate": "2026-12-24",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: FLEXing, RYGExtensionKit, RyukGram, libflex\n• Extensions: 9 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramNotificationContentExtension…)\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.burbn.instagram\n• Size: 417 MB\n──────────\nRyukGram is a modified Instagram build that adds HD downloads for posts, reels and stories, feed filters, ad and suggested content blocking…",
+      "versionDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: FLEXing, RYGExtensionKit, RyukGram, libflex\n• Extensions: 9 (InstagramBroadcastSampleHandlerExtension, InstagramExtensionLockScreenCamera, InstagramNotificationContentExtension…) · uses 10 App IDs\n• iOS 16.3 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRyukGram is a modified Instagram build that adds HD downloads for posts, reels and stories, feed filters, ad and suggested content blocking…",
       "downloadURL": "https://source.ryuksign.com/ipas/13fa3011757ddaced8d6.ipa",
       "size": 417310576,
       "minOSVersion": "16.3",
@@ -107,7 +107,7 @@
       "bundleID": "com.burbn.instagram.ryukgram-no-plugins",
       "developerName": "Ryuk",
       "subtitle": "Tweaks: RyukGram, FLEXing",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: FLEXing, NoPluginsPatch, RyukGram, libflex\n• Extensions: none\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.burbn.instagram\n• Size: 342 MB\n──────────\nRyukGram is a modified Instagram build with the plugin loader disabled, keeping only the core tweaks for a lighter, more stable install. It adds HD downloads, feed filters, ad and suggested content blocking, privacy options, and a private media library, and is backported to run on iOS 15.0 and up.",
+      "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: FLEXing, NoPluginsPatch, RyukGram, libflex\n• iOS 16.3 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRyukGram is a modified Instagram build with the plugin loader disabled, keeping only the core tweaks for a lighter, more stable install. It adds HD downloads, feed filters, ad and suggested content blocking, privacy options, and a private media library, and is backported to run on iOS 15.0 and up.",
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
       "tintColor": "000000",
@@ -119,12 +119,12 @@
           "downloadURL": "https://source.ryuksign.com/ipas/2f079f907bc643a1a697.ipa",
           "size": 341678468,
           "minOSVersion": "16.3",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: FLEXing, NoPluginsPatch, RyukGram, libflex\n• Extensions: none\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.burbn.instagram\n• Size: 342 MB\n──────────\nRyukGram is a modified Instagram build with the plugin loader disabled, keeping only the core tweaks for a lighter, more stable install. It adds HD…"
+          "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: FLEXing, NoPluginsPatch, RyukGram, libflex\n• iOS 16.3 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRyukGram is a modified Instagram build with the plugin loader disabled, keeping only the core tweaks for a lighter, more stable install. It adds HD…"
         }
       ],
       "version": "460.0.0",
       "versionDate": "2026-12-24",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: FLEXing, NoPluginsPatch, RyukGram, libflex\n• Extensions: none\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.burbn.instagram\n• Size: 342 MB\n──────────\nRyukGram is a modified Instagram build with the plugin loader disabled, keeping only the core tweaks for a lighter, more stable install. It adds HD…",
+      "versionDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: FLEXing, NoPluginsPatch, RyukGram, libflex\n• iOS 16.3 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRyukGram is a modified Instagram build with the plugin loader disabled, keeping only the core tweaks for a lighter, more stable install. It adds HD…",
       "downloadURL": "https://source.ryuksign.com/ipas/2f079f907bc643a1a697.ipa",
       "size": 341678468,
       "minOSVersion": "16.3",
@@ -137,7 +137,7 @@
       "bundleID": "com.ryuk.ryukgram",
       "developerName": "Ryuk",
       "subtitle": "Tweaks: FLEXing",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: FLEXing, NoPluginsPatch, RyukGram, libflex, libryg15act, libryg15compat\n• Extensions: none\n• Devices: iPad, iPhone · Minimum iOS 15.0\n• Installs as: com.ryuk.ryukgram\n• Size: 341 MB\n──────────\nA second Instagram client that installs alongside the real app with its own name, icon and login, so you can stay signed in to two accounts at once.",
+      "localizedDescription": "• Tweaks: FLEXing, NoPluginsPatch, RyukGram, libflex, libryg15act, libryg15compat\n• iOS 15.0 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA second Instagram client that installs alongside the real app with its own name, icon and login, so you can stay signed in to two accounts at once.",
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
       "tintColor": "000000",
@@ -149,12 +149,12 @@
           "downloadURL": "https://source.ryuksign.com/ipas/e1a1458a19e4cb20734d.ipa",
           "size": 341018674,
           "minOSVersion": "15.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: FLEXing, NoPluginsPatch, RyukGram, libflex, libryg15act, libryg15compat\n• Extensions: none\n• Devices: iPad, iPhone · Minimum iOS 15.0\n• Installs as: com.ryuk.ryukgram\n• Size: 341 MB\n──────────\nA second Instagram client that installs alongside the real app with its own name, icon and login, so you can stay signed in to two accounts at once."
+          "localizedDescription": "• Tweaks: FLEXing, NoPluginsPatch, RyukGram, libflex, libryg15act, libryg15compat\n• iOS 15.0 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA second Instagram client that installs alongside the real app with its own name, icon and login, so you can stay signed in to two accounts at once."
         }
       ],
       "version": "460.0.0",
       "versionDate": "2026-12-24",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: FLEXing, NoPluginsPatch, RyukGram, libflex, libryg15act, libryg15compat\n• Extensions: none\n• Devices: iPad, iPhone · Minimum iOS 15.0\n• Installs as: com.ryuk.ryukgram\n• Size: 341 MB\n──────────\nA second Instagram client that installs alongside the real app with its own name, icon and login, so you can stay signed in to two accounts at once.",
+      "versionDescription": "• Tweaks: FLEXing, NoPluginsPatch, RyukGram, libflex, libryg15act, libryg15compat\n• iOS 15.0 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA second Instagram client that installs alongside the real app with its own name, icon and login, so you can stay signed in to two accounts at once.",
       "downloadURL": "https://source.ryuksign.com/ipas/e1a1458a19e4cb20734d.ipa",
       "size": 341018674,
       "minOSVersion": "15.0",
@@ -167,7 +167,7 @@
       "bundleID": "com.ryuk.ryukgram.duplicate",
       "developerName": "Ryuk",
       "subtitle": "Tweaks: FLEXing",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: FLEXing, NoPluginsPatch, RyukGram, libflex\n• Extensions: none\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.ryuk.ryukgram\n• Size: 342 MB\n──────────\nA second Instagram client that installs alongside the real app with its own name, icon and login, so you can stay signed in to two accounts at once.",
+      "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: FLEXing, NoPluginsPatch, RyukGram, libflex\n• iOS 16.3 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA second Instagram client that installs alongside the real app with its own name, icon and login, so you can stay signed in to two accounts at once.",
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
       "tintColor": "000000",
@@ -179,12 +179,12 @@
           "downloadURL": "https://source.ryuksign.com/ipas/e9a1238ef85d38bcd9b8.ipa",
           "size": 341678448,
           "minOSVersion": "16.3",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: FLEXing, NoPluginsPatch, RyukGram, libflex\n• Extensions: none\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.ryuk.ryukgram\n• Size: 342 MB\n──────────\nA second Instagram client that installs alongside the real app with its own name, icon and login, so you can stay signed in to two accounts at once."
+          "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: FLEXing, NoPluginsPatch, RyukGram, libflex\n• iOS 16.3 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA second Instagram client that installs alongside the real app with its own name, icon and login, so you can stay signed in to two accounts at once."
         }
       ],
       "version": "460.0.0",
       "versionDate": "2026-12-24",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: FLEXing, NoPluginsPatch, RyukGram, libflex\n• Extensions: none\n• Devices: iPad, iPhone · Minimum iOS 16.3\n• Installs as: com.ryuk.ryukgram\n• Size: 342 MB\n──────────\nA second Instagram client that installs alongside the real app with its own name, icon and login, so you can stay signed in to two accounts at once.",
+      "versionDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: FLEXing, NoPluginsPatch, RyukGram, libflex\n• iOS 16.3 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA second Instagram client that installs alongside the real app with its own name, icon and login, so you can stay signed in to two accounts at once.",
       "downloadURL": "https://source.ryuksign.com/ipas/e9a1238ef85d38bcd9b8.ipa",
       "size": 341678448,
       "minOSVersion": "16.3",

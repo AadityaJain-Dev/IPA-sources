@@ -17,7 +17,7 @@
       "bundleID": "org.homeroll.app",
       "developerName": "silentprovider423",
       "subtitle": "HomeRoll is a photo library app for your own Immich server, styled to look and work like the iPhone Photos app. It gives you a familiar browsing and…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (FotosShare, FotosWidget)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: org.homeroll.app\n• Size: 3 MB\n──────────\nHomeRoll is a photo library app for your own Immich server, styled to look and work like the iPhone Photos app. It gives you a familiar browsing and organizing experience while your photos stay on your self-hosted server.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 2 (FotosShare, FotosWidget) · uses 3 App IDs\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHomeRoll is a photo library app for your own Immich server, styled to look and work like the iPhone Photos app. It gives you a familiar browsing and organizing experience while your photos stay on your self-hosted server.",
       "iconURL": "https://raw.githubusercontent.com/silentprovider423/HomeRoll/da6ac6e400e31c725ff01548fe2a67bab16ad30c/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "icon": "https://raw.githubusercontent.com/silentprovider423/HomeRoll/da6ac6e400e31c725ff01548fe2a67bab16ad30c/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/silentprovider423/HomeRoll/releases/download/v1.0.38/HomeRoll.ipa",
           "size": 3246958,
           "minOSVersion": "26.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (FotosShare, FotosWidget)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: org.homeroll.app\n• Size: 3 MB\n──────────\nHomeRoll is a photo library app for your own Immich server, styled to look and work like the iPhone Photos app. It gives you a familiar browsing and…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 2 (FotosShare, FotosWidget) · uses 3 App IDs\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHomeRoll is a photo library app for your own Immich server, styled to look and work like the iPhone Photos app. It gives you a familiar browsing and…"
         }
       ],
       "version": "1.0.38",
       "versionDate": "2026-12-26",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (FotosShare, FotosWidget)\n• Devices: iPhone, iPad · Minimum iOS 26.0\n• Installs as: org.homeroll.app\n• Size: 3 MB\n──────────\nHomeRoll is a photo library app for your own Immich server, styled to look and work like the iPhone Photos app. It gives you a familiar browsing and…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 2 (FotosShare, FotosWidget) · uses 3 App IDs\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHomeRoll is a photo library app for your own Immich server, styled to look and work like the iPhone Photos app. It gives you a familiar browsing and…",
       "downloadURL": "https://github.com/silentprovider423/HomeRoll/releases/download/v1.0.38/HomeRoll.ipa",
       "size": 3246958,
       "minOSVersion": "26.0",

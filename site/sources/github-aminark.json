@@ -17,7 +17,7 @@
       "bundleID": "com.epiboly.legado",
       "developerName": "Aminark",
       "subtitle": "An open source iOS reader built to work with Legado book sources, with bookshelves, search, reading layout options, local TXT files, text to speech…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.epiboly.legado\n• Size: 33 MB\n──────────\nAn open source iOS reader built to work with Legado book sources, with bookshelves, search, reading layout options, local TXT files, text to speech and RSS. It ships with no sources or online library, so you need to import your own book sources.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAn open source iOS reader built to work with Legado book sources, with bookshelves, search, reading layout options, local TXT files, text to speech and RSS. It ships with no sources or online library, so you need to import your own book sources.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/icon.webp",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.29/legado-ios-v0.1.29-build44-unsigned.ipa",
           "size": 33499879,
           "minOSVersion": "15.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.epiboly.legado\n• Size: 33 MB\n──────────\nAn open source iOS reader built to work with Legado book sources, with bookshelves, search, reading layout options, local TXT files, text to speech…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAn open source iOS reader built to work with Legado book sources, with bookshelves, search, reading layout options, local TXT files, text to speech…"
         }
       ],
       "version": "0.1.29",
       "versionDate": "2026-12-25",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.epiboly.legado\n• Size: 33 MB\n──────────\nAn open source iOS reader built to work with Legado book sources, with bookshelves, search, reading layout options, local TXT files, text to speech…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAn open source iOS reader built to work with Legado book sources, with bookshelves, search, reading layout options, local TXT files, text to speech…",
       "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.29/legado-ios-v0.1.29-build44-unsigned.ipa",
       "size": 33499879,
       "minOSVersion": "15.0",

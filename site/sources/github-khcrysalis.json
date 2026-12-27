@@ -17,7 +17,7 @@
       "bundleID": "thewonderofyou.Feather",
       "developerName": "khcrysalis",
       "subtitle": "Feather is an on-device sideloader that installs IPAs over the air, supports AltStore repos, and lets you inject tweaks while signing. It handles…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: thewonderofyou.Feather\n• Size: 12 MB\n──────────\nFeather is an on-device sideloader that installs IPAs over the air, supports AltStore repos, and lets you inject tweaks while signing. It handles multiple certificates with easy switching and resigning, and is built for Apple Developer Program accounts though other certificates can work.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFeather is an on-device sideloader that installs IPAs over the air, supports AltStore repos, and lets you inject tweaks while signing. It handles multiple certificates with easy switching and resigning, and is built for Apple Developer Program accounts though other certificates can work.",
       "iconURL": "https://raw.githubusercontent.com/khcrysalis/Feather/main/Images/512@2x.png",
       "icon": "https://raw.githubusercontent.com/khcrysalis/Feather/main/Images/512@2x.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/khcrysalis/Feather/releases/download/v2.2.2/Feather.ipa",
           "size": 12474512,
           "minOSVersion": "16.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: thewonderofyou.Feather\n• Size: 12 MB\n──────────\nFeather is an on-device sideloader that installs IPAs over the air, supports AltStore repos, and lets you inject tweaks while signing. It handles…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFeather is an on-device sideloader that installs IPAs over the air, supports AltStore repos, and lets you inject tweaks while signing. It handles…"
         }
       ],
       "version": "2.2.2",
       "versionDate": "2025-06-29",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: thewonderofyou.Feather\n• Size: 12 MB\n──────────\nFeather is an on-device sideloader that installs IPAs over the air, supports AltStore repos, and lets you inject tweaks while signing. It handles…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFeather is an on-device sideloader that installs IPAs over the air, supports AltStore repos, and lets you inject tweaks while signing. It handles…",
       "downloadURL": "https://github.com/khcrysalis/Feather/releases/download/v2.2.2/Feather.ipa",
       "size": 12474512,
       "minOSVersion": "16.0",
@@ -47,7 +47,7 @@
       "bundleID": "kh.crysalis.feather",
       "developerName": "khcrysalis",
       "subtitle": "Feather is an on-device IPA installer and signer for sideloading apps with your own certificates.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: kh.crysalis.feather\n• Size: 13 MB\n──────────\nFeather is an on-device IPA installer and signer for sideloading apps with your own certificates.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFeather is an on-device IPA installer and signer for sideloading apps with your own certificates.",
       "iconURL": "https://feather-ios.com/assets/logo-squire.webp",
       "icon": "https://feather-ios.com/assets/logo-squire.webp",
       "tintColor": "000000",
@@ -59,12 +59,12 @@
           "downloadURL": "https://github.com/khcrysalis/Feather/releases/download/v1.2.0/feather_v1.2.0.ipa",
           "size": 12590547,
           "minOSVersion": "15.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: kh.crysalis.feather\n• Size: 13 MB\n──────────\nFeather is an on-device IPA installer and signer for sideloading apps with your own certificates."
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFeather is an on-device IPA installer and signer for sideloading apps with your own certificates."
         }
       ],
       "version": "1.2.0",
       "versionDate": "2025-01-24",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: kh.crysalis.feather\n• Size: 13 MB\n──────────\nFeather is an on-device IPA installer and signer for sideloading apps with your own certificates.",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFeather is an on-device IPA installer and signer for sideloading apps with your own certificates.",
       "downloadURL": "https://github.com/khcrysalis/Feather/releases/download/v1.2.0/feather_v1.2.0.ipa",
       "size": 12590547,
       "minOSVersion": "15.0",

@@ -17,7 +17,7 @@
       "bundleID": "com.ireloc.ios",
       "developerName": "copymuse",
       "subtitle": "iReloc simulates GPS location directly on your iPhone or iPad by posing as a virtual GPS accessory through the system's CoreAccessories framework…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.ireloc.ios\n• Size: 7 MB\n──────────\niReloc simulates GPS location directly on your iPhone or iPad by posing as a virtual GPS accessory through the system's CoreAccessories framework. It needs no physical hardware, computer, VPN, or Wi-Fi and works over cellular data alone.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niReloc simulates GPS location directly on your iPhone or iPad by posing as a virtual GPS accessory through the system's CoreAccessories framework. It needs no physical hardware, computer, VPN, or Wi-Fi and works over cellular data alone.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iReloc/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iReloc/icon.webp",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
           "size": 6845016,
           "minOSVersion": "16.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.ireloc.ios\n• Size: 7 MB\n──────────\niReloc simulates GPS location directly on your iPhone or iPad by posing as a virtual GPS accessory through the system's CoreAccessories framework…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niReloc simulates GPS location directly on your iPhone or iPad by posing as a virtual GPS accessory through the system's CoreAccessories framework…"
         }
       ],
       "version": "1.1.0",
       "versionDate": "2026-12-10",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.ireloc.ios\n• Size: 7 MB\n──────────\niReloc simulates GPS location directly on your iPhone or iPad by posing as a virtual GPS accessory through the system's CoreAccessories framework…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niReloc simulates GPS location directly on your iPhone or iPad by posing as a virtual GPS accessory through the system's CoreAccessories framework…",
       "downloadURL": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
       "size": 6845016,
       "minOSVersion": "16.0",

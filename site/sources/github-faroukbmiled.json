@@ -17,7 +17,7 @@
       "bundleID": "ryuk2.anoxclan.com",
       "developerName": "faroukbmiled",
       "subtitle": "RyukSign is an on-device iOS app signer and installer derived from Feather. It signs and installs apps with a .p12 and .mobileprovision pair…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SandboxEscapeBlock\n• Extensions: 2 (RyukSignTunnel, RyukSignWidgetExtensionExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: ryuk2.anoxclan.com\n• Size: 56 MB\n──────────\nRyukSign is an on-device iOS app signer and installer derived from Feather. It signs and installs apps with a .p12 and .mobileprovision pair, manages tweaks, transfers files over HTTP or WebDAV, and tracks app updates, all without a computer.",
+      "localizedDescription": "• Tweaks: SandboxEscapeBlock\n• Extensions: 2 (RyukSignTunnel, RyukSignWidgetExtensionExtension) · uses 3 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRyukSign is an on-device iOS app signer and installer derived from Feather. It signs and installs apps with a .p12 and .mobileprovision pair, manages tweaks, transfers files over HTTP or WebDAV, and tracks app updates, all without a computer.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RyukSign/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RyukSign/icon.webp",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.8.0/RyukSign.ipa",
           "size": 55602180,
           "minOSVersion": "16.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: SandboxEscapeBlock\n• Extensions: 2 (RyukSignTunnel, RyukSignWidgetExtensionExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: ryuk2.anoxclan.com\n• Size: 56 MB\n──────────\nRyukSign is an on-device iOS app signer and installer derived from Feather. It signs and installs apps with a .p12 and .mobileprovision pair…"
+          "localizedDescription": "• Tweaks: SandboxEscapeBlock\n• Extensions: 2 (RyukSignTunnel, RyukSignWidgetExtensionExtension) · uses 3 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRyukSign is an on-device iOS app signer and installer derived from Feather. It signs and installs apps with a .p12 and .mobileprovision pair…"
         }
       ],
       "version": "4.8.0",
       "versionDate": "2026-12-24",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: SandboxEscapeBlock\n• Extensions: 2 (RyukSignTunnel, RyukSignWidgetExtensionExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: ryuk2.anoxclan.com\n• Size: 56 MB\n──────────\nRyukSign is an on-device iOS app signer and installer derived from Feather. It signs and installs apps with a .p12 and .mobileprovision pair…",
+      "versionDescription": "• Tweaks: SandboxEscapeBlock\n• Extensions: 2 (RyukSignTunnel, RyukSignWidgetExtensionExtension) · uses 3 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRyukSign is an on-device iOS app signer and installer derived from Feather. It signs and installs apps with a .p12 and .mobileprovision pair…",
       "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.8.0/RyukSign.ipa",
       "size": 55602180,
       "minOSVersion": "16.0",

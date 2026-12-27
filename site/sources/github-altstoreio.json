@@ -17,7 +17,7 @@
       "bundleID": "com.rileytestut.AltStore",
       "developerName": "Riley & Shane",
       "subtitle": "AltStore is an alternative app store for non-jailbroken devices, letting you install Delta, an all-in-one emulator, and sideload other .ipa files…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (AltWidgetExtension)\n• Devices: iPhone · Minimum iOS 17.4\n• Installs as: com.rileytestut.AltStore\n• Size: 41 MB\n──────────\nAltStore is an alternative app store for non-jailbroken devices, letting you install Delta, an all-in-one emulator, and sideload other .ipa files straight from the Files app.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (AltWidgetExtension) · uses 2 App IDs\n• iOS 17.4 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAltStore is an alternative app store for non-jailbroken devices, letting you install Delta, an all-in-one emulator, and sideload other .ipa files straight from the Files app.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AltStore/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AltStore/icon.webp",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/altstoreio/AltStore/releases/download/v2.3/AltStore_Classic_Notarized_2_3.ipa",
           "size": 40616419,
           "minOSVersion": "17.4",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (AltWidgetExtension)\n• Devices: iPhone · Minimum iOS 17.4\n• Installs as: com.rileytestut.AltStore\n• Size: 41 MB\n──────────\nAltStore is an alternative app store for non-jailbroken devices, letting you install Delta, an all-in-one emulator, and sideload other .ipa files…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (AltWidgetExtension) · uses 2 App IDs\n• iOS 17.4 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAltStore is an alternative app store for non-jailbroken devices, letting you install Delta, an all-in-one emulator, and sideload other .ipa files…"
         }
       ],
       "version": "2.3.1",
       "versionDate": "2026-09-30",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (AltWidgetExtension)\n• Devices: iPhone · Minimum iOS 17.4\n• Installs as: com.rileytestut.AltStore\n• Size: 41 MB\n──────────\nAltStore is an alternative app store for non-jailbroken devices, letting you install Delta, an all-in-one emulator, and sideload other .ipa files…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (AltWidgetExtension) · uses 2 App IDs\n• iOS 17.4 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAltStore is an alternative app store for non-jailbroken devices, letting you install Delta, an all-in-one emulator, and sideload other .ipa files…",
       "downloadURL": "https://github.com/altstoreio/AltStore/releases/download/v2.3/AltStore_Classic_Notarized_2_3.ipa",
       "size": 40616419,
       "minOSVersion": "17.4",

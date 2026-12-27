@@ -17,7 +17,7 @@
       "bundleID": "org.haxi0.KillMyOTA",
       "developerName": "haxi0",
       "subtitle": "KillMyOTA is a small utility that blocks automatic iOS OTA system updates on supported firmware. It works on iOS 15.0 through 16.1.2.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: org.haxi0.KillMyOTA\n• Size: 339 KB\n──────────\nKillMyOTA is a small utility that blocks automatic iOS OTA system updates on supported firmware. It works on iOS 15.0 through 16.1.2.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKillMyOTA is a small utility that blocks automatic iOS OTA system updates on supported firmware. It works on iOS 15.0 through 16.1.2.",
       "iconURL": "https://raw.githubusercontent.com/haxi0/KillMyOTA/master/KillMyOTA-modified.png",
       "icon": "https://raw.githubusercontent.com/haxi0/KillMyOTA/master/KillMyOTA-modified.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/haxi0/KillMyOTA/releases/download/1.1/KillMyOTA-1.1.ipa",
           "size": 339440,
           "minOSVersion": "15.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: org.haxi0.KillMyOTA\n• Size: 339 KB\n──────────\nKillMyOTA is a small utility that blocks automatic iOS OTA system updates on supported firmware. It works on iOS 15.0 through 16.1.2."
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKillMyOTA is a small utility that blocks automatic iOS OTA system updates on supported firmware. It works on iOS 15.0 through 16.1.2."
         }
       ],
       "version": "1.1",
       "versionDate": "2023-01-30",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: org.haxi0.KillMyOTA\n• Size: 339 KB\n──────────\nKillMyOTA is a small utility that blocks automatic iOS OTA system updates on supported firmware. It works on iOS 15.0 through 16.1.2.",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKillMyOTA is a small utility that blocks automatic iOS OTA system updates on supported firmware. It works on iOS 15.0 through 16.1.2.",
       "downloadURL": "https://github.com/haxi0/KillMyOTA/releases/download/1.1/KillMyOTA-1.1.ipa",
       "size": 339440,
       "minOSVersion": "15.0",

@@ -17,7 +17,7 @@
       "bundleID": "app.ehpanda",
       "developerName": "EhPanda-Team",
       "subtitle": "EhPanda is a third-party browser for E-Hentai galleries, styled like the App Store, with series details, comments, replies, and reactions. It adds…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 27.0\n• Installs as: app.ehpanda\n• Size: 21 MB\n──────────\nEhPanda is a third-party browser for E-Hentai galleries, styled like the App Store, with series details, comments, replies, and reactions. It adds downloads through your own Hath client, in-app torrenting, customizable filters, and optional settings.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (ShareExtension) · uses 2 App IDs\n• iOS 27.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nEhPanda is a third-party browser for E-Hentai galleries, styled like the App Store, with series details, comments, replies, and reactions. It adds downloads through your own Hath client, in-app torrenting, customizable filters, and optional settings.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EhPanda/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EhPanda/icon.webp",
       "tintColor": "000000",
@@ -29,7 +29,7 @@
           "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/3.1.0/EhPanda-AltStore.ipa",
           "size": 21045449,
           "minOSVersion": "27.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 27.0\n• Installs as: app.ehpanda\n• Size: 21 MB\n──────────\nEhPanda is a third-party browser for E-Hentai galleries, styled like the App Store, with series details, comments, replies, and reactions. It adds…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (ShareExtension) · uses 2 App IDs\n• iOS 27.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nEhPanda is a third-party browser for E-Hentai galleries, styled like the App Store, with series details, comments, replies, and reactions. It adds…"
         },
         {
           "version": "2.7.10",
@@ -38,12 +38,12 @@
           "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/v2.7.10/EhPanda.ipa",
           "size": 7231227,
           "minOSVersion": "17.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 17.0\n• Installs as: app.ehpanda\n• Size: 7 MB\n──────────\nEhPanda is a third-party browser for E-Hentai galleries, styled like the App Store, with series details, comments, replies, and reactions. It adds…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (ShareExtension) · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nEhPanda is a third-party browser for E-Hentai galleries, styled like the App Store, with series details, comments, replies, and reactions. It adds…"
         }
       ],
       "version": "3.1.0",
       "versionDate": "2026-11-30",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ShareExtension)\n• Devices: iPhone, iPad · Minimum iOS 27.0\n• Installs as: app.ehpanda\n• Size: 21 MB\n──────────\nEhPanda is a third-party browser for E-Hentai galleries, styled like the App Store, with series details, comments, replies, and reactions. It adds…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (ShareExtension) · uses 2 App IDs\n• iOS 27.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nEhPanda is a third-party browser for E-Hentai galleries, styled like the App Store, with series details, comments, replies, and reactions. It adds…",
       "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/3.1.0/EhPanda-AltStore.ipa",
       "size": 21045449,
       "minOSVersion": "27.0",

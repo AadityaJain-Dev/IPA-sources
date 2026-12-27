@@ -17,7 +17,7 @@
       "bundleID": "com.suversal.wrappin",
       "developerName": "suversal",
       "subtitle": "WrapPin is a community Chinese-language fork of Roam Control that lets you set a fixed location or simulate walking and driving routes on your…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.suversal.wrappin\n• Size: 7 MB\n──────────\nWrapPin is a community Chinese-language fork of Roam Control that lets you set a fixed location or simulate walking and driving routes on your iPhone using device pairing, then restore your real location when you stop.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWrapPin is a community Chinese-language fork of Roam Control that lets you set a fixed location or simulate walking and driving routes on your iPhone using device pairing, then restore your real location when you stop.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WrapPin/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WrapPin/icon.webp",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.29/WrapPin-Standard-1.0.29-build108-unsigned.ipa",
           "size": 7310602,
           "minOSVersion": "18.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.suversal.wrappin\n• Size: 7 MB\n──────────\nWrapPin is a community Chinese-language fork of Roam Control that lets you set a fixed location or simulate walking and driving routes on your…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWrapPin is a community Chinese-language fork of Roam Control that lets you set a fixed location or simulate walking and driving routes on your…"
         }
       ],
       "version": "1.0.29",
       "versionDate": "2026-11-30",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.suversal.wrappin\n• Size: 7 MB\n──────────\nWrapPin is a community Chinese-language fork of Roam Control that lets you set a fixed location or simulate walking and driving routes on your…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWrapPin is a community Chinese-language fork of Roam Control that lets you set a fixed location or simulate walking and driving routes on your…",
       "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.29/WrapPin-Standard-1.0.29-build108-unsigned.ipa",
       "size": 7310602,
       "minOSVersion": "18.0",

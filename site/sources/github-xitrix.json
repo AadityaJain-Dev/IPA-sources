@@ -17,7 +17,7 @@
       "bundleID": "com.xitrix.iTorrent2",
       "developerName": "XITRIX",
       "subtitle": "iTorrent is a torrent client for iOS with Files app support, background downloads, magnet link and Share menu adding, and Live Activity progress in…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ProgressWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.xitrix.iTorrent2\n• Size: 25 MB\n──────────\niTorrent is a torrent client for iOS with Files app support, background downloads, magnet link and Share menu adding, and Live Activity progress in the Dynamic Island. It also offers sequential downloads for streaming in VLC, RSS feeds, and a built-in WebDAV server.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (ProgressWidgetExtension) · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niTorrent is a torrent client for iOS with Files app support, background downloads, magnet link and Share menu adding, and Live Activity progress in the Dynamic Island. It also offers sequential downloads for streaming in VLC, RSS feeds, and a built-in WebDAV server.",
       "iconURL": "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/icon.png",
       "icon": "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/icon.png",
       "tintColor": "000000",
@@ -29,7 +29,7 @@
           "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
           "size": 25073464,
           "minOSVersion": "16.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ProgressWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.xitrix.iTorrent2\n• Size: 25 MB\n──────────\niTorrent is a torrent client for iOS with Files app support, background downloads, magnet link and Share menu adding, and Live Activity progress in…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (ProgressWidgetExtension) · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niTorrent is a torrent client for iOS with Files app support, background downloads, magnet link and Share menu adding, and Live Activity progress in…"
         },
         {
           "version": "2.0.14",
@@ -38,7 +38,7 @@
           "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.0.14-1/iTorrent.ipa",
           "size": 7027297,
           "minOSVersion": "16.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ProgressWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.xitrix.iTorrent2\n• Size: 7 MB\n──────────\niTorrent is a torrent client for iOS with Files app support, background downloads, magnet link and Share menu adding, and Live Activity progress in…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (ProgressWidgetExtension) · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niTorrent is a torrent client for iOS with Files app support, background downloads, magnet link and Share menu adding, and Live Activity progress in…"
         },
         {
           "version": "2.0.10",
@@ -47,12 +47,12 @@
           "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.0.10-1/iTorrent.ipa",
           "size": 6581661,
           "minOSVersion": "16.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ProgressWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.xitrix.iTorrent2\n• Size: 7 MB\n──────────\niTorrent is a torrent client for iOS with Files app support, background downloads, magnet link and Share menu adding, and Live Activity progress in…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (ProgressWidgetExtension) · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niTorrent is a torrent client for iOS with Files app support, background downloads, magnet link and Share menu adding, and Live Activity progress in…"
         }
       ],
       "version": "2.3.0",
       "versionDate": "2026-12-01",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (ProgressWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.xitrix.iTorrent2\n• Size: 25 MB\n──────────\niTorrent is a torrent client for iOS with Files app support, background downloads, magnet link and Share menu adding, and Live Activity progress in…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (ProgressWidgetExtension) · uses 2 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niTorrent is a torrent client for iOS with Files app support, background downloads, magnet link and Share menu adding, and Live Activity progress in…",
       "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
       "size": 25073464,
       "minOSVersion": "16.0",

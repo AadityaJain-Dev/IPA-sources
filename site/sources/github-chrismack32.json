@@ -17,7 +17,7 @@
       "bundleID": "com.chrismack.locus",
       "developerName": "ChrisMack32",
       "subtitle": "Locus is a free, open-source tool that spoofs your iPhone's GPS location by injecting coordinates through Apple's developer location service, so…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.chrismack.locus\n• Size: 7 MB\n──────────\nLocus is a free, open-source tool that spoofs your iPhone's GPS location by injecting coordinates through Apple's developer location service, so Maps and other apps see the fake position. Tap the map, search for a place, or simulate driving a route, after a one-time pairing setup.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLocus is a free, open-source tool that spoofs your iPhone's GPS location by injecting coordinates through Apple's developer location service, so Maps and other apps see the fake position. Tap the map, search for a place, or simulate driving a route, after a one-time pairing setup.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Locus/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Locus/icon.webp",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/ChrisMack32/Locus/releases/download/v1.0.3/Locus-1.0.3.ipa",
           "size": 7152965,
           "minOSVersion": "18.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.chrismack.locus\n• Size: 7 MB\n──────────\nLocus is a free, open-source tool that spoofs your iPhone's GPS location by injecting coordinates through Apple's developer location service, so…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLocus is a free, open-source tool that spoofs your iPhone's GPS location by injecting coordinates through Apple's developer location service, so…"
         }
       ],
       "version": "1.0.3",
       "versionDate": "2026-11-22",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.chrismack.locus\n• Size: 7 MB\n──────────\nLocus is a free, open-source tool that spoofs your iPhone's GPS location by injecting coordinates through Apple's developer location service, so…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLocus is a free, open-source tool that spoofs your iPhone's GPS location by injecting coordinates through Apple's developer location service, so…",
       "downloadURL": "https://github.com/ChrisMack32/Locus/releases/download/v1.0.3/Locus-1.0.3.ipa",
       "size": 7152965,
       "minOSVersion": "18.0",

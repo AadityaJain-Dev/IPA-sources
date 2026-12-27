@@ -17,7 +17,7 @@
       "bundleID": "com.streamerapp.tomorrow",
       "developerName": "StreamerApp",
       "subtitle": "Streamer brings films and series from several websites together in one app, so you can browse and watch from a single place.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.streamerapp.tomorrow\n• Size: 50 MB\n──────────\nStreamer brings films and series from several websites together in one app, so you can browse and watch from a single place.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nStreamer brings films and series from several websites together in one app, so you can browse and watch from a single place.",
       "iconURL": "https://i.imgur.com/JbUuxP9.png",
       "icon": "https://i.imgur.com/JbUuxP9.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/StreamerApp/Streamer/releases/download/1.3.2/Streamer-iOS-v1.3.2.ipa",
           "size": 50337582,
           "minOSVersion": "15.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.streamerapp.tomorrow\n• Size: 50 MB\n──────────\nStreamer brings films and series from several websites together in one app, so you can browse and watch from a single place."
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nStreamer brings films and series from several websites together in one app, so you can browse and watch from a single place."
         }
       ],
       "version": "1.3.2",
       "versionDate": "2026-04-24",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.streamerapp.tomorrow\n• Size: 50 MB\n──────────\nStreamer brings films and series from several websites together in one app, so you can browse and watch from a single place.",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nStreamer brings films and series from several websites together in one app, so you can browse and watch from a single place.",
       "downloadURL": "https://github.com/StreamerApp/Streamer/releases/download/1.3.2/Streamer-iOS-v1.3.2.ipa",
       "size": 50337582,
       "minOSVersion": "15.0",
@@ -47,7 +47,7 @@
       "bundleID": "com.streamerapp.ios",
       "developerName": "StreamerApp",
       "subtitle": "Streamer is an iOS and tvOS app for watching movies and TV shows pulled from multiple websites, with ads stripped out. It supports Chromecast…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.streamerapp.ios\n• Size: 46 MB\n──────────\nStreamer is an iOS and tvOS app for watching movies and TV shows pulled from multiple websites, with ads stripped out. It supports Chromecast streaming to FireTV and Chromecast devices, multi-language subtitles, and favorites for quick access to the shows and movies you watch most.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nStreamer is an iOS and tvOS app for watching movies and TV shows pulled from multiple websites, with ads stripped out. It supports Chromecast streaming to FireTV and Chromecast devices, multi-language subtitles, and favorites for quick access to the shows and movies you watch most.",
       "iconURL": "https://i.imgur.com/JbUuxP9.png",
       "icon": "https://i.imgur.com/JbUuxP9.png",
       "tintColor": "000000",
@@ -59,12 +59,12 @@
           "downloadURL": "https://github.com/StreamerApp/Streamer/releases/download/1.3.0/Streamer-iOS.ipa",
           "size": 45740550,
           "minOSVersion": "15.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.streamerapp.ios\n• Size: 46 MB\n──────────\nStreamer is an iOS and tvOS app for watching movies and TV shows pulled from multiple websites, with ads stripped out. It supports Chromecast…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nStreamer is an iOS and tvOS app for watching movies and TV shows pulled from multiple websites, with ads stripped out. It supports Chromecast…"
         }
       ],
       "version": "1.3.0",
       "versionDate": "2025-05-18",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 15.0\n• Installs as: com.streamerapp.ios\n• Size: 46 MB\n──────────\nStreamer is an iOS and tvOS app for watching movies and TV shows pulled from multiple websites, with ads stripped out. It supports Chromecast…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nStreamer is an iOS and tvOS app for watching movies and TV shows pulled from multiple websites, with ads stripped out. It supports Chromecast…",
       "downloadURL": "https://github.com/StreamerApp/Streamer/releases/download/1.3.0/Streamer-iOS.ipa",
       "size": 45740550,
       "minOSVersion": "15.0",

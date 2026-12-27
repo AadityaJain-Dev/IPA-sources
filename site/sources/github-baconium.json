@@ -17,7 +17,7 @@
       "bundleID": "com.baconmania.jessi",
       "developerName": "Baconium",
       "subtitle": "JESSI lets you host Minecraft: Java Edition servers natively on iOS, with a simple interface aimed at first-time server hosts. It works on both…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (JESSIWorker, JITHelper)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.baconmania.jessi\n• Size: 19 MB\n──────────\nJESSI lets you host Minecraft: Java Edition servers natively on iOS, with a simple interface aimed at first-time server hosts. It works on both jailed and jailbroken devices, but requires JIT to run.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 2 (JESSIWorker, JITHelper) · uses 3 App IDs\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nJESSI lets you host Minecraft: Java Edition servers natively on iOS, with a simple interface aimed at first-time server hosts. It works on both jailed and jailbroken devices, but requires JIT to run.",
       "iconURL": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/com.baconmania.jessi.png",
       "icon": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/com.baconmania.jessi.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/Baconium/JESSI/releases/download/1.2.1/JESSI.ipa",
           "size": 19092560,
           "minOSVersion": "14.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (JESSIWorker, JITHelper)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.baconmania.jessi\n• Size: 19 MB\n──────────\nJESSI lets you host Minecraft: Java Edition servers natively on iOS, with a simple interface aimed at first-time server hosts. It works on both…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 2 (JESSIWorker, JITHelper) · uses 3 App IDs\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nJESSI lets you host Minecraft: Java Edition servers natively on iOS, with a simple interface aimed at first-time server hosts. It works on both…"
         }
       ],
       "version": "1.2.1",
       "versionDate": "2026-12-26",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 2 (JESSIWorker, JITHelper)\n• Devices: iPhone, iPad · Minimum iOS 14.0\n• Installs as: com.baconmania.jessi\n• Size: 19 MB\n──────────\nJESSI lets you host Minecraft: Java Edition servers natively on iOS, with a simple interface aimed at first-time server hosts. It works on both…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 2 (JESSIWorker, JITHelper) · uses 3 App IDs\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nJESSI lets you host Minecraft: Java Edition servers natively on iOS, with a simple interface aimed at first-time server hosts. It works on both…",
       "downloadURL": "https://github.com/Baconium/JESSI/releases/download/1.2.1/JESSI.ipa",
       "size": 19092560,
       "minOSVersion": "14.0",

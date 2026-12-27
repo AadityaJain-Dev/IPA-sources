@@ -17,7 +17,7 @@
       "bundleID": "org.ipawatch.app",
       "developerName": "ahalotaibi",
       "subtitle": "IPA Watch tracks GitHub releases for your sideloaded apps, so you can see when new builds are published without checking each repo by hand.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: org.ipawatch.app\n• Size: 116 MB\n──────────\nIPA Watch tracks GitHub releases for your sideloaded apps, so you can see when new builds are published without checking each repo by hand.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nIPA Watch tracks GitHub releases for your sideloaded apps, so you can see when new builds are published without checking each repo by hand.",
       "iconURL": "https://raw.githubusercontent.com/ahalotaibi/IPA-Watch/56af28b2e30f6ac770d0f61e170738c2a57291a8/ios/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "icon": "https://raw.githubusercontent.com/ahalotaibi/IPA-Watch/56af28b2e30f6ac770d0f61e170738c2a57291a8/ios/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.4/IPA-Watch-1.4-unsigned.ipa",
           "size": 116155425,
           "minOSVersion": "16.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: org.ipawatch.app\n• Size: 116 MB\n──────────\nIPA Watch tracks GitHub releases for your sideloaded apps, so you can see when new builds are published without checking each repo by hand."
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nIPA Watch tracks GitHub releases for your sideloaded apps, so you can see when new builds are published without checking each repo by hand."
         }
       ],
       "version": "1.4",
       "versionDate": "2026-12-26",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: org.ipawatch.app\n• Size: 116 MB\n──────────\nIPA Watch tracks GitHub releases for your sideloaded apps, so you can see when new builds are published without checking each repo by hand.",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nIPA Watch tracks GitHub releases for your sideloaded apps, so you can see when new builds are published without checking each repo by hand.",
       "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.4/IPA-Watch-1.4-unsigned.ipa",
       "size": 116155425,
       "minOSVersion": "16.0",

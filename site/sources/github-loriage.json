@@ -17,7 +17,7 @@
       "bundleID": "com.nohitdev.minidisc",
       "developerName": "Loriage",
       "subtitle": "Minidisc is a music player for your local files and Subsonic servers, with Lidarr support for pulling in your library. This build is unmodified, so…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 26.1\n• Installs as: com.nohitdev.minidisc\n• Size: 12 MB\n──────────\nMinidisc is a music player for your local files and Subsonic servers, with Lidarr support for pulling in your library. This build is unmodified, so you get the app as its developer shipped it.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 26.1 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMinidisc is a music player for your local files and Subsonic servers, with Lidarr support for pulling in your library. This build is unmodified, so you get the app as its developer shipped it.",
       "iconURL": "https://raw.githubusercontent.com/Loriage/Minidisc/b5bc7773a9e8703db2d1e9fde97ff49f6649bdc5/assets/app-icon.png",
       "icon": "https://raw.githubusercontent.com/Loriage/Minidisc/b5bc7773a9e8703db2d1e9fde97ff49f6649bdc5/assets/app-icon.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/Loriage/Minidisc/releases/download/v26.11.2/Minidisc.ipa",
           "size": 12303957,
           "minOSVersion": "26.1",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 26.1\n• Installs as: com.nohitdev.minidisc\n• Size: 12 MB\n──────────\nMinidisc is a music player for your local files and Subsonic servers, with Lidarr support for pulling in your library. This build is unmodified, so…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 26.1 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMinidisc is a music player for your local files and Subsonic servers, with Lidarr support for pulling in your library. This build is unmodified, so…"
         }
       ],
       "version": "26.11.2",
       "versionDate": "2026-11-24",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone · Minimum iOS 26.1\n• Installs as: com.nohitdev.minidisc\n• Size: 12 MB\n──────────\nMinidisc is a music player for your local files and Subsonic servers, with Lidarr support for pulling in your library. This build is unmodified, so…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 26.1 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMinidisc is a music player for your local files and Subsonic servers, with Lidarr support for pulling in your library. This build is unmodified, so…",
       "downloadURL": "https://github.com/Loriage/Minidisc/releases/download/v26.11.2/Minidisc.ipa",
       "size": 12303957,
       "minOSVersion": "26.1",
@@ -47,7 +47,7 @@
       "bundleID": "com.nohitdev.Beszel",
       "developerName": "Loriage",
       "subtitle": "An unofficial native client for monitoring your servers through Beszel, giving you a quick way to check system stats and status from your phone. No…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (BeszelWidgetExtension)\n• Devices: iPhone · Minimum iOS 18.0\n• Installs as: com.nohitdev.Beszel\n• Size: 14 MB\n──────────\nAn unofficial native client for monitoring your servers through Beszel, giving you a quick way to check system stats and status from your phone. No tweaks or modifications are included in this build.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (BeszelWidgetExtension) · uses 2 App IDs\n• iOS 18.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAn unofficial native client for monitoring your servers through Beszel, giving you a quick way to check system stats and status from your phone. No tweaks or modifications are included in this build.",
       "iconURL": "https://fastsign.dev/icon.png",
       "icon": "https://fastsign.dev/icon.png",
       "tintColor": "000000",
@@ -59,12 +59,12 @@
           "downloadURL": "https://github.com/Loriage/Beszel-Swift-App/releases/download/v26.9.4/Beszel.ipa",
           "size": 14174024,
           "minOSVersion": "18.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (BeszelWidgetExtension)\n• Devices: iPhone · Minimum iOS 18.0\n• Installs as: com.nohitdev.Beszel\n• Size: 14 MB\n──────────\nAn unofficial native client for monitoring your servers through Beszel, giving you a quick way to check system stats and status from your phone. No…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (BeszelWidgetExtension) · uses 2 App IDs\n• iOS 18.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAn unofficial native client for monitoring your servers through Beszel, giving you a quick way to check system stats and status from your phone. No…"
         }
       ],
       "version": "26.9.4",
       "versionDate": "2026-09-28",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (BeszelWidgetExtension)\n• Devices: iPhone · Minimum iOS 18.0\n• Installs as: com.nohitdev.Beszel\n• Size: 14 MB\n──────────\nAn unofficial native client for monitoring your servers through Beszel, giving you a quick way to check system stats and status from your phone. No…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (BeszelWidgetExtension) · uses 2 App IDs\n• iOS 18.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAn unofficial native client for monitoring your servers through Beszel, giving you a quick way to check system stats and status from your phone. No…",
       "downloadURL": "https://github.com/Loriage/Beszel-Swift-App/releases/download/v26.9.4/Beszel.ipa",
       "size": 14174024,
       "minOSVersion": "18.0",

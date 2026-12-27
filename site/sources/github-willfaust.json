@@ -17,7 +17,7 @@
       "bundleID": "com.willfaust.madeora",
       "developerName": "Will Faust",
       "subtitle": "Madeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 3 (MadeiraJITHelper, MadeiraMemoryHost, MadeiraTunnel)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.willfaust.madeora\n• Size: 446 MB\n──────────\nMadeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam sign-in, controller and touch controls. It needs iOS 26 or later and JIT enabled through StikDebug.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 3 (MadeiraJITHelper, MadeiraMemoryHost, MadeiraTunnel) · uses 4 App IDs\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMadeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam sign-in, controller and touch controls. It needs iOS 26 or later and JIT enabled through StikDebug.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/icon.webp",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.23/Madeira-0.3.23.ipa",
           "size": 446446934,
           "minOSVersion": "18.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 3 (MadeiraJITHelper, MadeiraMemoryHost, MadeiraTunnel)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.willfaust.madeora\n• Size: 446 MB\n──────────\nMadeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 3 (MadeiraJITHelper, MadeiraMemoryHost, MadeiraTunnel) · uses 4 App IDs\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMadeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam…"
         }
       ],
       "version": "0.3.23",
       "versionDate": "2026-12-27",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 3 (MadeiraJITHelper, MadeiraMemoryHost, MadeiraTunnel)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.willfaust.madeora\n• Size: 446 MB\n──────────\nMadeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 3 (MadeiraJITHelper, MadeiraMemoryHost, MadeiraTunnel) · uses 4 App IDs\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMadeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam…",
       "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.23/Madeira-0.3.23.ipa",
       "size": 446446934,
       "minOSVersion": "18.0",

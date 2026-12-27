@@ -17,7 +17,7 @@
       "bundleID": "app.fathom.emulator",
       "developerName": "Leviidev",
       "subtitle": "Fathom runs x86-64 Linux programs on iOS by translating instructions to ARM64 via FEXCore. Import a statically linked PIE executable and press Run…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: app.fathom.emulator\n• Size: 1 MB\n──────────\nFathom runs x86-64 Linux programs on iOS by translating instructions to ARM64 via FEXCore. Import a statically linked PIE executable and press Run. Only static PIE binaries work today, with no dynamic linking, 32-bit x86, or threads, and JIT needs StikDebug attached.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFathom runs x86-64 Linux programs on iOS by translating instructions to ARM64 via FEXCore. Import a statically linked PIE executable and press Run. Only static PIE binaries work today, with no dynamic linking, 32-bit x86, or threads, and JIT needs StikDebug attached.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fathom/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fathom/icon.webp",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/Leviidev/Fathom/releases/download/v1.0.0/Fathom.ipa",
           "size": 1175175,
           "minOSVersion": "18.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: app.fathom.emulator\n• Size: 1 MB\n──────────\nFathom runs x86-64 Linux programs on iOS by translating instructions to ARM64 via FEXCore. Import a statically linked PIE executable and press Run…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFathom runs x86-64 Linux programs on iOS by translating instructions to ARM64 via FEXCore. Import a statically linked PIE executable and press Run…"
         }
       ],
       "version": "1.0.0",
       "versionDate": "2026-09-14",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: app.fathom.emulator\n• Size: 1 MB\n──────────\nFathom runs x86-64 Linux programs on iOS by translating instructions to ARM64 via FEXCore. Import a statically linked PIE executable and press Run…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFathom runs x86-64 Linux programs on iOS by translating instructions to ARM64 via FEXCore. Import a statically linked PIE executable and press Run…",
       "downloadURL": "https://github.com/Leviidev/Fathom/releases/download/v1.0.0/Fathom.ipa",
       "size": 1175175,
       "minOSVersion": "18.0",

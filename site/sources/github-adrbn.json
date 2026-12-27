@@ -17,7 +17,7 @@
       "bundleID": "com.aura.goldian",
       "developerName": "adrbn",
       "subtitle": "Aura is a music player for your own Navidrome or Subsonic server, with synced lyrics and offline downloads for listening without a connection.",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (AuraWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.aura.goldian\n• Size: 19 MB\n──────────\nAura is a music player for your own Navidrome or Subsonic server, with synced lyrics and offline downloads for listening without a connection.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (AuraWidgetExtension) · uses 2 App IDs\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAura is a music player for your own Navidrome or Subsonic server, with synced lyrics and offline downloads for listening without a connection.",
       "iconURL": "https://raw.githubusercontent.com/adrbn/aura/2e8ca14f69209fa1ed126b787ab9a7d08b1934c4/docs/assets/icon.png",
       "icon": "https://raw.githubusercontent.com/adrbn/aura/2e8ca14f69209fa1ed126b787ab9a7d08b1934c4/docs/assets/icon.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/adrbn/aura/releases/download/v1.13.0-build.673/Aura-v1.13.0-build.673.ipa",
           "size": 18843364,
           "minOSVersion": "18.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (AuraWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.aura.goldian\n• Size: 19 MB\n──────────\nAura is a music player for your own Navidrome or Subsonic server, with synced lyrics and offline downloads for listening without a connection."
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (AuraWidgetExtension) · uses 2 App IDs\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAura is a music player for your own Navidrome or Subsonic server, with synced lyrics and offline downloads for listening without a connection."
         }
       ],
       "version": "1.13.0",
       "versionDate": "2026-12-09",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: 1 (AuraWidgetExtension)\n• Devices: iPhone, iPad · Minimum iOS 18.0\n• Installs as: com.aura.goldian\n• Size: 19 MB\n──────────\nAura is a music player for your own Navidrome or Subsonic server, with synced lyrics and offline downloads for listening without a connection.",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: 1 (AuraWidgetExtension) · uses 2 App IDs\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAura is a music player for your own Navidrome or Subsonic server, with synced lyrics and offline downloads for listening without a connection.",
       "downloadURL": "https://github.com/adrbn/aura/releases/download/v1.13.0-build.673/Aura-v1.13.0-build.673.ipa",
       "size": 18843364,
       "minOSVersion": "18.0",

@@ -17,7 +17,7 @@
       "bundleID": "com.EduAlexxis.MusicManager",
       "developerName": "EduAlexxis",
       "subtitle": "ByeTunes is a native iOS tool that injects your own music files, including MP3, M4A, FLAC, WAV and Opus, straight into the device's media library…",
-      "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.EduAlexxis.MusicManager\n• Size: 17 MB\n──────────\nByeTunes is a native iOS tool that injects your own music files, including MP3, M4A, FLAC, WAV and Opus, straight into the device's media library without a computer. It also handles playlists, covers and smart playlists that Music keeps updated on its own.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nByeTunes is a native iOS tool that injects your own music files, including MP3, M4A, FLAC, WAV and Opus, straight into the device's media library without a computer. It also handles playlists, covers and smart playlists that Music keeps updated on its own.",
       "iconURL": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/com.EduAlexxis.MusicManager.png",
       "icon": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/com.EduAlexxis.MusicManager.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/EduAlexxis/ByeTunes/releases/download/v3.0/ByeTunes-3.0.ipa",
           "size": 16509640,
           "minOSVersion": "16.0",
-          "localizedDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.EduAlexxis.MusicManager\n• Size: 17 MB\n──────────\nByeTunes is a native iOS tool that injects your own music files, including MP3, M4A, FLAC, WAV and Opus, straight into the device's media library…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nByeTunes is a native iOS tool that injects your own music files, including MP3, M4A, FLAC, WAV and Opus, straight into the device's media library…"
         }
       ],
       "version": "3.0",
       "versionDate": "2026-12-07",
-      "versionDescription": "✔ Verified from the IPA\n• Tweaks: none (unmodified app)\n• Extensions: none\n• Devices: iPhone, iPad · Minimum iOS 16.0\n• Installs as: com.EduAlexxis.MusicManager\n• Size: 17 MB\n──────────\nByeTunes is a native iOS tool that injects your own music files, including MP3, M4A, FLAC, WAV and Opus, straight into the device's media library…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nByeTunes is a native iOS tool that injects your own music files, including MP3, M4A, FLAC, WAV and Opus, straight into the device's media library…",
       "downloadURL": "https://github.com/EduAlexxis/ByeTunes/releases/download/v3.0/ByeTunes-3.0.ipa",
       "size": 16509640,
       "minOSVersion": "16.0",
