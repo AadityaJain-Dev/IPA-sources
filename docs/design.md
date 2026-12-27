@@ -401,6 +401,7 @@ Watches the `<token>` in `fastsign.dev/d/<token>/<handle>/<file>` links, which c
   - **Source** classification
   - zip central-directory reader
   - plist reader (XML and binary)
+  - extension point labels (`extension-points.js`: what each app extension is, from its extension point identifier, and one line that lists a build's extensions)
   - **Fingerprint**
   - **Variant** grouping and **Variant ID** registry
   - **Source File** builder and validation
