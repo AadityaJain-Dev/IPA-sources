@@ -13,7 +13,7 @@ It must work in every common **Store**: AltStore, SideStore, Feather, Ksign, Bar
 - **Entries** come only from the **Aggregate Repo** and AltStore-format feeds (decided 2026-12-27, [ADR-0004](adr/0004-read-only-json.md)). This repository never hosts an IPA, scrapes a website, reads GitHub releases or runs a Telegram client. Feeds are not read yet.
 - No filtering by age, by iOS version (no floor and no ceiling) or by device. Everything is kept.
 - No per-device **Source Files** for now: rejected, see [closed](../.scratch/closed.md).
-- No change to BariStore: rejected, see [closed](../.scratch/closed.md).
+- No BariStore-only output. What our **Source Files** cannot fix in BariStore is fixed in BariStore itself (decided 2026-12-28): the maintainer files the issue there, and an agent makes the change in the maintainer's fork. Specs: [.scratch/baristore](../.scratch/baristore/spec.md).
 - No minified output. JSON is pretty-printed with a 2-space indent: about 6% more after gzip, not noticeable.
 - No `appPermissions` in **Source Files** (decided 2026-12-27). Without entitlements, AltStore's undeclared-permissions alert stays anyway. Reading them needs the whole compressed main program, which was judged not worth downloading. An empty usage description would make AltStore and SideStore reject the whole **Source File**. The IPA's permission keys are still collected as internal data for the website. See [closed](../.scratch/closed.md) and [store-compatibility.md](store-compatibility.md).
 

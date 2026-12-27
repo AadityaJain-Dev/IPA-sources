@@ -68,6 +68,10 @@ _Avoid_: preference bundle, settings folder
 The bundle identifier a **Source File** gives a **Variant**: the real one for one **Variant** per **App**, a derived one for the others. Once given, it never changes.
 _Avoid_: fake bundle ID, alias
 
+**Shared Bundle ID**:
+A bundle identifier that more than one **Source File** publishes, often for different tweaks of the same original app. A **Store** that merges apps across **Sources** (BariStore) shows them as one app.
+_Avoid_: bundle ID collision, duplicate ID
+
 **Facts Summary**:
 The verified facts about a build (tweaks, features, extensions, minimum iOS, devices) and its warnings, placed at the top of its description in a **Source File**.
 _Avoid_: header, metadata block

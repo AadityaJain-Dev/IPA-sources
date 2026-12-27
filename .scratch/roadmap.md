@@ -86,15 +86,16 @@ contributing 07 Wanted Lists (now) ─┬─> 01 guides (+ collect-step 02) ─�
 Everything below has no open blocker. Each item is one agent; check the shared-files table before running two agents on the same file.
 
 **Agents, Track B first:**
-- none: Track B waits for the maintainer's re-read (ipa-reread 17)
+- none: the re-read ran on 2026-12-28, and step 20 is on hold
 
 **Agents, Track A, when there is room:**
 - entry-archive 02, per-source-files 01, contributing 07
 
 **You (the maintainer):**
-- Run the re-read (ipa-reread 17), split across two computers as the README says.
+- Finish ipa-reread 17: the run is done (2026-12-28). Post its numbers and decide the parked items.
+- File the BariStore issues ([.scratch/baristore](baristore/spec.md) 01–03, text in `github/`) and run an agent in `../BariStore` for each.
 - telegram-bridge 01 (`needs-info`): research the four decisions and how fastsign does it.
-- Later: private-state 08 (rewrite `publish` history), ipa-reread 17 (the re-read run), leave-aggregate-repo 04 (switch), moving the three Bridge specs to their own repositories, and the website redesign.
+- Later: private-state 08 (rewrite `publish` history), leave-aggregate-repo 04 (switch), moving the three Bridge specs to their own repositories, and the website redesign.
 
 ## Shared files (coordinate parallel agents)
 
