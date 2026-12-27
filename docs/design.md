@@ -276,6 +276,16 @@ One record per key: `{ "key": …, "status": "ok", "checkedAt": …, <the pass's
 - **Child panes.** An item whose `cell` or `Type` is `PSLinkCell` or `PSChildPaneSpecifier` opens the plists in the same bundle that any of its values names, with or without `.plist`. Their items follow those of `Root.plist`, breadth first, at most 3 panes deep and 20 in all. A pane that is over 1 MiB or is no plist is left out.
 - **Failures.** A `Root.plist` that is no plist, or a `Root.plist` or strings file whose size or CRC32 is no longer what the facts list, fails the key, so names are never stored under another file's key. Any other failed request fails it too and it is retried.
 - A key takes a request for each file read, though the delay between requests counts it as one.
+#### Extension types
+
+The pass `extensionTypes` (`extension-pass.js`, store `extension-types.json`) reads what each app extension is: a widget, a share extension, a notification service and so on. The extensions of one app stay the same across versions and **Sources**, so each is read once.
+
+- **Key:** `<real bundle ID>/<extension folder name>` (the name without `.appex`), for example `com.example.app/ShareExtension`. A folder name holds no `/`, so the last one splits the two. Only verified builds (with a bundle ID) count.
+- **Read:** the extension's own `Info.plist`, under `PlugIns/` or, if it is not there, under `Extensions/`, from the newest build holding the key. It costs one range request per key on top of opening the IPA, and at most 1 MiB is read.
+- **Record:** `extensionPoint` is `NSExtension.NSExtensionPointIdentifier`, or `EXAppExtensionAttributes.EXExtensionPointIdentifier`, the only one an ExtensionKit extension (in `Extensions/`) declares. It is kept as written, and is `null` when neither is a string of at most 256 characters. `label` is what `extension-points.js` calls it.
+- **Unknown identifiers** get the label `Other`. The identifier stays in the record, and the run that reads it prints it once; one not shaped like an identifier is printed as `(not shown)`, because run logs are public.
+- A plist that is missing, over the cap, broken or not a dictionary fails the key, which is retried like any other.
+- Measured on the facts store of 2026-12-26: 3,799 keys in 1,575 apps, so the daily budget of 500 is only for new ones. In a sample of 60 apps (141 keys, none failed): widgets 48, notification service 19, share 18, Siri 18, action 13, VPN 6, all others 19, of them 2 unknown.
 
 ### Budget and politeness
 
@@ -647,6 +657,7 @@ The one setting kept out of it is `BACKEND_REPO`, which is secret (see *Local se
   - the pass runner (`passes.js`) and the pass stores (`pass-store.js`), tested with a fake pass
   - the Tweak files pass (`tweak-files.js`; see *Tweak files pass*)
   - the settings bundles pass (`settings-pass.js`)
+  - the extension types pass (`extension-pass.js`, see *Extension types*), tested with the real runner over small IPAs
   - token monitor: `token-probe.js` (reads the token, probes the old one, builds the log entry; fetch injected) and `token-log.js` (the log file and one check run)
   - the state-file list and merge rules (`state-files.js`) and the git sync of a state folder (`backend.js`), tested against local bare repositories
   - the seed commands' merge into and out of the **Backend** (`seed-upload.js`), tested the same way

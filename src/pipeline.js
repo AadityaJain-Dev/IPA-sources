@@ -14,6 +14,7 @@ import { createHostRules } from './polite-fetch.js';
 import { runPasses } from './passes.js';
 import { tweakFilesPass } from './tweak-files.js';
 import { settingsBundlesPass } from './settings-pass.js';
+import { extensionTypesPass } from './extension-pass.js';
 import { loadHostState, saveHostState, internetCheck, HOSTS_FILE } from './host-state.js';
 import { loadRegistry, saveRegistry, groupVariants, validateOverrides, resolveEntry } from './variants.js';
 import { buildSourceFile } from './source-file.js';
@@ -31,6 +32,7 @@ export { HOSTS_FILE };
 export const PASSES = Object.freeze([
   tweakFilesPass,
   settingsBundlesPass,
+  extensionTypesPass,
 ]);
 const ICONS_DIR = fileURLToPath(new URL('../icons', import.meta.url));
 

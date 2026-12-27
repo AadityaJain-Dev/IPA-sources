@@ -43,6 +43,7 @@ export const STATE_FILES = Object.freeze([
   // One `...passStoreRows(…)` per pass, added by the step that builds it.
   ...passStoreRows('tweak-files.jsonl'),
   ...passStoreRows('settings-bundles.jsonl'),
+  ...passStoreRows('extension-types.json'),
 ]);
 
 function copyOrRemove(from, to) {
