@@ -1,16 +1,29 @@
-# GitHub Collector: read developers' GitHub releases directly
+# GitHub releases Bridge: a separate project that publishes developers' GitHub releases as a feed
 
-Status: needs-triage
+Status: ready-for-human
 
-Written 2026-12-22 (from direct-sources part 1). Part of the [roadmap](../roadmap.md). Vocabulary: [GLOSSARY.md](../../GLOSSARY.md), plus **Upstream** and **Collector** as the roadmap defines them. Facts: [docs/other-sources.md](../../docs/other-sources.md), section 3.
+> **Moved out of IPA-sources (2026-12-27, roadmap decision 6).** Reading GitHub releases is no longer built in IPA-sources. It becomes a **Bridge** in its own repository: it reads `wanted/github.json` from IPA-sources and publishes an AltStore-format feed, which is then submitted to IPA-sources like any other feed. This spec stays here, `ready-for-human`, until the maintainer moves it.
+
+Written 2026-12-22 (from direct-sources part 1). Kept in IPA-sources so it can be copied to its own repository or handed to someone; **nothing here is built in IPA-sources**. See IPA-sources' [roadmap](../roadmap.md) for how it fits. Facts: IPA-sources' [docs/other-sources.md](../../docs/other-sources.md), section 3.
+
+## Terms (so this spec stands alone)
+
+- **IPA-sources**: the project that splits Alan's Gigantic Repo (`https://fastsign.dev/repo.json`, the *Aggregate Repo*) into one catalog per upstream *Source*, and checks every IPA with partial downloads. It reads AltStore-format feeds only.
+- **Source**: who published a build: here, a GitHub repository owner. IPA-sources puts a build linking to `github.com/<owner>/…` in that owner's *Developer Source* (`github-<owner>`), unless a hand-written rule names it.
+- **Entry**: one version of one app, in the AltStore feed shape: app fields with exactly one item in `versions[]` and a `downloadURL`.
+- **Bridge**: an AltStore-format feed, published outside IPA-sources, for something on one of its **Wanted Lists**. Once added to IPA-sources it is an ordinary feed: no special label and no separate approval.
+- **Wanted List**: a file in IPA-sources listing what has no feed yet. `wanted/github.json` is a sorted JSON array of `owner/repo` strings, open to anyone's pull request.
+- **AltStore-format feed**: JSON with `name`, `identifier`, and `apps[]`, each app with `bundleIdentifier`, `name`, `developerName`, `iconURL`, `localizedDescription` and `versions[]` (`version`, `buildVersion`, `date`, `downloadURL`, `size`, `minOSVersion`, `localizedDescription`).
 
 ## Goal
 
-Publish apps whose developers ship IPAs on GitHub but that the **Aggregate Repo** does not carry. Reading GitHub's documented releases API is JSON, hosts nothing and links to the developer's own files, so it fits the roadmap's boundary.
+Publish one AltStore-format feed of the IPAs that developers ship on GitHub, for every repository on IPA-sources' `wanted/github.json`. Reading GitHub's documented releases API is JSON, and every `downloadURL` is the developer's own GitHub file, so this project hosts nothing.
 
-## What is true today (measured 2026-12-22)
+## What was known (measured 2026-12-22)
 
-17 apps publish IPAs on GitHub and the **Aggregate Repo** has none of them:
+> **Reviewer note (2026-12-27): this table is stale. Re-measure before building.** On 2026-12-26 the Aggregate Repo already had **Entries** from 10 of the 16 owners listed as absent: viktor-svirsky, G-Ray, tfourj, TheVolecitor, akashdh11, Spyou, mongoosemonke504, snozxyx, RyanYuuki and JellyBookOrg. Swipterm is present as v0.2.1, and the reused `nightly` tag that is present belongs to `swipt-automation/swipt`, not Swipterm.
+
+17 apps published IPAs on GitHub and the Aggregate Repo had none of them:
 
 | App | Repository | Shape | Newest IPA |
 | --- | --- | --- | --- |
@@ -32,40 +45,39 @@ Publish apps whose developers ship IPAs on GitHub but that the **Aggregate Repo*
 | Uriel | `Uriel-App/Uriel` | releases (IPA beside APKs) | v1.1.2, 2026-04-27 |
 | Ketsu | `appketsu/KETSU-IPA` | one file committed to the repository (`KETSU.ipa`), replaced in place | 44 MB |
 
-- 16 of the 17 owners have no **Entry** in the **Aggregate Repo**; `swipt-automation` has one, so Swipterm joins its existing **Developer Source**.
-- SNMessenger is a tweak injected into Facebook Messenger. It is included: the roadmap's content rule refuses only for technical or malware reasons.
-- PureKFD's last release is from 2024-11. It is labelled, not dropped.
+- SNMessenger is a tweak injected into Facebook Messenger. It is included: IPA-sources refuses only for technical or malware reasons.
+- PureKFD's last release is from 2024-11. It is published, not dropped.
 
 ## Design
 
-### The `github` Upstream
+### Input
 
-Fields in `upstreams/<id>.json` (besides the common ones in [collect-step](../collect-step/spec.md)):
-
-- `repo`: `owner/repo`
-- `shape`: `releases` (default) or `file`, with `path` (an IPA committed to the repository)
-- optional `assets`: a regular expression the asset's file name must match (to drop JellyBook's Debug builds or Zangetsu's Apple TV ones). Without it every `.ipa` asset is taken. Extra builds of one app become **Variants**, or carry a **Build Marker** from the file name, through the existing grouping.
-- optional `name`, `iconURL`, `description`, overriding what the repository gives
+- The list of repositories is IPA-sources' `wanted/github.json`, read from its `main` branch each run.
+- Per-repository settings live in this project's own config, never in IPA-sources:
+  - `shape`: `releases` (default) or `file`, with `path` (an IPA committed to the repository)
+  - optional `assets`: a regular expression the asset's file name must match (to drop JellyBook's Debug builds). Without it every `.ipa` asset is taken.
+  - optional `name`, `iconURL`, `description`, overriding what the repository gives
+- No filtering by device or iOS version: Zangetsu's iOS and Apple TV builds are both published.
 
 ### Reading `releases`
 
 - `GET /repos/{repo}/releases`, 100 per page: every page on the first read, then only the first page.
 - `If-None-Match` with the saved ETag; a `304` costs no rate limit.
 - Use the Actions `GITHUB_TOKEN` (read-only, 1,000 requests an hour) when present; anonymous (60 an hour) is enough for about 20 repositories locally.
-- Skip drafts. Keep prereleases, and say so in the **Facts Summary** (`• Pre-release`).
+- Skip drafts. Keep prereleases, and say so at the start of the version's `localizedDescription` ("Pre-release").
 
 ### Reading `file`
 
 - `GET /repos/{repo}/commits?path={path}` lists every commit that changed the file.
-- Each commit is one build, downloaded from `https://github.com/{repo}/raw/{sha}/{path}`. That URL never changes, so the facts store stays right.
+- Each commit is one build, downloaded from `https://github.com/{repo}/raw/{sha}/{path}`. That URL never changes.
 
 ### A reused tag
 
-Swipterm's `nightly` keeps one URL while the file changes. Key such assets by asset `id` and `updated_at` (kept in `_state/upstreams.json`). When `updated_at` changes, inspect the IPA again and replace the **Entry**; the archive keeps one line for the URL, the newest, because GitHub keeps no older copy.
+A `nightly`-style tag keeps one URL while the file changes. Key such assets by asset `id` and `updated_at` (kept in this project's state). When `updated_at` changes, read the IPA again and replace the version; only the newest build is listed for that URL, because GitHub keeps no older copy.
 
 ### Building the Entry
 
-The release does not give the bundle ID or version, so the **Collector** inspects new assets itself (about 0.4 MB with range requests). Results go straight into the facts store, so an IPA is never read twice, and they count against `ipaReads.maxPerRun`.
+The release does not give the bundle ID or version, so this project reads new assets itself (about 0.4 MB with range requests). It keeps what it read per asset, so an IPA is never read twice.
 
 | Field | From |
 | --- | --- |
@@ -73,35 +85,50 @@ The release does not give the bundle ID or version, so the **Collector** inspect
 | `name` | the `name` override, else the IPA's display name, else the repository name |
 | `developerName` | the repository owner |
 | `localizedDescription` | the repository description, then the release notes (markdown kept as plain text, cut at 2,000 characters) |
-| `versionDate` | the release's `published_at`, or the commit date |
+| `date` | the release's `published_at`, or the commit date |
 | `downloadURL` | the asset's `browser_download_url`, or the raw URL at the commit |
 | `iconURL` | the `iconURL` override, else `https://github.com/{owner}.png` |
 
-An asset whose IPA cannot be read yet is not turned into an **Entry** until it can (no bundle ID to group it by); the report lists it.
+An asset whose IPA cannot be read yet is left out until it can (no bundle ID to group it by), and listed in the run's log.
 
-### Which Source
+### Output
 
-Nothing to configure: an **Entry** linking to `github.com/<owner>/…` that matches no rule goes to that owner's **Developer Source** (`github-<owner>`), as today. Nothing moves: new builds only add **Entries**.
+- One AltStore-format feed over HTTPS, newest version first in each app, never repeating `version`+`buildVersion` in one app (Stores never sort, and one bad app breaks a whole feed).
+- In IPA-sources, every build lands in its owner's **Developer Source** by its `github.com/<owner>/…` link; the feed needs no per-app **Source** field. IPA-sources reads each IPA again, and its facts win.
+
+### Offering it to IPA-sources
+
+Submit the feed URL like any feed: a pull request adding one line to IPA-sources' `feeds.json`, or privately to its maintainer, who keeps it in the **Backend**'s `bridges.json`. The slug follows IPA-sources' slug rules (`github-*` is reserved).
 
 ## Non-goals
 
-- No automatic discovery of repositories: every **Upstream** is a human decision.
+- No automatic discovery of repositories: the list is `wanted/github.json`, a human decision per line.
 - No `.deb` or `.dylib` tweaks (nxnative, iSponsorBlock, SCInsta…): only IPAs.
+- No hosting: every link is GitHub's own.
 
 ## Risks
 
-- A developer can delete releases. Published **Entries** stay while their IPA answers; one that 404s goes the usual `failed` → `unreadable` way.
+- A developer can delete releases. A version whose file 404s is dropped from the next feed; IPA-sources keeps its own archive.
 
 ## Rules this must keep
 
 - The IPA's facts win over the tag name.
-- Be polite: conditional requests, the token's limits, the per-host concurrency and budget.
+- Be polite: conditional requests, the token's limits, one repository at a time.
 
 ## Steps
 
 | # | Step | Blocked by | Status |
 | --- | --- | --- | --- |
-| 01 | [Read releases and committed files](issues/01-releases-reader.md) | collect-step/05 | ready-for-agent |
-| 02 | [Build Entries from GitHub assets](issues/02-github-entries.md) | 01 | ready-for-agent |
-| 03 | [Assets replaced under the same URL](issues/03-reused-tags.md) | 02 | ready-for-agent |
-| 04 | [Add the 17 repositories](issues/04-seventeen-apps.md) | 03 | ready-for-agent |
+| 01 | [Read releases and committed files](issues/01-releases-reader.md) | nothing | ready-for-human |
+| 02 | [Build Entries from GitHub assets](issues/02-github-entries.md) | 01 | ready-for-human |
+| 03 | [Assets replaced under the same URL](issues/03-reused-tags.md) | 02 | ready-for-human |
+| 04 | [Publish the feed and offer it to IPA-sources](issues/04-publish-feed.md) | 03, IPA-sources contributing/07 | ready-for-human |
+
+## Comments
+
+> *This was generated by AI during triage.*
+
+- Reading GitHub releases moves out of IPA-sources into its own repository, as a **Bridge** that reads `wanted/github.json` and publishes a feed (roadmap 5, 6). Spec and tickets are `ready-for-human` until the maintainer moves them.
+- Rewritten to stand alone: a *Terms* section; `upstreams/` files, the **Collector** contract, IPA-sources' facts store and Facts Summary are replaced by this project's own config, state and feed.
+- Added a reviewer note: the measured table is stale (10 of 16 "absent" owners already in the Aggregate Repo on 2026-12-26). Re-measure first.
+- Zangetsu: both iOS and Apple TV builds are published (no filtering by device). Offering the feed = one line in `feeds.json`, or privately (roadmap 2).

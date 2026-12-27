@@ -1,11 +1,13 @@
 # 02: App pages
 
-Status: ready-for-agent
+On hold (2026-12-27): the website stays as it is until the IPA re-read and the move to the Backend are done; then it is redesigned. See roadmap decision 23.
+
+Status: needs-triage
 Blocked by: 01, website-framework/02
 
 Spec: [../spec.md](../spec.md), *App pages*
 
-- Start with a quick prototype of one page (for example YouTube) for the maintainer's OK, then build `/apps/<real bundle ID>/` for every **App**.
+- Build `/apps/<real bundle ID>/` for every **App**. Whether a prototype for the maintainer's OK comes first is to be discussed with the redesign.
 - Shows:
   - every **Source** and **Variant**, with versions
   - minimum iOS, tweaks and features
@@ -16,6 +18,6 @@ Spec: [../spec.md](../spec.md), *App pages*
 
 **Acceptance**
 
-- The maintainer approved the prototype. Pages are built for every **App**, and the output checks pass.
+- Pages are built for every **App**, and the output checks pass.
 
 ## Comments

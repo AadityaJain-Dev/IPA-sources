@@ -1,6 +1,6 @@
 # 04: One investigation per Tier 3 site
 
-Status: needs-triage
+Status: ready-for-human
 Blocked by: 01
 
 Spec: [../spec.md](../spec.md)

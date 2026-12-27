@@ -1,6 +1,6 @@
 # 03: Host the files
 
-Status: needs-triage
+Status: ready-for-human
 Blocked by: 02
 
 Spec: [../spec.md](../spec.md)

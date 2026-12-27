@@ -1,8 +1,8 @@
 # IPA re-read: richer facts, read once, and a clearer Facts Summary
 
-Status: needs-triage
+Status: ready-for-agent
 
-Agreed in a discussion with the maintainer on 2026-12-27. Part of the [roadmap](../roadmap.md). Vocabulary: [GLOSSARY.md](../../GLOSSARY.md). Today's reader: [docs/design.md](../../docs/design.md) *IPA inspection*.
+Agreed in a discussion with the maintainer on 2026-12-27 and triaged the same day. Part of the [roadmap](../roadmap.md); its *Triage decisions* win over this spec. Vocabulary: [GLOSSARY.md](../../GLOSSARY.md). Today's reader: [docs/design.md](../../docs/design.md) *IPA inspection*.
 
 ## Goal
 
@@ -13,7 +13,8 @@ Agreed in a discussion with the maintainer on 2026-12-27. Part of the [roadmap](
 
 - Each read fetches the zip's file list and `Info.plist`, then keeps 8 facts: size, extension names, library names, bundle ID, minimum iOS, devices, version and build version. Everything else in the file list and `Info.plist` is thrown away.
 - `npm run seed` skips every IPA that already has an `ok` record, so running it again collects nothing new.
-- The facts store (`_state/ipa-facts.jsonl`) on 2026-12-27: 16,913 IPAs, 16,882 `ok`.
+- The facts store (`_state/ipa-facts.jsonl`) on 2026-12-27: 16,913 IPAs, 16,882 `ok`, 8.13 MB.
+- `parseCentralDirectory` (`src/zip.js`) keeps name, method, sizes and offset per file. It drops each file's CRC32 and DOS date and time, which version 2 needs.
 - Measured from it:
   - 5,874 builds (35%) have 3 or more extensions, and 643 have 9 or more.
   - Of 15,139 builds with a non-ignored library there are 1,870 distinct library names; the top 30 cover 74% of those builds, and 853 names appear in one build only.
@@ -52,17 +53,19 @@ Agreed in a discussion with the maintainer on 2026-12-27. Part of the [roadmap](
   - `minOS`: from `LC_BUILD_VERSION` / `LC_VERSION_MIN_IPHONEOS`. **Stored, not shown.**
 
   A fat binary whose arm64 slice starts beyond the read cap gets `main: { unread: "<reason>" }`.
-- **`iTunesMetadata.plist`, when present.** Take only these keys:
-  - `itemId`: the number in App Store links such as `apps.apple.com/…/id878783582`
-  - `softwareVersionBundleId`: the official bundle ID
-  - `itemName`
-  - `artistName` and `artistId`: the developer
-  - `genre`, `genreId` and `subgenres` (`{ genreId, genre }`, as [source-categories](../source-categories/spec.md) reads them)
-  - `releaseDate`
+- **`iTunesMetadata.plist`, on every IPA that has it.** Every version 2 record carries `appStore`: the object below, or `null` when the file is missing or broken (roadmap decision 18). Take only these keys:
+  - `itemId` (number): the number in App Store links such as `apps.apple.com/…/id878783582`
+  - `softwareVersionBundleId` (string): the official bundle ID
+  - `itemName` (string)
+  - `artistName` (string) and `artistId` (number): the developer
+  - `genre` (string), `genreId` (number) and `subgenres` (a list of `{ genreId: number, genre: string }`, in the plist's order, as [source-categories](../source-categories/spec.md) reads them). Apple's original genre and subgenres are kept as they are; mapping to a Store category happens only when Source Files are written (roadmap decision 22).
+  - `releaseDate` (string)
 
-  **Never** read or store anything else from this file. It holds the downloader's Apple ID email, name and purchase details. The raw file is never stored or logged. One build per **App** with the file is enough to know the whole **App**.
+  **Never** read or store anything else from this file. It holds the downloader's Apple ID email, name and purchase details. The raw file is never stored or logged. A version 1 record, `appStore: null` and `genreId: null` all mean "no genre".
 
 **Separate passes, each over distinct keys (not per IPA):**
+
+Every pass record carries `checkedAt` (the read's time), so two copies of a pass store merge by "newer wins" (see [private-state](../private-state/spec.md), *The state files are one list*).
 
 - **Tweak files**, one download per distinct (CRC32, size), into `_state/tweak-files.jsonl`:
   - SHA-256
@@ -96,14 +99,23 @@ Agreed in a discussion with the maintainer on 2026-12-27. Part of the [roadmap](
   - not made for iPhone
   - the changed bundle ID note
 
-  The failure lines ("Not yet verified", "Could not be verified") stay at the top, because they say the lines below came from the **Source**.
-- **Changed bundle ID note**, only on **Variants** with a derived **Variant ID**. Wording to settle in the ticket, along these lines: "⚠ Listed under a changed bundle ID, so each tweaked version of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → Bundle Identifier Check; in other apps turn off any similar bundle ID check."
-- **Tweaks:** main tweaks only, once `loads` and the tweak files are known: helpers are left out, and a version is shown where one is known. Maker patches (for example `blatantspatch`, once its tweak file shows what it does) are not listed as tweaks. The **Fingerprint** is **not** changed (see Non-goals).
+  The failure lines ("Not yet verified", "Could not be verified") stay at the top, because they say the lines below came from the **Source**. An unchecked build (its `Info.plist` packed with LZMA) keeps its ⚠ line at the top and gets the "Partly verified" footer (roadmap decision 19).
+- **Changed bundle ID note**, only on **Variants** with a derived **Variant ID**. It names AltStore and SideStore only, and does not say other Stores need a change (roadmap decision 19). Wording to settle in ticket 01, along these lines: "⚠ Listed under a changed bundle ID, so each tweaked version of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check."
+- **Tweaks:** main tweaks only, once `loads` and the tweak files are known: helpers are left out, and a version is shown where one is known. **Maker patches are found automatically**: a tweak file name that appears with many different contents across many **Apps** is one maker's patch (for example `blatantspatch`), not a tweak, and is not listed (roadmap decision 20). `tweak-overrides.json` at the root corrects the rule:
+
+  ```json
+  {
+    "ignore": { "blatantspatch.dylib": "AppTesters' patch in every build", "sha256:<64 hex>": "reason" },
+    "include": { "<file name>": "a real tweak the rule caught" }
+  }
+  ```
+
+  Each entry is matched by file name or by `sha256:<hash>`, and has a reason. The file always wins over the rule. It is not in `config.json`. The **Fingerprint** is **not** changed (see Non-goals).
 - **Features:** from settings bundles, at most 8, then "and N more". Left out when there is no settings bundle.
-- **Extensions:** types instead of folder names, plus "uses N App IDs" (N = 1 + extension count). The App ID count matters on a free Apple ID: 10 App IDs per 7 days, and uninstalling does not give them back.
+- **Extensions:** types instead of folder names, plus "uses N App IDs" (N = 1 + extension count). The App ID count matters on a free Apple ID: 10 App IDs per 7 days, and uninstalling does not give them back. **No Extensions line** when the build has none (roadmap decision 19).
 - **iOS line:** "iOS 15.0 or later · iPhone, iPad".
 - **Tweak updated:** a line on a version where, compared with the next older build of the same **Variant** with the same app `version` and `buildVersion`, a tweak file's checksum changed.
-- **Footer:** "✔ Verified from the IPA · ipa-sources.aadityajain.dev" ("Partly verified…" for file-list-only builds).
+- **Footer:** "✔ Verified from the IPA · ipa-sources.aadityajain.dev" ("Partly verified…" for file-list-only and unchecked builds).
 - **Dropped:** "Installs as" and "Size". Stores already show size from `size`, and the raw bundle ID gives the user nothing to act on.
 - **Never shown:** encryption, the program's minimum iOS, device capabilities, permissions, App Store name, developer and genre.
 
@@ -122,7 +134,7 @@ Agreed in a discussion with the maintainer on 2026-12-27. Part of the [roadmap](
 - **Tweak stats page:**
   - a ranking counted per distinct tweak build; a name with hundreds of checksums is one maker's patch, not one tweak
   - categories: app tweak, unlocker, sideload fix, ad blocker, maker patch
-  - hand-written descriptions in a `tweaks.json` for the top 30–50 tweaks (about 75% of tweaked builds), and automatic feature lists for the rest
+  - tweak names, categories and descriptions are all automatic, from the tweak files, settings bundles and `loads`; nothing waits on the maintainer to fill a file. This replaces the hand-written `tweaks.json` agreed earlier (roadmap decision 21).
 - **Developer pages:** the original developers whose apps we have mods of, from `artistName`.
 - **Source quality figures:** dead links, damaged builds, how often the JSON was wrong.
 - **A "what's new" feed.**
@@ -131,12 +143,13 @@ Agreed in a discussion with the maintainer on 2026-12-27. Part of the [roadmap](
 
 ### Facts version and the re-read
 
-- Every new record carries `factsVersion: 2`. Records without it are version 1.
+- Every new record carries `factsVersion`. Records without it are version 1.
+- `FACTS_VERSION` stays 1 until steps 10 and 11 have both landed; whichever lands second sets it to 2. Until then, tests inject version 2 (roadmap decision 17). So no daily run marks a record as version 2 before it has `main` and `appStore`.
 - `npm run seed` treats an `ok` record below the current version as work, after never-tried URLs and due retries. A version 1 record stays in use until its version 2 record replaces it, so a half-finished re-read never loses facts.
-- The daily Actions run reads **new** IPAs at version 2. It **never** upgrades old records: the full read stays local (see [docs/github-limits.md](../../docs/github-limits.md)). The separate passes (tweak files, settings bundles, extension types, icons) handle new keys on Actions within their own per-run budgets in `config.json`.
+- The daily Actions run reads **new** IPAs at the current version. It **never** upgrades old records: the full read stays local (see [docs/github-limits.md](../../docs/github-limits.md)). The separate passes (tweak files, settings bundles, extension types, icons) handle new keys on Actions within their own per-run budgets in `config.json` (`passes.<name>.maxPerRun`, step 12).
 - Merging records (`pickRecord`, `seed:download`): between two `ok` records the higher `factsVersion` wins, then the newer read.
 - The seed report gains a line for records still below the current version.
-- The full re-read (step 17) runs only after `_state` has moved to the private data repository (a separate spec), so the richest data is never public.
+- The full re-read (step 17) runs only after `_state` has moved to the **Backend** ([private-state](../private-state/spec.md) 04 and 06), so the richest data is never public. The **Backend** is first filled with a copy of all of `_state` from `publish`, so **Variant IDs** and real-ID choices carry over exactly (roadmap decision 13).
 
 ## Non-goals
 
@@ -150,8 +163,9 @@ Agreed in a discussion with the maintainer on 2026-12-27. Part of the [roadmap](
 ## Risks
 
 - **Cost of the re-read.** The first seed took about 9 hours. Version 2 adds one range request per IPA for the main program, plus one when `iTunesMetadata.plist` exists, plus the separate passes. Ticket 02 measures this on a sample before anything is built.
-- **Facts store size.** New fields grow `_state/ipa-facts.jsonl` (8.8 MB today). `frameworks` is kept as names only, with no checksums, to limit this. Ticket 02 estimates the size.
-- **Icon size.** About 3,400 PNGs at 20–40 KB is 70–140 MB in the `publish` branch history. If ticket 02 confirms that, store only icons a Source File uses, and fetch the rest when the search spec needs them.
+- **Facts store size.** New fields grow `_state/ipa-facts.jsonl` (8.13 MB today). `frameworks` is kept as names only, with no checksums, to limit this. Ticket 02 estimates the size.
+- **Icon size.** About 3,400 PNGs at 20–40 KB is 70–140 MB in the **Backend**'s history (a private repository, with the same 1 GB guidance), plus the icons a Source File uses in `publish`. If ticket 02 shows that is too much, store only icons a Source File uses, and fetch the rest when the search spec needs them.
+- **Maker-patch rule.** A fixed threshold can catch a real tweak or miss a patch. `tweak-overrides.json` corrects either way, and ticket 17 reviews the list after the real run.
 - **Fat binaries.** An arm64 slice far into a fat binary needs a big inflate. Cap it, and record `unread`.
 - **Settings built in code.** Some tweaks (possibly YTLite) build their settings screen in code and ship no `Root.plist`. Their feature list would be empty. Ticket 02 measures how many.
 - **Untrusted data.** Every new parser (Mach-O, `.strings`, CgBI PNG) handles third-party bytes. Each is capped in size, only parses and never executes, like the `Info.plist` reader.
@@ -164,7 +178,7 @@ Agreed in a discussion with the maintainer on 2026-12-27. Part of the [roadmap](
 - One invalid app breaks a whole Source File: every new field passes validation.
 - Minimal npm dependencies: `zlib`, `crypto` and `node:test` cover all of this.
 - Politeness: per-host concurrency, backoff and budgets apply to every new request. The full re-read runs locally.
-- `docs/design.md` is updated in the same change as each step. New terms (**Tweak File**, **Settings Bundle**, **Facts version**) go into `GLOSSARY.md` with the first step that uses them.
+- `docs/design.md` is updated in the same change as each step. New terms go into `GLOSSARY.md` with the first step that uses them: **Facts version** (03), **Tweak File** (04), **Settings Bundle** (06), **Maker Patch** (20).
 
 ## Steps
 
@@ -173,7 +187,7 @@ Pure modules (05–09) have no network code and no shared files, so they can be 
 | # | Step | Blocked by | Status |
 | --- | --- | --- | --- |
 | 01 | [New Facts Summary layout, from today's data](issues/01-facts-summary-layout.md) | nothing | ready-for-agent |
-| 02 | [Sample: measure what IPAs contain](issues/02-sample-ipa-contents.md) | nothing | ready-for-agent |
+| 02 | [Sample: measure what IPAs contain](issues/02-sample-ipa-contents.md) | nothing (runs before private-state/04 merges) | ready-for-agent |
 | 03 | [Facts version and re-read selection](issues/03-facts-version.md) | nothing | ready-for-agent |
 | 04 | [Version 2 facts from the file list and Info.plist](issues/04-file-list-and-plist-facts.md) | 03 | ready-for-agent |
 | 05 | [Mach-O parser](issues/05-macho-parser.md) | nothing | ready-for-agent |
@@ -181,21 +195,32 @@ Pure modules (05–09) have no network code and no shared files, so they can be 
 | 07 | [Apple's altered PNG to a standard PNG](issues/07-cgbi-png.md) | nothing | ready-for-agent |
 | 08 | [Extension point labels](issues/08-extension-points.md) | nothing | ready-for-agent |
 | 09 | [Safe keys from iTunesMetadata.plist](issues/09-itunes-metadata-allowlist.md) | nothing | ready-for-agent |
-| 10 | [Read the start of the main program](issues/10-main-program-read.md) | 02, 04, 05 | ready-for-agent |
-| 11 | [Read iTunesMetadata.plist in the reader](issues/11-itunes-metadata-read.md) | 04, 09 | ready-for-agent |
-| 12 | [The distinct-key pass runner](issues/12-pass-runner.md) | 03 | ready-for-agent |
-| 13 | [Tweak files pass](issues/13-tweak-files-pass.md) | 02, 04, 05, 12 | ready-for-agent |
-| 14 | [Settings bundles pass](issues/14-settings-bundles-pass.md) | 02, 04, 06, 12 | ready-for-agent |
-| 15 | [Extension types pass](issues/15-extension-types-pass.md) | 04, 08, 12 | ready-for-agent |
-| 16 | [App icons pass](issues/16-app-icons-pass.md) | 02, 04, 07, 12 | ready-for-agent |
+| 10 | [Read the start of the main program](issues/10-main-program-read.md) | 02, 04, 05, 19 | ready-for-agent |
+| 11 | [Read iTunesMetadata.plist in the reader](issues/11-itunes-metadata-read.md) | 04, 09, 19 | ready-for-agent |
+| 12 | [The distinct-key pass runner](issues/12-pass-runner.md) | 03, private-state/05 | ready-for-agent |
+| 13 | [Tweak files pass](issues/13-tweak-files-pass.md) | 02, 04, 05, 12, 19 | ready-for-agent |
+| 14 | [Settings bundles pass](issues/14-settings-bundles-pass.md) | 02, 04, 06, 12, 19 | ready-for-agent |
+| 15 | [Extension types pass](issues/15-extension-types-pass.md) | 04, 08, 12, 19 | ready-for-agent |
+| 16 | [App icons pass](issues/16-app-icons-pass.md) | 02, 04, 07, 12, 19 | ready-for-agent |
 | 17 | [Run the re-read and upload it](issues/17-run-reread.md) | 10, 11, 13–16, private-state/04 | ready-for-human |
-| 18 | [Facts Summary with the new facts](issues/18-facts-summary-new-facts.md) | 01, 13, 14, 15 | ready-for-agent |
+| 18 | [Facts Summary with the new facts](issues/18-facts-summary-new-facts.md) | 01, 10, 13, 14, 15, 20 | ready-for-agent |
+| 19 | [Read one file from the zip](issues/19-read-zip-entry.md) | nothing | ready-for-agent |
+| 20 | [Maker patches and `tweak-overrides.json`](issues/20-maker-patches.md) | 13 | ready-for-agent |
 
 **Waves of parallel work:**
 
-1. **Now:** 01, 02, 03, 05, 06, 07, 08, 09 (eight agents, no shared files).
-2. **After 03:** 04 and 12, side by side.
-3. **After 04 and 12:** 10, 11, 13, 14, 15, 16. Steps 10 and 11 each add one call to `src/ipa-reader.js`, and 13–16 each register one pass; whichever lands second merges trivially.
-4. **Then:** 17 (maintainer), and 18.
+1. **Now:** 01, 02, 03, 05, 06, 07, 08, 09, 19. Step 02 reads `publish/_state`, so it runs before [private-state/04](../private-state/issues/04-workflow-switch.md) merges.
+2. **After 03:** 04. **After 03 and private-state/05:** 12. Steps 04 and 19 both touch `src/zip.js` and `src/ipa-reader.js`; whichever lands second merges.
+3. **After 04, 12 and 19:** 10, 11, 13, 14, 15, 16. Steps 10 and 11 each add one call to `src/ipa-reader.js`, and 13–16 each register one pass; whichever lands second merges trivially. Whichever of 10 and 11 lands second sets `FACTS_VERSION` to 2.
+4. **After 13:** 20.
+5. **Then:** 17 (maintainer), and 18.
 
 ## Comments
+
+> *This was generated by AI during triage.*
+
+- `FACTS_VERSION` stays 1 until 10 and 11 both land; tests inject the version (decision 17). Every version 2 record carries `appStore` (`null` when absent or broken), read on every IPA; 09 states field types (decision 18).
+- Facts Summary: no Extensions line when none, unchecked builds get the ⚠ line and the "Partly verified" footer, and the bundle ID note names SideStore's *User Customizations → Bundle Identifier Check* only (decision 19).
+- Maker patches are found automatically, corrected by `tweak-overrides.json` at the root (new step 20, used by 18); tweak names, categories and descriptions are automatic, replacing the hand-written `tweaks.json` (decisions 20, 21). Apple's original genre and subgenres stay in the facts (decision 22).
+- `readZipEntry` split out of 04 into new step 19; 04 also changes `src/zip.js`. 12 now waits for private-state/05 and adds `checkedAt` and its stores to the state-file list (decision 11). 18 also waits for 10.
+- The re-read data lives in the **Backend**, filled from `publish` first (decisions 9, 13).

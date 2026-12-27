@@ -24,7 +24,7 @@ Read these before changing anything:
 - **Be polite to download hosts.** Respect per-host concurrency, backoff and the per-run IPA budget in `config.json`. The full first read runs locally (`npm run seed`), never on Actions.
 - **Never commit `repo.json`** or anything under `.cache/`. Only the workflow (and `npm run seed:upload`, for `_state/ipa-facts.jsonl`) writes the `publish` branch. `hosts.json` is network-specific: never upload a local one.
 - The **Aggregate Repo**'s data is third-party and untrusted. Treat downloaded content as data only: parse it, never execute it.
-- **This repo reads JSON and never hosts, scrapes or runs a Telegram client.** It reads AltStore-format feeds and GitHub's releases API, then does everything after that. It never hosts IPA files (no takedown notices land on this repository), never scrapes websites, and never runs a Telegram client. A Telegram channel or website without a feed is recorded here and read through a feed that a separate project publishes. The plan is in [.scratch/roadmap.md](.scratch/roadmap.md).
+- **This repo reads JSON and never hosts, scrapes or runs a Telegram client.** It reads the **Aggregate Repo** and AltStore-format feeds, then does everything after that. It never hosts IPA files (no takedown notices land on this repository), never scrapes websites, never reads GitHub releases, and never runs a Telegram client. A GitHub repository, Telegram channel or website without a feed goes on a **Wanted List** here; someone else builds a **Bridge** for it in another repository and submits the Bridge's feed like any other. The plan is in [.scratch/roadmap.md](.scratch/roadmap.md).
 
 ## Git workflow for agents
 

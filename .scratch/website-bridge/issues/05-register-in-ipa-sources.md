@@ -1,14 +1,15 @@
-# 05: Offer the feeds to IPA-sources as Bridges
+# 05: Offer the feeds to IPA-sources
 
-Status: needs-triage
+Status: ready-for-human
 Blocked by: 02
 
 Spec: [../spec.md](../spec.md)
 
-- An "Offer a Bridge" issue in IPA-sources per feed, and a pull request with a `website` **Upstream** file (`upstreams/<id>.json`) per site, naming its `bridge` and the **Source** it belongs to (a new website **Source** per site).
+- For each site's feed, either open a pull request in IPA-sources adding one line to `feeds.json` (with `source:check`'s report), or send the URL privately to IPA-sources' maintainer, who adds `"<slug>": "private"` to `feeds.json` and the URL to the **Backend**'s `bridges.json`.
+- One slug per site, following IPA-sources' slug rules.
 
 **Acceptance**
 
-- The IPA-sources maintainer approves them, and each site's builds show "Listed by <bridge host>".
+- IPA-sources' `source:check` passes on each feed URL, and after the maintainer merges, each site's builds are published in IPA-sources as an ordinary feed's.
 
 ## Comments

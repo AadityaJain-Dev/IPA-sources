@@ -1,48 +1,62 @@
 # Leave the Aggregate Repo: read its feeds ourselves, then make it optional
 
-Status: needs-triage
+Status: ready-for-agent
 
-Written 2026-12-22 (from own-collection part 4). Part of the [roadmap](../roadmap.md). Vocabulary: [GLOSSARY.md](../../GLOSSARY.md), plus **Upstream**, **Collector** and **Bridge** as the roadmap defines them.
+Written 2026-12-22 (from own-collection part 4). Rewritten after triage on 2026-12-27. Part of the [roadmap](../roadmap.md); its *Triage decisions* win over this spec. Vocabulary: [GLOSSARY.md](../../GLOSSARY.md), plus **Upstream**, **Collector**, **Bridge**, **Wanted List** and **Backend** as the roadmap defines them.
 
 ## Goal
 
-If the **Aggregate Repo** disappears, changes format or blocks us, every **Source File** keeps updating with the same slugs and **Variant IDs**, as far as its **Upstreams** allow.
+If the **Aggregate Repo** disappears, changes format or blocks us, every **Source File** keeps updating with the same slugs and **Variant IDs**, as far as the feeds in `feeds.json` allow.
 
 ## Why
 
 - Today everything comes from one URL. If it goes, every **Source File** stops updating the same day.
 - fastsign.dev is behind Cloudflare. On 2026-12-22 it served `curl`'s default User-Agent a block page; `ipa-sources-bot` still gets through, but that can change without notice.
-- The 14 Telegram channels exist here only through fastsign's proxy. Without it, their new builds stop until a **Bridge** mirrors them ([telegram-bridge](../telegram-bridge/spec.md)).
+- The 14 Telegram channels exist here only through fastsign's proxy. Without it, their new builds stop until someone builds a **Bridge** for them elsewhere and its feed is added to `feeds.json` ([telegram-bridge](../telegram-bridge/spec.md)).
+
+## What is true today
+
+- The only input is the **Aggregate Repo**. Its failure stops publishing. `config.json` has no `input` key, and `validateConfig` would ignore one.
+- The [entry-archive](../entry-archive/spec.md) keeps every **Entry** published until its IPA is `unreadable`, so a lost input loses no published build.
 
 ## Design
 
-A **Source** *has a direct Upstream* when a `feed` **Upstream**, a `github` **Upstream** or an approved **Bridge** gave it **Entries** in the last run. A `telegram` or `website` **Upstream** without an approved **Bridge** is recorded only, and does not count.
+A **Source** *has a direct feed* when a feed in `feeds.json` (public, or private through the **Backend**'s `bridges.json`) gave it **Entries** in the last run.
 
 ### Input mode
 
-`config.json` gets `input`: `aggregate` (today), `both`, or `own`.
+`config.json` gets `input`: `aggregate` (the default, today's behaviour), `both`, or `own`. This is the only setting about inputs. There is no `collectors` list: the feed **Collector** reads whatever `feeds.json` lists. `validateConfig` refuses any other value.
 
-- `aggregate`: the **Aggregate Repo** plus any direct **Upstreams**, and only its failure stops publishing (today's behaviour after [collect-step](../collect-step/spec.md)).
+- `aggregate`: the **Aggregate Repo** plus every feed. Only the **Aggregate Repo**'s failure stops publishing (collect-step's behaviour).
 - `both`: the same inputs, plus a coverage table in every report (below).
-- `own`: the **Aggregate Repo** is read only for **Sources** no **Upstream** covers, and its failure no longer stops publishing; it becomes one failing **Upstream** among others.
+- `own`: the **Aggregate Repo** stops being the input that publishing depends on.
+  - Its **Entries** are used only for **Sources** without a direct feed. Those of **Sources** with one are dropped from this run's inputs, and the archive keeps the copies already published.
+  - Its failure (download, JSON or `minEntryRatio`) is one failed input among others. The run goes on.
 
 ### Coverage table
 
-For each **Source**: **Entries** in the **Aggregate Repo** today; how many of those the direct **Upstreams** also gave (same download URL, or same bundle ID and `version`+`buildVersion`); what is missing; what we have that it lacks. Kept for 30 days in `_state/coverage.json`, so the switch rule can look back.
+For each **Source**:
+
+- the **Entries** the **Aggregate Repo** gives it today
+- how many of those the feeds also gave: the same **Facts key**, or the same bundle ID and `version`+`buildVersion`. The bundle ID is the IPA's real one when its facts are known, else the JSON's
+- what is missing
+- what the feeds have that the **Aggregate Repo** lacks
+
+Kept for 30 days in `_state/coverage.json`, so the switch rule can look back. The file joins private-state/03's list of state files (merge rule: union by date, newer wins).
 
 ### Telegram channels
 
-Each of the 14 channels gets a `telegram` **Upstream** file with its handle and `sourceSlug` and no `bridge`. The coverage table then names them as depending on the **Aggregate Repo**. When a **Bridge** is approved for one, its builds start arriving directly.
+The 14 channels' handles go on the **Wanted List** `wanted/telegram.json` (handle only, no link), which contributing/07 creates. The coverage table shows their **Sources** as having no direct feed. When someone builds a **Bridge** and its feed is added to `feeds.json`, their builds start arriving directly.
 
 ### Switch rule
 
-- Switch to `own` when every **Source** that has a direct **Upstream** shows at least 99% coverage for 14 days in a row. **Sources** with no direct **Upstream** (Telegram channels without a **Bridge**) keep coming from the **Aggregate Repo**, and the report lists them.
-- **If the Aggregate Repo dies first**, switch to `own` at once. The archive keeps every **Source File** whole; only new builds from **Sources** without a direct **Upstream** stop.
+- Switch to `own` when every **Source** that has a direct feed shows at least 99% coverage for 14 days in a row. **Sources** with no direct feed (Telegram channels without a **Bridge**) keep coming from the **Aggregate Repo**, and the report lists them.
+- **If the Aggregate Repo dies first**, switch to `own` at once. The archive keeps every **Source File** whole; only new builds from **Sources** without a direct feed stop.
 
 ## Non-goals
 
-- No new reader: this needs only [feed-collector](../feed-collector/spec.md) (and [github-collector](../github-collector/spec.md) for GitHub-hosted apps, which already arrive through **Developer Sources**).
-- No re-hosting of fastsign's Telegram files (the roadmap's boundary).
+- No new reader: this needs only [feed-collector](../feed-collector/spec.md). GitHub-hosted apps keep arriving through **Developer Sources**, from the **Aggregate Repo** or from a feed.
+- No re-hosting of fastsign's Telegram files, and no Telegram client (roadmap decisions 1 and 6).
 
 ## Rules this must keep
 
@@ -54,6 +68,15 @@ Each of the 14 channels gets a `telegram` **Upstream** file with its handle and 
 | # | Step | Blocked by | Status |
 | --- | --- | --- | --- |
 | 01 | [The input setting](issues/01-input-mode.md) | feed-collector/02 | ready-for-agent |
-| 02 | [Coverage table](issues/02-coverage-report.md) | 01 | ready-for-agent |
-| 03 | [Record the 14 Telegram channels](issues/03-telegram-upstreams.md) | collect-step/02 | ready-for-agent |
-| 04 | [Run both, then switch](issues/04-switch-to-own.md) | 02, 03, feed-collector/05 | ready-for-human |
+| 02 | [Coverage table](issues/02-coverage-report.md) | 01, private-state/03 | ready-for-agent |
+| 03 | [Put the 14 Telegram channels on the Wanted List](issues/03-telegram-wanted.md) | contributing/07 | ready-for-agent |
+| 04 | [Run both, then switch](issues/04-switch-to-own.md) | 02, feed-collector/05 | ready-for-human |
+
+## Comments
+
+> *This was generated by AI during triage.*
+
+- "Direct Upstream" is now "direct feed": a feed in `feeds.json`, public or private (roadmap decisions 1, 2 and 6). There are no `telegram` or `github` **Upstreams** any more.
+- `input` is the only input setting, and `validateConfig` checks it. collect-step has no `collectors` list (reviewer).
+- Coverage matches by **Facts key**, or by the IPA's real bundle ID when known (decision 14; reviewer). Step 02 names its `docs/design.md` sections and adds `coverage.json` to private-state/03's list (decision 11).
+- Step 03 now puts the 14 handles on `wanted/telegram.json` (decision 5). It waits for contributing/07, and its acceptance no longer needs the coverage table.

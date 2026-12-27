@@ -1,6 +1,8 @@
 # 03: Search
 
-Status: ready-for-agent
+On hold (2026-12-27): the website stays as it is until the IPA re-read and the move to the Backend are done; then it is redesigned. See roadmap decision 23.
+
+Status: needs-triage
 Blocked by: 02
 
 Spec: [../spec.md](../spec.md), *Search*
