@@ -209,7 +209,7 @@ Pure modules (05–09) have no network code and no shared files, so they can be 
 | 21 | Split the facts store into 16 files | nothing | done 2026-12-27 ([closed](../closed.md)) |
 | 22 | Split the seed across computers | nothing | done 2026-12-27 ([closed](../closed.md)) |
 | 23 | [A host that answered this run is skipped for the run only](issues/23-host-recheck.md) | nothing | ready-for-agent |
-| 24 | [Leave tweak details out of the Facts Summary](issues/24-shorter-summary.md) | nothing | needs-triage |
+| 24 | [A shorter Facts Summary, with the bundle ID](issues/24-shorter-summary.md) | nothing | ready-for-agent |
 
 **Waves of parallel work:**
 
