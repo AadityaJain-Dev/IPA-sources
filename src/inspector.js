@@ -22,6 +22,16 @@ function recheckAt(record, recheckAfterDays) {
 }
 
 /**
+ * When a stored record is read again: 'due' or 'waiting' for a failed one, 'recheck' or 'waitingRecheck' for an
+ * unreadable one, else 'done'.
+ */
+export function retryState(record, now, recheckAfterDays) {
+  if (record.status === STATUS.FAILED) return !record.nextTryAt || Date.parse(record.nextTryAt) <= now ? 'due' : 'waiting';
+  if (record.status === STATUS.UNREADABLE) return recheckAt(record, recheckAfterDays) <= now ? 'recheck' : 'waitingRecheck';
+  return 'done';
+}
+
+/**
  * Chooses what to read this run: never-tried URLs first (in the given order), then failed ones whose
  * retry is due, then (with `upgrade`, the seed run) `ok` ones below `factsVersion`, then `unreadable` ones
  * due for their weekly recheck. Other `ok` URLs are skipped, which is what makes a re-run resume.
@@ -40,13 +50,14 @@ export function selectWork(urls, facts, { now, budget = Infinity, recheckAfterDa
     const record = facts.get(url);
     let list = null;
     if (!record) list = fresh;
-    else if (record.status === STATUS.FAILED) {
-      if (!record.nextTryAt || Date.parse(record.nextTryAt) <= now) list = due;
-      else waiting += 1;
-    } else if (record.status === STATUS.UNREADABLE) {
-      if (recheckAt(record, recheckAfterDays) <= now) list = rechecks;
-      else waitingRechecks += 1;
-    } else if (upgrade && factsVersionOf(record) < factsVersion) list = upgrades;
+    else {
+      const state = retryState(record, now, recheckAfterDays);
+      if (state === 'due') list = due;
+      else if (state === 'waiting') waiting += 1;
+      else if (state === 'recheck') list = rechecks;
+      else if (state === 'waitingRecheck') waitingRechecks += 1;
+      else if (upgrade && factsVersionOf(record) < factsVersion) list = upgrades;
+    }
     if (!list) continue;
     const host = hostKey(url);
     if (skipHosts.has(host)) held.set(host, (held.get(host) ?? 0) + 1);
@@ -77,6 +88,98 @@ export function failureRecord(url, reason, previous, { now, maxTries, recheckAft
   const lastTriedAt = new Date(now).toISOString();
   if (tries >= maxTries) return { url, status: STATUS.UNREADABLE, reason, tries, lastTriedAt, nextTryAt: new Date(now + DAY * recheckAfterDays).toISOString() };
   return { url, status: STATUS.FAILED, reason, tries, lastTriedAt, nextTryAt: new Date(now + DAY * 2 ** (tries - 1)).toISOString() };
+}
+
+/**
+ * Does `read(job)` for every job, each host asked by its own rules (createHostRules): a queue per host, its
+ * concurrency and delay, backoff, unreachable hosts, the offline stop and a graceful stop. IPA inspection and the
+ * passes share it. A HostTroubleError puts the job back; `done(job, result)` and `failed(job, reason)` report the
+ * rest. `onProgress(pausedHosts)` is called first and after each job. Returns { stoppedReason, skippedHosts,
+ * unreachableHosts (marked by this run) }, each host with the jobs left on it (notRead).
+ */
+export async function runByHost(jobs, { urlOf = (job) => job, read, done, failed, rules, clock = realClock, stopSignal, onProgress = () => {} }) {
+  const skippedHosts = [];
+  const unreachableHosts = [];
+  let stoppedReason = null;
+  const wake = new AbortController();
+  const sleepSignal = stopSignal ? AbortSignal.any([stopSignal, wake.signal]) : wake.signal;
+  const stop = (reason) => {
+    stoppedReason ??= reason;
+    wake.abort();
+  };
+  const stopping = () => {
+    if (stopSignal?.aborted) stop('interrupted');
+    return stoppedReason !== null;
+  };
+
+  const hosts = new Map();
+  for (const job of jobs) {
+    const key = hostKey(urlOf(job));
+    if (!hosts.has(key)) hosts.set(key, { key, queue: [], state: rules.host(key) });
+    hosts.get(key).queue.push(job);
+  }
+  // With shared rules, a host may already be given up on.
+  for (const { key, queue, state } of hosts.values()) {
+    if (state.skipped) skippedHosts.push({ host: key, reason: state.skipReason, notRead: queue.length });
+  }
+  const activeHostCount = () => [...hosts.values()].filter((h) => !h.state.skipped && (h.queue.length > 0 || h.state.inFlight > 0)).length;
+  const progress = () => {
+    const now = clock.now();
+    onProgress([...hosts.values()].filter((h) => !h.state.skipped && h.state.pausedUntil > now).map((h) => h.key));
+  };
+
+  async function worker(host) {
+    const { state } = host;
+    for (;;) {
+      if (stopping() || state.skipped) return;
+      const wait = rules.waitMs(state);
+      if (wait > 0) {
+        await clock.sleep(wait, sleepSignal);
+        continue;
+      }
+      if (host.queue.length === 0) return;
+      const job = host.queue.shift();
+      const requestStartedAt = rules.start(state);
+      try {
+        const result = await read(job);
+        rules.succeeded(state);
+        done(job, result);
+        progress();
+      } catch (error) {
+        if (error instanceof HostTroubleError) {
+          host.queue.unshift(job);
+          if (error.status !== null) rules.answered(state);
+          else {
+            const onUnreachable = (record) => unreachableHosts.push({ host: host.key, notRead: 0, ...record, markedThisRun: true });
+            if (await rules.unreachable(state, error, requestStartedAt, { onUnreachable })) continue;
+            rules.noAnswer(state, activeHostCount());
+          }
+          rules.backOff(state, error, requestStartedAt, {
+            onOffline: () => stop('offline'),
+            onGiveUp: () => skippedHosts.push({ host: host.key, reason: error.message, notRead: host.queue.length }),
+          });
+        } else if (stopSignal?.aborted && error?.name === 'AbortError') {
+          host.queue.unshift(job);
+        } else {
+          rules.answered(state);
+          failed(job, error instanceof FileError ? error.message : `Unexpected error: ${error?.message ?? error}`);
+          progress();
+        }
+      } finally {
+        rules.end(state);
+      }
+    }
+  }
+
+  progress();
+  const workers = [];
+  for (const host of hosts.values()) {
+    for (let i = 0; i < host.state.concurrency; i += 1) workers.push(worker(host));
+  }
+  await Promise.all(workers);
+  stopping();
+  for (const entry of [...unreachableHosts, ...skippedHosts]) entry.notRead = hosts.get(entry.host).queue.length;
+  return { stoppedReason, skippedHosts, unreachableHosts };
 }
 
 /**
@@ -113,39 +216,15 @@ export async function inspect(urls, { store, readIpa, config, budget = config.ip
   delete summary.work;
   delete summary.heldByHost;
 
-  const wake = new AbortController();
-  const sleepSignal = stopSignal ? AbortSignal.any([stopSignal, wake.signal]) : wake.signal;
-  const stop = (reason) => {
-    if (!summary.stoppedReason) summary.stoppedReason = reason;
-    wake.abort();
-  };
-  const stopping = () => {
-    if (stopSignal?.aborted) stop('interrupted');
-    return summary.stoppedReason !== null;
-  };
-
-  const hosts = new Map();
-  for (const url of selection.work) {
-    const key = hostKey(url);
-    if (!hosts.has(key)) hosts.set(key, { key, queue: [], state: rules.host(key) });
-    hosts.get(key).queue.push(url);
-  }
-  // With shared rules, a host may already be given up on.
-  for (const { key, queue, state } of hosts.values()) {
-    if (state.skipped) summary.skippedHosts.push({ host: key, reason: state.skipReason, notRead: queue.length });
-  }
-  const activeHostCount = () => [...hosts.values()].filter((h) => !h.state.skipped && (h.queue.length > 0 || h.state.inFlight > 0)).length;
-
-  const progress = () => {
-    const now = clock.now();
-    const elapsed = now - startedAt;
+  const progress = (pausedHosts) => {
+    const elapsed = clock.now() - startedAt;
     const remaining = summary.total - summary.done;
     onProgress({
       done: summary.done,
       total: summary.total,
       ok: summary.ok,
       failed: summary.failed + summary.unreadable,
-      pausedHosts: [...hosts.values()].filter((h) => !h.state.skipped && h.state.pausedUntil > now).map((h) => h.key),
+      pausedHosts,
       etaMs: summary.done > 0 ? Math.round((elapsed / summary.done) * remaining) : null,
     });
   };
@@ -158,7 +237,6 @@ export async function inspect(urls, { store, readIpa, config, budget = config.ip
       summary[record.status] += 1;
       summary.failures.push({ url, status: record.status, reason: record.reason, tries: record.tries });
     }
-    progress();
   };
 
   // A failure never replaces facts that exist: the old record stays, and the next seed tries the upgrade again.
@@ -166,65 +244,25 @@ export async function inspect(urls, { store, readIpa, config, budget = config.ip
     summary.done += 1;
     summary.failed += 1;
     summary.failedUpgrades.push({ url, reason });
-    progress();
   };
 
-  async function worker(host) {
-    const { state } = host;
-    for (;;) {
-      if (stopping() || state.skipped) return;
-      const wait = rules.waitMs(state);
-      if (wait > 0) {
-        await clock.sleep(wait, sleepSignal);
-        continue;
-      }
-      const url = host.queue.shift();
-      if (url === undefined) return;
-      const requestStartedAt = rules.start(state);
-      try {
-        const facts = await readIpa(url);
-        rules.succeeded(state);
-        const previous = store.facts.get(url);
-        // A read that lost the bundle ID (a damaged or unchecked IPA) knows less than the record it would replace.
-        if (previous?.status === STATUS.OK && previous.bundleID && !facts.bundleID) keepOld(url, facts.damaged ?? facts.unchecked);
-        else save(url, { url, status: STATUS.OK, checkedAt: new Date(clock.now()).toISOString(), ...facts });
-      } catch (error) {
-        if (error instanceof HostTroubleError) {
-          host.queue.unshift(url);
-          if (error.status !== null) rules.answered(state);
-          else {
-            const onUnreachable = (record) => summary.unreachableHosts.push({ host: host.key, notRead: 0, ...record, markedThisRun: true });
-            if (await rules.unreachable(state, error, requestStartedAt, { onUnreachable })) continue;
-            rules.noAnswer(state, activeHostCount());
-          }
-          rules.backOff(state, error, requestStartedAt, {
-            onOffline: () => stop('offline'),
-            onGiveUp: () => summary.skippedHosts.push({ host: host.key, reason: error.message, notRead: host.queue.length }),
-          });
-        } else if (stopSignal?.aborted && error?.name === 'AbortError') {
-          host.queue.unshift(url);
-        } else {
-          rules.answered(state);
-          const reason = error instanceof FileError ? error.message : `Unexpected error: ${error?.message ?? error}`;
-          const previous = store.facts.get(url);
-          if (previous?.status === STATUS.OK) keepOld(url, reason);
-          else save(url, failureRecord(url, reason, previous, { now: clock.now(), maxTries: ipaReads.maxTries, recheckAfterDays: ipaReads.recheckAfterDays }));
-        }
-      } finally {
-        rules.end(state);
-      }
-    }
-  }
+  const done = (url, facts) => {
+    const previous = store.facts.get(url);
+    // A read that lost the bundle ID (a damaged or unchecked IPA) knows less than the record it would replace.
+    if (previous?.status === STATUS.OK && previous.bundleID && !facts.bundleID) keepOld(url, facts.damaged ?? facts.unchecked);
+    else save(url, { url, status: STATUS.OK, checkedAt: new Date(clock.now()).toISOString(), ...facts });
+  };
 
-  progress();
-  const workers = [];
-  for (const host of hosts.values()) {
-    for (let i = 0; i < host.state.concurrency; i += 1) workers.push(worker(host));
-  }
-  await Promise.all(workers);
-  stopping();
-  for (const entry of summary.unreachableHosts) if (entry.markedThisRun) entry.notRead = hosts.get(entry.host).queue.length;
-  for (const entry of summary.skippedHosts) entry.notRead = hosts.get(entry.host).queue.length;
+  const failed = (url, reason) => {
+    const previous = store.facts.get(url);
+    if (previous?.status === STATUS.OK) keepOld(url, reason);
+    else save(url, failureRecord(url, reason, previous, { now: clock.now(), maxTries: ipaReads.maxTries, recheckAfterDays: ipaReads.recheckAfterDays }));
+  };
+
+  const run = await runByHost(selection.work, { read: readIpa, done, failed, rules, clock, stopSignal, onProgress: progress });
+  summary.stoppedReason = run.stoppedReason;
+  summary.skippedHosts = run.skippedHosts;
+  summary.unreachableHosts.push(...run.unreachableHosts);
   summary.notAttempted = summary.total - summary.done;
   summary.elapsedMs = clock.now() - startedAt;
   return summary;

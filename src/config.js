@@ -23,6 +23,13 @@ const DEFAULTS = {
   excludedOrigins: [],
   ignoredLibraries: [],
   makers: [],
+  // The most keys each pass reads in one `build` (src/passes.js).
+  passes: {
+    tweakFiles: { maxPerRun: 300 },
+    settingsBundles: { maxPerRun: 300 },
+    extensionTypes: { maxPerRun: 500 },
+    appIcons: { maxPerRun: 200 },
+  },
 };
 
 export class ConfigError extends Error {}
@@ -103,6 +110,11 @@ export function validateConfig(raw) {
   requirePositiveNumber(config.hostBackoff.recheckAfterDays, 'hostBackoff.recheckAfterDays');
   requirePositiveNumber(config.offline.retryEverySeconds, 'offline.retryEverySeconds');
   requirePositiveNumber(config.offline.giveUpAfterMinutes, 'offline.giveUpAfterMinutes');
+
+  if (!isPlainObject(config.passes)) throw new ConfigError('config.passes must be an object');
+  for (const [name, pass] of Object.entries(config.passes)) {
+    if (!Number.isInteger(pass?.maxPerRun) || pass.maxPerRun < 0) throw new ConfigError(`config.passes.${name}.maxPerRun must be a whole number of 0 or more`);
+  }
 
   requireStringList(config.excludedOrigins, 'excludedOrigins');
   requireStringList(config.ignoredLibraries, 'ignoredLibraries');

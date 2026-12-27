@@ -90,12 +90,20 @@ function blobs(git, commit, path) {
  * Works out, without touching `dir`, what every state file should hold on top of `theirs`. Returns the changes to
  * make to our copy: { path, data }, where `data` null means the file goes.
  */
-function mergeChanges(git, { base, ours, theirs }) {
+function mergeChanges(git, stateFiles, { base, ours, theirs }) {
   const changes = [];
   const scratch = mkdtempSync(join(tmpdir(), 'state-merge-'));
   const blob = (id) => git(['cat-file', 'blob', id], { binary: true });
   try {
-    for (const { path, rule } of STATE_FILES) {
+    // The two copies of the index a folder's rule reads (rule `follows`).
+    const indexesOf = (index) => Object.fromEntries(Object.entries({ ours, theirs }).map(([side, commit]) => {
+      const [id] = blobs(git, commit, index).values();
+      const copy = join(scratch, `${side}-index`);
+      rmSync(copy, { force: true });
+      if (id) writeFileSync(copy, blob(id));
+      return [side, copy];
+    }));
+    for (const { path, rule, index } of stateFiles) {
       const [b, o, t] = [base, ours, theirs].map((commit) => blobs(git, commit, path));
       for (const file of new Set([...b.keys(), ...o.keys(), ...t.keys()])) {
         const [was, mine, remote] = [b, o, t].map((side) => side.get(file));
@@ -114,7 +122,7 @@ function mergeChanges(git, { base, ours, theirs }) {
         }
         const out = join(scratch, 'out');
         rmSync(out, { force: true });
-        MERGE_RULES[rule]({ ...paths, out });
+        MERGE_RULES[rule]({ ...paths, out, ...(index && { name: file.slice(path.length), indexes: indexesOf(index) }) });
         changes.push({ path: file, data: existsSync(out) ? readFileSync(out) : null });
       }
     }
@@ -125,9 +133,9 @@ function mergeChanges(git, { base, ours, theirs }) {
 }
 
 /** Commits what changed in the state files. Files outside the list, and any already staged, are left alone. */
-function commitState(git, dir, message) {
+function commitState(git, stateFiles, dir, message) {
   const changed = [];
-  for (const { path, rule } of STATE_FILES) {
+  for (const { path, rule } of stateFiles) {
     if (rule === 'theirs') continue; // the writer never writes these
     if (rule === 'retired' && existsSync(join(dir, path))) continue; // only its removal is committed
     if (!existsSync(join(dir, path)) && git(['ls-files', '--', path]) === '') continue;
@@ -138,8 +146,8 @@ function commitState(git, dir, message) {
 }
 
 /** Moves onto `theirs`, keeping the working folder, then writes the merged state files over ours. */
-function rebuild(git, dir, { base, theirs }) {
-  const changes = mergeChanges(git, { base, ours: 'HEAD', theirs }); // may throw, before anything is touched
+function rebuild(git, stateFiles, dir, { base, theirs }) {
+  const changes = mergeChanges(git, stateFiles, { base, ours: 'HEAD', theirs }); // may throw, before anything is touched
   git(['reset', '-q', '--mixed', theirs]);
   for (const { path, data } of changes) {
     if (data === null) rmSync(join(dir, path), { force: true });
@@ -154,9 +162,9 @@ function rebuild(git, dir, { base, theirs }) {
  * Commits the changed state files in the clone `dir` and pushes them. A rejected push is rebuilt on the remote's
  * new tip, each file merged by its rule, and tried again up to 3 times. Throws PinConflictError, without pushing,
  * when the merge would change a Variant registry pin this writer used. Returns { pushed }: false when there was
- * nothing to push.
+ * nothing to push. Tests give `stateFiles` in place of the state-file list.
  */
-export function pushState({ dir, message, log = () => {}, env = {}, timeoutMs = TIMEOUT_MS }) {
+export function pushState({ dir, message, log = () => {}, env = {}, timeoutMs = TIMEOUT_MS, stateFiles = STATE_FILES }) {
   const target = resolve(dir);
   if (!isClone(target)) throw new BackendError(`${target} is not a git clone.`);
   const git = gitRunner(target, env, timeoutMs);
@@ -166,15 +174,15 @@ export function pushState({ dir, message, log = () => {}, env = {}, timeoutMs = 
 
   // The last remote commit our own history holds: what this writer started from (null for an empty remote).
   let base = rev(ref) && git(['merge-base', 'HEAD', ref], { allowFail: true });
-  commitState(git, target, message);
+  commitState(git, stateFiles, target, message);
 
   for (let retry = 0; ; retry += 1) {
     const tip = rev(ref);
     if (retry > 0 && tip === rev('HEAD')) return { pushed: true }; // the push arrived although git reported a failure
     if (tip && tip !== base) {
-      rebuild(git, target, { base, theirs: tip });
+      rebuild(git, stateFiles, target, { base, theirs: tip });
       base = tip;
-      commitState(git, target, message);
+      commitState(git, stateFiles, target, message);
     }
     const head = rev('HEAD');
     if (!head || head === tip) return { pushed: false };
