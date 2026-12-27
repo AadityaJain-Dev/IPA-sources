@@ -123,7 +123,7 @@ Some internet providers block GitHub's download host (`release-assets.githubuser
 
 ### Running the seed
 
-The seed reads every IPA on your own computer (several hours) and saves the results to the private repository, the **Backend**. You need Node.js 22 or newer, and Git for Windows with `user.name` and `user.email` set and a GitHub login that can write to the **Backend**. No `npm ci` is needed.
+The seed reads every IPA on your own computer (several hours) and saves the results to the private repository, the **Backend**. You need Node.js 22 or newer, and Git (on Windows, Git for Windows) with `user.name` and `user.email` set and a GitHub login, or an SSH key (step 3), that can write to the **Backend**. No `npm ci` is needed.
 
 In PowerShell, replace `OWNER/NAME` with the **Backend** repository (the value of the `BACKEND_REPO` secret):
 
@@ -143,15 +143,41 @@ In PowerShell, replace `OWNER/NAME` with the **Backend** repository (the value o
    Set-Content -Path .env -Value 'BACKEND_REPO=OWNER/NAME' -Encoding ascii
    ```
 
-   An environment variable works too, and wins over `.env`: `$env:BACKEND_REPO = 'OWNER/NAME'`.
+   An environment variable works too, and wins over `.env`: `$env:BACKEND_REPO = 'OWNER/NAME'`. On Linux the line is `echo 'BACKEND_REPO=OWNER/NAME' > .env`.
 
-3. Check that your git login reaches it. A sign-in window may open; the command must list `refs/heads/main`:
+3. **Optional: use your own clone of the Backend (SSH).** Without this step the seed makes its own clone over HTTPS with your git login. If that login cannot see the **Backend** and you use SSH, point `BACKEND_DIR` at a clone of it that you made yourself, for example in a folder next to this one. A relative path starts at the repository folder. Use `/` on Windows too; `~` is not expanded.
+
+   On Windows (PowerShell):
+
+   ```powershell
+   Add-Content -Path .env -Value 'BACKEND_DIR=../backend-clone' -Encoding ascii
+   ```
+
+   On Linux:
+
+   ```sh
+   echo 'BACKEND_DIR=../backend-clone' >> .env
+   ```
+
+   `.env` then holds both lines:
+
+   ```ini
+   BACKEND_REPO=owner/name
+   BACKEND_DIR=../backend-clone
+   ```
+
+   - The clone's `origin` is used as it is, and must be that repository on `github.com`: `git@github.com:owner/name.git`, `ssh://git@github.com/owner/name.git` or the HTTPS URL. A host alias from `~/.ssh/config` is not accepted.
+   - Check it with `git -C ../backend-clone ls-remote origin`. It must list `refs/heads/main` without asking for anything (load your key into the SSH agent if it asks for a passphrase). Then skip step 4.
+   - Use that clone for the seed only. Each seed command sets its `main` branch and files to what the **Backend** holds. It stops instead if the clone has uncommitted changes, or commits that were never pushed.
+   - The seed's commits there carry the `user.name` and `user.email` git uses in the repository folder (its own setting, else your global one).
+
+4. Check that your git login reaches it. A sign-in window may open; the command must list `refs/heads/main`:
 
    ```powershell
    git ls-remote https://github.com/OWNER/NAME.git
    ```
 
-4. Run the seed. Before the first progress line it must say `Merged N IPA records from the Backend (now M).` If it says `Could not merge`, or that the **Backend** has no IPA records yet, stop it with Ctrl+C and fix that first, or it may read everything again.
+5. Run the seed. Before the first progress line it must say `Merged N IPA records from the Backend (now M).` If it says `Could not merge`, or that the **Backend** has no IPA records yet, stop it with Ctrl+C and fix that first, or it may read everything again.
 
    ```powershell
    npm run seed
@@ -159,7 +185,7 @@ In PowerShell, replace `OWNER/NAME` with the **Backend** repository (the value o
 
    It saves after every IPA, so after any interruption run the same command again.
 
-5. Upload the results when it ends with nothing left to read:
+6. Upload the results when it ends with nothing left to read:
 
    ```powershell
    npm run seed:upload
@@ -176,9 +202,13 @@ What the upload can say, and what to do:
 | Message | Do this |
 |---|---|
 | `BACKEND_REPO is not set`, or `must be owner/name` | Repeat step 2. |
-| `git clone …` or `git fetch …` failed | Repeat step 3; check the network and the login. |
+| `git clone …` or `git fetch …` failed | Repeat step 4 (with `BACKEND_DIR`, the check in step 3); check the network and the login. |
 | `Could not push the state` | Check that your login can write to the **Backend**, then run the upload again. |
 | `is a clone of another repository` | `BACKEND_REPO` changed: delete `.cache\backend`. |
+| `BACKEND_DIR names a folder that does not exist`, or `is not a git clone` | Correct the path in `.env`; it starts at the repository folder. |
+| `BACKEND_DIR is not a clone of the repository BACKEND_REPO names` | Point it at your clone of the **Backend**, and check its `git -C ../backend-clone remote -v`. |
+| `BACKEND_DIR has uncommitted changes` | Commit and push yours, or discard them with `git -C ../backend-clone reset --hard` and `git -C ../backend-clone clean -fd`. If an upload was stopped half way they are its own: discard them, what it read is still in `.cache/_state/`. |
+| `BACKEND_DIR has commits that were never pushed` | Push them, or drop them with `git -C ../backend-clone reset --hard origin/main`. |
 | `IPAs were never attempted` | Run `npm run seed` again, or use `--force`. In a split seed, give both commands the same `--part`. |
 | `--part must be i/n` | Give this computer's number and the number of computers, such as `--part 1/2`. |
 | `npm kept --part for itself` | The `--` was lost. Run `node src/cli.js seed --part 1/2` (or `seed-upload`) instead. |
@@ -187,11 +217,11 @@ What the upload can say, and what to do:
 
 #### Splitting the seed across two computers
 
-Two computers on different networks can each read half, so a long seed finishes about twice as fast. Call them computer 1 and computer 2. On **each**, do steps 1 to 3 above. Both must run the same version of the code, so on an existing clone run `git pull` on both before you start.
+Two computers on different networks can each read half, so a long seed finishes about twice as fast. Call them computer 1 and computer 2. On **each**, do steps 1 to 4 above. Both must run the same version of the code, so on an existing clone run `git pull` on both before you start.
 
 Each command takes this computer's number: `1/2` means computer 1 of 2.
 
-**Round 1.** The two computers can run at the same time. Before the first progress line each must say `Merged N IPA records from the Backend`, as in step 4.
+**Round 1.** The two computers can run at the same time. Before the first progress line each must say `Merged N IPA records from the Backend`, as in step 5.
 
 On computer 1:
 

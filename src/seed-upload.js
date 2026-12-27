@@ -1,9 +1,10 @@
 // The seed commands' side of the Backend (spec "Local seed run"): `seed-download` (and the start of every `seed`)
 // merges the Backend's state into the local state folder, `seed-upload` merges the local results into the Backend and
-// pushes. Both go through a clone of the Backend (.cache/backend) and move only the state files STATE_FILES names.
+// pushes. Both go through a clone of the Backend (.cache/backend, or the user's own one, BACKEND_DIR) and move only
+// the state files STATE_FILES names.
 import { existsSync, mkdirSync, readdirSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
-import { pullState, pushState } from './backend.js';
+import { pullState, pushState, restoreClone, checkOwnClone } from './backend.js';
 import { STATE_FILES, MERGE_RULES } from './state-files.js';
 import { readFacts, migrateFacts, legacyFileOf, FACTS_DIR } from './facts-store.js';
 import { neverAttempted, REGISTRY_FILE } from './pipeline.js';
@@ -56,10 +57,24 @@ function mergeStateFiles({ backendDir, stateDir, direction, target }) {
   }
 }
 
-/** Brings the clone up to date. A Backend still holding the old single facts file gets it moved into the folder. */
-function pullBackend({ backend, backendDir, env, timeoutMs, log }) {
-  pullState({ remoteURL: backend.url, dir: backendDir, env, timeoutMs });
-  migrateFacts(join(backendDir, FACTS_DIR), { log });
+/** Stops, before any network call, when the user's own clone (BACKEND_DIR) cannot be used (see `checkOwnClone`). */
+export function checkBackendDir({ backend, backendDir, env = {}, timeoutMs = BACKEND_TIMEOUT_MS }) {
+  unnamed(backend, () => {}, () => checkOwnClone({ dir: backendDir, remoteURL: backend.url, repo: backend.repo, env, timeoutMs }));
+}
+
+/**
+ * Brings the clone up to date and runs `work` on it. A Backend still holding the old single facts file gets it moved
+ * into the folder. A clone of the user's own is left holding only what was committed and pushed.
+ */
+function withBackendClone({ backend, backendDir, env, timeoutMs, log }, work) {
+  const own = backend.dir !== undefined;
+  pullState({ remoteURL: backend.url, dir: backendDir, env, timeoutMs, ...(own && { ownCloneOf: backend.repo }) });
+  try {
+    migrateFacts(join(backendDir, FACTS_DIR), { log });
+    return work();
+  } finally {
+    if (own) restoreClone({ dir: backendDir, env, timeoutMs });
+  }
 }
 
 /**
@@ -70,8 +85,7 @@ function pullBackend({ backend, backendDir, env, timeoutMs, log }) {
  * now holds.
  */
 export function seedDownload({ backend, backendDir, stateDir, log = () => {}, warn = log, env = {}, timeoutMs = BACKEND_TIMEOUT_MS }) {
-  return unnamed(backend, warn, (warning) => {
-    pullBackend({ backend, backendDir, env, timeoutMs, log: warning });
+  return unnamed(backend, warn, (warning) => withBackendClone({ backend, backendDir, env, timeoutMs, log: warning }, () => {
     const published = readFacts(join(backendDir, FACTS_DIR));
     mkdirSync(stateDir, { recursive: true });
     const store = join(stateDir, FACTS_DIR);
@@ -80,7 +94,7 @@ export function seedDownload({ backend, backendDir, stateDir, log = () => {}, wa
     const records = readFacts(store).size;
     if (published.size) log(`Merged ${published.size} IPA records from the Backend (now ${records}).`);
     return { downloaded: published.size, records };
-  });
+  }));
 }
 
 /**
@@ -124,8 +138,7 @@ export function seedUpload({ backend, backendDir, stateDir, aggregateFile, exclu
       : `${missing} IPAs were never attempted. Run "npm run seed" again to finish (after a split seed, give the upload the same --part), or pass --force to upload anyway.`);
   }
 
-  return unnamed(backend, log, (message) => {
-    pullBackend({ backend, backendDir, env, timeoutMs, log: message });
+  return unnamed(backend, log, (message) => withBackendClone({ backend, backendDir, env, timeoutMs, log: message }, () => {
     if (!existsSync(join(backendDir, REGISTRY_FILE))) {
       throw new SeedUploadError(`The Backend has no ${REGISTRY_FILE}, so it has not been filled from the publish branch yet (or BACKEND_REPO names another repository). Nothing was uploaded.`);
     }
@@ -133,5 +146,5 @@ export function seedUpload({ backend, backendDir, stateDir, aggregateFile, exclu
     const records = readFacts(join(backendDir, FACTS_DIR)).size;
     const { pushed } = pushState({ dir: backendDir, message: `Upload seed IPA facts (${records} IPAs)`, log: message, env, timeoutMs });
     return { records, pushed };
-  });
+  }));
 }
