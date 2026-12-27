@@ -27,7 +27,7 @@ Written 2026-12-22 (from contributed-sources, drafted the same day in a grilling
 | 2 | Contributions arrive as GitHub issues and pull requests. Contributors never write to `.scratch/`. |
 | 3 | Three kinds of pull request: **add a feed** (one line in `feeds.json`), **add to a Wanted List**, and **code**. Nothing else adds a **Source**. (Roadmap 1, 2, 5.) |
 | 4 | A contributed **Source** is always an AltStore-format JSON feed. Scraping, hosting and keeping it working is the feed owner's job, never this repository's. (Roadmap 1.) |
-| 5 | A feed is public (`"<slug>": "<feed URL>"` in `feeds.json`) or private (`"<slug>": "private"`, its URL shared with the maintainer only and kept in the **Backend**'s `bridges.json`). A contributor never sees or edits `bridges.json`. (Roadmap 2.) |
+| 5 | A feed is public (`"<slug>": "<feed URL>"` in `feeds.json`) or private (`"<slug>": "private"`, its URL sent to the maintainer by email, to the address on the maintainer's GitHub profile, and kept in the **Backend**'s `bridges.json`). A contributor never sees or edits `bridges.json`. (Roadmap 2.) |
 | 6 | The **Source**'s name, icon and website come from the feed itself. A new feed starts at the Standard **Trust Level**. Only the maintainer sets a **Trust Level**; a contributor may suggest one, with evidence. (Roadmap 2.) |
 | 7 | Slugs follow the roadmap's slug rules (decision 3). `source:check` suggests one from the feed's `name`. The maintainer may change a slug in review; it is permanent once merged. |
 | 8 | **Wanted Lists** record what has no feed: `wanted/github.json`, `wanted/telegram.json`, `wanted/websites.json`. Anyone may add to them by pull request. This repository never fetches them; a test checks only their format. A **Bridge** someone builds for an entry is submitted as a feed, like any other. (Roadmap 5, 6.) |
@@ -57,7 +57,7 @@ Written 2026-12-22 (from contributed-sources, drafted the same day in a grilling
 - What this project is, and that every IPA comes from third-party feeds: nothing is hosted here.
 - Ways to help: report a bug, suggest a feature, fix the code, add a feed, add to a **Wanted List**, build a **Bridge**, fix a **Source**, suggest a **Trust Level**.
 - **Adding a feed**: one line in `feeds.json`, kept sorted by slug; the slug rules; what the feed must be (AltStore-format JSON over HTTPS, readable without a login, a CAPTCHA or a link shortener); decisions 10, 11, 16 and 17; the check command. A private feed: send the URL to the maintainer instead of opening a pull request (how is unresolved, see Comments).
-- **Wanted Lists**: what each list holds and its format; that nothing on them is read here; that whoever builds a **Bridge** for an entry submits its feed like any feed, publicly or privately.
+- **Wanted Lists**: what each list holds and its format; that nothing on them is read here; that whoever builds a **Bridge** for an entry submits its feed like any feed, publicly or privately (by email to the address on the maintainer's GitHub profile).
 - **Trust Levels**: what each means, who sets them, how to suggest one.
 - **Owners**: proving ownership, asking for removal, asking for Verified.
 - **Code**: Node ≥ 22, `npm ci`, `npm test`; read `GLOSSARY.md`, `docs/design.md` and `.scratch/closed.md` first; update `docs/design.md` in the same change; no new npm package without a strong case; politeness to hosts; the boundary (no hosting, scraping or Telegram client).
@@ -158,4 +158,4 @@ Steps 03 (requested **Sources**), 04 (open feeds and **Bridges**) and 05 (open G
 - Dropped 03, 04 and 05 (roadmap 25); added 07, the **Wanted Lists** (roadmap 5).
 - `source:check` checks one feed against the slug rules and the feed format, reading only public data (roadmap 3, 7). "Not updated since" uses the last day a feed could be read, `304` included (roadmap 8).
 - Reviewer fixes: 01's acceptance no longer needs a pull request run or a YAML parser (agents never open pull requests; no new dependency); 01 waits for collect-step/02 because its guides describe `feeds.json`; 06 keeps its page change small, since the website work is on hold (roadmap 23).
-- Unresolved: how a contributor shares a private feed URL with the maintainer (email, a private form, GitHub's private reporting?). The guides need one answer before 01 lands.
+- Decided 2026-12-27: a private feed URL is sent by email to the address on the maintainer's GitHub profile. The guides point there and never write the address itself.

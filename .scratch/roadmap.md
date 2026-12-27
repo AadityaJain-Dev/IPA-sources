@@ -95,7 +95,6 @@ Everything below has no open blocker. Each item is one agent; check the shared-f
 
 **You (the maintainer):**
 - Create the `BACKEND_REPO` and `BACKEND_TOKEN` secrets (a fine-grained token for the **Backend** only, *Contents: Read and write*). Keep the **Backend** empty until private-state 06.
-- Decide how a contributor shares a private feed URL with you (contributing 01 needs one answer).
 - telegram-bridge 01 (`needs-info`): research the four decisions and how fastsign does it.
 - Later: private-state 06 (fill the **Backend**) and 08 (rewrite `publish` history), ipa-reread 17 (the re-read run), leave-aggregate-repo 04 (switch), moving the three Bridge specs to their own repositories, and the website redesign.
 
@@ -142,7 +141,7 @@ The maintainer's answers when every spec was triaged. Specs and tickets were rew
 
 **What this repository reads**
 1. Contributors submit only an AltStore-format JSON feed. Scraping, hosting and keeping it working is the feed owner's job. We check it and treat it exactly like the **Aggregate Repo**.
-2. Public feeds live in one `feeds.json` at the root: a map of **Source** slug → feed URL, sorted by slug. The **Source**'s name, icon and website come from the feed itself, and it starts at the Standard **Trust Level**. A feed shared privately is `"<slug>": "private"`, and its URL is in `bridges.json` in the **Backend**, under the same slug.
+2. Public feeds live in one `feeds.json` at the root: a map of **Source** slug → feed URL, sorted by slug. The **Source**'s name, icon and website come from the feed itself, and it starts at the Standard **Trust Level**. A feed shared privately is `"<slug>": "private"`, and its URL is in `bridges.json` in the **Backend**, under the same slug. Its owner sends the URL by email to the address on the maintainer's GitHub profile.
 3. Slug rules, checked by a test and by `source:check` with a suggested slug: lowercase letters, digits and single dashes, 3–40 characters; made from the feed's `name`; not only generic words (`repo`, `ipa`, `ipas`, `source`, `store`, `library`); unique across `sources.json` and `feeds.json`; `unclassified` and `github-*` reserved; a feed whose URL or AltStore `identifier` is already listed is refused; a **Source** the **Aggregate Repo** already carries keeps its existing slug; never renamed once published.
 4. A GitHub project that publishes its own source JSON is an ordinary feed. There is no GitHub-specific file.
 5. Three **Wanted Lists**, open to anyone's pull request and never fetched by this repository: `wanted/github.json` (`owner/repo`), `wanted/telegram.json` (channel handle, no link) and `wanted/websites.json` (written `www(dot)example(dot)com`, never a working link). A test checks only their format.
