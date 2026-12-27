@@ -1,6 +1,6 @@
 // Reads just enough of a zip (an IPA) to list its files and extract one small file,
 // working from byte ranges so the whole archive never has to be downloaded (ADR-0003).
-import { inflateRawSync } from 'node:zlib';
+import { constants, inflateRawSync } from 'node:zlib';
 
 export class ZipError extends Error {}
 
@@ -143,14 +143,65 @@ export function readLocalFile(buffer, entry, { maxBytes = 64 * 1024 * 1024 } = {
   const dataStart = 30 + buffer.readUInt16LE(26) + buffer.readUInt16LE(28);
   const needed = dataStart + entry.compressedSize;
   if (buffer.length < needed) throw new ZipNeedMoreError(`Need ${needed} bytes for ${entry.name}.`, needed);
-  const data = buffer.subarray(dataStart, needed);
-  if (entry.method === 0) return Buffer.from(data);
-  if (entry.method === 8) {
+  return inflateEntry(entry, buffer.subarray(dataStart, needed), { maxBytes });
+}
+
+/** What a single entry may unpack to, unless the caller says otherwise. */
+export const MAX_ENTRY_BYTES = 8 * 1024 * 1024;
+
+/** An entry name as an error message may show it: it is untrusted, so one line and not too long. */
+export function shownName(name) {
+  return name.slice(0, 200).replace(/[\u0000-\u001f\u007f-\u009f\u2028\u2029]/g, '?');
+}
+
+const OVERFLOW = 'ERR_BUFFER_TOO_LARGE';
+/** More than one more byte of a deflate stream can ever add to the output. */
+const ONE_BYTE_OUTPUT = 64 * 1024;
+
+/** The first `maxBytes` (at most) of a deflate stream that may be cut short. */
+function inflateStart(data, maxBytes) {
+  const inflate = (length, limit) => inflateRawSync(data.subarray(0, length), { finishFlush: constants.Z_SYNC_FLUSH, maxOutputLength: limit });
+  const overflows = (length) => {
     try {
-      return inflateRawSync(data, { maxOutputLength: maxBytes });
+      inflate(length, maxBytes);
+      return false;
     } catch (error) {
-      throw new ZipError(`Could not inflate ${entry.name}: ${error.message}`);
+      if (error.code !== OVERFLOW) throw error;
+      return true;
     }
+  };
+  if (!overflows(data.length)) return inflate(data.length, maxBytes);
+  // zlib gives nothing back once over the limit: find the shortest input that goes over, and cut its output.
+  let fits = 0;
+  let over = data.length;
+  while (over - fits > 1) {
+    const middle = Math.floor((fits + over) / 2);
+    if (overflows(middle)) over = middle;
+    else fits = middle;
   }
-  throw new ZipError(`Unsupported compression method ${entry.method} for ${entry.name}.`);
+  return Buffer.from(inflate(over, maxBytes + ONE_BYTE_OUTPUT).subarray(0, maxBytes));
+}
+
+/**
+ * The contents of one entry, from `bytes` that start at its data (what follows the data is ignored).
+ * Supports stored (0) and deflated (8). Without `partial` the result is the whole entry, at most `maxBytes`,
+ * or a ZipError. With `partial`, `bytes` may be cut short and the result is the start of the entry: what
+ * they hold, cut at `maxBytes`. Sizes in `entry` are untrusted: `maxBytes` is what limits the output.
+ */
+export function inflateEntry(entry, bytes, { maxBytes = MAX_ENTRY_BYTES, partial = false } = {}) {
+  const name = shownName(entry.name);
+  if (entry.method !== 0 && entry.method !== 8) throw new ZipError(`Unsupported compression method ${entry.method} for ${name}.`);
+  const data = bytes.subarray(0, entry.compressedSize);
+  if (!partial && data.length < entry.compressedSize) throw new ZipError(`${name} is cut short.`);
+  const tooBig = () => new ZipError(`${name} is more than ${maxBytes} bytes.`);
+  if (entry.method === 0) {
+    if (!partial && data.length > maxBytes) throw tooBig();
+    return Buffer.from(data.subarray(0, maxBytes));
+  }
+  try {
+    return partial ? inflateStart(data, maxBytes) : inflateRawSync(data, { maxOutputLength: maxBytes });
+  } catch (error) {
+    if (error.code === OVERFLOW) throw tooBig();
+    throw new ZipError(`Could not inflate ${name}: ${error.message}`);
+  }
 }

@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { findCentralDirectory, parseCentralDirectory, readLocalFile, localFileRange, ZipError, ZipNeedMoreError } from '../src/zip.js';
+import { findCentralDirectory, parseCentralDirectory, readLocalFile, localFileRange, inflateEntry, ZipError, ZipNeedMoreError } from '../src/zip.js';
+import { deflateRawSync } from 'node:zlib';
 import { buildZip } from './helpers/zip-builder.js';
 
 const files = [
@@ -68,4 +69,61 @@ test('rejects data without an end-of-central-directory record', () => {
 
 test('rejects a central directory with a bad signature', () => {
   assert.throws(() => parseCentralDirectory(Buffer.alloc(60)), /central directory/);
+});
+
+
+// Text that compresses, but not to almost nothing, so that a cut stream still holds something.
+const big = Buffer.from(Array.from({ length: 4000 }, (_, i) => `line ${i} ${(i * 7919) % 10007}`).join('\n'));
+const packed = deflateRawSync(big);
+const deflated = { name: 'big.txt', method: 8, compressedSize: packed.length };
+const stored = { name: 'big.bin', method: 0, compressedSize: big.length };
+const zipError = (pattern) => (error) => error instanceof ZipError && pattern.test(error.message);
+
+test('inflateEntry returns a stored entry as it is, and inflates a deflated one', () => {
+  const after = Buffer.from('the next local header');
+  assert.deepEqual(inflateEntry(stored, Buffer.concat([big, after]), { maxBytes: big.length }), big);
+  assert.deepEqual(inflateEntry(deflated, Buffer.concat([packed, after]), { maxBytes: big.length }), big);
+  assert.deepEqual(inflateEntry(deflated, packed, { maxBytes: big.length, partial: true }), big);
+});
+
+test('inflateEntry: a truncated deflate stream gives the bytes it has with partial, and fails without', () => {
+  const cut = packed.subarray(0, 1000);
+  const start = inflateEntry(deflated, cut, { maxBytes: big.length, partial: true });
+  assert.ok(start.length > 1000 && start.length < big.length);
+  assert.deepEqual(start, big.subarray(0, start.length));
+  assert.throws(() => inflateEntry(deflated, cut, { maxBytes: big.length }), zipError(/big\.txt is cut short/));
+  assert.throws(() => inflateEntry(stored, big.subarray(0, 1000), { maxBytes: big.length }), zipError(/big\.bin is cut short/));
+  assert.deepEqual(inflateEntry(stored, big.subarray(0, 1000), { maxBytes: big.length, partial: true }), big.subarray(0, 1000));
+  assert.equal(inflateEntry(deflated, Buffer.alloc(0), { maxBytes: 100, partial: true }).length, 0);
+});
+
+test('inflateEntry: output over maxBytes fails, or is cut at exactly maxBytes with partial', () => {
+  for (const [entry, bytes] of [[stored, big], [deflated, packed]]) {
+    assert.throws(() => inflateEntry(entry, bytes, { maxBytes: 5000 }), zipError(/more than 5000 bytes/));
+    for (const maxBytes of [1, 5000, big.length - 1]) {
+      assert.deepEqual(inflateEntry(entry, bytes, { maxBytes, partial: true }), big.subarray(0, maxBytes));
+    }
+  }
+  // Very compressible data: one byte of input makes hundreds of bytes of output.
+  const zeros = deflateRawSync(Buffer.alloc(10_000_000));
+  const entry = { name: 'zeros', method: 8, compressedSize: zeros.length };
+  assert.deepEqual(inflateEntry(entry, zeros, { maxBytes: 100_000, partial: true }), Buffer.alloc(100_000));
+});
+
+test('inflateEntry: without maxBytes there is still a cap', () => {
+  const zeros = deflateRawSync(Buffer.alloc(9 * 1024 * 1024));
+  assert.throws(() => inflateEntry({ name: 'z', method: 8, compressedSize: zeros.length }, zeros), zipError(/more than 8388608 bytes/));
+});
+
+test('inflateEntry: damaged data and other compressions fail with a clear error that quotes no content', () => {
+  const secret = Buffer.from('secret@example.com '.repeat(50));
+  for (const partial of [false, true]) {
+    assert.throws(() => inflateEntry({ name: 'a', method: 8, compressedSize: secret.length }, secret, { maxBytes: 100, partial }),
+      (error) => zipError(/Could not inflate a/)(error) && !error.message.includes('secret'));
+    assert.throws(() => inflateEntry({ name: 'a', method: 14, compressedSize: 4 }, secret, { maxBytes: 100, partial }), zipError(/Unsupported compression method 14/));
+  }
+  // A name is untrusted too: it cannot add lines to a report, or fill it.
+  const hostile = `a\n# heading${'x'.repeat(1000)}`;
+  assert.throws(() => inflateEntry({ name: hostile, method: 14, compressedSize: 0 }, secret, { maxBytes: 100 }),
+    (error) => !error.message.includes('\n') && error.message.length < 300);
 });
