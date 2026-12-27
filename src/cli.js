@@ -9,6 +9,7 @@ import { runBuild, runSeed, progressLine } from './pipeline.js';
 import { renderSeedReport } from './site.js';
 import { seedUpload, seedDownload, mergePublishFacts } from './seed-upload.js';
 import { runTokenCheck } from './token-log.js';
+import { pushState } from './backend.js';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const CACHE = join(ROOT, '.cache');
@@ -28,6 +29,7 @@ Commands:
                 a line when it changed (used by the hourly token-monitor workflow).
   seed-download Merge the publish branch's seed results into .cache/_state/, to continue
                 a seed on another computer. "seed" does this by itself; this command only merges.
+  state-push    Commit and push the state files of a state folder that is a git clone.
 
 build options:
   --out <dir>             Publish work folder (default: publish)
@@ -49,6 +51,10 @@ The seed writes its report to .cache/seed-report.md. seed-upload and seed-downlo
 
 seed-upload options:
   --force                 Upload even though some IPAs were never attempted
+
+state-push options:
+  --state <dir>           The state folder, a git clone (required)
+  --message <text>        Commit message (default: Update state)
 
 token-check options:
   --log-dir <dir>         Folder holding token-log.jsonl (required)
@@ -178,6 +184,14 @@ const COMMANDS = {
       logDir: resolve(values['log-dir']), fetch, url: config.aggregateURL, userAgent: config.ipaReads.userAgent, now: now(),
     });
     out(summary);
+    return 0;
+  },
+
+  async 'state-push'(args, { out, err }) {
+    const { values } = parseArgs({ args, options: { state: { type: 'string' }, message: { type: 'string', default: 'Update state' } } });
+    if (!values.state) throw new Error('--state is required.');
+    const { pushed } = pushState({ dir: values.state, message: values.message, log: (m) => err(m) });
+    out(pushed ? 'State pushed.' : 'Nothing to push.');
     return 0;
   },
 

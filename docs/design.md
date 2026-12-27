@@ -340,6 +340,17 @@ _state/hosts.json        hosts unreachable from GitHub Actions, with the date of
 - **AltStore**: only the real-ID **Variant** of each **App** installs. The others fail with "bundle ID does not match", and there is no setting to skip that check.
 - **Variant IDs** never change once published. A **Source**'s URL never changes unless `baseURL` changes (moving to a custom domain changes every URL; existing users must re-add). `baseURL` moved from `aadityajain-dev.github.io/IPA-sources` to `ipa-sources.aadityajain.dev` on 2026-12-22, the day the Sources first went live. `identifierPrefix` stays `io.github.aadityajain-dev.ipa-sources` for good.
 
+## State folder sync
+
+A state folder that is a git clone is kept in step with its remote by `backend.js`. The remote and its credentials come from the caller (a checkout made by the workflow, or the user's own git login). No workflow or seed command pulls one yet; the only command that uses it is `state-push`.
+
+- **Pull** clones or fetches, and makes the folder's state files the remote's. Other untracked files are left alone.
+- **Push** commits only paths in the state-file list, and only when something changed. `bridges.json` is never committed.
+- When the remote has moved on, or a push fails, the writer fetches and rebuilds its commit on the new tip, then tries again, up to 3 times. After that it fails loudly.
+- A file only one writer changed keeps that change, removals included. A file both changed is merged by its rule (see *Code and tests*).
+- **A pin is never changed under a writer.** If the `variants.json` merge would change a **Variant ID** or a real-ID choice this writer's registry holds (or give two new **Variants** one ID), nothing is pushed and the command fails, so the run stops before it publishes.
+- Each git call has a 30 s timeout. A token or `user:pass@` in a URL is replaced by `***` in logs and errors, and no state file's contents are ever logged.
+
 ## Workflow (`.github/workflows/publish.yml`)
 
 - Triggers: `schedule` daily at 03:00 UTC, and `workflow_dispatch`.
@@ -382,6 +393,7 @@ Watches the `<token>` in `fastsign.dev/d/<token>/<handle>/<file>` links, which c
 - `seed`: `--state <dir>` (default `.cache/_state`), `--aggregate <file>`, `--recheck-hosts`, `--no-download` (skip the merge of the publish branch's facts). The downloaded repo.json and `seed-report.md` go under `.cache/`. `seed-upload` and `seed-download` always use `.cache/_state`
 - `seed-upload`: `--force` uploads even when some IPAs were never attempted
 - `seed-download`: no options
+- `state-push`: `--state <dir>` (required), a state folder that is a git clone; `--message <text>` (default `Update state`). Commits the changed state files and pushes them (see *State folder sync*). Prints `State pushed.` or `Nothing to push.`; exit 1 when it cannot push.
 - `token-check`: `--log-dir <dir>` (required), the folder holding `token-log.jsonl`. Prints one line: `unchanged since <date>`, or `changed: <old> -> <new> after <n> min; old token answered <status>` (`changed: none -> <token>` on the first run; `old token answered no response` when the old-token request failed). Exit 0 for every outcome, including a failed old-token check; exit 1 when the current token cannot be read or `--log-dir` is missing.
 
 ## Config (`config.json` on `main`)
@@ -413,6 +425,17 @@ Watches the `<token>` in `fastsign.dev/d/<token>/<handle>/<file>` links, which c
   - the index page (its HTML, and filtering, sorting and the URL hash)
   - IPA inspector with backoff (network behind an injectable fetch)
   - token monitor: `token-probe.js` (reads the token, probes the old one, builds the log entry; fetch injected) and `token-log.js` (the log file and one check run)
+  - the state-file list and merge rules (`state-files.js`) and the git sync of a state folder (`backend.js`), tested against local bare repositories
+- **The state-file list** (`STATE_FILES` in `state-files.js`) names every state file with its merge rule and whether the seed commands move it. A new store is added there; a test fails when a rule has no implementation.
+
+  | Path | Merge rule | Seed commands |
+  |---|---|---|
+  | `ipa-facts.jsonl` | `facts`: by record, `pickRecord` for one both writers changed | download and upload |
+  | `variants.json` | `registry`: union by key; the pin already on the remote wins | neither |
+  | `hosts.json` | `ours`: the pushing writer's copy | neither |
+  | `avatars/` | `ours`, file by file | neither |
+  | `bridges.json` | `theirs`: edited by hand on the remote, never committed by a push | download only |
+
 - Tests run against a small hand-made `repo.json` fixture plus tiny zip and plist fixtures. Together they cover:
   - several **Sources** and an unknown origin
   - a **Variant** with a hidden "No Plugins" build
