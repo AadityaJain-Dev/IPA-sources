@@ -86,13 +86,13 @@ contributing 07 Wanted Lists (now) ─┬─> 01 guides (+ collect-step 02) ─�
 Everything below has no open blocker. Each item is one agent; check the shared-files table before running two agents on the same file.
 
 **Agents, Track B first:**
-- ipa-reread 18 (Facts Summary with the new facts) and 22 (split the seed across computers); then the maintainer runs 17 (the re-read)
+- none: Track B waits for the maintainer's re-read (ipa-reread 17)
 
 **Agents, Track A, when there is room:**
 - entry-archive 02, per-source-files 01, contributing 07
 
 **You (the maintainer):**
-- The seed now works through the **Backend** (`BACKEND_REPO` in `.env`); hold the re-read (ipa-reread 17) until 13–16 land.
+- Run the re-read (ipa-reread 17), split across two computers as the README says.
 - telegram-bridge 01 (`needs-info`): research the four decisions and how fastsign does it.
 - Later: private-state 08 (rewrite `publish` history), ipa-reread 17 (the re-read run), leave-aggregate-repo 04 (switch), moving the three Bridge specs to their own repositories, and the website redesign.
 
