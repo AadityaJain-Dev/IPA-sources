@@ -36,19 +36,21 @@ The daily run asks Apple's public lookup API about the real bundle IDs we know, 
 - **Storefronts.** `us`, then for what it lacks `cn`, `jp` and `kr`, in that order, in the same run. The other storefronts found too few apps to be worth asking.
 - **Which bundle IDs.** The real bundle IDs from the IPA facts only; never a derived **Variant ID** or the JSON's ID.
 - **Found apps are checked by `id`.** Once a record has a `trackId`, its later checks use the documented `id=` lookup in its storefront. `bundleId=` is used only for bundle IDs never found, so most traffic depends only on the documented API.
-- **What is kept**, per bundle ID: `trackId`, `trackName`, `artistName`, `artistId`, `sellerName`, `primaryGenreId`, `primaryGenreName`, `genreIds`, `version`, `minimumOsVersion`, `releaseDate`, `currentVersionReleaseDate`, `price`, `currency`, `averageUserRating`, `userRatingCount`, `contentAdvisoryRating`, `trackViewUrl`, `description`; plus the storefront it was found in, `checkedAt`, `firstFoundAt`, and `missingSince` for an app the store stops returning. Not kept: `releaseNotes`, artwork and screenshot URLs, and everything else.
+- **What is kept**, per bundle ID: `trackId`, `trackName`, `artistName`, `artistId`, `sellerName`, `primaryGenreId`, `primaryGenreName`, `genreIds`, `version`, `minimumOsVersion`, `releaseDate`, `currentVersionReleaseDate`, `price`, `currency`, `averageUserRating`, `userRatingCount`, `contentAdvisoryRating`, `trackViewUrl`, `description`, `screenshotUrls` (iPhone only); plus the storefront it was found in, `checkedAt`, `firstFoundAt`, and `missingSince` for an app the store stops returning. Not kept: `releaseNotes`, artwork URLs, iPad screenshot URLs, and everything else.
 - **Not found anywhere** is a record too (`missing`, with `checkedAt`), checked again monthly like the others: a sideload-only app can reach the App Store later.
 - **Politeness.** One request at a time to `itunes.apple.com`, at least 3.5 seconds apart (under Apple's 20 a minute), up to 200 IDs each. A failed request is retried once after 30 seconds; if it fails again, its records are left as they were and are due again next run.
 - **Failures never fail the run.** A failed or reshaped answer is logged in the run report (requests made, found, missing, failed), and yesterday's records stay.
-- **Nothing published.** The store lives in the **Backend** only. Genres for [source-categories 01](../source-categories/issues/01-category-in-source-files.md) are a separate decision, once the data is there.
+- **Published only through other steps.** The store lives in the **Backend**. Two steps use it in **Source Files**: [source-categories 01](../source-categories/issues/01-category-in-source-files.md) maps its genre to a `category`, and step 02 gives an app without screenshots Apple's iPhone screenshots.
+- **Screenshots, knowingly** (maintainer, 2026-12-28): they show the App Store app, not the tweaked build, and Apple's terms on the page cover app icons as "Promo Content" without naming screenshots. iPhone only, because AltStore and SideStore reject a whole **Source File** for an iPad screenshot without a size.
 
 ## Tickets
 
 | # | Ticket | Blocked by | Status |
 | --- | --- | --- | --- |
 | 01 | [The App Store lookup step](issues/01-lookup-step.md) | nothing | ready-for-agent |
+| 02 | [App Store screenshots in Source Files](issues/02-screenshots.md) | 01 | ready-for-agent |
 
 ## Not in scope
 
-- Showing any of it in a **Source File** or on the website. That is a later decision per feature.
+- Showing anything else from it (name, developer, description, ratings) in a **Source File** or on the website. That is a later decision per feature.
 - Downloading icons or screenshots from Apple.

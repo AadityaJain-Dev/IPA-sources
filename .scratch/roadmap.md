@@ -34,7 +34,8 @@ Two tracks run side by side and meet only at the shared files listed below. **Tr
 | [private-state](private-state/spec.md) | Move `_state` to the private **Backend**; the code stays public | nothing |
 | [ipa-reread](ipa-reread/spec.md) | Read every IPA once more for richer facts (tweak files, settings bundles, extension types, App Store details, icons, dates) and a shorter **Facts Summary** | nothing; its run (17) needs private-state 04 |
 | [app-store-lookup](app-store-lookup/spec.md) | Keep each App's App Store details (name, developer, genre, description, dates) from Apple's public lookup API, each app checked monthly; data only | nothing |
-| [source-categories](source-categories/spec.md) | One of the eight Store `category` values per app in **Source Files** (02, the site part, is on hold) | ipa-reread 11 |
+| [source-categories](source-categories/spec.md) | One of the eight Store `category` values per app in **Source Files** (02, the site part, is on hold) | app-store-lookup 01 |
+| [store-fields](store-fields/spec.md) | Tint colours from app icons, and a written description and tint for each **Source File** | shared-bundle-ids 01 |
 | [website-framework](website-framework/spec.md) | **On hold** (`needs-triage`): move the site to Astro with Svelte islands | the redesign discussion |
 | [website-features](website-features/spec.md) | **On hold** (`needs-triage`): app, tweak and developer pages, search, quality figures, "what's new" feed | the redesign discussion |
 
@@ -51,7 +52,9 @@ ipa-reread 04 ─┬─> 10 main program, 11 iTunesMetadata
 ipa-reread 20 maker patches: on hold (decision 29)
 ipa-reread 10, 11, 13–16 + private-state 04 ─> 17 re-read run (done)
 ipa-reread 01, 10, 13–15 ─> 18 Facts Summary with new facts
-ipa-reread 11 ─> source-categories 01
+app-store-lookup 01 ─┬─> source-categories 01
+                    └─> app-store-lookup 02 screenshots
+shared-bundle-ids 01 ─> store-fields 01 app tint ─> 02 Source description and tint
 ```
 
 ### Track A: collection (more feeds, and leaving the Aggregate Repo)
@@ -91,6 +94,7 @@ Everything below has no open blocker. Each item is one agent; check the shared-f
 
 **Agents, Track A, when there is room:**
 - entry-archive 02, per-source-files 01, contributing 07, ipa-reread 24, app-store-lookup 01
+- After app-store-lookup 01: source-categories 01 and app-store-lookup 02. After shared-bundle-ids 01: store-fields 01, then 02.
 - shared-bundle-ids 01 is built, on its own branch (2026-12-28)
 
 **You (the maintainer):**
@@ -104,11 +108,11 @@ Two agents editing the same file at the same time will conflict. Run these one a
 | File | Touched by |
 | --- | --- |
 | `src/cli.js` | private-state 05; ipa-reread 12; per-source-files 01; entry-archive 03 |
-| `src/pipeline.js` | ipa-reread 12; per-source-files 01; source-categories 01; entry-archive 02, 03; collect-step 03–05; feed-collector 02; leave-aggregate-repo 01, 02; contributing 06; shared-bundle-ids 01; app-store-lookup 01 |
+| `src/pipeline.js` | ipa-reread 12; per-source-files 01; source-categories 01; entry-archive 02, 03; collect-step 03–05; feed-collector 02; leave-aggregate-repo 01, 02; contributing 06; shared-bundle-ids 01; app-store-lookup 01; app-store-lookup 02 |
 | `src/collect.js` (new) | collect-step 03–05; feed-collector 02; leave-aggregate-repo 01 |
 | `src/state-files.js` | ipa-reread 21; private-state 07; ipa-reread 12–16; entry-archive 03; collect-step 05; feed-collector 04; leave-aggregate-repo 02 |
-| `src/source-file.js`, `src/summary-facts.js` | ipa-reread 01, 16, 18, 24; source-categories 01; shared-bundle-ids 01 |
-| `src/icon-pass.js` | shared-bundle-ids 01 |
+| `src/source-file.js`, `src/summary-facts.js` | ipa-reread 01, 16, 18, 24; source-categories 01; shared-bundle-ids 01; app-store-lookup 02; store-fields 01, 02 |
+| `src/icon-pass.js` | shared-bundle-ids 01; store-fields 01 |
 | `src/site.js` (report, `index.json`) | source-categories 01; collect-step 05; entry-archive 02; leave-aggregate-repo 02; contributing 06; shared-bundle-ids 01 |
 | `src/facts-store.js` | ipa-reread 04, 21; private-state 07 |
 | `src/zip.js`, `src/ipa-reader.js` | ipa-reread 04; `ipa-reader.js` also 10, 11 |

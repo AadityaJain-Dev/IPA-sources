@@ -18,7 +18,7 @@ Test-first. A step in the daily run, after the IPA facts are known, that keeps o
 
 - Tests, with a fake fetch, cover: a new bundle ID found in `us`; one found only in `jp`; one found nowhere (a `missing` record); a due record checked by `id`; a record under 30 days not asked; the per-run cap; a `502` retried once, then left unchanged; an answer missing `results`; a key outside the allowlist never stored; `missingSince` set and cleared.
 - A run whose every lookup fails still publishes, with the failure in the report.
-- Nothing in `site/` or any **Source File** changes.
+- Nothing in `site/` or any **Source File** changes (steps 02 and source-categories 01 publish from the store).
 
 Breaking for users: none. Nothing is published.
 
