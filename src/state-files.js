@@ -4,12 +4,27 @@
 // A merge rule takes paths: `base` (the copy the writer started from), `ours` (the writer's copy), `theirs` (the
 // remote's copy) and `out`, where it writes the result. A path with no file means "no file". With no `base`, the
 // writers' copies are simply combined. State is internal: no rule logs a file or puts its contents in an error.
-import { copyFileSync, existsSync, rmSync } from 'node:fs';
+import { copyFileSync, existsSync, readFileSync, rmSync } from 'node:fs';
+import { basename, dirname, join } from 'node:path';
 import { isDeepStrictEqual } from 'node:util';
 import { readFactsFile, compactFactsFile, pickRecord, FactsMap, FACTS_DIR, ARCHIVE_DIR, LEGACY_FACTS_FILE } from './facts-store.js';
 import { loadRegistry, saveRegistry } from './variants.js';
+import { readPassStore, writePassStore, pickPassRecord, isJSONStore } from './pass-store.js';
+import { readArchiveFile, writeArchiveFile, mergeArchives, ENTRY_ARCHIVE_DIR } from './entry-archive.js';
 
 export class PinConflictError extends Error {}
+
+const BOTH_WAYS = Object.freeze({ download: true, upload: true });
+
+/**
+ * The rows of one pass store (src/passes.js), e.g. 'tweak-files.jsonl'. With `folder`, the pass also keeps files in
+ * the folder named after the store ('app-icons.json' → 'app-icons/'); each record names its own in `file`. The folder
+ * comes first, so that it is merged while both copies of the index are still as their writers left them.
+ */
+export function passStoreRows(path, { folder = false } = {}) {
+  const store = { path, rule: 'newer', seed: BOTH_WAYS };
+  return folder ? [{ path: `${path.replace(/\.jsonl?$/, '')}/`, rule: 'follows', index: path, seed: BOTH_WAYS }, store] : [store];
+}
 
 /** `path` ending in `/` is a folder, merged file by file. `seed`: whether `seed` commands bring it down and send it up. */
 export const STATE_FILES = Object.freeze([
@@ -18,11 +33,14 @@ export const STATE_FILES = Object.freeze([
   { path: LEGACY_FACTS_FILE, rule: 'retired', seed: { download: false, upload: false } },
   { path: `${ARCHIVE_DIR}/`, rule: 'facts', seed: { download: true, upload: true } },
   { path: 'variants.json', rule: 'registry', seed: { download: false, upload: false } },
+  // The Entry archive, not the facts archive above. The seed inspects its Entries' IPAs, so it travels like the facts.
+  { path: `${ENTRY_ARCHIVE_DIR}/`, rule: 'entries', seed: { download: true, upload: true } },
   // hosts.json and avatars describe the network GitHub Actions runs on, so they never reach a local machine.
   { path: 'hosts.json', rule: 'ours', seed: { download: false, upload: false } },
   { path: 'avatars/', rule: 'ours', seed: { download: false, upload: false } },
   // Edited by hand on the remote; the build only reads it.
   { path: 'bridges.json', rule: 'theirs', seed: { download: true, upload: false } },
+  // One `...passStoreRows(…)` per pass, added by the step that builds it.
 ]);
 
 function copyOrRemove(from, to) {
@@ -50,6 +68,12 @@ function mergeFactsFiles({ base, ours, theirs, out }) {
     if (record) merged.set(record.url, record);
   }
   compactFactsFile(out, merged);
+}
+
+/** The union of both copies: the Entry archive never loses a line. `ours` wins a tie, but not on `sourceSlug`. */
+function mergeEntryFiles({ ours, theirs, out }) {
+  const [o, t] = [ours, theirs].map((path) => readArchiveFile(path ?? ''));
+  writeArchiveFile(out, mergeArchives(t, o));
 }
 
 function readRegistry(path) {
@@ -111,8 +135,45 @@ function mergeRegistries({ base, ours, theirs, out }) {
   saveRegistry(out, merged);
 }
 
+/** Union by key; of a record both writers changed, `pickPassRecord` keeps one (the newer read). */
+function mergePassStores({ base, ours, theirs, out }) {
+  const [b, o, t] = [base, ours, theirs].map((path) => readPassStore(path ?? ''));
+  const merged = new Map();
+  for (const key of new Set([...o.keys(), ...t.keys()])) {
+    const record = threeWay(b.get(key), o.get(key), t.get(key), (mine, remote) => (mine && remote ? pickPassRecord(remote, mine) : mine ?? remote));
+    if (record) merged.set(key, record);
+  }
+  const json = [ours, theirs, base].some((path) => path && existsSync(path) && isJSONStore(readFileSync(path, 'utf8')));
+  writePassStore(out, merged, { json });
+}
+
+/** The index of the folder that holds `path`: the file named after the folder, beside it. */
+function indexBeside(path) {
+  const folder = dirname(path);
+  const json = join(dirname(folder), `${basename(folder)}.json`);
+  return existsSync(json) ? json : `${json}l`;
+}
+
+/**
+ * One file of a pass's folder: with two copies, the one whose index record naming it was read later. `name` and
+ * `indexes` are for copies that do not lie in their folder, as during a push.
+ */
+function followIndex({ ours, theirs, out, name = basename(out), indexes }) {
+  const [mine, remote] = [ours, theirs].map((path) => (path && existsSync(path) ? path : null));
+  if (!mine || !remote) return copyOrRemove(mine ?? remote ?? '', out);
+  const [ourRecord, theirRecord] = [indexes?.ours ?? indexBeside(mine), indexes?.theirs ?? indexBeside(remote)].map((path) =>
+    [...readPassStore(path ?? '').values()].find((record) => record.file === name));
+  const oursWins = ourRecord && (!theirRecord || pickPassRecord(theirRecord, ourRecord) === ourRecord);
+  // `out` may be one of the copies.
+  const from = oursWins ? mine : remote;
+  if (from !== out) copyFileSync(from, out);
+}
+
 export const MERGE_RULES = Object.freeze({
   facts: mergeFactsFiles,
+  newer: mergePassStores,
+  follows: followIndex,
+  entries: mergeEntryFiles,
   registry: mergeRegistries,
   ours: ({ ours, out }) => copyOrRemove(ours ?? '', out),
   theirs: ({ theirs, out }) => copyOrRemove(theirs ?? '', out),

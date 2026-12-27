@@ -38,7 +38,7 @@ The code stays public, so people can see what the site does and trust it. The in
   | `hosts.json` | build (Actions) | ours wins | never |
   | `avatars/` | build (Actions) | ours wins | never |
   | `bridges.json` | the maintainer, by hand | theirs wins (the build never writes it) | download only, so a local seed reads private feeds; never uploaded |
-  | pass stores ([ipa-reread/12](../ipa-reread/issues/12-pass-runner.md)) | build, seed | union by key, newer `checkedAt` wins | yes |
+  | pass stores (ipa-reread/12, done) | build, seed | union by key, newer `checkedAt` wins | yes |
   | `ipa-facts-archive/` (step 07, 16 files like the store) | build | by record, `pickRecord` | yes |
   | `entries.jsonl` ([entry-archive/03](../entry-archive/issues/03-archive-seed-commands.md)) | build | as that spec says | yes |
 

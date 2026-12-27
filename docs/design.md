@@ -10,6 +10,7 @@ It must work in every common **Store**: AltStore, SideStore, Feather, Ksign, Bar
 
 ## Non-goals (decided)
 
+- **Entries** come only from the **Aggregate Repo** and AltStore-format feeds (decided 2026-12-27, [ADR-0004](adr/0004-read-only-json.md)). This repository never hosts an IPA, scrapes a website, reads GitHub releases or runs a Telegram client. Feeds are not read yet.
 - No filtering by age, by iOS version (no floor and no ceiling) or by device. Everything is kept.
 - No per-device **Source Files** for now: rejected, see [closed](../.scratch/closed.md).
 - No change to BariStore: rejected, see [closed](../.scratch/closed.md).
@@ -31,7 +32,7 @@ It must work in every common **Store**: AltStore, SideStore, Feather, Ksign, Bar
    - Drop the top-level `news` (a cert-seller ad).
    - Drop **Entries** whose **Download Origin** is in `excludedOrigins` (see *Sources*).
 4. **Classify** each **Entry** into a **Source** by its **Download Origin** (see *Sources*).
-5. **Inspect IPAs** that have no saved facts yet, within this run's budget (see *IPA inspection*).
+5. **Inspect IPAs** that have no saved facts yet, within this run's budget, then run the **passes** over what they hold (see *IPA inspection*).
 6. **Group** each **Source**'s **Entries** into **Apps** (by real bundle ID), then into **Variants** (by **Fingerprint**), and give each **Variant** its **Variant ID** (see *Variants*).
 7. **Build** each **Source File** (see *Source File format*), plus `index.json`, `index.html` and the run report.
 8. **Save** the state to the **Backend**, then **publish** to the `publish` branch: commit only if something changed, keeping history.
@@ -64,6 +65,41 @@ It must work in every common **Store**: AltStore, SideStore, Feather, Ksign, Bar
 - Hosts that serve one developer's own builds got hand-written `website` **Sources** on 2026-12-22: SideStore Connect, PokeMMO, Hot Tub, Madari Media, Libretro, ScummVM, unc0ver, crystall1ne.dev and MeloNX. AltStore's old file server `f000.backblazeb2.com` joined the AltStore **Source**; the rule covers the whole host, so other files uploaded there would join it too.
 - **Entries** that match no rule and are not on GitHub go to the **Unclassified** **Source File** (slug `unclassified`): on 2026-12-22, 18 **Entries** on shared hosts (catbox, Dropbox, SharePoint, archive.org, ipaspot…), where the host can't tell who uploaded a file and `developerName` often names the original author ("Supercell" on hacked Brawl Stars builds). Their **Download Origins** are listed in the report and do **not** fail the run.
 - **Excluded origins**: `excludedOrigins` in `config.json` lists **Download Origins** that are not published at all, not even as **Unclassified**, and whose IPAs are not read. Today that is `host:fastsign.dev`, the aggregator's own app. It was published as the `fastsign` **Source** until 2026-12-22 and was removed to keep the aggregator's branding out of the output. This is a deliberate, one-off exception to "a published identity never changes" and to "no filtering": anyone who had added `sources/fastsign.json` stops getting updates.
+
+## Feeds
+
+Contributors add an AltStore-format feed with one line in **`feeds.json`** on `main`, by pull request. **Nothing reads the feeds yet**: the build neither loads the file nor fetches from it, so only the tests check it.
+
+```json
+{
+  "apptesters-ipa-repo": "https://repository.apptesters.org/",
+  "some-bridge": "private"
+}
+```
+
+- An object of **Source** slug → value, sorted by slug in plain character order (`-` before digits, digits before letters). It starts as `{}`.
+- A value is an HTTPS feed URL, or `"private"` when the URL is kept in `bridges.json` in the **Backend**, under the same slug (see *The state, in the Backend*). A private URL never appears in this repository, the report, logs or `index.json`.
+- A slug that `sources.json` already has means "this feed is read for that **Source**". A **Source** the **Aggregate Repo** already carries keeps its existing slug.
+- A slug is part of a published URL, so it is never renamed once published.
+
+`loadFeeds` (`src/feeds.js`) reads the file and refuses it with a message naming the line and the slug. It refuses:
+
+- broken JSON, or anything but an object
+- a slug listed twice (found in the raw text, because `JSON.parse` keeps only one of two equal keys)
+- keys out of slug order
+- a value that is neither an HTTPS URL nor `"private"`
+- the same URL twice, or the **Aggregate Repo**'s URL (both compared as parsed URLs without their fragment)
+- a slug that breaks a slug rule
+
+**Slug rules** (`checkSlug`), for the ones a file can show:
+
+- lowercase letters, digits and single dashes, 3 to 40 characters
+- not only the generic words `repo`, `ipa`, `ipas`, `source`, `store` and `library` (`repo-ipa` is refused, `owo-source` is fine)
+- `unclassified` and anything starting with `github-` are reserved, so a feed never takes a slug the build makes
+
+`suggestSlug(name)` makes a slug from a feed's `name`: accents folded, apostrophes dropped, other characters turned into dashes, then cut at a dash to 40 characters ("Blatant's IPA Library" → `blatants-ipa-library`). It gives nothing when no slug passing the rules is left. `duplicateIdentifiers` finds the feeds whose AltStore `identifier` repeats an earlier one in slug order, for when the feeds are read.
+
+The other rules need the feed itself or the published files, so `source:check` will check them ([.scratch/contributing](../.scratch/contributing/spec.md), not built yet): that the slug was made from the feed's `name`; that a slug shared with `sources.json` really is that **Source**; that its `identifier` is not already listed; and that no published slug was renamed.
 
 ## Trust Levels
 
@@ -186,6 +222,35 @@ A build counts as verified only when its Info.plist was read (the IPA gave a bun
 - Offsets and sizes from the zip are checked against the file size and the caps. A header for another file is never used, and one a little after its recorded offset is found, as for Info.plist. Its name matches as UTF-8 or latin1, because macOS zips hold UTF-8 names without the UTF-8 flag.
 - A bad entry is a file error whose message never quotes file contents. Requests use the same fetch and User-Agent as the rest of the read and report host trouble the same way, so per-host queues and backoff apply.
 
+### Passes
+
+Some things are shared by many IPAs: a tweak's library, a settings bundle, an app's extensions and icon. A **pass** reads each distinct one once, by its key, not once per IPA. The passes run one after another, after the IPA reads, in `build` and `seed` (`src/passes.js`). No pass is built yet; [.scratch/ipa-reread](../.scratch/ipa-reread/spec.md) 13–16 add one each to `PASSES` in `pipeline.js`.
+
+A pass declares:
+
+| Part | What it is |
+|---|---|
+| `name` | Its budget, `passes.<name>.maxPerRun` in `config.json`, and its name in logs and reports |
+| `store` | Its file in the state folder, `.jsonl` or `.json` (see *Pass stores*) |
+| `keys(builds)` | What there is to read. `builds` are the download URLs of every published **Entry** whose IPA has an `ok` record, newest first, each with that record. It returns `{ key, url, … }` for every place a key can be read from, the best first |
+| `stale(record, item)` | Optional: true when a key that has a record must be read again |
+| `read(item, helpers)` | The record's data. `helpers` give a file by its path inside the app folder (`readFile`), the opened IPA, its app folder and the state folder |
+
+- **Which keys.** Keys with no record first (newest **Entry** first), then due retries, then stale records, then due weekly rechecks. A key with an `ok` record that is not stale is done, so a re-run resumes.
+- **Which IPA.** A key is read from its first place. After a failure the next try uses the next place (of at most 8), so a dead link does not block a key that other IPAs hold. Places on an unreachable host are left out; a key with no other is held back.
+- **Requests.** An IPA is opened once for all the keys read from it in a pass (see *Single files*). A file that cannot be opened fails all of them without a second request.
+- **Budget.** `build` reads at most `maxPerRun` keys per pass per run; `seed` has no budget, as for IPAs. A pass without a budget in the config stops the run.
+- **Politeness.** The passes use the queues, concurrency, delay, backoff, unreachable hosts, offline stop and graceful stop of the IPA reads, and the same state of each host in one run, so a pause or a skipped host carries over. Each key counts as one request for the delay between requests. When the IPA reads stopped early, no pass runs; when a pass stops early, no later one does. An interrupted `build` writes no site.
+- **Failures** follow the IPA reads (see *Failure handling*): retried after 1 and 2 days, then `unreadable` and rechecked weekly. When a stale record cannot be read again, its data stays and only its next try is put off the same way.
+
+#### Pass stores
+
+One record per key: `{ "key": …, "status": "ok", "checkedAt": …, <the pass's data> }`. `checkedAt` is the time of the read. A failed key has `status`, `reason`, `tries`, `lastTriedAt`, `nextTryAt`, the `url` tried and `checkedAt`.
+
+- A `.jsonl` store is one record per line; a `.json` store is one object keyed by key. Both are sorted by key.
+- Records are appended as they are read, so a crash loses at most one, and the file is compacted at the end of the pass. A `.json` file cannot be appended to, so its new records go to `<file>.journal` first; whatever a crashed run left there is read with the store and folded in at the next open.
+- Nothing removes a record.
+
 ### Budget and politeness
 
 - `ipaReads.maxPerRun`: 1,000 on GitHub Actions; no limit for the local seed run.
@@ -196,6 +261,7 @@ A build counts as verified only when its Info.plist was read (the IPA gave a bun
   - A 403, 429 or 503 pauses the host and `get` then asks again. Any other answer is returned as it is. A host that is skipped, unreachable or cut off by the offline stop is an error.
   - A `label` stands for the URL and host in every log line and error, for a feed whose address is private.
 - An **Entry** whose IPA has not been read yet is published as **unverified** (see *Variants*).
+- The passes have their own budgets and follow the same rules (see *Passes*).
 
 ### Failure handling (local seed run and Actions alike)
 
@@ -211,13 +277,13 @@ A build counts as verified only when its Info.plist was read (the IPA gave a bun
 | An archived IPA is published again | `build` and `seed` move its record back to the facts store before they choose what to read, so it is not downloaded again. |
 | Crash mid-write | During a run the facts store is append-only: one JSON line per result, written right away to its file. An unparseable last line is ignored on the next start. At the end of each run (and in `seed:upload`) it is compacted: the latest record per URL is kept and each file's lines are sorted by URL, so git stores only small daily differences. |
 
-Re-running the same command resumes: URLs already `ok`, and `unreadable` ones not yet due for their weekly recheck, are skipped. The one exception is that `seed` reads `ok` records below the current **Facts version** again. Work order: never-tried URLs, then due retries, then upgrades (`seed` only), then due rechecks. A live progress line shows: done / total · failed · paused hosts · estimated time left.
+Re-running the same command resumes: URLs already `ok`, and `unreadable` ones not yet due for their weekly recheck, are skipped. The one exception is that `seed` reads `ok` records below the current **Facts version** again. Work order: never-tried URLs, then due retries, then upgrades (`seed` only), then due rechecks. A live progress line shows: done / total · failed · paused hosts · estimated time left, under "IPA reads" or the pass's name.
 
 ### Local seed run
 
-- `npm run seed`: inspects every IPA with no per-run limit, including each `ok` one below the current **Facts version**. An IPA in the local facts archive is moved back to the store instead of read. An old record stays in use until the new one replaces it, so a re-read stopped half way loses nothing. The first one (2026-12-21/22) took about 9 hours across two computers, at about 100 GitHub reads a minute; its results are in [docs/aggregate-repo.md](aggregate-repo.md). It writes the facts store and `hosts.json` under `.cache/_state/` (gitignored), and at the end of every run `.cache/seed-report.md`: this run's counts, where every IPA stands (ok, damaged, failed, unreadable, never tried), how many `ok` records are still below the current **Facts version**, a per-host table of what is left (those included), unreachable hosts, upgrades that failed this run, and every failed or unreadable IPA with its reason.
+- `npm run seed`: inspects every IPA with no per-run limit, including each `ok` one below the current **Facts version**, then runs every pass with no limit (see *Passes*). An IPA in the local facts archive is moved back to the store instead of read. An old record stays in use until the new one replaces it, so a re-read stopped half way loses nothing. The first one (2026-12-21/22) took about 9 hours across two computers, at about 100 GitHub reads a minute; its results are in [docs/aggregate-repo.md](aggregate-repo.md). It writes the facts store and `hosts.json` under `.cache/_state/` (gitignored), and at the end of every run `.cache/seed-report.md`: this run's counts, where every IPA stands (ok, damaged, failed, unreadable, never tried), how many `ok` records are still below the current **Facts version**, a per-host table of what is left (those included), one line of counts per pass, unreachable hosts, upgrades that failed this run, and every failed or unreadable IPA with its reason.
 - **Which Backend.** The seed commands read its `owner/name` from `BACKEND_REPO`, in the environment or else in a gitignored `.env` in the repository folder (the environment wins). It is checked like a config value: missing, or not `owner/name`, stops the command before any git call with a message that does not repeat the value. The name is never written into `config.json`, a log line or a report: it is taken out of git's own error messages too. The remote is `https://github.com/<BACKEND_REPO>.git`, reached with the user's own git login.
-- The commands keep a clone of the **Backend** in `.cache/backend` (see *State folder sync*) and move state between it and `.cache/_state`. Which files move, and how two copies are merged, comes from the state-file list (see *Code and tests*): today the facts store and its archive go both ways and `bridges.json` only comes down, so a local seed can read private feeds. `hosts.json`, the avatars and `variants.json` are never copied into `.cache/_state` or out of it (the clone, being a full one, holds them).
+- The commands keep a clone of the **Backend** in `.cache/backend` (see *State folder sync*) and move state between it and `.cache/_state`. Which files move, and how two copies are merged, comes from the state-file list (see *Code and tests*): today the facts store, its archive, the **Entry** archive and every pass store go both ways and `bridges.json` only comes down, so a local seed can read private feeds. `hosts.json`, the avatars and `variants.json` are never copied into `.cache/_state` or out of it (the clone, being a full one, holds them).
 - When two facts records meet, an `ok` one wins; between two `ok` records the higher **Facts version**, then the newer read; otherwise the newer attempt. Records that share a **Facts key** are combined. Of two records of the same read, the **Backend**'s is kept, with the build's `missingSince`. A seed never prunes. A store still in its old single file, local or in the **Backend**, is moved into the folder.
 - `npm run seed:download`: merges the **Backend** into `.cache/_state` and pushes nothing. It says `Merged N IPA records from the Backend (now M).`, or that the **Backend** has no IPA records yet.
 - `npm run seed` does the same merge at the start of every run, so an IPA that the **Backend** already has a record for is read again only for a newer **Facts version** (or a due retry or recheck), and a seed continues on another computer after a fresh clone. If the **Backend** cannot be reached, the seed says so and continues from the local store (an empty store starts from scratch). `--no-download` skips the merge, needs no `BACKEND_REPO` and makes no git call; for a clean re-read, delete `.cache/_state/ipa-facts/` and pass `--no-download`.
@@ -403,6 +469,7 @@ wrangler.jsonc             the Worker config, copied from deploy/
   - the **Unclassified** count
   - the number of **Developer Sources**, and the ones new this run
   - IPAs failed or unreadable, retries and weekly rechecks due or waiting
+  - one line per pass, counts only: read, ok, failed, unreadable, left for later runs, waiting for a retry, held back, not read
   - IPAs never tried before this run, by host, with a warning when they are more than 3% of all IPA URLs (a host that changes its URLs, like the fastsign token, shows up here first)
   - facts records newly missing from the **Aggregate Repo**, back (and how many of those came from the archive), and archived after 30 days
   - unreachable hosts and their next check
@@ -426,9 +493,11 @@ The **Backend** is a private repository, on its `main` branch ([ADR-0005](adr/00
 - `ipa-facts/`: the facts store, 16 files of one line per download URL (see *Facts store files*)
 - `ipa-facts-archive/`: the facts archive, records no published **Entry** points to, in the same 16 files
 - `variants.json`: the **Variant** registry
+- `entry-archive/`: the **Entry** archive, every **Entry** ever collected, in 16 files (not the facts archive above; see *Code and tests*). Nothing writes it yet
 - `hosts.json`: hosts unreachable from GitHub Actions, with the date of their next check
 - `avatars/`: cached **Developer Source** avatars and `avatars.json`, their download dates
 - `bridges.json`: **Source** slug → URL of a feed shared privately, edited by hand (the build does not read it yet)
+- one store per pass, and for some a folder of files (see *Pass stores*)
 
 Nothing from it goes into a public output: the run summary and artifact keep counts, URLs and names, never state records.
 
@@ -507,6 +576,7 @@ The one setting kept out of it is `BACKEND_REPO`, which is secret (see *Local se
 - `offline`
 - `excludedOrigins`
 - `ignoredLibraries`, `makers`
+- `passes`: an object of `<name>: { "maxPerRun": n }`, the most keys a pass reads in one `build`, a whole number of 0 or more. Built in: `tweakFiles` 300, `settingsBundles` 300, `extensionTypes` 500, `appIcons` 200; what `config.json` gives wins
 
 ## Code and tests
 
@@ -514,6 +584,7 @@ The one setting kept out of it is `BACKEND_REPO`, which is secret (see *Local se
 - Modules (`src/`), each testable without the network:
   - aggregate fetch and sanity check
   - **Source** classification
+  - `feeds.json` and the slug rules (`feeds.js`, not yet used by the pipeline; see *Feeds*)
   - zip reader (central directory and single files)
   - plist reader (XML and binary)
   - the host rules and the polite fetcher (`polite-fetch.js`, `get` not yet used by the pipeline)
@@ -526,6 +597,17 @@ The one setting kept out of it is `BACKEND_REPO`, which is secret (see *Local se
     - with a `Root.plist` (`settingsLabels`): the `label` of each item, translated through the English strings when the label is a key there; a label with no translation is shown as written. Group titles (`PSGroupCell`) are left out
     - without one (`featureLabelsFromStrings`): the English values of at most 6 words that do not end in `.`, `?`, `!` or `…`, hold no format placeholder (`%@`, `%d`) or link, are on one line and are not a common interface word (`OK`, `Cancel`, `Settings`, `Error`…, listed in the module)
     - in both, each name is one line without control characters or a closing colon, at most 80 characters. Blanks, bare keys (one word with an underscore, such as `HIDE_SHORTS`) and repeats (ignoring case) are left out, and at most 300 names are kept, in the file's order
+  - feed parser (`feed-parser.js`, not yet used by the pipeline): `parseFeed(text)` turns one AltStore-format feed into `{ entries, meta, skipped }`, with no network:
+    - `entries`: one **Entry** per version, in feed order and in the **Aggregate Repo**'s shape (app fields, one item in `versions[]`, the same values in the flat fields). An app without a `versions` list is read from its flat `version`, `versionDate`, `versionDescription`, `downloadURL`, `size` and `minOSVersion`. That is the only difference between the two shapes, and no format (ESign, Feather) has code of its own. SideStore's `releaseChannels` are not read
+    - `meta`: the feed's `name`, `identifier`, `iconURL` and `website`, each `null` when missing
+    - `skipped`: `[{ reason, count }]`, for versions without an HTTPS `downloadURL`, apps or versions that are not objects, and versions over the limit. A reason never quotes the feed
+    - a document that is not a feed (not JSON, no `apps` list, over 40 MB) throws `FeedError`, whose message never quotes it, so a private feed's URL cannot reach a log
+    - a feed is untrusted data: only the AltStore fields used to build a **Source File** are copied, each with its type checked (`appPermissions`, `marketplaceID` and ESign's own fields are not), links must be http(s), at most 50,000 **Entries** and 50 screenshots a list are kept, names and subtitles are cut at 512 characters and descriptions at 20,000, and an over-long bundle ID, version, date or URL is left out
+  - **Entry** archive (`entry-archive.js`, not yet used by the pipeline): keeps every **Entry** ever collected, so a build can stay published after its **Entry** disappears upstream. It is not the facts archive, which keeps IPA facts records.
+    - It is the folder `entry-archive/` in the state folder: one JSON line per **Facts key**, in 16 files named as the facts store's are (see *Facts store files*). One file would be about 24 MB for the 16,149 download URLs of 2026-12-22 and grow with every new build, past GitHub's 50 MiB warning in about two years.
+    - A line is `{ key, entry, firstSeen, lastSeen, from, sourceSlug? }`: the raw **Entry** as collected, with the newest real download URL; the days it was first and last listed; each input that listed it on `lastSeen` (`aggregate`, `feed:<slug>`) with its position in that input's list; and `sourceSlug`, kept from the first line that has one. An **Entry** without a download URL has no **Facts key** and is not kept.
+    - `add` appends the line at once, so a crash loses at most one line, and an unparseable last line is ignored. `compact` keeps one line per key, sorted by key, and rewrites only the files that changed. Nothing is ever removed.
+    - `mergeArchives` is the union of two copies. Per key the newer `lastSeen` wins with its `entry` and `from`; on the same day `from` holds the inputs of both and the second copy's `entry` wins. `firstSeen` is the earlier one, and `sourceSlug` comes from the earlier line (the first copy's on the same day).
   - **Fingerprint**
   - **Variant** grouping and **Variant ID** registry
   - **Source File** builder and validation
@@ -534,11 +616,12 @@ The one setting kept out of it is `BACKEND_REPO`, which is secret (see *Local se
   - **Facts Summary**
   - index and report writers
   - the index page (its HTML, and filtering, sorting and the URL hash)
-  - IPA inspector with backoff (network behind an injectable fetch)
+  - IPA inspector with backoff (network behind an injectable fetch); its queue loop (`runByHost`) also runs the passes
+  - the pass runner (`passes.js`) and the pass stores (`pass-store.js`), tested with a fake pass
   - token monitor: `token-probe.js` (reads the token, probes the old one, builds the log entry; fetch injected) and `token-log.js` (the log file and one check run)
   - the state-file list and merge rules (`state-files.js`) and the git sync of a state folder (`backend.js`), tested against local bare repositories
   - the seed commands' merge into and out of the **Backend** (`seed-upload.js`), tested the same way
-- **The state-file list** (`STATE_FILES` in `state-files.js`) names every state file with its merge rule and whether the seed commands move it. A new store is added there; a test fails when a rule has no implementation.
+- **The state-file list** (`STATE_FILES` in `state-files.js`) names every state file with its merge rule and whether the seed commands move it. A new store is added there; a test fails when a rule has no implementation or a pass's store is not listed. A pass's rows come from `passStoreRows(store, { folder })`: the store, merged by `newer`, and with `folder` also the folder named after it, merged by `follows`.
 
   | Path | Merge rule | Seed commands |
   |---|---|---|
@@ -546,9 +629,12 @@ The one setting kept out of it is `BACKEND_REPO`, which is secret (see *Local se
   | `ipa-facts.jsonl` | `retired`: the old single file. A push commits its removal after the records moved into the folder; if another writer changed it meanwhile it stays, and is reported as left over | neither |
   | `ipa-facts-archive/` | `facts`, as `ipa-facts/` | download and upload |
   | `variants.json` | `registry`: union by key; the pin already on the remote wins | neither |
+  | `entry-archive/` | `entries`, file by file: `mergeArchives`. On the same `lastSeen` the pushing writer's `entry` wins and the remote's `sourceSlug` stays (in a seed merge the **Backend**'s `entry` wins) | download and upload |
   | `hosts.json` | `ours`: the pushing writer's copy | neither |
   | `avatars/` | `ours`, file by file | neither |
   | `bridges.json` | `theirs`: edited by hand on the remote, never committed by a push | download only |
+  | a pass's store | `newer`: union by key; for one both writers changed, an `ok` record wins over a failure, otherwise the newer `checkedAt` | download and upload |
+  | a pass's folder | `follows`, file by file: with two copies, the one whose record in the index (naming it in `file`) `newer` would keep | download and upload |
 
 - Tests run against a small hand-made `repo.json` fixture plus tiny zip, plist and Mach-O fixtures. Together they cover:
   - several **Sources** and an unknown origin
@@ -557,6 +643,7 @@ The one setting kept out of it is `BACKEND_REPO`, which is secret (see *Local se
   - a repeated version
   - an invalid app
   - an unverified **Entry**
+  - hand-trimmed feeds in `test/fixtures/feeds/`: a `versions[]` feed, a flat one, an ESign file and a Feather file, and hostile or odd feeds built in the test
   - ZIP64
   - single files from a zip: stored, deflated, a cut stream, the size caps and hostile offsets and sizes
   - the main program: stored, deflated, fat within and beyond the cap, missing, not Mach-O
@@ -566,7 +653,9 @@ The one setting kept out of it is `BACKEND_REPO`, which is secret (see *Local se
   - resume after a partial facts store
   - the facts store's 16 files, and the move from the old single file
   - archiving records no published **Entry** points to, and taking them back
+  - the **Entry** archive: one line per **Facts key**, damaged lines, and merging two copies
   - host backoff and the offline stop
+  - the passes: which keys and from which IPA, budgets, retries, resume, a `.json` journal, and merging two copies of a store and its folder
   - the polite fetcher: redirects, size and HTTPS limits, a pause shared with IPA inspection, and a `label` keeping the URL out of logs and errors
 - `publish.yml` runs `npm test` before building, and nothing is published if tests fail. The token monitor runs no tests, deliberately.
 - The workflows are tested from their YAML: for `publish.yml`, the order of the secret check, the **Backend** checkout and the two pushes, and what the run artifact holds.

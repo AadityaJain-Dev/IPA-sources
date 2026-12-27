@@ -192,6 +192,16 @@ export function migrateFacts(dir, { log = () => {} } = {}) {
   log(`Moved the facts store from ${legacy} into ${dir}.`);
 }
 
+/** A crash can leave a half-written last line without a newline; this starts the next line of each file on a fresh one. */
+export function endLastLines(dir) {
+  for (const name of SHARD_FILES) {
+    const path = join(dir, name);
+    if (!existsSync(path)) continue;
+    const text = readFileSync(path, 'utf8');
+    if (text.length > 0 && !text.endsWith('\n')) appendFileSync(path, '\n');
+  }
+}
+
 /**
  * Opens the store folder `dir`, moving the old single file into it first: `facts` is the in-memory map, `append`
  * writes one record immediately, `compact` rewrites the files whose records changed.
@@ -200,13 +210,7 @@ export function openFactsStore(dir, { log } = {}) {
   mkdirSync(dirname(dir), { recursive: true });
   migrateFacts(dir, { log });
   mkdirSync(dir, { recursive: true });
-  // A crash can leave a half-written last line without a newline; start the next record on a fresh line.
-  for (const name of SHARD_FILES) {
-    const path = join(dir, name);
-    if (!existsSync(path)) continue;
-    const text = readFileSync(path, 'utf8');
-    if (text.length > 0 && !text.endsWith('\n')) appendFileSync(path, '\n');
-  }
+  endLastLines(dir);
   const facts = readFactsFolder(dir);
   return {
     path: dir,

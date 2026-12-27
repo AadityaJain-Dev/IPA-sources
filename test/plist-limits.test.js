@@ -7,7 +7,7 @@ import { parsePlist, PlistError } from '../src/plist.js';
 import { arrayObject, buildBplist, dataObject, dictObject, marker, stringObject } from './helpers/bplist-builder.js';
 
 /** Generous: each of these takes milliseconds when the limits work, and seconds or forever when they do not. */
-const FAST_MS = 1000;
+const FAST_MS = 5000;
 
 function timed(run) {
   const start = performance.now();

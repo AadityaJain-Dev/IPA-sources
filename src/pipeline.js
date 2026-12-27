@@ -10,6 +10,8 @@ import { loadSources, classifyEntries, orderedSources } from './sources.js';
 import { openFactsStore, markAndPrune, restoreArchived, factsVersionOf, STATUS, FACTS_VERSION, FACTS_DIR, ARCHIVE_DIR } from './facts-store.js';
 import { createIpaReader } from './ipa-reader.js';
 import { inspect, realClock, hostKey } from './inspector.js';
+import { createHostRules } from './polite-fetch.js';
+import { runPasses } from './passes.js';
 import { loadHostState, saveHostState, internetCheck, HOSTS_FILE } from './host-state.js';
 import { loadRegistry, saveRegistry, groupVariants, validateOverrides, resolveEntry } from './variants.js';
 import { buildSourceFile } from './source-file.js';
@@ -23,15 +25,33 @@ export const SITE_DIR = 'site';
 const LEGACY_SITE_FILES = ['index.html', 'index.json', 'sources'];
 export const REGISTRY_FILE = 'variants.json';
 export { HOSTS_FILE };
+/** The passes over distinct things many IPAs share (src/passes.js). Each step that builds one adds it here. */
+export const PASSES = Object.freeze([]);
 const ICONS_DIR = fileURLToPath(new URL('../icons', import.meta.url));
 
-/** Runs the inspection with the saved host state; `recheckHosts` forgets it first (e.g. on a new network). */
-async function inspectWithHostState(urls, { stateDir, config, fetch, recheckHosts, ...options }) {
+/**
+ * Reads the IPAs and then runs the passes over what they hold, sharing one set of host rules with the saved host state;
+ * `recheckHosts` forgets it first (e.g. on a new network). `unlimited` gives the passes no budget, as for the seed.
+ * Returns the inspection summary, with `passes` and whatever stopped either of them early.
+ */
+async function inspectAndRunPasses(urls, { stateDir, config, fetch, recheckHosts, store, readIpa, passes, unlimited = false, stopSignal, clock, log, onProgress, ...options }) {
   const path = join(stateDir, HOSTS_FILE);
   const hostState = recheckHosts ? new Map() : loadHostState(path);
   const checkInternet = internetCheck(config.aggregateURL, { fetch, userAgent: config.ipaReads.userAgent });
+  const rules = createHostRules({ config, hostState, clock, checkInternet, log });
+  const shared = { config, readIpa, rules, stopSignal, clock, log, onProgress };
   try {
-    return await inspect(urls, { config, hostState, checkInternet, ...options });
+    let inspection;
+    try {
+      inspection = await inspect(urls, { ...shared, store, ...options });
+    } finally {
+      store.compact();
+    }
+    if (inspection.stoppedReason) return { ...inspection, passes: [] };
+    const builds = urls.map((url) => ({ url, facts: store.facts.get(url) })).filter((build) => build.facts?.status === STATUS.OK);
+    const ran = await runPasses(passes, { ...shared, builds, stateDir, unlimited });
+    const unreachable = [...inspection.unreachableHosts, ...ran.passes.flatMap((pass) => pass.unreachableHosts)];
+    return { ...inspection, unreachableHosts: unreachable, stoppedReason: ran.stoppedReason, passes: ran.passes };
   } finally {
     saveHostState(path, hostState);
   }
@@ -89,15 +109,15 @@ function folderSize(path) {
 export function progressLine(p) {
   const eta = p.etaMs === null ? '…' : `${Math.ceil(p.etaMs / 60000)} min`;
   const paused = p.pausedHosts.length ? ` · paused: ${p.pausedHosts.join(', ')}` : '';
-  return `IPA reads ${p.done}/${p.total} · failed ${p.failed}${paused} · about ${eta} left`;
+  return `${p.label ?? 'IPA reads'} ${p.done}/${p.total} · failed ${p.failed}${paused} · about ${eta} left`;
 }
 
 /**
- * Inspection only (the seed run): every IPA, no budget, state in `stateDir`. Only this run reads `ok` records
- * below the Facts version again.
+ * Inspection and the passes only (the seed run): every IPA and every key, no budget, state in `stateDir`. Only this run
+ * reads `ok` records below the Facts version again.
  * Returns the inspection summary.
  */
-export async function runSeed({ config, stateDir, aggregateFile, fetch = globalThis.fetch, clock = realClock, stopSignal, hardSignal, log = () => {}, onProgress = () => {}, saveAggregate, recheckHosts = false, factsVersion = FACTS_VERSION }) {
+export async function runSeed({ config, stateDir, aggregateFile, fetch = globalThis.fetch, clock = realClock, stopSignal, hardSignal, log = () => {}, onProgress = () => {}, saveAggregate, recheckHosts = false, factsVersion = FACTS_VERSION, passes = PASSES }) {
   const { data, text } = await loadAggregate({ config, aggregateFile, fetch });
   checkSanity(data, { minEntryRatio: config.minEntryRatio });
   if (saveAggregate) {
@@ -108,12 +128,8 @@ export async function runSeed({ config, stateDir, aggregateFile, fetch = globalT
   const readIpa = createIpaReader({ fetch, userAgent: config.ipaReads.userAgent, timeoutMs: config.ipaReads.timeoutMs, signal: hardSignal });
   const urls = ipaURLs(includedEntries(data.apps, config.excludedOrigins));
   restoreArchived(store, openFactsStore(join(stateDir, ARCHIVE_DIR), { log }), urls);
-  try {
-    const inspection = await inspectWithHostState(urls, { stateDir, config, fetch, recheckHosts, store, readIpa, budget: Infinity, upgrade: true, factsVersion, stopSignal, clock, log, onProgress });
-    return { ...inspection, totals: factTotals(store.facts, urls, { factsVersion }) };
-  } finally {
-    store.compact();
-  }
+  const inspection = await inspectAndRunPasses(urls, { stateDir, config, fetch, recheckHosts, store, readIpa, passes, unlimited: true, budget: Infinity, upgrade: true, factsVersion, stopSignal, clock, log, onProgress });
+  return { ...inspection, totals: factTotals(store.facts, urls, { factsVersion }) };
 }
 
 /**
@@ -122,7 +138,7 @@ export async function runSeed({ config, stateDir, aggregateFile, fetch = globalT
  * Refuses to start when the site was published before but `stateDir` has no Variant registry.
  * Returns { index, report, run }.
  */
-export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), sourcesFile, trustFile = {}, aggregateFile, deployDir = null, iconsDir = ICONS_DIR, budget = config.ipaReads.maxPerRun, fetch = globalThis.fetch, clock = realClock, stopSignal, hardSignal, log = () => {}, onProgress = () => {}, saveAggregate, recheckHosts = false, now = () => new Date(), factsVersion = FACTS_VERSION }) {
+export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), sourcesFile, trustFile = {}, aggregateFile, deployDir = null, iconsDir = ICONS_DIR, budget = config.ipaReads.maxPerRun, fetch = globalThis.fetch, clock = realClock, stopSignal, hardSignal, log = () => {}, onProgress = () => {}, saveAggregate, recheckHosts = false, now = () => new Date(), factsVersion = FACTS_VERSION, passes = PASSES }) {
   const site = join(out, SITE_DIR);
   const registryPath = join(stateDir, REGISTRY_FILE);
   // An empty or wrong state folder would choose every published Variant ID afresh.
@@ -159,12 +175,7 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
   // Before the reads, so that an IPA listed again is not downloaded again.
   const restored = restoreArchived(store, archive, publishedURLs);
   const readIpa = createIpaReader({ fetch, userAgent: config.ipaReads.userAgent, timeoutMs: config.ipaReads.timeoutMs, signal: hardSignal });
-  let inspection;
-  try {
-    inspection = await inspectWithHostState(publishedURLs, { stateDir, config, fetch, recheckHosts, store, readIpa, budget, factsVersion, stopSignal, clock, log, onProgress });
-  } finally {
-    store.compact();
-  }
+  const inspection = await inspectAndRunPasses(publishedURLs, { stateDir, config, fetch, recheckHosts, store, readIpa, passes, budget, factsVersion, stopSignal, clock, log, onProgress });
   if (inspection.stoppedReason === 'interrupted') {
     return { interrupted: true, inspection };
   }
