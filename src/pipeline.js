@@ -116,13 +116,18 @@ export async function runSeed({ config, stateDir, aggregateFile, fetch = globalT
 }
 
 /**
- * The full build into `out` (the publish work folder): the site in `out/site/`, state in `out/_state/`, and
+ * The full build into `out` (the publish work folder): the site in `out/site/`, state in `stateDir`, and
  * the files in `deployDir` (the hosting config, deploy/ on main) copied to the root of `out`.
+ * Refuses to start when the site was published before but `stateDir` has no Variant registry.
  * Returns { index, report, run }.
  */
-export async function runBuild({ config, out, sourcesFile, trustFile = {}, aggregateFile, deployDir = null, iconsDir = ICONS_DIR, budget = config.ipaReads.maxPerRun, fetch = globalThis.fetch, clock = realClock, stopSignal, hardSignal, log = () => {}, onProgress = () => {}, saveAggregate, recheckHosts = false, now = () => new Date() }) {
-  const stateDir = join(out, STATE_DIR);
+export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), sourcesFile, trustFile = {}, aggregateFile, deployDir = null, iconsDir = ICONS_DIR, budget = config.ipaReads.maxPerRun, fetch = globalThis.fetch, clock = realClock, stopSignal, hardSignal, log = () => {}, onProgress = () => {}, saveAggregate, recheckHosts = false, now = () => new Date() }) {
   const site = join(out, SITE_DIR);
+  const registryPath = join(stateDir, REGISTRY_FILE);
+  // An empty or wrong state folder would choose every published Variant ID afresh.
+  if (existsSync(join(site, 'index.json')) && !existsSync(registryPath)) {
+    throw new Error(`No ${REGISTRY_FILE} in ${stateDir}, but ${join(site, 'index.json')} shows the site was published before. Building now could change published Variant IDs, so nothing was done.`);
+  }
   mkdirSync(stateDir, { recursive: true });
 
   // 1. The Aggregate Repo, checked against the last run so a broken download never wipes the Sources.
@@ -168,7 +173,6 @@ export async function runBuild({ config, out, sourcesFile, trustFile = {}, aggre
   mkdirSync(join(site, 'sources'), { recursive: true });
   const avatars = await refreshAvatars([...developers.values()], { dir: join(stateDir, AVATARS_DIR), fetch, userAgent: config.ipaReads.userAgent, delayMs: config.ipaReads.delayMs, clock, now, stopSignal, log });
   const icons = publishIcons(new Map([...sources.bySlug, ...developers]), { iconsDir, site, baseURL: config.baseURL, avatars });
-  const registryPath = join(stateDir, REGISTRY_FILE);
   const registry = loadRegistry(registryPath);
   const records = [];
   const newVariants = [];

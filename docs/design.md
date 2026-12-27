@@ -376,8 +376,10 @@ Watches the `<token>` in `fastsign.dev/d/<token>/<handle>/<file>` links, which c
 
 `node src/cli.js <command>` (also `npm run build`, `npm run seed`, `npm run seed:upload`):
 
-- `build`: `--out <dir>` (default `publish`), `--budget <n>` (default `ipaReads.maxPerRun`), `--aggregate <file>` (use a saved repo.json), `--save-aggregate <file>` (keep the download, for the artifact), `--report <file>` (Markdown run report), `--recheck-hosts`
-- `seed`: `--aggregate <file>`, `--recheck-hosts`, `--no-download` (skip the merge of the publish branch's facts); state, the downloaded repo.json and `seed-report.md` go under `.cache/`
+- `build`: `--out <dir>` (default `publish`), `--state <dir>` (default `<out>/_state`), `--budget <n>` (default `ipaReads.maxPerRun`), `--aggregate <file>` (use a saved repo.json), `--save-aggregate <file>` (keep the download, for the artifact), `--report <file>` (Markdown run report), `--recheck-hosts`
+  - The state folder holds the facts store, the **Variant** registry (`variants.json`), the avatars and `hosts.json`. When `--state` points elsewhere, nothing is written under `<out>/_state`.
+  - `build` stops with exit code 1, before fetching anything, when the state folder has no `variants.json` but `<out>/site/index.json` exists: an empty or wrong folder would choose published **Variant IDs** again. A first build into an empty `<out>` needs no registry.
+- `seed`: `--state <dir>` (default `.cache/_state`), `--aggregate <file>`, `--recheck-hosts`, `--no-download` (skip the merge of the publish branch's facts). The downloaded repo.json and `seed-report.md` go under `.cache/`. `seed-upload` and `seed-download` always use `.cache/_state`
 - `seed-upload`: `--force` uploads even when some IPAs were never attempted
 - `seed-download`: no options
 - `token-check`: `--log-dir <dir>` (required), the folder holding `token-log.jsonl`. Prints one line: `unchanged since <date>`, or `changed: <old> -> <new> after <n> min; old token answered <status>` (`changed: none -> <token>` on the first run; `old token answered no response` when the old-token request failed). Exit 0 for every outcome, including a failed old-token check; exit 1 when the current token cannot be read or `--log-dir` is missing.
