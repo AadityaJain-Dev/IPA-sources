@@ -15,6 +15,7 @@ function isHeaderFor(buffer, name) {
 }
 import { parsePlist } from './plist.js';
 import { describeFileList, infoPlistFacts } from './ipa-contents.js';
+import { parseAppStore, MAX_PLIST_BYTES } from './itunes-metadata.js';
 
 /** The host is struggling (rate limit, block, outage, timeout): back off the host, do not blame the file. */
 export class HostTroubleError extends Error {
@@ -83,6 +84,19 @@ async function readLimited(response, limit, what) {
 
 function isTimeout(error) {
   return error?.name === 'TimeoutError' || error?.name === 'AbortError' || error?.cause?.name === 'TimeoutError';
+}
+
+/**
+ * The record's `appStore`, from an opened IPA's iTunesMetadata.plist: null when the file is broken or over the
+ * cap. The file holds the downloader's Apple ID, so its bytes go only to parseAppStore, which keeps an allowlist.
+ */
+async function readAppStore(ipa) {
+  try {
+    return parseAppStore(await ipa.readZipEntry('iTunesMetadata.plist', { maxCompressed: MAX_PLIST_BYTES, maxBytes: MAX_PLIST_BYTES }));
+  } catch (error) {
+    if (!(error instanceof FileError)) throw error;
+    return null;
+  }
 }
 
 /**
@@ -229,7 +243,8 @@ export function createIpaReader({ fetch = globalThis.fetch, userAgent, timeoutMs
 
   /** Returns the facts for one IPA URL, or throws HostTroubleError / ConnectionError / FileError. */
   async function readIpa(url) {
-    const { size: totalLength, lastModified, entries, shift, cache } = await open(url);
+    const ipa = await open(url);
+    const { size: totalLength, lastModified, entries, shift, cache } = ipa;
     // Some patched IPAs record slightly wrong offsets. Read what can be read, and say so (`damaged`).
     const damage = shift ? [`its file list starts ${shift} bytes later than the archive says`] : [];
     let contents;
@@ -239,7 +254,8 @@ export function createIpaReader({ fetch = globalThis.fetch, userAgent, timeoutMs
       throw new FileError(error.message);
     }
     const { appFolder, infoPlist: entry, ...inList } = contents;
-    const listFacts = { size: totalLength, ...inList, lastModified };
+    const appStore = inList.hasITunesMetadata ? await readAppStore(ipa) : null;
+    const listFacts = { size: totalLength, ...inList, lastModified, appStore };
     // What only Info.plist can say is null when it was not read.
     const noPlist = {
       ...listFacts,
