@@ -16,11 +16,13 @@ import { tweakFilesPass } from './tweak-files.js';
 import { settingsBundlesPass } from './settings-pass.js';
 import { extensionTypesPass } from './extension-pass.js';
 import { appIconsPass, openAppIcons } from './icon-pass.js';
+import { readPassStore } from './pass-store.js';
 import { loadHostState, saveHostState, internetCheck, HOSTS_FILE } from './host-state.js';
 import { loadRegistry, saveRegistry, groupVariants, validateOverrides, resolveEntry } from './variants.js';
 import { buildSourceFile } from './source-file.js';
 import { buildIndex, renderReport } from './site.js';
 import { writePage } from './page/write.js';
+import { inPart, partName } from './seed-part.js';
 
 export const STATE_DIR = '_state';
 /** The public site inside the publish folder; Cloudflare serves only this folder, never `_state/`. */
@@ -43,12 +45,12 @@ const ICONS_DIR = fileURLToPath(new URL('../icons', import.meta.url));
  * `recheckHosts` forgets it first (e.g. on a new network). `unlimited` gives the passes no budget, as for the seed.
  * Returns the inspection summary, with `passes` and whatever stopped either of them early.
  */
-async function inspectAndRunPasses(urls, { stateDir, config, fetch, recheckHosts, store, readIpa, passes, unlimited = false, stopSignal, clock, log, onProgress, ...options }) {
+async function inspectAndRunPasses(urls, { stateDir, config, fetch, recheckHosts, store, readIpa, passes, unlimited = false, stopSignal, clock, log, onProgress, part, ...options }) {
   const path = join(stateDir, HOSTS_FILE);
   const hostState = recheckHosts ? new Map() : loadHostState(path);
   const checkInternet = internetCheck(config.aggregateURL, { fetch, userAgent: config.ipaReads.userAgent });
   const rules = createHostRules({ config, hostState, clock, checkInternet, log });
-  const shared = { config, readIpa, rules, stopSignal, clock, log, onProgress };
+  const shared = { config, readIpa, rules, stopSignal, clock, log, onProgress, part };
   try {
     let inspection;
     try {
@@ -118,15 +120,18 @@ function folderSize(path) {
 export function progressLine(p) {
   const eta = p.etaMs === null ? '…' : `${Math.ceil(p.etaMs / 60000)} min`;
   const paused = p.pausedHosts.length ? ` · paused: ${p.pausedHosts.join(', ')}` : '';
-  return `${p.label ?? 'IPA reads'} ${p.done}/${p.total} · failed ${p.failed}${paused} · about ${eta} left`;
+  const part = p.part ? ` (${partName(p.part)})` : '';
+  return `${p.label ?? 'IPA reads'}${part} ${p.done}/${p.total} · failed ${p.failed}${paused} · about ${eta} left`;
 }
 
 /**
  * Inspection and the passes only (the seed run): every IPA and every key, no budget, state in `stateDir`. Only this run
  * reads `ok` records below the Facts version again.
+ * With `part` (`{ index, count }`, a split seed) it reads only that part's IPAs and pass keys, and the totals cover
+ * that part.
  * Returns the inspection summary.
  */
-export async function runSeed({ config, stateDir, aggregateFile, fetch = globalThis.fetch, clock = realClock, stopSignal, hardSignal, log = () => {}, onProgress = () => {}, saveAggregate, recheckHosts = false, factsVersion = FACTS_VERSION, passes = PASSES }) {
+export async function runSeed({ config, stateDir, aggregateFile, fetch = globalThis.fetch, clock = realClock, stopSignal, hardSignal, log = () => {}, onProgress = () => {}, saveAggregate, recheckHosts = false, factsVersion = FACTS_VERSION, passes = PASSES, part }) {
   const { data, text } = await loadAggregate({ config, aggregateFile, fetch });
   checkSanity(data, { minEntryRatio: config.minEntryRatio });
   if (saveAggregate) {
@@ -137,8 +142,11 @@ export async function runSeed({ config, stateDir, aggregateFile, fetch = globalT
   const readIpa = createIpaReader({ fetch, userAgent: config.ipaReads.userAgent, timeoutMs: config.ipaReads.timeoutMs, signal: hardSignal });
   const urls = ipaURLs(includedEntries(data.apps, config.excludedOrigins));
   restoreArchived(store, openFactsStore(join(stateDir, ARCHIVE_DIR), { log }), urls);
-  const inspection = await inspectAndRunPasses(urls, { stateDir, config, fetch, recheckHosts, store, readIpa, passes, unlimited: true, budget: Infinity, upgrade: true, factsVersion, stopSignal, clock, log, onProgress });
-  return { ...inspection, totals: factTotals(store.facts, urls, { factsVersion }) };
+  const progress = part ? (p) => onProgress({ ...p, part }) : onProgress;
+  // The whole list goes in even for a part: the passes find their keys in the facts of every IPA.
+  const inspection = await inspectAndRunPasses(urls, { stateDir, config, fetch, recheckHosts, store, readIpa, passes, unlimited: true, budget: Infinity, upgrade: true, factsVersion, part, stopSignal, clock, log, onProgress: progress });
+  const own = urls.filter((url) => inPart(url, part));
+  return { ...inspection, ...(part && { part }), totals: factTotals(store.facts, own, { factsVersion }) };
 }
 
 /**
@@ -202,6 +210,8 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
   const icons = publishIcons(new Map([...sources.bySlug, ...developers]), { iconsDir, site, baseURL: config.baseURL, avatars });
   const appIcons = openAppIcons({ stateDir, site, baseURL: config.baseURL });
   let ownIconApps = 0;
+  // What the Facts Summary shows from the passes, as far as they have read.
+  const passStores = Object.fromEntries([tweakFilesPass, settingsBundlesPass, extensionTypesPass].map((pass) => [pass.name, readPassStore(join(stateDir, pass.store))]));
   const registry = loadRegistry(registryPath);
   const records = [];
   const newVariants = [];
@@ -213,7 +223,7 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
     const grouped = groupVariants(slug, entries, { facts: store.facts, registry, config, overrides });
     newVariants.push(...grouped.newVariants);
     grouped.unknownLibraries.forEach((name) => unknownLibraries.add(name));
-    const { file, stats, dropped: left, ownIcons } = buildSourceFile(source, grouped, { config, facts: store.facts, iconURL: icons.get(slug)?.url, appIcon: appIcons.urlFor });
+    const { file, stats, dropped: left, ownIcons } = buildSourceFile(source, grouped, { config, facts: store.facts, iconURL: icons.get(slug)?.url, appIcon: appIcons.urlFor, passStores });
     appIcons.publish(ownIcons);
     ownIconApps += ownIcons.length;
     dropped.push(...left.map((d) => ({ ...d, source: slug })));

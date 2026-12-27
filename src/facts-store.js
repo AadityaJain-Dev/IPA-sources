@@ -69,8 +69,11 @@ export const SHARD_FILES = Object.freeze([...'0123456789abcdef'].map((digit) => 
 /** Records no published Entry points to any more, kept instead of deleted: a second store folder of the same shape. */
 export const ARCHIVE_DIR = `${FACTS_DIR}-archive`;
 
-/** The file a record belongs in: the first hex digit of the SHA-1 of its Facts key, so the files stay even. */
-export const shardFileOf = (url) => `${createHash('sha1').update(factsKey(url)).digest('hex')[0]}.jsonl`;
+/** The SHA-1 of a URL's Facts key, in hex: it picks the record's file and, in a split seed, its part. */
+export const factsHash = (url) => createHash('sha1').update(factsKey(url)).digest('hex');
+
+/** The file a record belongs in: the first hex digit of its hash, so the files stay even. */
+export const shardFileOf = (url) => `${factsHash(url)[0]}.jsonl`;
 
 /** The old single file beside the store folder `dir`. */
 export const legacyFileOf = (dir) => `${dir}.jsonl`;

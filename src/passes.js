@@ -23,6 +23,7 @@ import { createHostRules, realClock, hostKey, unreachableHosts } from './polite-
 import { HostTroubleError, FileError } from './ipa-reader.js';
 import { describeFileList } from './ipa-contents.js';
 import { shownName } from './zip.js';
+import { inPart } from './seed-part.js';
 
 /** How many places are remembered per key, to try the next one when a read fails. */
 const MAX_PLACES = 8;
@@ -31,11 +32,13 @@ const MAX_PLACES = 8;
  * Chooses a pass's work: keys with no record first (in the order given), then due retries, then stale records, then
  * due weekly rechecks, up to `budget`. A key is read from one of its places, the next one after each failure; places
  * on `skipHosts` are left out, and a key with no other is `held`. Keys of one IPA come together.
+ * With `part` (a split seed) only the keys of that part are looked at and counted.
  */
-function selectKeys(pass, builds, records, { now, budget, recheckAfterDays, skipHosts }) {
+function selectKeys(pass, builds, records, { now, budget, recheckAfterDays, skipHosts, part }) {
   const seen = new Map(); // key → { list, tries, places: Map url → item }, or null when there is nothing to read
   let waiting = 0;
   for (const item of pass.keys(builds)) {
+    if (!inPart(item.key, part)) continue;
     let entry = seen.get(item.key);
     if (entry === undefined) {
       const record = records.get(item.key);
@@ -93,13 +96,13 @@ function helpersFor({ ipa, appFolder }, stateDir) {
   };
 }
 
-async function runPass(pass, { builds, stateDir, config, readIpa, budget, rules, clock, stopSignal, onProgress }) {
+async function runPass(pass, { builds, stateDir, config, readIpa, budget, rules, clock, stopSignal, onProgress, part }) {
   const { maxTries, recheckAfterDays } = config.ipaReads;
   const store = openPassStore(join(stateDir, pass.store));
   try {
     const startedAt = clock.now();
     const skipHosts = new Set(unreachableHosts(rules.hostState, startedAt).keys());
-    const { work, keys, waiting, held, overBudget } = selectKeys(pass, builds, store.records, { now: startedAt, budget, recheckAfterDays, skipHosts });
+    const { work, keys, waiting, held, overBudget } = selectKeys(pass, builds, store.records, { now: startedAt, budget, recheckAfterDays, skipHosts, part });
     const summary = { name: pass.name, keys, total: work.length, done: 0, ok: 0, failed: 0, unreadable: 0, waiting, held, overBudget, notAttempted: 0, skippedHosts: [], unreachableHosts: [], stoppedReason: null };
     if (!work.length) return summary;
 
@@ -165,9 +168,10 @@ async function runPass(pass, { builds, stateDir, config, readIpa, budget, rules,
  * - rules: from createHostRules, to share the hosts' pauses with the IPA reads; without it, hostState and
  *   checkInternet make new ones
  * - clock, stopSignal, log(message), onProgress(progress)
+ * - part: { index, count } of a split seed: read only the keys of that part (src/seed-part.js). `builds` stays whole
  * Returns { passes: [a summary each], stoppedReason }. No pass starts after one stopped early.
  */
-export async function runPasses(passes, { builds, stateDir, config, readIpa, unlimited = false, hostState, checkInternet, clock = realClock, stopSignal, log = () => {}, onProgress = () => {}, rules = createHostRules({ config, hostState, clock, checkInternet, log }) }) {
+export async function runPasses(passes, { builds, stateDir, config, readIpa, unlimited = false, hostState, checkInternet, clock = realClock, stopSignal, log = () => {}, onProgress = () => {}, part, rules = createHostRules({ config, hostState, clock, checkInternet, log }) }) {
   const budgets = passes.map(({ name }) => {
     const max = config.passes[name]?.maxPerRun;
     if (max === undefined) throw new Error(`config.passes.${name}.maxPerRun is missing.`);
@@ -177,7 +181,7 @@ export async function runPasses(passes, { builds, stateDir, config, readIpa, unl
   for (const [index, pass] of passes.entries()) {
     if (stopSignal?.aborted) result.stoppedReason = 'interrupted';
     if (result.stoppedReason) break;
-    const summary = await runPass(pass, { builds, stateDir, config, readIpa, budget: budgets[index], rules, clock, stopSignal, onProgress });
+    const summary = await runPass(pass, { builds, stateDir, config, readIpa, budget: budgets[index], rules, clock, stopSignal, onProgress, part });
     result.passes.push(summary);
     result.stoppedReason = summary.stoppedReason;
   }

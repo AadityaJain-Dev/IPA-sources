@@ -29,6 +29,8 @@ const HOME_PATH = /\/Users\/|\\Users\\|(?<![\w.-])\/home\/|~[\w.-]*\//;
  * enough to tell, and asking for more would take quadratic time on a long run of letters.
  */
 const EMAIL = /[\w.+-](?:@|%40)(?!\d+x\.)(?:[a-z0-9-]{1,63}\.)+[a-z]{2}/i;
+/** Whether text holds a home path or an email address, either of which names a person. */
+export const namesSomeone = (text) => HOME_PATH.test(text) || EMAIL.test(text);
 const URL_IN_TEXT = /https:\/\/[^\s"'<>\\^`{|}]+/g;
 const VERSION = /(?<![\d.])\d{1,4}\.\d{1,4}(?:\.\d{1,4}){0,2}(?!\.?\d)/;
 const PRINTABLE_RUN = /[\x20-\x7e]{3,}/g;
@@ -51,7 +53,7 @@ export function interestingStrings(buffer, names, skip = new Set()) {
   };
   // latin1 is one character per byte, so no byte can upset the reading.
   for (const [run] of buffer.toString('latin1').matchAll(PRINTABLE_RUN)) {
-    if (skip.has(run) || HOME_PATH.test(run) || EMAIL.test(run)) continue;
+    if (skip.has(run) || namesSomeone(run)) continue;
     const found = run.match(URL_IN_TEXT);
     if (found) {
       for (const url of found) if (url.length <= MAX_URL) keep(urls, url, MAX_URLS);

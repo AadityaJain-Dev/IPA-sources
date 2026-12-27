@@ -240,6 +240,7 @@ A pass declares:
 - **Which IPA.** A key is read from its first place. After a failure the next try uses the next place (of at most 8), so a dead link does not block a key that other IPAs hold. Places on an unreachable host are left out; a key with no other is held back.
 - **Requests.** An IPA is opened once for all the keys read from it in a pass (see *Single files*). A file that cannot be opened fails all of them without a second request.
 - **Budget.** `build` reads at most `maxPerRun` keys per pass per run; `seed` has no budget, as for IPAs. A pass without a budget in the config stops the run.
+- **A split seed** (`seed --part i/n`, see *Local seed run*) reads only the keys of its part.
 - **Politeness.** The passes use the queues, concurrency, delay, backoff, unreachable hosts, offline stop and graceful stop of the IPA reads, and the same state of each host in one run, so a pause or a skipped host carries over. Each key counts as one request for the delay between requests. When the IPA reads stopped early, no pass runs; when a pass stops early, no later one does. An interrupted `build` writes no site.
 - **Failures** follow the IPA reads (see *Failure handling*): retried after 1 and 2 days, then `unreadable` and rechecked weekly. When a stale record cannot be read again, its data stays and only its next try is put off the same way.
 
@@ -267,7 +268,7 @@ One record per key: `{ "key": …, "status": "ok", "checkedAt": …, <the pass's
 - **Cost:** about 10,000–15,000 distinct files in the 16,933 IPAs of 2026-12-27 (estimated), 816 kB compressed on average (median 20 kB), so 9–13 GB in a full re-read, plus opening the IPAs that hold them.
 #### Settings bundles pass
 
-`settingsBundles` (`src/settings-pass.js`, store `settings-bundles.jsonl`) reads the setting names of each distinct **Settings Bundle** and keeps them as its record's `features`. The **Facts Summary** does not show them yet.
+`settingsBundles` (`src/settings-pass.js`, store `settings-bundles.jsonl`) reads the setting names of each distinct **Settings Bundle** and keeps them as its record's `features`, which the **Facts Summary** shows as its Features line.
 
 - **Which builds.** Only a build with a tweak library: one in `libraries`. An app's SDK can ship a bundle with a `Root.plist` that looks like a tweak's (`ALBBAdress.bundle`, in an untweaked build of the 50-IPA sample), so without a library there are no Features, whatever the bundles hold. `settingsBundlesOf(facts, ignoredLibraries)` gives the bundles that count for a build, and whatever shows Features asks it with `config.ignoredLibraries`, which are no tweak. The pass itself asks without them, so it may read a bundle that no build shows. A tweaked build of an app that has such an SDK bundle cannot be told apart, and gets its names too.
 - **Which bundles.** The `*.bundle` folders that `tweakFiles` holds a `Root.plist` or an English `.strings` file of. The English files are those in `en.lproj`, or in `Base.lproj` when there is no `en.lproj`.
@@ -303,6 +304,7 @@ The pass `extensionTypes` (`extension-pass.js`, store `extension-types.json`) re
 
 - `ipaReads.maxPerRun`: 1,000 on GitHub Actions; no limit for the local seed run.
 - Concurrency per host: 6 for `github.com` release assets, 2 for everything else, plus a short delay between requests (`ipaReads.delayMs`).
+- These limits are per computer. A seed split over two computers on two networks (`seed --part`, see *Local seed run*) asks a host at twice the rate in all, as the first seed did on two computers.
 - A generic User-Agent (`ipa-sources-bot`) that carries nothing personal.
 - Feeds and IPAs share one polite fetcher (`polite-fetch.js`). The concurrency and delay above and the host rows under *Failure handling* apply to both, and one set of these rules can serve both, so a host that has feeds and IPAs has one pause. IPA inspection uses the rules today. The fetcher's `get`, for feeds, has no caller yet:
   - It asks over HTTPS only, redirects included, and each hop goes by its own host's rules. The caller gives the largest body and the most redirects.
@@ -325,7 +327,7 @@ The pass `extensionTypes` (`extension-pass.js`, store `extension-types.json`) re
 | An archived IPA is published again | `build` and `seed` move its record back to the facts store before they choose what to read, so it is not downloaded again. |
 | Crash mid-write | During a run the facts store is append-only: one JSON line per result, written right away to its file. An unparseable last line is ignored on the next start. At the end of each run (and in `seed:upload`) it is compacted: the latest record per URL is kept and each file's lines are sorted by URL, so git stores only small daily differences. |
 
-Re-running the same command resumes: URLs already `ok`, and `unreadable` ones not yet due for their weekly recheck, are skipped. The one exception is that `seed` reads `ok` records below the current **Facts version** again. Work order: never-tried URLs, then due retries, then upgrades (`seed` only), then due rechecks. A live progress line shows: done / total · failed · paused hosts · estimated time left, under "IPA reads" or the pass's name.
+Re-running the same command resumes: URLs already `ok`, and `unreadable` ones not yet due for their weekly recheck, are skipped. The one exception is that `seed` reads `ok` records below the current **Facts version** again. Work order: never-tried URLs, then due retries, then upgrades (`seed` only), then due rechecks. A live progress line shows: done / total · failed · paused hosts · estimated time left, under "IPA reads" or the pass's name, followed by the part in a split seed (`IPA reads (part 1 of 2)`).
 
 ### Local seed run
 
@@ -335,9 +337,17 @@ Re-running the same command resumes: URLs already `ok`, and `unreadable` ones no
 - When two facts records meet, an `ok` one wins; between two `ok` records the higher **Facts version**, then the newer read; otherwise the newer attempt. Records that share a **Facts key** are combined. Of two records of the same read, the **Backend**'s is kept, with the build's `missingSince`. A seed never prunes. A store still in its old single file, local or in the **Backend**, is moved into the folder.
 - `npm run seed:download`: merges the **Backend** into `.cache/_state` and pushes nothing. It says `Merged N IPA records from the Backend (now M).`, or that the **Backend** has no IPA records yet.
 - `npm run seed` does the same merge at the start of every run, so an IPA that the **Backend** already has a record for is read again only for a newer **Facts version** (or a due retry or recheck), and a seed continues on another computer after a fresh clone. If the **Backend** cannot be reached, the seed says so and continues from the local store (an empty store starts from scratch). `--no-download` skips the merge, needs no `BACKEND_REPO` and makes no git call; for a clean re-read, delete `.cache/_state/ipa-facts/` and pass `--no-download`.
-- `npm run seed:upload`: pulls the **Backend**, merges the local facts store into it and pushes it (see *State folder sync*). It refuses, and pushes nothing:
+- **A split seed.** `seed --part i/n` lets `n` computers (2 to 16; `i` from 1 to `n`) read different things, so a long re-read finishes about `n` times as fast. The value is checked first: anything else stops the command before any network or git call.
+  - **The rule** (`src/seed-part.js`): the first 32 bits of the SHA-1 of the **Facts key** (the hash that also picks the facts store file), modulo `n`, plus 1. A pass key is hashed the same way. So every computer puts an IPA or a key in the same part, whatever day's token its URL carries, the parts never overlap and together hold everything. All computers must run the same code.
+  - **IPAs.** Only the part's IPAs are read. Order, retries, rechecks and upgrades are as without `--part`. Records moved back from the facts archive cost no request, so all published ones are moved, not only the part's.
+  - **Pass keys.** Each pass reads only the part's keys. It finds them in the facts of every IPA the computer holds, its own part's or not. So a computer knows the keys of another part's new IPAs only after that computer uploaded.
+  - **Two rounds.** Each computer runs `seed --part i/n`, then `seed:upload --part i/n`. When all have uploaded, each runs the same two commands again: the seed merges the **Backend**, finds no IPA left in its part and reads its part of the remaining pass keys.
+  - **Leftovers.** What one network cannot reach stays unread, because no other computer asks for it in its part. A seed without `--part` afterwards, on any computer, reads what is left.
+  - A key is read from the best place its computer knows at the time. Where builds differ under one key (the names a tweak file is seen under, and the strings matched by them; the newest build with an icon), a split seed can record an older build's data than one computer would.
+  - The report and the progress line name the part, and the report's counts cover only it.
+- `npm run seed:upload`: pulls the **Backend**, merges the local facts store into it and pushes it (see *State folder sync*). Two computers may upload in any order, also at the same moment: the push that loses is merged and pushed again. It refuses, and pushes nothing:
   - a local store that is still the old single file (it says to run `seed` once first), or an empty one
-  - while some IPAs were never attempted; it says how many remain, and `--force` overrides. Failed IPAs still waiting for a retry do not block it, because the daily runs retry them.
+  - while some IPAs were never attempted; it says how many remain, and `--force` overrides. With `--part i/n` only that part's IPAs count; everything local is uploaded as always. Failed IPAs still waiting for a retry do not block it, because the daily runs retry them.
   - a **Backend** with no `variants.json`: it has not been filled from `publish` yet, or `BACKEND_REPO` names another repository
 - No seed command writes this repository or its `publish` branch.
 
@@ -453,13 +463,15 @@ Safe repairs are made first (percent-encode URLs, turn numeric versions into str
 
 ### Facts Summary
 
-At the top of each description: the warnings that apply, then the facts, then a footer saying how far the IPA was read.
+At the top of each description: the warnings that apply, then the facts, then a footer saying how far the IPA was read. Built by `source-file.js` (the layout) and `summary-facts.js` (what comes from the passes).
 
 ```
 ⚠ Source says: TrollStore/Jailbreak only
 ⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.
-• Tweaks: YTKACE, YTABConfig
-• Extensions: 6 (IntentsExtension, OpenInYTKACE, NotificationContentExtension…) · uses 7 App IDs
+• Tweaks: YTLite 5.2, YouPiP
+• Tweak updated
+• Features: Background playback, Hide Shorts, Download videos, Hide ads, Old quality picker, Portrait fullscreen, Skip intro, Auto speed… and 40 more
+• Extensions: 2 widgets, Share, Notifications, OpenInYTKACE · uses 7 App IDs
 • iOS 15.0 or later · iPhone, iPad
 ✔ Verified from the IPA · ipa-sources.aadityajain.dev
 ──────────
@@ -477,14 +489,24 @@ At the top of each description: the warnings that apply, then the facts, then a 
 
 **Facts:**
 
-- `• Tweaks:` the injected libraries, without the ignored ones; `none (unmodified app)` when there are none.
-- `• Extensions:` the count, up to three names, and the App IDs the install uses (one for the app and one per extension). No line when the build has no extensions.
+- `• Tweaks:` the main tweaks: the injected libraries, without the ignored ones and without helpers, each with its version where one is known; `none (unmodified app)` when there are no libraries.
+- `• Tweak updated`, when the tweak changed under the same app version (below).
+- `• Features:` the setting names of the build's **Settings Bundles**, at most 8, then `… and N more`. No line without one.
+- `• Extensions:` what they are, and the App IDs the install uses (one for the app and one per extension). No line when the build has no extensions.
 - The iOS line: minimum iOS and device families, leaving out what is not known. When Info.plist could not be read (damaged or unchecked), the minimum iOS comes from the JSON, marked `(Source says)`.
 - An unverified or unreadable build has only the iOS line, from the JSON.
 
+**From the passes.** The first five lines use the *Passes*' stores, but only for a build with version 2 facts, and only as far as the passes have read its keys. Otherwise the line has its plain form (every injected library by name; `• Extensions: 6 (IntentsExtension, OpenInYTKACE, NotificationContentExtension…)`, the count and up to three folder names) or is not there. So a **Source File** does not change until there is something to show.
+
+- **Helpers.** A helper is a library that another tweak loads (that tweak's `loads` in the *Tweak files pass*) and the app does not (the record's `main.loads`); the two are compared by file name. An ignored library is no tweak, so what it loads stays. A library nothing is seen to load stays, because it may be loaded by a framework, an extension or at run time. Nothing is left out when the main program was not read, or when every library would be. Every other tweak is listed: there is no maker-patch rule.
+- **Tweak versions** come from the pass's `strings`: a version of two to four numbers written right after the library's own name (`YTLite 5.2`, `YTLite v5.2`, `YTLite-5.2`, `YTLite (5.2)`, `YTLite version 5.2`), ignoring case. A tweak holds many other versions, so none is shown when two differ, and the app's own version never counts. URLs are not looked at. A name under 3 characters, or one that already ends in a version, gets none.
+- **Tweak updated.** Compared with the next older build of the same **Variant** that has the same `version` and `buildVersion` (that one is not published, being a repeated version), a **Tweak File** both have has another checksum. The same download listed twice counts as one build. A library is matched by its normalized name, as in the **Fingerprint**, so a version in its file name hides no change; a settings file by its path. Ignored libraries do not count. Said only once the *Tweak files pass* has read the newer build's tweak. A re-signed copy of the same tweak can have another checksum too.
+- **Features.** The bundles are those of `settingsBundlesOf(facts, config.ignoredLibraries)`. When a build has several, those whose name starts with a listed tweak's (`YTLite`, `YTLitePrefs`) come first, in the Tweaks line's order, then the others by folder path: an app's SDK can ship a bundle of its own. Repeats (ignoring case) are listed once. A name holding a home path, an email address, a link or an `@handle` is left out and not counted.
+- **Extension types** are listed as `describeExtensions` writes them (widgets, Share, Notifications…), worked out from the record's `extensionPoint`, so a label added later also applies to what was read before. An extension whose type is not read yet keeps its folder name, after the types; at most 3, then `and N more`. With no type read at all, the plain form stays.
+
 **Footer:** `✔ Verified from the IPA · <host of baseURL>`, or `✔ Partly verified from the IPA (file list only) · <host of baseURL>` when Info.plist could not be read (damaged or unchecked). An unverified or unreadable build has none.
 
-The size and the bundle ID are not listed: a **Store** shows the size from `size`, and a raw bundle ID gives the user nothing to act on.
+Load paths and tweak strings come from third-party build machines and can name people, so no load path is ever shown, and of a tweak's strings only a version number. The size and the bundle ID are not listed: a **Store** shows the size from `size`, and a raw bundle ID gives the user nothing to act on.
 
 ## Outputs on the `publish` branch
 
@@ -612,8 +634,9 @@ Watches the `<token>` in `fastsign.dev/d/<token>/<handle>/<file>` links, which c
 - `build`: `--out <dir>` (default `publish`), `--state <dir>` (default `<out>/_state`), `--budget <n>` (default `ipaReads.maxPerRun`), `--aggregate <file>` (use a saved repo.json), `--save-aggregate <file>` (keep the download, for the artifact), `--report <file>` (Markdown run report), `--recheck-hosts`
   - The state folder holds the facts store, the **Variant** registry (`variants.json`), the avatars and `hosts.json`. When `--state` points elsewhere, nothing is written under `<out>/_state`.
   - `build` stops with exit code 1, before fetching anything, when the state folder has no `variants.json` but `<out>/site/index.json` exists: an empty or wrong folder would choose published **Variant IDs** again. A first build into an empty `<out>` needs no registry.
-- `seed`: `--state <dir>` (default `.cache/_state`), `--aggregate <file>`, `--recheck-hosts`, `--no-download` (skip the merge of the **Backend**). The downloaded repo.json and `seed-report.md` go under `.cache/`. `seed-upload` and `seed-download` always use `.cache/_state`
-- `seed-upload`: `--force` uploads even when some IPAs were never attempted
+- `seed`: `--state <dir>` (default `.cache/_state`), `--aggregate <file>`, `--recheck-hosts`, `--no-download` (skip the merge of the **Backend**), `--part <i/n>` (read only one computer's part, see *Local seed run*). The downloaded repo.json and `seed-report.md` go under `.cache/`. `seed-upload` and `seed-download` always use `.cache/_state`
+- `seed-upload`: `--force` uploads even when some IPAs were never attempted; `--part <i/n>` counts only that part's IPAs as never attempted
+- `seed` and `seed-upload` also stop when npm kept `--part` for itself (`npm run seed --part=1/2`, without `--`), so a split seed never turns into a whole one
 - `seed-download`: no options
 - `seed` (without `--no-download`), `seed-upload` and `seed-download` need `BACKEND_REPO` (see *Local seed run*)
 - `state-push`: `--state <dir>` (required), a state folder that is a git clone; `--message <text>` (default `Update state`). Commits the changed state files and pushes them (see *State folder sync*). Prints `State pushed.` or `Nothing to push.`; exit 1 when it cannot push.
@@ -647,6 +670,7 @@ The one setting kept out of it is `BACKEND_REPO`, which is secret (see *Local se
   - app icon converter (`cgbi.js`): turns Apple's altered CgBI PNG into a standard PNG and returns a standard PNG as is. Anything else gives `null`: a broken file, one over 1024×1024 or 4 MB (read or written), or an interlaced or non-RGB(A) 8-bit CgBI. Each row keeps its PNG filter type, so the result is about as small as the input. Used by the app icons pass
   - app icons (`icon-pass.js`): the pass, and the copies a build publishes
   - extension point labels (`extension-points.js`: what each app extension is, from its extension point identifier, and one line that lists a build's extensions)
+  - what the **Facts Summary** takes from the passes' stores (`summary-facts.js`: main tweaks and versions, "Tweak updated", Features, extension types)
   - App Store facts from `iTunesMetadata.plist` (`itunes-metadata.js`, not read by the inspector yet). The file also holds the downloader's Apple ID, name and purchase details, so it is read through an allowlist: `itemId`, `softwareVersionBundleId`, `itemName`, `artistName`, `artistId`, `genre`, `genreId`, `subgenres` (`{ genreId, genre }`, in the plist's order, at most 16) and `releaseDate`. Every key is present, `null` when missing or of the wrong type (a string of digits counts as a number; a string over 256 characters is `null`). Apple's genre names are kept as they are. A file that is broken, not a dictionary or over 128 KiB gives `null`, and no error is raised
   - strings file reader (`strings-file.js`, used by the settings bundles pass): a `.strings` file as keys and text, in the file's order. It reads old-style `"key" = "value";` in UTF-8 or UTF-16 (with or without a BOM), with comments and escapes, and XML or binary plists through the plist reader. A file over 1 MiB or a broken plist gives nothing; a key over 256 characters or a value over 1,000 is left out; at most 5,000 entries are kept. In an old-style file, a string or comment that never closes ends the reading
   - **Settings Bundle** feature names (`settings-bundle.js`, used by the settings bundles pass):
@@ -680,6 +704,7 @@ The one setting kept out of it is `BACKEND_REPO`, which is secret (see *Local se
   - token monitor: `token-probe.js` (reads the token, probes the old one, builds the log entry; fetch injected) and `token-log.js` (the log file and one check run)
   - the state-file list and merge rules (`state-files.js`) and the git sync of a state folder (`backend.js`), tested against local bare repositories
   - the seed commands' merge into and out of the **Backend** (`seed-upload.js`), tested the same way
+  - a split seed's parts (`seed-part.js`), tested with two computers against one local bare repository
 - **The state-file list** (`STATE_FILES` in `state-files.js`) names every state file with its merge rule and whether the seed commands move it. A new store is added there; a test fails when a rule has no implementation or a pass's store is not listed. A pass's rows come from `passStoreRows(store, { folder })`: the store, merged by `newer`, and with `folder` also the folder named after it, merged by `follows`.
 
   | Path | Merge rule | Seed commands |
@@ -709,6 +734,7 @@ The one setting kept out of it is `BACKEND_REPO`, which is secret (see *Local se
   - a binary plist
   - hostile plists: shared references, loops, deep nesting, impossible counts and unclosed XML, each refused at once
   - `.strings` files in every encoding, and the feature names taken from a `Root.plist` or from the strings alone
+  - the Facts Summary from the passes: helpers, tweak versions, "Tweak updated", Features and extension types, a build unchanged while the stores are empty, and one whole build over a small IPA
   - the settings bundles pass: which builds and bundles count (the SDK bundle included), the keys, child panes and their caps, and a changed or broken file
   - resume after a partial facts store
   - the facts store's 16 files, and the move from the old single file

@@ -64,6 +64,13 @@ Tickets deleted once merged; the behaviour is in [docs/design.md](../docs/design
 - **ipa-reread 13–16**: the four passes, each read once per distinct key into its store in the **Backend**: tweak `.dylib` files (`tweak-files.jsonl`), **Settings Bundle** names (`settings-bundles.jsonl`; a build with no tweak library gets none), extension types (`extension-types.json`), and one converted icon per **App** (`app-icons.json` and `app-icons/`, used only when an **Entry** gives no icon).
 - **Decision 33** recorded in ADR-0004: GitHub releases stay in their **Developer Source** even when a feed lists them first.
 
+## Built in wave 6 (2026-12-27)
+
+Tickets deleted once merged; the behaviour is in [docs/design.md](../docs/design.md).
+
+- **ipa-reread 18**: the **Facts Summary** shows main tweaks with versions, "Tweak updated", a Features line and extension types, from the version 2 facts and the pass stores (`src/summary-facts.js`). Builds without them keep the step 01 layout. To check after the re-read: "Tweak updated" on re-signed copies, developer credits among Features, the labels "Lock Screen camera" and "AR viewer".
+- **ipa-reread 22**: `seed --part i/n` and `seed:upload --part i/n` split the seed across computers by the SHA-1 of the **Facts key** and pass key, in two rounds plus a whole seed for leftovers (README *Running the seed*). Where builds under one key differ, a split seed can keep an older build's tweak names or icon.
+
 ## Dropped in triage (2026-12-27)
 
 Removed when every spec was triaged; the decisions are in the [roadmap](roadmap.md) *Triage decisions*.
