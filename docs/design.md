@@ -550,6 +550,9 @@ The **Backend** is a private repository, on its `main` branch ([ADR-0005](adr/00
 - `bridges.json`: **Source** slug → URL of a feed shared privately, edited by hand (the build does not read it yet)
 - one store per pass, and for some a folder of files (see *Pass stores*):
   - `tweak-files.jsonl`: one record per distinct tweak `.dylib` (see *Tweak files pass*)
+  - `settings-bundles.jsonl`: the setting names of each distinct **Settings Bundle** (see *Settings bundles pass*)
+  - `extension-types.json`: what each app extension is (see *Extension types*)
+  - `app-icons.json` and `app-icons/`: one converted icon per **App** (see *App icons pass*)
 
 Nothing from it goes into a public output: the run summary and artifact keep counts, URLs and names, never state records.
 

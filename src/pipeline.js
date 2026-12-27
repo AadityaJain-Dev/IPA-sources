@@ -34,8 +34,8 @@ export const PASSES = Object.freeze([
   tweakFilesPass,
   settingsBundlesPass,
   extensionTypesPass,
+  appIconsPass,
 ]);
-export const PASSES = Object.freeze([appIconsPass]);
 const ICONS_DIR = fileURLToPath(new URL('../icons', import.meta.url));
 
 /**
