@@ -202,11 +202,12 @@ Pure modules (05–09) have no network code and no shared files, so they can be 
 | 14 | Settings bundles pass | 02, 04, 06, 12, 19 | done 2026-12-27 ([closed](../closed.md)) |
 | 15 | Extension types pass | 04, 08, 12, 19 | done 2026-12-27 ([closed](../closed.md)) |
 | 16 | App icons pass | 02, 04, 07, 12, 19 | done 2026-12-27 ([closed](../closed.md)) |
-| 17 | [Run the re-read and upload it](issues/17-run-reread.md) | 10, 11, 13–16, private-state/04 | ready-for-human |
+| 17 | [Run the re-read and upload it](issues/17-run-reread.md) | 10, 11, 13–16, 22, private-state/04 | ready-for-human |
 | 18 | [Facts Summary with the new facts](issues/18-facts-summary-new-facts.md) | 01, 10, 13, 14, 15 | ready-for-agent |
 | 19 | Read one file from the zip | nothing | done 2026-12-27 ([closed](../closed.md)) |
 | 20 | [Maker patches and `tweak-overrides.json`](issues/20-maker-patches.md) | 13 | needs-triage (on hold, decision 29) |
 | 21 | Split the facts store into 16 files | nothing | done 2026-12-27 ([closed](../closed.md)) |
+| 22 | [Split the seed across computers](issues/22-split-seed.md) | nothing | ready-for-agent |
 
 **Waves of parallel work:**
 

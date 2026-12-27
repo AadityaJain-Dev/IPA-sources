@@ -1,7 +1,7 @@
 # 17: Run the re-read and upload it
 
 Status: ready-for-human
-Blocked by: 10, 11, 13, 14, 15, 16, private-state/04
+Blocked by: 10, 11, 13, 14, 15, 16, 22, private-state/04
 
 Spec: [../spec.md](../spec.md), *Facts version and the re-read*
 
