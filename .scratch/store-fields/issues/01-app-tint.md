@@ -1,7 +1,7 @@
 # 01: An app's tint from its icon
 
 Status: ready-for-agent
-Blocked by: shared-bundle-ids 01 (icons keyed by **Fingerprint**)
+Blocked by: nothing (shared-bundle-ids 01, which keys icons by **Fingerprint**, is merged)
 
 Spec: [../spec.md](../spec.md), *Decisions*
 

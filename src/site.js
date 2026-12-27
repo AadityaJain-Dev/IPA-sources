@@ -116,6 +116,12 @@ export function renderReport(run) {
   lines.push('## Values corrected by the IPA', '');
   lines.push(`- Minimum iOS: ${c.minOSVersion} · size: ${c.size} · bundle ID: ${c.bundleID} · version: ${c.version}`, '');
   if (run.unknownTrustSlugs?.length) lines.push('## Slugs in trust.json that match no Source', '', list(run.unknownTrustSlugs, escapeMarkdown));
+  if (run.sharedBundleIDs) {
+    const { count, apps, mixed, top } = run.sharedBundleIDs;
+    lines.push('## Shared Bundle IDs', '', `- Shared Bundle IDs: ${count}, covering ${apps} apps; ${mixed} carry two or more Fingerprints`);
+    // A bundle ID comes from a third party: nothing in it may end its code span or its line.
+    lines.push(...top.map((row) => `- \`${String(row.bundleID).replace(/`/g, '').replace(/\s+/g, ' ')}\`: ${row.sources} Source Files, ${row.fingerprints} Fingerprints`), '');
+  }
   lines.push('## Unknown Download Origins', '', list(run.unknownOrigins ?? [], ([origin, n]) => `${escapeMarkdown(origin)}: ${n}`));
   lines.push('## Library names not seen before', '', list(run.unknownLibraries ?? [], (name) => `\`${String(name).replace(/`/g, '')}\``, 100));
   lines.push('## New Variants', '', list(run.newVariants ?? [], (v) => `${escapeMarkdown(v.source)}: ${escapeMarkdown(v.name)} → \`${v.id}\` (Fingerprint \`${String(v.fingerprint).replace(/`/g, '')}\`)`, 100));
