@@ -34,6 +34,7 @@ test('reads the facts of an IPA with explicit ranges only', async () => {
     iconFiles: [],
     requiredCapabilities: [],
     permissions: [],
+    main: { unread: 'Info.plist names no executable' },
   });
   assert.equal(fetch.requests[0].method, 'HEAD');
   assert.ok(fetch.requests.slice(1).every((r) => /^bytes=\d+-\d+$/.test(r.range)), 'never a suffix range');
@@ -249,7 +250,7 @@ test('a build whose Info.plist is not read still keeps the file list facts', asy
   assert.ok(unchecked.unchecked && partial.damaged);
   for (const facts of [unchecked, partial]) {
     assert.deepEqual(pick(facts, Object.keys(RICH_LIST_FACTS)), RICH_LIST_FACTS);
-    for (const key of ['bundleID', 'displayName', 'executable', 'iconFiles', 'requiredCapabilities', 'permissions']) assert.equal(facts[key], null, key);
+    for (const key of ['bundleID', 'displayName', 'executable', 'iconFiles', 'requiredCapabilities', 'permissions', 'main']) assert.equal(facts[key], null, key);
   }
 });
 
