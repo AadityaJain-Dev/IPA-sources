@@ -18,3 +18,5 @@ Test-first, in `src/zip.js` and `src/ipa-reader.js`. Split out of step 04. Steps
 - Tests cover: a stored entry, a deflated entry, a truncated deflate stream with `partial` (bytes returned) and without (error), output over `maxBytes`, a local header with a longer extra field than the central one, a missing entry, and a fake fetch asked for exactly one range.
 
 ## Comments
+
+- Built as `ipa.readZipEntry(name, options)` on the object `readIpa.open(url)` returns. Two departures: it asks for a second range when the local header's extra field is over 1 KB (one is not enough then), and the local header name check now also matches latin1, so Info.plist is found in macOS zips with non-ASCII names (UTF-8 names without the UTF-8 flag) instead of the build being marked damaged.
