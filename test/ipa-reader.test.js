@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { createIpaReader, FileError, HostTroubleError, ConnectionError, parseRetryAfter, WHOLE_FILE_LIMIT } from '../src/ipa-reader.js';
 import { fakeFetch, makeIpa, serve } from './helpers/fake-host.js';
 import { buildZip } from './helpers/zip-builder.js';
+import { arrayObject, buildBplist, stringObject } from './helpers/bplist-builder.js';
 import { findLocalHeader } from '../src/zip.js';
 import { randomBytes } from 'node:crypto';
 
@@ -53,6 +54,16 @@ test('broken files are FileErrors', async () => {
   await assert.rejects(reader('https://h/noplist.ipa'), /No Payload/);
   await assert.rejects(reader('https://h/badplist.ipa'), (e) => e instanceof FileError && /Info.plist/.test(e.message));
   await assert.rejects(reader('https://h/missing.ipa'), (e) => e instanceof FileError && /404/.test(e.message));
+});
+
+test('a hostile Info.plist is a FileError, not a hang', async () => {
+  const levels = 7;
+  const bomb = buildBplist([
+    ...Array.from({ length: levels }, (_, i) => arrayObject(Array(14).fill(i + 1))),
+    stringObject('x'),
+  ]);
+  const fetch = fakeFetch({ [URL_A]: buildZip([{ name: 'Payload/App.app/Info.plist', data: bomb }]) });
+  await assert.rejects(createIpaReader({ fetch })(URL_A), (e) => e instanceof FileError && /^Info\.plist: /.test(e.message));
 });
 
 test('a host that ignores ranges: small files are read whole once, big ones fail', async () => {
