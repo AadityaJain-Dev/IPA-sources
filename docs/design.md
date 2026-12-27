@@ -422,6 +422,7 @@ Watches the `<token>` in `fastsign.dev/d/<token>/<handle>/<file>` links, which c
   - app icon converter (`cgbi.js`): turns Apple's altered CgBI PNG into a standard PNG and returns a standard PNG as is. Anything else gives `null`: a broken file, one over 1024×1024 or 4 MB (read or written), or an interlaced or non-RGB(A) 8-bit CgBI. Each row keeps its PNG filter type, so the result is about as small as the input. Not wired in yet
   - extension point labels (`extension-points.js`: what each app extension is, from its extension point identifier, and one line that lists a build's extensions)
   - **Fingerprint**
+  - App Store facts from `iTunesMetadata.plist` (`itunes-metadata.js`, not read by the inspector yet). The file also holds the downloader's Apple ID, name and purchase details, so it is read through an allowlist: `itemId`, `softwareVersionBundleId`, `itemName`, `artistName`, `artistId`, `genre`, `genreId`, `subgenres` (`{ genreId, genre }`, in the plist's order, at most 16) and `releaseDate`. Every key is present, `null` when missing or of the wrong type (a string of digits counts as a number; a string over 256 characters is `null`). Apple's genre names are kept as they are. A file that is broken, not a dictionary or over 128 KiB gives `null`, and no error is raised, because the plist reader's messages quote the file
   - **Variant** grouping and **Variant ID** registry
   - **Source File** builder and validation
   - **Source** icons and **Developer Source** avatars (cache, refresh, rejected files)

@@ -26,3 +26,5 @@ A pure module, `src/itunes-metadata.js`, test-first. Step 11 wires it in.
 - `docs/design.md` *Code and tests* lists the module.
 
 ## Comments
+
+- Added beside `appStoreFacts`: `parseAppStore(bytes)` and `MAX_PLIST_BYTES` (128 KiB). Step 11 should use both (the cap for `readZipEntry`, then `parseAppStore`) instead of calling `parsePlist`: the plist reader's error messages quote the file, so catching and reporting them would break "An error message never quotes the plist's content". `parseAppStore` returns `null` and never throws.
