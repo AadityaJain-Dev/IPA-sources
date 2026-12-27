@@ -16,7 +16,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { parseArgs } from 'node:util';
 import { constants, inflateRawSync } from 'node:zlib';
 import { loadConfig } from '../src/config.js';
-import { factsKey, readFactsFile, STATUS } from '../src/facts-store.js';
+import { factsKey, readFacts, STATUS } from '../src/facts-store.js';
 import { hostKey } from '../src/inspector.js';
 import { describeFileList, normalizeLibraryName } from '../src/ipa-contents.js';
 import { SLOW_DOWN } from '../src/limited-fetch.js';
@@ -713,9 +713,9 @@ async function main() {
   const folder = join(root, '.cache', 'sample');
   const rawFolder = join(folder, 'raw');
   mkdirSync(rawFolder, { recursive: true });
-  const factsFile = values.facts ?? join(folder, 'ipa-facts.jsonl');
-  const records = readFactsFile(factsFile);
-  if (!records.size) throw new Error(`No facts in ${factsFile}. Copy them first: git show origin/publish:_state/ipa-facts.jsonl > .cache/sample/ipa-facts.jsonl`);
+  const factsFile = values.facts ?? join(folder, 'ipa-facts'); // a store folder, or one file
+  const records = readFacts(factsFile);
+  if (!records.size) throw new Error(`No facts in ${factsFile}. Copy them first: git -c core.autocrlf=false archive --prefix=ipa-facts/ origin/publish:_state/ipa-facts | tar -x -C .cache/sample`);
 
   const resultsFile = join(folder, 'results.json');
   const results = existsSync(resultsFile) ? JSON.parse(readFileSync(resultsFile, 'utf8')) : { reads: [], failures: [] };

@@ -10,6 +10,7 @@ import { mergeFacts, neverAttempted, runBuild } from '../src/pipeline.js';
 import { validateConfig } from '../src/config.js';
 import { renderReport } from '../src/site.js';
 import { fakeFetch, fakeClock, makeIpa } from './helpers/fake-host.js';
+import { storeLines } from './helpers/facts.js';
 
 const DAY = 86_400_000;
 const NOW = Date.parse('2026-12-26T03:00:00Z');
@@ -55,11 +56,11 @@ test('reading a facts file with one file under several tokens keeps one record: 
 
 test('compacting rewrites a token-keyed store with one line per file', () => {
   const dir = temp();
-  const store = openFactsStore(join(dir, 'ipa-facts.jsonl'));
+  const store = openFactsStore(join(dir, 'ipa-facts'));
   store.append({ url: tg('t1'), status: 'ok', checkedAt: '2026-12-21T10:00:00Z' });
   store.append({ url: tg('t2'), status: 'ok', checkedAt: '2026-12-22T10:00:00Z' });
   store.compact();
-  assert.equal(readFileSync(join(dir, 'ipa-facts.jsonl'), 'utf8').trim().split('\n').length, 1);
+  assert.equal(storeLines(join(dir, 'ipa-facts')).length, 1);
 });
 
 test('selectWork and neverAttempted treat the same file under a new token as already read', () => {
@@ -121,7 +122,7 @@ test('regression: a rotated token makes no IPA "never tried" again, and the repo
   assert.equal(second.run.inspection.neverTried, 0);
   assert.equal(second.run.inspection.total, 0, 'nothing is read again');
   assert.doesNotMatch(second.report, /Unusually many/);
-  const lines = readFileSync(join(out, '_state', 'ipa-facts.jsonl'), 'utf8').trim().split('\n');
+  const lines = storeLines(join(out, '_state', 'ipa-facts'));
   assert.equal(lines.length, 30, 'one record per file, not one per token');
 });
 
@@ -138,7 +139,7 @@ test('regression: records of IPAs gone from the Aggregate Repo are kept 30 days,
   const day = (n) => ({ config, out, sourcesFile, clock: fakeClock(), now: () => new Date(NOW + n * DAY) });
   await runBuild({ ...day(0), fetch: network('tokenone', 5) });
   await runBuild({ ...day(1), fetch: network('tokenone', 3) });
-  const read = () => readFileSync(join(out, '_state', 'ipa-facts.jsonl'), 'utf8').trim().split('\n').map((l) => JSON.parse(l));
+  const read = () => storeLines(join(out, '_state', 'ipa-facts')).map((l) => JSON.parse(l));
   assert.equal(read().length, 5);
   assert.equal(read().filter((r) => r.missingSince).length, 2);
   await runBuild({ ...day(20), fetch: network('tokenone', 3) });

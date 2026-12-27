@@ -40,12 +40,16 @@ _Avoid_: duplicate, fork
 What an **Entry**'s IPA actually contains that identifies its tweak: the injected tweak libraries and whether it has app extensions. **Entries** of one **App** with the same **Fingerprint** belong to the same **Variant**.
 _Avoid_: hash, signature
 
+**Settings Bundle**:
+A tweak's own `*.bundle` folder in the app, holding its settings screen (`Root.plist`) or its English strings, which give the feature list. Apple's `Settings.bundle` is not one.
+_Avoid_: preference bundle, settings folder
+
 **Variant ID**:
 The bundle identifier a **Source File** gives a **Variant**: the real one for one **Variant** per **App**, a derived one for the others. Once given, it never changes.
 _Avoid_: fake bundle ID, alias
 
 **Facts Summary**:
-The verified facts about a build (tweaks, extensions, devices, minimum iOS, real bundle ID, size, warnings) placed at the top of its description in a **Source File**.
+The verified facts about a build (tweaks, extensions, minimum iOS, devices) and its warnings, placed at the top of its description in a **Source File**.
 _Avoid_: header, metadata block
 
 **Facts key**:
@@ -55,6 +59,10 @@ _Avoid_: URL key, cache key
 **Facts version**:
 Which set of facts an IPA's record holds. It goes up when a read starts collecting more; a record below the current version stays in use until the local seed run reads that IPA again.
 _Avoid_: schema version, format version
+
+**Tweak File**:
+A file inside an IPA that can belong to its tweak: a `.dylib` anywhere in the app (Swift's own libraries not counted), or the `Root.plist` or an English `.strings` file of a tweak's own bundle. A bundle is a tweak's own when it holds a `Root.plist` or is named after one of those `.dylib` files; Apple's `Settings.bundle` and a framework's bundles never are. The CRC32 and size that the zip lists for a **Tweak File** identify it without downloading it.
+_Avoid_: mod file, payload
 
 **Build Marker**:
 A label saying how an **Entry**'s build differs from others of the same tweak (for example "No Plugins", "Not Patched", "iOS 15+", "TrollStore only"); it may appear in the name, the file name, the subtitle or the description.

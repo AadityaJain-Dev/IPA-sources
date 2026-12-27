@@ -1,8 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { findCentralDirectory, parseCentralDirectory, readLocalFile, localFileRange, inflateEntry, ZipError, ZipNeedMoreError } from '../src/zip.js';
-import { deflateRawSync } from 'node:zlib';
-import { buildZip } from './helpers/zip-builder.js';
+import { crc32, deflateRawSync } from 'node:zlib';
+import { buildZip, dos } from './helpers/zip-builder.js';
 
 const files = [
   { name: 'Payload/', data: '', method: 0 },
@@ -31,6 +31,15 @@ for (const zip64 of [false, true]) {
     assert.equal(plist.method, 8);
     assert.equal(plist.uncompressedSize, files[1].data.length);
     assert.ok(plist.localHeaderOffset >= 5000);
+  });
+
+  test(`${label}: each file list record gives the file's CRC32 and DOS date and time`, () => {
+    const stamp = dos(2026, 3, 14, 15, 9, 26);
+    const zip = buildZip(files.map((file) => ({ ...file, ...stamp })), { zip64 });
+    const directory = findCentralDirectory(tailOf(zip, 131072), zip.length);
+    const entries = parseCentralDirectory(zip.subarray(directory.offset, directory.offset + directory.size));
+    assert.deepEqual(entries.map((entry) => entry.crc32), files.map((file) => crc32(Buffer.from(file.data))));
+    assert.deepEqual(entries.map(({ dosDate, dosTime }) => ({ dosDate, dosTime })), files.map(() => stamp));
   });
 
   test(`${label}: reads stored and deflated files through their local headers`, () => {

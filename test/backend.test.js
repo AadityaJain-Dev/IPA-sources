@@ -1,12 +1,14 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import { appendFileSync, chmodSync, cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { pathToFileURL } from 'node:url';
 import { pullState, pushState, redact } from '../src/backend.js';
 import { PinConflictError } from '../src/state-files.js';
+import { openFactsStore } from '../src/facts-store.js';
 import { main } from '../src/cli.js';
 
 const env = { GIT_AUTHOR_NAME: 'Test', GIT_AUTHOR_EMAIL: 'test@example.invalid', GIT_COMMITTER_NAME: 'Test', GIT_COMMITTER_EMAIL: 'test@example.invalid' };
@@ -18,8 +20,20 @@ const registry = (variants) => `${JSON.stringify({ version: 1, libraries: [], so
 const variant = (id) => ({ id, entries: [] });
 const PINNED = { 'x|ext': variant('com.a') };
 
+// One file of the facts store, and URLs whose records all belong in it.
+const factsFileOf = (url) => `ipa-facts/${createHash('sha1').update(url).digest('hex')[0]}.jsonl`;
+const FIRST = 'https://a/1.ipa';
+const FACTS = factsFileOf(FIRST);
+function neighbour(name) {
+  for (let n = 0; ; n += 1) {
+    const url = `https://a/${name}-${n}.ipa`;
+    if (factsFileOf(url) === FACTS) return url;
+  }
+}
+const [SECOND, OURS, THEIRS] = ['2', 'ours', 'theirs'].map(neighbour);
+
 const START = {
-  'ipa-facts.jsonl': lines(ok('https://a/1.ipa')),
+  [FACTS]: lines(ok(FIRST)),
   'variants.json': registry(PINNED),
   'hosts.json': '{"version":1}\n',
   'avatars/github-a.png': 'picture-a',
@@ -96,9 +110,9 @@ test('a later pull makes the state files match the remote and leaves other files
   const backend = remoteWith();
   const dir = backend.clone('a');
   write(dir, { 'hosts.json': 'local edit', 'avatars/untracked.png': 'x', 'notes.txt': 'mine' });
-  otherWriter(backend, { 'ipa-facts.jsonl': lines(ok('https://a/2.ipa')) });
+  otherWriter(backend, { [FACTS]: lines(ok(SECOND)) });
   pullState({ remoteURL: backend.remote, dir, env });
-  assert.equal(readFileSync(join(dir, 'ipa-facts.jsonl'), 'utf8'), lines(ok('https://a/2.ipa')));
+  assert.equal(readFileSync(join(dir, FACTS), 'utf8'), lines(ok(SECOND)));
   assert.equal(readFileSync(join(dir, 'hosts.json'), 'utf8'), START['hosts.json']);
   assert.equal(existsSync(join(dir, 'avatars/untracked.png')), false);
   assert.equal(readFileSync(join(dir, 'notes.txt'), 'utf8'), 'mine');
@@ -130,16 +144,16 @@ test('a clean push commits the state files and nothing outside the list', () => 
   const backend = remoteWith();
   const dir = backend.clone('a');
   write(dir, {
-    'ipa-facts.jsonl': lines(ok('https://a/1.ipa'), ok('https://a/2.ipa')),
+    [FACTS]: lines(ok(FIRST), ok(SECOND)),
     'avatars/github-b.png': 'picture-b',
     'avatars/github-a.png': null,
     'notes.txt': 'untracked',
-    'ipa-facts.jsonl.tmp': 'half written',
+    'ipa-facts.0.jsonl.tmp': 'half written',
     'staged.txt': 'staged by someone',
   });
   git(['add', 'staged.txt'], dir);
   assert.deepEqual(push(dir), { pushed: true });
-  assert.deepEqual(backend.tracked(), ['avatars/github-b.png', 'bridges.json', 'hosts.json', 'ipa-facts.jsonl', 'variants.json']);
+  assert.deepEqual(backend.tracked(), ['avatars/github-b.png', 'bridges.json', 'hosts.json', FACTS, 'variants.json']);
   assert.equal(git(['log', '-1', '--format=%s', 'main'], backend.remote), 'run');
   assert.equal(readFileSync(join(dir, 'notes.txt'), 'utf8'), 'untracked');
 });
@@ -148,18 +162,18 @@ test('a rejected push is merged and retried, keeping both writers\' Variants and
   const backend = remoteWith();
   const dir = backend.clone('a');
   otherWriter(backend, {
-    'ipa-facts.jsonl': lines(ok('https://a/1.ipa'), ok('https://a/theirs.ipa')),
+    [FACTS]: lines(ok(FIRST), ok(THEIRS)),
     'variants.json': registry({ ...PINNED, 'z|ext': variant('com.a.z') }),
     'README.md': 'added by hand',
   });
   write(dir, {
-    'ipa-facts.jsonl': lines(ok('https://a/1.ipa'), ok('https://a/ours.ipa')),
+    [FACTS]: lines(ok(FIRST), ok(OURS)),
     'variants.json': registry({ ...PINNED, 'y|ext': variant('com.a.y') }),
   });
   const messages = [];
   assert.deepEqual(push(dir, { log: (m) => messages.push(m) }), { pushed: true });
   assert.equal(backend.commits(), 3);
-  assert.match(backend.show('ipa-facts.jsonl'), /1\.ipa[\s\S]*ours\.ipa[\s\S]*theirs\.ipa/);
+  assert.match(backend.show(FACTS), /1\.ipa[\s\S]*ours-[\s\S]*theirs-/);
   const { variants } = JSON.parse(backend.show('variants.json')).sources.demo['com.a'];
   assert.deepEqual([variants['x|ext'].id, variants['y|ext'].id, variants['z|ext'].id], ['com.a', 'com.a.y', 'com.a.z']);
   assert.equal(backend.show('README.md'), 'added by hand');
@@ -171,10 +185,10 @@ test('a rejected push from a shallow clone, as the workflow checks out, is merge
   otherWriter(backend, { 'hosts.json': '{"version":2}\n' });
   const dir = join(backend.root, 'shallow');
   git(['clone', '-q', '--depth', '1', pathToFileURL(backend.remote).href, dir], backend.root);
-  otherWriter(backend, { 'ipa-facts.jsonl': lines(ok('https://a/theirs.ipa')) });
+  otherWriter(backend, { [FACTS]: lines(ok(THEIRS)) });
   write(dir, { 'variants.json': registry({ ...PINNED, 'y|ext': variant('com.a.y') }) });
   assert.deepEqual(push(dir), { pushed: true });
-  assert.match(backend.show('ipa-facts.jsonl'), /theirs\.ipa/);
+  assert.match(backend.show(FACTS), /theirs-/);
   assert.match(backend.show('variants.json'), /com\.a\.y/);
   assert.match(backend.show('hosts.json'), /"version":2/);
 });
@@ -214,7 +228,7 @@ test('a file this writer did not change keeps the remote\'s newer copy', () => {
   const backend = remoteWith();
   const dir = backend.clone('a');
   otherWriter(backend, { 'hosts.json': 'newer hosts', 'avatars/github-a.png': null });
-  write(dir, { 'ipa-facts.jsonl': lines(ok('https://a/ours.ipa')) });
+  write(dir, { [FACTS]: lines(ok(OURS)) });
   push(dir);
   assert.equal(backend.show('hosts.json'), 'newer hosts');
   assert.ok(!backend.tracked().includes('avatars/github-a.png'));
@@ -278,4 +292,54 @@ test('state-push pushes a state folder and exits 0, or 1 when it cannot', async 
   assert.match(printed.join('\n'), /Nothing to push/);
   assert.equal(await main(['state-push', '--state', join(backend.root, 'missing')], io), 1);
   assert.equal(await main(['state-push'], io), 1);
+});
+
+/** Records in the writer's store, through the store itself. */
+function record(dir, ...records) {
+  const store = openFactsStore(join(dir, 'ipa-facts'));
+  for (const r of records) store.append(r);
+  store.compact();
+}
+const parsed = (text) => text.split('\n').filter(Boolean).map((line) => JSON.parse(line));
+
+test('two writers who changed different records in one facts file are merged record by record, by pickRecord', () => {
+  const backend = remoteWith();
+  const a = backend.clone('a');
+  const b = backend.clone('b');
+  record(a, { url: OURS, status: 'ok', checkedAt: '2026-12-21' }, { url: SECOND, status: 'ok', checkedAt: '2026-12-21' });
+  record(b, { url: THEIRS, status: 'ok', checkedAt: '2026-12-22' }, { url: SECOND, status: 'failed', lastTriedAt: '2026-12-25' });
+  assert.deepEqual(push(b), { pushed: true });
+  assert.deepEqual(push(a), { pushed: true });
+  assert.deepEqual(parsed(backend.show(FACTS)).map((r) => [r.url, r.status]), [[FIRST, 'ok'], [SECOND, 'ok'], [OURS, 'ok'], [THEIRS, 'ok']]);
+});
+
+const OLD = 'ipa-facts.jsonl';
+const oldStore = (...records) => ({ ...START, [FACTS]: null, [OLD]: lines(...records) });
+
+/** A remote still holding the facts store as one file. */
+function remoteWithOldStore() {
+  const backend = remoteWith();
+  otherWriter(backend, { [FACTS]: null, [OLD]: oldStore(ok(FIRST), ok(SECOND))[OLD] });
+  return backend;
+}
+
+test('moving the old single file into the folder is pushed, the old file\'s removal included', () => {
+  const backend = remoteWithOldStore();
+  const dir = backend.clone('a');
+  record(dir);
+  assert.deepEqual(push(dir), { pushed: true });
+  assert.ok(!backend.tracked().includes(OLD));
+  assert.deepEqual(parsed(backend.show(FACTS)), [ok(FIRST), ok(SECOND)]);
+  assert.equal(backend.tracked().filter((path) => path.startsWith('ipa-facts/')).length, 16);
+  assert.equal(existsSync(join(backend.clone('b'), OLD)), false);
+});
+
+test('an old file another writer changed during the move is kept on the remote, not dropped', () => {
+  const backend = remoteWithOldStore();
+  const dir = backend.clone('a');
+  otherWriter(backend, { [OLD]: lines(ok(FIRST), ok(SECOND), ok(THEIRS)) });
+  record(dir, ok(OURS));
+  assert.deepEqual(push(dir), { pushed: true });
+  assert.equal(backend.show(OLD), lines(ok(FIRST), ok(SECOND), ok(THEIRS)).trim());
+  assert.match(backend.show(FACTS), /ours-/);
 });
