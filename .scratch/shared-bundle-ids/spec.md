@@ -4,7 +4,7 @@ Status: ready-for-agent
 
 A **Shared Bundle ID** is a bundle ID that more than one **Source File** publishes, often for different tweaks of the same original app ([GLOSSARY.md](../../GLOSSARY.md)). On 2026-12-28 there were 373 of them, covering 909 apps. `com.burbn.instagram` was in 15 Source Files: RyukGram, Regram, Beegram, Theta and more.
 
-What a **Store** shows for them is fixed in the Store, not in our IDs: changing an ID would cut installed copies off from updates and make the app uninstallable in AltStore. See [docs/store-compatibility.md](../../docs/store-compatibility.md) and [.scratch/baristore](../baristore/spec.md). Two things are ours to fix, decided 2026-12-28 while grilling the BariStore report.
+What a **Store** shows for them is fixed in the Store, not in our IDs: changing an ID would cut installed copies off from updates and make the app uninstallable in AltStore. See [docs/store-compatibility.md](../../docs/store-compatibility.md); the BariStore fix is an issue on BariStore itself. Two things are ours to fix, decided 2026-12-28 while grilling the BariStore report.
 
 ## Decisions
 

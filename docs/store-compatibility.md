@@ -44,7 +44,7 @@ One **Variant** per **App** keeps the real bundle ID in each **Source File** (AD
 | **BariStore** (1.7.2, `f5ee573`) | **One app**, with one version per source | **The first source's** for name, developer, subtitle, description and tint; the first that has one for icon, screenshots and category | The source and channel it was installed from (`app.offer()`) |
 | **FlareStore** | Unknown (closed source) | Unknown | Unknown |
 
-So only BariStore mixes them up. Its page opens on the newest version from any source but shows the first source's description, icon and screenshots. The fix is in BariStore, not in our IDs: [.scratch/baristore](../.scratch/baristore/spec.md), issue 01.
+So only BariStore mixes them up. Its page opens on the newest version from any source but shows the first source's description, icon and screenshots. The fix is in BariStore, not in our IDs, as an issue filed there.
 
 ### `category` and `appPermissions` across Stores
 
@@ -192,8 +192,8 @@ These rules come from the decoders below. `src/source-file.js` follows them (spe
 - `baristore/store.py`, `parse_source()`: takes `versions[:1]` and does no dedup. Since 2026-12 it also reads SideStore's `releaseChannels`: a `stable` track stands in for missing `versions`, and other tracks are offered beside it.
 - Every field is read through `_text()`, `_list()` and `_size()`, which turn a wrong type into an empty value. A bad field never drops a source or an app; an app without `bundleIdentifier` or a download URL is skipped.
 - `_build()` merges apps by key (the JSON bundle ID). A second app with the same key from the same source is dropped; the first in file order wins.
-- The same bundle ID from different sources becomes one card with one version per source. Its name, developer, subtitle, description and tint come from the first source in the user's list. Its icon, screenshots and category come from the first source that has them. The page opens on the newest stable version from any source (`page/store.js`, `defaultVersion()`). It shows that version's own name (`app_name`) and notes, but the card's description, icon and screenshots (1.7.2; issue 01 in [.scratch/baristore](../.scratch/baristore/spec.md)).
-- The Sources tab draws a generic glyph for every source but BariStore's own, and no source's `iconURL` is read (`page/sources.js`, `srcIcon()`; issue 02).
+- The same bundle ID from different sources becomes one card with one version per source. Its name, developer, subtitle, description and tint come from the first source in the user's list. Its icon, screenshots and category come from the first source that has them. The page opens on the newest stable version from any source (`page/store.js`, `defaultVersion()`). It shows that version's own name (`app_name`) and notes, but the card's description, icon and screenshots(1.7.2).
+- The Sources tab draws a generic glyph for every source but BariStore's own, and no source's `iconURL` is read (`page/sources.js`, `srcIcon()`).
 - The source name is the top-level `name`. A non-empty `identifier` dedups sources: a later source with the same identifier is folded into the first.
 - Signing uses the IPA's ID (`install.py`, `new_identifier(main.id, team)`). A second install of the same ID gets `…2.TEAM`.
 - Install records store `original_id` and `store_key` (the JSON ID). Updates and "installed" badges match on `store_key`.

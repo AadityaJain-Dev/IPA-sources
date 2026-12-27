@@ -93,7 +93,7 @@ Everything below has no open blocker. Each item is one agent; check the shared-f
 
 **You (the maintainer):**
 - Finish ipa-reread 17: the run is done (2026-12-28). Post its numbers and decide the parked items.
-- File the BariStore issues ([.scratch/baristore](baristore/spec.md) 01–03, text in `github/`) and run an agent in `../BariStore` for each.
+- File the three BariStore issues (merged app fields, source icons, older versions) and run an agent for each. Their specs and GitHub texts are in the BariStore fork, in `.scratch/ipa-sources-fixes/`, a folder git ignores there.
 - telegram-bridge 01 (`needs-info`): research the four decisions and how fastsign does it.
 - Later: private-state 08 (rewrite `publish` history), leave-aggregate-repo 04 (switch), moving the three Bridge specs to their own repositories, and the website redesign.
 
