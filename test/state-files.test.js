@@ -44,6 +44,8 @@ test('the list names every state file with its merge rule and what the seed move
       ['tweak-files.jsonl', 'newer', true, true],
       ['settings-bundles.jsonl', 'newer', true, true],
       ['extension-types.json', 'newer', true, true],
+      ['app-icons/', 'follows', true, true],
+      ['app-icons.json', 'newer', true, true],
     ],
   );
 });

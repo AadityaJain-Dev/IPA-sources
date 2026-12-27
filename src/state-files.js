@@ -44,6 +44,7 @@ export const STATE_FILES = Object.freeze([
   ...passStoreRows('tweak-files.jsonl'),
   ...passStoreRows('settings-bundles.jsonl'),
   ...passStoreRows('extension-types.json'),
+  ...passStoreRows('app-icons.json', { folder: true }),
 ]);
 
 function copyOrRemove(from, to) {
@@ -164,6 +165,8 @@ function indexBeside(path) {
 function followIndex({ ours, theirs, out, name = basename(out), indexes }) {
   const [mine, remote] = [ours, theirs].map((path) => (path && existsSync(path) ? path : null));
   if (!mine || !remote) return copyOrRemove(mine ?? remote ?? '', out);
+  // Two equal copies, the usual case in a seed merge, need no index: reading it for every file would take minutes.
+  if (readFileSync(mine).equals(readFileSync(remote))) return mine === out || remote === out ? undefined : copyFileSync(mine, out);
   const [ourRecord, theirRecord] = [indexes?.ours ?? indexBeside(mine), indexes?.theirs ?? indexBeside(remote)].map((path) =>
     [...readPassStore(path ?? '').values()].find((record) => record.file === name));
   const oursWins = ourRecord && (!theirRecord || pickPassRecord(theirRecord, ourRecord) === ourRecord);

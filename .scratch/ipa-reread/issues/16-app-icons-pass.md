@@ -19,3 +19,5 @@ A pass (`src/icon-pass.js`), test-first. Store: `_state/app-icons/<real bundle I
 - Tests cover: the fallback used only without an **Entry** icon, a **Source** icon never replaced, a formerly dropped app now kept and counted, validation still passing, a missing icon.
 
 ## Comments
+- Built 2026-12-27. Two departures: a bundle ID with capitals is stored as `<lowercased ID>~<hash>.png`, because Windows file names ignore case; and `followIndex` (`state-files.js`) now skips the index when both copies are equal, so a seed merge of thousands of icons takes seconds rather than minutes.
+- For the maintainer: all 16,553 **Entries** of the Aggregate Repo saved on 2026-12-26 give an icon URL, so no app is published with our icon today, while the pass still reads about 3,400 icons (about 100 MB into the **Backend**). `passes.appIcons.maxPerRun` or keeping only used icons would change that.
