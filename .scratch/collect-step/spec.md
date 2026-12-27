@@ -24,8 +24,9 @@ The pipeline gets a first step, *Collect*. It runs the **Collectors**, merges th
 - **There are two Collectors**: the **Aggregate Repo** and feeds. No `collectors` setting: the feed **Collector** reads whatever `feeds.json` lists, which is nothing until a feed is added. leave-aggregate-repo adds the one setting, `input`, that decides how the **Aggregate Repo** is used.
 - **Attribution.** *Classify* checks, in order:
   1. the **Download Origin** rules of `sources.json`, as today, so no published **Entry** of a named **Source** ever moves
-  2. the **Entry**'s `sourceSlug`: the slug of the feed that listed it when it was first archived
-  3. a **Developer Source** for GitHub releases, then **Unclassified**, as today
+  2. a **Developer Source** for GitHub releases, as today, wherever the **Entry** was first seen (roadmap decision 33)
+  3. the **Entry**'s `sourceSlug`: the slug of the feed that listed it when it was first archived
+  4. **Unclassified**
 
   `sourceSlug` is set once, when an **Entry** is first archived, and never changes. An **Entry** first seen through the **Aggregate Repo** has none, so it never moves to a feed's **Source** later. This lets a **Bridge** (whose links point at its own host) and a new feed fill their own **Source**, and it is why ADR-0001's second rejected option is reopened only for **Entries** no named **Source** claims.
 - **Merge by Facts key**, never by raw URL: the fastsign token in `/d/<token>/` changes about daily (roadmap decision 14).

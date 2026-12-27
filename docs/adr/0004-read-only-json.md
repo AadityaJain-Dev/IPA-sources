@@ -22,10 +22,11 @@ This repository reads only the **Aggregate Repo** and AltStore-format feeds. It 
 A feed also says which **Source** an **Entry** may belong to. The order is:
 
 1. The **Download Origin** rules of `sources.json`, as before, so no published **Entry** of a **Source** listed there moves.
-2. The **Entry**'s `sourceSlug`: the slug of the feed that listed it when it was first archived.
-3. As before: a **Developer Source** for GitHub releases, then **Unclassified**.
+2. As before: a **Developer Source** for GitHub releases, wherever the **Entry** was first seen (roadmap decision 33).
+3. The **Entry**'s `sourceSlug`: the slug of the feed that listed it when it was first archived.
+4. **Unclassified**.
 
-`sourceSlug` is set once, when an **Entry** is first archived, and never changes. An **Entry** first seen only through the **Aggregate Repo** has none, so it never moves to a feed's **Source** later. This lets a new feed, or a **Bridge** whose links point at its own host, fill its own **Source**.
+`sourceSlug` is set once, when an **Entry** is first archived, and never changes. An **Entry** first seen only through the **Aggregate Repo** has none, so it never moves to a feed's **Source** later. This lets a new feed, or a **Bridge** whose links point at its own host, fill its own **Source**. A developer's GitHub releases always stay in that developer's **Developer Source**, so its subscribers keep every update whichever feed listed the build first.
 
 ## Considered Options
 
@@ -37,4 +38,4 @@ A feed also says which **Source** an **Entry** may belong to. The order is:
 
 - What has no feed brings nothing directly until someone builds a **Bridge**. The Telegram channels keep arriving only through the **Aggregate Repo** until then.
 - The cost that made ADR-0001 reject the feeds comes back: one request per feed per run, and each feed to keep working. One failing feed must not stop a run.
-- Because `sourceSlug` comes before the **Developer Source** step, a new build that a feed lists first goes to the feed's **Source** even when it links to a **Developer**'s GitHub releases. The **Developer Source** keeps what it already published but does not get that build.
+- Because the **Developer Source** step comes before `sourceSlug`, a feed that only re-lists GitHub releases fills no **Source** of its own, and a GitHub **Bridge**'s builds land in **Developer Sources**, as they do today through the **Aggregate Repo**. The maintainer chose this (roadmap decision 33) so that people subscribed to a **Developer Source** never miss a build.

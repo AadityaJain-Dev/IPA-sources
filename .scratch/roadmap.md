@@ -184,6 +184,7 @@ The maintainer's answers when every spec was triaged. Specs and tickets were rew
 30. `iTunesMetadata.plist` is still read on every IPA, although almost no IPA has one.
 31. The main program is read up to 32 KB.
 32. Private feed URLs arrive by email to the address on the maintainer's GitHub profile.
+33. A GitHub-release **Entry** goes to its **Developer Source** even when a feed listed it first: *Classify* checks the **Developer Source** step before `sourceSlug` (2026-12-27).
 
 ## Future ideas (no spec yet)
 
