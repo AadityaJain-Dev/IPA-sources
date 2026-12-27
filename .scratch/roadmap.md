@@ -20,7 +20,7 @@ The glossary is updated when the first of these is built (step [collect-step/01]
 - **Collector**: code that reads one kind of **Upstream** and returns **Entries** in the **Aggregate Repo**'s shape. There are two: the **Aggregate Repo** and feeds.
 - **Wanted List**: a list in `wanted/` of GitHub repositories, Telegram channels or websites that have no feed yet. Anyone may add to it; this repository never fetches from it.
 - **Bridge**: a feed someone builds, in another repository, for an entry on a **Wanted List**. Once submitted it is an ordinary feed.
-- **Backend**: the private repository that holds the run's state (`_state`). Its name is the repository variable `BACKEND_REPO`.
+- **Backend**: the private repository that holds the run's state (`_state`). Its name is the repository secret `BACKEND_REPO` (a secret, so Actions masks the name in public logs).
 - **Source** is broadened to: "Who published an **Entry**: an app repository, a Telegram channel or a website, whether its **Entries** reach us through the **Aggregate Repo** or an **Upstream**." (Today it reads "An upstream feed the **Aggregate Repo** collects **Entries** from", which stops being true once **Upstreams** exist.)
 
 ## The specs, in order
@@ -94,7 +94,7 @@ Everything below has no open blocker. Each item is one agent; check the shared-f
 - per-source-files 01, entry-archive 01, collect-step 01, 02 and 06, feed-collector 01, contributing 07
 
 **You (the maintainer):**
-- Create the `BACKEND_REPO` variable and the `BACKEND_TOKEN` secret (a fine-grained token for the **Backend** only, *Contents: Read and write*). Keep the **Backend** empty until private-state 06.
+- Create the `BACKEND_REPO` and `BACKEND_TOKEN` secrets (a fine-grained token for the **Backend** only, *Contents: Read and write*). Keep the **Backend** empty until private-state 06.
 - Decide how a contributor shares a private feed URL with you (contributing 01 needs one answer).
 - telegram-bridge 01 (`needs-info`): research the four decisions and how fastsign does it.
 - Later: private-state 06 (fill the **Backend**) and 08 (rewrite `publish` history), ipa-reread 17 (the re-read run), leave-aggregate-repo 04 (switch), moving the three Bridge specs to their own repositories, and the website redesign.
@@ -151,7 +151,7 @@ The maintainer's answers when every spec was triaged. Specs and tickets were rew
 8. "Not updated since <date>" uses the last day the feed could still be read, the newest across a **Source**'s feeds; a `304` counts as a good read.
 
 **State and the Backend**
-9. The private data repository is called the **Backend** in docs. Its name is the repository variable `BACKEND_REPO`, never written into code or docs.
+9. The private data repository is called the **Backend** in docs. Its name is the repository secret `BACKEND_REPO` (a secret, so Actions masks the name in public logs), never written into code or docs.
 10. Actions' `hosts.json` and avatars live in the **Backend**, and "ours wins" on merge; a local seed never uploads or downloads them.
 11. One list of state files, each with its merge rule, is built by private-state/03; later steps add their files to it. private-state/05 lands before entry-archive/03.
 12. Docs describe the **Backend** only once it is in use (private-state/04). The ADR can land first.

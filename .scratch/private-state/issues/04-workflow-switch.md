@@ -9,8 +9,8 @@ Merges only after the maintainer fills the **Backend** (step 06, the merge gate)
 
 In `.github/workflows/publish.yml`:
 
-- Before any checkout of the **Backend**, a step stops the run with "BACKEND_TOKEN or BACKEND_REPO missing" when `secrets.BACKEND_TOKEN` or `vars.BACKEND_REPO` is empty.
-- Check out the **Backend** into `./backend` with `actions/checkout`, `repository: ${{ vars.BACKEND_REPO }}` and `token: ${{ secrets.BACKEND_TOKEN }}`. If that checkout fails, the run stops with "BACKEND_TOKEN missing or expired" before building. The name is never written in the workflow.
+- Before any checkout of the **Backend**, a step stops the run with "BACKEND_TOKEN or BACKEND_REPO missing" when `secrets.BACKEND_TOKEN` or `secrets.BACKEND_REPO` is empty.
+- Check out the **Backend** into `./backend` with `actions/checkout`, `repository: ${{ secrets.BACKEND_REPO }}` and `token: ${{ secrets.BACKEND_TOKEN }}`. If that checkout fails, the run stops with "BACKEND_TOKEN missing or expired" before building. The name is never written in the workflow.
 - Build with `--state backend`.
 - Push the **Backend** first with `node src/cli.js state-push --state backend` (step 03). Commit and push `publish` only if that succeeded.
 - Remove `_state/` from `publish` in the commit step (`git rm -r -q --ignore-unmatch _state` before `git add -A`). It is a no-op once gone.
@@ -29,7 +29,7 @@ Docs, now that the **Backend** is in use (roadmap decision 12; these moved here 
 
 - A YAML test like `test/token-monitor-workflow.test.js` (a new `test/publish-workflow.test.js`) checks:
   - the missing-secret check comes before the **Backend** checkout
-  - the checkout uses `${{ vars.BACKEND_REPO }}` and `${{ secrets.BACKEND_TOKEN }}`
+  - the checkout uses `${{ secrets.BACKEND_REPO }}` and `${{ secrets.BACKEND_TOKEN }}`
   - the build passes `--state backend`
   - `state-push` comes before `git push origin HEAD:refs/heads/publish`
   - the commit step removes `_state`
