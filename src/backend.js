@@ -1,5 +1,6 @@
 // Keeps a state folder that is a git clone in step with its remote (spec "Outputs", "State folder sync").
 // Both the remote and its credentials come from the caller. Only the files in STATE_FILES are ever committed.
+// The one module that runs git.
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
@@ -18,12 +19,15 @@ export function redact(text) {
     .replace(/\b(gh[pousr]_|github_pat_)[A-Za-z0-9_]+/g, '***');
 }
 
-/** Runs git in `dir`, returning stdout (a Buffer with `binary`), or null for a failure with `allowFail`. */
-function gitRunner(dir, env, timeoutMs) {
+/**
+ * Runs git in `dir`, returning stdout (a Buffer with `binary`), or null for a failure with `allowFail`. `asCloned`
+ * leaves the line-ending setting as the clone has it, to tell what its owner changed.
+ */
+function gitRunner(dir, env, timeoutMs, { asCloned = false } = {}) {
   return (args, { allowFail = false, binary = false } = {}) => {
     try {
       // autocrlf off: state files must arrive and leave byte for byte, on Windows too.
-      const output = execFileSync('git', ['-c', 'core.autocrlf=false', ...args], {
+      const output = execFileSync('git', [...(asCloned ? [] : ['-c', 'core.autocrlf=false']), ...args], {
         cwd: dir, timeout: timeoutMs, env: { ...process.env, GIT_TERMINAL_PROMPT: '0', ...env },
         stdio: ['ignore', 'pipe', 'pipe'], maxBuffer: 512 * 1024 * 1024,
       });
@@ -41,15 +45,104 @@ const isClone = (dir) => existsSync(join(dir, '.git'));
 
 const withoutCredentials = (url) => String(url).replace(/^([a-z][a-z0-9+.-]*:\/\/)[^/@]*@/i, '$1');
 
+// A remote naming a repository on GitHub: HTTPS, ssh:// or the scp-like form, with or without a user or token.
+const GITHUB_REMOTE = /^(?:(?:https|ssh):\/\/(?:[^/@]*@)?github\.com\/|[^/@:]+@github\.com:)([^/]+\/[^/]+?)(?:\.git)?\/?$/i;
+
+/** Whether the remote `url` is the GitHub repository `repo` (`owner/name`), whatever the case. */
+export const namesGitHubRepo = (url, repo) => GITHUB_REMOTE.exec(String(url))?.[1].toLowerCase() === repo.toLowerCase();
+
+const statePaths = () => STATE_FILES.map((file) => file.path);
+
+function listed(names) {
+  const more = names.length > 5 ? ` and ${names.length - 5} more` : '';
+  return `${names.slice(0, 5).join(', ')}${more}`;
+}
+
+/**
+ * For a clone of the user's own (BACKEND_DIR): stops, before any network call, unless `dir` is a clone whose origin is
+ * `remoteURL` or the GitHub repository `repo`, holding nothing a pull would lose. Its messages name neither the
+ * repository nor the folder, which may be named after it.
+ */
+export function checkOwnClone({ dir, remoteURL, repo, branch = 'main', env = {}, timeoutMs = TIMEOUT_MS }) {
+  const target = resolve(dir);
+  const refuse = (what) => {
+    throw new BackendError(`BACKEND_DIR ${what} Nothing was done.`);
+  };
+  if (!existsSync(target)) refuse('names a folder that does not exist. It must be an existing clone of the Backend.');
+  if (!isClone(target)) refuse('is not a git clone. It must be an existing clone of the Backend.');
+  // As cloned: line endings the user's own git wrote are not changes.
+  const git = gitRunner(target, env, timeoutMs, { asCloned: true });
+  git(['rev-parse', '--git-dir']); // shows git's own reason when it will not use the folder at all
+
+  const remotes = (key) => (git(['config', '--get-all', `remote.origin.${key}`], { allowFail: true }) ?? '').split('\n').filter(Boolean);
+  const urls = remotes('url');
+  const isBackend = (url) => withoutCredentials(url) === withoutCredentials(remoteURL) || namesGitHubRepo(url, repo);
+  // Every URL: without a pushurl, a push goes to all of them.
+  if (!urls.length || ![...urls, ...remotes('pushurl')].every(isBackend)) {
+    refuse('is not a clone of the repository BACKEND_REPO names: its origin must be https://github.com/owner/name, git@github.com:owner/name or ssh://git@github.com/owner/name.');
+  }
+
+  const names = (args) => git(args).split('\0').filter(Boolean);
+  const uncommitted = [
+    ...names(['status', '--porcelain', '-z', '--no-renames', '--untracked-files=no']).map((line) => line.slice(3)),
+    ...names(['ls-files', '-z', '--others', '--', ...statePaths()]), // ignored ones too: the pull removes them
+  ];
+  if (uncommitted.length) refuse(`has uncommitted changes, which the seed would discard (${listed(uncommitted)}). Commit and push them, or discard them.`);
+
+  const exists = (name) => git(['rev-parse', '-q', '--verify', name], { allowFail: true }) !== null;
+  const detached = git(['symbolic-ref', '-q', 'HEAD'], { allowFail: true }) === null;
+  const local = [`refs/heads/${branch}`, ...(detached ? ['HEAD'] : [])].filter(exists);
+  if (local.length && git(['rev-list', '-n', '1', ...local, '--not', '--remotes=origin'])) {
+    refuse(`has commits that were never pushed, which the seed would drop. Push them, or drop them with "git reset --hard origin/${branch}".`);
+  }
+}
+
+/**
+ * Drops what the seed itself left in a clone of the user's own since `pullState`: uncommitted files, and a commit that
+ * did not reach the remote (its data is still in the local state folder).
+ */
+export function restoreClone({ dir, branch = 'main', env = {}, timeoutMs = TIMEOUT_MS }) {
+  const git = gitRunner(resolve(dir), env, timeoutMs);
+  const ref = `refs/remotes/origin/${branch}`;
+  if (git(['rev-parse', '-q', '--verify', ref], { allowFail: true }) === null) return;
+  git(['reset', '-q', '--hard', ref], { allowFail: true });
+  git(['clean', '-q', '-f', '-d', '-x', '--', ...statePaths()], { allowFail: true });
+}
+
+/**
+ * git's environment for committing under the identity git resolves in `dir` (its local config, else the global one),
+ * without writing any config. A variable already set wins, as it does in git; with no identity, git decides.
+ */
+export function commitIdentity({ dir, env = {}, timeoutMs = TIMEOUT_MS }) {
+  const git = gitRunner(resolve(dir), env, timeoutMs);
+  const current = { ...process.env, ...env };
+  const identity = {};
+  for (const key of ['name', 'email']) {
+    const value = git(['config', '--get', `user.${key}`], { allowFail: true });
+    for (const role of ['AUTHOR', 'COMMITTER']) {
+      const variable = `GIT_${role}_${key.toUpperCase()}`;
+      if (value && !current[variable]) identity[variable] = value;
+    }
+  }
+  return identity;
+}
+
 /**
  * Clones `remoteURL` into `dir`, or fetches it there, and makes the state files in `dir` the remote's: local changes
  * to tracked files and to state files are discarded, other untracked files are left alone. `dir` must be absent,
  * empty or a clone of `remoteURL`.
+ *
+ * With `ownCloneOf` (the Backend's `owner/name`), `dir` is a clone of the user's own: it is never cloned, its remote is
+ * used as it is, and instead of discarding anything of the user's the pull stops (`checkOwnClone`).
  */
-export function pullState({ remoteURL, dir, branch = 'main', env = {}, timeoutMs = TIMEOUT_MS }) {
+export function pullState({ remoteURL, dir, branch = 'main', env = {}, timeoutMs = TIMEOUT_MS, ownCloneOf }) {
   const target = resolve(dir);
   const git = gitRunner(target, env, timeoutMs);
-  if (!isClone(target)) {
+  const own = ownCloneOf !== undefined;
+  if (own) {
+    checkOwnClone({ dir: target, remoteURL, repo: ownCloneOf, branch, env, timeoutMs });
+    git(['fetch', '-q', 'origin']);
+  } else if (!isClone(target)) {
     mkdirSync(target, { recursive: true });
     const wasEmpty = readdirSync(target).length === 0;
     try {
@@ -73,7 +166,13 @@ export function pullState({ remoteURL, dir, branch = 'main', env = {}, timeoutMs
     return;
   }
   git(['checkout', '-q', '-f', '-B', branch, ref]);
-  git(['clean', '-q', '-f', '-d', '-x', '--', ...STATE_FILES.map((file) => file.path)]);
+  git(['clean', '-q', '-f', '-d', '-x', '--', ...statePaths()]);
+  // checkout skips files git holds unchanged, so CRLF line endings the user's git wrote would stay. With nothing
+  // uncommitted, an emptied index makes the reset write every file anew.
+  if (own) {
+    git(['read-tree', '--empty']);
+    git(['reset', '-q', '--hard']);
+  }
 }
 
 /** path → blob ID of the files one state file (or folder) has in `commit`. */

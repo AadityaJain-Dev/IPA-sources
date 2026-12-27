@@ -2,8 +2,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
-import { chmodSync, cpSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
-import { dirname, join } from 'node:path';
+import { chmodSync, cpSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, utimesSync, writeFileSync } from 'node:fs';
+import { basename, dirname, join, resolve } from 'node:path';
 import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import { main } from '../src/cli.js';
@@ -11,6 +11,7 @@ import { loadBackend, ConfigError } from '../src/config.js';
 import { mergeBackendState, BACKEND_TIMEOUT_MS } from '../src/seed-upload.js';
 import { FactsMap, readFacts, writeFactsFolder, FACTS_DIR } from '../src/facts-store.js';
 import { openArchive, ENTRY_ARCHIVE_DIR } from '../src/entry-archive.js';
+import { namesGitHubRepo } from '../src/backend.js';
 
 const identity = { GIT_AUTHOR_NAME: 'Test', GIT_AUTHOR_EMAIL: 'test@example.invalid', GIT_COMMITTER_NAME: 'Test', GIT_COMMITTER_EMAIL: 'test@example.invalid' };
 const git = (args, cwd) => execFileSync('git', ['-c', 'core.autocrlf=false', ...args], { cwd, env: { ...process.env, ...identity }, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }).trim();
@@ -387,4 +388,223 @@ test('backend.js is the only code that runs git, so no command can reach publish
     .filter((name) => name.endsWith('.js') && readFileSync(join(src, name), 'utf8').includes('node:child_process'))
     .map((name) => name.replaceAll('\\', '/'));
   assert.deepEqual(running.sort(), ['backend.js', 'page/write.js']); // page/write.js runs Tailwind
+});
+
+// BACKEND_DIR: the seed commands use the user's own clone of the Backend.
+
+/** Keeps git off the network, whatever remote a test's clone names. */
+const OFFLINE = { GIT_ALLOW_PROTOCOL: 'file' };
+
+/** A clone of `backend` as the user would have made it. */
+function userClone(backend, dir = join(temp('seed-own-'), 'backend-clone')) {
+  git(['clone', '-q', backend.remote, dir], tmpdir());
+  return dir;
+}
+
+const runWith = (argv, place, backend, dir, env = {}) => run(argv, place, backend, { ...OFFLINE, BACKEND_DIR: dir, ...env });
+const originOf = (dir) => git(['config', '--get', 'remote.origin.url'], dir);
+const NEW = [ok('https://a/new.ipa', '2026-12-25')];
+
+test('BACKEND_DIR comes from the environment or .env, relative to the folder of .env', () => {
+  const root = temp('seed-env-');
+  const envFile = join(root, '.env');
+  const load = (env) => loadBackend({ env: { BACKEND_REPO: 'owner/backend', ...env }, envFile });
+  assert.equal('dir' in load({}), false);
+  assert.equal('dir' in load({ BACKEND_DIR: ' ' }), false);
+  writeFileSync(envFile, 'BACKEND_DIR=../backend-clone\r\n');
+  assert.equal(load({}).dir, resolve(root, '..', 'backend-clone'));
+  const absolute = resolve(root, 'elsewhere');
+  assert.equal(load({ BACKEND_DIR: absolute }).dir, absolute, 'the environment wins');
+});
+
+test('only a GitHub remote of the same owner/name is the Backend', () => {
+  for (const url of [
+    'https://github.com/owner/backend', 'https://github.com/owner/backend.git', 'https://user:token@github.com/Owner/Backend.git',
+    'git@github.com:owner/backend', 'git@github.com:OWNER/backend.git', 'ssh://git@github.com/owner/backend', 'ssh://git@github.com/owner/backend.git/',
+  ]) assert.equal(namesGitHubRepo(url, 'owner/backend'), true, url);
+  for (const url of [
+    'https://github.com/owner/backend-2', 'https://github.com/other/backend', 'https://github.com/owner/backend/x',
+    'https://gitlab.com/owner/backend', 'https://github.com.example.com/owner/backend', 'https://example.com/?u=@github.com/owner/backend',
+    'git@example.com:owner/backend', 'git://github.com/owner/backend', '/home/me/owner/backend', '', null,
+  ]) assert.equal(namesGitHubRepo(url, 'owner/backend'), false, String(url));
+});
+
+test('with BACKEND_DIR the seed commands use that clone and never clone their own', async () => {
+  const backend = createBackend({ records: [ok('https://a/1.ipa', '2026-12-25')] });
+  const place = project({ local: NEW });
+  const dir = userClone(backend, join(place.root, '..', `${basename(place.root)}-clone`));
+  writeFileSync(join(place.root, '.env'), `BACKEND_DIR=../${basename(dir)}\n`);
+  writeFileSync(join(dir, 'notes.txt'), 'mine');
+  backend.commit({}, [ok('https://a/1.ipa', '2026-12-25'), ok('https://a/later.ipa', '2026-12-26')]);
+
+  const env = { ...OFFLINE };
+  const seeded = await run(seedMergeOnly, place, backend, env);
+  assert.match(seeded.text, /Merged 2 IPA records from the Backend \(now 3\)\./);
+  const downloaded = await run(['seed-download'], place, backend, env);
+  assert.equal(downloaded.code, 0, downloaded.text);
+  const uploaded = await run(['seed-upload'], place, backend, env);
+  assert.equal(uploaded.code, 0, uploaded.text);
+  assert.ok(backend.facts().has('https://a/new.ipa'));
+  assert.equal(existsSync(join(place.root, '.cache', 'backend')), false);
+  assert.equal(originOf(dir), backend.remote);
+  assert.equal(readFileSync(join(dir, 'notes.txt'), 'utf8'), 'mine', 'a file that is not a state file is left alone');
+  assert.equal(git(['status', '--porcelain', '--untracked-files=no'], dir), '');
+});
+
+test('an SSH or HTTPS GitHub origin is used as it is, never rewritten', async () => {
+  for (const origin of ['git@github.com:Owner/Backend.git', 'ssh://git@github.com/owner/backend', 'https://github.com/owner/backend']) {
+    const backend = createBackend();
+    const dir = userClone(backend);
+    // git's own rewrite stands in for GitHub: the clone's config still names GitHub.
+    git(['config', `url.${backend.remote}.insteadOf`, origin], dir);
+    git(['remote', 'set-url', 'origin', origin], dir);
+    const { code, text } = await runWith(['seed-upload'], project({ local: NEW }), backend, dir);
+    assert.equal(code, 0, `${origin}: ${text}`);
+    assert.ok(backend.facts().has('https://a/new.ipa'), origin);
+    assert.equal(originOf(dir), origin);
+  }
+});
+
+test('a BACKEND_DIR that is not a clone of the Backend stops every command before any network call', async () => {
+  const backend = createBackend({ name: 'owner/backend.git' });
+  const before = backend.head();
+  const plain = temp('seed-plain-');
+  const elsewhere = userClone(createBackend());
+  const pushesElsewhere = userClone(backend);
+  git(['config', 'remote.origin.pushurl', 'https://github.com/owner/public.git'], pushesElsewhere);
+  const cases = [
+    [join(plain, 'missing'), /BACKEND_DIR .*does not exist/],
+    [plain, /BACKEND_DIR is not a git clone/],
+    [elsewhere, /BACKEND_DIR is not a clone of the repository BACKEND_REPO names/],
+    [pushesElsewhere, /BACKEND_DIR is not a clone of the repository BACKEND_REPO names/],
+  ];
+  for (const argv of [seedMergeOnly, ['seed-download'], ['seed-upload']]) {
+    for (const [dir, message] of cases) {
+      const place = project({ local: NEW });
+      const trace = join(place.root, 'git-trace.log');
+      const { code, text } = await runWith(argv, place, backend, dir, { GIT_TRACE: trace });
+      assert.equal(code, 1, `${argv[0]}: ${text}`);
+      assert.match(text, message, argv[0]);
+      assert.doesNotMatch(text, /owner\/backend|continuing from the local store/i);
+      if (existsSync(trace)) assert.doesNotMatch(readFileSync(trace, 'utf8'), /built-in: git .*\b(clone|fetch|push|ls-remote)\b/);
+      assert.equal(existsSync(join(place.root, '.cache', 'backend')), false);
+    }
+  }
+  assert.equal(existsSync(join(plain, 'missing')), false);
+  assert.equal(backend.head(), before);
+});
+
+test('uncommitted changes in BACKEND_DIR stop every command, and are kept', async () => {
+  const backend = createBackend();
+  const changes = [
+    ['bridges.json', (dir) => write(dir, { 'bridges.json': 'edited here' })],
+    ['variants.json', (dir) => { write(dir, { 'variants.json': 'staged edit' }); git(['add', 'variants.json'], dir); }],
+    ['avatars/github-new.png', (dir) => write(dir, { 'avatars/github-new.png': 'untracked state file' })],
+  ];
+  for (const [path, change] of changes) {
+    const dir = userClone(backend);
+    change(dir);
+    const content = readFileSync(join(dir, path), 'utf8');
+    for (const argv of [seedMergeOnly, ['seed-download'], ['seed-upload']]) {
+      const { code, text } = await runWith(argv, project({ local: NEW }), backend, dir);
+      assert.equal(code, 1, `${argv[0]} ${path}: ${text}`);
+      assert.match(text, /BACKEND_DIR has uncommitted changes/);
+      assert.ok(text.includes(path), text);
+      assert.equal(readFileSync(join(dir, path), 'utf8'), content, `${argv[0]} kept ${path}`);
+    }
+  }
+});
+
+test('commits in BACKEND_DIR that were never pushed stop the command, and are kept', async () => {
+  const backend = createBackend();
+  for (const detached of [false, true]) {
+    const dir = userClone(backend);
+    if (detached) git(['checkout', '-q', '--detach'], dir);
+    write(dir, { 'bridges.json': 'edited here' });
+    git(['commit', '-q', '-a', '-m', 'not pushed'], dir);
+    const head = git(['rev-parse', 'HEAD'], dir);
+    const { code, text } = await runWith(['seed-download'], project(), backend, dir);
+    assert.equal(code, 1, text);
+    assert.match(text, /BACKEND_DIR has commits that were never pushed/);
+    assert.equal(git(['rev-parse', 'HEAD'], dir), head);
+  }
+});
+
+test('the seed leaves BACKEND_DIR clean, after a download that moves an old store and after a rejected upload', async () => {
+  const clean = (dir) => {
+    assert.equal(git(['status', '--porcelain', '--untracked-files=all'], dir), '');
+    assert.equal(git(['rev-parse', 'HEAD'], dir), git(['rev-parse', 'origin/main'], dir));
+  };
+  const old = createBackend({ records: null, files: { ...OTHER_FILES, 'ipa-facts.jsonl': lines(ok('https://a/1.ipa', '2026-12-25')) } });
+  const oldClone = userClone(old);
+  const place = project();
+  for (let time = 0; time < 2; time += 1) {
+    const { code, text } = await runWith(['seed-download'], place, old, oldClone);
+    assert.equal(code, 0, text);
+    clean(oldClone);
+  }
+  assert.equal(place.facts().size, 1);
+
+  const backend = createBackend({ name: 'owner/backend.git' });
+  const dir = userClone(backend);
+  const hook = join(backend.remote, 'hooks', 'pre-receive');
+  writeFileSync(hook, '#!/bin/sh\nexit 1\n');
+  chmodSync(hook, 0o755);
+  const local = project({ local: NEW });
+  const rejected = await runWith(['seed-upload'], local, backend, dir);
+  assert.equal(rejected.code, 1);
+  assert.match(rejected.text, /Could not push the state/);
+  assert.doesNotMatch(rejected.text, /owner\/backend/i);
+  clean(dir);
+  rmSync(hook);
+  assert.equal((await runWith(['seed-upload'], local, backend, dir)).code, 0);
+});
+
+test('a BACKEND_DIR cloned with line-ending conversion still moves state byte for byte', async () => {
+  const bridges = '{\n"slug":"https://private.example/feed.json"\n}\n';
+  const backend = createBackend({ records: [ok('https://a/1.ipa', '2026-12-25')], files: { ...OTHER_FILES, 'bridges.json': bridges } });
+  const dir = join(temp('seed-crlf-'), 'backend-clone');
+  execFileSync('git', ['clone', '-q', '-c', 'core.autocrlf=true', backend.remote, dir], { stdio: 'ignore' });
+  assert.match(readFileSync(join(dir, 'bridges.json'), 'utf8'), /\r\n/);
+  // As in a clone made long ago: git knows the files are unchanged without reading them again.
+  const past = new Date(Date.now() - 3_600_000);
+  for (const path of backend.tracked()) utimesSync(join(dir, path), past, past);
+  execFileSync('git', ['update-index', '--refresh'], { cwd: dir, stdio: 'ignore' });
+
+  const place = project({ local: NEW });
+  const downloaded = await runWith(['seed-download'], place, backend, dir);
+  assert.equal(downloaded.code, 0, downloaded.text);
+  assert.equal(readFileSync(join(place.stateDir, 'bridges.json'), 'utf8'), bridges);
+  const uploaded = await runWith(['seed-upload'], place, backend, dir);
+  assert.equal(uploaded.code, 0, uploaded.text);
+  for (const path of backend.tracked()) assert.doesNotMatch(backend.show(path), /\r/, path);
+});
+
+test('seed commits in BACKEND_DIR use the identity git resolves in this repository\'s folder', async () => {
+  const globalConfig = join(temp('seed-global-'), 'gitconfig');
+  writeFileSync(globalConfig, '[user]\n\tname = Global Name\n\temail = global@example.invalid\n');
+  const isolated = {
+    GIT_CONFIG_GLOBAL: globalConfig, GIT_CONFIG_NOSYSTEM: '1',
+    GIT_AUTHOR_NAME: undefined, GIT_AUTHOR_EMAIL: undefined, GIT_COMMITTER_NAME: undefined, GIT_COMMITTER_EMAIL: undefined,
+  };
+  const author = async ({ local = {}, env = {} }) => {
+    const backend = createBackend();
+    const dir = userClone(backend);
+    git(['config', 'user.name', 'Clone Name'], dir);
+    const place = project({ local: NEW });
+    git(['init', '-q', '-b', 'main'], place.root);
+    for (const [key, value] of Object.entries(local)) git(['config', key, value], place.root);
+    const configs = () => [globalConfig, join(dir, '.git', 'config'), join(place.root, '.git', 'config')].map((file) => readFileSync(file, 'utf8'));
+    const before = configs();
+    const { code, text } = await runWith(['seed-upload'], place, backend, dir, { ...isolated, ...env });
+    assert.equal(code, 0, text);
+    assert.deepEqual(configs(), before, 'no git config is written');
+    return git(['log', '-1', '--format=%an <%ae> / %cn <%ce>', 'main'], backend.remote);
+  };
+  assert.equal(await author({}), 'Global Name <global@example.invalid> / Global Name <global@example.invalid>');
+  assert.equal(
+    await author({ local: { 'user.name': 'Local Name', 'user.email': 'local@example.invalid' } }),
+    'Local Name <local@example.invalid> / Local Name <local@example.invalid>',
+  );
+  assert.match(await author({ env: { GIT_AUTHOR_NAME: 'Env Name' } }), /^Env Name <global@example\.invalid> \/ Global Name /);
 });

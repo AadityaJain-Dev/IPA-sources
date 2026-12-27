@@ -1,8 +1,9 @@
-// Loads and validates config.json, and the one setting that is not in it: BACKEND_REPO.
+// Loads and validates config.json, and the settings that are not in it: BACKEND_REPO and BACKEND_DIR.
 // See README "Repository layout" and the spec's "Config" section.
 import { readFile } from 'node:fs/promises';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { dirname, resolve } from 'node:path';
 import { parseEnv } from 'node:util';
 
 const DEFAULTS = {
@@ -149,8 +150,8 @@ const githubURL = (repo) => `https://github.com/${repo}.git`;
 // A GitHub owner and a repository name. A URL or a ".git" suffix would give a remote that does not exist.
 const REPOSITORY = /^[A-Za-z0-9][A-Za-z0-9-]*\/(?!\.\.?$)(?!.*\.git$)[A-Za-z0-9._-]+$/i;
 
-/** BACKEND_REPO as the .env file gives it; undefined without the file or the line. */
-function fromEnvFile(path) {
+/** `name` as the .env file gives it; undefined without the file or the line. */
+function fromEnvFile(path, name) {
   let bytes;
   try {
     bytes = readFileSync(path);
@@ -160,21 +161,24 @@ function fromEnvFile(path) {
   }
   // Windows PowerShell 5.1 writes UTF-16 with `>`, and UTF-8 with a BOM with `-Encoding utf8`.
   const text = bytes.toString(bytes[0] === 0xff && bytes[1] === 0xfe ? 'utf16le' : 'utf8');
-  return parseEnv(text.replace(/^\uFEFF/, '')).BACKEND_REPO;
+  return parseEnv(text.replace(/^\uFEFF/, ''))[name];
 }
 
 /**
- * The **Backend** the seed commands use: { repo, url }. `repo` is BACKEND_REPO (`owner/name`), from the environment
- * or else the gitignored .env; it is secret, so it is never in config.json, a log line, a report or an error.
- * `url` turns it into the remote; tests give a local repository instead.
+ * The **Backend** the seed commands use: { repo, url, dir? }. Each setting is read from the environment or else the
+ * gitignored .env. `repo` is BACKEND_REPO (`owner/name`); it is secret, so it is never in config.json, a log line, a
+ * report or an error. `url` turns it into the remote; tests give a local repository instead. `dir` is BACKEND_DIR, the
+ * user's own clone of the Backend, as an absolute path (a relative one starts at the folder of .env).
  */
 export function loadBackend({ env = process.env, envFile = ENV_FILE, url = githubURL } = {}) {
-  const repo = (env.BACKEND_REPO?.trim() || fromEnvFile(envFile)?.trim()) ?? '';
+  const setting = (name) => (env[name]?.trim() || fromEnvFile(envFile, name)?.trim()) ?? '';
+  const repo = setting('BACKEND_REPO');
   if (repo === '') {
     throw new ConfigError('BACKEND_REPO is not set. Set it to the Backend repository\'s owner/name, in the environment or in a .env file in the repository folder (see README "Running the seed"). Only "seed --no-download" works without it.');
   }
   if (!REPOSITORY.test(repo)) {
     throw new ConfigError('BACKEND_REPO must be owner/name: no URL and no ".git". Its value is not shown here; correct it in the environment or in .env.');
   }
-  return { repo, url: url(repo) };
+  const dir = setting('BACKEND_DIR');
+  return { repo, url: url(repo), ...(dir && { dir: resolve(dirname(envFile), dir) }) };
 }

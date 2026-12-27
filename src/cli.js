@@ -7,24 +7,30 @@ import { join, resolve, dirname } from 'node:path';
 import { loadConfig, loadBackend } from './config.js';
 import { runBuild, runSeed, progressLine } from './pipeline.js';
 import { renderSeedReport } from './site.js';
-import { seedUpload, seedDownload, mergeBackendState } from './seed-upload.js';
+import { seedUpload, seedDownload, mergeBackendState, checkBackendDir } from './seed-upload.js';
 import { runTokenCheck } from './token-log.js';
-import { pushState } from './backend.js';
+import { pushState, commitIdentity } from './backend.js';
 import { parsePart, partName, partFlag, PartError } from './seed-part.js';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 
 /**
- * Where a seed command keeps its files under `root`, and the Backend it uses. Reading BACKEND_REPO stops the command
- * here, before any git call, when it is missing or malformed.
+ * Where a seed command keeps its files under `root`, and the Backend it uses. `backend()` gives what the functions of
+ * seed-upload.js take: the Backend, its clone and git's environment. It stops the command here, before any git call,
+ * when BACKEND_REPO is missing or malformed, and before any network call when BACKEND_DIR cannot be used.
  */
 function seedPlaces({ root, env, backendURL }) {
   const cache = join(root, '.cache');
   return {
     cache,
     stateDir: join(cache, '_state'),
-    backendDir: join(cache, 'backend'),
-    backend: () => loadBackend({ env, envFile: join(root, '.env'), ...(backendURL && { url: backendURL }) }),
+    backend: () => {
+      const backend = loadBackend({ env, envFile: join(root, '.env'), ...(backendURL && { url: backendURL }) });
+      if (!backend.dir) return { backend, backendDir: join(cache, 'backend'), env };
+      checkBackendDir({ backend, backendDir: backend.dir, env });
+      // A clone of the user's own has its own git config, so commits there are given this repository folder's identity.
+      return { backend, backendDir: backend.dir, env: { ...env, ...commitIdentity({ dir: root, env }) } };
+    },
   };
 }
 
@@ -68,7 +74,9 @@ The seed writes its report to .cache/seed-report.md. seed-upload and seed-downlo
 
 seed, seed-upload and seed-download need BACKEND_REPO, the Backend repository's owner/name, in the
 environment or in a .env file in the repository folder. They keep a clone of it in .cache/backend and
-use your own git login.
+use your own git login. To use a clone you made yourself instead (for SSH), set BACKEND_DIR the same
+way to its path, such as ../backend-clone (relative to the repository folder). Its origin is used as
+it is. Keep that clone for the seed only: it is set to what the Backend holds.
 
 seed-upload options:
   --force                 Upload even though some IPAs were never attempted
@@ -181,7 +189,7 @@ const COMMANDS = {
     const places = seedPlaces(io);
     const stateDir = values.state ? resolve(values.state) : places.stateDir;
     if (!values['no-download']) {
-      mergeBackendState({ backend: places.backend(), backendDir: places.backendDir, stateDir, env: io.env, log: (m) => err(m), ...(download && { download }) });
+      mergeBackendState({ ...places.backend(), stateDir, log: (m) => err(m), ...(download && { download }) });
     }
     mkdirSync(places.cache, { recursive: true });
     const signals = interruptHandling(err);
@@ -235,7 +243,7 @@ const COMMANDS = {
   async 'seed-download'(args, { out, err, ...io }) {
     parseArgs({ args, options: {} });
     const places = seedPlaces(io);
-    const { downloaded, records } = seedDownload({ backend: places.backend(), backendDir: places.backendDir, stateDir: places.stateDir, env: io.env, log: (m) => err(m) });
+    const { downloaded, records } = seedDownload({ ...places.backend(), stateDir: places.stateDir, log: (m) => err(m) });
     out(downloaded ? `Local seed results now hold ${records} IPAs.` : 'The Backend has no IPA records yet.');
     return 0;
   },
@@ -247,7 +255,7 @@ const COMMANDS = {
     const { excludedOrigins } = await loadConfig();
     const places = seedPlaces(io);
     const { records, pushed } = seedUpload({
-      backend: places.backend(), backendDir: places.backendDir, stateDir: places.stateDir, env: io.env,
+      ...places.backend(), stateDir: places.stateDir,
       excludedOrigins, aggregateFile: join(places.cache, 'repo.json'), force: values.force, part, log: (m) => err(m),
     });
     out(pushed ? `Uploaded: the Backend now holds ${records} IPA records.` : `Nothing to push: the Backend already has these facts (${records} IPA records).`);
