@@ -104,6 +104,34 @@ export function countCorrections(entries, facts) {
   return counts;
 }
 
+/** How many Shared Bundle IDs the run report names. */
+const TOP_SHARED = 20;
+
+/**
+ * The Shared Bundle IDs among the published apps (`{ source, bundleIdentifier, fingerprint }`): how many there are and
+ * how many apps they cover, how many carry two or more different Fingerprints, and those in the most Source Files.
+ */
+export function countSharedBundleIDs(apps) {
+  const byID = new Map(); // bundle ID → its Source Files, Fingerprints and number of apps
+  for (const { source, bundleIdentifier, fingerprint } of apps) {
+    let row = byID.get(bundleIdentifier);
+    if (!row) byID.set(bundleIdentifier, (row = { sources: new Set(), fingerprints: new Set(), apps: 0 }));
+    row.sources.add(source);
+    if (fingerprint !== null) row.fingerprints.add(fingerprint);
+    row.apps += 1;
+  }
+  const shared = [...byID].filter(([, row]) => row.sources.size > 1);
+  return {
+    count: shared.length,
+    apps: shared.reduce((sum, [, row]) => sum + row.apps, 0),
+    mixed: shared.filter(([, row]) => row.fingerprints.size > 1).length,
+    top: shared
+      .map(([bundleID, row]) => ({ bundleID, sources: row.sources.size, fingerprints: row.fingerprints.size }))
+      .sort((a, b) => b.sources - a.sources || a.bundleID.localeCompare(b.bundleID))
+      .slice(0, TOP_SHARED),
+  };
+}
+
 function folderSize(path) {
   if (!existsSync(path)) return 0;
   let total = 0;
@@ -217,15 +245,17 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
   const newVariants = [];
   const unknownLibraries = new Set();
   const dropped = [];
+  const publishedApps = [];
   for (const source of orderedSources(sources, developers)) {
     const { slug } = source;
     const entries = bySlug.get(slug) ?? [];
     const grouped = groupVariants(slug, entries, { facts: store.facts, registry, config, overrides });
     newVariants.push(...grouped.newVariants);
     grouped.unknownLibraries.forEach((name) => unknownLibraries.add(name));
-    const { file, stats, dropped: left, ownIcons } = buildSourceFile(source, grouped, { config, facts: store.facts, iconURL: icons.get(slug)?.url, appIcon: appIcons.urlFor, passStores });
+    const { file, stats, dropped: left, ownIcons, published } = buildSourceFile(source, grouped, { config, facts: store.facts, iconURL: icons.get(slug)?.url, appIcon: appIcons.urlFor, passStores });
     appIcons.publish(ownIcons);
     ownIconApps += ownIcons.length;
+    publishedApps.push(...published.map((app) => ({ ...app, source: slug })));
     dropped.push(...left.map((d) => ({ ...d, source: slug })));
     writeJSON(join(site, 'sources', `${slug}.json`), file);
     records.push({ slug, name: source.name, kind: source.kind, url: file.sourceURL, ...stats, ...trust.of(slug), icon: icons.get(slug)?.path ?? null });
@@ -245,6 +275,7 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
     entryCount,
     sources: records,
     ownIcons: ownIconApps,
+    sharedBundleIDs: countSharedBundleIDs(publishedApps),
     unclassified: bySlug.get('unclassified')?.length ?? 0,
     developerSources: {
       total: developers.size,

@@ -232,9 +232,10 @@ A pass declares:
 |---|---|
 | `name` | Its budget, `passes.<name>.maxPerRun` in `config.json`, and its name in logs and reports |
 | `store` | Its file in the state folder, `.jsonl` or `.json` (see *Pass stores*) |
-| `keys(builds)` | What there is to read. `builds` are the download URLs of every published **Entry** whose IPA has an `ok` record, newest first, each with that record. It returns `{ key, url, … }` for every place a key can be read from, the best first |
+| `keys(builds, { config })` | What there is to read. `builds` are the download URLs of every published **Entry** whose IPA has an `ok` record, newest first, each with that record. It returns `{ key, url, … }` for every place a key can be read from, the best first |
 | `stale(record, item)` | Optional: true when a key that has a record must be read again |
-| `read(item, helpers)` | The record's data. `helpers` give a file by its path inside the app folder (`readFile`), the opened IPA, its app folder and the state folder |
+| `read(item, helpers)` | The record's data. `helpers` give a file by its path inside the app folder (`readFile`), the opened IPA, its app folder, the state folder and the key's record so far |
+| `tidy(records, { stateDir })` | Optional: called before the store is written, to delete records, and files of its folder, that are of no more use |
 
 - **Which keys.** Keys with no record first (newest **Entry** first), then due retries, then stale records, then due weekly rechecks. A key with an `ok` record that is not stale is done, so a re-run resumes.
 - **Which IPA.** A key is read from its first place. After a failure the next try uses the next place (of at most 8), so a dead link does not block a key that other IPAs hold. Places on an unreachable host are left out; a key with no other is held back.
@@ -289,16 +290,18 @@ The pass `extensionTypes` (`extension-pass.js`, store `extension-types.json`) re
 - Measured on the facts store of 2026-12-26: 3,799 keys in 1,575 apps, so the daily budget of 500 is only for new ones. In a sample of 60 apps (141 keys, none failed): widgets 48, notification service 19, share 18, Siri 18, action 13, VPN 6, all others 19, of them 2 unknown.
 #### App icons pass
 
-`appIcons` (`src/icon-pass.js`) reads one icon per **App**, into `app-icons.json` and the folder `app-icons/`.
+`appIcons` (`src/icon-pass.js`) reads one icon per bundle ID and **Fingerprint**, into `app-icons.json` and the folder `app-icons/`. So each tweak of an app gets its own icon, and the same tweak in several **Sources** shares one.
 
-- **Key:** the real bundle ID, so **Sources** that hold the same app share one icon. The icon comes from the newest verified build whose record has `iconFiles` (a version 1 record has none). When that build names no icon, nothing is read.
+- **Key:** `<bundle ID>|<Fingerprint key>`: the IPA's real bundle ID, and the **Fingerprint** as the **Variants** are grouped by it (`ignoredLibraries` left out). A change to `ignoredLibraries` changes keys, and their icons are read again. A bundle ID comes from the IPA, so only letters, digits, `.`, `_` and `-` are taken, at most 155 characters, not starting with a dot or a symbol; any other gets no icon.
+- **Which build:** the icon comes from the key's newest verified build whose record has `iconFiles` (a version 1 record has none). When that build names no icon, nothing is read. Builds of one tweak with different icons share the newest build's.
 - **Which picture:** among the PNG files directly in the app folder that `iconFiles` names (also with `@2x`, `@3x` or `~iphone`, never `~ipad`), the largest by size. A file over 4 MB is not downloaded. The picture goes through `cgbi.js`, and only the standard PNG it returns is stored; when it returns none, the next largest is tried, at most 3 in all.
 - **No icon:** an icon that is only in `Assets.car`, or that cannot be converted, gives a record with `file: null` and no error.
 - **Changed icons:** a key is read again when the newest build's `iconFiles` differ from the record's, in any order. A redrawn icon under the same names is not noticed. A re-read that finds no picture keeps the one already stored.
 - **Record:** `{ file, url, iconFiles }`: the PNG's name in `app-icons/` or `null`, the build last read, and the newest build's icon names (also when a dead link made an older build give the picture, so it is not asked for on every run).
-- **File name:** `<bundle ID>.png`. A bundle ID comes from the IPA, so only letters, digits, `.`, `_` and `-` are taken, at most 155 characters, not starting with a dot or a symbol and not a Windows device name; any other gets no icon. Windows ignores case in file names, so an ID with capitals is stored as `<lowercased ID>~<8 hex of its SHA-256>.png`.
+- **File name:** `<crc32>-<size>.png`, the CRC32 and uncompressed size (both decimal) that the zip's file list gives for the picture used, the identity a **Tweak File** has. Keys with the same picture share one file, which is written once. A downloaded file that does not match the list fails the key. CRC32 is not a secure hash: an IPA made to collide could give another key's app its picture.
+- **Clean-up:** whenever the store is written, records whose key has no `|` (kept by bundle ID alone, before 2026-12-28) are dropped, and then every file in `app-icons/` that no record names, such as their icons or a replaced picture, is deleted. The new keys are read like any others, within the budget.
 - **In the output:** see *Source File format*. A build writes `site/app-icons/` from nothing and copies only the icons an app uses; with none, the folder is not made.
-- **Cost:** per **App**, the requests of an IPA read without the `Info.plist` and main program, plus one for the picture: about 3.7 requests and 0.46 MB. For the about 3,400 **Apps** that is some 12,600 requests and 1.6 GB, and about 100 MB of PNGs in the **Backend** (median 8 kB, mean 31 kB as stored in the zips; step 02's sample). At 200 a run the backlog takes 17 daily runs; a `seed` reads it at once.
+- **Cost:** per key, the requests of an IPA read without the `Info.plist` and main program, plus one for the picture: about 3.7 requests and 0.46 MB. The local seed of 2026-12-28 has 4,383 keys (3,333 bundle IDs): some 16,000 requests and 2 GB, and at most about 140 MB of PNGs in the **Backend** (median 8 kB, mean 31 kB as stored in the zips; step 02's sample). At 200 a run the backlog takes 22 daily runs; a `seed` reads it at once.
 
 ### Budget and politeness
 
@@ -433,7 +436,7 @@ Each app (**Variant**):
   - Small labels are added: "(TrollStore)" when the **Source**'s text says TrollStore or jailbreak only (in the name, subtitle, description or file name, for example `_TS`), and "(iPad)" or "(Apple TV)" when `UIDeviceFamily` lacks iPhone.
   - Names are otherwise left as the **Source** wrote them.
 - `bundleIdentifier` and `bundleID`: the **Variant ID**
-- `iconURL` and `icon`: the newest **Entry**'s `iconURL`, else its `icon`. Only when the **Entry** has neither as an http(s) URL, they are the **App**'s stored icon, `<baseURL>/app-icons/<file>` (see *App icons pass*), looked up by the **App**'s bundle ID (for an unverified **Entry**, the one the **Source** gives). A **Source**'s own icon is never replaced. An **App** with no icon from either is left out (see *Validation*)
+- `iconURL` and `icon`: the newest **Entry**'s `iconURL`, else its `icon`. Only when the **Entry** has neither as an http(s) URL, they are the stored icon, `<baseURL>/app-icons/<crc32>-<size>.png` (see *App icons pass*), looked up by the bundle ID and **Fingerprint** of the **Variant**'s newest verified build. A **Variant** with no verified build gets none. A **Source**'s own icon is never replaced. An app with no icon from either is left out (see *Validation*)
 - `developerName`, `subtitle`, `category`: from the newest **Entry**, unchanged (`category` is to be mapped onto AltStore's list: [.scratch/source-categories](../.scratch/source-categories/spec.md))
 - `category` (decided 2026-12-27): always one of AltStore's eight lowercase values (`developer`, `entertainment`, `games`, `lifestyle`, `photo-video`, `social`, `utilities`, `other`), or absent. Never a free-form genre: AltStore, SideStore and BariStore would file the app under Other. Until the mapping is built, the **Entry**'s own value is still copied as it is (only FastSign's own app has one)
 - `tintColor`: from the newest **Entry**, as six hex digits without `#`. Three digits are widened (`f80` → `ff8800`); eight are left out, because AltStore reads them as ARGB and Feather as RGBA
@@ -522,7 +525,7 @@ site/styles.css, app.js, logic.js, favicon.svg   the page's stylesheet (compiled
 site/index.json            run summary + one record per Source
 site/sources/<slug>.json   one Source File per Source (including github-<owner>.json and unclassified.json)
 site/icons/<slug>.png|jpg  one icon per Source (Developer Sources: a copy of their GitHub avatar)
-site/app-icons/<file>.png  the app icons Source Files use in place of a missing one (absent when none)
+site/app-icons/<crc32>-<size>.png  the app icons Source Files use in place of a missing one (absent when none)
 wrangler.jsonc             the Worker config, copied from deploy/
 ```
 
@@ -556,6 +559,7 @@ wrangler.jsonc             the Worker config, copied from deploy/
   - new **Variants** and **Variant IDs**
   - apps dropped by validation
   - apps published with our icon, when there are any
+  - **Shared Bundle IDs**: how many there are, how many apps they cover and how many carry two or more **Fingerprints** (an unverified app has none), then the 20 in the most **Source Files** with both counts, ties sorted by bundle ID. Report only: no published file changes
   - repo size
 
 ## Store compatibility notes (for index.html and README)
@@ -580,7 +584,7 @@ The **Backend** is a private repository, on its `main` branch ([ADR-0005](adr/00
   - `tweak-files.jsonl`: one record per distinct tweak `.dylib` (see *Tweak files pass*)
   - `settings-bundles.jsonl`: the setting names of each distinct **Settings Bundle** (see *Settings bundles pass*)
   - `extension-types.json`: what each app extension is (see *Extension types*)
-  - `app-icons.json` and `app-icons/`: one converted icon per **App** (see *App icons pass*)
+  - `app-icons.json` and `app-icons/`: one record per bundle ID and **Fingerprint**, and the converted icons, named `<crc32>-<size>.png` (see *App icons pass*)
 
 Nothing from it goes into a public output: the run summary and artifact keep counts, URLs and names, never state records.
 

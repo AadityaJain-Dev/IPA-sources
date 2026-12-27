@@ -89,7 +89,7 @@ Everything below has no open blocker. Each item is one agent; check the shared-f
 - none: the re-read ran on 2026-12-28, and step 20 is on hold
 
 **Agents, Track A, when there is room:**
-- entry-archive 02, per-source-files 01, contributing 07, shared-bundle-ids 01
+- entry-archive 02, per-source-files 01, contributing 07
 
 **You (the maintainer):**
 - Finish ipa-reread 17: the run is done (2026-12-28). Post its numbers and decide the parked items.

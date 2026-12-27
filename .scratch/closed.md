@@ -71,6 +71,10 @@ Tickets deleted once merged; the behaviour is in [docs/design.md](../docs/design
 - **ipa-reread 18**: the **Facts Summary** shows main tweaks with versions, "Tweak updated", a Features line and extension types, from the version 2 facts and the pass stores (`src/summary-facts.js`). Builds without them keep the step 01 layout. To check after the re-read: "Tweak updated" on re-signed copies, developer credits among Features, the labels "Lock Screen camera" and "AR viewer".
 - **ipa-reread 22**: `seed --part i/n` and `seed:upload --part i/n` split the seed across computers by the SHA-1 of the **Facts key** and pass key, in two rounds plus a whole seed for leftovers (README *Running the seed*). Where builds under one key differ, a split seed can keep an older build's tweak names or icon.
 
+## Built in wave 7 (2026-12-28)
+
+- **shared-bundle-ids** (spec and ticket 01): the stored app icons are keyed by bundle ID and **Fingerprint** and named `<crc32>-<size>.png`, so each tweak has its own, and the run report counts **Shared Bundle IDs**. The behaviour is in [docs/design.md](../docs/design.md). Rejected: keying by the icon's CRC32 alone, which needs a new **Facts version** and another full read. Known gap: builds of one tweak with different icons share the newest build's.
+
 ## Moved out (2026-12-28)
 
 - **BariStore fixes** (merged app fields, source icons, older versions). The specs and GitHub issue texts moved to the maintainer's BariStore fork, in `.scratch/ipa-sources-fixes/` (ignored by git there), because the work happens in that repository. The Store comparison stays in [docs/store-compatibility.md](../docs/store-compatibility.md).
