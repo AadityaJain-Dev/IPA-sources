@@ -71,6 +71,14 @@ Tickets deleted once merged; the behaviour is in [docs/design.md](../docs/design
 - **ipa-reread 18**: the **Facts Summary** shows main tweaks with versions, "Tweak updated", a Features line and extension types, from the version 2 facts and the pass stores (`src/summary-facts.js`). Builds without them keep the step 01 layout. To check after the re-read: "Tweak updated" on re-signed copies, developer credits among Features, the labels "Lock Screen camera" and "AR viewer".
 - **ipa-reread 22**: `seed --part i/n` and `seed:upload --part i/n` split the seed across computers by the SHA-1 of the **Facts key** and pass key, in two rounds plus a whole seed for leftovers (README *Running the seed*). Where builds under one key differ, a split seed can keep an older build's tweak names or icon.
 
+## Moved out (2026-12-28)
+
+- **BariStore fixes** (merged app fields, source icons, older versions). The specs and GitHub issue texts moved to the maintainer's BariStore fork, in `.scratch/ipa-sources-fixes/` (ignored by git there), because the work happens in that repository. The Store comparison stays in [docs/store-compatibility.md](../docs/store-compatibility.md).
+
+## Done by the maintainer (2026-12-28)
+
+- **ipa-reread 17**: the re-read ran on two computers and was uploaded to the **Backend**. Totals: 16,569 IPAs at facts version 2; 1 with `iTunesMetadata.plist`; 266 settings bundles; 7,737 tweak-file keys; 3,267 app icons (362 MB). No **Variant ID** changed. `blatantsPatch.dylib` is the "blatants" Telegram group's patch library, in 8,269 builds; it stays in the **Fingerprint**, since removing it would regroup **Variants**. The maker-patch review moved to ipa-reread 20.
+
 ## Dropped in triage (2026-12-27)
 
 Removed when every spec was triaged; the decisions are in the [roadmap](roadmap.md) *Triage decisions*.
@@ -86,8 +94,9 @@ Removed when every spec was triaged; the decisions are in the [roadmap](roadmap.
 
 Decisions made while building, with details in [docs/design.md](../docs/design.md):
 
+- **Reading LZMA-packed zip entries** (zip method 14), 2026-12-28. Node has no LZMA decoder, so this needs a new package or our own decoder. After the re-read, 44 of 16,588 IPAs have an LZMA-packed `Info.plist` (published as unchecked, with a note), and about 60 tweak-file keys, mostly TrollStore and TrollFools builds, fail for the same reason. Accepted as a known limit for now.
+
 - **Filtering by age, iOS version or device.** Builds are labelled, not dropped.
 - **Minified Source Files.** Pretty-printed JSON is only about 6% larger after gzip.
 - **Per-device Source Files** (separate iPhone-only or iPad files), 2026-12-22. Only 28 of 18,151 read builds (0.15%) lack iPhone support, and those are already labelled "(iPad)" or "(Apple TV)" and marked "Not made for iPhone". Too few to justify extra files.
 - **`appPermissions` in Source Files**, 2026-12-27. AltStore's install check wants every entitlement and permission key of the IPA listed, but entitlements sit in the code signature inside the whole compressed main program. Reading it was judged not worth the download, and without entitlements AltStore's undeclared-permissions alert stays anyway. An empty usage description would also make AltStore and SideStore reject the whole **Source File**. The permission keys are still collected as internal data for the website. Survey: [docs/store-compatibility.md](../docs/store-compatibility.md).
-- **BariStore version history** (a pull request to [barismd/BariStore](https://github.com/barismd/BariStore) to show older versions), 2026-12-22. It is a change to another project, and we will not send it. The known limit stays: BariStore reads only the first entry of `versions[]`, so older builds in one **Variant** cannot be installed from it.

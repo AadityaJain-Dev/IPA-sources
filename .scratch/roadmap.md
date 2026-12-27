@@ -48,7 +48,7 @@ ipa-reread 01 layout, 04 v2 facts, 06 strings and labels, 21   (now)
 ipa-reread 04 ─┬─> 10 main program, 11 iTunesMetadata
                └─> 13 tweak files, 14 settings, 15 extensions, 16 icons (+12; 14 also needs 06)
 ipa-reread 20 maker patches: on hold (decision 29)
-ipa-reread 10, 11, 13–16 + private-state 04 ─> 17 re-read run (you)
+ipa-reread 10, 11, 13–16 + private-state 04 ─> 17 re-read run (done)
 ipa-reread 01, 10, 13–15 ─> 18 Facts Summary with new facts
 ipa-reread 11 ─> source-categories 01
 ```
@@ -86,15 +86,17 @@ contributing 07 Wanted Lists (now) ─┬─> 01 guides (+ collect-step 02) ─�
 Everything below has no open blocker. Each item is one agent; check the shared-files table before running two agents on the same file.
 
 **Agents, Track B first:**
-- none: Track B waits for the maintainer's re-read (ipa-reread 17)
+- ipa-reread 23 (a host that answered this run is skipped for the run only)
 
 **Agents, Track A, when there is room:**
 - entry-archive 02, per-source-files 01, contributing 07
+- shared-bundle-ids 01 is built, on its own branch (2026-12-28)
 
 **You (the maintainer):**
-- Run the re-read (ipa-reread 17), split across two computers as the README says.
+- ipa-reread 24 (`needs-triage`): confirm which Facts Summary lines go.
+- File the three BariStore issues (merged app fields, source icons, older versions) and run an agent for each. Their specs and GitHub texts are in the BariStore fork, in `.scratch/ipa-sources-fixes/`, a folder git ignores there.
 - telegram-bridge 01 (`needs-info`): research the four decisions and how fastsign does it.
-- Later: private-state 08 (rewrite `publish` history), ipa-reread 17 (the re-read run), leave-aggregate-repo 04 (switch), moving the three Bridge specs to their own repositories, and the website redesign.
+- Later: private-state 08 (rewrite `publish` history), leave-aggregate-repo 04 (switch), moving the three Bridge specs to their own repositories, and the website redesign.
 
 ## Shared files (coordinate parallel agents)
 
@@ -103,14 +105,16 @@ Two agents editing the same file at the same time will conflict. Run these one a
 | File | Touched by |
 | --- | --- |
 | `src/cli.js` | private-state 05; ipa-reread 12; per-source-files 01; entry-archive 03 |
-| `src/pipeline.js` | ipa-reread 12; per-source-files 01; source-categories 01; entry-archive 02, 03; collect-step 03–05; feed-collector 02; leave-aggregate-repo 01, 02; contributing 06 |
+| `src/pipeline.js` | ipa-reread 12; per-source-files 01; source-categories 01; entry-archive 02, 03; collect-step 03–05; feed-collector 02; leave-aggregate-repo 01, 02; contributing 06; shared-bundle-ids 01 |
 | `src/collect.js` (new) | collect-step 03–05; feed-collector 02; leave-aggregate-repo 01 |
 | `src/state-files.js` | ipa-reread 21; private-state 07; ipa-reread 12–16; entry-archive 03; collect-step 05; feed-collector 04; leave-aggregate-repo 02 |
-| `src/source-file.js` | ipa-reread 01, 16, 18; source-categories 01 |
-| `src/site.js` (report, `index.json`) | source-categories 01; collect-step 05; entry-archive 02; leave-aggregate-repo 02; contributing 06 |
+| `src/source-file.js` | ipa-reread 01, 16, 18; source-categories 01; shared-bundle-ids 01 |
+| `src/icon-pass.js` | shared-bundle-ids 01 |
+| `src/site.js` (report, `index.json`) | source-categories 01; collect-step 05; entry-archive 02; leave-aggregate-repo 02; contributing 06; shared-bundle-ids 01 |
 | `src/facts-store.js` | ipa-reread 04, 21; private-state 07 |
 | `src/zip.js`, `src/ipa-reader.js` | ipa-reread 04; `ipa-reader.js` also 10, 11 |
 | `src/inspector.js`, `src/limited-fetch.js` | collect-step 06; ipa-reread 12 |
+| `src/polite-fetch.js` | ipa-reread 23 |
 | `src/sources.js` | per-source-files 01; collect-step 04 |
 | `src/config.js`, `config.json` | private-state 05; ipa-reread 12; leave-aggregate-repo 01 |
 | `src/seed-upload.js` | ipa-reread 21; private-state 05; entry-archive 03 |

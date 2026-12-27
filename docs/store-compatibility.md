@@ -31,6 +31,21 @@ Common to all of them:
 - One invalid app makes AltStore, SideStore and Feather reject the **whole** source.
 - Unknown fields are ignored, so ESign fields (`icon`, `bundleID`, `fullDate`, `type`) and Scarlet's `META` are harmless.
 
+### The same bundle ID in several sources
+
+One **Variant** per **App** keeps the real bundle ID in each **Source File** (ADR-0002), so a **Shared Bundle ID** is common: on 2026-12-28, 373 bundle IDs were published by more than one **Source File**, covering 909 apps. `com.burbn.instagram` was in 15, each a different tweak. Read from each project's code on 2026-12-28 and not run on a device:
+
+| Store | Shown as | Whose name, description and icon | Updates come from |
+|---|---|---|---|
+| **AltStore** (`marketplace`, `56854e66`) | Two apps: `StoreApp` is unique on source + bundle ID | Each its own | The source it was installed from (`InstalledApp.storeApp`). Installing the other one replaces the first, and updates then follow the new source |
+| **SideStore** (`develop`, `a6cb0e7b`) | Two apps, as AltStore | Each its own | The source it was installed from. Installing the other one replaces the first unless the user changes the app ID |
+| **Feather** (`main`, `dcd33d84`) | Two apps: "All Repositories" is a flat list of every source's apps | Each its own | The source it was downloaded from (`sourceRepositoryURL` + `sourceAppIdentifier`) |
+| **Ksign** (`main`, `c14dedc0`) | Two apps, as Feather | Each its own | No source-linked update check found |
+| **BariStore** (1.7.2, `f5ee573`) | **One app**, with one version per source | **The first source's** for name, developer, subtitle, description and tint; the first that has one for icon, screenshots and category | The source and channel it was installed from (`app.offer()`) |
+| **FlareStore** | Unknown (closed source) | Unknown | Unknown |
+
+So only BariStore mixes them up. Its page opens on the newest version from any source but shows the first source's description, icon and screenshots. The fix is in BariStore, not in our IDs, as an issue filed there.
+
 ### `category` and `appPermissions` across Stores
 
 | | `category`: type | Values it knows | Missing or unknown value | Shown to the user | `appPermissions` |
@@ -177,7 +192,8 @@ These rules come from the decoders below. `src/source-file.js` follows them (spe
 - `baristore/store.py`, `parse_source()`: takes `versions[:1]` and does no dedup. Since 2026-12 it also reads SideStore's `releaseChannels`: a `stable` track stands in for missing `versions`, and other tracks are offered beside it.
 - Every field is read through `_text()`, `_list()` and `_size()`, which turn a wrong type into an empty value. A bad field never drops a source or an app; an app without `bundleIdentifier` or a download URL is skipped.
 - `_build()` merges apps by key (the JSON bundle ID). A second app with the same key from the same source is dropped; the first in file order wins.
-- The same bundle ID from different sources becomes one card with one version per source. Its icon, screenshots and category come from the first source that has them.
+- The same bundle ID from different sources becomes one card with one version per source. Its name, developer, subtitle, description and tint come from the first source in the user's list. Its icon, screenshots and category come from the first source that has them. The page opens on the newest stable version from any source (`page/store.js`, `defaultVersion()`). It shows that version's own name (`app_name`) and notes, but the card's description, icon and screenshots(1.7.2).
+- The Sources tab draws a generic glyph for every source but BariStore's own, and no source's `iconURL` is read (`page/sources.js`, `srcIcon()`).
 - The source name is the top-level `name`. A non-empty `identifier` dedups sources: a later source with the same identifier is folded into the first.
 - Signing uses the IPA's ID (`install.py`, `new_identifier(main.id, team)`). A second install of the same ID gets `…2.TEAM`.
 - Install records store `original_id` and `store_key` (the JSON ID). Updates and "installed" badges match on `store_key`.

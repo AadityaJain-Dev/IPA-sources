@@ -5,6 +5,8 @@ Status: needs-triage
 On hold (2026-12-27, roadmap decision 29): no maker-patch rule for now. Step 02 found `blatantspatch` with only 2 distinct contents across 11 **Apps**, so the 20/20 rule below misses it. Revisit with the full re-read's data (step 17).
 Blocked by: 13
 
+Once this is built, review the maker-patch list it gives on the full **Backend** and add any corrections to `tweak-overrides.json` (moved from step 17, done 2026-12-28). Start with `blatantsPatch.dylib` (8,269 builds) and `sideloadKeychainfixBlatants.dylib` (23).
+
 Spec: [../spec.md](../spec.md), *How the new facts are used* (Tweaks)
 
 Test-first. A pure module, `src/maker-patches.js`, and a new file `tweak-overrides.json` at the repository root (not `config.json`). Step 18 uses both. Roadmap decisions 20 and 21.
