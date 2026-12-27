@@ -4,7 +4,6 @@ import { normalizeLibraryName } from './ipa-contents.js';
 import { STATUS } from './facts-store.js';
 
 const SEPARATOR = '──────────';
-const INT32_MAX = 2147483647;
 const KIND_LABELS = { telegram: 'Telegram channel', repository: 'Repository', website: 'Website', developer: 'Developer’s own releases', mixed: 'Mixed Sources' };
 const DEVICE_NAMES = { iphone: 'iPhone', ipad: 'iPad', appletv: 'Apple TV', watch: 'Apple Watch', mac: 'Mac' };
 
@@ -19,13 +18,6 @@ export function cleanURL(value) {
   } catch {
     return null;
   }
-}
-
-export function formatSize(bytes) {
-  if (!Number.isSafeInteger(bytes) || bytes <= 0 || bytes >= INT32_MAX) return null;
-  if (bytes >= 1e9) return `${(bytes / 1e9).toFixed(1)} GB`;
-  if (bytes >= 1e6) return `${Math.round(bytes / 1e6)} MB`;
-  return `${Math.max(1, Math.round(bytes / 1e3))} KB`;
 }
 
 // The two date forms AltStore and SideStore parse: a plain date, or whole seconds with a time zone (no fractions).
@@ -134,39 +126,61 @@ function deviceLabel(facts) {
 }
 
 // ---- Facts Summary --------------------------------------------------------------
+// The whole layout, top to bottom: warnings, bullets, footer. Each part is one function below.
 
-/** The Facts Summary that goes at the top of a description (spec "Facts Summary"). */
-export function factsSummary(build, { record = null, trollStoreOnly = false, ignoredLibraries = [] } = {}) {
+// Stores check an IPA's bundle ID against the one listed: AltStore always, SideStore unless turned off
+// (docs/store-compatibility.md).
+const CHANGED_ID_NOTE = '⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can\'t install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.';
+
+/** The minimum iOS the Source's own JSON gives, or ''. */
+const sourceMinOS = (entry) => text(entry.minOSVersion ?? entry.versions?.[0]?.minOSVersion);
+
+/** Only the warnings that apply. A build that was not read says so first. */
+function summaryWarnings({ facts }, { record, trollStoreOnly, changedBundleID }) {
   const lines = [];
-  const facts = build.facts;
-  if (facts) {
-    const partial = !facts.bundleID;
-    if (facts.unchecked) lines.push(`⚠ Unchecked: ${facts.unchecked}; details marked "Source says" are not from the IPA`);
-    else lines.push(partial ? '✔ Partly verified from the IPA (file list only)' : '✔ Verified from the IPA');
-    if (facts.damaged) lines.push(`⚠ Damaged zip: ${facts.damaged}. It may not install.`);
-    const tweaks = tweakNames(facts.libraries, ignoredLibraries);
-    lines.push(`• Tweaks: ${tweaks.length ? tweaks.join(', ') : 'none (unmodified app)'}`);
-    const extensions = facts.extensions ?? [];
-    lines.push(`• Extensions: ${extensions.length === 0 ? 'none' : `${extensions.length} (${extensions.slice(0, 3).join(', ')}${extensions.length > 3 ? '…' : ''})`}`);
-    const devices = (facts.deviceFamilies ?? []).map((d) => DEVICE_NAMES[d]).filter(Boolean);
-    const minOS = facts.minOSVersion ?? (partial ? text(build.entry.minOSVersion ?? build.entry.versions?.[0]?.minOSVersion) : null);
-    lines.push(`• Devices: ${devices.length ? devices.join(', ') : 'unknown'}${minOS ? ` · Minimum iOS ${minOS}${facts.minOSVersion ? '' : ' (Source says)'}` : ''}`);
-    const bundleID = facts.bundleID ?? build.jsonBundleID;
-    if (bundleID) lines.push(`• Installs as: ${bundleID}${facts.bundleID ? '' : ' (Source says)'}`);
-    const size = formatSize(facts.size);
-    if (size) lines.push(`• Size: ${size}`);
-  } else {
-    const status = record?.status;
-    lines.push(status === STATUS.UNREADABLE ? `⚠ Could not be verified (${record.reason ?? 'unreadable'}; rechecked weekly); details below are the Source's` : '⚠ Not yet verified; details below are the Source\'s');
-    const minOS = text(build.entry.minOSVersion ?? build.entry.versions?.[0]?.minOSVersion);
-    if (minOS) lines.push(`• Minimum iOS ${minOS}`);
-    if (build.jsonBundleID) lines.push(`• Bundle ID: ${build.jsonBundleID}`);
-    const size = formatSize(Number(build.entry.size ?? build.entry.versions?.[0]?.size));
-    if (size) lines.push(`• Size: ${size}`);
+  if (!facts) {
+    lines.push(record?.status === STATUS.UNREADABLE ? `⚠ Could not be verified (${record.reason ?? 'unreadable'}; rechecked weekly); details below are the Source's` : '⚠ Not yet verified; details below are the Source\'s');
   }
+  if (facts?.unchecked) lines.push(`⚠ Unchecked: ${facts.unchecked}; details marked "Source says" are not from the IPA`);
+  if (facts?.damaged) lines.push(`⚠ Damaged zip: ${facts.damaged}. It may not install.`);
   if (trollStoreOnly) lines.push('⚠ Source says: TrollStore/Jailbreak only');
-  if (facts && facts.deviceFamilies && !facts.deviceFamilies.includes('iphone')) lines.push('⚠ Not made for iPhone');
-  return lines.join('\n');
+  if (facts?.deviceFamilies && !facts.deviceFamilies.includes('iphone')) lines.push('⚠ Not made for iPhone');
+  if (changedBundleID) lines.push(CHANGED_ID_NOTE);
+  return lines;
+}
+
+/** Tweaks, extensions, then iOS and devices. A build that was not read has only the Source's minimum iOS. */
+function summaryBullets({ facts, entry }, { ignoredLibraries }) {
+  if (!facts) {
+    const minOS = sourceMinOS(entry);
+    return minOS ? [`• iOS ${minOS} or later`] : [];
+  }
+  const tweaks = tweakNames(facts.libraries, ignoredLibraries);
+  const lines = [`• Tweaks: ${tweaks.length ? tweaks.join(', ') : 'none (unmodified app)'}`];
+  const extensions = facts.extensions ?? [];
+  if (extensions.length) {
+    // Each extension takes an App ID of its own, besides the app's: a free Apple ID gets 10 in 7 days.
+    lines.push(`• Extensions: ${extensions.length} (${extensions.slice(0, 3).join(', ')}${extensions.length > 3 ? '…' : ''}) · uses ${extensions.length + 1} App IDs`);
+  }
+  // Without the Info.plist (no bundle ID), the minimum iOS can only be what the Source says.
+  const minOS = facts.minOSVersion ?? (facts.bundleID ? null : sourceMinOS(entry));
+  const devices = (facts.deviceFamilies ?? []).map((d) => DEVICE_NAMES[d]).filter(Boolean);
+  const support = [minOS ? `iOS ${minOS} or later${facts.minOSVersion ? '' : ' (Source says)'}` : null, devices.join(', ')].filter(Boolean);
+  if (support.length) lines.push(`• ${support.join(' · ')}`);
+  return lines;
+}
+
+/** How far the IPA was read, and who read it. Nothing for a build that was not. */
+function summaryFooter({ facts }, { host }) {
+  if (!facts) return [];
+  const verified = facts.bundleID ? '✔ Verified from the IPA' : '✔ Partly verified from the IPA (file list only)';
+  return [host ? `${verified} · ${host}` : verified];
+}
+
+/** The Facts Summary that goes at the top of a description (spec "Facts Summary"). `host` is the site's, for the footer. */
+export function factsSummary(build, { record = null, trollStoreOnly = false, changedBundleID = false, ignoredLibraries = [], host = null } = {}) {
+  const options = { record, trollStoreOnly, changedBundleID, ignoredLibraries, host };
+  return [summaryWarnings, summaryBullets, summaryFooter].flatMap((part) => part(build, options)).join('\n');
 }
 
 function describe(summary, original) {
@@ -180,7 +194,7 @@ function describe(summary, original) {
  * One published version per kept build; a build that cannot be made valid is dropped (and reported).
  * Returns { version, problem }.
  */
-function versionFor(build, context) {
+function versionFor(build, variant, context) {
   const { entry } = build;
   const first = entry.versions?.[0] ?? {};
   const version = text(build.version);
@@ -193,7 +207,13 @@ function versionFor(build, context) {
   if (!Number.isSafeInteger(size) || size < 0) size = 0;
   const minOSVersion = text(build.facts?.minOSVersion ?? entry.minOSVersion ?? first.minOSVersion) || null;
   const trollStoreOnly = saysTrollStoreOnly(entry, build.url);
-  const summary = factsSummary(build, { record: context.facts.get(build.url), trollStoreOnly, ignoredLibraries: context.ignoredLibraries });
+  const summary = factsSummary(build, {
+    record: context.facts.get(build.url),
+    trollStoreOnly,
+    changedBundleID: !variant.keepsRealID,
+    ignoredLibraries: context.ignoredLibraries,
+    host: context.host,
+  });
   const published = { version, ...(build.buildVersion ? { buildVersion: text(build.buildVersion) } : {}), date, downloadURL, size };
   if (minOSVersion) published.minOSVersion = minOSVersion;
   published.localizedDescription = describe(summary, first.localizedDescription ?? entry.versionDescription ?? entry.localizedDescription);
@@ -205,7 +225,7 @@ function appFor(variant, context) {
   const problems = [];
   let newest = null;
   for (const build of variant.builds) {
-    const result = versionFor(build, context);
+    const result = versionFor(build, variant, context);
     if (result.problem) {
       problems.push(`${build.name} (${build.url ?? 'no URL'}): ${result.problem}`);
       continue;
@@ -340,7 +360,7 @@ function defaultWebsite(source) {
  * `dropped` lists apps and versions left out by validation, for the report.
  */
 export function buildSourceFile(source, grouped, { config, facts, iconURL: published }) {
-  const context = { source, facts, ignoredLibraries: config.ignoredLibraries ?? [] };
+  const context = { source, facts, ignoredLibraries: config.ignoredLibraries ?? [], host: new URL(config.baseURL).host };
   const items = [];
   const dropped = [];
   for (const appGroup of grouped.apps) {
