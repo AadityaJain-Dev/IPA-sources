@@ -8,6 +8,7 @@ import { copyFileSync, existsSync, rmSync } from 'node:fs';
 import { isDeepStrictEqual } from 'node:util';
 import { readFactsFile, compactFactsFile, pickRecord, FactsMap, FACTS_DIR, ARCHIVE_DIR, LEGACY_FACTS_FILE } from './facts-store.js';
 import { loadRegistry, saveRegistry } from './variants.js';
+import { readArchiveFile, writeArchiveFile, mergeArchives, ENTRY_ARCHIVE_DIR } from './entry-archive.js';
 
 export class PinConflictError extends Error {}
 
@@ -18,6 +19,8 @@ export const STATE_FILES = Object.freeze([
   { path: LEGACY_FACTS_FILE, rule: 'retired', seed: { download: false, upload: false } },
   { path: `${ARCHIVE_DIR}/`, rule: 'facts', seed: { download: true, upload: true } },
   { path: 'variants.json', rule: 'registry', seed: { download: false, upload: false } },
+  // The Entry archive, not the facts archive above. The seed inspects its Entries' IPAs, so it travels like the facts.
+  { path: `${ENTRY_ARCHIVE_DIR}/`, rule: 'entries', seed: { download: true, upload: true } },
   // hosts.json and avatars describe the network GitHub Actions runs on, so they never reach a local machine.
   { path: 'hosts.json', rule: 'ours', seed: { download: false, upload: false } },
   { path: 'avatars/', rule: 'ours', seed: { download: false, upload: false } },
@@ -50,6 +53,12 @@ function mergeFactsFiles({ base, ours, theirs, out }) {
     if (record) merged.set(record.url, record);
   }
   compactFactsFile(out, merged);
+}
+
+/** The union of both copies: the Entry archive never loses a line. `ours` wins a tie, but not on `sourceSlug`. */
+function mergeEntryFiles({ ours, theirs, out }) {
+  const [o, t] = [ours, theirs].map((path) => readArchiveFile(path ?? ''));
+  writeArchiveFile(out, mergeArchives(t, o));
 }
 
 function readRegistry(path) {
@@ -113,6 +122,7 @@ function mergeRegistries({ base, ours, theirs, out }) {
 
 export const MERGE_RULES = Object.freeze({
   facts: mergeFactsFiles,
+  entries: mergeEntryFiles,
   registry: mergeRegistries,
   ours: ({ ours, out }) => copyOrRemove(ours ?? '', out),
   theirs: ({ theirs, out }) => copyOrRemove(theirs ?? '', out),

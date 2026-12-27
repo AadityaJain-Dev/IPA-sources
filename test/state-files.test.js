@@ -37,6 +37,7 @@ test('the list names every state file with its merge rule and what the seed move
       ['ipa-facts.jsonl', 'retired', false, false],
       ['ipa-facts-archive/', 'facts', true, true],
       ['variants.json', 'registry', false, false],
+      ['entry-archive/', 'entries', true, true],
       ['hosts.json', 'ours', false, false],
       ['avatars/', 'ours', false, false],
       ['bridges.json', 'theirs', true, false],
@@ -76,6 +77,25 @@ test('facts: a record only one writer changed or pruned stays changed or pruned'
   }));
   assert.deepEqual([...result.keys()], ['https://a/marked.ipa']);
   assert.equal(result.get('https://a/marked.ipa').missingSince, '2026-12-26');
+});
+
+test('entries: the Entry archive keeps the lines of both writers, newer lastSeen winning', () => {
+  const line = (url, lastSeen, extra = {}) => ({ key: url, entry: { downloadURL: url, ...extra }, firstSeen: '2026-12-01', lastSeen, from: { aggregate: 0 } });
+  const result = merge('entries', {
+    base: lines(line('https://a/both.ipa', '2026-12-10')),
+    ours: lines(line('https://a/both.ipa', '2026-12-20', { version: 'old' }), line('https://a/ours.ipa', '2026-12-20')),
+    theirs: lines(line('https://a/both.ipa', '2026-12-25', { version: 'new' }), line('https://a/theirs.ipa', '2026-12-20')),
+  });
+  const merged = result.trim().split('\n').map((row) => JSON.parse(row));
+  assert.deepEqual(merged.map((l) => l.key), ['https://a/both.ipa', 'https://a/ours.ipa', 'https://a/theirs.ipa']);
+  assert.equal(merged[0].entry.version, 'new');
+});
+
+test('entries: on the same day the writer\'s Entry wins and the remote\'s sourceSlug stays', () => {
+  const line = (version, sourceSlug) => ({ key: 'https://a/1.ipa', entry: { downloadURL: 'https://a/1.ipa', version }, firstSeen: '2026-12-01', lastSeen: '2026-12-20', from: { aggregate: 0 }, sourceSlug });
+  const [merged] = merge('entries', { ours: lines(line('mine', 'mine')), theirs: lines(line('remote', 'published')) }).trim().split('\n').map((row) => JSON.parse(row));
+  assert.equal(merged.entry.version, 'mine');
+  assert.equal(merged.sourceSlug, 'published');
 });
 
 test('registry: new Variants and libraries of both writers are kept', () => {

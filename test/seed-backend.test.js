@@ -10,6 +10,7 @@ import { main } from '../src/cli.js';
 import { loadBackend, ConfigError } from '../src/config.js';
 import { mergeBackendState, BACKEND_TIMEOUT_MS } from '../src/seed-upload.js';
 import { FactsMap, readFacts, writeFactsFolder, FACTS_DIR } from '../src/facts-store.js';
+import { openArchive, ENTRY_ARCHIVE_DIR } from '../src/entry-archive.js';
 
 const identity = { GIT_AUTHOR_NAME: 'Test', GIT_AUTHOR_EMAIL: 'test@example.invalid', GIT_COMMITTER_NAME: 'Test', GIT_COMMITTER_EMAIL: 'test@example.invalid' };
 const git = (args, cwd) => execFileSync('git', ['-c', 'core.autocrlf=false', ...args], { cwd, env: { ...process.env, ...identity }, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }).trim();
@@ -270,6 +271,26 @@ test('upload merges the facts into the Backend and moves nothing else', async ()
   assert.equal(again.code, 0, again.text);
   assert.match(again.text, /Nothing to push/);
   assert.equal(backend.head(), head);
+});
+
+test('upload and download carry the Entry archive, keeping the lines of both sides', async () => {
+  const archived = (dir, url, date) => openArchive(join(dir, ENTRY_ARCHIVE_DIR)).add({ downloadURL: url }, { input: 'aggregate', position: 0, date });
+  const written = temp('seed-entries-');
+  archived(written, 'https://a/backend.ipa', '2026-12-20');
+  const backend = createBackend({ records: [ok('https://a/1.ipa', '2026-12-22')] });
+  const shards = readdirSync(join(written, ENTRY_ARCHIVE_DIR));
+  backend.commit(Object.fromEntries(shards.map((name) => [`${ENTRY_ARCHIVE_DIR}/${name}`, readFileSync(join(written, ENTRY_ARCHIVE_DIR, name), 'utf8')])));
+
+  const place = project({ local: [ok('https://a/1.ipa', '2026-12-25')] });
+  archived(place.stateDir, 'https://a/local.ipa', '2026-12-21');
+  const uploaded = await run(['seed-upload'], place, backend);
+  assert.equal(uploaded.code, 0, uploaded.text);
+
+  const other = project();
+  const downloaded = await run(['seed-download'], other, backend);
+  assert.equal(downloaded.code, 0, downloaded.text);
+  const keys = [...openArchive(join(other.stateDir, ENTRY_ARCHIVE_DIR)).lines.keys()].sort();
+  assert.deepEqual(keys, ['https://a/backend.ipa', 'https://a/local.ipa']);
 });
 
 test('upload refuses a Backend that has no variants.json', async () => {
