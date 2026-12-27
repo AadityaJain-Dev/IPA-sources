@@ -153,14 +153,14 @@ test('parseAppStore reads an XML and a binary iTunesMetadata.plist', () => {
   });
 });
 
-test('parseAppStore gives null for a broken plist instead of an error that quotes it', () => {
-  // The plist reader's own messages for these quote a value or a key from the file.
-  const quoting = [
+test('parseAppStore gives null for a broken plist, and no error quotes it', () => {
+  // Both break on a value or a key that holds the Apple ID.
+  const personalBroken = [
     xmlPlist('<dict><key>appleId</key><integer>someone@example.com</integer></dict>'),
     xmlPlist('<dict><key>someone@example.com</key></dict>'),
   ];
-  for (const buffer of quoting) {
-    assert.throws(() => parsePlist(buffer), /someone@example\.com/);
+  for (const buffer of personalBroken) {
+    assert.throws(() => parsePlist(buffer), (error) => !error.message.includes('someone@example.com'));
     assert.equal(parseAppStore(buffer), null);
   }
   const deep = xmlPlist('<array>'.repeat(5000) + '</array>'.repeat(5000));

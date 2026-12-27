@@ -120,6 +120,17 @@ Per download URL:
    - `MinimumOSVersion`
    - `UIDeviceFamily` (1 iPhone, 2 iPad, 3 Apple TV, 4 Apple Watch, 6 Mac)
    - `CFBundleShortVersionString` and `CFBundleVersion`
+
+   A plist is untrusted data and one that hangs would stop the daily run, so the plist reader refuses, with its own error:
+
+   - a file over 8 MB
+   - more than 64 containers inside each other
+   - more than 100,000 values. A binary plist object counts every time it is referenced, so shared references cannot multiply the work
+   - more than 16 MB of binary plist strings and data, counted the same way
+   - a reference loop, a non-string binary dictionary key, an XML integer over 40 characters
+   - a count, length or offset that the file cannot hold, checked before anything is allocated for it
+
+   The XML reader takes time proportional to the file's size, also when a tag, comment or declaration is never closed. No error message quotes the file. The IPA is then failed like any other broken file (see the errors table). A real Info.plist is a few KB and under 10 levels deep.
 5. Save one record per IPA in the **facts store** (`_state/ipa-facts.jsonl`, see *Outputs on the `publish` branch*). An IPA is found by its **Facts key**, not by its raw URL: `fastsign.dev/d/<token>/<handle>/<file>` URLs carry a token that changes about daily, and the same file under another token is the same IPA. The key replaces that token with `*`; every other URL is its own key. Each record keeps the latest real URL, which is what a re-read downloads. Reading a facts file combines records that share a key (an `ok` record wins; between two `ok` records the higher **Facts version**, then the newer read; otherwise the newer attempt), so a store written before this rule migrates itself on the next run.
 
 Every record carries `factsVersion`, the **Facts version** it was written with; a record without it is version 1. The current version is `FACTS_VERSION` (`src/facts-store.js`), still 1. It becomes 2 only when both the main program and `iTunesMetadata.plist` are read, so no record is marked version 2 before it has those facts. The daily build reads new IPAs at the current version and never reads an `ok` one again; only `seed` upgrades old records (see *Local seed run*).
@@ -429,7 +440,7 @@ Watches the `<token>` in `fastsign.dev/d/<token>/<handle>/<file>` links, which c
   - Mach-O reader (`macho.js`, not yet used by the pipeline): from the start of a program or tweak dylib, the libraries it loads (without system and Swift ones), its install name, whether it is encrypted and its minimum iOS. A fat file is read from its arm64 slice. A file it cannot read within its byte cap gives a reason, never an error
   - app icon converter (`cgbi.js`): turns Apple's altered CgBI PNG into a standard PNG and returns a standard PNG as is. Anything else gives `null`: a broken file, one over 1024×1024 or 4 MB (read or written), or an interlaced or non-RGB(A) 8-bit CgBI. Each row keeps its PNG filter type, so the result is about as small as the input. Not wired in yet
   - extension point labels (`extension-points.js`: what each app extension is, from its extension point identifier, and one line that lists a build's extensions)
-  - App Store facts from `iTunesMetadata.plist` (`itunes-metadata.js`, not read by the inspector yet). The file also holds the downloader's Apple ID, name and purchase details, so it is read through an allowlist: `itemId`, `softwareVersionBundleId`, `itemName`, `artistName`, `artistId`, `genre`, `genreId`, `subgenres` (`{ genreId, genre }`, in the plist's order, at most 16) and `releaseDate`. Every key is present, `null` when missing or of the wrong type (a string of digits counts as a number; a string over 256 characters is `null`). Apple's genre names are kept as they are. A file that is broken, not a dictionary or over 128 KiB gives `null`, and no error is raised, because the plist reader's messages quote the file
+  - App Store facts from `iTunesMetadata.plist` (`itunes-metadata.js`, not read by the inspector yet). The file also holds the downloader's Apple ID, name and purchase details, so it is read through an allowlist: `itemId`, `softwareVersionBundleId`, `itemName`, `artistName`, `artistId`, `genre`, `genreId`, `subgenres` (`{ genreId, genre }`, in the plist's order, at most 16) and `releaseDate`. Every key is present, `null` when missing or of the wrong type (a string of digits counts as a number; a string over 256 characters is `null`). Apple's genre names are kept as they are. A file that is broken, not a dictionary or over 128 KiB gives `null`, and no error is raised
   - **Fingerprint**
   - **Variant** grouping and **Variant ID** registry
   - **Source File** builder and validation
@@ -461,6 +472,7 @@ Watches the `<token>` in `fastsign.dev/d/<token>/<handle>/<file>` links, which c
   - ZIP64
   - single files from a zip: stored, deflated, a cut stream, the size caps and hostile offsets and sizes
   - a binary plist
+  - hostile plists: shared references, loops, deep nesting, impossible counts and unclosed XML, each refused at once
   - resume after a partial facts store
   - host backoff and the offline stop
 - `publish.yml` runs `npm test` before building, and nothing is published if tests fail. The token monitor runs no tests, deliberately.
