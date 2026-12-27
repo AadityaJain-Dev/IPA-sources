@@ -1,7 +1,7 @@
 # 07: Archive old facts records instead of deleting them
 
 Status: ready-for-agent
-Blocked by: 03, 04
+Blocked by: 04, ipa-reread/21 (03 is done)
 
 Spec: [../spec.md](../spec.md), *Keep instead of prune*
 

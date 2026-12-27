@@ -101,7 +101,7 @@ Every pass record carries `checkedAt` (the read's time), so two copies of a pass
 
   The failure lines ("Not yet verified", "Could not be verified") stay at the top, because they say the lines below came from the **Source**. An unchecked build (its `Info.plist` packed with LZMA) keeps its ⚠ line at the top and gets the "Partly verified" footer (roadmap decision 19).
 - **Changed bundle ID note**, only on **Variants** with a derived **Variant ID**. It names AltStore and SideStore only, and does not say other Stores need a change (roadmap decision 19). Wording to settle in ticket 01, along these lines: "⚠ Listed under a changed bundle ID, so each tweaked version of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check."
-- **Tweaks:** main tweaks only, once `loads` and the tweak files are known: helpers are left out, and a version is shown where one is known. **Maker patches are found automatically**: a tweak file name that appears with many different contents across many **Apps** is one maker's patch (for example `blatantspatch`), not a tweak, and is not listed (roadmap decision 20). `tweak-overrides.json` at the root corrects the rule:
+- **Tweaks:** main tweaks only, once `loads` and the tweak files are known: helpers are left out, and a version is shown where one is known. **No maker-patch rule for now** (roadmap decision 29): every main tweak is listed. Step 20 (on hold) keeps the earlier design for when the full re-read's data is in:
 
   ```json
   {
@@ -111,7 +111,7 @@ Every pass record carries `checkedAt` (the read's time), so two copies of a pass
   ```
 
   Each entry is matched by file name or by `sha256:<hash>`, and has a reason. The file always wins over the rule. It is not in `config.json`. The **Fingerprint** is **not** changed (see Non-goals).
-- **Features:** from settings bundles, at most 8, then "and N more". Left out when there is no settings bundle.
+- **Features:** from the tweak's own bundle, at most 8, then "and N more": its `Root.plist` labels when it has one, otherwise the feature names in its English `.strings` (roadmap decision 28; step 02 found most tweaks ship only `.strings`). Left out when there is no such bundle.
 - **Extensions:** types instead of folder names, plus "uses N App IDs" (N = 1 + extension count). The App ID count matters on a free Apple ID: 10 App IDs per 7 days, and uninstalling does not give them back. **No Extensions line** when the build has none (roadmap decision 19).
 - **iOS line:** "iOS 15.0 or later · iPhone, iPad".
 - **Tweak updated:** a line on a version where, compared with the next older build of the same **Variant** with the same app `version` and `buildVersion`, a tweak file's checksum changed.
@@ -187,14 +187,14 @@ Pure modules (05–09) have no network code and no shared files, so they can be 
 | # | Step | Blocked by | Status |
 | --- | --- | --- | --- |
 | 01 | [New Facts Summary layout, from today's data](issues/01-facts-summary-layout.md) | nothing | ready-for-agent |
-| 02 | [Sample: measure what IPAs contain](issues/02-sample-ipa-contents.md) | nothing (runs before private-state/04 merges) | ready-for-agent |
-| 03 | [Facts version and re-read selection](issues/03-facts-version.md) | nothing | ready-for-agent |
+| 02 | Sample: measure what IPAs contain | nothing (runs before private-state/04 merges) | done 2026-12-27 ([closed](../closed.md)) |
+| 03 | Facts version and re-read selection | nothing | done 2026-12-27 ([closed](../closed.md)) |
 | 04 | [Version 2 facts from the file list and Info.plist](issues/04-file-list-and-plist-facts.md) | 03 | ready-for-agent |
-| 05 | [Mach-O parser](issues/05-macho-parser.md) | nothing | ready-for-agent |
+| 05 | Mach-O parser | nothing | done 2026-12-27 ([closed](../closed.md)) |
 | 06 | [Strings files and settings labels](issues/06-settings-labels.md) | nothing | ready-for-agent |
-| 07 | [Apple's altered PNG to a standard PNG](issues/07-cgbi-png.md) | nothing | ready-for-agent |
-| 08 | [Extension point labels](issues/08-extension-points.md) | nothing | ready-for-agent |
-| 09 | [Safe keys from iTunesMetadata.plist](issues/09-itunes-metadata-allowlist.md) | nothing | ready-for-agent |
+| 07 | Apple's altered PNG to a standard PNG | nothing | done 2026-12-27 ([closed](../closed.md)) |
+| 08 | Extension point labels | nothing | done 2026-12-27 ([closed](../closed.md)) |
+| 09 | Safe keys from iTunesMetadata.plist | nothing | done 2026-12-27 ([closed](../closed.md)) |
 | 10 | [Read the start of the main program](issues/10-main-program-read.md) | 02, 04, 05, 19 | ready-for-agent |
 | 11 | [Read iTunesMetadata.plist in the reader](issues/11-itunes-metadata-read.md) | 04, 09, 19 | ready-for-agent |
 | 12 | [The distinct-key pass runner](issues/12-pass-runner.md) | 03, private-state/05 | ready-for-agent |
@@ -203,17 +203,17 @@ Pure modules (05–09) have no network code and no shared files, so they can be 
 | 15 | [Extension types pass](issues/15-extension-types-pass.md) | 04, 08, 12, 19 | ready-for-agent |
 | 16 | [App icons pass](issues/16-app-icons-pass.md) | 02, 04, 07, 12, 19 | ready-for-agent |
 | 17 | [Run the re-read and upload it](issues/17-run-reread.md) | 10, 11, 13–16, private-state/04 | ready-for-human |
-| 18 | [Facts Summary with the new facts](issues/18-facts-summary-new-facts.md) | 01, 10, 13, 14, 15, 20 | ready-for-agent |
-| 19 | [Read one file from the zip](issues/19-read-zip-entry.md) | nothing | ready-for-agent |
-| 20 | [Maker patches and `tweak-overrides.json`](issues/20-maker-patches.md) | 13 | ready-for-agent |
+| 18 | [Facts Summary with the new facts](issues/18-facts-summary-new-facts.md) | 01, 10, 13, 14, 15 | ready-for-agent |
+| 19 | Read one file from the zip | nothing | done 2026-12-27 ([closed](../closed.md)) |
+| 20 | [Maker patches and `tweak-overrides.json`](issues/20-maker-patches.md) | 13 | needs-triage (on hold, decision 29) |
+| 21 | [Split the facts store into 16 files](issues/21-split-facts-store.md) | nothing | ready-for-agent |
 
 **Waves of parallel work:**
 
-1. **Now:** 01, 02, 03, 05, 06, 07, 08, 09, 19. Step 02 reads `publish/_state`, so it runs before [private-state/04](../private-state/issues/04-workflow-switch.md) merges.
-2. **After 03:** 04. **After 03 and private-state/05:** 12. Steps 04 and 19 both touch `src/zip.js` and `src/ipa-reader.js`; whichever lands second merges.
-3. **After 04, 12 and 19:** 10, 11, 13, 14, 15, 16. Steps 10 and 11 each add one call to `src/ipa-reader.js`, and 13–16 each register one pass; whichever lands second merges trivially. Whichever of 10 and 11 lands second sets `FACTS_VERSION` to 2.
-4. **After 13:** 20.
-5. **Then:** 17 (maintainer), and 18.
+1. **Done (2026-12-27):** 02, 03, 05, 07, 08, 09, 19.
+2. **Now:** 01, 04, 06, 21. Then 12, once private-state/05 lands (which waits for 21).
+3. **After 04 and 12:** 10, 11, 13, 14, 15, 16. Steps 10 and 11 each add one call to `src/ipa-reader.js`, and 13–16 each register one pass; whichever lands second merges trivially. Whichever of 10 and 11 lands second sets `FACTS_VERSION` to 2.
+4. **Then:** 17 (maintainer), and 18. Step 20 is on hold (decision 29).
 
 ## Comments
 
@@ -263,3 +263,16 @@ Pure modules (05–09) have no network code and no shared files, so they can be 
 5. **Main program cap (step 10):** 32 KB instead of 256 KB saves 3.5 GB. A fat binary with arm64 past the cap stays `unread` (the one seen is past 256 KB too).
 6. **Icons (step 16):** 100 MB fits the **Backend**. Skipping icons over 200 kB, or keeping only those a **Source File** uses, would shrink it.
 7. **Framework `Info.plist` reads (non-goal):** stays a non-goal; framework tweaks are rare.
+
+### Decisions after the sample (2026-12-27)
+
+> *This was generated by AI during triage.*
+
+The maintainer's answers to the sample's questions, roadmap decisions 27–32:
+
+- `tweakFiles` keeps every `.dylib` plus the `Root.plist` and English `.strings` of a tweak's own bundle (step 04), and the facts store is split into 16 files (new step 21).
+- Features come from a tweak's own bundle: `Root.plist` labels, otherwise the feature names in its English `.strings` (steps 06, 14).
+- No maker-patch rule for now; step 20 is on hold and 18 lists every main tweak.
+- `iTunesMetadata.plist` is still read on every IPA, though rare; a later App Store lookup by bundle ID may fill the gaps (roadmap *Future ideas*).
+- Main program cap: 32 KB (step 10).
+- Notes from the built steps folded in: ExtensionKit's identifier key (15), build paths in `loads` and `installName` (13), `parseAppStore` (11).

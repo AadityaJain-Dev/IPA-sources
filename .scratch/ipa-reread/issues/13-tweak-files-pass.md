@@ -11,7 +11,7 @@ A pass (`src/tweak-files.js`), test-first. Store: `_state/tweak-files.jsonl`, ke
 - Keep:
   - `sha256`
   - the names seen
-  - `installName` and `loads` (via `src/macho.js`)
+  - `installName` and `loads` (via `src/macho.js`), passed through the same filter as the strings below: an install name or load path holding `/Users/` or a home path is kept only as its last path component (step 05 notes these come straight from the binary)
   - `strings`: `https://` URLs, and short strings containing the file's own name or a version number, capped in count and length
   - `checkedAt` (step 12)
 
