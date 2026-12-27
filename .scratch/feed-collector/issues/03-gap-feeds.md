@@ -25,3 +25,7 @@ Spec: [../spec.md](../spec.md), *Which feeds*
 - `npm test` passes, including the real `feeds.json` check.
 
 ## Comments
+
+### 2026-12-28: the iTorrent feed
+
+`https://xitrix.github.io/iTorrent/AltStore.json` (1 app) is a feed we found that `feeds.json` doesn't list. Its newest build already arrives from `XITRIX/iTorrent` GitHub releases in the `github-xitrix` **Developer Source**, and its older builds would arrive in the same Source when the feed is added. Add it with the other four, unless the slug check shows it would start a second Source for the same app; in that case, note it here and leave it out.

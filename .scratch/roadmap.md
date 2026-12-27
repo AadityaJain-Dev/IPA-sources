@@ -48,7 +48,7 @@ ipa-reread 01 layout, 04 v2 facts, 06 strings and labels, 21   (now)
 ipa-reread 04 ─┬─> 10 main program, 11 iTunesMetadata
                └─> 13 tweak files, 14 settings, 15 extensions, 16 icons (+12; 14 also needs 06)
 ipa-reread 20 maker patches: on hold (decision 29)
-ipa-reread 10, 11, 13–16 + private-state 04 ─> 17 re-read run (you)
+ipa-reread 10, 11, 13–16 + private-state 04 ─> 17 re-read run (done)
 ipa-reread 01, 10, 13–15 ─> 18 Facts Summary with new facts
 ipa-reread 11 ─> source-categories 01
 ```
@@ -90,10 +90,10 @@ Everything below has no open blocker. Each item is one agent; check the shared-f
 
 **Agents, Track A, when there is room:**
 - entry-archive 02, per-source-files 01, contributing 07
-- shared-bundle-ids 01 is being built (2026-12-28)
+- shared-bundle-ids 01 is built, on its own branch (2026-12-28)
 
 **You (the maintainer):**
-- Finish ipa-reread 17: the run is done (2026-12-28). Post its numbers and decide the parked items.
+- ipa-reread 24 (`needs-triage`): confirm which Facts Summary lines go.
 - File the three BariStore issues (merged app fields, source icons, older versions) and run an agent for each. Their specs and GitHub texts are in the BariStore fork, in `.scratch/ipa-sources-fixes/`, a folder git ignores there.
 - telegram-bridge 01 (`needs-info`): research the four decisions and how fastsign does it.
 - Later: private-state 08 (rewrite `publish` history), leave-aggregate-repo 04 (switch), moving the three Bridge specs to their own repositories, and the website redesign.
