@@ -80,9 +80,9 @@ The code stays public, so people can see what the site does and trust it. The in
 | 01 | ADR | nothing | done 2026-12-27 ([closed](../closed.md)) |
 | 02 | A `--state` folder for every command | nothing | done 2026-12-27 ([closed](../closed.md)) |
 | 03 | The state-file list and the Backend sync module | nothing | done 2026-12-27 ([closed](../closed.md)) |
-| 04 | [Switch the workflow to the Backend](issues/04-workflow-switch.md) | 02, 03 (merges only after 06) | ready-for-agent |
+| 04 | Switch the workflow to the Backend | 02, 03 (merges only after 06) | done 2026-12-27 ([closed](../closed.md)) |
 | 05 | [Seed commands use the Backend](issues/05-seed-commands.md) | ipa-reread/21 | ready-for-agent |
-| 06 | [Fill the Backend from `publish`, then merge 04](issues/06-migrate-state.md) | 04 approved, not merged | ready-for-human |
+| 06 | Fill the Backend from `publish`, then merge 04 | 04 approved, not merged | done 2026-12-27 ([closed](../closed.md)) |
 | 07 | [Archive old facts records instead of deleting them](issues/07-archive-instead-of-prune.md) | 04, ipa-reread/21 | ready-for-agent |
 | 08 | [Decide: rewrite `publish` history without `_state`](issues/08-rewrite-publish-history.md) | 04 | ready-for-human |
 

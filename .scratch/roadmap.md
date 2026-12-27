@@ -86,16 +86,16 @@ contributing 07 Wanted Lists (now) ─┬─> 01 guides (+ collect-step 02) ─�
 Everything below has no open blocker. Each item is one agent; check the shared-files table before running two agents on the same file.
 
 **Agents, Track B first:**
-- private-state: 04 (workflow switch; merges only after you fill the **Backend**, 06)
-- ipa-reread: 01 (Facts Summary layout), 04 (version 2 facts), 06 (strings and feature labels), 21 (split the facts store)
+- private-state: 05 (seed commands use the **Backend**), 07 (archive old facts records)
+- ipa-reread: 10 (main program read), 11 (`iTunesMetadata.plist` read); 12 waits for private-state 05
 
 **Agents, Track A, when there is room:**
-- per-source-files 01, entry-archive 01, collect-step 01, 02 and 06, feed-collector 01, contributing 07
+- collect-step 06 (polite fetcher), per-source-files 01, entry-archive 01, collect-step 01 and 02, feed-collector 01, contributing 07
 
 **You (the maintainer):**
-- Keep the **Backend** empty until private-state 06 (the secrets are set).
+- Don't run `seed` or `seed:upload` until private-state 05 is merged.
 - telegram-bridge 01 (`needs-info`): research the four decisions and how fastsign does it.
-- Later: private-state 06 (fill the **Backend**) and 08 (rewrite `publish` history), ipa-reread 17 (the re-read run), leave-aggregate-repo 04 (switch), moving the three Bridge specs to their own repositories, and the website redesign.
+- Later: private-state 08 (rewrite `publish` history), ipa-reread 17 (the re-read run), leave-aggregate-repo 04 (switch), moving the three Bridge specs to their own repositories, and the website redesign.
 
 ## Shared files (coordinate parallel agents)
 
