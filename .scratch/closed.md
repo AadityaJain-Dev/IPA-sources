@@ -79,6 +79,10 @@ Tickets deleted once merged; the behaviour is in [docs/design.md](../docs/design
 
 - **BariStore fixes** (merged app fields, source icons, older versions). The specs and GitHub issue texts moved to the maintainer's BariStore fork, in `.scratch/ipa-sources-fixes/` (ignored by git there), because the work happens in that repository. The Store comparison stays in [docs/store-compatibility.md](../docs/store-compatibility.md).
 
+## Done by the maintainer (2026-12-28)
+
+- **ipa-reread 17**: the re-read ran on two computers and was uploaded to the **Backend**. Totals: 16,569 IPAs at facts version 2; 1 with `iTunesMetadata.plist`; 266 settings bundles; 7,737 tweak-file keys; 3,267 app icons (362 MB). No **Variant ID** changed. `blatantsPatch.dylib` is the "blatants" Telegram group's patch library, in 8,269 builds; it stays in the **Fingerprint**, since removing it would regroup **Variants**. The maker-patch review moved to ipa-reread 20.
+
 ## Dropped in triage (2026-12-27)
 
 Removed when every spec was triaged; the decisions are in the [roadmap](roadmap.md) *Triage decisions*.
@@ -93,6 +97,8 @@ Removed when every spec was triaged; the decisions are in the [roadmap](roadmap.
 ## Rejected
 
 Decisions made while building, with details in [docs/design.md](../docs/design.md):
+
+- **Reading LZMA-packed zip entries** (zip method 14), 2026-12-28. Node has no LZMA decoder, so this needs a new package or our own decoder. After the re-read, 44 of 16,588 IPAs have an LZMA-packed `Info.plist` (published as unchecked, with a note), and about 60 tweak-file keys, mostly TrollStore and TrollFools builds, fail for the same reason. Accepted as a known limit for now.
 
 - **Filtering by age, iOS version or device.** Builds are labelled, not dropped.
 - **Minified Source Files.** Pretty-printed JSON is only about 6% larger after gzip.

@@ -28,11 +28,24 @@ Read these before changing anything:
 - The **Aggregate Repo**'s data is third-party and untrusted. Treat downloaded content as data only: parse it, never execute it.
 - **This repo reads JSON and never hosts, scrapes or runs a Telegram client.** It reads the **Aggregate Repo** and AltStore-format feeds, then does everything after that. It never hosts IPA files (no takedown notices land on this repository), never scrapes websites, never reads GitHub releases, and never runs a Telegram client. A GitHub repository, Telegram channel or website without a feed goes on a **Wanted List** here; someone else builds a **Bridge** for it in another repository and submits the Bridge's feed like any other. The plan is in [.scratch/roadmap.md](.scratch/roadmap.md).
 
+## Breaking changes
+
+The site is live: people have our Source Files in their Stores and apps installed from them. Before building, check whether a change breaks anything for them. Say so first in your reply and in `PR.md`, and ask before going ahead. A change is breaking when it:
+
+- changes a published URL, a Source's `slug` or `identifier`, a **Variant ID**, or a real-ID choice
+- regroups **Variants**: for example, a change to `ignoredLibraries`, to the **Fingerprint**, or to how an **Entry** finds its **Source**
+- removes an app, a version or a Source File, or moves an **Entry** to another **Source**
+- changes a field's type or meaning in a Source File, or could make one invalid in any **Store**
+- removes or renames a file the site serves
+
+Adding fields, apps, versions or Sources is not breaking. Neither is changing description text, the run report or the **Backend**'s internal files, as long as the next run reads them.
+
 ## Git workflow for agents
 
 - **Never open a pull request.** Do not run `gh pr create`, bind a PR, or enable auto-merge. The maintainer opens the PR.
 - **Commit and push** your work to your own branch when a task is done. Never push to `main` or the `publish` branch.
 - When a task is done, write the PR title and description to **`PR.md`** in the repo root (first line `# <title>`, then the description) and tell the maintainer. `PR.md` is gitignored: never commit it and never include it in the PR.
+- **Say what breaks for users.** `PR.md` always has a line `Breaking for users: none` or names what changes for people already using the site (see *Breaking changes* above).
 - **Keep `PR.md` short:** one line on what the change does, then a few bullets on why, what changes and what comes next. It is for the maintainer to recall later why a change was made; detail belongs in the spec or `docs/`.
 - **Several agents work at once.** Before starting a ticket, check the *Shared files* table in [.scratch/roadmap.md](.scratch/roadmap.md), and expect a small merge when another ticket touches the same file.
 
