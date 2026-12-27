@@ -77,7 +77,7 @@ The vocabulary is in [GLOSSARY.md](GLOSSARY.md). The reasons behind the big deci
 | `docs/` | ADRs, Store research, data notes, GitHub limits |
 | `.scratch/` | Open specs, tickets and parked ideas, plus `closed.md` (local issue tracker) |
 
-The `publish` branch is written only by the workflow. It holds the public site in `site/` (`index.html` with `styles.css`, `app.js`, `logic.js` and `favicon.svg`, `index.json`, `sources/`, `icons/`) and `wrangler.jsonc`, copied from [`deploy/`](deploy/) on `main`, which tells Cloudflare what to serve. The data the runs collect (the IPA facts store, the Variant registry, cached Developer Source avatars, and the hosts GitHub Actions couldn't reach) is kept in a private repository, which the workflow reaches with the repository secrets `BACKEND_REPO` and `BACKEND_TOKEN` ([ADR-0005](docs/adr/0005-private-state-public-code.md)).
+The `publish` branch is written only by the workflow. It holds the public site in `site/` (`index.html` with `styles.css`, `app.js`, `logic.js` and `favicon.svg`, `index.json`, `sources/`, `icons/`) and `wrangler.jsonc`, copied from [`deploy/`](deploy/) on `main`, which tells Cloudflare what to serve. The data the runs collect (the IPA facts store, the Variant registry, cached Developer Source avatars, and the hosts GitHub Actions couldn't reach) is kept in a private repository (the **Backend**), which the workflow reaches with the repository secrets `BACKEND_REPO` and `BACKEND_TOKEN`, and the local seed commands with your own git login ([ADR-0005](docs/adr/0005-private-state-public-code.md)).
 
 ## Running it
 
@@ -89,14 +89,14 @@ npm test               # run the tests
 npm run icons:check    # compare each saved Source Icon with the Source's current picture (report only)
 npm run build          # one full run: fetch, inspect up to the per-run limit, write output
 npm run seed           # read every IPA with no per-run limit (several hours); resumable
-npm run seed:upload    # push the seed results to the publish branch's _state/ (not at the moment, see below)
-npm run seed:download  # merge the publish branch's seed results into .cache/_state/
+npm run seed:upload    # merge the seed results into the private repository and push (see "Running the seed")
+npm run seed:download  # merge the private repository's results into .cache/_state/
 npm run build -- --out .cache/trial --budget 40   # a small local trial: 40 IPA reads, output under .cache/
 ```
 
 `npm run seed` saves after every IPA. If your internet drops, a host blocks you, or you press Ctrl+C, run it again and it continues where it stopped.
 
-Every `npm run seed` starts by merging the `publish` branch's IPA facts into the local ones, so nothing `publish` already knows is read again, unless its facts are from an older facts version (offline, it says so and continues from the local facts). `npm run seed -- --no-download` skips that. For a clean re-read, delete `.cache/_state/ipa-facts/` and pass `--no-download`.
+Every `npm run seed` starts by merging the **Backend**'s IPA facts into the local ones, so nothing it already knows is read again, unless its facts are from an older facts version (offline, it says so and continues from the local facts). It needs `BACKEND_REPO` for that ([Running the seed](#running-the-seed)). `npm run seed -- --no-download` skips the merge. For a clean re-read, delete `.cache/_state/ipa-facts/` and pass `--no-download`.
 
 Where the seed keeps its results (all under `.cache/` in the repository folder, which is hidden and never committed):
 
@@ -108,17 +108,73 @@ A broken IPA is tried 3 times (a day or two apart), then marked unreadable and c
 
 Some internet providers block GitHub's download host (`release-assets.githubusercontent.com`) or `files.catbox.moe`. The seed then marks the host unreachable after 3 tries and skips it for a week. Finish on another network or a VPN with `npm run seed -- --recheck-hosts`, or let the daily workflow read what's left.
 
+### Running the seed
+
+The seed reads every IPA on your own computer (several hours) and saves the results to the private repository, the **Backend**. You need Node.js 22 or newer, and Git for Windows with `user.name` and `user.email` set and a GitHub login that can write to the **Backend**. No `npm ci` is needed.
+
+In PowerShell, replace `OWNER/NAME` with the **Backend** repository (the value of the `BACKEND_REPO` secret):
+
+1. Get the code (or `git pull` in an existing clone):
+
+   ```powershell
+   git clone https://github.com/AadityaJain-Dev/IPA-sources.git
+   ```
+
+   ```powershell
+   cd IPA-sources
+   ```
+
+2. Tell the seed commands where the **Backend** is. This writes a `.env` file, which git ignores:
+
+   ```powershell
+   Set-Content -Path .env -Value 'BACKEND_REPO=OWNER/NAME' -Encoding ascii
+   ```
+
+   An environment variable works too, and wins over `.env`: `$env:BACKEND_REPO = 'OWNER/NAME'`.
+
+3. Check that your git login reaches it. A sign-in window may open; the command must list `refs/heads/main`:
+
+   ```powershell
+   git ls-remote https://github.com/OWNER/NAME.git
+   ```
+
+4. Run the seed. Before the first progress line it must say `Merged N IPA records from the Backend (now M).` If it says `Could not merge`, or that the **Backend** has no IPA records yet, stop it with Ctrl+C and fix that first, or it may read everything again.
+
+   ```powershell
+   npm run seed
+   ```
+
+   It saves after every IPA, so after any interruption run the same command again.
+
+5. Upload the results when it ends with nothing left to read:
+
+   ```powershell
+   npm run seed:upload
+   ```
+
+   It ends with `Uploaded: the Backend now holds N IPA records.` To upload while some IPAs are still unread, add `--force`:
+
+   ```powershell
+   node src/cli.js seed-upload --force
+   ```
+
+What the upload can say, and what to do:
+
+| Message | Do this |
+|---|---|
+| `BACKEND_REPO is not set`, or `must be owner/name` | Repeat step 2. |
+| `git clone …` or `git fetch …` failed | Repeat step 3; check the network and the login. |
+| `Could not push the state` | Check that your login can write to the **Backend**, then run the upload again. |
+| `is a clone of another repository` | `BACKEND_REPO` changed: delete `.cache\backend`. |
+| `IPAs were never attempted` | Run `npm run seed` again, or use `--force`. |
+| `The Backend has no variants.json` | `BACKEND_REPO` names the wrong repository, or the **Backend** was never filled. |
+| `The Variant registry changed while this run was using it` | The daily run pushed at the same moment. Run the upload again. |
+
 ### Continuing the seed on another computer
 
-**Not usable at the moment.** These commands still move the results through `_state/` on the `publish` branch, which the workflow no longer keeps. Don't run `seed:upload`: it would put the facts store back on the public branch. They are being moved to the private repository ([.scratch/private-state](.scratch/private-state/spec.md), step 05).
+The results travel through the **Backend**. On the first computer run `node src/cli.js seed-upload --force`. On the other one follow the steps above: `seed` first merges what the **Backend** holds, then reads only what is left. `npm run seed:download` does the same merge by hand and stops.
 
-The seed results are not in git on `main`, so they moved through the `publish` branch:
-
-1. On the first computer: `npm run seed:upload -- --force` (`--force` because some IPAs are still unread).
-2. On the other computer (Node 22 or later, and git signed in to GitHub so it can push): clone the repository, then run `npm run seed`. It first merges the results from the `publish` branch, then reads only what is left. `npm run seed:download` does the same merge by hand and stops.
-3. When the seed is finished: `npm run seed:upload`. It merges with what is already on `publish`, so nothing read on either computer is lost.
-
-`hosts.json` is never moved: hosts that one network blocks are tried again on the other.
+The upload merges with what is already in the **Backend**, so nothing read on either computer is lost. `hosts.json` is never moved: hosts that one network blocks are tried again on the other.
 
 ### Setting up Cloudflare
 

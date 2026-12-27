@@ -5,7 +5,7 @@ Blocked by: 03, private-state/05
 
 Spec: [../spec.md](../spec.md), *Separate passes*
 
-Test-first. A generic module, `src/passes.js`, that steps 13–16 plug into, so none of them rebuilds stores, budgets or politeness. It waits for [private-state/05](../../private-state/issues/05-seed-commands.md), so the seed commands already move every file in the state-file list and this step only adds rows to it.
+Test-first. A generic module, `src/passes.js`, that steps 13–16 plug into, so none of them rebuilds stores, budgets or politeness. It came after private-state/05 (done), so the seed commands already move every file in the state-file list and this step only adds rows to it.
 
 - A **pass** declares:
   - its store file (sorted JSONL or JSON; append, then compact, like the facts store)

@@ -186,17 +186,17 @@ Pure modules (05–09) have no network code and no shared files, so they can be 
 
 | # | Step | Blocked by | Status |
 | --- | --- | --- | --- |
-| 01 | [New Facts Summary layout, from today's data](issues/01-facts-summary-layout.md) | nothing | ready-for-agent |
+| 01 | New Facts Summary layout, from today's data | nothing | done 2026-12-27 ([closed](../closed.md)) |
 | 02 | Sample: measure what IPAs contain | nothing (runs before private-state/04 merges) | done 2026-12-27 ([closed](../closed.md)) |
 | 03 | Facts version and re-read selection | nothing | done 2026-12-27 ([closed](../closed.md)) |
-| 04 | [Version 2 facts from the file list and Info.plist](issues/04-file-list-and-plist-facts.md) | 03 | ready-for-agent |
+| 04 | Version 2 facts from the file list and Info.plist | 03 | done 2026-12-27 ([closed](../closed.md)) |
 | 05 | Mach-O parser | nothing | done 2026-12-27 ([closed](../closed.md)) |
-| 06 | [Strings files and settings labels](issues/06-settings-labels.md) | nothing | ready-for-agent |
+| 06 | Strings files and settings labels | nothing | done 2026-12-27 ([closed](../closed.md)) |
 | 07 | Apple's altered PNG to a standard PNG | nothing | done 2026-12-27 ([closed](../closed.md)) |
 | 08 | Extension point labels | nothing | done 2026-12-27 ([closed](../closed.md)) |
 | 09 | Safe keys from iTunesMetadata.plist | nothing | done 2026-12-27 ([closed](../closed.md)) |
-| 10 | [Read the start of the main program](issues/10-main-program-read.md) | 02, 04, 05, 19 | ready-for-agent |
-| 11 | [Read iTunesMetadata.plist in the reader](issues/11-itunes-metadata-read.md) | 04, 09, 19 | ready-for-agent |
+| 10 | Read the start of the main program | 02, 04, 05, 19 | done 2026-12-27 ([closed](../closed.md)) |
+| 11 | Read iTunesMetadata.plist in the reader | 04, 09, 19 | done 2026-12-27 ([closed](../closed.md)) |
 | 12 | [The distinct-key pass runner](issues/12-pass-runner.md) | 03, private-state/05 | ready-for-agent |
 | 13 | [Tweak files pass](issues/13-tweak-files-pass.md) | 02, 04, 05, 12, 19 | ready-for-agent |
 | 14 | [Settings bundles pass](issues/14-settings-bundles-pass.md) | 02, 04, 06, 12, 19 | ready-for-agent |
@@ -206,7 +206,7 @@ Pure modules (05–09) have no network code and no shared files, so they can be 
 | 18 | [Facts Summary with the new facts](issues/18-facts-summary-new-facts.md) | 01, 10, 13, 14, 15 | ready-for-agent |
 | 19 | Read one file from the zip | nothing | done 2026-12-27 ([closed](../closed.md)) |
 | 20 | [Maker patches and `tweak-overrides.json`](issues/20-maker-patches.md) | 13 | needs-triage (on hold, decision 29) |
-| 21 | [Split the facts store into 16 files](issues/21-split-facts-store.md) | nothing | ready-for-agent |
+| 21 | Split the facts store into 16 files | nothing | done 2026-12-27 ([closed](../closed.md)) |
 
 **Waves of parallel work:**
 

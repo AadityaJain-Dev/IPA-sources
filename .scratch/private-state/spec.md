@@ -39,7 +39,7 @@ The code stays public, so people can see what the site does and trust it. The in
   | `avatars/` | build (Actions) | ours wins | never |
   | `bridges.json` | the maintainer, by hand | theirs wins (the build never writes it) | download only, so a local seed reads private feeds; never uploaded |
   | pass stores ([ipa-reread/12](../ipa-reread/issues/12-pass-runner.md)) | build, seed | union by key, newer `checkedAt` wins | yes |
-  | `ipa-facts-archive.jsonl` (step 07) | build | by record, `pickRecord` | yes |
+  | `ipa-facts-archive/` (step 07, 16 files like the store) | build | by record, `pickRecord` | yes |
   | `entries.jsonl` ([entry-archive/03](../entry-archive/issues/03-archive-seed-commands.md)) | build | as that spec says | yes |
 
   "Ours wins" means the writer that is pushing keeps its copy. `hosts.json` and avatars describe the network Actions runs on, so a local seed never uploads or downloads them (roadmap decision 10).
@@ -49,7 +49,7 @@ The code stays public, so people can see what the site does and trust it. The in
 - **A missing registry stops the build.** A build refuses to run when its state folder has no `variants.json` but the output already has a `site/index.json`. That catches an empty or wrong **Backend** before it re-chooses every **Variant ID**.
 - **The `publish` branch** keeps `site/` and `wrangler.jsonc` only. The first run after the switch deletes `_state/` from it.
 - **Nothing raw in public outputs.** The step summary and the run artifact keep counts, URLs and names as today. They never contain `_state` records, checksums, `appStore` fields, tweak-file strings or `bridges.json` URLs.
-- **Keep instead of prune.** With storage private, a facts record that no published **Entry** points to moves to `ipa-facts-archive.jsonl` after 30 days instead of being deleted. Published **Entries** are those of the **Aggregate Repo**, the **Entry** archive and the feeds (roadmap decision 15). Stats over time, "first seen" dates and tweak trends need that history. The live facts store stays small, as today.
+- **Keep instead of prune.** With storage private, a facts record that no published **Entry** points to moves to `ipa-facts-archive/` after 30 days instead of being deleted. Published **Entries** are those of the **Aggregate Repo**, the **Entry** archive and the feeds (roadmap decision 15). Stats over time, "first seen" dates and tweak trends need that history. The live facts store stays small, as today.
 - **Filling the Backend.** The maintainer copies all of `_state` from `publish` into the **Backend** first (`git archive origin/publish _state`, no helper script), so **Variant IDs** and real-ID choices carry over exactly. The re-read runs only after that (roadmap decision 13).
 - **Old public history** (past `_state` in `publish`'s history and in existing clones) can't be recalled. Rewriting `publish` from scratch with only `site/` removes it from GitHub going forward. That is the maintainer's decision (step 08). The [IPA re-read](../ipa-reread/spec.md) runs only after the switch (its step 17 waits on step 04), so the richest data is never public.
 
@@ -80,10 +80,10 @@ The code stays public, so people can see what the site does and trust it. The in
 | 01 | ADR | nothing | done 2026-12-27 ([closed](../closed.md)) |
 | 02 | A `--state` folder for every command | nothing | done 2026-12-27 ([closed](../closed.md)) |
 | 03 | The state-file list and the Backend sync module | nothing | done 2026-12-27 ([closed](../closed.md)) |
-| 04 | [Switch the workflow to the Backend](issues/04-workflow-switch.md) | 02, 03 (merges only after 06) | ready-for-agent |
-| 05 | [Seed commands use the Backend](issues/05-seed-commands.md) | ipa-reread/21 | ready-for-agent |
-| 06 | [Fill the Backend from `publish`, then merge 04](issues/06-migrate-state.md) | 04 approved, not merged | ready-for-human |
-| 07 | [Archive old facts records instead of deleting them](issues/07-archive-instead-of-prune.md) | 04, ipa-reread/21 | ready-for-agent |
+| 04 | Switch the workflow to the Backend | 02, 03 (merges only after 06) | done 2026-12-27 ([closed](../closed.md)) |
+| 05 | Seed commands use the Backend | ipa-reread/21 | done 2026-12-27 ([closed](../closed.md)) |
+| 06 | Fill the Backend from `publish`, then merge 04 | 04 approved, not merged | done 2026-12-27 ([closed](../closed.md)) |
+| 07 | Archive old facts records instead of deleting them | 04, ipa-reread/21 | done 2026-12-27 ([closed](../closed.md)) |
 | 08 | [Decide: rewrite `publish` history without `_state`](issues/08-rewrite-publish-history.md) | 04 | ready-for-human |
 
 **Parallel work:**
@@ -91,7 +91,7 @@ The code stays public, so people can see what the site does and trust it. The in
 - ipa-reread/02 (the sample read, done 2026-12-27) read `publish/_state` before 04.
 - 06 is the maintainer's merge gate for 04: once 04 is approved, the maintainer fills the **Backend**, merges 04 and runs it by hand, so nothing written in between is lost.
 - 05 can go beside 04, and lands before [entry-archive/03](../entry-archive/issues/03-archive-seed-commands.md).
-- 07 waits for 04, so `ipa-facts-archive.jsonl` never lands on the public branch.
+- 07 waits for 04, so `ipa-facts-archive/` never lands on the public branch.
 
 ## Comments
 

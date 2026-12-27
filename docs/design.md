@@ -117,7 +117,7 @@ Per download URL:
    - **Injected libraries** (`libraries`, which the **Fingerprint** uses): `Payload/*.app/*.dylib` and `Payload/*.app/Frameworks/*.dylib`, excluding `libswift*`.
    - `frameworks`: the names of `Payload/*.app/Frameworks/*.framework`. `bundles`: the names of the `*.bundle` folders directly in the app folder.
    - `tweakFiles`: the **Tweak Files**, each as its `path` inside the app folder, `crc32` and uncompressed `size`. These are every `.dylib` anywhere in the app except `libswift*`, and, from a tweak's own bundle, `Root.plist` and the `.strings` files in `en.lproj` or `Base.lproj`. A tweak's own bundle is any `*.bundle` that holds a `Root.plist` or has the name of one of those `.dylib` files (`YTLite.dylib` and `YTLite.bundle`, ignoring case). Apple's `Settings.bundle` and anything inside a `.framework` never count. Framework and resource bundles, and bundle `Info.plist` files, are left out, so the store stays small. An SDK's bundle that holds a `Root.plist` cannot be told apart and counts.
-   - `hasITunesMetadata`: whether `iTunesMetadata.plist` is at the zip's root (the file is not read here).
+   - `hasITunesMetadata`: whether `iTunesMetadata.plist` is at the zip's root (see *App Store facts* for the read).
    - `packedAt`: the newest file time in the whole list, as local time with no zone (`YYYY-MM-DDTHH:MM:SS`, 2-second steps). `null` when every date is zero, 1980-01-01 or not a real date.
    - The list comes from a third party, so `frameworks`, `bundles` and `tweakFiles` each keep at most 1,000 items, and a name or path over 1,024 characters is left out. Real IPAs are far below this.
 4. Read `Payload/*.app/Info.plist` (4–11 KB) through its local file header, inflate it (raw deflate), and parse it as either XML or binary plist with no dependencies. Take:
@@ -141,25 +141,42 @@ Per download URL:
    - a count, length or offset that the file cannot hold, checked before anything is allocated for it
 
    The XML reader takes time proportional to the file's size, also when a tag, comment or declaration is never closed. No error message quotes the file. The IPA is then failed like any other broken file (see the errors table). A real Info.plist is a few KB and under 10 levels deep.
-5. Save one record per IPA in the **facts store** (the folder `ipa-facts/` in the state folder, see *The state, in the Backend* and *Facts store files*). An IPA is found by its **Facts key**, not by its raw URL: `fastsign.dev/d/<token>/<handle>/<file>` URLs carry a token that changes about daily, and the same file under another token is the same IPA. The key replaces that token with `*`; every other URL is its own key. Each record keeps the latest real URL, which is what a re-read downloads. Reading a facts file combines records that share a key (an `ok` record wins; between two `ok` records the higher **Facts version**, then the newer read; otherwise the newer attempt), so a store written before this rule migrates itself on the next run.
+5. Read the start of the main program, `Payload/*.app/<executable>` (the `executable` from step 4), with one more range request (see *Single files*). At most 32 KB of its compressed data is downloaded (`MAIN_PROGRAM_CAP`), which unpacks to at most 1 MiB, and `macho.js` reads its load commands from that. The request asks for 34 KB at most and about 32 KB on average (most programs are bigger than the cap), so about 0.55 GB over a full re-read of 17,000 IPAs; thin programs need under 5 KB for their load commands. The record keeps `main`:
+   - `loads`: the libraries the program loads, as written in it, without those under `/System/` or `/usr/lib/` and without `libswift*`
+   - `encrypted`: whether it is still encrypted (`cryptid`)
+   - `minOS`: the minimum iOS its own load command gives, else `null`
 
-Every record carries `factsVersion`, the **Facts version** it was written with; a record without it is version 1. The current version is `FACTS_VERSION` (`src/facts-store.js`), still 1. It becomes 2 only when both the main program and `iTunesMetadata.plist` are read, so no record is marked version 2 before it has those facts. The daily build reads new IPAs at the current version and never reads an `ok` one again; only `seed` upgrades old records (see *Local seed run*).
+   `encrypted` and `minOS` are stored, never shown. A program that cannot be read gives `main: { "unread": "<reason>" }` and the record is still `ok`: Info.plist names no executable or one the zip does not have, the file is not Mach-O, its load commands go beyond the cap (also a fat file whose arm64 slice starts beyond it), or the read fails for any reason that is not host trouble. Host trouble is handled as for every other request. `main` is `null` when Info.plist was not read, and a record from before this step has no `main`.
+6. Save one record per IPA in the **facts store** (the folder `ipa-facts/` in the state folder, see *The state, in the Backend* and *Facts store files*). An IPA is found by its **Facts key**, not by its raw URL: `fastsign.dev/d/<token>/<handle>/<file>` URLs carry a token that changes about daily, and the same file under another token is the same IPA. The key replaces that token with `*`; every other URL is its own key. Each record keeps the latest real URL, which is what a re-read downloads. Reading a facts file combines records that share a key (an `ok` record wins; between two `ok` records the higher **Facts version**, then the newer read; otherwise the newer attempt), so a store written before this rule migrates itself on the next run.
+
+Every record carries `factsVersion`, the **Facts version** it was written with; a record without it is version 1. The current version is `FACTS_VERSION` (`src/facts-store.js`), 2: version 2 adds the main program (`main`) and `iTunesMetadata.plist` (`appStore`) to the version 1 facts. Records read before then stay version 1 until a seed reads them again. The daily build reads new IPAs at the current version and never reads an `ok` one again; only `seed` upgrades old records (see *Local seed run*).
 
 ### Facts store files
 
 The store is a folder, `ipa-facts/` in the state folder, of 16 files, `0.jsonl` … `f.jsonl`, one JSON record per line, so that no file nears GitHub's 100 MiB limit as the records grow. A record goes to the file named by the first hex digit of the SHA-1 of its **Facts key**, so the files stay even whatever the URLs look like. Every file is read; compacting rewrites only the files whose content changes, so one changed record rewrites one file.
+
+**The facts archive.** A record no published **Entry** points to is moved, not deleted (see *Failure handling*): what took hours to read stays, with the day it went missing, for a returning IPA and for later statistics. The archive is a second folder of the same shape, `ipa-facts-archive/`, written by the same code. It is split because it only ever grows: at about 1.7 kB a record, one file would reach GitHub's 100 MiB limit at about 60,000 records, and one large **Source** changing its URLs could archive 10,000 at once.
+
+A move writes the copy before it removes the original (archiving: archive, then store; coming back: store, then archive), so a run stopped half way leaves the record in one of them or in both. A record in both becomes one again, the better of the two (an `ok` record wins, then the higher **Facts version**, then the newer attempt).
 
 The store used to be the single file `ipa-facts.jsonl` beside it. Whatever opens the store (`build`, `seed`) finds that file and no folder, writes the records into the folder under a temporary name, renames it into place and only then deletes the old file, so a run stopped half way loses nothing. It happens on its own, on the first daily run too. When both exist the folder is the store, and the old file is left alone and reported as left over in the log.
 
 **Damaged zips.** Some patched IPAs have wrong offsets in their zip index (seen on AppTesters builds that carry an injected dylib: Python's zipfile and `unzip -t` reject them too). They are read as far as possible instead of failing:
 
 - A file list that starts a little later than the end record says is found by scanning for the next `PK\1\2` record that yields the expected number of entries.
-- An Info.plist whose local header is not at its recorded offset is looked for in the bytes already fetched. If it is found, the build is read in full. If not, the record keeps only the facts from the `HEAD` request and the file list, and leaves everything from Info.plist (bundle ID, minimum iOS, devices, version, display name and so on) `null`, so what the **Source File** needs comes from the JSON.
+- An Info.plist whose local header is not at its recorded offset is looked for in the bytes already fetched. If it is found, the build is read in full. If not, the record keeps only the facts from the `HEAD` request and the file list, and leaves everything from Info.plist (bundle ID, minimum iOS, devices, version, display name and so on) and `main` `null`, so what the **Source File** needs comes from the JSON.
 - The record is `ok` with a `damaged` note, and the **Facts Summary** shows it (see *Facts Summary*). A valid header for a different file is never taken for Info.plist.
 
 **Unchecked IPAs.** An Info.plist packed with a compression other than stored or deflate (LZMA, method 14: all 44 seen so far come from one TrollStore **Source**) is not read. The record is `ok` with an `unchecked` note and only the facts from the `HEAD` request and the file list. It is not called damaged, and it is not retried.
 
 A build counts as verified only when its Info.plist was read (the IPA gave a bundle ID). Damaged-zip builds without Info.plist and unchecked builds stay unverified for grouping, so no **Variant ID** is pinned from the JSON's bundle ID.
+
+**App Store facts.** Some decrypted IPAs still carry Apple's `iTunesMetadata.plist` at the zip's root, with App Store details. Each record written now has `appStore`, on damaged and unchecked builds too.
+
+- The file is read only when the file list has it (`hasITunesMetadata`), with one `readZipEntry` capped at 128 KB, so an IPA without it costs no extra request.
+- It also holds the downloader's Apple ID, name and purchase details, so only an allowlist is kept (`src/itunes-metadata.js`): `itemId`, `softwareVersionBundleId`, `itemName`, `artistName`, `artistId`, `genre`, `genreId`, `subgenres` (each only `genreId` and `genre`, at most 16, in the plist's order) and `releaseDate`. A key that is missing or of the wrong type is `null`, and so is a string over 256 characters. The file itself is never stored, logged or quoted in an error.
+- `appStore` is `null` when the file is not there, is not a plist dictionary, is over the cap or cannot be unpacked. A host in trouble during the read is not a missing file: it is handled like any other (see the errors table).
+- A version 1 record, `appStore: null` and `genreId: null` all mean "no genre".
 
 **Single files.** Any other file inside an IPA is read with `readZipEntry(name, { maxCompressed, maxBytes, partial })`, on an IPA opened with the reader's `open(url)` (its size and file list).
 
@@ -174,6 +191,10 @@ A build counts as verified only when its Info.plist was read (the IPA gave a bun
 - `ipaReads.maxPerRun`: 1,000 on GitHub Actions; no limit for the local seed run.
 - Concurrency per host: 6 for `github.com` release assets, 2 for everything else, plus a short delay between requests (`ipaReads.delayMs`).
 - A generic User-Agent (`ipa-sources-bot`) that carries nothing personal.
+- Feeds and IPAs share one polite fetcher (`polite-fetch.js`). The concurrency and delay above and the host rows under *Failure handling* apply to both, and one set of these rules can serve both, so a host that has feeds and IPAs has one pause. IPA inspection uses the rules today. The fetcher's `get`, for feeds, has no caller yet:
+  - It asks over HTTPS only, redirects included, and each hop goes by its own host's rules. The caller gives the largest body and the most redirects.
+  - A 403, 429 or 503 pauses the host and `get` then asks again. Any other answer is returned as it is. A host that is skipped, unreachable or cut off by the offline stop is an error.
+  - A `label` stands for the URL and host in every log line and error, for a feed whose address is private.
 - An **Entry** whose IPA has not been read yet is published as **unverified** (see *Variants*).
 
 ### Failure handling (local seed run and Actions alike)
@@ -186,17 +207,25 @@ A build counts as verified only when its Info.plist was read (the IPA gave a bun
 | One file is broken (404, not a zip, no Info.plist) | Record `failed` with the reason and the try count. Retry after 1, then 2 days. After `ipaReads.maxTries` (3) mark it `unreadable` and recheck it every `ipaReads.recheckAfterDays` (7) days, forever; a failed recheck stays `unreadable`, a good one makes it `ok`. That **Entry** stays unverified meanwhile and is listed in the report. |
 | An upgrade fails (the URL already has an `ok` record below the current **Facts version**) | A failure never replaces facts that exist: the old record stays as it is, with no try count, and the next `seed` tries again. A read that succeeds but no longer gets the bundle ID the old record has (a damaged or unchecked IPA) counts as failed too. The seed report lists these with their reasons. A host in trouble is handled as above. |
 | Ctrl+C or sleep | First Ctrl+C: finish in-flight reads, save, exit. Second Ctrl+C: exit at once. |
-| An IPA leaves the **Aggregate Repo** | Its record is kept, with `missingSince` set to the day the build first found it missing; if it comes back the field is removed. After `ipaReads.pruneAfterDays` (30) days missing, the build deletes the record. Only the daily build prunes, after the sanity check passed (never `seed`), and only records that change are rewritten. A short outage of one upstream feed therefore costs nothing; a fastsign build is read in full, so it would cost up to 100 MB each. |
+| No published **Entry** points to a record's IPA any more | The record is kept, with `missingSince` set to the day the build first found it missing; if the IPA comes back the field is removed. After `ipaReads.pruneAfterDays` (30) days missing, the build moves the record to the facts archive (see *Facts store files*). Published means every **Entry** the build publishes, whatever it came from: today the **Aggregate Repo**'s. Only the daily build marks and archives, after the sanity check passed (never `seed`), and only records that change are rewritten. A short outage of one upstream feed therefore costs nothing. |
+| An archived IPA is published again | `build` and `seed` move its record back to the facts store before they choose what to read, so it is not downloaded again. |
 | Crash mid-write | During a run the facts store is append-only: one JSON line per result, written right away to its file. An unparseable last line is ignored on the next start. At the end of each run (and in `seed:upload`) it is compacted: the latest record per URL is kept and each file's lines are sorted by URL, so git stores only small daily differences. |
 
 Re-running the same command resumes: URLs already `ok`, and `unreadable` ones not yet due for their weekly recheck, are skipped. The one exception is that `seed` reads `ok` records below the current **Facts version** again. Work order: never-tried URLs, then due retries, then upgrades (`seed` only), then due rechecks. A live progress line shows: done / total · failed · paused hosts · estimated time left.
 
 ### Local seed run
 
-- `npm run seed`: inspects every IPA with no per-run limit, including each `ok` one below the current **Facts version**. An old record stays in use until the new one replaces it, so a re-read stopped half way loses nothing. The first one (2026-12-21/22) took about 9 hours across two computers, at about 100 GitHub reads a minute; its results are in [docs/aggregate-repo.md](aggregate-repo.md). It writes the facts store and `hosts.json` under `.cache/_state/` (gitignored), and at the end of every run `.cache/seed-report.md`: this run's counts, where every IPA stands (ok, damaged, failed, unreadable, never tried), how many `ok` records are still below the current **Facts version**, a per-host table of what is left (those included), unreachable hosts, upgrades that failed this run, and every failed or unreadable IPA with its reason.
-- The two commands below still use `_state/` on the `publish` branch, not the **Backend** ([.scratch/private-state](../.scratch/private-state/spec.md) 05 moves them). The workflow no longer writes that folder and deletes it, so there is nothing to download, and an upload would put the facts store back on the public branch: **don't run `seed:upload` until then.**
-- `npm run seed:upload`: commits the facts store into `_state/ipa-facts/` on the `publish` branch (creating the branch if it does not exist) and pushes; a branch still holding the old single file is moved into the folder in the same commit. It refuses a local store that is still the old single file, and says to run `seed` once first. It never uploads `hosts.json`: reachability depends on the network. It refuses while some IPAs were never attempted, and says how many remain; `--force` overrides. Failed IPAs still waiting for a retry do not block it, because the daily runs retry them.
-- `npm run seed:download`: merges the facts store from `_state/` on the `publish` branch into the local one (an `ok` record wins; between two `ok` records the higher **Facts version**, then the newer read; otherwise the newer attempt; records that share a Facts key are combined) and pushes nothing. `seed:upload` merges the same way. `npm run seed` does the same merge at the start of every run, so an IPA that `publish` already has a record for is read again only for a newer **Facts version** (or a due retry or recheck), and a seed continues on another computer after a fresh clone. A branch still holding the old single file is read from it, and a local old file is moved into the folder. It says `Merged N IPA records from origin/publish (now M).` on stderr. A record `publish` marked `missingSince` comes along; a seed never prunes. If the branch cannot be reached (each git call of the merge has a 30 s timeout), the seed says so and continues from the local store (an empty store starts from scratch). `--no-download` skips the merge and makes no git call; for a clean re-read, delete `.cache/_state/ipa-facts/` and pass `--no-download`. `hosts.json` is never merged.
+- `npm run seed`: inspects every IPA with no per-run limit, including each `ok` one below the current **Facts version**. An IPA in the local facts archive is moved back to the store instead of read. An old record stays in use until the new one replaces it, so a re-read stopped half way loses nothing. The first one (2026-12-21/22) took about 9 hours across two computers, at about 100 GitHub reads a minute; its results are in [docs/aggregate-repo.md](aggregate-repo.md). It writes the facts store and `hosts.json` under `.cache/_state/` (gitignored), and at the end of every run `.cache/seed-report.md`: this run's counts, where every IPA stands (ok, damaged, failed, unreadable, never tried), how many `ok` records are still below the current **Facts version**, a per-host table of what is left (those included), unreachable hosts, upgrades that failed this run, and every failed or unreadable IPA with its reason.
+- **Which Backend.** The seed commands read its `owner/name` from `BACKEND_REPO`, in the environment or else in a gitignored `.env` in the repository folder (the environment wins). It is checked like a config value: missing, or not `owner/name`, stops the command before any git call with a message that does not repeat the value. The name is never written into `config.json`, a log line or a report: it is taken out of git's own error messages too. The remote is `https://github.com/<BACKEND_REPO>.git`, reached with the user's own git login.
+- The commands keep a clone of the **Backend** in `.cache/backend` (see *State folder sync*) and move state between it and `.cache/_state`. Which files move, and how two copies are merged, comes from the state-file list (see *Code and tests*): today the facts store and its archive go both ways and `bridges.json` only comes down, so a local seed can read private feeds. `hosts.json`, the avatars and `variants.json` are never copied into `.cache/_state` or out of it (the clone, being a full one, holds them).
+- When two facts records meet, an `ok` one wins; between two `ok` records the higher **Facts version**, then the newer read; otherwise the newer attempt. Records that share a **Facts key** are combined. Of two records of the same read, the **Backend**'s is kept, with the build's `missingSince`. A seed never prunes. A store still in its old single file, local or in the **Backend**, is moved into the folder.
+- `npm run seed:download`: merges the **Backend** into `.cache/_state` and pushes nothing. It says `Merged N IPA records from the Backend (now M).`, or that the **Backend** has no IPA records yet.
+- `npm run seed` does the same merge at the start of every run, so an IPA that the **Backend** already has a record for is read again only for a newer **Facts version** (or a due retry or recheck), and a seed continues on another computer after a fresh clone. If the **Backend** cannot be reached, the seed says so and continues from the local store (an empty store starts from scratch). `--no-download` skips the merge, needs no `BACKEND_REPO` and makes no git call; for a clean re-read, delete `.cache/_state/ipa-facts/` and pass `--no-download`.
+- `npm run seed:upload`: pulls the **Backend**, merges the local facts store into it and pushes it (see *State folder sync*). It refuses, and pushes nothing:
+  - a local store that is still the old single file (it says to run `seed` once first), or an empty one
+  - while some IPAs were never attempted; it says how many remain, and `--force` overrides. Failed IPAs still waiting for a retry do not block it, because the daily runs retry them.
+  - a **Backend** with no `variants.json`: it has not been filled from `publish` yet, or `BACKEND_REPO` names another repository
+- No seed command writes this repository or its `publish` branch.
 
 ## Variants
 
@@ -375,7 +404,7 @@ wrangler.jsonc             the Worker config, copied from deploy/
   - the number of **Developer Sources**, and the ones new this run
   - IPAs failed or unreadable, retries and weekly rechecks due or waiting
   - IPAs never tried before this run, by host, with a warning when they are more than 3% of all IPA URLs (a host that changes its URLs, like the fastsign token, shows up here first)
-  - facts records newly missing from the **Aggregate Repo**, back, and removed after 30 days
+  - facts records newly missing from the **Aggregate Repo**, back (and how many of those came from the archive), and archived after 30 days
   - unreachable hosts and their next check
   - values corrected by the IPA (min iOS, size, bundle ID, version)
   - unknown libraries
@@ -395,6 +424,7 @@ wrangler.jsonc             the Worker config, copied from deploy/
 The **Backend** is a private repository, on its `main` branch ([ADR-0005](adr/0005-private-state-public-code.md)). Its `owner/name` is the repository secret `BACKEND_REPO` and is never written into code, config or docs. Its root is the state folder. It holds the files of the state-file list (see *Code and tests*):
 
 - `ipa-facts/`: the facts store, 16 files of one line per download URL (see *Facts store files*)
+- `ipa-facts-archive/`: the facts archive, records no published **Entry** points to, in the same 16 files
 - `variants.json`: the **Variant** registry
 - `hosts.json`: hosts unreachable from GitHub Actions, with the date of their next check
 - `avatars/`: cached **Developer Source** avatars and `avatars.json`, their download dates
@@ -404,14 +434,14 @@ Nothing from it goes into a public output: the run summary and artifact keep cou
 
 ## State folder sync
 
-A state folder that is a git clone is kept in step with its remote by `backend.js`. The remote and its credentials come from the caller (a checkout made by the workflow, or the user's own git login). The workflow checks the **Backend** out with `actions/checkout` and pushes it with `state-push`. No seed command uses the **Backend** yet (see *Local seed run*).
+A state folder that is a git clone is kept in step with its remote by `backend.js`. The remote and its credentials come from the caller (a checkout made by the workflow, or the user's own git login). The workflow checks the **Backend** out with `actions/checkout` and pushes it with `state-push`; the seed commands pull and push their own clone (see *Local seed run*). Apart from the maintainer's hand edits of `bridges.json`, only these two write the **Backend**.
 
-- **Pull** clones or fetches, and makes the folder's state files the remote's. Other untracked files are left alone.
+- **Pull** clones or fetches, and makes the folder's state files the remote's. Other untracked files are left alone. A failed clone into an empty folder is removed again, so half a clone is never reused.
 - **Push** commits only paths in the state-file list, and only when something changed. `bridges.json` is never committed. Of a retired file, only its removal is committed.
 - When the remote has moved on, or a push fails, the writer fetches and rebuilds its commit on the new tip, then tries again, up to 3 times. After that it fails loudly.
 - A file only one writer changed keeps that change, removals included. A file both changed is merged by its rule (see *Code and tests*).
 - **A pin is never changed under a writer.** If the `variants.json` merge would change a **Variant ID** or a real-ID choice this writer's registry holds (or give two new **Variants** one ID), nothing is pushed and the command fails, so the run stops before it publishes.
-- Each git call has a 30 s timeout. A token or `user:pass@` in a URL is replaced by `***` in logs and errors, and no state file's contents are ever logged.
+- Each git call has a 30 s timeout (5 minutes for the seed commands, whose first clone brings the whole **Backend**). A token or `user:pass@` in a URL is replaced by `***` in logs and errors, and no state file's contents are ever logged.
 
 ## Workflow (`.github/workflows/publish.yml`)
 
@@ -458,13 +488,16 @@ Watches the `<token>` in `fastsign.dev/d/<token>/<handle>/<file>` links, which c
 - `build`: `--out <dir>` (default `publish`), `--state <dir>` (default `<out>/_state`), `--budget <n>` (default `ipaReads.maxPerRun`), `--aggregate <file>` (use a saved repo.json), `--save-aggregate <file>` (keep the download, for the artifact), `--report <file>` (Markdown run report), `--recheck-hosts`
   - The state folder holds the facts store, the **Variant** registry (`variants.json`), the avatars and `hosts.json`. When `--state` points elsewhere, nothing is written under `<out>/_state`.
   - `build` stops with exit code 1, before fetching anything, when the state folder has no `variants.json` but `<out>/site/index.json` exists: an empty or wrong folder would choose published **Variant IDs** again. A first build into an empty `<out>` needs no registry.
-- `seed`: `--state <dir>` (default `.cache/_state`), `--aggregate <file>`, `--recheck-hosts`, `--no-download` (skip the merge of the publish branch's facts). The downloaded repo.json and `seed-report.md` go under `.cache/`. `seed-upload` and `seed-download` always use `.cache/_state`
+- `seed`: `--state <dir>` (default `.cache/_state`), `--aggregate <file>`, `--recheck-hosts`, `--no-download` (skip the merge of the **Backend**). The downloaded repo.json and `seed-report.md` go under `.cache/`. `seed-upload` and `seed-download` always use `.cache/_state`
 - `seed-upload`: `--force` uploads even when some IPAs were never attempted
 - `seed-download`: no options
+- `seed` (without `--no-download`), `seed-upload` and `seed-download` need `BACKEND_REPO` (see *Local seed run*)
 - `state-push`: `--state <dir>` (required), a state folder that is a git clone; `--message <text>` (default `Update state`). Commits the changed state files and pushes them (see *State folder sync*). Prints `State pushed.` or `Nothing to push.`; exit 1 when it cannot push.
 - `token-check`: `--log-dir <dir>` (required), the folder holding `token-log.jsonl`. Prints one line: `unchanged since <date>`, or `changed: <old> -> <new> after <n> min; old token answered <status>` (`changed: none -> <token>` on the first run; `old token answered no response` when the old-token request failed). Exit 0 for every outcome, including a failed old-token check; exit 1 when the current token cannot be read or `--log-dir` is missing.
 
 ## Config (`config.json` on `main`)
+
+The one setting kept out of it is `BACKEND_REPO`, which is secret (see *Local seed run*).
 
 - `aggregateURL`, `baseURL`, `identifierPrefix`
 - `minEntryRatio`
@@ -483,7 +516,8 @@ Watches the `<token>` in `fastsign.dev/d/<token>/<handle>/<file>` links, which c
   - **Source** classification
   - zip reader (central directory and single files)
   - plist reader (XML and binary)
-  - Mach-O reader (`macho.js`, not yet used by the pipeline): from the start of a program or tweak dylib, the libraries it loads (without system and Swift ones), its install name, whether it is encrypted and its minimum iOS. A fat file is read from its arm64 slice. A file it cannot read within its byte cap gives a reason, never an error
+  - the host rules and the polite fetcher (`polite-fetch.js`, `get` not yet used by the pipeline)
+  - Mach-O reader (`macho.js`, used for the main program): from the start of a program or tweak dylib, the libraries it loads (without system and Swift ones), its install name, whether it is encrypted and its minimum iOS. A fat file is read from its arm64 slice. A file it cannot read within its byte cap gives a reason, never an error
   - app icon converter (`cgbi.js`): turns Apple's altered CgBI PNG into a standard PNG and returns a standard PNG as is. Anything else gives `null`: a broken file, one over 1024×1024 or 4 MB (read or written), or an interlaced or non-RGB(A) 8-bit CgBI. Each row keeps its PNG filter type, so the result is about as small as the input. Not wired in yet
   - extension point labels (`extension-points.js`: what each app extension is, from its extension point identifier, and one line that lists a build's extensions)
   - App Store facts from `iTunesMetadata.plist` (`itunes-metadata.js`, not read by the inspector yet). The file also holds the downloader's Apple ID, name and purchase details, so it is read through an allowlist: `itemId`, `softwareVersionBundleId`, `itemName`, `artistName`, `artistId`, `genre`, `genreId`, `subgenres` (`{ genreId, genre }`, in the plist's order, at most 16) and `releaseDate`. Every key is present, `null` when missing or of the wrong type (a string of digits counts as a number; a string over 256 characters is `null`). Apple's genre names are kept as they are. A file that is broken, not a dictionary or over 128 KiB gives `null`, and no error is raised
@@ -503,12 +537,14 @@ Watches the `<token>` in `fastsign.dev/d/<token>/<handle>/<file>` links, which c
   - IPA inspector with backoff (network behind an injectable fetch)
   - token monitor: `token-probe.js` (reads the token, probes the old one, builds the log entry; fetch injected) and `token-log.js` (the log file and one check run)
   - the state-file list and merge rules (`state-files.js`) and the git sync of a state folder (`backend.js`), tested against local bare repositories
+  - the seed commands' merge into and out of the **Backend** (`seed-upload.js`), tested the same way
 - **The state-file list** (`STATE_FILES` in `state-files.js`) names every state file with its merge rule and whether the seed commands move it. A new store is added there; a test fails when a rule has no implementation.
 
   | Path | Merge rule | Seed commands |
   |---|---|---|
   | `ipa-facts/` | `facts`, file by file: by record, `pickRecord` for one both writers changed | download and upload |
   | `ipa-facts.jsonl` | `retired`: the old single file. A push commits its removal after the records moved into the folder; if another writer changed it meanwhile it stays, and is reported as left over | neither |
+  | `ipa-facts-archive/` | `facts`, as `ipa-facts/` | download and upload |
   | `variants.json` | `registry`: union by key; the pin already on the remote wins | neither |
   | `hosts.json` | `ours`: the pushing writer's copy | neither |
   | `avatars/` | `ours`, file by file | neither |
@@ -523,12 +559,15 @@ Watches the `<token>` in `fastsign.dev/d/<token>/<handle>/<file>` links, which c
   - an unverified **Entry**
   - ZIP64
   - single files from a zip: stored, deflated, a cut stream, the size caps and hostile offsets and sizes
+  - the main program: stored, deflated, fat within and beyond the cap, missing, not Mach-O
   - a binary plist
   - hostile plists: shared references, loops, deep nesting, impossible counts and unclosed XML, each refused at once
   - `.strings` files in every encoding, and the feature names taken from a `Root.plist` or from the strings alone
   - resume after a partial facts store
   - the facts store's 16 files, and the move from the old single file
+  - archiving records no published **Entry** points to, and taking them back
   - host backoff and the offline stop
+  - the polite fetcher: redirects, size and HTTPS limits, a pause shared with IPA inspection, and a `label` keeping the URL out of logs and errors
 - `publish.yml` runs `npm test` before building, and nothing is published if tests fail. The token monitor runs no tests, deliberately.
 - The workflows are tested from their YAML: for `publish.yml`, the order of the secret check, the **Backend** checkout and the two pushes, and what the run artifact holds.
 - `scripts/sample-ipa-contents.js` is a one-off measurement for [.scratch/ipa-reread](../.scratch/ipa-reread/spec.md) 02, not part of the pipeline: it reads about 50 IPAs from a copy of the facts store and writes `.cache/sample-report.md`. It asks a host for one thing at a time, `ipaReads.delayMs` apart, stops asking a host that answers 403, 429 or 503, and never requests `iTunesMetadata.plist`.

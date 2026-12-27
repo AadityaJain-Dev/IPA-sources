@@ -124,8 +124,9 @@ test('seed keeps its state in .cache/_state unless --state names another folder'
   const seen = [];
   const download = ({ stateDir }) => { seen.push(stateDir); return { downloaded: 0, records: 0 }; };
   const state = temp('state-');
-  await main(['seed', '--aggregate', missing], { ...capture(), download });
-  await main(['seed', '--aggregate', missing, '--state', state], { ...capture(), download });
+  const io = () => ({ ...capture(), download, env: { BACKEND_REPO: 'owner/backend' } });
+  await main(['seed', '--aggregate', missing], io());
+  await main(['seed', '--aggregate', missing, '--state', state], io());
   assert.deepEqual(seen, [fileURLToPath(new URL('../.cache/_state', import.meta.url)), resolve(state)]);
 });
 

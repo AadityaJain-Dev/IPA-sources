@@ -117,7 +117,7 @@ One file at the root of `main` (decisions 2 and 3):
 | 03 | [The Aggregate Repo as the first Collector](issues/03-aggregate-collector.md) | entry-archive/02 | ready-for-agent |
 | 04 | [Merge by Facts key, sourceSlug, and Sources named by feeds](issues/04-merge-and-source-slug.md) | 02, 03 | ready-for-agent |
 | 05 | [Per-input failures and upstreams.json](issues/05-per-upstream-failures.md) | 04, private-state/03 | ready-for-agent |
-| 06 | [A polite fetcher shared with IPA inspection](issues/06-polite-fetcher.md) | nothing | ready-for-agent |
+| 06 | A polite fetcher shared with IPA inspection | nothing | done 2026-12-27 ([closed](../closed.md)) |
 
 ## Comments
 

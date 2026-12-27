@@ -6,7 +6,7 @@ import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { factsKey, FactsMap, readFactsFile, markAndPrune, openFactsStore } from '../src/facts-store.js';
 import { selectWork } from '../src/inspector.js';
-import { mergeFacts, neverAttempted, runBuild } from '../src/pipeline.js';
+import { neverAttempted, runBuild } from '../src/pipeline.js';
 import { validateConfig } from '../src/config.js';
 import { renderReport } from '../src/site.js';
 import { fakeFetch, fakeClock, makeIpa } from './helpers/fake-host.js';
@@ -72,13 +72,7 @@ test('selectWork and neverAttempted treat the same file under a new token as alr
   assert.deepEqual(neverAttempted([{ downloadURL: tg('new') }], facts), []);
 });
 
-test('mergeFacts collapses tokens too', () => {
-  const merged = mergeFacts(new FactsMap([[tg('a'), { url: tg('a'), status: 'ok', checkedAt: '2026-12-21T00:00:00Z' }]]), new Map([[tg('b'), { url: tg('b'), status: 'failed', lastTriedAt: '2026-12-25T00:00:00Z' }]]));
-  assert.equal(merged.size, 1);
-  assert.equal(merged.get(tg('c')).status, 'ok');
-});
-
-test('markAndPrune: marks missing records, clears returning ones, removes after the grace period', () => {
+test('markAndPrune: marks missing records, clears returning ones, archives after the grace period', () => {
   const gh = (n) => `https://github.com/o/r/releases/download/v${n}/a.ipa`;
   const facts = new FactsMap([
     [gh(1), { url: gh(1), status: 'ok' }],
@@ -87,15 +81,17 @@ test('markAndPrune: marks missing records, clears returning ones, removes after 
     [gh(4), { url: gh(4), status: 'ok', missingSince: new Date(NOW - 29 * DAY).toISOString() }],
     [tg('old'), { url: tg('old'), status: 'ok' }],
   ]);
-  const counts = markAndPrune(facts, [gh(2), tg('new')], { now: NOW, pruneAfterDays: 30 });
-  assert.deepEqual(counts, { marked: 1, cleared: 1, pruned: 1 });
+  const archive = openFactsStore(join(temp(), 'ipa-facts-archive'));
+  const options = { now: NOW, pruneAfterDays: 30, archive };
+  const counts = markAndPrune(facts, [gh(2), tg('new')], options);
+  assert.deepEqual(counts, { marked: 1, cleared: 1, archived: 1 });
   assert.equal(facts.get(gh(1)).missingSince, new Date(NOW).toISOString());
   assert.equal(facts.get(gh(2)).missingSince, undefined, 'back in the Aggregate Repo');
   assert.equal(facts.has(gh(3)), false, 'missing for 31 days');
   assert.ok(facts.has(gh(4)), 'missing for 29 days stays');
   assert.equal(facts.get(tg('new')).status, 'ok', 'a token change alone is not "missing"');
   assert.equal(facts.get(tg('new')).missingSince, undefined);
-  assert.deepEqual(markAndPrune(facts, [gh(2), tg('new')], { now: NOW, pruneAfterDays: 30 }), { marked: 0, cleared: 0, pruned: 0 }, 'a second pass changes nothing');
+  assert.deepEqual(markAndPrune(facts, [gh(2), tg('new')], options), { marked: 0, cleared: 0, archived: 0 }, 'a second pass changes nothing');
 });
 
 const config = validateConfig({
@@ -134,7 +130,7 @@ test('the report names the hosts of new IPAs and warns when most URLs are new', 
   assert.doesNotMatch(renderReport({ ...run, inspection: { ...run.inspection, neverTried: 2, neverTriedByHost: [{ host: 'github.com', count: 2 }] } }), /Unusually many/);
 });
 
-test('regression: records of IPAs gone from the Aggregate Repo are kept 30 days, then removed', async () => {
+test('regression: records of IPAs gone from the Aggregate Repo are kept 30 days, then archived', async () => {
   const out = temp();
   const day = (n) => ({ config, out, sourcesFile, clock: fakeClock(), now: () => new Date(NOW + n * DAY) });
   await runBuild({ ...day(0), fetch: network('tokenone', 5) });
@@ -146,6 +142,6 @@ test('regression: records of IPAs gone from the Aggregate Repo are kept 30 days,
   assert.equal(read().length, 5, 'still within the grace period');
   const last = await runBuild({ ...day(32), fetch: network('tokenone', 3) });
   assert.equal(read().length, 3);
-  assert.equal(last.run.pruned.pruned, 2);
-  assert.match(last.report, /2 removed after missing/);
+  assert.equal(last.run.pruned.archived, 2);
+  assert.match(last.report, /2 archived after 30 days/);
 });

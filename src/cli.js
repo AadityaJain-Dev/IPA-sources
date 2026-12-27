@@ -4,15 +4,28 @@ import { pathToFileURL, fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
 import { writeFileSync, readFileSync, mkdirSync } from 'node:fs';
 import { join, resolve, dirname } from 'node:path';
-import { loadConfig } from './config.js';
+import { loadConfig, loadBackend } from './config.js';
 import { runBuild, runSeed, progressLine } from './pipeline.js';
 import { renderSeedReport } from './site.js';
-import { seedUpload, seedDownload, mergePublishFacts } from './seed-upload.js';
+import { seedUpload, seedDownload, mergeBackendState } from './seed-upload.js';
 import { runTokenCheck } from './token-log.js';
 import { pushState } from './backend.js';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const CACHE = join(ROOT, '.cache');
+
+/**
+ * Where a seed command keeps its files under `root`, and the Backend it uses. Reading BACKEND_REPO stops the command
+ * here, before any git call, when it is missing or malformed.
+ */
+function seedPlaces({ root, env, backendURL }) {
+  const cache = join(root, '.cache');
+  return {
+    cache,
+    stateDir: join(cache, '_state'),
+    backendDir: join(cache, 'backend'),
+    backend: () => loadBackend({ env, envFile: join(root, '.env'), ...(backendURL && { url: backendURL }) }),
+  };
+}
 
 export const HELP = `ipa-sources: split Alan's Gigantic Repo into one source per Source
 
@@ -22,14 +35,14 @@ Commands:
   build         Fetch the Aggregate Repo, inspect new IPAs (up to the per-run limit)
                 and write every Source File, index.html and index.json.
   seed          Inspect every IPA with no per-run limit. Resumable: run it again after
-                any interruption and it continues. It first merges the publish branch's
-                IPA facts into .cache/_state/, so it reads again only what publish does not
-                know, or knows at an older facts version.
-  seed-upload   Push the seed results to the publish branch's _state/ folder.
+                any interruption and it continues. It first merges the Backend's IPA facts
+                into .cache/_state/, so it reads again only what the Backend does not know,
+                or knows at an older facts version.
+  seed-upload   Merge the seed results into the Backend and push it.
   token-check   Read the current fastsign.dev token, compare it with the last one in the log and append
                 a line when it changed (used by the hourly token-monitor workflow).
-  seed-download Merge the publish branch's seed results into .cache/_state/, to continue
-                a seed on another computer. "seed" does this by itself; this command only merges.
+  seed-download Merge the Backend's state into .cache/_state/, to continue a seed on
+                another computer. "seed" does this by itself; this command only merges.
   state-push    Commit and push the state files of a state folder that is a git clone.
 
 build options:
@@ -45,10 +58,14 @@ seed options:
   --state <dir>           Folder for the facts store and other state (default: .cache/_state)
   --aggregate <file>      Use a saved repo.json instead of downloading it
   --recheck-hosts         Try hosts marked unreachable now (e.g. on another network or a VPN)
-  --no-download           Do not merge the publish branch's IPA facts first (seed from the local store
-                          alone; no git call). For a clean re-read, also delete .cache/_state/ipa-facts/
+  --no-download           Do not merge the Backend first (seed from the local store alone; no git
+                          call). For a clean re-read, also delete .cache/_state/ipa-facts/
 
 The seed writes its report to .cache/seed-report.md. seed-upload and seed-download use .cache/_state/.
+
+seed, seed-upload and seed-download need BACKEND_REPO, the Backend repository's owner/name, in the
+environment or in a .env file in the repository folder. They keep a clone of it in .cache/backend and
+use your own git login.
 
 seed-upload options:
   --force                 Upload even though some IPAs were never attempted
@@ -142,18 +159,21 @@ const COMMANDS = {
     }
   },
 
-  async seed(args, { out, err, fetch, download }) {
+  async seed(args, { out, err, fetch, download, ...io }) {
     const { values } = parseArgs({ args, options: { state: { type: 'string' }, aggregate: { type: 'string' }, 'recheck-hosts': { type: 'boolean', default: false }, 'no-download': { type: 'boolean', default: false } } });
     const config = await loadConfig();
-    mkdirSync(CACHE, { recursive: true });
-    const stateDir = values.state ? resolve(values.state) : join(CACHE, '_state');
-    mergePublishFacts({ repoDir: ROOT, stateDir, noDownload: values['no-download'], log: (m) => err(m), ...(download && { download }) });
+    const places = seedPlaces(io);
+    const stateDir = values.state ? resolve(values.state) : places.stateDir;
+    if (!values['no-download']) {
+      mergeBackendState({ backend: places.backend(), backendDir: places.backendDir, stateDir, env: io.env, log: (m) => err(m), ...(download && { download }) });
+    }
+    mkdirSync(places.cache, { recursive: true });
     const signals = interruptHandling(err);
     const printer = progressPrinter(err);
     try {
       const summary = await runSeed({
         config, stateDir, fetch, aggregateFile: values.aggregate,
-        saveAggregate: values.aggregate ? undefined : join(CACHE, 'repo.json'), recheckHosts: values['recheck-hosts'],
+        saveAggregate: values.aggregate ? undefined : join(places.cache, 'repo.json'), recheckHosts: values['recheck-hosts'],
         stopSignal: signals.graceful, hardSignal: signals.hard, log: printer.log, onProgress: printer.onProgress,
       });
       printer.end();
@@ -162,7 +182,7 @@ const COMMANDS = {
       if (summary.unreachableHosts.length) out(`Unreachable hosts: ${summary.unreachableHosts.map((h) => `${h.host} (${h.notRead} left, next check ${String(h.nextCheckAt).slice(0, 10)})`).join(', ')}. On another network, add --recheck-hosts.`);
       const t = summary.totals;
       out(`All IPAs: ${t.ok} ok (${t.damaged.length} damaged zips, ${t.unchecked.length} unchecked), ${t.failed} failed, ${t.unreadable} unreadable, ${t.neverTried} never tried.`);
-      const reportPath = join(CACHE, 'seed-report.md');
+      const reportPath = join(places.cache, 'seed-report.md');
       writeFileSync(reportPath, renderSeedReport(summary, { generatedAt: new Date().toISOString() }));
       out(`Report: ${reportPath}`);
       const message = stoppedMessage(summary);
@@ -196,24 +216,32 @@ const COMMANDS = {
     return 0;
   },
 
-  async 'seed-download'(args, { out, err }) {
+  async 'seed-download'(args, { out, err, ...io }) {
     parseArgs({ args, options: {} });
-    const { downloaded, records } = seedDownload({ repoDir: ROOT, stateDir: join(CACHE, '_state'), log: (m) => err(m) });
-    out(downloaded ? `Local seed results now hold ${records} IPAs.` : 'The publish branch has no seed results yet.');
+    const places = seedPlaces(io);
+    const { downloaded, records } = seedDownload({ backend: places.backend(), backendDir: places.backendDir, stateDir: places.stateDir, env: io.env, log: (m) => err(m) });
+    out(downloaded ? `Local seed results now hold ${records} IPAs.` : 'The Backend has no IPA records yet.');
     return 0;
   },
 
-  async 'seed-upload'(args, { out, err }) {
+  async 'seed-upload'(args, { out, err, ...io }) {
     const { values } = parseArgs({ args, options: { force: { type: 'boolean', default: false } } });
     const { excludedOrigins } = await loadConfig();
-    seedUpload({ excludedOrigins, repoDir: ROOT, stateDir: join(CACHE, '_state'), aggregateFile: join(CACHE, 'repo.json'), force: values.force, log: (m) => err(m) });
-    out('Seed facts uploaded.');
+    const places = seedPlaces(io);
+    const { records, pushed } = seedUpload({
+      backend: places.backend(), backendDir: places.backendDir, stateDir: places.stateDir, env: io.env,
+      excludedOrigins, aggregateFile: join(places.cache, 'repo.json'), force: values.force, log: (m) => err(m),
+    });
+    out(pushed ? `Uploaded: the Backend now holds ${records} IPA records.` : `Nothing to push: the Backend already has these facts (${records} IPA records).`);
     return 0;
   },
 };
 
-/** Runs the CLI and returns the exit code. */
-export async function main(argv, { out = console.log, err = console.error, fetch = globalThis.fetch, now = Date.now, download } = {}) {
+/**
+ * Runs the CLI and returns the exit code. Tests also give the seed commands `env`, `root` (the folder holding .cache/
+ * and .env), `backendURL` (BACKEND_REPO → a local repository) and `download` (in place of the merge).
+ */
+export async function main(argv, { out = console.log, err = console.error, fetch = globalThis.fetch, now = Date.now, env = process.env, root = ROOT, backendURL, download } = {}) {
   const [command, ...rest] = argv;
   if (!command || command === '-h' || command === '--help' || rest.includes('--help')) {
     out(HELP);
@@ -226,7 +254,7 @@ export async function main(argv, { out = console.log, err = console.error, fetch
     return 1;
   }
   try {
-    return await run(rest, { out, err, fetch, now, download });
+    return await run(rest, { out, err, fetch, now, env, root, backendURL, download });
   } catch (error) {
     err(`Error: ${error.message}`);
     return 1;

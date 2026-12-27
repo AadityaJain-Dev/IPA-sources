@@ -29,11 +29,13 @@ test('reads the facts of an IPA with explicit ranges only', async () => {
     hasITunesMetadata: false,
     packedAt: null,
     lastModified: null,
+    appStore: null,
     displayName: null,
     executable: null,
     iconFiles: [],
     requiredCapabilities: [],
     permissions: [],
+    main: { unread: 'Info.plist names no executable' },
   });
   assert.equal(fetch.requests[0].method, 'HEAD');
   assert.ok(fetch.requests.slice(1).every((r) => /^bytes=\d+-\d+$/.test(r.range)), 'never a suffix range');
@@ -210,7 +212,7 @@ const withHead = (zip, headers, status = 200) => fakeFetch({
   [URL_A]: (r) => (r.method === 'HEAD' ? new Response(null, { status, headers: { 'content-length': String(zip.length), ...headers } }) : r.serve(zip)),
 });
 
-test('keeps the facts from the file list, Info.plist and Last-Modified, with no extra request', async () => {
+test('keeps the facts from the file list, Info.plist and Last-Modified, with no request for them alone', async () => {
   const zip = richIpa();
   const fetch = withHead(zip, { 'last-modified': 'Wed, 06 May 2026 09:30:00 GMT' });
   const facts = await createIpaReader({ fetch })(URL_A);
@@ -222,7 +224,7 @@ test('keeps the facts from the file list, Info.plist and Last-Modified, with no 
   assert.deepEqual(facts.requiredCapabilities, ['arm64']);
   assert.deepEqual(facts.permissions, ['NSCameraUsageDescription']);
   assert.deepEqual(facts.libraries, ['YTLite.dylib']);
-  assert.equal(fetch.requests.length, 3, 'HEAD, the tail and Info.plist');
+  assert.equal(fetch.requests.length, 4, 'HEAD, the tail, iTunesMetadata.plist and Info.plist');
 });
 
 test('lastModified is null without a readable Last-Modified header on a good HEAD', async () => {
@@ -249,7 +251,7 @@ test('a build whose Info.plist is not read still keeps the file list facts', asy
   assert.ok(unchecked.unchecked && partial.damaged);
   for (const facts of [unchecked, partial]) {
     assert.deepEqual(pick(facts, Object.keys(RICH_LIST_FACTS)), RICH_LIST_FACTS);
-    for (const key of ['bundleID', 'displayName', 'executable', 'iconFiles', 'requiredCapabilities', 'permissions']) assert.equal(facts[key], null, key);
+    for (const key of ['bundleID', 'displayName', 'executable', 'iconFiles', 'requiredCapabilities', 'permissions', 'main']) assert.equal(facts[key], null, key);
   }
 });
 

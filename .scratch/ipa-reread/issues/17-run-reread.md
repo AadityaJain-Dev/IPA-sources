@@ -5,7 +5,7 @@ Blocked by: 10, 11, 13, 14, 15, 16, private-state/04
 
 Spec: [../spec.md](../spec.md), *Facts version and the re-read*
 
-The maintainer runs this locally, like the first seed, and only once `_state` lives in the **Backend** ([private-state/04](../../private-state/issues/04-workflow-switch.md), merged after private-state/06 filled it from `publish`), so none of this data is ever public.
+The maintainer runs this locally, like the first seed, and only once `_state` lives in the **Backend** (private-state/04, done, merged after private-state/06 filled it from `publish`), so none of this data is ever public.
 
 - Check `FACTS_VERSION` is 2 (steps 10 and 11 both landed).
 - `npm run seed` until no record is below the current version, then `npm run seed:upload`.

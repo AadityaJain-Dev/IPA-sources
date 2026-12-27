@@ -8,7 +8,7 @@ import { validateConfig } from '../src/config.js';
 import { FACTS_VERSION, factsVersionOf, openFactsStore, readFacts, pickRecord } from '../src/facts-store.js';
 import { createIpaReader } from '../src/ipa-reader.js';
 import { inspect, selectWork } from '../src/inspector.js';
-import { runBuild, runSeed, mergeFacts, factTotals } from '../src/pipeline.js';
+import { runBuild, runSeed, factTotals } from '../src/pipeline.js';
 import { renderSeedReport } from '../src/site.js';
 import { fakeFetch, fakeClock, makeIpa } from './helpers/fake-host.js';
 
@@ -38,8 +38,8 @@ const entry = (url, name = 'App') => ({ name, bundleIdentifier: 'com.example.app
 const aggregate = (urls) => ({ name: 'Aggregate', apps: urls.map((url, i) => entry(url, `App ${i}`)) });
 const requested = (fetch) => [...new Set(fetch.requests.map((r) => r.url))].filter((url) => url.endsWith('.ipa'));
 
-test('the Facts version is still 1; it becomes 2 only when both new reads have landed', () => {
-  assert.equal(FACTS_VERSION, 1);
+test('the Facts version is 2 once the main program and iTunesMetadata.plist are both read', () => {
+  assert.equal(FACTS_VERSION, 2);
   assert.equal(factsVersionOf({ url: gh(1), status: 'ok' }), 1, 'a record without factsVersion is version 1');
   assert.equal(factsVersionOf({ url: gh(1), status: 'ok', factsVersion: 2 }), 2);
 });
@@ -79,7 +79,7 @@ test('selectWork with upgrade: never tried, due retries, upgrades, then due rech
   assert.equal(held.upgrades, 0);
   assert.equal(held.heldByHost.get('github.com'), 5);
 
-  assert.equal(selectWork(urls, facts, { now, upgrade: true }).upgrades, 0, 'nothing is below the current version 1');
+  assert.equal(selectWork(urls, facts, { now, upgrade: true, factsVersion: 1 }).upgrades, 0, 'nothing is below version 1');
 });
 
 test('selectWork without upgrade, and the daily build, skip records below the current version', async () => {
@@ -96,7 +96,7 @@ test('selectWork without upgrade, and the daily build, skip records below the cu
     [other(2)]: makeIpa(),
   };
   const sourcesFile = JSON.parse(readFileSync(new URL('../sources.json', import.meta.url), 'utf8'));
-  await runBuild({ config, out, sourcesFile, fetch: fakeFetch(files), clock: fakeClock(), budget: 1 });
+  await runBuild({ config, out, sourcesFile, fetch: fakeFetch(files), clock: fakeClock(), budget: 1, factsVersion: 1 });
   const path = join(out, '_state', 'ipa-facts');
   const first = [...readFacts(path).values()];
   assert.equal(first.length, 1);
@@ -153,8 +153,6 @@ test('merging version 1 with version 2 keeps version 2, in both orders', () => {
   const v2 = okRecord(gh(1), { checkedAt: '2026-12-10T00:00:00Z', factsVersion: 2 });
   assert.equal(pickRecord(v1, v2), v2, 'even though version 1 was read later');
   assert.equal(pickRecord(v2, v1), v2);
-  assert.equal(mergeFacts(new Map([[v1.url, v1]]), new Map([[v2.url, v2]])).get(gh(1)), v2);
-  assert.equal(mergeFacts(new Map([[v2.url, v2]]), new Map([[v1.url, v1]])).get(gh(1)), v2);
 
   const newer = okRecord(gh(1), { checkedAt: '2026-12-21T00:00:00Z', factsVersion: 2 });
   assert.equal(pickRecord(v2, newer), newer, 'at the same version the newer read wins');
@@ -189,6 +187,6 @@ test('seed re-reads records below the current version, and its report counts the
   assert.doesNotMatch(report, /\| files\.example\.com/, 'finished hosts are left out of the table');
   assert.match(report, /## Upgrades that failed \(old facts kept, tried again next seed\)\n\n- HEAD: HTTP 404/);
 
-  const daily = factTotals(readFacts(join(stateDir, 'ipa-facts')), urls);
-  assert.equal(daily.outdated, 0, 'nothing is below the current version 1');
+  const daily = factTotals(readFacts(join(stateDir, 'ipa-facts')), urls, { factsVersion: 1 });
+  assert.equal(daily.outdated, 0, 'nothing is below version 1');
 });

@@ -1,6 +1,7 @@
 // Reads one IPA's facts over HTTP with range requests: size, date, file list, Info.plist (spec "IPA inspection").
 // The IPA is untrusted: it is only parsed, and every read is capped in size.
 import { findCentralDirectory, parseCentralDirectoryLenient, findLocalHeader, localFileRange, readLocalFile, inflateEntry, shownName, MAX_ENTRY_BYTES, TAIL_BYTES, ZipError, ZipNeedMoreError } from './zip.js';
+import { parseAppStore, MAX_PLIST_BYTES } from './itunes-metadata.js';
 
 const LOCAL_HEADER = 0x04034b50;
 const COMPRESSION_NAMES = { 12: 'bzip2', 14: 'LZMA', 93: 'Zstandard', 95: 'XZ', 98: 'PPMd' };
@@ -15,6 +16,7 @@ function isHeaderFor(buffer, name) {
 }
 import { parsePlist } from './plist.js';
 import { describeFileList, infoPlistFacts } from './ipa-contents.js';
+import { parseMachO } from './macho.js';
 
 /** The host is struggling (rate limit, block, outage, timeout): back off the host, do not blame the file. */
 export class HostTroubleError extends Error {
@@ -36,6 +38,10 @@ const MAX_INFO_PLIST = 8 * 1024 * 1024;
 /** Hosts that ignore range requests are read in full only up to this size. */
 export const WHOLE_FILE_LIMIT = 100_000_000;
 const HOST_TROUBLE_STATUSES = new Set([403, 408, 425, 429, 500, 502, 503, 504, 520, 521, 522, 523, 524]);
+/** How much of the main program's compressed data is downloaded; thin programs need under 5 KB (roadmap decision 31). */
+export const MAIN_PROGRAM_CAP = 32 * 1024;
+/** What that start may unpack to: far more than any load commands, and a limit on a hostile one. */
+const MAIN_PROGRAM_MAX_INFLATED = 1024 * 1024;
 
 /** An HTTP date header as ISO 8601, or null when it is missing or not a date. */
 function isoDate(value) {
@@ -49,6 +55,19 @@ export function parseRetryAfter(value, now = Date.now()) {
   if (/^\d+$/.test(value.trim())) return Number(value.trim()) * 1000;
   const date = Date.parse(value);
   return Number.isNaN(date) ? null : Math.max(0, date - now);
+}
+
+/**
+ * The record's `appStore`, from an opened IPA's iTunesMetadata.plist: null when the file is broken or over the
+ * cap. The file holds the downloader's Apple ID, so its bytes go only to parseAppStore, which keeps an allowlist.
+ */
+async function readAppStore(ipa) {
+  try {
+    return parseAppStore(await ipa.readZipEntry('iTunesMetadata.plist', { maxCompressed: MAX_PLIST_BYTES, maxBytes: MAX_PLIST_BYTES }));
+  } catch (error) {
+    if (!(error instanceof FileError)) throw error;
+    return null;
+  }
 }
 
 function classifyStatus(response, what, now) {
@@ -83,6 +102,27 @@ async function readLimited(response, limit, what) {
 
 function isTimeout(error) {
   return error?.name === 'TimeoutError' || error?.name === 'AbortError' || error?.cause?.name === 'TimeoutError';
+}
+
+/**
+ * The record's `main`: what the load commands at the start of the main program say, from one more range
+ * request. Returns { loads, encrypted, minOS } or { unread: reason }: the program is untrusted, and whatever
+ * is wrong with it never fails the record. Host trouble is thrown, as for any other request.
+ */
+async function readMainProgram(ipa, appFolder, executable) {
+  if (!executable) return { unread: 'Info.plist names no executable' };
+  const path = `${appFolder}${executable}`;
+  const entry = ipa.entries.find((candidate) => candidate.name.replaceAll('\\', '/') === path);
+  if (!entry) return { unread: `${shownName(executable)} is not in the zip` };
+  let start;
+  try {
+    start = await ipa.readZipEntry(entry.name, { maxCompressed: MAIN_PROGRAM_CAP, maxBytes: MAIN_PROGRAM_MAX_INFLATED, partial: true });
+  } catch (error) {
+    if (!(error instanceof FileError)) throw error;
+    return { unread: error.message };
+  }
+  const { unread, loads, encrypted, minOS } = parseMachO(start, { maxBytes: MAIN_PROGRAM_MAX_INFLATED });
+  return unread ? { unread } : { loads, encrypted, minOS };
 }
 
 /**
@@ -229,7 +269,8 @@ export function createIpaReader({ fetch = globalThis.fetch, userAgent, timeoutMs
 
   /** Returns the facts for one IPA URL, or throws HostTroubleError / ConnectionError / FileError. */
   async function readIpa(url) {
-    const { size: totalLength, lastModified, entries, shift, cache } = await open(url);
+    const ipa = await open(url);
+    const { size: totalLength, lastModified, entries, shift, cache } = ipa;
     // Some patched IPAs record slightly wrong offsets. Read what can be read, and say so (`damaged`).
     const damage = shift ? [`its file list starts ${shift} bytes later than the archive says`] : [];
     let contents;
@@ -239,7 +280,8 @@ export function createIpaReader({ fetch = globalThis.fetch, userAgent, timeoutMs
       throw new FileError(error.message);
     }
     const { appFolder, infoPlist: entry, ...inList } = contents;
-    const listFacts = { size: totalLength, ...inList, lastModified };
+    const appStore = inList.hasITunesMetadata ? await readAppStore(ipa) : null;
+    const listFacts = { size: totalLength, ...inList, lastModified, appStore };
     // What only Info.plist can say is null when it was not read.
     const noPlist = {
       ...listFacts,
@@ -253,6 +295,7 @@ export function createIpaReader({ fetch = globalThis.fetch, userAgent, timeoutMs
       iconFiles: null,
       requiredCapabilities: null,
       permissions: null,
+      main: null,
     };
     const partial = (reason) => ({ ...noPlist, damaged: [...damage, reason].join('; ') });
 
@@ -277,6 +320,7 @@ export function createIpaReader({ fetch = globalThis.fetch, userAgent, timeoutMs
       local = local.subarray(found);
     }
     let plistBytes;
+    let facts;
     try {
       try {
         plistBytes = readLocalFile(local, entry, { maxBytes: MAX_INFO_PLIST });
@@ -285,12 +329,14 @@ export function createIpaReader({ fetch = globalThis.fetch, userAgent, timeoutMs
         local = await range(url, start, start + error.needed - 1, totalLength, 'Info.plist', cache);
         plistBytes = readLocalFile(local, entry, { maxBytes: MAX_INFO_PLIST });
       }
-      const facts = infoPlistFacts(parsePlist(plistBytes));
-      return { ...listFacts, ...facts, ...(damage.length ? { damaged: damage.join('; ') } : {}) };
+      facts = infoPlistFacts(parsePlist(plistBytes));
     } catch (error) {
       if (error instanceof HostTroubleError || error instanceof FileError) throw error;
       throw new FileError(`Info.plist: ${error.message}`);
     }
+    // Outside the try above: trouble with this request is not the Info.plist's.
+    const main = await readMainProgram(ipa, appFolder, facts.executable);
+    return { ...listFacts, ...facts, main, ...(damage.length ? { damaged: damage.join('; ') } : {}) };
   }
 
   readIpa.open = open;

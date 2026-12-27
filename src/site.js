@@ -84,7 +84,11 @@ export function renderReport(run) {
   if (i.urlCount && i.neverTried > i.urlCount * NEW_URL_WARNING_RATIO) {
     lines.push(`- **Unusually many new IPA URLs: ${i.neverTried} of ${i.urlCount} (more than ${NEW_URL_WARNING_RATIO * 100}%).** Check whether a host changed its URLs, for example a token that rotates. The facts store finds records by URL, so such URLs are read again.`);
   }
-  if (run.pruned) lines.push(`- Facts records: ${run.pruned.marked} newly missing from the Aggregate Repo, ${run.pruned.cleared} back, ${run.pruned.pruned} removed after missing for a long time`);
+  if (run.pruned) {
+    const { marked, cleared, restored, archived, pruneAfterDays } = run.pruned;
+    const fromArchive = restored ? ` (${restored} from the archive)` : '';
+    lines.push(`- Facts records: ${marked} newly missing from the Aggregate Repo, ${cleared + restored} back${fromArchive}, ${archived} archived after ${pruneAfterDays} days`);
+  }
   if (i.stoppedReason) lines.push(`- **Stopped early: ${escapeMarkdown(i.stoppedReason)}**`);
   lines.push(`- Unverified builds published: ${run.sources.reduce((s, x) => s + x.unverified, 0)}`);
   lines.push('');
