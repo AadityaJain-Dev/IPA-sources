@@ -8,7 +8,7 @@ The **Backend**'s `owner/name` is the repository secret `BACKEND_REPO` (a secret
 
 Its root holds what `_state/` held, plus the stores added later:
 
-- `ipa-facts.jsonl`: the facts store.
+- `ipa-facts/`: the facts store, in 16 files.
 - `variants.json`: the **Variant** registry.
 - `hosts.json` and `avatars/`: written by Actions. They describe the network Actions runs on, so a local seed never uploads or downloads them.
 - `bridges.json`: **Source** slug → URL of a feed shared privately. The maintainer edits it by hand and the build only reads it. Its URLs are never logged or published.

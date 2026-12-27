@@ -38,7 +38,7 @@ function network() {
 
 const build = (options) => runBuild({ config, sourcesFile, fetch: network(), clock: fakeClock(), ...options });
 
-const STATE_FILES = ['avatars/avatars.json', 'avatars/github-utmapp.png', 'hosts.json', 'ipa-facts.jsonl', 'variants.json'];
+const STATE_FILES = ['avatars/avatars.json', 'avatars/github-utmapp.png', 'hosts.json', ...[...'0123456789abcdef'].map((digit) => `ipa-facts/${digit}.jsonl`), 'variants.json'];
 
 /** Every file under `dir`, as sorted paths relative to it. */
 const files = (dir) => readdirSync(dir, { recursive: true, withFileTypes: true })

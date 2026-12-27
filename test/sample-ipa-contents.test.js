@@ -63,7 +63,7 @@ test('pickSample never takes more than a cell holds', () => {
 
 // ---- The file list -------------------------------------------------------------
 
-test('listEntries keeps each file CRC32 and DOS time, which parseCentralDirectory drops', () => {
+test('listEntries keeps each file CRC32 and DOS time', () => {
   const zip = buildZip([{ name: `${APP}Frameworks/a.dylib`, data: 'library' }, { name: `${APP}Info.plist`, data: 'x' }]);
   const entries = listEntries(centralOf(zip));
   assert.equal(entries.length, 2);

@@ -22,7 +22,7 @@ const DEFINITIONS = [
 
 const STORE_NOTES = [
   ['Feather, Ksign, BariStore', 'Every Variant shows as its own app and installs. Feather and BariStore track updates per Variant.'],
-  ['SideStore', 'Variants with a derived bundle ID install only after turning off Settings → Advanced → Bundle Identifier Check. The Variant that keeps the real bundle ID always installs.'],
+  ['SideStore', 'Variants with a derived bundle ID install only after turning off Settings → Advanced → User Customizations → Bundle Identifier Check. The Variant that keeps the real bundle ID always installs.'],
   ['AltStore', 'Only the Variant that keeps the real bundle ID installs. The others fail with “bundle ID does not match”, and AltStore has no setting to skip that check.'],
 ];
 

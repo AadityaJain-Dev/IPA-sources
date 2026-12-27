@@ -4,7 +4,8 @@ import { mkdtempSync, readFileSync, writeFileSync, appendFileSync } from 'node:f
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { validateConfig } from '../src/config.js';
-import { openFactsStore, readFactsFile, compactFactsFile } from '../src/facts-store.js';
+import { openFactsStore, readFacts, compactFactsFile } from '../src/facts-store.js';
+import { storeLines } from './helpers/facts.js';
 import { createIpaReader } from '../src/ipa-reader.js';
 import { inspect, selectWork, failureRecord, hostKey, unreachableHosts } from '../src/inspector.js';
 import { fakeFetch, fakeClock, makeIpa } from './helpers/fake-host.js';
@@ -17,10 +18,11 @@ const config = validateConfig({
 });
 
 const tempFile = () => join(mkdtempSync(join(tmpdir(), 'ipa-facts-')), 'ipa-facts.jsonl');
+const tempStore = () => join(mkdtempSync(join(tmpdir(), 'ipa-facts-')), 'ipa-facts');
 const gh = (n) => `https://github.com/o/r/releases/download/v${n}/App${n}.ipa`;
 const other = (n) => `https://files.example.com/App${n}.ipa`;
 
-function setup(files, { path = tempFile(), clock = fakeClock() } = {}) {
+function setup(files, { path = tempStore(), clock = fakeClock() } = {}) {
   const fetch = fakeFetch(files);
   const store = openFactsStore(path);
   const readIpa = createIpaReader({ fetch, now: clock.now });
@@ -34,17 +36,17 @@ test('reads every IPA and stores one line per URL', async () => {
   assert.equal(summary.ok, 3);
   assert.equal(summary.stoppedReason, null);
   assert.equal(store.facts.get(gh(2)).version, '1.1');
-  assert.equal(readFileSync(path, 'utf8').trim().split('\n').length, 3);
+  assert.equal(storeLines(path).length, 3);
 });
 
 test('resumes: URLs already ok or unreadable are not fetched again', async () => {
-  const path = tempFile();
-  writeFileSync(path, `${JSON.stringify({ url: gh(1), status: 'ok', bundleID: 'a.b' })}\n${JSON.stringify({ url: gh(2), status: 'unreadable', reason: 'x', tries: 3, lastTriedAt: '2026-12-21T00:00:00Z', nextTryAt: '2026-12-28T00:00:00Z' })}\n{"url":"broken half-writ`);
+  const path = tempStore();
+  writeFileSync(`${path}.jsonl`, `${JSON.stringify({ url: gh(1), status: 'ok', bundleID: 'a.b' })}\n${JSON.stringify({ url: gh(2), status: 'unreadable', reason: 'x', tries: 3, lastTriedAt: '2026-12-21T00:00:00Z', nextTryAt: '2026-12-28T00:00:00Z' })}\n{"url":"broken half-writ`);
   const { fetch, run } = setup({ [gh(1)]: makeIpa(), [gh(2)]: makeIpa(), [gh(3)]: makeIpa() }, { path });
   const summary = await run([gh(1), gh(2), gh(3)]);
   assert.equal(summary.total, 1);
   assert.deepEqual([...new Set(fetch.requests.map((r) => r.url))], [gh(3)]);
-  assert.equal(readFactsFile(path).size, 3, 'the broken line is ignored and the new record lands on its own line');
+  assert.equal(readFacts(path).size, 3, 'the broken line is ignored and the new record lands on its own line');
 });
 
 test('a broken file is recorded as failed, retried days later, then unreadable', async () => {
@@ -116,7 +118,7 @@ test('a host still failing after giveUpAfterMinutes is skipped for the run; othe
 test('no internet: retries every minute, then stops cleanly after 15 minutes without blaming files', async () => {
   const down = async () => { throw new TypeError('fetch failed', { cause: { code: 'ENOTFOUND' } }); };
   const clock = fakeClock();
-  const store = openFactsStore(tempFile());
+  const store = openFactsStore(tempStore());
   const readIpa = createIpaReader({ fetch: down, now: clock.now });
   const messages = [];
   const start = clock.t;
@@ -209,7 +211,7 @@ test('an unreachable host that answers at its weekly recheck is cleared', async 
 
 test('a host is not marked unreachable when the internet itself is down', async () => {
   const clock = fakeClock();
-  const store = openFactsStore(tempFile());
+  const store = openFactsStore(tempStore());
   const readIpa = createIpaReader({ fetch: timesOut, now: clock.now });
   const hostState = new Map();
   const summary = await inspect([gh(1)], { store, readIpa, config, clock, hostState, checkInternet: async () => false });

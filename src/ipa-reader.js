@@ -1,4 +1,4 @@
-// Reads one IPA's facts over HTTP with range requests: size, file list, Info.plist (spec "IPA inspection").
+// Reads one IPA's facts over HTTP with range requests: size, date, file list, Info.plist (spec "IPA inspection").
 // The IPA is untrusted: it is only parsed, and every read is capped in size.
 import { findCentralDirectory, parseCentralDirectoryLenient, findLocalHeader, localFileRange, readLocalFile, inflateEntry, shownName, MAX_ENTRY_BYTES, TAIL_BYTES, ZipError, ZipNeedMoreError } from './zip.js';
 
@@ -36,6 +36,12 @@ const MAX_INFO_PLIST = 8 * 1024 * 1024;
 /** Hosts that ignore range requests are read in full only up to this size. */
 export const WHOLE_FILE_LIMIT = 100_000_000;
 const HOST_TROUBLE_STATUSES = new Set([403, 408, 425, 429, 500, 502, 503, 504, 520, 521, 522, 523, 524]);
+
+/** An HTTP date header as ISO 8601, or null when it is missing or not a date. */
+function isoDate(value) {
+  const date = new Date(value ?? '');
+  return Number.isNaN(date.getTime()) ? null : date.toISOString();
+}
 
 /** Parses Retry-After (seconds or an HTTP date) into milliseconds from `now`. */
 export function parseRetryAfter(value, now = Date.now()) {
@@ -98,11 +104,13 @@ export function createIpaReader({ fetch = globalThis.fetch, userAgent, timeoutMs
     }
   }
 
+  /** The file's size, and when the host says it last changed: only a good `HEAD` is asked about that. */
   async function size(url, cache) {
     const head = await request(url, { method: 'HEAD', what: 'HEAD' });
     await head.body?.cancel().catch(() => {});
+    const lastModified = head.ok ? isoDate(head.headers.get('last-modified')) : null;
     const length = Number(head.headers.get('content-length'));
-    if (head.ok && Number.isSafeInteger(length) && length > 0) return length;
+    if (head.ok && Number.isSafeInteger(length) && length > 0) return { length, lastModified };
     if (!head.ok && head.status !== 405 && head.status !== 501 && head.status !== 400) classifyStatus(head, 'HEAD', now());
     // Some hosts answer HEAD badly: ask for the first byte and read the total from Content-Range.
     const probe = await request(url, { range: { start: 0, end: 0 }, what: 'Size probe' });
@@ -114,13 +122,13 @@ export function createIpaReader({ fetch = globalThis.fetch, userAgent, timeoutMs
         throw new FileError(`The host does not support range requests, and the file is over ${WHOLE_FILE_LIMIT / 1e6} MB.`);
       }
       cache.whole = await readLimited(probe, WHOLE_FILE_LIMIT, 'Whole file');
-      return cache.whole.length;
+      return { length: cache.whole.length, lastModified };
     }
     await probe.body?.cancel().catch(() => {});
     if (probe.status !== 206) classifyStatus(probe, 'Size probe', now());
     const total = Number(probe.headers.get('content-range')?.split('/')[1]);
     if (!Number.isSafeInteger(total) || total <= 0) throw new FileError('The host did not report the file size.');
-    return total;
+    return { length: total, lastModified };
   }
 
   /** Fetches bytes start..end. A host that ignores ranges is read whole once, if the file is small enough. */
@@ -147,12 +155,12 @@ export function createIpaReader({ fetch = globalThis.fetch, userAgent, timeoutMs
   }
 
   /**
-   * Reads one IPA's size and file list. Returns { size, entries, shift, cache, readZipEntry(name, options) }
-   * (shift: how much later than recorded the file list starts), or throws as readIpa does.
+   * Reads one IPA's size and file list. Returns { size, lastModified, entries, shift, cache,
+   * readZipEntry(name, options) } (shift: how much later than recorded the file list starts), or throws as readIpa does.
    */
   async function open(url) {
     const cache = { whole: null };
-    const totalLength = await size(url, cache);
+    const { length: totalLength, lastModified } = await size(url, cache);
     if (totalLength < 22) throw new FileError('Not a zip: the file is too small.');
 
     const tailStart = Math.max(0, totalLength - TAIL_BYTES);
@@ -175,7 +183,7 @@ export function createIpaReader({ fetch = globalThis.fetch, userAgent, timeoutMs
     } catch (error) {
       throw new FileError(error.message);
     }
-    const ipa = { size: totalLength, entries: list.entries, shift: list.shift, cache };
+    const ipa = { size: totalLength, lastModified, entries: list.entries, shift: list.shift, cache };
     ipa.readZipEntry = (name, options) => readZipEntry(url, ipa, name, options);
     return ipa;
   }
@@ -221,7 +229,7 @@ export function createIpaReader({ fetch = globalThis.fetch, userAgent, timeoutMs
 
   /** Returns the facts for one IPA URL, or throws HostTroubleError / ConnectionError / FileError. */
   async function readIpa(url) {
-    const { size: totalLength, entries, shift, cache } = await open(url);
+    const { size: totalLength, lastModified, entries, shift, cache } = await open(url);
     // Some patched IPAs record slightly wrong offsets. Read what can be read, and say so (`damaged`).
     const damage = shift ? [`its file list starts ${shift} bytes later than the archive says`] : [];
     let contents;
@@ -230,11 +238,24 @@ export function createIpaReader({ fetch = globalThis.fetch, userAgent, timeoutMs
     } catch (error) {
       throw new FileError(error.message);
     }
-    const listFacts = { size: totalLength, extensions: contents.extensions, libraries: contents.libraries };
-    const noPlist = { ...listFacts, bundleID: null, minOSVersion: null, deviceFamilies: null, version: null, buildVersion: null };
+    const { appFolder, infoPlist: entry, ...inList } = contents;
+    const listFacts = { size: totalLength, ...inList, lastModified };
+    // What only Info.plist can say is null when it was not read.
+    const noPlist = {
+      ...listFacts,
+      bundleID: null,
+      minOSVersion: null,
+      deviceFamilies: null,
+      version: null,
+      buildVersion: null,
+      displayName: null,
+      executable: null,
+      iconFiles: null,
+      requiredCapabilities: null,
+      permissions: null,
+    };
     const partial = (reason) => ({ ...noPlist, damaged: [...damage, reason].join('; ') });
 
-    const entry = contents.infoPlist;
     if (entry.compressedSize > MAX_INFO_PLIST || entry.uncompressedSize > MAX_INFO_PLIST) {
       throw new FileError('Info.plist is implausibly large.');
     }

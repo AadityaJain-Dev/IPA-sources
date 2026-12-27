@@ -4,7 +4,7 @@ import { readFile } from 'node:fs/promises';
 import { cleanAggregate } from '../src/aggregate.js';
 import { loadSources, classifyEntries } from '../src/sources.js';
 import { emptyRegistry, groupVariants } from '../src/variants.js';
-import { buildSourceFile, validateApp, factsSummary, saysTrollStoreOnly, formatSize, cleanURL, storeDate, cleanTint, cleanScreenshots } from '../src/source-file.js';
+import { buildSourceFile, validateApp, factsSummary, saysTrollStoreOnly, cleanURL, storeDate, cleanTint, cleanScreenshots } from '../src/source-file.js';
 
 const raw = JSON.parse(await readFile(new URL('./fixtures/repo.json', import.meta.url), 'utf8'));
 const config = {
@@ -71,21 +71,54 @@ test('the hidden "No Plugins" Spotify becomes its own app with a distinct name',
   assert.equal(new Set(file.apps.map((app) => app.bundleIdentifier)).size, file.apps.length, 'unique bundle IDs');
 });
 
+const HOST = 'example.github.io';
+const FOOTER = `✔ Verified from the IPA · ${HOST}`;
+const PARTLY = `✔ Partly verified from the IPA (file list only) · ${HOST}`;
+const CHANGED_ID = '⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can\'t install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.';
+
 test('the Facts Summary leads every description', () => {
   const { file } = build('ipavault');
   const youtube = file.apps.find((app) => app.bundleIdentifier === 'com.google.ios.youtube');
   assert.equal(youtube.localizedDescription, [
-    '✔ Verified from the IPA',
     '• Tweaks: YTLite',
-    '• Extensions: 4 (A, B, C…)',
-    '• Devices: iPhone, iPad · Minimum iOS 15.0',
-    '• Installs as: com.google.ios.youtube',
-    '• Size: 128 MB',
+    '• Extensions: 4 (A, B, C…) · uses 5 App IDs',
+    '• iOS 15.0 or later · iPhone, iPad',
+    FOOTER,
     '──────────',
     'A test app.',
   ].join('\n'));
   assert.equal(youtube.versions[0].localizedDescription, youtube.localizedDescription);
   assert.ok(!file.apps.some((app) => /discord\.gg/.test(JSON.stringify(app))), 'promo stripped');
+});
+
+test('the changed bundle ID note is on the derived-ID Variant only, above the facts', () => {
+  const { file } = build('ipavault');
+  const keeper = file.apps.find((app) => app.bundleIdentifier === 'com.spotify.client');
+  const derived = file.apps.find((app) => app.bundleIdentifier.startsWith('com.spotify.client.'));
+  for (const text of [keeper.localizedDescription, keeper.versionDescription, ...keeper.versions.map((v) => v.localizedDescription)]) {
+    assert.doesNotMatch(text, /changed bundle ID/);
+  }
+  for (const text of [derived.localizedDescription, derived.versionDescription, ...derived.versions.map((v) => v.localizedDescription)]) {
+    assert.equal(text.split('\n')[0], CHANGED_ID);
+  }
+});
+
+test('before anything is verified, the provisional real ID has no note and a provisional derived ID has one', () => {
+  const source = sources.bySlug.get('ipavault');
+  const entry = (name, n) => ({ name, bundleIdentifier: 'a.b', version: String(n), versionDate: `2026-01-0${n}`, downloadURL: `https://d/${n}.ipa`, iconURL: 'https://i/x.png' });
+  const unread = new Map();
+  const grouped = groupVariants('ipavault', [entry('App', 2), entry('App', 3), entry('App Plus', 1)], { facts: unread, registry: emptyRegistry(), config });
+  const { file } = buildSourceFile(source, grouped, { config, facts: unread });
+  const notes = Object.fromEntries(file.apps.map((app) => [app.bundleIdentifier, app.localizedDescription.includes(CHANGED_ID)]));
+  assert.deepEqual(notes, { 'a.b': false, 'a.b.app-plus': true });
+});
+
+test('every Source File passes validateApp', () => {
+  const slugs = [...bySlug.keys()].filter((slug) => sources.bySlug.has(slug));
+  assert.ok(slugs.length >= 4);
+  for (const slug of slugs) {
+    for (const app of build(slug).file.apps) assert.deepEqual(validateApp(app), [], `${slug}: ${app.name}`);
+  }
 });
 
 test('labels: iPad-only and TrollStore builds; invalid apps are dropped and reported', () => {
@@ -181,34 +214,74 @@ test('screenshots are rewritten into the one shape every Store reads', () => {
 });
 
 test('helpers', () => {
-  assert.equal(formatSize(2147483647), null, 'the INT32_MAX placeholder is not a size');
-  assert.equal(formatSize(1_500_000_000), '1.5 GB');
   assert.equal(cleanURL('https://x/a b.ipa'), 'https://x/a%20b.ipa');
   assert.equal(cleanURL('javascript:alert(1)'), null);
   assert.equal(saysTrollStoreOnly({ name: 'App', subtitle: 'No jailbreak required' }, 'https://x/a.ipa'), false);
   assert.equal(saysTrollStoreOnly({ name: 'App' }, 'https://x/App.tipa'), true);
-  const unreadable = factsSummary({ facts: null, entry: { size: 5_000_000 }, jsonBundleID: 'a.b' }, { record: { status: 'unreadable', reason: 'Not a zip' } });
-  assert.equal(unreadable, '⚠ Could not be verified (Not a zip; rechecked weekly); details below are the Source\'s\n• Bundle ID: a.b\n• Size: 5 MB');
 });
 
-test('a damaged zip read only as far as its file list says so, and falls back to the Source for the rest', () => {
-  const facts = { size: 5_000_000, libraries: ['Tweak.dylib'], extensions: [], bundleID: null, minOSVersion: null, deviceFamilies: null, version: null, buildVersion: null, damaged: "Info.plist is not where the zip's file list says" };
-  const summary = factsSummary({ facts, entry: { minOSVersion: '16.0' }, jsonBundleID: 'a.b' });
-  assert.equal(summary, [
-    '✔ Partly verified from the IPA (file list only)',
-    "⚠ Damaged zip: Info.plist is not where the zip's file list says. It may not install.",
-    '• Tweaks: Tweak',
-    '• Extensions: none',
-    '• Devices: unknown · Minimum iOS 16.0 (Source says)',
-    '• Installs as: a.b (Source says)',
-    '• Size: 5 MB',
+// ---- The layout of the Facts Summary -----------------------------------------
+
+const verified = { size: 128_000_000, bundleID: 'a.b', minOSVersion: '15.0', deviceFamilies: ['iphone', 'ipad'], extensions: [], libraries: ['YouPiP.dylib'] };
+const fileListOnly = { size: 5_000_000, libraries: ['Tweak.dylib'], extensions: [], bundleID: null, minOSVersion: null, deviceFamilies: null, version: null, buildVersion: null };
+const summaryOf = (facts, { entry = {}, ...options } = {}) => factsSummary({ facts, entry, jsonBundleID: 'a.b' }, { host: HOST, ...options });
+
+test('a verified build: tweaks, the iOS line and the footer, and no Extensions line when there are none', () => {
+  assert.equal(summaryOf(verified), ['• Tweaks: YouPiP', '• iOS 15.0 or later · iPhone, iPad', FOOTER].join('\n'));
+  assert.equal(summaryOf({ ...verified, libraries: [], extensions: ['Widget'] }), [
+    '• Tweaks: none (unmodified app)',
+    '• Extensions: 1 (Widget) · uses 2 App IDs',
+    '• iOS 15.0 or later · iPhone, iPad',
+    FOOTER,
   ].join('\n'));
 });
 
-test('an unchecked IPA says so, and is not called verified or damaged', () => {
-  const facts = { size: 5_000_000, libraries: [], extensions: [], bundleID: null, minOSVersion: null, deviceFamilies: null, version: null, buildVersion: null, unchecked: 'Info.plist is packed with LZMA, which is not read here' };
-  const summary = factsSummary({ facts, entry: { minOSVersion: '15.0' }, jsonBundleID: 'a.b' });
-  assert.equal(summary.split('\n')[0], '⚠ Unchecked: Info.plist is packed with LZMA, which is not read here; details marked "Source says" are not from the IPA');
-  assert.doesNotMatch(summary, /Verified|Damaged/);
-  assert.match(summary, /Installs as: a\.b \(Source says\)/);
+test('the iOS line leaves out what is not known', () => {
+  assert.match(summaryOf({ ...verified, minOSVersion: null }, { entry: { minOSVersion: '12.0' } }), /^• iPhone, iPad$/m);
+  assert.match(summaryOf({ ...verified, deviceFamilies: [] }), /^• iOS 15\.0 or later$/m);
+  assert.equal(summaryOf(fileListOnly), ['• Tweaks: Tweak', PARTLY].join('\n'));
+});
+
+test('warnings come first: damaged zip, TrollStore only, not made for iPhone, changed bundle ID', () => {
+  const facts = { ...verified, deviceFamilies: ['ipad'], damaged: 'the file list starts late' };
+  assert.equal(summaryOf(facts, { trollStoreOnly: true, changedBundleID: true }), [
+    '⚠ Damaged zip: the file list starts late. It may not install.',
+    '⚠ Source says: TrollStore/Jailbreak only',
+    '⚠ Not made for iPhone',
+    CHANGED_ID,
+    '• Tweaks: YouPiP',
+    '• iOS 15.0 or later · iPad',
+    FOOTER,
+  ].join('\n'));
+});
+
+test('a damaged zip read only as far as its file list says so, and takes the iOS line from the Source', () => {
+  const facts = { ...fileListOnly, damaged: "Info.plist is not where the zip's file list says" };
+  assert.equal(summaryOf(facts, { entry: { minOSVersion: '16.0' } }), [
+    "⚠ Damaged zip: Info.plist is not where the zip's file list says. It may not install.",
+    '• Tweaks: Tweak',
+    '• iOS 16.0 or later (Source says)',
+    PARTLY,
+  ].join('\n'));
+});
+
+test('an unchecked IPA keeps its warning on top and is partly verified, not damaged', () => {
+  const facts = { ...fileListOnly, libraries: [], extensions: ['Share'], unchecked: 'Info.plist is packed with LZMA, which is not read here' };
+  assert.equal(summaryOf(facts, { entry: { versions: [{ minOSVersion: '15.0' }] } }), [
+    '⚠ Unchecked: Info.plist is packed with LZMA, which is not read here; details marked "Source says" are not from the IPA',
+    '• Tweaks: none (unmodified app)',
+    '• Extensions: 1 (Share) · uses 2 App IDs',
+    '• iOS 15.0 or later (Source says)',
+    PARTLY,
+  ].join('\n'));
+});
+
+test('unverified and unreadable builds show the warnings and the iOS line only, with no footer', () => {
+  const entry = { minOSVersion: '14.0', size: 5_000_000 };
+  assert.equal(summaryOf(null, { entry }), '⚠ Not yet verified; details below are the Source\'s\n• iOS 14.0 or later');
+  assert.equal(
+    summaryOf(null, { entry, record: { status: 'unreadable', reason: 'Not a zip' }, trollStoreOnly: true, changedBundleID: true }),
+    ['⚠ Could not be verified (Not a zip; rechecked weekly); details below are the Source\'s', '⚠ Source says: TrollStore/Jailbreak only', CHANGED_ID, '• iOS 14.0 or later'].join('\n'),
+  );
+  assert.equal(summaryOf(null), '⚠ Not yet verified; details below are the Source\'s');
 });

@@ -122,6 +122,7 @@ function commitState(git, dir, message) {
   const changed = [];
   for (const { path, rule } of STATE_FILES) {
     if (rule === 'theirs') continue; // the writer never writes these
+    if (rule === 'retired' && existsSync(join(dir, path))) continue; // only its removal is committed
     if (!existsSync(join(dir, path)) && git(['ls-files', '--', path]) === '') continue;
     git(['add', '-A', '-f', '--', path]);
     if (git(['diff', '--cached', '--name-only', '--', path]) !== '') changed.push(path);

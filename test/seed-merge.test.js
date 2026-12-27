@@ -1,19 +1,24 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, mkdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdtempSync, mkdirSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { execFileSync } from 'node:child_process';
-import { mergePublishFacts } from '../src/seed-upload.js';
-import { readFactsFile } from '../src/facts-store.js';
+import { mergePublishFacts, seedUpload } from '../src/seed-upload.js';
+import { openFactsStore, readFacts } from '../src/facts-store.js';
 
 const env = { GIT_AUTHOR_NAME: 'Test', GIT_AUTHOR_EMAIL: 'test@example.invalid', GIT_COMMITTER_NAME: 'Test', GIT_COMMITTER_EMAIL: 'test@example.invalid' };
 const git = (args, cwd) => execFileSync('git', args, { cwd, env: { ...process.env, ...env }, encoding: 'utf8' }).trim();
 const lines = (...records) => `${records.map((r) => JSON.stringify(r)).join('\n')}\n`;
 const ok = (url, at) => ({ url, status: 'ok', lastTriedAt: at });
 
-/** A local bare "origin" whose publish branch holds `publishText` as _state/ipa-facts.jsonl, and a clone. */
-function setup(publishText) {
+const parsed = (text) => text.split('\n').filter(Boolean).map((line) => JSON.parse(line));
+
+/**
+ * A local bare "origin", and a clone. Its publish branch holds the records of `publishText` as the store folder
+ * _state/ipa-facts/, and `oldText` as the single file the store used to be.
+ */
+function setup(publishText, { oldText } = {}) {
   const root = mkdtempSync(join(tmpdir(), 'seed-merge-'));
   const remote = join(root, 'remote.git');
   const repo = join(root, 'repo');
@@ -24,11 +29,16 @@ function setup(publishText) {
   git(['commit', '-q', '-m', 'init'], repo);
   git(['remote', 'add', 'origin', remote], repo);
   git(['push', '-q', 'origin', 'main'], repo);
-  if (publishText !== undefined) {
+  if (publishText !== undefined || oldText !== undefined) {
     git(['checkout', '-q', '--orphan', 'publish'], repo);
     git(['rm', '-rf', '-q', '.'], repo);
     mkdirSync(join(repo, '_state'));
-    writeFileSync(join(repo, '_state', 'ipa-facts.jsonl'), publishText);
+    if (publishText !== undefined) {
+      const store = openFactsStore(join(repo, '_state', 'ipa-facts'));
+      for (const record of parsed(publishText)) store.append(record);
+      store.compact();
+    }
+    if (oldText !== undefined) writeFileSync(join(repo, '_state', 'ipa-facts.jsonl'), oldText);
     git(['add', '.'], repo);
     git(['commit', '-q', '-m', 'publish'], repo);
     git(['push', '-q', 'origin', 'publish'], repo);
@@ -46,7 +56,7 @@ test('an older local store is merged with a newer publish store before the seed 
   const result = mergePublishFacts({ repoDir: repo, stateDir, env, log: (m) => messages.push(m) });
   assert.equal(result.merged, true);
   assert.equal(result.records, 4);
-  const facts = readFactsFile(join(stateDir, 'ipa-facts.jsonl'));
+  const facts = readFacts(join(stateDir, 'ipa-facts'));
   assert.equal(facts.get('https://a/1.ipa').lastTriedAt, '2026-12-25', 'newer publish record wins');
   assert.ok(facts.has('https://a/local.ipa'), 'local-only record kept');
   assert.equal(facts.get('https://a/3.ipa').missingSince, '2026-12-01', 'missingSince comes along');
@@ -57,7 +67,7 @@ test('a newer local ok record survives an older publish record', () => {
   const { repo, stateDir } = setup(lines(ok('https://a/1.ipa', '2026-12-20')));
   writeFileSync(join(stateDir, 'ipa-facts.jsonl'), lines(ok('https://a/1.ipa', '2026-12-24')));
   mergePublishFacts({ repoDir: repo, stateDir, env });
-  assert.equal(readFactsFile(join(stateDir, 'ipa-facts.jsonl')).get('https://a/1.ipa').lastTriedAt, '2026-12-24');
+  assert.equal(readFacts(join(stateDir, 'ipa-facts')).get('https://a/1.ipa').lastTriedAt, '2026-12-24');
 });
 
 test('with no reachable publish branch the seed continues from the local store and says so', () => {
@@ -67,7 +77,7 @@ test('with no reachable publish branch the seed continues from the local store a
   const result = mergePublishFacts({ repoDir: repo, stateDir, env, log: (m) => messages.push(m) });
   assert.equal(result.merged, false);
   assert.match(messages.join('\n'), /Could not merge/);
-  assert.equal(readFactsFile(join(stateDir, 'ipa-facts.jsonl')).size, 1);
+  assert.equal(readFacts(join(stateDir, 'ipa-facts')).size, 1);
   const broken = mergePublishFacts({ repoDir: join(repo, 'nope'), stateDir, env, log: (m) => messages.push(m) });
   assert.equal(broken.merged, false, 'a git failure does not stop the seed');
 });
@@ -106,7 +116,7 @@ test('failed records: the newer attempt wins and keeps its own try count and ret
     const { repo, stateDir } = setup(lines(failed(publishAt, 1, 'publish-retry')));
     writeFileSync(join(stateDir, 'ipa-facts.jsonl'), lines(failed(localAt, 2, 'local-retry')));
     mergePublishFacts({ repoDir: repo, stateDir, env });
-    const record = readFactsFile(join(stateDir, 'ipa-facts.jsonl')).get('https://a/1.ipa');
+    const record = readFacts(join(stateDir, 'ipa-facts')).get('https://a/1.ipa');
     assert.equal(record.retryAfter, `${winner}-retry`);
     assert.equal(record.tries, winner === 'local' ? 2 : 1);
   }
@@ -117,5 +127,61 @@ test('records that share a Facts key (an old and a new token) combine into one',
   writeFileSync(join(stateDir, 'ipa-facts.jsonl'), lines(ok('https://fastsign.dev/d/OLD/1.ipa', '2026-12-20')));
   const result = mergePublishFacts({ repoDir: repo, stateDir, env });
   assert.equal(result.records, 1);
-  assert.equal(readFactsFile(join(stateDir, 'ipa-facts.jsonl')).size, 1);
+  assert.equal(readFacts(join(stateDir, 'ipa-facts')).size, 1);
+});
+
+const local = (stateDir, ...records) => writeFileSync(join(stateDir, 'ipa-facts.jsonl'), lines(...records));
+
+test('the merge moves an old local store into the folder', () => {
+  const { repo, stateDir } = setup(lines(ok('https://a/1.ipa', '2026-12-25')));
+  local(stateDir, ok('https://a/local.ipa', '2026-12-22'));
+  mergePublishFacts({ repoDir: repo, stateDir, env });
+  assert.deepEqual(readdirSync(stateDir), ['ipa-facts']);
+  assert.equal(readFacts(join(stateDir, 'ipa-facts')).size, 2);
+});
+
+test('a publish branch still holding the old single file is merged from it', () => {
+  const { repo, stateDir } = setup(undefined, { oldText: lines(ok('https://a/1.ipa', '2026-12-25'), ok('https://a/2.ipa', '2026-12-25')) });
+  const result = mergePublishFacts({ repoDir: repo, stateDir, env });
+  assert.deepEqual(result, { merged: true, records: 2 });
+  assert.equal(readFacts(join(stateDir, 'ipa-facts')).size, 2);
+});
+
+test('a publish branch with both the folder and the old file: the folder is used and the old file reported', () => {
+  const { repo, stateDir } = setup(lines(ok('https://a/1.ipa', '2026-12-25')), { oldText: lines(ok('https://a/stale.ipa', '2026-12-25')) });
+  const messages = [];
+  const result = mergePublishFacts({ repoDir: repo, stateDir, env, log: (m) => messages.push(m) });
+  assert.equal(result.records, 1);
+  assert.match(messages.join('\n'), /Left over: origin\/publish:_state\/ipa-facts\.jsonl/);
+});
+
+/** What the publish branch's _state/ holds after a fetch. */
+const published = (repo, ...args) => {
+  git(['fetch', '-q', 'origin', 'publish'], repo);
+  return git(args, repo);
+};
+
+test('seed-upload moves an old store on the publish branch into the folder, keeping its records', () => {
+  const { repo, stateDir } = setup(undefined, { oldText: lines(ok('https://a/old.ipa', '2026-12-25')) });
+  openFactsStore(join(stateDir, 'ipa-facts')).append(ok('https://a/new.ipa', '2026-12-26'));
+  const aggregateFile = join(repo, '.cache', 'repo.json');
+  writeFileSync(aggregateFile, JSON.stringify({ apps: [] }));
+  assert.deepEqual(seedUpload({ repoDir: repo, stateDir, aggregateFile, env }), { records: 2, pushed: true });
+  assert.equal(published(repo, 'ls-tree', '--name-only', 'origin/publish:_state'), 'ipa-facts');
+  const files = published(repo, 'ls-tree', '--name-only', 'origin/publish:_state/ipa-facts').split('\n');
+  assert.equal(files.length, 16);
+  const text = files.map((name) => git(['show', `origin/publish:_state/ipa-facts/${name}`], repo)).join('\n');
+  assert.deepEqual(parsed(text).map((r) => r.url).sort(), ['https://a/new.ipa', 'https://a/old.ipa']);
+});
+
+test('seed-upload with a folder and an old local file uploads the folder and reports the file', () => {
+  const { repo, stateDir } = setup(undefined);
+  openFactsStore(join(stateDir, 'ipa-facts')).append(ok('https://a/new.ipa', '2026-12-26'));
+  local(stateDir, ok('https://a/stale.ipa', '2026-12-22'));
+  const aggregateFile = join(repo, '.cache', 'repo.json');
+  writeFileSync(aggregateFile, JSON.stringify({ apps: [] }));
+  const messages = [];
+  assert.equal(seedUpload({ repoDir: repo, stateDir, aggregateFile, env, log: (m) => messages.push(m) }).records, 1);
+  assert.match(messages.join('\n'), /Left over: .*ipa-facts\.jsonl/);
+  assert.ok(existsSync(join(stateDir, 'ipa-facts.jsonl')));
 });

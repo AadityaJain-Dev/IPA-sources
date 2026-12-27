@@ -2,11 +2,10 @@
 // (spec "Local seed run"). Uses a temporary git worktree so the user's checkout is never touched.
 // `seedDownload` does the reverse, so a seed can continue on another computer.
 import { execFileSync } from 'node:child_process';
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, rmSync } from 'node:fs';
 import { join, resolve } from 'node:path';
-import { tmpdir } from 'node:os';
-import { readFactsFile, compactFactsFile } from './facts-store.js';
-import { neverAttempted, mergeFacts, STATE_DIR, FACTS_FILE } from './pipeline.js';
+import { FactsMap, addFactsText, readFacts, writeFactsFolder, migrateFacts, legacyFileOf, FACTS_DIR, LEGACY_FACTS_FILE, SHARD_FILES } from './facts-store.js';
+import { neverAttempted, mergeFacts, STATE_DIR } from './pipeline.js';
 import { includedEntries } from './aggregate.js';
 
 export class SeedUploadError extends Error {}
@@ -28,8 +27,14 @@ function gitRunner(cwd, env, timeoutMs) {
  * Returns { records, pushed }.
  */
 export function seedUpload({ repoDir, stateDir, aggregateFile, excludedOrigins = [], force = false, remote = 'origin', branch = 'publish', log = () => {}, env = {} }) {
-  const seedFacts = readFactsFile(join(stateDir, FACTS_FILE));
-  if (seedFacts.size === 0) throw new SeedUploadError(`Nothing to upload: ${join(stateDir, FACTS_FILE)} is empty or missing. Run "npm run seed" first.`);
+  const local = join(stateDir, FACTS_DIR);
+  const oldLocal = legacyFileOf(local);
+  if (existsSync(oldLocal)) {
+    if (!existsSync(local)) throw new SeedUploadError(`${oldLocal} is the facts store in its old single-file form. Run "npm run seed" once first; it moves it into ${local}.`);
+    migrateFacts(local, { log }); // only reports the old file as left over
+  }
+  const seedFacts = readFacts(local);
+  if (seedFacts.size === 0) throw new SeedUploadError(`Nothing to upload: ${local} is empty or missing. Run "npm run seed" first.`);
   if (!existsSync(aggregateFile)) throw new SeedUploadError(`${aggregateFile} is missing. Run "npm run seed" first.`);
   const entries = includedEntries(JSON.parse(readFileSync(aggregateFile, 'utf8')).apps ?? [], excludedOrigins);
   const missing = neverAttempted(entries, seedFacts).length;
@@ -57,11 +62,13 @@ export function seedUpload({ repoDir, stateDir, aggregateFile, excludedOrigins =
       git(['rm', '-r', '-f', '-q', '.'], { dir: worktree, allowFail: true });
     }
 
-    const target = join(worktree, STATE_DIR, FACTS_FILE);
+    const target = join(worktree, STATE_DIR, FACTS_DIR);
     mkdirSync(join(worktree, STATE_DIR), { recursive: true });
-    const merged = mergeFacts(readFactsFile(target), seedFacts);
-    compactFactsFile(target, merged);
-    git(['add', join(STATE_DIR, FACTS_FILE)], { dir: worktree });
+    migrateFacts(target, { log }); // the branch may still hold the old single file
+    const merged = mergeFacts(readFacts(target), seedFacts);
+    writeFactsFolder(target, merged);
+    git(['add', '-A', '-f', '--', `${STATE_DIR}/${FACTS_DIR}`], { dir: worktree });
+    if (!existsSync(legacyFileOf(target))) git(['rm', '--cached', '-q', '--ignore-unmatch', '--', `${STATE_DIR}/${LEGACY_FACTS_FILE}`], { dir: worktree });
     if (git(['diff', '--cached', '--quiet'], { dir: worktree, allowFail: true }) !== null) {
       log(`${branch} already has these facts; nothing to push.`);
       return { records: merged.size, pushed: false };
@@ -78,32 +85,41 @@ export function seedUpload({ repoDir, stateDir, aggregateFile, excludedOrigins =
 }
 
 /**
+ * The facts store on `ref`: its folder, or the old single file while there is no folder. Null when there is neither.
+ */
+function factsOn(git, ref, warn) {
+  const listing = git(['ls-tree', '-r', '--name-only', ref, '--', `${STATE_DIR}/`], { allowFail: true });
+  const names = new Set((listing ?? '').split('\n'));
+  const old = `${STATE_DIR}/${LEGACY_FACTS_FILE}`;
+  let files = SHARD_FILES.map((name) => `${STATE_DIR}/${FACTS_DIR}/${name}`).filter((path) => names.has(path));
+  if (files.length === 0) files = names.has(old) ? [old] : [];
+  else if (names.has(old)) warn(`Left over: ${ref}:${old} is not read, because the facts store is ${STATE_DIR}/${FACTS_DIR}/.`);
+  if (files.length === 0) return null;
+  const facts = new FactsMap();
+  for (const path of files) addFactsText(facts, git(['show', `${ref}:${path}`]));
+  return facts;
+}
+
+/**
  * Merges the facts store on the publish branch into the local one (an `ok` record wins, otherwise the
  * newer attempt), so a seed started on one computer continues on another. Never pushes anything.
  * Returns { downloaded, records }: downloaded is 0 when the branch or its facts store does not exist.
  */
-export function seedDownload({ repoDir, stateDir, remote = 'origin', branch = 'publish', log = () => {}, env = {}, timeoutMs, git = gitRunner(repoDir, env, timeoutMs) }) {
-  const path = join(stateDir, FACTS_FILE);
-  const local = readFactsFile(path);
+export function seedDownload({ repoDir, stateDir, remote = 'origin', branch = 'publish', log = () => {}, warn = log, env = {}, timeoutMs, git = gitRunner(repoDir, env, timeoutMs) }) {
+  const dir = join(stateDir, FACTS_DIR);
+  const local = readFacts(dir);
   if (git(['ls-remote', '--exit-code', '--heads', remote, branch], { allowFail: true }) === null) {
     return { downloaded: 0, records: local.size };
   }
   git(['fetch', '-q', remote, `+refs/heads/${branch}:refs/remotes/${remote}/${branch}`]);
-  const text = git(['show', `${remote}/${branch}:${STATE_DIR}/${FACTS_FILE}`], { allowFail: true });
-  if (!text) return { downloaded: 0, records: local.size };
-  const tempDir = mkdtempSync(join(tmpdir(), 'seed-download-'));
-  try {
-    const tempFile = join(tempDir, FACTS_FILE);
-    writeFileSync(tempFile, `${text}\n`);
-    const published = readFactsFile(tempFile);
-    mkdirSync(stateDir, { recursive: true });
-    const merged = mergeFacts(local, published);
-    compactFactsFile(path, merged);
-    log(`Merged ${published.size} IPA records from ${remote}/${branch} into ${path} (now ${merged.size}).`);
-    return { downloaded: published.size, records: merged.size };
-  } finally {
-    rmSync(tempDir, { recursive: true, force: true });
-  }
+  const published = factsOn(git, `${remote}/${branch}`, warn);
+  if (!published?.size) return { downloaded: 0, records: local.size };
+  mkdirSync(stateDir, { recursive: true });
+  migrateFacts(dir, { log: warn });
+  const merged = mergeFacts(local, published);
+  writeFactsFolder(dir, merged);
+  log(`Merged ${published.size} IPA records from ${remote}/${branch} into ${dir} (now ${merged.size}).`);
+  return { downloaded: published.size, records: merged.size };
 }
 
 /** How long each git call of the seed's merge may take before the seed carries on without it. */
@@ -119,12 +135,12 @@ export function mergePublishFacts({ repoDir, stateDir, noDownload = false, remot
   if (noDownload) return { merged: false, records: null };
   const ref = `${remote}/${branch}`;
   const couldNot = (reason, records) => {
-    const local = readFactsFile(join(stateDir, FACTS_FILE)).size;
+    const local = readFacts(join(stateDir, FACTS_DIR)).size;
     log(`Could not merge IPA records from ${ref} (${reason}); ${local === 0 ? 'the local store is empty, starting from scratch' : 'continuing from the local store'}.`);
     return { merged: false, records };
   };
   try {
-    const { downloaded, records } = download({ repoDir, stateDir, remote, branch, env, git, timeoutMs, log: () => {} });
+    const { downloaded, records } = download({ repoDir, stateDir, remote, branch, env, git, timeoutMs, log: () => {}, warn: log });
     if (!downloaded) return couldNot('the branch or its facts store was not found or not reachable', records);
     log(`Merged ${downloaded} IPA records from ${ref} (now ${records}).`);
     return { merged: true, records };
