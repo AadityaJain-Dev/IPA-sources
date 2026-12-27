@@ -49,7 +49,7 @@ The bundle identifier a **Source File** gives a **Variant**: the real one for on
 _Avoid_: fake bundle ID, alias
 
 **Facts Summary**:
-The verified facts about a build (tweaks, extensions, devices, minimum iOS, real bundle ID, size, warnings) placed at the top of its description in a **Source File**.
+The verified facts about a build (tweaks, extensions, minimum iOS, devices) and its warnings, placed at the top of its description in a **Source File**.
 _Avoid_: header, metadata block
 
 **Facts key**:

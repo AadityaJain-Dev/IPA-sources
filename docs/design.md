@@ -292,25 +292,38 @@ Safe repairs are made first (percent-encode URLs, turn numeric versions into str
 
 ### Facts Summary
 
-At the top of each description:
+At the top of each description: the warnings that apply, then the facts, then a footer saying how far the IPA was read.
 
 ```
-✔ Verified from the IPA
-• Tweaks: YTKACE, YTABConfig
-• Extensions: 6 (IntentsExtension, OpenInYTKACE, NotificationContentExtension…)
-• Devices: iPhone, iPad · Minimum iOS 15.0
-• Installs as: com.google.ios.youtube
-• Size: 128 MB
 ⚠ Source says: TrollStore/Jailbreak only
+⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.
+• Tweaks: YTKACE, YTABConfig
+• Extensions: 6 (IntentsExtension, OpenInYTKACE, NotificationContentExtension…) · uses 7 App IDs
+• iOS 15.0 or later · iPhone, iPad
+✔ Verified from the IPA · ipa-sources.aadityajain.dev
 ──────────
 <the Source's original description>
 ```
 
-- An unmodified app shows `• Tweaks: none (unmodified app)`; an IPA without extensions shows `• Extensions: none`.
-- An unverified build starts with `⚠ Not yet verified; details below are the Source's` and shows only what the JSON says (minimum iOS, bundle ID, size). An IPA marked `unreadable` starts with `⚠ Could not be verified (<reason>; rechecked weekly)` instead.
-- A damaged zip adds `⚠ Damaged zip: <what is wrong>. It may not install.` under the first line. When its Info.plist could not be read, the first line is `✔ Partly verified from the IPA (file list only)`, devices are `unknown`, and minimum iOS and `Installs as` come from the JSON, marked `(Source says)`.
-- An unchecked IPA starts with `⚠ Unchecked: Info.plist is packed with LZMA, which is not read here; details marked "Source says" are not from the IPA`, then the same lines as a partly verified one (tweaks, extensions and size from the file list).
-- Warning lines appear only when they apply: `⚠ Source says: TrollStore/Jailbreak only`, and `⚠ Not made for iPhone` when `UIDeviceFamily` lacks iPhone.
+**Warnings**, only when they apply, in this order:
+
+- `⚠ Not yet verified; details below are the Source's` on an unverified build. An IPA marked `unreadable` has `⚠ Could not be verified (<reason>; rechecked weekly); details below are the Source's` instead.
+- `⚠ Unchecked: Info.plist is packed with LZMA, which is not read here; details marked "Source says" are not from the IPA` on an unchecked IPA.
+- `⚠ Damaged zip: <what is wrong>. It may not install.`
+- `⚠ Source says: TrollStore/Jailbreak only`
+- `⚠ Not made for iPhone` when `UIDeviceFamily` lacks iPhone.
+- The changed bundle ID note (the second line above) on each **Variant** with a derived **Variant ID**, provisional ones included. Never on the real-ID keeper or a provisional real ID. It names AltStore and SideStore only, the **Stores** that check the bundle ID (see *Store compatibility notes*).
+
+**Facts:**
+
+- `• Tweaks:` the injected libraries, without the ignored ones; `none (unmodified app)` when there are none.
+- `• Extensions:` the count, up to three names, and the App IDs the install uses (one for the app and one per extension). No line when the build has no extensions.
+- The iOS line: minimum iOS and device families, leaving out what is not known. When Info.plist could not be read (damaged or unchecked), the minimum iOS comes from the JSON, marked `(Source says)`.
+- An unverified or unreadable build has only the iOS line, from the JSON.
+
+**Footer:** `✔ Verified from the IPA · <host of baseURL>`, or `✔ Partly verified from the IPA (file list only) · <host of baseURL>` when Info.plist could not be read (damaged or unchecked). An unverified or unreadable build has none.
+
+The size and the bundle ID are not listed: a **Store** shows the size from `size`, and a raw bundle ID gives the user nothing to act on.
 
 ## Outputs on the `publish` branch
 
@@ -358,7 +371,7 @@ _state/hosts.json        hosts unreachable from GitHub Actions, with the date of
 ## Store compatibility notes (for index.html and README)
 
 - **Feather, Ksign, BariStore**: every **Variant** shows as its own app and installs. Feather and BariStore track updates per **Variant**.
-- **SideStore**: **Variants** with a derived **Variant ID** install only after turning off *Settings → Advanced → Bundle Identifier Check*. The real-ID **Variant** always installs.
+- **SideStore**: **Variants** with a derived **Variant ID** install only after turning off *Settings → Advanced → User Customizations → Bundle Identifier Check*. The real-ID **Variant** always installs.
 - **AltStore**: only the real-ID **Variant** of each **App** installs. The others fail with "bundle ID does not match", and there is no setting to skip that check.
 - **Variant IDs** never change once published. A **Source**'s URL never changes unless `baseURL` changes (moving to a custom domain changes every URL; existing users must re-add). `baseURL` moved from `aadityajain-dev.github.io/IPA-sources` to `ipa-sources.aadityajain.dev` on 2026-12-22, the day the Sources first went live. `identifierPrefix` stays `io.github.aadityajain-dev.ipa-sources` for good.
 
