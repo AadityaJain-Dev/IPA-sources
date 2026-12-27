@@ -187,6 +187,10 @@ A build counts as verified only when its Info.plist was read (the IPA gave a bun
 - `ipaReads.maxPerRun`: 1,000 on GitHub Actions; no limit for the local seed run.
 - Concurrency per host: 6 for `github.com` release assets, 2 for everything else, plus a short delay between requests (`ipaReads.delayMs`).
 - A generic User-Agent (`ipa-sources-bot`) that carries nothing personal.
+- Feeds and IPAs share one polite fetcher (`polite-fetch.js`). The concurrency and delay above and the host rows under *Failure handling* apply to both, and one set of these rules can serve both, so a host that has feeds and IPAs has one pause. IPA inspection uses the rules today. The fetcher's `get`, for feeds, has no caller yet:
+  - It asks over HTTPS only, redirects included, and each hop goes by its own host's rules. The caller gives the largest body and the most redirects.
+  - A 403, 429 or 503 pauses the host and `get` then asks again. Any other answer is returned as it is. A host that is skipped, unreachable or cut off by the offline stop is an error.
+  - A `label` stands for the URL and host in every log line and error, for a feed whose address is private.
 - An **Entry** whose IPA has not been read yet is published as **unverified** (see *Variants*).
 
 ### Failure handling (local seed run and Actions alike)
@@ -496,6 +500,7 @@ Watches the `<token>` in `fastsign.dev/d/<token>/<handle>/<file>` links, which c
   - **Source** classification
   - zip reader (central directory and single files)
   - plist reader (XML and binary)
+  - the host rules and the polite fetcher (`polite-fetch.js`, `get` not yet used by the pipeline)
   - Mach-O reader (`macho.js`, used for the main program): from the start of a program or tweak dylib, the libraries it loads (without system and Swift ones), its install name, whether it is encrypted and its minimum iOS. A fat file is read from its arm64 slice. A file it cannot read within its byte cap gives a reason, never an error
   - app icon converter (`cgbi.js`): turns Apple's altered CgBI PNG into a standard PNG and returns a standard PNG as is. Anything else gives `null`: a broken file, one over 1024×1024 or 4 MB (read or written), or an interlaced or non-RGB(A) 8-bit CgBI. Each row keeps its PNG filter type, so the result is about as small as the input. Not wired in yet
   - extension point labels (`extension-points.js`: what each app extension is, from its extension point identifier, and one line that lists a build's extensions)
@@ -543,6 +548,7 @@ Watches the `<token>` in `fastsign.dev/d/<token>/<handle>/<file>` links, which c
   - resume after a partial facts store
   - the facts store's 16 files, and the move from the old single file
   - host backoff and the offline stop
+  - the polite fetcher: redirects, size and HTTPS limits, a pause shared with IPA inspection, and a `label` keeping the URL out of logs and errors
 - `publish.yml` runs `npm test` before building, and nothing is published if tests fail. The token monitor runs no tests, deliberately.
 - The workflows are tested from their YAML: for `publish.yml`, the order of the secret check, the **Backend** checkout and the two pushes, and what the run artifact holds.
 - `scripts/sample-ipa-contents.js` is a one-off measurement for [.scratch/ipa-reread](../.scratch/ipa-reread/spec.md) 02, not part of the pipeline: it reads about 50 IPAs from a copy of the facts store and writes `.cache/sample-report.md`. It asks a host for one thing at a time, `ipaReads.delayMs` apart, stops asking a host that answers 403, 429 or 503, and never requests `iTunesMetadata.plist`.
