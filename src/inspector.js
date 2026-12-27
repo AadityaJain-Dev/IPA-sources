@@ -4,6 +4,7 @@
 import { STATUS, FACTS_VERSION, factsVersionOf } from './facts-store.js';
 import { HostTroubleError, FileError } from './ipa-reader.js';
 import { createHostRules, realClock, hostKey, unreachableHosts } from './polite-fetch.js';
+import { inPart } from './seed-part.js';
 
 export { realClock, hostKey, unreachableHosts };
 
@@ -36,17 +37,19 @@ export function retryState(record, now, recheckAfterDays) {
  * retry is due, then (with `upgrade`, the seed run) `ok` ones below `factsVersion`, then `unreadable` ones
  * due for their weekly recheck. Other `ok` URLs are skipped, which is what makes a re-run resume.
  * URLs on `skipHosts` (unreachable hosts) are held back and counted per host.
+ * With `part` (a split seed) only the URLs of that part are looked at and counted.
  */
-export function selectWork(urls, facts, { now, budget = Infinity, recheckAfterDays = 7, skipHosts = new Set(), upgrade = false, factsVersion = FACTS_VERSION }) {
+export function selectWork(urls, facts, { now, budget = Infinity, recheckAfterDays = 7, skipHosts = new Set(), upgrade = false, factsVersion = FACTS_VERSION, part }) {
   const fresh = [];
   const due = [];
   const upgrades = [];
-  const urlCount = new Set(urls).size;
+  const own = [...new Set(urls)].filter((url) => inPart(url, part));
+  const urlCount = own.length;
   const rechecks = [];
   let waiting = 0;
   let waitingRechecks = 0;
   const held = new Map();
-  for (const url of new Set(urls)) {
+  for (const url of own) {
     const record = facts.get(url);
     let list = null;
     if (!record) list = fresh;
@@ -189,17 +192,18 @@ export async function runByHost(jobs, { urlOf = (job) => job, read, done, failed
  * - stopSignal: abort to stop gracefully (finish in-flight reads, start nothing new)
  * - upgrade: also read `ok` records below factsVersion again (the seed run only)
  * - factsVersion: the Facts version new records get (default FACTS_VERSION)
+ * - part: { index, count } of a split seed: read only the URLs of that part (src/seed-part.js)
  * - hostState: Map host → { reason, since, nextCheckAt } of unreachable hosts; updated in place, the caller saves it
  * - checkInternet(): resolves true when the internet works (asked before a host is marked unreachable)
  * - clock: { now, sleep(ms, signal) }; onProgress(progress); log(message)
  * - rules: from createHostRules, to share the hosts' pauses with another fetcher on the same clock; its own
  *   hostState, checkInternet and log then count, not the ones above
  */
-export async function inspect(urls, { store, readIpa, config, budget = config.ipaReads.maxPerRun, stopSignal, upgrade = false, factsVersion = FACTS_VERSION, hostState = new Map(), checkInternet = async () => false, clock = realClock, onProgress = () => {}, log = () => {}, rules = createHostRules({ config, hostState, clock, checkInternet, log }) }) {
+export async function inspect(urls, { store, readIpa, config, budget = config.ipaReads.maxPerRun, stopSignal, upgrade = false, factsVersion = FACTS_VERSION, part, hostState = new Map(), checkInternet = async () => false, clock = realClock, onProgress = () => {}, log = () => {}, rules = createHostRules({ config, hostState, clock, checkInternet, log }) }) {
   const { ipaReads } = config;
   const startedAt = clock.now();
   const stillUnreachable = unreachableHosts(rules.hostState, startedAt);
-  const selection = selectWork(urls, store.facts, { now: startedAt, budget, recheckAfterDays: ipaReads.recheckAfterDays, skipHosts: new Set(stillUnreachable.keys()), upgrade, factsVersion });
+  const selection = selectWork(urls, store.facts, { now: startedAt, budget, recheckAfterDays: ipaReads.recheckAfterDays, skipHosts: new Set(stillUnreachable.keys()), upgrade, factsVersion, part });
   const summary = {
     ...selection,
     total: selection.work.length,

@@ -8,6 +8,7 @@ import { STATE_FILES, MERGE_RULES } from './state-files.js';
 import { readFacts, migrateFacts, legacyFileOf, FACTS_DIR } from './facts-store.js';
 import { neverAttempted, REGISTRY_FILE } from './pipeline.js';
 import { includedEntries } from './aggregate.js';
+import { inPart, partName, partFlag } from './seed-part.js';
 
 export class SeedUploadError extends Error {}
 
@@ -101,10 +102,11 @@ export function mergeBackendState({ log = () => {}, download = seedDownload, tim
 
 /**
  * Merges the local seed results into the Backend and pushes it.
- * Options: as `seedDownload`, and aggregateFile (the repo.json the seed saved), excludedOrigins, force.
+ * Options: as `seedDownload`, and aggregateFile (the repo.json the seed saved), excludedOrigins, force, part (a split
+ * seed's `{ index, count }`: only that part's IPAs must have been attempted; everything local is uploaded).
  * Returns { records, pushed }.
  */
-export function seedUpload({ backend, backendDir, stateDir, aggregateFile, excludedOrigins = [], force = false, log = () => {}, env = {}, timeoutMs = BACKEND_TIMEOUT_MS }) {
+export function seedUpload({ backend, backendDir, stateDir, aggregateFile, excludedOrigins = [], force = false, part, log = () => {}, env = {}, timeoutMs = BACKEND_TIMEOUT_MS }) {
   const store = join(stateDir, FACTS_DIR);
   const oldStore = legacyFileOf(store);
   if (existsSync(oldStore)) {
@@ -115,9 +117,11 @@ export function seedUpload({ backend, backendDir, stateDir, aggregateFile, exclu
   if (seedFacts.size === 0) throw new SeedUploadError(`Nothing to upload: ${store} is empty or missing. Run "npm run seed" first.`);
   if (!existsSync(aggregateFile)) throw new SeedUploadError(`${aggregateFile} is missing. Run "npm run seed" first.`);
   const entries = includedEntries(JSON.parse(readFileSync(aggregateFile, 'utf8')).apps ?? [], excludedOrigins);
-  const missing = neverAttempted(entries, seedFacts).length;
+  const missing = neverAttempted(entries, seedFacts).filter((url) => inPart(url, part)).length;
   if (missing > 0 && !force) {
-    throw new SeedUploadError(`${missing} IPAs were never attempted. Run "npm run seed" again to finish, or pass --force to upload anyway.`);
+    throw new SeedUploadError(part
+      ? `${missing} IPAs of ${partName(part)} were never attempted. Run "npm run seed -- ${partFlag(part)}" again to finish, or pass --force to upload anyway.`
+      : `${missing} IPAs were never attempted. Run "npm run seed" again to finish (after a split seed, give the upload the same --part), or pass --force to upload anyway.`);
   }
 
   return unnamed(backend, log, (message) => {

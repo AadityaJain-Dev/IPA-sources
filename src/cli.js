@@ -10,6 +10,7 @@ import { renderSeedReport } from './site.js';
 import { seedUpload, seedDownload, mergeBackendState } from './seed-upload.js';
 import { runTokenCheck } from './token-log.js';
 import { pushState } from './backend.js';
+import { parsePart, partName, partFlag, PartError } from './seed-part.js';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -60,6 +61,8 @@ seed options:
   --recheck-hosts         Try hosts marked unreachable now (e.g. on another network or a VPN)
   --no-download           Do not merge the Backend first (seed from the local store alone; no git
                           call). For a clean re-read, also delete .cache/_state/ipa-facts/
+  --part <i/n>            Split the seed over n computers (2 to 16): read only part i's IPAs and
+                          pass keys. Give seed-upload the same --part (README "Splitting the seed")
 
 The seed writes its report to .cache/seed-report.md. seed-upload and seed-download use .cache/_state/.
 
@@ -69,6 +72,7 @@ use your own git login.
 
 seed-upload options:
   --force                 Upload even though some IPAs were never attempted
+  --part <i/n>            The seed's part: only that part's IPAs must have been attempted
 
 state-push options:
   --state <dir>           The state folder, a git clone (required)
@@ -112,6 +116,15 @@ function progressPrinter(err) {
     log: (message) => { if (tty) process.stderr.write('\r\x1b[K'); err(message); },
     end: () => { if (tty) process.stderr.write('\n'); },
   };
+}
+
+/**
+ * Without the "--" after "npm run …", npm takes --part as its own setting: the script gets no --part, and a seed would
+ * read every IPA. npm says so in the environment. Call it before parseArgs, which would only see a stray "1/2".
+ */
+function checkNpmKeptPart(args, env, command) {
+  if (env.npm_config_part === undefined || args.some((arg) => arg === '--part' || arg.startsWith('--part='))) return;
+  throw new PartError(`npm kept --part for itself, so nothing was done. Run "node src/cli.js ${command} --part i/n" instead.`);
 }
 
 function stoppedMessage(summary) {
@@ -159,8 +172,11 @@ const COMMANDS = {
     }
   },
 
-  async seed(args, { out, err, fetch, download, ...io }) {
-    const { values } = parseArgs({ args, options: { state: { type: 'string' }, aggregate: { type: 'string' }, 'recheck-hosts': { type: 'boolean', default: false }, 'no-download': { type: 'boolean', default: false } } });
+  async seed(args, { out, err, fetch, download, clock, ...io }) {
+    checkNpmKeptPart(args, io.env, 'seed');
+    const { values } = parseArgs({ args, options: { state: { type: 'string' }, aggregate: { type: 'string' }, 'recheck-hosts': { type: 'boolean', default: false }, 'no-download': { type: 'boolean', default: false }, part: { type: 'string' } } });
+    // Checked before anything else: a wrong value stops the command before any network or git call.
+    const part = values.part === undefined ? undefined : parsePart(values.part);
     const config = await loadConfig();
     const places = seedPlaces(io);
     const stateDir = values.state ? resolve(values.state) : places.stateDir;
@@ -173,15 +189,15 @@ const COMMANDS = {
     try {
       const summary = await runSeed({
         config, stateDir, fetch, aggregateFile: values.aggregate,
-        saveAggregate: values.aggregate ? undefined : join(places.cache, 'repo.json'), recheckHosts: values['recheck-hosts'],
+        saveAggregate: values.aggregate ? undefined : join(places.cache, 'repo.json'), recheckHosts: values['recheck-hosts'], part, clock,
         stopSignal: signals.graceful, hardSignal: signals.hard, log: printer.log, onProgress: printer.onProgress,
       });
       printer.end();
-      out(`Read ${summary.done} IPAs this run: ${summary.ok} ok, ${summary.failed} failed (retried later), ${summary.unreadable} unreadable.`);
+      out(`Read ${summary.done} IPAs this run${part ? ` (${partName(part)})` : ''}: ${summary.ok} ok, ${summary.failed} failed (retried later), ${summary.unreadable} unreadable.`);
       if (summary.skippedHosts.length) out(`Skipped hosts: ${summary.skippedHosts.map((h) => `${h.host} (${h.notRead} left)`).join(', ')}. Run seed again later to read them.`);
       if (summary.unreachableHosts.length) out(`Unreachable hosts: ${summary.unreachableHosts.map((h) => `${h.host} (${h.notRead} left, next check ${String(h.nextCheckAt).slice(0, 10)})`).join(', ')}. On another network, add --recheck-hosts.`);
       const t = summary.totals;
-      out(`All IPAs: ${t.ok} ok (${t.damaged.length} damaged zips, ${t.unchecked.length} unchecked), ${t.failed} failed, ${t.unreadable} unreadable, ${t.neverTried} never tried.`);
+      out(`${part ? `IPAs of ${partName(part)}` : 'All IPAs'}: ${t.ok} ok (${t.damaged.length} damaged zips, ${t.unchecked.length} unchecked), ${t.failed} failed, ${t.unreadable} unreadable, ${t.neverTried} never tried.`);
       const reportPath = join(places.cache, 'seed-report.md');
       writeFileSync(reportPath, renderSeedReport(summary, { generatedAt: new Date().toISOString() }));
       out(`Report: ${reportPath}`);
@@ -190,7 +206,7 @@ const COMMANDS = {
         err(message);
         return summary.stoppedReason === 'interrupted' ? 130 : 1;
       }
-      out('Done. When nothing is left, run "npm run seed:upload".');
+      out(`Done. When nothing is left, run "npm run seed:upload${part ? ` -- ${partFlag(part)}` : ''}".`);
       return 0;
     } finally {
       signals.dispose();
@@ -225,12 +241,14 @@ const COMMANDS = {
   },
 
   async 'seed-upload'(args, { out, err, ...io }) {
-    const { values } = parseArgs({ args, options: { force: { type: 'boolean', default: false } } });
+    checkNpmKeptPart(args, io.env, 'seed-upload');
+    const { values } = parseArgs({ args, options: { force: { type: 'boolean', default: false }, part: { type: 'string' } } });
+    const part = values.part === undefined ? undefined : parsePart(values.part);
     const { excludedOrigins } = await loadConfig();
     const places = seedPlaces(io);
     const { records, pushed } = seedUpload({
       backend: places.backend(), backendDir: places.backendDir, stateDir: places.stateDir, env: io.env,
-      excludedOrigins, aggregateFile: join(places.cache, 'repo.json'), force: values.force, log: (m) => err(m),
+      excludedOrigins, aggregateFile: join(places.cache, 'repo.json'), force: values.force, part, log: (m) => err(m),
     });
     out(pushed ? `Uploaded: the Backend now holds ${records} IPA records.` : `Nothing to push: the Backend already has these facts (${records} IPA records).`);
     return 0;
@@ -239,9 +257,9 @@ const COMMANDS = {
 
 /**
  * Runs the CLI and returns the exit code. Tests also give the seed commands `env`, `root` (the folder holding .cache/
- * and .env), `backendURL` (BACKEND_REPO → a local repository) and `download` (in place of the merge).
+ * and .env), `backendURL` (BACKEND_REPO → a local repository), `download` (in place of the merge) and `clock`.
  */
-export async function main(argv, { out = console.log, err = console.error, fetch = globalThis.fetch, now = Date.now, env = process.env, root = ROOT, backendURL, download } = {}) {
+export async function main(argv, { out = console.log, err = console.error, fetch = globalThis.fetch, now = Date.now, env = process.env, root = ROOT, backendURL, download, clock } = {}) {
   const [command, ...rest] = argv;
   if (!command || command === '-h' || command === '--help' || rest.includes('--help')) {
     out(HELP);
@@ -254,7 +272,7 @@ export async function main(argv, { out = console.log, err = console.error, fetch
     return 1;
   }
   try {
-    return await run(rest, { out, err, fetch, now, env, root, backendURL, download });
+    return await run(rest, { out, err, fetch, now, env, root, backendURL, download, clock });
   } catch (error) {
     err(`Error: ${error.message}`);
     return 1;
