@@ -52,6 +52,10 @@ _Avoid_: header, metadata block
 The download URL with its volatile part removed (the daily token in `fastsign.dev/d/<token>/…` becomes `*`). The facts store finds an IPA's record by it, so the same file under a new token is not read again.
 _Avoid_: URL key, cache key
 
+**Facts version**:
+Which set of facts an IPA's record holds. It goes up when a read starts collecting more; a record below the current version stays in use until the local seed run reads that IPA again.
+_Avoid_: schema version, format version
+
 **Build Marker**:
 A label saying how an **Entry**'s build differs from others of the same tweak (for example "No Plugins", "Not Patched", "iOS 15+", "TrollStore only"); it may appear in the name, the file name, the subtitle or the description.
 _Avoid_: tag, flavor

@@ -23,7 +23,8 @@ Commands:
                 and write every Source File, index.html and index.json.
   seed          Inspect every IPA with no per-run limit. Resumable: run it again after
                 any interruption and it continues. It first merges the publish branch's
-                IPA facts into .cache/_state/, so nothing publish already knows is re-read.
+                IPA facts into .cache/_state/, so it reads again only what publish does not
+                know, or knows at an older facts version.
   seed-upload   Push the seed results to the publish branch's _state/ folder.
   token-check   Read the current fastsign.dev token, compare it with the last one in the log and append
                 a line when it changed (used by the hourly token-monitor workflow).

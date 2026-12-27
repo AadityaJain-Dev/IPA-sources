@@ -7,7 +7,7 @@ import { publishIcons } from './icons.js';
 import { refreshAvatars, AVATARS_DIR } from './avatars.js';
 import { loadTrust } from './trust.js';
 import { loadSources, classifyEntries, orderedSources } from './sources.js';
-import { openFactsStore, markAndPrune, FactsMap, pickRecord, STATUS } from './facts-store.js';
+import { openFactsStore, markAndPrune, FactsMap, pickRecord, factsVersionOf, STATUS, FACTS_VERSION } from './facts-store.js';
 import { createIpaReader } from './ipa-reader.js';
 import { inspect, realClock, hostKey } from './inspector.js';
 import { loadHostState, saveHostState, internetCheck, HOSTS_FILE } from './host-state.js';
@@ -94,10 +94,11 @@ export function progressLine(p) {
 }
 
 /**
- * Inspection only (the seed run): every IPA, no budget, state in `stateDir`.
+ * Inspection only (the seed run): every IPA, no budget, state in `stateDir`. Only this run reads `ok` records
+ * below the Facts version again.
  * Returns the inspection summary.
  */
-export async function runSeed({ config, stateDir, aggregateFile, fetch = globalThis.fetch, clock = realClock, stopSignal, hardSignal, log = () => {}, onProgress = () => {}, saveAggregate, recheckHosts = false }) {
+export async function runSeed({ config, stateDir, aggregateFile, fetch = globalThis.fetch, clock = realClock, stopSignal, hardSignal, log = () => {}, onProgress = () => {}, saveAggregate, recheckHosts = false, factsVersion = FACTS_VERSION }) {
   const { data, text } = await loadAggregate({ config, aggregateFile, fetch });
   checkSanity(data, { minEntryRatio: config.minEntryRatio });
   if (saveAggregate) {
@@ -108,8 +109,8 @@ export async function runSeed({ config, stateDir, aggregateFile, fetch = globalT
   const readIpa = createIpaReader({ fetch, userAgent: config.ipaReads.userAgent, timeoutMs: config.ipaReads.timeoutMs, signal: hardSignal });
   const urls = ipaURLs(includedEntries(data.apps, config.excludedOrigins));
   try {
-    const inspection = await inspectWithHostState(urls, { stateDir, config, fetch, recheckHosts, store, readIpa, budget: Infinity, stopSignal, clock, log, onProgress });
-    return { ...inspection, totals: factTotals(store.facts, urls) };
+    const inspection = await inspectWithHostState(urls, { stateDir, config, fetch, recheckHosts, store, readIpa, budget: Infinity, upgrade: true, factsVersion, stopSignal, clock, log, onProgress });
+    return { ...inspection, totals: factTotals(store.facts, urls, { factsVersion }) };
   } finally {
     store.compact();
   }
@@ -121,7 +122,7 @@ export async function runSeed({ config, stateDir, aggregateFile, fetch = globalT
  * Refuses to start when the site was published before but `stateDir` has no Variant registry.
  * Returns { index, report, run }.
  */
-export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), sourcesFile, trustFile = {}, aggregateFile, deployDir = null, iconsDir = ICONS_DIR, budget = config.ipaReads.maxPerRun, fetch = globalThis.fetch, clock = realClock, stopSignal, hardSignal, log = () => {}, onProgress = () => {}, saveAggregate, recheckHosts = false, now = () => new Date() }) {
+export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), sourcesFile, trustFile = {}, aggregateFile, deployDir = null, iconsDir = ICONS_DIR, budget = config.ipaReads.maxPerRun, fetch = globalThis.fetch, clock = realClock, stopSignal, hardSignal, log = () => {}, onProgress = () => {}, saveAggregate, recheckHosts = false, now = () => new Date(), factsVersion = FACTS_VERSION }) {
   const site = join(out, SITE_DIR);
   const registryPath = join(stateDir, REGISTRY_FILE);
   // An empty or wrong state folder would choose every published Variant ID afresh.
@@ -155,7 +156,7 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
   const readIpa = createIpaReader({ fetch, userAgent: config.ipaReads.userAgent, timeoutMs: config.ipaReads.timeoutMs, signal: hardSignal });
   let inspection;
   try {
-    inspection = await inspectWithHostState(ipaURLs(aggregate.apps), { stateDir, config, fetch, recheckHosts, store, readIpa, budget, stopSignal, clock, log, onProgress });
+    inspection = await inspectWithHostState(ipaURLs(aggregate.apps), { stateDir, config, fetch, recheckHosts, store, readIpa, budget, factsVersion, stopSignal, clock, log, onProgress });
   } finally {
     store.compact();
   }
@@ -223,10 +224,11 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
 
 /**
  * Where every IPA URL stands in the facts store: ok (with the damaged zips and unchecked IPAs listed), failed (waiting
- * for a retry), unreadable (waiting for the weekly recheck) and never tried, overall and per host.
+ * for a retry), unreadable (waiting for the weekly recheck) and never tried, overall and per host. `outdated` counts
+ * the ok records below the Facts version.
  */
-export function factTotals(facts, urls) {
-  const totals = { urls: urls.length, ok: 0, damaged: [], unchecked: [], failed: 0, unreadable: 0, neverTried: 0, problems: [], byHost: {} };
+export function factTotals(facts, urls, { factsVersion = FACTS_VERSION } = {}) {
+  const totals = { urls: urls.length, ok: 0, damaged: [], unchecked: [], failed: 0, unreadable: 0, neverTried: 0, outdated: 0, factsVersion, problems: [], byHost: {} };
   for (const url of urls) {
     const record = facts.get(url);
     const status = record?.status ?? 'neverTried';
@@ -234,8 +236,12 @@ export function factTotals(facts, urls) {
     if (record?.damaged) totals.damaged.push({ url, damaged: record.damaged });
     if (record?.unchecked) totals.unchecked.push({ url, unchecked: record.unchecked });
     if (record && status !== STATUS.OK) totals.problems.push({ url, status, reason: record.reason, tries: record.tries, nextTryAt: record.nextTryAt ?? null });
-    const row = (totals.byHost[hostKey(url)] ??= { ok: 0, failed: 0, unreadable: 0, neverTried: 0 });
+    const row = (totals.byHost[hostKey(url)] ??= { ok: 0, failed: 0, unreadable: 0, neverTried: 0, outdated: 0 });
     row[status] += 1;
+    if (status === STATUS.OK && factsVersionOf(record) < factsVersion) {
+      totals.outdated += 1;
+      row.outdated += 1;
+    }
   }
   return totals;
 }
