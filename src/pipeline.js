@@ -7,7 +7,7 @@ import { publishIcons } from './icons.js';
 import { refreshAvatars, AVATARS_DIR } from './avatars.js';
 import { loadTrust } from './trust.js';
 import { loadSources, classifyEntries, orderedSources } from './sources.js';
-import { openFactsStore, markAndPrune, FactsMap, pickRecord, factsVersionOf, STATUS, FACTS_VERSION } from './facts-store.js';
+import { openFactsStore, markAndPrune, FactsMap, pickRecord, factsVersionOf, STATUS, FACTS_VERSION, FACTS_DIR } from './facts-store.js';
 import { createIpaReader } from './ipa-reader.js';
 import { inspect, realClock, hostKey } from './inspector.js';
 import { loadHostState, saveHostState, internetCheck, HOSTS_FILE } from './host-state.js';
@@ -21,7 +21,6 @@ export const STATE_DIR = '_state';
 export const SITE_DIR = 'site';
 /** What the site used to hold at the publish folder root, before it moved into `site/`. */
 const LEGACY_SITE_FILES = ['index.html', 'index.json', 'sources'];
-export const FACTS_FILE = 'ipa-facts.jsonl';
 export const REGISTRY_FILE = 'variants.json';
 export { HOSTS_FILE };
 const ICONS_DIR = fileURLToPath(new URL('../icons', import.meta.url));
@@ -105,7 +104,7 @@ export async function runSeed({ config, stateDir, aggregateFile, fetch = globalT
     mkdirSync(dirname(resolve(saveAggregate)), { recursive: true });
     writeFileSync(saveAggregate, text);
   }
-  const store = openFactsStore(join(stateDir, FACTS_FILE));
+  const store = openFactsStore(join(stateDir, FACTS_DIR), { log });
   const readIpa = createIpaReader({ fetch, userAgent: config.ipaReads.userAgent, timeoutMs: config.ipaReads.timeoutMs, signal: hardSignal });
   const urls = ipaURLs(includedEntries(data.apps, config.excludedOrigins));
   try {
@@ -152,7 +151,7 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
   const { bySlug, unknownOrigins, developers } = classifyEntries(aggregate.apps, sources, { knownDevelopers });
 
   // 3. IPA facts, within the per-run budget.
-  const store = openFactsStore(join(stateDir, FACTS_FILE));
+  const store = openFactsStore(join(stateDir, FACTS_DIR), { log });
   const readIpa = createIpaReader({ fetch, userAgent: config.ipaReads.userAgent, timeoutMs: config.ipaReads.timeoutMs, signal: hardSignal });
   let inspection;
   try {

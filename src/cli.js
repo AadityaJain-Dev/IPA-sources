@@ -46,7 +46,7 @@ seed options:
   --aggregate <file>      Use a saved repo.json instead of downloading it
   --recheck-hosts         Try hosts marked unreachable now (e.g. on another network or a VPN)
   --no-download           Do not merge the publish branch's IPA facts first (seed from the local store
-                          alone; no git call). For a clean re-read, also delete .cache/_state/ipa-facts.jsonl
+                          alone; no git call). For a clean re-read, also delete .cache/_state/ipa-facts/
 
 The seed writes its report to .cache/seed-report.md. seed-upload and seed-download use .cache/_state/.
 

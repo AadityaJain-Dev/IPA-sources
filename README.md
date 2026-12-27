@@ -96,12 +96,12 @@ npm run build -- --out .cache/trial --budget 40   # a small local trial: 40 IPA 
 
 `npm run seed` saves after every IPA. If your internet drops, a host blocks you, or you press Ctrl+C, run it again and it continues where it stopped.
 
-Every `npm run seed` starts by merging the `publish` branch's IPA facts into the local ones, so nothing `publish` already knows is read again, unless its facts are from an older facts version (offline, it says so and continues from the local facts). `npm run seed -- --no-download` skips that. For a clean re-read, delete `.cache/_state/ipa-facts.jsonl` and pass `--no-download`.
+Every `npm run seed` starts by merging the `publish` branch's IPA facts into the local ones, so nothing `publish` already knows is read again, unless its facts are from an older facts version (offline, it says so and continues from the local facts). `npm run seed -- --no-download` skips that. For a clean re-read, delete `.cache/_state/ipa-facts/` and pass `--no-download`.
 
 Where the seed keeps its results (all under `.cache/` in the repository folder, which is hidden and never committed):
 
 - `.cache/seed-report.md`: written at the end of every seed run. It shows how many IPAs are ok, damaged, failed, unreadable or never tried, which hosts still have work left, and every failed IPA with its reason.
-- `.cache/_state/ipa-facts.jsonl`: one line per IPA download URL with everything read from it (the facts store).
+- `.cache/_state/ipa-facts/`: the facts store, one line per IPA download URL with everything read from it, in 16 files. An older `ipa-facts.jsonl` is moved into the folder by the next `seed`.
 - `.cache/_state/hosts.json`: hosts that gave no answer while the internet worked. They are skipped for a week. On another network or a VPN, run `npm run seed -- --recheck-hosts` to try them now.
 
 A broken IPA is tried 3 times (a day or two apart), then marked unreadable and checked again once a week. An IPA whose zip index is damaged is still published, with a "⚠ Damaged zip" line in its description. One packed with LZMA is published as "Unchecked".
