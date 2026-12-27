@@ -208,6 +208,7 @@ Pure modules (05–09) have no network code and no shared files, so they can be 
 | 20 | [Maker patches and `tweak-overrides.json`](issues/20-maker-patches.md) | 13 | needs-triage (on hold, decision 29) |
 | 21 | Split the facts store into 16 files | nothing | done 2026-12-27 ([closed](../closed.md)) |
 | 22 | Split the seed across computers | nothing | done 2026-12-27 ([closed](../closed.md)) |
+| 23 | [A host that answered this run is skipped for the run only](issues/23-host-recheck.md) | nothing | ready-for-agent |
 
 **Waves of parallel work:**
 

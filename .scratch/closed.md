@@ -90,6 +90,8 @@ Removed when every spec was triaged; the decisions are in the [roadmap](roadmap.
 
 Decisions made while building, with details in [docs/design.md](../docs/design.md):
 
+- **Reading LZMA-packed zip entries** (zip method 14), 2026-12-28. Node has no LZMA decoder, so this needs a new package or our own decoder. After the re-read, 44 of 16,588 IPAs have an LZMA-packed `Info.plist` (published as unchecked, with a note), and about 60 tweak-file keys, mostly TrollStore and TrollFools builds, fail for the same reason. Accepted as a known limit for now.
+
 - **Filtering by age, iOS version or device.** Builds are labelled, not dropped.
 - **Minified Source Files.** Pretty-printed JSON is only about 6% larger after gzip.
 - **Per-device Source Files** (separate iPhone-only or iPad files), 2026-12-22. Only 28 of 18,151 read builds (0.15%) lack iPhone support, and those are already labelled "(iPad)" or "(Apple TV)" and marked "Not made for iPhone". Too few to justify extra files.

@@ -98,7 +98,7 @@ The site is built from our own records (the facts store and the **Variants**), n
 
 | # | Step | Blocked by | Status |
 | --- | --- | --- | --- |
-| 01 | [Category from the IPA's genre or the Entry](issues/01-category-in-source-files.md) | ipa-reread/11 | ready-for-agent |
+| 01 | [Category from the IPA's genre or the Entry](issues/01-category-in-source-files.md) | ipa-reread/11 | needs-triage (only 1 build has a genre; see the ticket) |
 | 02 | [Genres and categories on the website](issues/02-categories-on-the-site.md) | 01, the website redesign (on hold) | needs-triage |
 
 ## Comments
