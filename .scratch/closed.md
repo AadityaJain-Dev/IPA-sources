@@ -80,6 +80,15 @@ Tickets deleted once merged; the behaviour is in [docs/design.md](../docs/design
 - **per-source-files 01** (the whole spec): `variantOverrides` lives in `variant-overrides.json`; a `sources.json` that still has the key fails the build. Published output unchanged.
 - **contributing 07 and 01**: the Wanted Lists (`wanted/github.json`, `telegram.json`, `websites.json`) with their format test; `CONTRIBUTING.md`, `CONTRIBUTING-AGENTS.md`, six issue forms, the PR template (with a `Breaking for users:` line) and the `test.yml` PR workflow. A Telegram owner may prove ownership with a post in the channel. The issue forms and `test.yml` are checked on GitHub only.
 
+## Built in wave 7, batch 2 (2026-12-28)
+
+Tickets deleted once merged; the behaviour is in [docs/design.md](../docs/design.md).
+
+- **app-store-lookup 01**: the daily run asks Apple's public lookup API about real bundle IDs and keeps the answers in the **Backend**'s `app-store.jsonl` (ADR-0006). Nothing is published yet. The per-run cap limits re-checks only, so new bundle IDs are all looked up the day they appear; after a second 403, 429 or 503 the run asks nothing more. To check after the first real run: it has only met a fake fetch.
+- **store-fields 01**: an app with no **Entry** tint gets one from its newest build's stored icon (`src/tint.js`). Interlaced PNGs get none. Tried on older local state, not on the live **Backend**'s records.
+- **contributing 02**: `npm run source:check` checks one feed against public data only, and `test.yml` runs it for each added or changed public line in `feeds.json`. A slug unlike the feed's name only warns. The CI step is checked on GitHub only.
+- **leave-aggregate-repo 03**: the 14 Telegram **Sources** are on `wanted/telegram.json`, with the handle taken from each **Source**'s `website` (some differ from the `match` value).
+
 ## Moved out (2026-12-28)
 
 - **BariStore fixes** (merged app fields, source icons, older versions). The specs and GitHub issue texts moved to the maintainer's BariStore fork, in `.scratch/ipa-sources-fixes/` (ignored by git there), because the work happens in that repository. The Store comparison stays in [docs/store-compatibility.md](../docs/store-compatibility.md).

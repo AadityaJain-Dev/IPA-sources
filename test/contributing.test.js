@@ -29,6 +29,12 @@ test('test.yml installs from the lock file and runs the tests on the .nvmrc vers
   assert.match(workflow, /run: npm run test:all\n/);
 });
 
+test('test.yml checks changed feeds without putting anything of the pull request in a shell', () => {
+  assert.match(workflow, /npm run --silent source:check -- --changed /);
+  // An expression in a script would paste its text into the shell.
+  assert.doesNotMatch(workflow, /\$\{\{/);
+});
+
 const FOLDER = '.github/ISSUE_TEMPLATE';
 const ITEM_TYPES = ['markdown', 'textarea', 'input', 'dropdown', 'checkboxes'];
 const files = (await readdir(new URL(`../${FOLDER}/`, import.meta.url))).sort();

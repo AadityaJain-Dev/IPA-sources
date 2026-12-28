@@ -33,6 +33,7 @@ It must work in every common **Store**: AltStore, SideStore, Feather, Ksign, Bar
    - Drop the top-level `news` (a cert-seller ad).
    - Drop **Entries** whose **Download Origin** is in `excludedOrigins` (see *Sources*).
 5. **Inspect IPAs** that have no saved facts yet, within this run's budget, then run the **passes** over what they hold (see *IPA inspection*). This covers every **Entry** the build knows: today's, and every archived one not from an excluded origin, `unreadable` ones included.
+   Then **look up** the real bundle IDs of those facts in the App Store (see *App Store lookup*).
 6. **Classify** each published **Entry** into a **Source** by its **Download Origin** (see *Sources*). The classification is not stored, so a new rule can move an archived **Entry** too.
 7. **Group** each **Source**'s **Entries** into **Apps** (by real bundle ID), then into **Variants** (by **Fingerprint**), and give each **Variant** its **Variant ID** (see *Variants*).
 8. **Build** each **Source File** (see *Source File format*), plus `index.json`, `index.html` and the run report.
@@ -59,6 +60,7 @@ The listed **Entries** go to cleaning, classification and grouping first, in `re
   - optional `iconFrom`, where the saved icon in `icons/` came from (see *Source icons*)
   - optional `website`; without it, a Telegram **Source** links to `t.me/<handle>` and a GitHub one to its repository
 - **Bootstrap**: a one-time script builds a first `sources.json` from today's data and from the **Source** list on the **Aggregate Repo**'s homepage. That is the 14 Telegram handles plus the repository and host origins with ≥3 **Entries**. A human reviews it.
+- The Telegram **Sources** depend on fastsign's proxy, so their channels are on the **Wanted List** `wanted/telegram.json` (see *Wanted Lists*).
 - **Developer Sources**: an **Entry** that matches no rule but links to an app's own GitHub releases (`github.com/<owner>/<repo>/…`) goes to the **Developer Source** of that GitHub owner. The build makes these; they are not in `sources.json`.
   - one per GitHub owner, compared case-insensitively, whatever the repository
   - `slug`: `github-<owner>`, lowercase, anything not `a–z`/`0–9` turned into `-`. The prefix `github-` is reserved: `sources.json` may not use it.
@@ -66,7 +68,7 @@ The listed **Entries** go to cleaning, classification and grouping first, in `re
     - When that name doesn't look like the owner (neither holds the first four letters of the other, ignoring case, accents and punctuation), the owner is added in brackets: "osy (utmapp)". Some `developerName` values name the maker of the original app, not whoever publishes the build ("ByteDance" on a TikTok tweak by `raulsaeed`), and the owner shows who really does.
     - When two **Developer Sources** still end up with the same name, the owner is added to each name that doesn't already hold it.
   - `kind`: `developer`; `website` `https://github.com/<owner>`; the icon is a copy of the owner's GitHub avatar (see *Source icons*)
-  - a rule in `sources.json` always wins, so a hand-written rule can move an owner's repository into a named **Source**
+  - a rule in `sources.json` always wins. **Never move published Entries**: **Entries** already in a published **Source** stay there, so a rule is not added to move them into a named **Source**; a better name for an existing **Source** is a display-name change, never a new slug
   - an owner whose repositories appear in the `github` rules of exactly one **Source** goes to that **Source**, not to a **Developer Source** (`quarksources`' PPSSPP joins Quantum Source). An owner shared by two **Sources** (Randomblock1) gets a **Developer Source**.
   - a **Developer Source** listed in the previous `index.json` is written again even when it has no **Entries** left, so a published **Source File** never vanishes
   - On 2026-12-22 this took 239 of 273 unmatched **Entries**, from 190 owners (163 with a single **Entry**). The text of `developerName` was not used as the key, because one owner's **Entries** spell it several ways (LiveContainer: "LiveContainer Team", "LiveContainer", "khanhduytran0"…).
@@ -107,7 +109,7 @@ Contributors add an AltStore-format feed with one line in **`feeds.json`** on `m
 
 `suggestSlug(name)` makes a slug from a feed's `name`: accents folded, apostrophes dropped, other characters turned into dashes, then cut at a dash to 40 characters ("Blatant's IPA Library" → `blatants-ipa-library`). It gives nothing when no slug passing the rules is left. `duplicateIdentifiers` finds the feeds whose AltStore `identifier` repeats an earlier one in slug order, for when the feeds are read.
 
-The other rules need the feed itself or the published files, so `source:check` will check them ([.scratch/contributing](../.scratch/contributing/spec.md), not built yet): that the slug was made from the feed's `name`; that a slug shared with `sources.json` really is that **Source**; that its `identifier` is not already listed; and that no published slug was renamed.
+The other rules need the feed itself or the published files, so `source:check` checks them (see *source:check* under *Contributing*).
 
 ## Wanted Lists
 
@@ -136,6 +138,28 @@ Anyone may contribute through GitHub issues and pull requests, under the reposit
 Two guides say how: [CONTRIBUTING.md](../CONTRIBUTING.md) for people and [CONTRIBUTING-AGENTS.md](../CONTRIBUTING-AGENTS.md) for AI agents working for a contributor. They describe only what is built, so a change to what a contributor can do updates them.
 
 The issue forms in `.github/ISSUE_TEMPLATE/` (blank issues are off) are **Add a feed**, **Wanted Source**, **Fix a Source**, **Remove my Source**, **Bug report** and **Feature request**. A private feed's URL goes in none of them: its owner emails it to the maintainer. `.github/pull_request_template.md` is the checklist for a pull request.
+
+### source:check
+
+`npm run source:check -- <feed URL> [--slug <slug>]` (`scripts/check-source.js`, `src/source-check.js`) checks one feed before it is added, and prints a Markdown report to paste into the pull request. Exit code 1 on any failure. A network failure is reported as one, never as a pass.
+
+It reads only public data and writes nothing: the **Aggregate Repo**, the feed, `baseURL`'s `index.json` and every **Source File** it lists, the other public feeds in `feeds.json` (for their `identifier`, which only the feed says) and up to 3 IPAs. It never opens `.cache/`, `_state/`, the **Backend** or a token. Requests go one at a time, `ipaReads.delayMs` apart, with a 15 s timeout (120 s for the **Aggregate Repo**), the bot User-Agent and HTTPS only; a host that answers 403, 429 or 503 is not asked again. The feed is untrusted: its text is escaped and cut to one line in the report.
+
+A line in `feeds.json` with the same slug and URL is the one being added, not a duplicate. Fails:
+
+- the URL is not HTTPS, is the **Aggregate Repo**'s, or is listed under another slug
+- the `identifier` is that of another listed public feed (a private one cannot be compared, and one that cannot be read is a warning)
+- the host's `robots.txt` disallows the feed; it is a web page (a bot check, login or landing page); it does not parse (`parseFeed`), or has no version with an HTTPS `downloadURL`
+- the slug breaks a slug rule (`checkSlug`), or belongs to a private feed
+- the slug is in `sources.json`, and no **Entry**'s **Download Origin** matches that **Source**, or more match another one
+- more than half of the **Entries** are of another named **Source** (published there, or by its **Download Origin**): that one keeps its slug
+- none of the IPAs tried (the first 3 URLs, one `bytes=0-3` request each) starts like a zip
+
+Without `--slug` it suggests one from the feed's `name`, or names the existing slug when most **Entries** are of one **Source**. A slug unlike the name is only a warning. Apps the build's own validation would drop before their IPAs are read are listed as warnings.
+
+The report counts where the **Entries** land, per **Source**: those in a published **Source File** stay there; a new one goes where the **Aggregate Repo**'s copy of it goes, else by **Download Origin**, else to the feed's slug. Every download URL in no published **Source File** (compared by **Facts key**) is unread; over 1,000 means the feed needs a seed.
+
+`--changed <file>` takes `feeds.json` as it was before a change and checks each added or changed public line under its own slug; a `"private"` line is skipped with a note. `test.yml` uses it.
 
 ## Trust Levels
 
@@ -333,7 +357,8 @@ The pass `extensionTypes` (`extension-pass.js`, store `extension-types.json`) re
 - **Which picture:** among the PNG files directly in the app folder that `iconFiles` names (also with `@2x`, `@3x` or `~iphone`, never `~ipad`), the largest by size. A file over 4 MB is not downloaded. The picture goes through `cgbi.js`, and only the standard PNG it returns is stored; when it returns none, the next largest is tried, at most 3 in all.
 - **No icon:** an icon that is only in `Assets.car`, or that cannot be converted, gives a record with `file: null` and no error.
 - **Changed icons:** a key is read again when the newest build's `iconFiles` differ from the record's, in any order. A redrawn icon under the same names is not noticed. A re-read that finds no picture keeps the one already stored.
-- **Record:** `{ file, url, iconFiles }`: the PNG's name in `app-icons/` or `null`, the build last read, and the newest build's icon names (also when a dead link made an older build give the picture, so it is not asked for on every run).
+- **Record:** `{ file, url, iconFiles, tint }`: the PNG's name in `app-icons/` or `null`, the build last read, the newest build's icon names (also when a dead link made an older build give the picture, so it is not asked for on every run), and the picture's tint.
+- **Tint** (`tint.js`): worked out from the stored PNG when the store is written, for each record with a file and no `tint`: a new or changed picture, and records from before tints, with nothing downloaded. At most 64×64 pixels are sampled and transparent ones skipped. It is the average of the most common strong colour (saturation of 25% or more, neither near-black nor near-white), else the average of all opaque pixels, darkened until white text on it has a contrast of 3:1. A picture with no opaque pixel, or one that cannot be read (broken or interlaced), gets `tint: null` and is not tried again.
 - **File name:** `<crc32>-<size>.png`, the CRC32 and uncompressed size (both decimal) that the zip's file list gives for the picture used, the identity a **Tweak File** has. Keys with the same picture share one file, which is written once. A downloaded file that does not match the list fails the key. CRC32 is not a secure hash: an IPA made to collide could give another key's app its picture.
 - **Clean-up:** whenever the store is written, records whose key has no `|` (kept by bundle ID alone, before 2026-12-28) are dropped, and then every file in `app-icons/` that no record names, such as their icons or a replaced picture, is deleted. The new keys are read like any others, within the budget.
 - **In the output:** see *Source File format*. A build writes `site/app-icons/` from nothing and copies only the icons an app uses; with none, the folder is not made.
@@ -395,6 +420,19 @@ Re-running the same command resumes: URLs already `ok`, and `unreadable` ones no
   - while some IPAs were never attempted; it says how many remain, and `--force` overrides. With `--part i/n` only that part's IPAs count; everything local is uploaded as always. Failed IPAs still waiting for a retry do not block it, because the daily runs retry them.
   - a **Backend** with no `variants.json`: it has not been filled from `publish` yet, or `BACKEND_REPO` names another repository
 - No seed command writes this repository or its `publish` branch.
+
+## App Store lookup
+
+The daily build (not `seed`) asks Apple's public lookup API about the real bundle IDs in the facts of every IPA it knows ([ADR-0006](adr/0006-app-store-lookup.md), `app-store.js`), never a derived **Variant ID** or the JSON's ID. Nothing published uses the answers yet. An ID that is not letters, digits, `.`, `_` and `-` (at most 255) is not asked.
+
+- **Due**: every bundle ID with no record, at once; and a record 30 days (`appStore.recheckAfterDays`) after `checkedAt`, oldest first, at most a thirtieth of all records per run (at least `appStore.minRechecksPerRun`, 200).
+- **Requests**: `https://itunes.apple.com/lookup` with up to 200 comma-separated IDs (`appStore.idsPerRequest`). An app found before is asked by `id=` (its `trackId`) in the storefront it was found in. The others are asked by `bundleId=`, matched whatever the case, in `us`, then for what is still missing in `cn`, `jp` and `kr`.
+- **Politeness**: one at a time, 3.5 s apart (`appStore.delayMs`). A failed one (no answer, another status than 2xx, over 20 MB, not JSON, no `results` list) is retried once after 30 s (`appStore.retryAfterSeconds`). If it fails again its records stay as they were and are due next run; after a second 403, 429 or 503 nothing more is asked in that run. A lookup never fails the run.
+- **Records** (`app-store.jsonl`, one line per bundle ID, sorted):
+  - found: `{ key, status: "ok", checkedAt, firstFoundAt, storefront }` and, of the answer, only `trackId`, `trackName`, `artistName`, `artistId`, `sellerName`, `primaryGenreId`, `primaryGenreName`, `genreIds`, `version`, `minimumOsVersion`, `releaseDate`, `currentVersionReleaseDate`, `price`, `currency`, `averageUserRating`, `userRatingCount`, `contentAdvisoryRating`, `trackViewUrl`, `description` and `screenshotUrls` (iPhone only), each with its type and length checked
+  - found before and no longer returned: the same record with its last facts and `missingSince`, which goes when it comes back
+  - found nowhere: `{ key, status: "missing", checkedAt }`, only after all four storefronts answered
+- The run report has one line: requests made, bundle IDs found and missing, requests failed and why.
 
 ## Variants
 
@@ -475,7 +513,7 @@ Each app (**Variant**):
 - `iconURL` and `icon`: the newest **Entry**'s `iconURL`, else its `icon`. Only when the **Entry** has neither as an http(s) URL, they are the stored icon, `<baseURL>/app-icons/<crc32>-<size>.png` (see *App icons pass*), looked up by the bundle ID and **Fingerprint** of the **Variant**'s newest verified build. A **Variant** with no verified build gets none. A **Source**'s own icon is never replaced. An app with no icon from either is left out (see *Validation*)
 - `developerName`, `subtitle`, `category`: from the newest **Entry**, unchanged (`category` is to be mapped onto AltStore's list: [.scratch/source-categories](../.scratch/source-categories/spec.md))
 - `category` (decided 2026-12-27): always one of AltStore's eight lowercase values (`developer`, `entertainment`, `games`, `lifestyle`, `photo-video`, `social`, `utilities`, `other`), or absent. Never a free-form genre: AltStore, SideStore and BariStore would file the app under Other. Until the mapping is built, the **Entry**'s own value is still copied as it is (only FastSign's own app has one)
-- `tintColor`: from the newest **Entry**, as six hex digits without `#`. Three digits are widened (`f80` → `ff8800`); eight are left out, because AltStore reads them as ARGB and Feather as RGBA
+- `tintColor`: six hex digits without `#`, on every app. It is the newest **Entry**'s, unless that is missing, unusable or `000000` (which the **Aggregate Repo** writes for every app). Three digits are widened (`f80` → `ff8800`); eight are left out, because AltStore reads them as ARGB and Feather as RGBA. Else it is the `tint` of the stored icon (see *App icons pass*) of the **Variant**'s newest verified build, also when the app shows the **Source**'s own icon. Else `000000`
 - `screenshots` and `screenshotURLs`: from the newest **Entry**, rewritten into one shape (see [store-compatibility.md](store-compatibility.md)):
   - `screenshots` is `{ iphone: [...], ipad: [...] }`. Each item is a URL, or `{ imageURL, width, height }` when both sizes are whole numbers from 1 to 32767 (AltStore reads them as Int16).
   - an iPad screenshot without a size is left out: AltStore and SideStore reject the whole source for one
@@ -618,6 +656,7 @@ The **Backend** is a private repository, on its `main` branch ([ADR-0005](adr/00
   - `settings-bundles.jsonl`: the setting names of each distinct **Settings Bundle** (see *Settings bundles pass*)
   - `extension-types.json`: what each app extension is (see *Extension types*)
   - `app-icons.json` and `app-icons/`: one record per bundle ID and **Fingerprint**, and the converted icons, named `<crc32>-<size>.png` (see *App icons pass*)
+- `app-store.jsonl`: what the App Store says about each real bundle ID (see *App Store lookup*)
 
 Nothing from it goes into a public output: the run summary and artifact keep counts, URLs and names, never state records.
 
@@ -657,7 +696,7 @@ A state folder that is a git clone is kept in step with its remote by `backend.j
 
 - Trigger: `pull_request` to `main`, from a fork too. Never `pull_request_target`, which would run a contributor's code with rights to this repository.
 - `permissions: contents: read`, no secrets, and the checkout keeps no token (`persist-credentials: false`).
-- Steps: check out the pull request; set up Node from `.nvmrc`; `npm ci`; `npm run test:all`.
+- Steps: check out the pull request; set up Node from `.nvmrc`; `npm ci`; `npm run test:all`; then `npm run source:check -- --changed` against the base branch's `feeds.json` (the checkout fetches two commits for it), with the report in the step summary. No feed URL or slug goes into a shell command: the script reads them from the files.
 
 ## Workflow (`.github/workflows/token-monitor.yml`)
 
@@ -689,6 +728,7 @@ Watches the `<token>` in `fastsign.dev/d/<token>/<handle>/<file>` links, which c
 - `seed-download`: no options
 - `seed` (without `--no-download`), `seed-upload` and `seed-download` need `BACKEND_REPO`, and take an optional `BACKEND_DIR` (see *Local seed run*)
 - `state-push`: `--state <dir>` (required), a state folder that is a git clone; `--message <text>` (default `Update state`). Commits the changed state files and pushes them (see *State folder sync*). Prints `State pushed.` or `Nothing to push.`; exit 1 when it cannot push.
+- `source:check` (`npm run source:check`, its own script): see *source:check* under *Contributing*
 - `token-check`: `--log-dir <dir>` (required), the folder holding `token-log.jsonl`. Prints one line: `unchanged since <date>`, or `changed: <old> -> <new> after <n> min; old token answered <status>` (`changed: none -> <token>` on the first run; `old token answered no response` when the old-token request failed). Exit 0 for every outcome, including a failed old-token check; exit 1 when the current token cannot be read or `--log-dir` is missing.
 
 ## Config (`config.json` on `main`)
@@ -699,6 +739,7 @@ Two settings are kept out of it, in the environment or `.env`: `BACKEND_REPO`, w
 - `minEntryRatio`
 - `stripDescriptionPatterns`
 - `ipaReads`: `maxPerRun`, `concurrency` per host plus a default, `delayMs`, `timeoutMs`, `maxTries` (3), `recheckAfterDays` (7), `pruneAfterDays` (30)
+- `appStore`: `delayMs` (3500), `retryAfterSeconds` (30), `idsPerRequest` (200), `recheckAfterDays` (30), `minRechecksPerRun` (200)
 - `hostBackoff`: `maxWaitMinutes`, `giveUpAfterMinutes`, `unreachableAfterTries` (3), `recheckAfterDays` (7)
 - `offline`
 - `excludedOrigins`
@@ -718,6 +759,7 @@ Two settings are kept out of it, in the environment or `.env`: `BACKEND_REPO`, w
   - Mach-O reader (`macho.js`, used for the main program): from the start of a program or tweak dylib, the libraries it loads (without system and Swift ones), its install name, whether it is encrypted and its minimum iOS. A fat file is read from its arm64 slice. A file it cannot read within its byte cap gives a reason, never an error
   - app icon converter (`cgbi.js`): turns Apple's altered CgBI PNG into a standard PNG and returns a standard PNG as is. Anything else gives `null`: a broken file, one over 1024×1024 or 4 MB (read or written), or an interlaced or non-RGB(A) 8-bit CgBI. Each row keeps its PNG filter type, so the result is about as small as the input. Used by the app icons pass
   - app icons (`icon-pass.js`): the pass, and the copies a build publishes
+  - the tint colour of a PNG (`tint.js`), used by the app icons pass
   - extension point labels (`extension-points.js`: what each app extension is, from its extension point identifier)
   - what the **Facts Summary** takes from the tweak files pass's store (`summary-facts.js`: main tweaks and versions)
   - App Store facts from `iTunesMetadata.plist` (`itunes-metadata.js`, not read by the inspector yet). The file also holds the downloader's Apple ID, name and purchase details, so it is read through an allowlist: `itemId`, `softwareVersionBundleId`, `itemName`, `artistName`, `artistId`, `genre`, `genreId`, `subgenres` (`{ genreId, genre }`, in the plist's order, at most 16) and `releaseDate`. Every key is present, `null` when missing or of the wrong type (a string of digits counts as a number; a string over 256 characters is `null`). Apple's genre names are kept as they are. A file that is broken, not a dictionary or over 128 KiB gives `null`, and no error is raised
@@ -748,6 +790,7 @@ Two settings are kept out of it, in the environment or `.env`: `BACKEND_REPO`, w
   - the index page (its HTML, and filtering, sorting and the URL hash)
   - IPA inspector with backoff (network behind an injectable fetch); its queue loop (`runByHost`) also runs the passes
   - the pass runner (`passes.js`) and the pass stores (`pass-store.js`), tested with a fake pass
+  - the App Store lookup (`app-store.js`, see *App Store lookup*), tested with a fake lookup API
   - the Tweak files pass (`tweak-files.js`; see *Tweak files pass*)
   - the settings bundles pass (`settings-pass.js`)
   - the extension types pass (`extension-pass.js`, see *Extension types*), tested with the real runner over small IPAs
@@ -768,6 +811,7 @@ Two settings are kept out of it, in the environment or `.env`: `BACKEND_REPO`, w
   | `avatars/` | `ours`, file by file | neither |
   | `bridges.json` | `theirs`: edited by hand on the remote, never committed by a push | download only |
   | a pass's store | `newer`: union by key; for one both writers changed, an `ok` record wins over a failure, otherwise the newer `checkedAt` | download and upload |
+  | `app-store.jsonl` | `newer`, as a pass's store: a found app (`ok`) wins over a `missing` record | download and upload |
   | a pass's folder | `follows`, file by file: with two differing copies, the one whose record in the index (naming it in `file`) `newer` would keep | download and upload |
 
 - Tests run against a small hand-made `repo.json` fixture plus tiny zip, plist and Mach-O fixtures. Together they cover:

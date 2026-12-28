@@ -257,8 +257,9 @@ function appFor(variant, context) {
   if (ours) iconURL = cleanURL(entry.icon) ?? ours;
   app.iconURL = iconURL;
   app.icon = iconURL;
-  const tint = cleanTint(entry.tintColor);
-  if (tint) app.tintColor = tint;
+  // Black is what the Aggregate Repo writes for every app, so only another colour was chosen by a feed.
+  const chosen = cleanTint(entry.tintColor);
+  app.tintColor = (chosen !== '000000' && chosen) || (verified && context.appTint(verified.bundleID, fingerprint)) || '000000';
   if (text(entry.category)) app.category = text(entry.category);
   Object.assign(app, cleanScreenshots(entry));
   app.versions = versions;
@@ -368,13 +369,13 @@ function defaultWebsite(source) {
 
 /**
  * Builds a Source File. `grouped` comes from groupVariants, `iconURL` from publishIcons, `appIcon(bundleID,
- * fingerprintKey)` gives the address of the stored icon or null, and `passStores` is what factsSummary takes. Returns
+ * fingerprintKey)` gives the address of the stored icon or null, `appTint` its tint or null, and `passStores` is what factsSummary takes. Returns
  * { file, stats, dropped, ownIcons, published }. `dropped` lists apps and versions left out by validation, for the
  * report; `ownIcons` the `[bundleID, fingerprintKey]` of each app published with the stored icon; `published` each
  * app's `{ bundleIdentifier, fingerprint }`, the Fingerprint key null when the Variant is unverified.
  */
-export function buildSourceFile(source, grouped, { config, facts, iconURL: sourceIcon, appIcon = () => null, passStores = {} }) {
-  const context = { source, facts, appIcon, passStores, ignoredLibraries: config.ignoredLibraries ?? [], host: new URL(config.baseURL).host };
+export function buildSourceFile(source, grouped, { config, facts, iconURL: sourceIcon, appIcon = () => null, appTint = () => null, passStores = {} }) {
+  const context = { source, facts, appIcon, appTint, passStores, ignoredLibraries: config.ignoredLibraries ?? [], host: new URL(config.baseURL).host };
   const items = [];
   const dropped = [];
   for (const appGroup of grouped.apps) {

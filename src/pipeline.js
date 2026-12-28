@@ -18,7 +18,8 @@ import { tweakFilesPass } from './tweak-files.js';
 import { settingsBundlesPass } from './settings-pass.js';
 import { extensionTypesPass } from './extension-pass.js';
 import { appIconsPass, openAppIcons } from './icon-pass.js';
-import { readPassStore } from './pass-store.js';
+import { readPassStore, writePassStore } from './pass-store.js';
+import { lookUpApps, APP_STORE_FILE } from './app-store.js';
 import { loadHostState, saveHostState, internetCheck, HOSTS_FILE } from './host-state.js';
 import { loadRegistry, saveRegistry, groupVariants, validateOverrides, resolveEntry } from './variants.js';
 import { buildSourceFile, cleanURL } from './source-file.js';
@@ -243,6 +244,14 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
   const pruned = { ...markAndPrune(store.facts, knownURLs, { now: now().getTime(), pruneAfterDays, archive: factsArchive }), restored, pruneAfterDays };
   store.compact();
 
+  // The App Store's details of each real bundle ID the IPAs hold. Kept in the state only; a failed lookup never
+  // stops the run.
+  const appStorePath = join(stateDir, APP_STORE_FILE);
+  const bundleIDs = knownURLs.map((url) => store.facts.get(url)?.bundleID).filter(Boolean);
+  const lookup = await lookUpApps({ records: readPassStore(appStorePath), bundleIDs, config, fetch, clock, now, stopSignal, hardSignal, log });
+  if (lookup.records.size) writePassStore(appStorePath, lookup.records);
+  if (stopSignal?.aborted) return { interrupted: true, inspection };
+
   // What is published: every listed Entry, and each one only the archive has while its IPA is not unreadable.
   const kept = archiveOnly.filter((entry) => resolveEntry(entry, store.facts).status !== STATUS.UNREADABLE);
   const keptURLs = new Set(kept.map((entry) => cleanURL(entry.downloadURL ?? entry.versions?.[0]?.downloadURL)));
@@ -272,7 +281,7 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
     const grouped = groupVariants(slug, entries, { facts: store.facts, registry, config, overrides });
     newVariants.push(...grouped.newVariants);
     grouped.unknownLibraries.forEach((name) => unknownLibraries.add(name));
-    const { file, stats, dropped: left, ownIcons, published } = buildSourceFile(source, grouped, { config, facts: store.facts, iconURL: icons.get(slug)?.url, appIcon: appIcons.urlFor, passStores });
+    const { file, stats, dropped: left, ownIcons, published } = buildSourceFile(source, grouped, { config, facts: store.facts, iconURL: icons.get(slug)?.url, appIcon: appIcons.urlFor, appTint: appIcons.tintFor, passStores });
     appIcons.publish(ownIcons);
     ownIconApps += ownIcons.length;
     const archived = file.apps.flatMap((app) => app.versions).filter((version) => keptURLs.has(version.downloadURL)).length;
@@ -306,6 +315,7 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
     },
     inspection,
     pruned,
+    appStore: lookup.stats,
     corrections: countCorrections(known, store.facts),
     unknownOrigins: [...unknownOrigins.entries()].sort((a, b) => b[1] - a[1]),
     unknownLibraries: [...unknownLibraries].sort(),

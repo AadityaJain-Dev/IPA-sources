@@ -292,3 +292,51 @@ test('records keyed by bundle ID alone and files no record names are removed, an
   assert.equal((await run()).ok, 1);
   assert.deepEqual(icons(), [nameOf(picture(1)), nameOf(picture(2))].sort());
 });
+
+// ---- The tint -----------------------------------------------------------------
+
+const red = standardPNG([[220, 20, 30, 255]]);
+
+test('the tidy step keeps the tint of each stored icon in its record', async () => {
+  const { run, records } = setup({ [url(1)]: { files: { 'AppIcon60x60.png': red } } });
+  await run();
+  assert.equal(records().get(KEY).tint, 'dc141e');
+});
+
+test('a record from before tints gets one from the stored file, with nothing downloaded', async () => {
+  const stateDir = mkdtempSync(join(tmpdir(), 'icon-pass-'));
+  const record = (key, fields) => [key, { key, status: 'ok', checkedAt: '2026-12-01T00:00:00.000Z', url: url(1), iconFiles: ['AppIcon60x60'], ...fields }];
+  writePassStore(join(stateDir, 'app-icons.json'), new Map([
+    record(KEY, { file: '1-68.png' }),
+    record('com.example.broken|none|noext', { file: '2-68.png' }),
+    record('com.example.lost|none|noext', { file: '3-68.png' }),
+    record('com.example.none|none|noext', { file: null }),
+  ]));
+  mkdirSync(join(stateDir, 'app-icons'));
+  writeFileSync(join(stateDir, 'app-icons', '1-68.png'), red);
+  writeFileSync(join(stateDir, 'app-icons', '2-68.png'), 'broken');
+
+  const { run, records, fetch } = setup({ [url(1)]: { files: { 'AppIcon60x60.png': picture() } } }, { stateDir });
+  assert.equal((await run()).total, 0);
+  assert.equal(fetch.requests.length, 0);
+  assert.deepEqual([...records().values()].map((r) => [r.key.split('|')[0], r.tint]).sort(), [
+    ['com.example.app', 'dc141e'],
+    ['com.example.broken', null],
+    ['com.example.lost', undefined],
+    ['com.example.none', undefined],
+  ]);
+  assert.equal(records().get(KEY).checkedAt, '2026-12-01T00:00:00.000Z');
+});
+
+test('a tint is worked out again only when the file changes', async () => {
+  const first = setup({ [url(1)]: { files: { 'AppIcon60x60.png': red } } });
+  await first.run();
+  const file = join(first.stateDir, 'app-icons', first.records().get(KEY).file);
+  writeFileSync(file, standardPNG([[20, 60, 200, 255]]));
+  await first.run();
+  assert.equal(first.records().get(KEY).tint, 'dc141e', 'the same file is not looked at again');
+
+  const changed = setup({ [url(2)]: { iconFiles: ['NewIcon'], files: { 'NewIcon.png': standardPNG([[20, 160, 60, 255]]) } } }, { stateDir: first.stateDir });
+  await changed.run();
+  assert.equal(changed.records().get(KEY).tint, '14a03c');
+});

@@ -77,7 +77,8 @@ test('a custom state folder holds every state file, is read back, and <out> gets
   const second = await build({ out, stateDir, deployDir, fetch });
   assert.equal(second.run.inspection.total, 0, 'the facts store came from the state folder');
   assert.equal(second.run.newVariants.length, 0, 'and so did the Variant registry');
-  assert.deepEqual(fetch.requests.map((r) => r.url), [config.aggregateURL], 'and the avatar');
+  // The App Store lookup failed in the first run, so it is asked again.
+  assert.deepEqual(fetch.requests.map((r) => r.url).filter((url) => !url.startsWith('https://itunes.apple.com/')), [config.aggregateURL], 'and the avatar');
   assert.deepEqual(readdirSync(out).sort(), ['site', 'wrangler.jsonc']);
 });
 

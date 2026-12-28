@@ -19,6 +19,7 @@ const DEFAULTS = {
     pruneAfterDays: 30,
     userAgent: 'ipa-sources-bot',
   },
+  appStore: { delayMs: 3500, retryAfterSeconds: 30, idsPerRequest: 200, recheckAfterDays: 30, minRechecksPerRun: 200 },
   hostBackoff: { maxWaitMinutes: 30, giveUpAfterMinutes: 60, unreachableAfterTries: 3, recheckAfterDays: 7 },
   offline: { retryEverySeconds: 60, giveUpAfterMinutes: 15 },
   excludedOrigins: [],
@@ -104,6 +105,10 @@ export function validateConfig(raw) {
   }
   if (!reads.concurrency.default) throw new ConfigError('config.ipaReads.concurrency.default is required');
   requireString(reads, 'userAgent');
+
+  for (const key of ['delayMs', 'retryAfterSeconds', 'idsPerRequest', 'recheckAfterDays', 'minRechecksPerRun']) {
+    requirePositiveNumber(config.appStore[key], `appStore.${key}`);
+  }
 
   requirePositiveNumber(config.hostBackoff.maxWaitMinutes, 'hostBackoff.maxWaitMinutes');
   requirePositiveNumber(config.hostBackoff.giveUpAfterMinutes, 'hostBackoff.giveUpAfterMinutes');

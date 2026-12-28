@@ -32,9 +32,9 @@ Each repository publishes `.ipa` files. Newest IPA as seen on 2026-12-22. None o
 
 Five more apps have a GitHub repository but no IPA in their releases (nxnative, iSponsorBlock, SponsorBlock for YT Music, SCInsta, OpenYouTubeSafariExtension), so they are not listed. The tweaks among them ship `.deb` or `.dylib` files to inject into another app.
 
-## Telegram (`telegram.json`, 2)
+## Telegram (`telegram.json`, 16)
 
-The Aggregate Repo proxies 14 other Telegram channels. These two are the ones it does not carry. This repository never runs a Telegram client, so they need a **Bridge** ([telegram-bridge spec](../.scratch/telegram-bridge/spec.md)).
+This repository never runs a Telegram client, so these channels need a **Bridge** ([telegram-bridge spec](../.scratch/telegram-bridge/spec.md)). 14 of them reach us today only through the Aggregate Repo's proxy: they are the Sources of kind `telegram` in [sources.json](../sources.json). The two below are the ones it does not carry.
 
 | Entry | Finding |
 | --- | --- |

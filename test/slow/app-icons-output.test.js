@@ -277,3 +277,11 @@ test('a build drops the old records and files, and reads the new keys within the
   assert.equal(stateRecords(out).size, 2);
   assert.deepEqual(storedFiles(out), [nameOf(red), nameOf(blue)].sort());
 });
+
+test('a stored icon\'s tint is given only when it is six hex digits', () => {
+  const key = (id) => `${id}|none|noext`;
+  const stateDir = stored({ [key('a.red')]: { file: '1-68.png', tint: 'dc141e' }, [key('b.odd')]: { file: '1-68.png', tint: 'red' }, [key('c.none')]: { file: '1-68.png', tint: null }, [key('d.old')]: { file: '1-68.png' } }, { '1-68.png': png });
+  const icons = openAppIcons({ stateDir, site: temp(), baseURL: config.baseURL });
+  assert.equal(icons.tintFor('a.red', 'none|noext'), 'dc141e');
+  for (const id of ['b.odd', 'c.none', 'd.old', 'e.unknown']) assert.equal(icons.tintFor(id, 'none|noext'), null, id);
+});
