@@ -87,6 +87,11 @@ export function renderReport(run) {
   lines.push(`- Source Files written: ${run.sources.length}, with ${run.sources.reduce((s, x) => s + x.apps, 0)} apps`);
   if (run.ownIcons) lines.push(`- Apps published with our icon: ${run.ownIcons}`);
   lines.push(`- Unclassified Entries: ${run.unclassified}`);
+  if (run.fromArchive) {
+    const total = run.fromArchive.reduce((sum, row) => sum + row.count, 0);
+    const bySource = run.fromArchive.map((row) => `${escapeMarkdown(row.slug)} ${row.count}`).join(', ');
+    lines.push(`- Entries published only from the archive (no input lists them today): ${total}${total ? ` (${bySource})` : ''}`);
+  }
   if (run.developerSources) {
     const { total, added } = run.developerSources;
     lines.push(`- Developer Sources: ${total}${added.length ? `, new this run: ${added.map(escapeMarkdown).join(', ')}` : ''}`);
@@ -103,7 +108,7 @@ export function renderReport(run) {
   if (run.pruned) {
     const { marked, cleared, restored, archived, pruneAfterDays } = run.pruned;
     const fromArchive = restored ? ` (${restored} from the archive)` : '';
-    lines.push(`- Facts records: ${marked} newly missing from the Aggregate Repo, ${cleared + restored} back${fromArchive}, ${archived} archived after ${pruneAfterDays} days`);
+    lines.push(`- Facts records: ${marked} newly without an Entry, ${cleared + restored} back${fromArchive}, ${archived} archived after ${pruneAfterDays} days`);
   }
   if (i.stoppedReason) lines.push(`- **Stopped early: ${escapeMarkdown(i.stoppedReason)}**`);
   lines.push(`- Unverified builds published: ${run.sources.reduce((s, x) => s + x.unverified, 0)}`);
