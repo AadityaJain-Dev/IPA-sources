@@ -4,7 +4,7 @@ Status: ready-for-human
 
 > **Moved out of IPA-sources (2026-12-27, roadmap decision 6).** Reading GitHub releases is no longer built in IPA-sources. It becomes a **Bridge** in its own repository: it reads `wanted/github.json` from IPA-sources and publishes an AltStore-format feed, which is then submitted to IPA-sources like any other feed. This spec stays here, `ready-for-human`, until the maintainer moves it.
 
-Written 2026-12-22 (from direct-sources part 1). Kept in IPA-sources so it can be copied to its own repository or handed to someone; **nothing here is built in IPA-sources**. See IPA-sources' [roadmap](../roadmap.md) for how it fits. Facts: IPA-sources' [docs/other-sources.md](../../docs/other-sources.md), section 3.
+Written 2026-12-22 (from direct-sources part 1). Kept in IPA-sources so it can be copied to its own repository or handed to someone; **nothing here is built in IPA-sources**. See IPA-sources' [roadmap](../roadmap.md) for how it fits. Facts: `docs/other-sources.md`, section 3, in IPA-sources' git history (deleted 2026-12-28).
 
 ## Terms (so this spec stands alone)
 

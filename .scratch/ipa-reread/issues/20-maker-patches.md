@@ -7,7 +7,7 @@ Blocked by: 13
 
 Once this is built, review the maker-patch list it gives on the full **Backend** and add any corrections to `tweak-overrides.json` (moved from step 17, done 2026-12-28). Start with `blatantsPatch.dylib` (8,269 builds) and `sideloadKeychainfixBlatants.dylib` (23).
 
-Spec: [../spec.md](../spec.md), *How the new facts are used* (Tweaks)
+Spec: ../spec.md, *How the new facts are used* (Tweaks)
 
 Test-first. A pure module, `src/maker-patches.js`, and a new file `tweak-overrides.json` at the repository root (not `config.json`). Step 18 uses both. Roadmap decisions 20 and 21.
 

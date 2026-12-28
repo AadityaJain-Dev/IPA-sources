@@ -1,6 +1,6 @@
 # Collect Entries only from JSON: the Aggregate Repo and AltStore-format feeds
 
-The **Aggregate Repo** was the only input. We want to read feeds beside it and let contributors add **Sources**, so we had to decide how far this repository goes to get **Entries**. Decided 2026-12-27, before any feed is read, as decisions 1, 4, 5 and 6 of the [roadmap](../../.scratch/roadmap.md)'s *Triage decisions*.
+The **Aggregate Repo** was the only input. We want to read feeds beside it and let contributors add **Sources**, so we had to decide how far this repository goes to get **Entries**. Decided 2026-12-27, before any feed is read, as decisions 1, 4, 5 and 6 of the [roadmap](../../.scratch/roadmap.md)'s *Decisions*.
 
 This repository reads only the **Aggregate Repo** and AltStore-format feeds. It never hosts an IPA, scrapes a website, reads GitHub releases or runs a Telegram client.
 
@@ -14,7 +14,7 @@ This repository reads only the **Aggregate Repo** and AltStore-format feeds. It 
 [ADR-0001](0001-source-from-download-origin.md) weighed fetching feeds only as a way to attribute **Entries**. There are three other reasons:
 
 - The **Aggregate Repo** is a single point of failure, behind Cloudflare. If it goes, every **Source File** stops updating the same day.
-- It misses apps: on 2026-12-22, 9 apps in feeds it reads, and 17 that publish their IPAs on GitHub ([other sources](../other-sources.md)). The GitHub ones need a **Bridge**, or a feed of their own.
+- It misses apps: on 2026-12-22, 9 apps in feeds it reads, and 17 that publish their IPAs on GitHub. The GitHub ones need a **Bridge**, or a feed of their own.
 - Contributors must be able to add **Sources** it does not carry.
 
 ## Attribution

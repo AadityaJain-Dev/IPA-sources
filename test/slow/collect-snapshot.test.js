@@ -1,5 +1,5 @@
 // The bytes the fixture build publishes. Taken before the Collect step, which must not change them
-// (.scratch/collect-step, step 03).
+// (docs/design.md "Pipeline", "Collect").
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { mkdtempSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';

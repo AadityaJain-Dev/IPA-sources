@@ -1,5 +1,5 @@
 // The Entry archive: every Entry ever collected, one JSON line per Facts key, so a build can stay published after its
-// Entry disappears upstream (.scratch/entry-archive). Not the facts archive (`ipa-facts-archive/`, facts-store.js),
+// Entry disappears upstream (docs/design.md "Code and tests"). Not the facts archive (`ipa-facts-archive/`, facts-store.js),
 // which keeps what was read from IPAs. A folder of 16 files like the facts store: append-only during a run, so a
 // crash loses at most one line, and compacted at the end. Nothing is ever removed.
 import { appendFileSync, existsSync, mkdirSync, readFileSync } from 'node:fs';

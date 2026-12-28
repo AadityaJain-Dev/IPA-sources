@@ -59,7 +59,7 @@ So only BariStore mixes them up. Its page opens on the newest version from any s
 
 Decisions taken from this (2026-12-27; recorded in [docs/design.md](design.md) *Source File format* and *Non-goals*):
 
-- **`category` is always one of AltStore's eight lowercase values, or absent.** Never a free-form genre: AltStore, SideStore and BariStore would file the app under Other, and Feather and Ksign would show the raw text. Every Store above accepts the eight values, and AltStore, SideStore and BariStore put the app on the matching shelf. The plan is in [.scratch/source-categories](../.scratch/source-categories/spec.md).
+- **`category` is always one of AltStore's eight lowercase values, or absent.** Never a free-form genre: AltStore, SideStore and BariStore would file the app under Other, and Feather and Ksign would show the raw text. Every Store above accepts the eight values, and AltStore, SideStore and BariStore put the app on the matching shelf.
 - **`appPermissions` is never written.** Without entitlements, AltStore's undeclared-permissions alert stays anyway. Reading them needs the whole compressed main program, which was judged not worth downloading. An empty usage description would make AltStore and SideStore reject the whole Source File. The IPA's permission keys are still collected as internal data for the website. If this is ever reopened, the one form AltStore, SideStore and Feather read the same way is `{ "entitlements": ["…"], "privacy": { "NS…UsageDescription": "…" } }`, with a non-empty description for every privacy key (details under each Store).
 
 ## Dates, colours and screenshots

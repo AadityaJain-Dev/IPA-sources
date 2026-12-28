@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { CATEGORIES, categoryOfGenre, categoryOfText, genresByBundleID } from '../src/category.js';
 
-// One row per line of the spec's table (.scratch/source-categories/spec.md, "App Store genres to Store categories").
+// One row per line of the App Store genre to Store category table.
 const TABLE = {
   games: [[6014, 'Games']],
   'photo-video': [[6008, 'Photo & Video'], [6027, 'Graphics & Design']],

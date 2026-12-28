@@ -1,6 +1,6 @@
 # Ask Apple's public lookup API about apps we already list
 
-We wanted each App's App Store name, developer, genre and dates for later features (a `category` in Source Files, screenshots), and the IPAs almost never hold them: an `iTunesMetadata.plist` was in 1 of 16,569. [ADR-0004](0004-read-only-json.md) says this repository reads only the **Aggregate Repo** and AltStore-format feeds. Decided 2026-12-28 ([spec](../../.scratch/app-store-lookup/spec.md)).
+We wanted each App's App Store name, developer, genre and dates for later features (a `category` in Source Files, screenshots), and the IPAs almost never hold them: an `iTunesMetadata.plist` was in 1 of 16,569. [ADR-0004](0004-read-only-json.md) says this repository reads only the **Aggregate Repo** and AltStore-format feeds. Decided 2026-12-28.
 
 The daily build also asks `https://itunes.apple.com/lookup` about the real bundle IDs in the IPA facts, and keeps an allowlist of what it answers in the **Backend** (`app-store.jsonl`).
 
