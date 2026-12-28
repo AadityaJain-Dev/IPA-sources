@@ -29,3 +29,7 @@ Spec: [../spec.md](../spec.md), *Which feeds*
 ### 2026-12-28: the iTorrent feed
 
 `https://xitrix.github.io/iTorrent/AltStore.json` (1 app) is a feed we found that `feeds.json` doesn't list. Its newest build already arrives from `XITRIX/iTorrent` GitHub releases in the `github-xitrix` **Developer Source**, and its older builds would arrive in the same Source when the feed is added. Add it with the other four, unless the slug check shows it would start a second Source for the same app; in that case, note it here and leave it out.
+
+### 2026-12-28: AppTesters URLs are percent-encoded differently
+
+`source:check` found that the AppTesters feed writes `%40` where the published download URLs have `@`, so all 11,098 of its URLs count as never read. The build's **Facts key** would likely treat them as new too and list builds twice (not confirmed). Settle this before adding the feed.

@@ -89,11 +89,11 @@ contributing 07 Wanted Lists (done) ─┬─> 01 guides (done) ─┬─> 02 so
 Everything below has no open blocker. Each item is one agent; check the shared-files table before running two agents on the same file.
 
 **Agents, Track B first:**
-- app-store-lookup 01, then source-categories 01 and app-store-lookup 02
-- store-fields 01, then 02
+- source-categories 01 and app-store-lookup 02 (both edit `src/source-file.js`)
+- store-fields 02 (also edits `src/source-file.js`)
 
 **Agents, Track A, when there is room:**
-- entry-archive 03 (seed commands carry the Entry archive), contributing 02 (`source:check`)
+- entry-archive 03 (seed commands carry the Entry archive), collect-step 03 (the Aggregate Repo as the first Collector); both edit `src/pipeline.js`
 
 **You (the maintainer):**
 - telegram-bridge 01 (`needs-info`): research the four decisions and how fastsign does it.
