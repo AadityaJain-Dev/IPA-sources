@@ -92,7 +92,7 @@ Everything below has no open blocker. Each item is one agent; check the shared-f
 - nothing: what is left of Track B (the website) is on hold
 
 **Agents, Track A, when there is room:**
-- collect-step 05 (per-Upstream failures)
+- feed-collector 03 (the first four feeds), 04 (private feeds) and leave-aggregate-repo 01 (read both inputs)
 
 **You (the maintainer):**
 - Nothing now. telegram-bridge 01 is on hold (2026-12-28).

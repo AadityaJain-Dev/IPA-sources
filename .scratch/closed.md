@@ -105,6 +105,14 @@ Tickets deleted once merged; the behaviour is in [docs/design.md](../docs/design
 - **source-categories 01**: `category` is one of the eight Store values, from the App Store genre or the **Entry**'s own, else absent (`src/category.js`). Unknown **Entry** values become `other` and are counted in the run report; an app nothing categorises has none.
 - **app-store-lookup 02** (the last of the spec): an app without screenshots gets the App Store's iPhone ones. An app the store stopped returning keeps them. Estimated 7 to 13 MB more in the publish folder, not measured.
 
+## Built in wave 7, batch 5 (2026-12-28)
+
+Tickets deleted once merged; the behaviour is in [docs/design.md](../docs/design.md).
+
+- **collect-step 05** (the last of the spec): a feed that fails or shrinks too far keeps its **Entries** published and the run goes on; each input's last good read is kept in the **Backend**'s `upstreams.json`.
+- **feed-collector 02**: public feeds in `feeds.json` are read, one **Collector** each. A feed gives up on 403, 429 and 503 after about 5 minutes, and `%40` in GitHub release links is read as `@`. No feed is listed yet, and no real feed host has been asked.
+- **contributing 06** (the last of the spec): `index.json` has `lastRead` per **Source**, and the page says "Not updated since" after 14 days. A **Source** also in the **Aggregate Repo** shows its feed's date; the note was not checked in a browser.
+
 ## Moved out (2026-12-28)
 
 - **BariStore fixes** (merged app fields, source icons, older versions). The specs and GitHub issue texts moved to the maintainer's BariStore fork, in `.scratch/ipa-sources-fixes/` (ignored by git there), because the work happens in that repository. The Store comparison stays in [docs/store-compatibility.md](../docs/store-compatibility.md).
