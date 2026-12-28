@@ -2,9 +2,10 @@
 // "source:check"). Everything is served by a fake fetch, and every test asserts which hosts were asked.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { existsSync, mkdtempSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import fs, { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { syncBuiltinESMExports } from 'node:module';
 import { tmpdir } from 'node:os';
-import { join } from 'node:path';
+import { join, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { main, robotsAllows } from '../src/source-check.js';
 import { fakeClock, fakeFetch } from './helpers/fake-host.js';
@@ -14,6 +15,31 @@ const AGGREGATE = 'https://aggregate.example/repo.json';
 const FEED = 'https://feed.example/apps.json';
 const IPA = Buffer.from('PK\u0003\u0004 the rest of a zip');
 const CACHE = fileURLToPath(new URL('../.cache', import.meta.url));
+
+const WRITERS = ['appendFile', 'copyFile', 'cp', 'createWriteStream', 'mkdir', 'mkdtemp', 'open', 'rename', 'rm', 'writeFile'];
+
+/** Records every write call under .cache/ made by this process. Other test files use that folder too, so its
+ * contents can't be compared. */
+function watchCache(t) {
+  const written = [];
+  for (const api of [fs, fs.promises]) {
+    for (const name of WRITERS.flatMap((n) => [n, `${n}Sync`]).filter((n) => typeof api[n] === 'function')) {
+      const real = api[name];
+      t.mock.method(api, name, (...args) => {
+        const reads = name.startsWith('open') && (args[1] === undefined || args[1] === 'r' || args[1] === 0);
+        const target = String(args[/^(copyFile|cp|rename)/.test(name) ? 1 : 0]);
+        if (!reads && (resolve(target) + sep).startsWith(CACHE + sep)) written.push(`${name} ${target}`);
+        return real.apply(api, args);
+      });
+    }
+  }
+  syncBuiltinESMExports();
+  return () => {
+    t.mock.restoreAll();
+    syncBuiltinESMExports();
+    return written;
+  };
+}
 
 const KAMO = 'https://fastsign.dev/d/tok1/kamohacks/A.ipa';
 const UTM = 'https://github.com/utmapp/UTM/releases/download/v1/UTM.ipa';
@@ -64,7 +90,7 @@ async function check(t, { args = [FEED], doc = feed([app(OWN(1))]), feeds = '{}'
     ...files,
   });
   let report = '';
-  const cacheBefore = existsSync(CACHE) ? readdirSync(CACHE, { recursive: true }).length : null;
+  const cacheWrites = watchCache(t);
   const code = await main(base === undefined ? args : ['--changed', join(dir, 'base.json')], {
     fetch,
     clock: fakeClock(),
@@ -73,7 +99,7 @@ async function check(t, { args = [FEED], doc = feed([app(OWN(1))]), feeds = '{}'
     sourcesPath: join(dir, 'sources.json'),
     configOverrides: { baseURL: BASE, aggregateURL: AGGREGATE },
   });
-  assert.equal(existsSync(CACHE) ? readdirSync(CACHE, { recursive: true }).length : null, cacheBefore, 'wrote under .cache/');
+  assert.deepEqual(cacheWrites(), [], 'wrote under .cache/');
   const hosts = new Set(fetch.requests.map((r) => new URL(r.url).hostname));
   const ipaHosts = Object.keys(ipas).map((url) => new URL(url).hostname);
   const allowed = new Set(['feed.example', 'aggregate.example', 'site.example', ...ipaHosts]);
