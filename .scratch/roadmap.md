@@ -67,7 +67,7 @@ store-fields 01 app tint ─> 02 Source description and tint
 | [leave-aggregate-repo](leave-aggregate-repo/spec.md) | Read both inputs side by side, measure coverage, then switch | feed-collector 02 |
 | [contributing](contributing/spec.md) | Guides, templates, PR tests, **Wanted Lists**, `source:check` for one feed, "Not updated since" | collect-step 02 |
 | [github-collector](github-collector/spec.md) | **Separate project** (`ready-for-human`): a **Bridge** that reads `wanted/github.json` and publishes a feed | nothing (the Wanted Lists are built) |
-| [telegram-bridge](telegram-bridge/spec.md) | **Separate project** (`needs-info`): mirror Telegram channels as a feed | its decisions |
+| [telegram-bridge](telegram-bridge/spec.md) | **Separate project, on hold** (`needs-triage`): mirror Telegram channels as a feed | its decisions |
 | [website-bridge](website-bridge/spec.md) | **Separate project** (`ready-for-human`): read websites without a feed and publish a feed | nothing (the Wanted Lists are built) |
 
 ```
@@ -95,7 +95,7 @@ Everything below has no open blocker. Each item is one agent; check the shared-f
 - collect-step 05 (per-Upstream failures)
 
 **You (the maintainer):**
-- telegram-bridge 01 (`needs-info`): research the four decisions and how fastsign does it.
+- Nothing now. telegram-bridge 01 is on hold (2026-12-28).
 - Later: private-state 08 (rewrite `publish` history), leave-aggregate-repo 04 (switch), moving the three Bridge specs to their own repositories, and the website redesign.
 
 ## Shared files (coordinate parallel agents)

@@ -1,6 +1,8 @@
 # Telegram Bridge: a separate project that mirrors Telegram channels as a feed
 
-Status: needs-info
+Status: needs-triage
+
+On hold (maintainer, 2026-12-28): the four decisions wait.
 
 Written 2026-12-22 (from own-collection part 3). Kept in IPA-sources so it can be copied to its own repository or handed to someone; **nothing here is built in IPA-sources**, whose rules forbid hosting IPAs and running a Telegram client. Since triage on 2026-12-27 it is a project of its own (roadmap decision 6). See IPA-sources' [roadmap](../roadmap.md) for how it fits.
 
