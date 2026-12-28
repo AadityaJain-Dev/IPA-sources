@@ -168,7 +168,7 @@
     "reason": "Personal re-host of other developers' paid games (repo riftysrepo, now rifty600); not the developer's own releases."
   },
   "github-kosthi": {
-    "level": "standard",
+    "level": "unverified",
     "reason": "The GitHub account no longer exists, so who published these releases cannot be checked."
   }
 }
