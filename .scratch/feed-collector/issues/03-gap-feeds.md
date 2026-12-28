@@ -47,3 +47,5 @@ driftywinds is left out: `source:check` refuses a new slug because 3 of its 4 En
 ### 2026-12-28: CyPwn taken out
 
 The pull request's check ran on GitHub Actions, where `ipa.cypwn.xyz` answered 403, so the daily run could not read it either. It answers from the maintainer's network. We don't work around a refusal: CyPwn is not in `feeds.json`, and its builds keep arriving through the **Aggregate Repo**.
+
+A trial without it: 303 new IPA URLs, 114 builds added, nothing removed or replaced. Dates change on 481 builds (478 AppTesters, 3 iTorrent) and names on 71 (8 spelled differently by AppTesters, 63 labelled because another app of the same name arrives).
