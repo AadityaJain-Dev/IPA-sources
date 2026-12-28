@@ -183,7 +183,7 @@ export async function runSeed({ config, stateDir, aggregateFile, fetch = globalT
  * Refuses to start when the site was published before but `stateDir` has no Variant registry.
  * Returns { index, report, run }.
  */
-export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), sourcesFile, trustFile = {}, aggregateFile, deployDir = null, iconsDir = ICONS_DIR, budget = config.ipaReads.maxPerRun, fetch = globalThis.fetch, clock = realClock, stopSignal, hardSignal, log = () => {}, onProgress = () => {}, saveAggregate, recheckHosts = false, now = () => new Date(), factsVersion = FACTS_VERSION, passes = PASSES }) {
+export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), sourcesFile, trustFile = {}, variantOverrides = [], aggregateFile, deployDir = null, iconsDir = ICONS_DIR, budget = config.ipaReads.maxPerRun, fetch = globalThis.fetch, clock = realClock, stopSignal, hardSignal, log = () => {}, onProgress = () => {}, saveAggregate, recheckHosts = false, now = () => new Date(), factsVersion = FACTS_VERSION, passes = PASSES }) {
   const site = join(out, SITE_DIR);
   const registryPath = join(stateDir, REGISTRY_FILE);
   // An empty or wrong state folder would choose every published Variant ID afresh.
@@ -207,7 +207,7 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
   // 2. Sources.
   const sources = loadSources(sourcesFile);
   const trust = loadTrust(trustFile);
-  const overrides = validateOverrides(sources.variantOverrides);
+  const overrides = validateOverrides(variantOverrides);
   // Developer Sources published before are kept, so their Source Files never vanish.
   const knownDevelopers = (previousIndex?.sources ?? []).filter((s) => s.kind === 'developer');
   const { bySlug, unknownOrigins, developers } = classifyEntries(aggregate.apps, sources, { knownDevelopers });

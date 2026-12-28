@@ -33,7 +33,6 @@ const sourcesFile = {
     { slug: 'apptesters', name: 'AppTesters IPA Repo', kind: 'repository', match: [{ github: 'apptesters-org/AppTesters_Repo' }] },
     { slug: 'tubevault', name: 'TubeVault', kind: 'repository', match: [{ host: 'repo.ballermc.com' }] },
   ],
-  variantOverrides: [],
 };
 
 test('loadSources indexes match rules case-insensitively', () => {
@@ -66,6 +65,12 @@ for (const [label, mutate, message] of [
     assert.throws(() => loadSources(file), (error) => error instanceof SourcesError && message.test(error.message));
   });
 }
+
+test('loadSources rejects a variantOverrides key, naming the file the overrides moved to', () => {
+  for (const variantOverrides of [[], [{ source: 'ipavault', split: ['https://a.example/a.ipa'], as: 'Lite' }]]) {
+    assert.throws(() => loadSources({ ...sourcesFile, variantOverrides }), (error) => error instanceof SourcesError && /variant-overrides\.json/.test(error.message));
+  }
+});
 
 test('loadSources accepts each form of iconFrom', () => {
   for (const iconFrom of [
