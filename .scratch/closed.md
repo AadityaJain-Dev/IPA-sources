@@ -10,6 +10,10 @@ Check here before proposing a feature. When a spec or ticket is built or rejecte
 - **Seed merges the publish branch's facts first** (spec and ticket 01), 2026-12-26. `npm run seed` now merges `_state/ipa-facts.jsonl` from `publish` on every run, with a 30 s timeout, and `--no-download` skips it, so a seed never re-reads an IPA that `publish` already has. The behaviour is in [docs/design.md](../docs/design.md) *Local seed run*.
 - **Token monitor** (spec and tickets 01–03), 2026-12-26. An hourly workflow, `token-monitor.yml`, and the `token-check` command log every change of the `<token>` in `fastsign.dev/d/<token>/…` links to `token-log.jsonl` on the `token-log` branch, with a one-byte `GET` on the previous token. The behaviour is in [docs/design.md](../docs/design.md). Deliberately left open, to decide after one or two weeks of log data: whether old tokens stop working, whether a token change should trigger `publish.yml`, and whether stores cache Source Files for longer than the token lives.
 
+## Rejected
+
+- **Matching apps whose bundle ID was changed to the App Store**, 2026-12-28. No ID in an IPA survives every mod. The Aggregate Repo's bundle ID and matching by program name and frameworks would recover about 60 of 1,467 unmatched builds, with some wrong matches. Skipped as too small a gain.
+
 ## Rewritten
 
 - **own-collection, direct-sources, website-scraping and contributed-sources**, 2026-12-22. Written at different times, they repeated one pipeline section three times, designed the Feed **Collector** twice, disagreed on where upstreams are declared, kept old **Entries** two ways and left content decisions open that another had settled. Rewritten into nine specs with small steps, listed in the [roadmap](roadmap.md):

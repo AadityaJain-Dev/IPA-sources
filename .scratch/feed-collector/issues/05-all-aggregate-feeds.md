@@ -21,4 +21,4 @@ Spec: [../spec.md](../spec.md), *Which feeds*
 
 ## Comments
 
-- 2026-12-28: driftywinds is still open from step 03: add it under `ramramzz`, or leave it out.
+- 2026-12-28: driftywinds is left out (maintainer's decision).
