@@ -382,7 +382,7 @@ Consequences, all deliberate:
 
 **Unverified Entries** (IPA not read yet, or its Info.plist not read) are grouped by their **exact** name within the **App**, and their **Variant IDs** are provisional (not pinned). When the IPA is read later, the **Entry** joins its **Fingerprint**'s **Variant**.
 
-Manual overrides in `sources.json` (`variantOverrides`) can merge or split **Variants** for the rare cases the rule gets wrong:
+Manual overrides in `variant-overrides.json` (a list on `main`, edited only by the maintainer) can merge or split **Variants** for the rare cases the rule gets wrong. A missing file means no overrides. An override names a **Source** by its slug, which may be a **Developer Source**. The build stops on a `sources.json` that still has a `variantOverrides` key, so an override is never silently ignored:
 
 - `{ "source": "<slug>", "bundleID": "<real ID>", "merge": ["<Fingerprint>", "<Fingerprint>"] }`: these **Fingerprints** become one **Variant** (it takes the first one's ID).
 - `{ "source": "<slug>", "split": ["<download URL>", …], "as": "<label>" }`: these **Entries** form their own **Variant**.

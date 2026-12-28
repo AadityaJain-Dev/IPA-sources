@@ -80,7 +80,8 @@ The vocabulary is in [GLOSSARY.md](GLOSSARY.md). The reasons behind the big deci
 | Path | What |
 |---|---|
 | `config.json` | Settings: Aggregate Repo URL, `baseURL`, `identifierPrefix`, IPA-reading limits, pass budgets, library ignore list, maker names |
-| `sources.json` | Source mapping, maintained by hand: slug, name, kind, matching rules, Variant overrides |
+| `sources.json` | Source mapping, maintained by hand: slug, name, kind, matching rules |
+| `variant-overrides.json` | Manual merges and splits of [Variants](docs/design.md#variants), maintained by hand |
 | `trust.json` | Trust Level per Source, maintained by hand: `trusted`, `standard` (also when not listed) or `caution` with a one-line reason |
 | `feeds.json` | AltStore feeds added by pull request: Source slug → feed URL, or `"private"`. Not read by the build yet ([rules](docs/design.md#feeds)) |
 | `icons/` | Saved Source pictures, `<slug>.png` or `.jpg`. The build downloads Developer Sources' GitHub avatars itself; a Source without a picture gets a generated tile. Each saved file's origin is in `sources.json` (`iconFrom`) |

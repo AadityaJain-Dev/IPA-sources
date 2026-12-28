@@ -2,7 +2,7 @@
 // Entry point for `npm run build`, `npm run seed` and `npm run seed:upload`.
 import { pathToFileURL, fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
-import { writeFileSync, readFileSync, mkdirSync } from 'node:fs';
+import { writeFileSync, readFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join, resolve, dirname } from 'node:path';
 import { loadConfig, loadBackend } from './config.js';
 import { runBuild, runSeed, progressLine } from './pipeline.js';
@@ -142,7 +142,7 @@ function stoppedMessage(summary) {
 }
 
 const COMMANDS = {
-  async build(args, { out, err, fetch }) {
+  async build(args, { out, err, fetch, root }) {
     const { values } = parseArgs({ args, options: {
       out: { type: 'string', default: 'publish' },
       state: { type: 'string' },
@@ -155,13 +155,15 @@ const COMMANDS = {
     const config = await loadConfig();
     const budget = values.budget === undefined ? config.ipaReads.maxPerRun : Number(values.budget);
     if (!Number.isInteger(budget) || budget < 0) throw new Error('--budget must be a whole number.');
-    const sourcesFile = JSON.parse(readFileSync(join(ROOT, 'sources.json'), 'utf8'));
-    const trustFile = JSON.parse(readFileSync(join(ROOT, 'trust.json'), 'utf8'));
+    const readList = (name) => JSON.parse(readFileSync(join(root, name), 'utf8'));
+    const sourcesFile = readList('sources.json');
+    const trustFile = readList('trust.json');
+    const variantOverrides = existsSync(join(root, 'variant-overrides.json')) ? readList('variant-overrides.json') : [];
     const signals = interruptHandling(err);
     const printer = progressPrinter(err);
     try {
       const result = await runBuild({
-        config, out: resolve(values.out), stateDir: values.state ? resolve(values.state) : undefined, fetch, sourcesFile, trustFile, aggregateFile: values.aggregate, budget, deployDir: join(ROOT, 'deploy'),
+        config, out: resolve(values.out), stateDir: values.state ? resolve(values.state) : undefined, fetch, sourcesFile, trustFile, variantOverrides, aggregateFile: values.aggregate, budget, deployDir: join(ROOT, 'deploy'),
         saveAggregate: values['save-aggregate'], recheckHosts: values['recheck-hosts'], stopSignal: signals.graceful, hardSignal: signals.hard,
         log: printer.log, onProgress: printer.onProgress,
       });
@@ -264,8 +266,9 @@ const COMMANDS = {
 };
 
 /**
- * Runs the CLI and returns the exit code. Tests also give the seed commands `env`, `root` (the folder holding .cache/
- * and .env), `backendURL` (BACKEND_REPO → a local repository), `download` (in place of the merge) and `clock`.
+ * Runs the CLI and returns the exit code. Tests also give `root`: the folder holding sources.json, trust.json and
+ * variant-overrides.json for `build`, and .cache/ and .env for the seed commands. They give the seed commands `env`,
+ * `backendURL` (BACKEND_REPO → a local repository), `download` (in place of the merge) and `clock` too.
  */
 export async function main(argv, { out = console.log, err = console.error, fetch = globalThis.fetch, now = Date.now, env = process.env, root = ROOT, backendURL, download, clock } = {}) {
   const [command, ...rest] = argv;

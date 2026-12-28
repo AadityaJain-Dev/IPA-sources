@@ -39,7 +39,7 @@ The first version of this spec also moved every **Source** to `sources/<slug>.js
 
 | # | Step | Blocked by | Status |
 | --- | --- | --- | --- |
-| 01 | [Move variantOverrides to its own file](issues/01-variant-overrides-file.md) | nothing | ready-for-agent |
+| 01 | Move variantOverrides to its own file | nothing | done 2026-12-28 |
 
 ## Comments
 
