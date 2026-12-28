@@ -89,10 +89,10 @@ contributing 07 Wanted Lists (done) ─┬─> 01 guides (done) ─┬─> 02 so
 Everything below has no open blocker. Each item is one agent; check the shared-files table before running two agents on the same file.
 
 **Agents, Track B first:**
-- source-categories 01 and app-store-lookup 02 (both edit `src/source-file.js`)
+- nothing: what is left of Track B (the website) is on hold
 
 **Agents, Track A, when there is room:**
-- collect-step 04 (merge Upstreams), entry-archive 03 (seed commands carry the Entry archive); both edit `src/pipeline.js`
+- collect-step 05 (per-Upstream failures)
 
 **You (the maintainer):**
 - telegram-bridge 01 (`needs-info`): research the four decisions and how fastsign does it.

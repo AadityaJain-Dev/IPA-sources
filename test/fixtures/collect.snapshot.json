@@ -6,6 +6,19 @@
     },
     "sources": [
       {
+        "slug": "apptesters",
+        "name": "AppTesters",
+        "kind": "repository",
+        "url": "https://example.github.io/ipa-sources/sources/apptesters.json",
+        "apps": 2,
+        "entries": 3,
+        "unverified": 0,
+        "trust": "standard",
+        "trustReason": null,
+        "cautionReason": null,
+        "icon": "icons/apptesters.png"
+      },
+      {
         "slug": "ipavault",
         "name": "@ipavault",
         "kind": "telegram",
@@ -30,19 +43,6 @@
         "trustReason": null,
         "cautionReason": null,
         "icon": "icons/kamohacks.png"
-      },
-      {
-        "slug": "apptesters",
-        "name": "AppTesters",
-        "kind": "repository",
-        "url": "https://example.github.io/ipa-sources/sources/apptesters.json",
-        "apps": 2,
-        "entries": 3,
-        "unverified": 0,
-        "trust": "standard",
-        "trustReason": null,
-        "cautionReason": null,
-        "icon": "icons/apptesters.png"
       },
       {
         "slug": "tubevault",

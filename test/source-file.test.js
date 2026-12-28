@@ -34,10 +34,10 @@ const facts = new Map([
   ok(urlOf('Car Parking'), { bundleID: 'com.olzhas.carparking.multyplayer', version: '4.10.0', buildVersion: '4.10.0', size: 900_000_000, deviceFamilies: ['ipad'] }),
 ]);
 
-function build(slug) {
+function build(slug, { entries = bySlug.get(slug), storeScreenshots } = {}) {
   const source = sources.bySlug.get(slug);
-  const grouped = groupVariants(slug, bySlug.get(slug), { facts, registry: emptyRegistry(), config });
-  return buildSourceFile(source, grouped, { config, facts, iconURL: `${config.baseURL}/icons/${slug}.jpg` });
+  const grouped = groupVariants(slug, entries, { facts, registry: emptyRegistry(), config });
+  return buildSourceFile(source, grouped, { config, facts, iconURL: `${config.baseURL}/icons/${slug}.jpg`, storeScreenshots });
 }
 
 test('top level of a Source File', () => {
@@ -356,4 +356,93 @@ test('a Source File’s description and tint are validated', () => {
   assert.deepEqual(validateSourceFile({ description: ' ' }), ['missing description']);
   assert.deepEqual(validateSourceFile({ description: 'd', tintColor: '#0f8a7e' }), ['bad tintColor']);
   assert.deepEqual(validateSourceFile({ description: 'd', tintColor: 'ff0f8a7e' }), ['bad tintColor']);
+});
+
+// ---- category (.scratch/source-categories) ----------------------------------
+
+const categoryApps = (builds, { genres } = {}) => {
+  const source = sources.bySlug.get('ipavault');
+  const entries = builds.map(({ name, category }, n) => ({ name, category, bundleIdentifier: `c.${name}`, version: '1', versionDate: `2026-01-0${n + 1}`, downloadURL: `https://c/${n}.ipa`, iconURL: 'https://i/x.png' }));
+  const read = new Map(builds.map(({ name, appStore }, n) => ok(`https://c/${n}.ipa`, { bundleID: `c.${name}`, version: '1', buildVersion: String(n), appStore })));
+  const grouped = groupVariants('ipavault', entries, { facts: read, registry: emptyRegistry(), config });
+  const built = buildSourceFile(source, grouped, { config, facts: read, genres });
+  return { ...built, categories: Object.fromEntries(built.file.apps.map((app) => [app.name, app.category])) };
+};
+
+test('category: the Variant\'s own genre, else the App\'s, else the Entry\'s, else none', () => {
+  const genres = new Map([['c.own', { genreId: 6014 }], ['c.app', { genreId: 6005 }]]);
+  const { categories, file, unknownCategories } = categoryApps([
+    { name: 'own', appStore: { genreId: 6008 }, category: 'games' },
+    { name: 'app', appStore: null, category: 'games' },
+    { name: 'entry', category: 'Game' },
+    { name: 'v1', appStore: { genreId: null, genre: null } },
+    { name: 'unknown', category: 'Tweaked' },
+    { name: 'again', category: ' tweaked ' },
+  ], { genres });
+  assert.deepEqual(categories, { own: 'photo-video', app: 'social', entry: 'games', v1: undefined, unknown: 'other', again: 'other' });
+  assert.ok(!('category' in file.apps.find((app) => app.name === 'v1')));
+  assert.deepEqual(unknownCategories, ['tweaked', 'tweaked']);
+});
+
+test('category: an unknown Entry value is not counted when a genre decides', () => {
+  assert.deepEqual(categoryApps([{ name: 'own', appStore: { genreId: 6014 }, category: 'Tweaked' }]).unknownCategories, []);
+});
+
+test('category: an older build of the Variant supplies the genre the newest lacks', () => {
+  const source = sources.bySlug.get('ipavault');
+  const entries = [1, 2].map((n) => ({ name: 'Two', bundleIdentifier: 'c.two', version: String(n), versionDate: `2026-01-0${n}`, downloadURL: `https://c/two${n}.ipa`, iconURL: 'https://i/x.png' }));
+  const read = new Map([1, 2].map((n) => ok(`https://c/two${n}.ipa`, { bundleID: 'c.two', version: String(n), appStore: n === 1 ? { genreId: 6026 } : null })));
+  const grouped = groupVariants('ipavault', entries, { facts: read, registry: emptyRegistry(), config });
+  const { file } = buildSourceFile(source, grouped, { config, facts: read, genres: new Map([['c.two', { genreId: 6014 }]]) });
+  assert.equal(file.apps[0].category, 'developer');
+});
+
+test('validateApp rejects a category that is not one of the eight', () => {
+  const app = build('ipavault').file.apps[0];
+  assert.deepEqual(validateApp({ ...app, category: 'photo-video' }), []);
+  for (const category of ['Photo & Video', 'Games', 6014, '', null]) assert.deepEqual(validateApp({ ...app, category }), ['bad category'], String(category));
+});
+
+// The App Store's screenshots, for an Entry without its own.
+
+const YOUTUBE = 'com.google.ios.youtube';
+const shot = (n) => `https://is1-ssl.mzstatic.com/image/thumb/${n}/392x696bb.png`;
+const youtubeOf = (file) => file.apps.find((app) => app.bundleIdentifier === YOUTUBE);
+const withScreenshots = (screenshots) => bySlug.get('ipavault').map((entry) => ({ ...entry, screenshots }));
+
+test('an Entry without screenshots gets the App Store record\'s iPhone ones, by the IPA\'s bundle ID', () => {
+  const { file, dropped } = build('ipavault', { storeScreenshots: new Map([[YOUTUBE, [shot(1), shot(2)]]]) });
+  const youtube = youtubeOf(file);
+  assert.deepEqual(youtube.screenshots, { iphone: [shot(1), shot(2)] });
+  assert.deepEqual(youtube.screenshotURLs, [shot(1), shot(2)]);
+  assert.deepEqual(validateApp(youtube), []);
+  assert.deepEqual(dropped, build('ipavault').dropped);
+});
+
+test('an Entry\'s own screenshots win over the App Store\'s', () => {
+  const { file } = build('ipavault', { entries: withScreenshots(['https://i/own.png']), storeScreenshots: new Map([[YOUTUBE, [shot(1)]]]) });
+  assert.deepEqual(youtubeOf(file).screenshots, { iphone: ['https://i/own.png'] });
+  assert.deepEqual(youtubeOf(file).screenshotURLs, ['https://i/own.png']);
+});
+
+test('an unverified app gets no screenshots, even when the JSON\'s bundle ID has a record', () => {
+  const entries = bySlug.get('ipavault');
+  const storeScreenshots = new Map(entries.map((entry) => [entry.bundleIdentifier, [shot(1)]]));
+  const source = sources.bySlug.get('ipavault');
+  const grouped = groupVariants('ipavault', entries, { facts: new Map(), registry: emptyRegistry(), config });
+  const { file } = buildSourceFile(source, grouped, { config, facts: new Map(), storeScreenshots, iconURL: null });
+  assert.ok(file.apps.length > 0);
+  for (const app of file.apps) assert.ok(!('screenshots' in app) && !('screenshotURLs' in app), app.name);
+});
+
+test('a record\'s bad URLs are dropped, and at most 10 are written', () => {
+  const urls = ['javascript:alert(1)', 'nope', 7, null, { imageURL: shot(99) }, ...Array.from({ length: 12 }, (_, i) => shot(i))];
+  const { file } = build('ipavault', { storeScreenshots: new Map([[YOUTUBE, urls]]) });
+  const expected = Array.from({ length: 10 }, (_, i) => shot(i));
+  assert.deepEqual(youtubeOf(file).screenshots, { iphone: expected });
+  assert.deepEqual(youtubeOf(file).screenshotURLs, expected);
+  for (const bad of ['nope', ['javascript:alert(1)'], []]) {
+    const app = youtubeOf(build('ipavault', { storeScreenshots: new Map([[YOUTUBE, bad]]) }).file);
+    assert.ok(!('screenshots' in app) && !('screenshotURLs' in app));
+  }
 });

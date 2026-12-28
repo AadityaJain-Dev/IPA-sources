@@ -16,13 +16,13 @@ const isLine = (line) =>
 
 /**
  * The one line for two lines of a Facts key. The newer `lastSeen` wins, with its `entry` and `from`; on the same day
- * `b`'s `entry` wins and `from` holds the inputs of both. `firstSeen` is the earlier one, and `sourceSlug` comes from
- * the line that has it (`a` on the same day).
+ * `b`'s `entry` wins and `from` holds the inputs of both. `firstSeen` is the earlier one, and `sourceSlug` is that of
+ * the line first seen earlier, none if it has none; first seen on the same day, `a`'s, else `b`'s.
  */
 function combine(a, b) {
   const [older, newer] = b.lastSeen >= a.lastSeen ? [a, b] : [b, a];
   const [first, second] = b.firstSeen < a.firstSeen ? [b, a] : [a, b];
-  const sourceSlug = first.sourceSlug ?? second.sourceSlug;
+  const sourceSlug = first.firstSeen === second.firstSeen ? first.sourceSlug ?? second.sourceSlug : first.sourceSlug;
   return {
     key: newer.key,
     entry: newer.entry,
@@ -77,6 +77,12 @@ export function readArchive(path) {
   return lines;
 }
 
+/** The Entries of the lines in `lines` whose Facts key none of `entries` has, in Facts key order. */
+export function unlistedEntries(lines, entries) {
+  const listed = new Set(entries.filter(hasURL).map((entry) => factsKey(urlOf(entry))));
+  return [...lines.keys()].filter((key) => !listed.has(key)).sort().map((key) => lines.get(key).entry);
+}
+
 /**
  * Opens the archive folder `path`: `lines` is a Map by Facts key, `add` records that an input listed an Entry on a
  * day and appends the line immediately, `compact` rewrites the files whose lines changed, sorted by Facts key.
@@ -86,10 +92,11 @@ export function openArchive(path) {
   endLastLines(path);
   const lines = readArchive(path);
   /** Puts one listing of an Entry into `lines`; returns its Facts key. */
-  const note = (entry, { input, position, date, sourceSlug }) => {
+  const note = (entry, { input, position, date, sourceSlug, from = { [input]: position } }) => {
     const key = factsKey(urlOf(entry));
     const day = new Date(date).toISOString().slice(0, 10);
-    addLine(lines, { key, entry, firstSeen: day, lastSeen: day, from: { [input]: position }, ...(sourceSlug !== undefined && { sourceSlug }) });
+    // Set only when the line is new: an Entry never moves to a feed's Source later.
+    addLine(lines, { key, entry, firstSeen: day, lastSeen: day, from, ...(sourceSlug !== undefined && !lines.has(key) && { sourceSlug }) });
     return key;
   };
   const compact = () => writeShards(path, lines);
@@ -110,15 +117,18 @@ export function openArchive(path) {
     /**
      * Records everything one input lists on `date`: the first Entry of each Facts key, at its position in `entries`, so
      * that of two Entries with one download URL the archive keeps the one that wins a tie today. Writes each file once,
-     * compacted, and returns the Entries of the lines this listing does not hold, in Facts key order.
+     * compacted, and returns the Entries of the lines this listing does not hold, in Facts key order. For a list merged
+     * from several inputs, `listings` (src/collect.js) gives each key's `from` and `sourceSlug` instead of `input`.
      */
-    recordListing(entries, { input, date }) {
+    recordListing(entries, { input, date, listings }) {
       const listed = new Set();
       entries.forEach((entry, position) => {
-        if (hasURL(entry) && !listed.has(factsKey(urlOf(entry)))) listed.add(note(entry, { input, position, date }));
+        if (!hasURL(entry)) return;
+        const key = factsKey(urlOf(entry));
+        if (!listed.has(key)) listed.add(note(entry, { input, position, date, ...listings?.get(key) }));
       });
       compact();
-      return [...lines.keys()].filter((key) => !listed.has(key)).sort().map((key) => lines.get(key).entry);
+      return unlistedEntries(lines, entries);
     },
     compact,
   };

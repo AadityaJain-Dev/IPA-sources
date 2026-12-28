@@ -8,9 +8,9 @@ import { collect } from './collect.js';
 import { publishIcons } from './icons.js';
 import { refreshAvatars, AVATARS_DIR } from './avatars.js';
 import { loadTrust } from './trust.js';
-import { loadSources, classifyEntries, orderedSources } from './sources.js';
-import { openArchive, readArchive, ENTRY_ARCHIVE_DIR } from './entry-archive.js';
-import { openFactsStore, markAndPrune, restoreArchived, factsVersionOf, STATUS, FACTS_VERSION, FACTS_DIR, ARCHIVE_DIR } from './facts-store.js';
+import { loadSources, classifyEntries, orderedSources, feedSources } from './sources.js';
+import { openArchive, readArchive, unlistedEntries, ENTRY_ARCHIVE_DIR } from './entry-archive.js';
+import { openFactsStore, factsKey, markAndPrune, restoreArchived, factsVersionOf, STATUS, FACTS_VERSION, FACTS_DIR, ARCHIVE_DIR } from './facts-store.js';
 import { createIpaReader } from './ipa-reader.js';
 import { inspect, realClock, hostKey } from './inspector.js';
 import { createHostRules } from './polite-fetch.js';
@@ -24,6 +24,7 @@ import { lookUpApps, APP_STORE_FILE } from './app-store.js';
 import { loadHostState, saveHostState, internetCheck, HOSTS_FILE } from './host-state.js';
 import { loadRegistry, saveRegistry, groupVariants, validateOverrides, resolveEntry } from './variants.js';
 import { buildSourceFile, cleanURL } from './source-file.js';
+import { genresByBundleID } from './category.js';
 import { buildIndex, renderReport } from './site.js';
 import { writePage } from './page/write.js';
 import { inPart, partName } from './seed-part.js';
@@ -193,7 +194,9 @@ export async function runSeed({ config, stateDir, aggregateFile, fetch = globalT
   if (saveAggregate) saveRawAggregate(saveAggregate, collected.results);
   const store = openFactsStore(join(stateDir, FACTS_DIR), { log });
   const readIpa = createIpaReader({ fetch, userAgent: config.ipaReads.userAgent, timeoutMs: config.ipaReads.timeoutMs, signal: hardSignal });
-  const urls = ipaURLs(includedEntries(collected.entries, config.excludedOrigins));
+  // Every Entry the Entry archive holds is inspected too, as in runBuild. The seed only reads the archive.
+  const unlisted = unlistedEntries(readArchive(join(stateDir, ENTRY_ARCHIVE_DIR)), collected.entries);
+  const urls = ipaURLs(includedEntries([...collected.entries, ...unlisted], config.excludedOrigins));
   restoreArchived(store, openFactsStore(join(stateDir, ARCHIVE_DIR), { log }), urls);
   const progress = part ? (p) => onProgress({ ...p, part }) : onProgress;
   // The whole list goes in even for a part: the passes find their keys in the facts of every IPA.
@@ -208,7 +211,7 @@ export async function runSeed({ config, stateDir, aggregateFile, fetch = globalT
  * Refuses to start when the site was published before but `stateDir` has no Variant registry.
  * Returns { index, report, run }.
  */
-export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), sourcesFile, trustFile = {}, variantOverrides = [], aggregateFile, deployDir = null, iconsDir = ICONS_DIR, budget = config.ipaReads.maxPerRun, fetch = globalThis.fetch, clock = realClock, stopSignal, hardSignal, log = () => {}, onProgress = () => {}, saveAggregate, recheckHosts = false, now = () => new Date(), factsVersion = FACTS_VERSION, passes = PASSES }) {
+export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), sourcesFile, trustFile = {}, variantOverrides = [], aggregateFile, deployDir = null, iconsDir = ICONS_DIR, budget = config.ipaReads.maxPerRun, fetch = globalThis.fetch, clock = realClock, stopSignal, hardSignal, log = () => {}, onProgress = () => {}, saveAggregate, recheckHosts = false, now = () => new Date(), factsVersion = FACTS_VERSION, passes = PASSES, feeds = [], collectors }) {
   const site = join(out, SITE_DIR);
   const registryPath = join(stateDir, REGISTRY_FILE);
   // An empty or wrong state folder would choose every published Variant ID afresh.
@@ -222,9 +225,9 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
   const previousIndex = existsSync(previousIndexPath) ? JSON.parse(readFileSync(previousIndexPath, 'utf8')) : null;
   const previousEntryCount = previousIndex?.aggregate?.entries ?? null;
   const hosts = openHostState(stateDir, recheckHosts);
-  const collected = await collect([aggregateCollector({ previousEntryCount })], collectContext({ stateDir, config, fetch, hostState: hosts.hostState, clock, log, aggregateFile }));
+  const collected = await collect(collectors ?? [aggregateCollector({ previousEntryCount })], collectContext({ stateDir, config, fetch, hostState: hosts.hostState, clock, log, aggregateFile }));
   // index.json and the report count what repo.json itself holds.
-  const entryCount = collected.entries.length;
+  const entryCount = collected.results.find((result) => result.input === 'aggregate')?.entries.length ?? 0;
   if (saveAggregate) saveRawAggregate(saveAggregate, collected.results);
 
   // 2. Sources.
@@ -237,7 +240,7 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
   // 3. The Entry archive: every Entry ever listed is kept, and today's ones join it as they came. Today's go on in
   // repo.json's order and the ones no input lists any more after them, so ties between builds resolve as before.
   const entryArchive = openArchive(join(stateDir, ENTRY_ARCHIVE_DIR));
-  const unlisted = entryArchive.recordListing(collected.entries, { input: 'aggregate', date: now() });
+  const unlisted = entryArchive.recordListing(collected.entries, { date: now(), listings: collected.listings });
   // Both are cleaned with today's rules, and lose the excluded origins.
   const listed = cleanAggregate({ apps: collected.entries }, config).apps;
   const archiveOnly = cleanAggregate({ apps: unlisted }, config).apps;
@@ -260,18 +263,22 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
   const pruned = { ...markAndPrune(store.facts, knownURLs, { now: now().getTime(), pruneAfterDays, archive: factsArchive }), restored, pruneAfterDays };
   store.compact();
 
-  // The App Store's details of each real bundle ID the IPAs hold. Kept in the state only; a failed lookup never
-  // stops the run.
+  // The App Store's details of each real bundle ID the IPAs hold, kept in the state. Only the genre (as a category)
+  // and the screenshots are published. A failed lookup never stops the run.
   const appStorePath = join(stateDir, APP_STORE_FILE);
   const bundleIDs = knownURLs.map((url) => store.facts.get(url)?.bundleID).filter(Boolean);
   const lookup = await lookUpApps({ records: readPassStore(appStorePath), bundleIDs, config, fetch, clock, now, stopSignal, hardSignal, log });
   if (lookup.records.size) writePassStore(appStorePath, lookup.records);
+  const storeScreenshots = new Map([...lookup.records].filter(([, record]) => record.status === 'ok').map(([bundleID, record]) => [bundleID, record.screenshotUrls]));
   if (stopSignal?.aborted) return { interrupted: true, inspection };
 
   // What is published: every listed Entry, and each one only the archive has while its IPA is not unreadable.
   const kept = archiveOnly.filter((entry) => resolveEntry(entry, store.facts).status !== STATUS.UNREADABLE);
   const keptURLs = new Set(kept.map((entry) => cleanURL(entry.downloadURL ?? entry.versions?.[0]?.downloadURL)));
-  const { bySlug, unknownOrigins, developers } = classifyEntries([...listed, ...kept], sources, { knownDevelopers });
+  const sourceSlugOf = (entry) => entryArchive.lines.get(factsKey(entry.downloadURL ?? entry.versions?.[0]?.downloadURL))?.sourceSlug;
+  const { bySlug, unknownOrigins, unknownFeeds, developers } = classifyEntries([...listed, ...kept], sources, { knownDevelopers, sourceSlugOf, feedSlugs: new Set(feeds.map((feed) => feed.slug)) });
+  const publishedNames = new Map((previousIndex?.sources ?? []).map((s) => [s.slug, s.name]));
+  const fed = feedSources(feeds, sources, { results: collected.results, previousNames: publishedNames });
 
   // 5. Variants and Source Files. The site lives in `site/`; copies left at the root by older builds go.
   for (const name of LEGACY_SITE_FILES) rmSync(join(out, name), { recursive: true, force: true });
@@ -279,7 +286,7 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
   rmSync(join(site, 'sources'), { recursive: true, force: true });
   mkdirSync(join(site, 'sources'), { recursive: true });
   const avatars = await refreshAvatars([...developers.values()], { dir: join(stateDir, AVATARS_DIR), fetch, userAgent: config.ipaReads.userAgent, delayMs: config.ipaReads.delayMs, clock, now, stopSignal, log });
-  const icons = publishIcons(new Map([...sources.bySlug, ...developers]), { iconsDir, site, baseURL: config.baseURL, avatars });
+  const icons = publishIcons(new Map([...sources.bySlug, ...fed, ...developers]), { iconsDir, site, baseURL: config.baseURL, avatars });
   const appIcons = openAppIcons({ stateDir, site, baseURL: config.baseURL });
   let ownIconApps = 0;
   // What the Facts Summary shows from the passes, as far as they have read. The other stores are only kept.
@@ -291,13 +298,22 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
   const dropped = [];
   const publishedApps = [];
   const fromArchive = [];
-  for (const source of orderedSources(sources, developers)) {
+  const emptyFeeds = [];
+  const unknownCategories = new Map();
+  const genres = genresByBundleID([...listed, ...kept], store.facts, lookup.records);
+  for (const source of orderedSources(sources, developers, fed)) {
     const { slug } = source;
     const entries = bySlug.get(slug) ?? [];
+    if (fed.has(slug) && !entries.length) {
+      emptyFeeds.push(slug);
+      // Nothing to publish yet; a Source File already published stays.
+      if (!publishedNames.has(slug)) continue;
+    }
     const grouped = groupVariants(slug, entries, { facts: store.facts, registry, config, overrides });
     newVariants.push(...grouped.newVariants);
     grouped.unknownLibraries.forEach((name) => unknownLibraries.add(name));
-    const { file, stats, dropped: left, ownIcons, published } = buildSourceFile(source, grouped, { config, facts: store.facts, iconURL: icons.get(slug)?.url, iconTint: icons.get(slug)?.tint, appIcon: appIcons.urlFor, appTint: appIcons.tintFor, passStores });
+    const { file, stats, dropped: left, ownIcons, published, unknownCategories: unknown } = buildSourceFile(source, grouped, { config, facts: store.facts, iconURL: icons.get(slug)?.url, iconTint: icons.get(slug)?.tint, appIcon: appIcons.urlFor, appTint: appIcons.tintFor, passStores, genres, storeScreenshots });
+    for (const value of unknown) unknownCategories.set(value, (unknownCategories.get(value) ?? 0) + 1);
     appIcons.publish(ownIcons);
     ownIconApps += ownIcons.length;
     const archived = file.apps.flatMap((app) => app.versions).filter((version) => keptURLs.has(version.downloadURL)).length;
@@ -325,6 +341,8 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
     sharedBundleIDs: countSharedBundleIDs(publishedApps),
     unclassified: bySlug.get('unclassified')?.length ?? 0,
     fromArchive,
+    emptyFeeds,
+    unknownFeeds: [...unknownFeeds],
     developerSources: {
       total: developers.size,
       added: [...developers.values()].filter((d) => !knownDevelopers.some((k) => k.slug === d.slug)).map((d) => d.name).sort((a, b) => a.localeCompare(b)),
@@ -337,6 +355,7 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
     unknownLibraries: [...unknownLibraries].sort(),
     newVariants,
     dropped,
+    unknownCategories: [...unknownCategories].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])),
     unknownTrustSlugs: trust.unknownSlugs(records.map((r) => r.slug)),
     repoSizeBytes: folderSize(out),
   };
@@ -367,7 +386,7 @@ export function factTotals(facts, urls, { factsVersion = FACTS_VERSION } = {}) {
   return totals;
 }
 
-/** URLs in the Aggregate Repo that the facts store has never attempted. */
+/** IPA URLs of `entries` that the facts store has never attempted. */
 export function neverAttempted(entries, facts) {
   return ipaURLs(entries).filter((url) => !facts.has(url));
 }

@@ -274,24 +274,52 @@ test('upload merges the facts into the Backend and moves nothing else', async ()
   assert.equal(backend.head(), head);
 });
 
-test('upload and download carry the Entry archive, keeping the lines of both sides', async () => {
-  const archived = (dir, url, date) => openArchive(join(dir, ENTRY_ARCHIVE_DIR)).add({ downloadURL: url }, { input: 'aggregate', position: 0, date });
+test('upload and download carry the Entry archive: the union, with the newer lastSeen per key', async () => {
+  const archived = (dir, date, ...urls) => {
+    const archive = openArchive(join(dir, ENTRY_ARCHIVE_DIR));
+    urls.forEach((url, position) => archive.add({ downloadURL: url }, { input: 'aggregate', position, date }));
+  };
+  const lineMap = (dir) => new Map([...openArchive(join(dir, ENTRY_ARCHIVE_DIR)).lines].sort(([a], [b]) => (a < b ? -1 : 1)));
   const written = temp('seed-entries-');
-  archived(written, 'https://a/backend.ipa', '2026-12-20');
+  archived(written, '2026-12-20', 'https://a/backend.ipa', 'https://a/newer-here.ipa');
+  archived(written, '2026-12-24', 'https://fastsign.dev/d/NEW/1.ipa');
   const backend = createBackend({ records: [ok('https://a/1.ipa', '2026-12-22')] });
   const shards = readdirSync(join(written, ENTRY_ARCHIVE_DIR));
   backend.commit(Object.fromEntries(shards.map((name) => [`${ENTRY_ARCHIVE_DIR}/${name}`, readFileSync(join(written, ENTRY_ARCHIVE_DIR, name), 'utf8')])));
 
   const place = project({ local: [ok('https://a/1.ipa', '2026-12-25')] });
-  archived(place.stateDir, 'https://a/local.ipa', '2026-12-21');
-  const uploaded = await run(['seed-upload'], place, backend);
+  archived(place.stateDir, '2026-12-21', 'https://a/local.ipa', 'https://fastsign.dev/d/OLD/1.ipa');
+  archived(place.stateDir, '2026-12-23', 'https://a/newer-here.ipa');
+  // The local archive holds Entries whose IPAs this seed never tried.
+  const uploaded = await run(['seed-upload', '--force'], place, backend);
   assert.equal(uploaded.code, 0, uploaded.text);
 
   const other = project();
   const downloaded = await run(['seed-download'], other, backend);
   assert.equal(downloaded.code, 0, downloaded.text);
-  const keys = [...openArchive(join(other.stateDir, ENTRY_ARCHIVE_DIR)).lines.keys()].sort();
-  assert.deepEqual(keys, ['https://a/backend.ipa', 'https://a/local.ipa']);
+  const lines = lineMap(other.stateDir);
+  assert.deepEqual([...lines.keys()], ['https://a/backend.ipa', 'https://a/local.ipa', 'https://a/newer-here.ipa', 'https://fastsign.dev/d/*/1.ipa']);
+  assert.equal(lines.get('https://a/newer-here.ipa').lastSeen, '2026-12-23', 'the newer local line');
+  assert.equal(lines.get('https://a/newer-here.ipa').firstSeen, '2026-12-20');
+  assert.equal(lines.get('https://fastsign.dev/d/*/1.ipa').entry.downloadURL, 'https://fastsign.dev/d/NEW/1.ipa', 'the newer Backend line');
+
+  // The computer that uploaded ends up with the same archive as the fresh clone.
+  assert.equal((await run(['seed-download'], place, backend)).code, 0);
+  assert.deepEqual(lineMap(place.stateDir), lines);
+});
+
+test('upload refuses while an archived Entry\'s IPA was never attempted, unless its origin is excluded', async () => {
+  const backend = createBackend();
+  const place = project({ local: [ok('https://a/1.ipa', '2026-12-25')], entries: ['https://a/1.ipa'] });
+  const archive = openArchive(join(place.stateDir, ENTRY_ARCHIVE_DIR));
+  const listed = { input: 'aggregate', position: 0, date: '2026-12-20' };
+  archive.add({ downloadURL: 'https://a/1.ipa' }, listed);
+  const { excludedOrigins } = JSON.parse(readFileSync(new URL('../../config.json', import.meta.url), 'utf8'));
+  if (excludedOrigins.length) archive.add({ downloadURL: `https://${excludedOrigins[0].replace(/^host:/, '')}/x.ipa` }, listed);
+  archive.add({ downloadURL: 'https://a/dropped.ipa' }, listed);
+  const refused = await run(['seed-upload'], place, backend);
+  assert.equal(refused.code, 1);
+  assert.match(refused.text, /1 IPAs were never attempted/);
 });
 
 test('upload refuses a Backend that has no variants.json', async () => {

@@ -70,7 +70,7 @@ This is the cheapest safety step on the roadmap, and it needs nothing else.
 | --- | --- | --- | --- |
 | 01 | The archive file and its merge rules | nothing | done 2026-12-27 ([closed](../closed.md)) |
 | 02 | Build, inspect and prune from the archive | 01 | done 2026-12-28 |
-| 03 | [The archive in the seed commands](issues/03-archive-seed-commands.md) | 02, private-state/05 | ready-for-agent |
+| 03 | The archive in the seed commands | 02, private-state/05 | done 2026-12-28 |
 
 ## Comments
 

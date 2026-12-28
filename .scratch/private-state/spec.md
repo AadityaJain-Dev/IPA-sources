@@ -40,7 +40,7 @@ The code stays public, so people can see what the site does and trust it. The in
   | `bridges.json` | the maintainer, by hand | theirs wins (the build never writes it) | download only, so a local seed reads private feeds; never uploaded |
   | pass stores (ipa-reread/12, done) | build, seed | union by key, newer `checkedAt` wins | yes |
   | `ipa-facts-archive/` (step 07, 16 files like the store) | build | by record, `pickRecord` | yes |
-  | `entries.jsonl` ([entry-archive/03](../entry-archive/issues/03-archive-seed-commands.md)) | build | as that spec says | yes |
+  | `entry-archive/` ([entry-archive](../entry-archive/spec.md) step 03) | build | as that spec says | yes |
 
   "Ours wins" means the writer that is pushing keeps its copy. `hosts.json` and avatars describe the network Actions runs on, so a local seed never uploads or downloads them (roadmap decision 10).
 - **`bridges.json`** maps a **Source** slug to the URL of a feed shared privately (roadmap decision 2). The maintainer edits it in the **Backend**. The build reads it ([feed-collector/04](../feed-collector/issues/04-private-feeds.md)). Its URLs are never logged, never in the run report or artifact, and never copied to `publish`.

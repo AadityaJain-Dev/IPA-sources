@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readdir, readFile } from 'node:fs/promises';
-import { downloadOrigin, loadSources, classifyEntries, orderedSources, developerSlug, SourcesError, UNCLASSIFIED } from '../src/sources.js';
+import { downloadOrigin, loadSources, classifyEntries, orderedSources, feedSources, developerSlug, SourcesError, UNCLASSIFIED } from '../src/sources.js';
 import { slugify } from '../src/text.js';
 
 const fixture = JSON.parse(await readFile(new URL('./fixtures/repo.json', import.meta.url), 'utf8'));
@@ -179,7 +179,7 @@ test('developerSlug and orderedSources', () => {
   assert.equal(developerSlug('--'), null);
   const sources = loadSources(sourcesFile);
   const { developers } = classifyEntries([gh('zeta', 'a', 'zeta'), gh('alpha', 'a', 'Alpha')], sources);
-  assert.deepEqual(orderedSources(sources, developers).map((s) => s.slug), ['ipavault', 'apptesters', 'tubevault', 'github-alpha', 'github-zeta', 'unclassified']);
+  assert.deepEqual(orderedSources(sources, developers).map((s) => s.slug), ['apptesters', 'ipavault', 'tubevault', 'github-alpha', 'github-zeta', 'unclassified']);
 });
 
 test('Entries with an unreadable download link go to Unclassified under origin "invalid"', () => {
@@ -196,10 +196,53 @@ test('the committed sources.json is valid', async () => {
 
 test('every saved icon belongs to a Source with an iconFrom, and every iconFrom has one saved icon', async () => {
   const { sources } = JSON.parse(await readFile(new URL('../sources.json', import.meta.url), 'utf8'));
-  const saved = await readdir(new URL('../icons/', import.meta.url));
+  // A Source named only by a public feed takes its iconFrom from feeds.json, and may not have a saved icon yet.
+  const feeds = JSON.parse(await readFile(new URL('../feeds.json', import.meta.url), 'utf8'));
+  const fed = new Set(Object.keys(feeds).filter((slug) => feeds[slug] !== 'private' && !sources.some((source) => source.slug === slug)));
+  const saved = (await readdir(new URL('../icons/', import.meta.url))).filter((file) => !fed.has(file.replace(/\.(png|jpg)$/, '')));
   // Only <slug>.png and <slug>.jpg are published, so any other file name is left over in this comparison.
   assert.deepEqual(
     saved.map((file) => file.replace(/\.(png|jpg)$/, '')).sort(),
     sources.filter((source) => source.iconFrom).map((source) => source.slug).sort(),
   );
+});
+
+test('sourceSlug comes after the Source rules and the Developer Sources, before Unclassified', () => {
+  const at = (downloadURL, slug) => ({ downloadURL, slug });
+  const entries = [
+    at('https://fastsign.dev/d/1/ipavault/a.ipa', 'bridge'),
+    at('https://github.com/someone/app/releases/download/1/a.ipa', 'bridge'),
+    at('https://bridge.example/a.ipa', 'bridge'),
+    at('https://gone.example/a.ipa', 'gone'),
+    at('https://plain.example/a.ipa'),
+  ];
+  const { bySlug, unknownFeeds } = classifyEntries(entries, loadSources(sourcesFile), { sourceSlugOf: (e) => e.slug, feedSlugs: new Set(['bridge']) });
+  assert.deepEqual([...bySlug].map(([slug, list]) => [slug, list.length]), [['ipavault', 1], ['github-someone', 1], ['bridge', 1], ['unclassified', 2]]);
+  assert.deepEqual([...unknownFeeds], [['gone', 1]]);
+});
+
+test('feeds name the Sources sources.json does not have', () => {
+  const sources = loadSources(sourcesFile);
+  const feeds = [
+    { slug: 'apptesters', url: 'https://apps.example/feed.json', known: true },
+    { slug: 'named', url: 'https://named.example/feed.json', known: false },
+    { slug: 'quiet', private: true, known: false },
+  ];
+  const results = [
+    { input: 'feed:named', meta: { name: ' Named\nFeed ', website: 'https://named.example/' } },
+    { input: 'feed:quiet', meta: { name: null, website: 'javascript:alert(1)' } },
+  ];
+  assert.deepEqual([...feedSources(feeds, sources, { results })], [
+    ['named', { slug: 'named', name: 'Named Feed', kind: 'repository', match: [], website: 'https://named.example/', iconFrom: { catalog: 'https://named.example/feed.json' } }],
+    ['quiet', { slug: 'quiet', name: 'quiet', kind: 'repository', match: [] }],
+  ]);
+  // A feed that gave no name this run keeps the one published before.
+  assert.equal(feedSources(feeds, sources, { previousNames: new Map([['quiet', 'Quiet Apps']]) }).get('quiet').name, 'Quiet Apps');
+});
+
+test('named Sources from sources.json and feeds.json are sorted by slug together', () => {
+  const sources = loadSources(sourcesFile);
+  const fed = feedSources([{ slug: 'bravo', private: true }, { slug: 'zulu', private: true }], sources);
+  const slugs = orderedSources(sources, new Map(), fed).map((s) => s.slug);
+  assert.deepEqual(slugs, ['apptesters', 'bravo', 'ipavault', 'tubevault', 'zulu', 'unclassified']);
 });

@@ -92,6 +92,8 @@ export function renderReport(run) {
     const bySource = run.fromArchive.map((row) => `${escapeMarkdown(row.slug)} ${row.count}`).join(', ');
     lines.push(`- Entries published only from the archive (no input lists them today): ${total}${total ? ` (${bySource})` : ''}`);
   }
+  if (run.emptyFeeds?.length) lines.push(`- Feeds with no Entries: ${run.emptyFeeds.map(escapeMarkdown).join(', ')}`);
+  if (run.unknownFeeds?.length) lines.push(`- Entries of feeds no longer in feeds.json (now Unclassified): ${run.unknownFeeds.map(([slug, n]) => `${escapeMarkdown(slug)} ${n}`).join(', ')}`);
   if (run.developerSources) {
     const { total, added } = run.developerSources;
     lines.push(`- Developer Sources: ${total}${added.length ? `, new this run: ${added.map(escapeMarkdown).join(', ')}` : ''}`);
@@ -133,6 +135,7 @@ export function renderReport(run) {
     lines.push(...top.map((row) => `- \`${String(row.bundleID).replace(/`/g, '').replace(/\s+/g, ' ')}\`: ${row.sources} Source Files, ${row.fingerprints} Fingerprints`), '');
   }
   lines.push('## Unknown Download Origins', '', list(run.unknownOrigins ?? [], ([origin, n]) => `${escapeMarkdown(origin)}: ${n}`));
+  lines.push('## Unknown Entry categories (published as other)', '', list(run.unknownCategories ?? [], ([value, n]) => `${escapeMarkdown(value)}: ${n}`));
   lines.push('## Library names not seen before', '', list(run.unknownLibraries ?? [], (name) => `\`${String(name).replace(/`/g, '')}\``, 100));
   lines.push('## New Variants', '', list(run.newVariants ?? [], (v) => `${escapeMarkdown(v.source)}: ${escapeMarkdown(v.name)} → \`${v.id}\` (Fingerprint \`${String(v.fingerprint).replace(/`/g, '')}\`)`, 100));
   lines.push('## Apps or versions left out by validation', '', list(run.dropped ?? [], (d) => `${escapeMarkdown(d.source)}: ${escapeMarkdown(d.name)}${d.versionsOnly ? ' (some versions)' : ''}: ${escapeMarkdown(d.problems.join('; '))}`));
