@@ -1,6 +1,6 @@
 # 01: Make the four decisions
 
-Status: needs-info
+Status: needs-triage
 Blocked by: nothing
 
 Spec: [../spec.md](../spec.md)
@@ -15,3 +15,5 @@ The maintainer researches this one.
 - The account owner, the host and the MTProto approach are named in the spec, or the spec says an existing service makes this project unnecessary.
 
 ## Comments
+
+On hold (maintainer, 2026-12-28): the four decisions wait.

@@ -4,7 +4,8 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync, readdirSync, statSy
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { aggregateCollector, cleanAggregate, includedEntries } from './aggregate.js';
-import { collect } from './collect.js';
+import { feedCollectors } from './feed-collector.js';
+import { collect, readUpstreams, writeUpstreams, UPSTREAMS_FILE } from './collect.js';
 import { publishIcons } from './icons.js';
 import { refreshAvatars, AVATARS_DIR } from './avatars.js';
 import { loadTrust } from './trust.js';
@@ -188,7 +189,7 @@ export function progressLine(p) {
  * that part.
  * Returns the inspection summary.
  */
-export async function runSeed({ config, stateDir, aggregateFile, fetch = globalThis.fetch, clock = realClock, stopSignal, hardSignal, log = () => {}, onProgress = () => {}, saveAggregate, recheckHosts = false, factsVersion = FACTS_VERSION, passes = PASSES, part, collectors = [aggregateCollector()] }) {
+export async function runSeed({ config, stateDir, aggregateFile, fetch = globalThis.fetch, clock = realClock, stopSignal, hardSignal, log = () => {}, onProgress = () => {}, saveAggregate, recheckHosts = false, factsVersion = FACTS_VERSION, passes = PASSES, part, feeds = [], collectors = [aggregateCollector(), ...feedCollectors(feeds)] }) {
   const hosts = openHostState(stateDir, recheckHosts);
   const collected = await collect(collectors, collectContext({ stateDir, config, fetch, hostState: hosts.hostState, clock, log, aggregateFile }));
   if (saveAggregate) saveRawAggregate(saveAggregate, collected.results);
@@ -203,6 +204,22 @@ export async function runSeed({ config, stateDir, aggregateFile, fetch = globalT
   const inspection = await inspectAndRunPasses(urls, { stateDir, config, fetch, hosts, store, readIpa, passes, unlimited: true, budget: Infinity, upgrade: true, factsVersion, part, stopSignal, clock, log, onProgress: progress });
   const own = urls.filter((url) => inPart(url, part));
   return { ...inspection, ...(part && { part }), totals: factTotals(store.facts, own, { factsVersion }) };
+}
+
+/**
+ * The newest last good read (upstreams.json) of the feeds that list any of `entries`, by the Entry archive's `from`;
+ * null when none of `feedSlugs` does.
+ */
+function newestRead(entries, { lines, upstreams, feedSlugs }) {
+  let newest = null;
+  for (const entry of entries) {
+    const url = entry.downloadURL ?? entry.versions?.[0]?.downloadURL;
+    for (const input of Object.keys((url && lines.get(factsKey(url))?.from) || {})) {
+      const date = input.startsWith('feed:') && feedSlugs.has(input.slice(5)) ? upstreams[input]?.lastGoodRead : undefined;
+      if (date && (!newest || date > newest)) newest = date;
+    }
+  }
+  return newest;
 }
 
 /**
@@ -225,7 +242,8 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
   const previousIndex = existsSync(previousIndexPath) ? JSON.parse(readFileSync(previousIndexPath, 'utf8')) : null;
   const previousEntryCount = previousIndex?.aggregate?.entries ?? null;
   const hosts = openHostState(stateDir, recheckHosts);
-  const collected = await collect(collectors ?? [aggregateCollector({ previousEntryCount })], collectContext({ stateDir, config, fetch, hostState: hosts.hostState, clock, log, aggregateFile }));
+  const upstreamsPath = join(stateDir, UPSTREAMS_FILE);
+  const collected = await collect(collectors ?? [aggregateCollector({ previousEntryCount }), ...feedCollectors(feeds)], collectContext({ stateDir, config, fetch, hostState: hosts.hostState, clock, log, aggregateFile }), { saved: readUpstreams(upstreamsPath), date: now().toISOString().slice(0, 10) });
   // index.json and the report count what repo.json itself holds.
   const entryCount = collected.results.find((result) => result.input === 'aggregate')?.entries.length ?? 0;
   if (saveAggregate) saveRawAggregate(saveAggregate, collected.results);
@@ -240,7 +258,9 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
   // 3. The Entry archive: every Entry ever listed is kept, and today's ones join it as they came. Today's go on in
   // repo.json's order and the ones no input lists any more after them, so ties between builds resolve as before.
   const entryArchive = openArchive(join(stateDir, ENTRY_ARCHIVE_DIR));
-  const unlisted = entryArchive.recordListing(collected.entries, { date: now(), listings: collected.listings });
+  const unlisted = entryArchive.recordListing(collected.entries, { date: now(), listings: collected.listings, unread: collected.failed.map((f) => f.input) });
+  // Saved with the archive, so that a good read is never recorded without its Entries.
+  writeUpstreams(upstreamsPath, collected.upstreams);
   // Both are cleaned with today's rules, and lose the excluded origins.
   const listed = cleanAggregate({ apps: collected.entries }, config).apps;
   const archiveOnly = cleanAggregate({ apps: unlisted }, config).apps;
@@ -276,9 +296,14 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
   const kept = archiveOnly.filter((entry) => resolveEntry(entry, store.facts).status !== STATUS.UNREADABLE);
   const keptURLs = new Set(kept.map((entry) => cleanURL(entry.downloadURL ?? entry.versions?.[0]?.downloadURL)));
   const sourceSlugOf = (entry) => entryArchive.lines.get(factsKey(entry.downloadURL ?? entry.versions?.[0]?.downloadURL))?.sourceSlug;
-  const { bySlug, unknownOrigins, unknownFeeds, developers } = classifyEntries([...listed, ...kept], sources, { knownDevelopers, sourceSlugOf, feedSlugs: new Set(feeds.map((feed) => feed.slug)) });
+  const feedSlugs = new Set(feeds.map((feed) => feed.slug));
+  const { bySlug, unknownOrigins, unknownFeeds, developers } = classifyEntries([...listed, ...kept], sources, { knownDevelopers, sourceSlugOf, feedSlugs });
   const publishedNames = new Map((previousIndex?.sources ?? []).map((s) => [s.slug, s.name]));
-  const fed = feedSources(feeds, sources, { results: collected.results, previousNames: publishedNames });
+  // A feed that failed, or answered 304, gives no `meta`: its Source keeps the website published before.
+  const previousWebsites = new Map(feeds.map(({ slug }) => [slug, join(site, 'sources', `${slug}.json`)])
+    .filter(([slug, path]) => publishedNames.has(slug) && existsSync(path))
+    .map(([slug, path]) => [slug, JSON.parse(readFileSync(path, 'utf8')).website]));
+  const fed = feedSources(feeds, sources, { results: collected.results, previousNames: publishedNames, previousWebsites });
 
   // 5. Variants and Source Files. The site lives in `site/`; copies left at the root by older builds go.
   for (const name of LEGACY_SITE_FILES) rmSync(join(out, name), { recursive: true, force: true });
@@ -321,7 +346,7 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
     publishedApps.push(...published.map((app) => ({ ...app, source: slug })));
     dropped.push(...left.map((d) => ({ ...d, source: slug })));
     writeJSON(join(site, 'sources', `${slug}.json`), file);
-    records.push({ slug, name: source.name, kind: source.kind, url: file.sourceURL, ...stats, ...trust.of(slug), icon: icons.get(slug)?.path ?? null });
+    records.push({ slug, name: source.name, kind: source.kind, url: file.sourceURL, ...stats, ...trust.of(slug), icon: icons.get(slug)?.path ?? null, lastRead: newestRead(entries, { lines: entryArchive.lines, upstreams: collected.upstreams, feedSlugs }) });
   }
   saveRegistry(registryPath, registry);
 
@@ -342,6 +367,8 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
     unclassified: bySlug.get('unclassified')?.length ?? 0,
     fromArchive,
     emptyFeeds,
+    failedInputs: collected.failed,
+    skippedVersions: collected.results.flatMap(({ input, skipped }) => (skipped?.length ? [{ input, skipped }] : [])),
     unknownFeeds: [...unknownFeeds],
     developerSources: {
       total: developers.size,

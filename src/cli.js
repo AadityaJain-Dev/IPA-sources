@@ -96,6 +96,13 @@ Ctrl+C once: finish the reads in progress, save and stop. Twice: stop at once.
   -h, --help    Show this help.
 `;
 
+/** The feeds of `root`'s feeds.json; none without the file. */
+async function readFeeds(root, config, sourcesFile) {
+  const path = join(root, 'feeds.json');
+  if (!existsSync(path)) return [];
+  return loadFeeds(path, { sources: loadSources(sourcesFile ?? JSON.parse(readFileSync(join(root, 'sources.json'), 'utf8'))), aggregateURL: config.aggregateURL });
+}
+
 /** First Ctrl+C asks for a graceful stop; a second one aborts at once. */
 function interruptHandling(err) {
   const graceful = new AbortController();
@@ -161,8 +168,7 @@ const COMMANDS = {
     const sourcesFile = readList('sources.json');
     const trustFile = readList('trust.json');
     const variantOverrides = existsSync(join(root, 'variant-overrides.json')) ? readList('variant-overrides.json') : [];
-    const feedsPath = join(root, 'feeds.json');
-    const feeds = existsSync(feedsPath) ? await loadFeeds(feedsPath, { sources: loadSources(sourcesFile), aggregateURL: config.aggregateURL }) : [];
+    const feeds = await readFeeds(root, config, sourcesFile);
     const signals = interruptHandling(err);
     const printer = progressPrinter(err);
     try {
@@ -192,6 +198,7 @@ const COMMANDS = {
     // Checked before anything else: a wrong value stops the command before any network or git call.
     const part = values.part === undefined ? undefined : parsePart(values.part);
     const config = await loadConfig();
+    const feeds = await readFeeds(io.root, config);
     const places = seedPlaces(io);
     const stateDir = values.state ? resolve(values.state) : places.stateDir;
     if (!values['no-download']) {
@@ -202,7 +209,7 @@ const COMMANDS = {
     const printer = progressPrinter(err);
     try {
       const summary = await runSeed({
-        config, stateDir, fetch, aggregateFile: values.aggregate,
+        config, stateDir, fetch, feeds, aggregateFile: values.aggregate,
         saveAggregate: values.aggregate ? undefined : join(places.cache, 'repo.json'), recheckHosts: values['recheck-hosts'], part, clock,
         stopSignal: signals.graceful, hardSignal: signals.hard, log: printer.log, onProgress: printer.onProgress,
       });

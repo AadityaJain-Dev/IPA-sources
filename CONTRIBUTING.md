@@ -21,9 +21,7 @@ Contributions arrive as issues and pull requests on GitHub. `.scratch/` is the m
 
 ## Adding a feed
 
-**Feeds are not read yet:** a line added now is kept, but nothing appears on the site until the reader is built ([roadmap](.scratch/roadmap.md)).
-
-A feed is an AltStore-format JSON file of apps. Publishing it, and keeping it working, is its owner's job. A GitHub project that publishes its own source JSON is an ordinary feed.
+A feed is an AltStore-format JSON file of apps. The daily run reads each listed feed. Publishing it, and keeping it working, is its owner's job. A GitHub project that publishes its own source JSON is an ordinary feed.
 
 Add one line to [`feeds.json`](feeds.json), `"<slug>": "<feed URL>"`, keeping the lines sorted by slug. That line is the only way a contribution adds a **Source**. `sources.json` is the maintainer's list for the **Aggregate Repo**, so don't edit it.
 
@@ -50,6 +48,8 @@ Leave out `--slug` to have one suggested. It reads the feed and what is publishe
 **Published Entries never move.** **Entries** your feed lists that already belong to a published **Source** stay there.
 
 Your **Source**'s name, icon and website come from the feed itself, and it starts at the Standard **Trust Level**.
+
+**When your feed breaks**, nothing is removed: your **Entries** stay as last read and the run report names the feed. After more than 14 days without a good read of any of its feeds, the site shows "Not updated since <date>" under the **Source**'s name, until a read succeeds again. The maintainer may then mark it Caution or remove it.
 
 **A private feed** never goes in a pull request or an issue: both are public. Email its URL to the maintainer, at the address on their GitHub profile. The repository then holds only `"<slug>": "private"`.
 

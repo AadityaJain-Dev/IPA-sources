@@ -11,6 +11,7 @@ import { readFactsFile, compactFactsFile, pickRecord, FactsMap, FACTS_DIR, ARCHI
 import { loadRegistry, saveRegistry } from './variants.js';
 import { readPassStore, writePassStore, pickPassRecord, isJSONStore } from './pass-store.js';
 import { readArchiveFile, writeArchiveFile, mergeArchives, ENTRY_ARCHIVE_DIR } from './entry-archive.js';
+import { readUpstreams, writeUpstreams, mergeUpstreams, UPSTREAMS_FILE } from './collect.js';
 
 export class PinConflictError extends Error {}
 
@@ -40,6 +41,8 @@ export const STATE_FILES = Object.freeze([
   { path: 'avatars/', rule: 'ours', seed: { download: false, upload: false } },
   // Edited by hand on the remote; the build only reads it.
   { path: 'bridges.json', rule: 'theirs', seed: { download: true, upload: false } },
+  // Each input's last good read (collect.js). Only the daily build reads and writes it.
+  { path: UPSTREAMS_FILE, rule: 'upstreams', seed: { download: false, upload: false } },
   // One `...passStoreRows(…)` per pass, added by the step that builds it.
   ...passStoreRows('tweak-files.jsonl'),
   ...passStoreRows('settings-bundles.jsonl'),
@@ -153,6 +156,13 @@ function mergePassStores({ base, ours, theirs, out }) {
   writePassStore(out, merged, { json });
 }
 
+/** Per input, the newer good read. */
+function mergeUpstreamFiles({ ours, theirs, out }) {
+  const merged = mergeUpstreams(...[ours, theirs].map((path) => readUpstreams(path ?? '')));
+  if (Object.keys(merged).length) writeUpstreams(out, merged);
+  else rmSync(out, { force: true });
+}
+
 /** The index of the folder that holds `path`: the file named after the folder, beside it. */
 function indexBeside(path) {
   const folder = dirname(path);
@@ -183,6 +193,7 @@ export const MERGE_RULES = Object.freeze({
   follows: followIndex,
   entries: mergeEntryFiles,
   registry: mergeRegistries,
+  upstreams: mergeUpstreamFiles,
   ours: ({ ours, out }) => copyOrRemove(ours ?? '', out),
   theirs: ({ theirs, out }) => copyOrRemove(theirs ?? '', out),
   // A retired file another writer changed stays, so its records are reported as left over, not dropped.

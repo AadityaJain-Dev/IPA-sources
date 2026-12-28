@@ -19,7 +19,7 @@ export function buildIndex({ generatedAt, entryCount, sources }) {
   return {
     generatedAt,
     aggregate: { entries: entryCount },
-    sources: sources.map(({ slug, name, kind, url, apps, entries, unverified, trust, trustReason = null, cautionReason, icon }) => ({ slug, name, kind, url, apps, entries, unverified, trust, trustReason, cautionReason, icon })),
+    sources: sources.map(({ slug, name, kind, url, apps, entries, unverified, trust, trustReason = null, cautionReason, icon, lastRead = null }) => ({ slug, name, kind, url, apps, entries, unverified, trust, trustReason, cautionReason, icon, lastRead })),
   };
 }
 
@@ -91,6 +91,16 @@ export function renderReport(run) {
     const total = run.fromArchive.reduce((sum, row) => sum + row.count, 0);
     const bySource = run.fromArchive.map((row) => `${escapeMarkdown(row.slug)} ${row.count}`).join(', ');
     lines.push(`- Entries published only from the archive (no input lists them today): ${total}${total ? ` (${bySource})` : ''}`);
+  }
+  if (run.failedInputs?.length) {
+    lines.push('- **Failed inputs (their Entries stay published from the archive):**');
+    for (const { input, error, lastGoodRead } of run.failedInputs) {
+      lines.push(`  - ${escapeMarkdown(input.replace(/^feed:/, ''))}: ${escapeMarkdown(error)} (last good read ${escapeMarkdown(lastGoodRead ?? 'never')})`);
+    }
+  }
+  if (run.skippedVersions?.length) {
+    const feeds = run.skippedVersions.map(({ input, skipped }) => `${escapeMarkdown(input.replace(/^feed:/, ''))}: ${skipped.map((s) => `${escapeMarkdown(s.reason)} ${s.count}`).join(', ')}`);
+    lines.push(`- Skipped versions in feeds: ${feeds.join('; ')}`);
   }
   if (run.emptyFeeds?.length) lines.push(`- Feeds with no Entries: ${run.emptyFeeds.map(escapeMarkdown).join(', ')}`);
   if (run.unknownFeeds?.length) lines.push(`- Entries of feeds no longer in feeds.json (now Unclassified): ${run.unknownFeeds.map(([slug, n]) => `${escapeMarkdown(slug)} ${n}`).join(', ')}`);

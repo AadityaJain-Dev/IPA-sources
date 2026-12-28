@@ -82,3 +82,93 @@ test('the build publishes a feed\'s own Source, and an Entry never moves once ar
   assert.deepEqual(apps('unclassified').sort(), ['com.example.early', 'com.example.fed']);
   assert.match(third.report, /no longer in feeds\.json[^\n]*: bridge 1/);
 });
+
+test('a failing feed leaves the run green: its Entries stay published, and its record its last good read', async () => {
+  const out = temp();
+  const aggregateFile = join(temp(), 'repo.json');
+  const url = (name) => `https://bridge.example/${name}.ipa`;
+  const names = Array.from({ length: 10 }, (_, i) => `app${i}`);
+  const item = (name) => ({ name, bundleIdentifier: `com.example.${name}`, version: '1.0', versionDate: '2026-12-01', downloadURL: url(name), size: 1, iconURL: 'https://bridge.example/icon.png' });
+  writeFileSync(aggregateFile, JSON.stringify({ apps: [item('app0'), item('own')] }));
+  const fetch = fakeFetch(Object.fromEntries([...names, 'own'].map((name) => [url(name), makeIpa({ bundleID: `com.example.${name}`, version: '1.0', build: '1' })])));
+  const feed = (result) => ({ id: 'feed:bridge', collect: async () => [{ input: 'feed:bridge', ...result() }] });
+  const whole = () => ({ entries: names.map(item), meta: { name: 'The Bridge', website: 'https://bridge.example/' }, http: { etag: '"1"' } });
+  const options = { config, out, aggregateFile, fetch, clock: fakeClock(), iconsDir: temp(), sourcesFile: { sources: [] }, feeds: [{ slug: 'bridge', private: true }] };
+  const day = (date, collector) => runBuild({ ...options, now: () => new Date(`${date}T12:00:00Z`), collectors: [aggregateCollector(), collector] });
+  const source = () => JSON.parse(readFileSync(join(out, 'site', 'sources', 'bridge.json'), 'utf8'));
+  const record = () => JSON.parse(readFileSync(join(out, '_state', 'upstreams.json'), 'utf8'))['feed:bridge'];
+
+  await day('2026-12-01', feed(whole));
+  const first = source();
+  assert.equal(first.apps.length, 10);
+  const good = { lastGoodRead: '2026-12-01', count: 10, http: { etag: '"1"' } };
+  assert.deepEqual(record(), good);
+
+  const failures = {
+    boom: () => { throw new Error('boom at https://private.example/secret.json'); },
+    'fewer than': () => ({ entries: [item('app1')], http: { etag: '"2"' } }),
+  };
+  for (const [why, result] of Object.entries(failures)) {
+    const run = await day('2026-12-02', feed(result));
+    assert.deepEqual(source().apps, first.apps, why);
+    assert.equal(source().website, 'https://bridge.example/');
+    assert.equal(source().name, 'The Bridge');
+    assert.deepEqual(record(), good);
+    assert.match(run.report, new RegExp(`bridge: [^\\n]*${why}[^\\n]*last good read 2026-12-01`));
+    assert.doesNotMatch(run.report, /private\.example|secret/);
+  }
+
+  // A 304 re-lists from the archive, the Entry the Aggregate Repo also lists included, though the feed failed before.
+  let relisted;
+  const unchanged = {
+    id: 'feed:bridge',
+    collect: async ({ archive, state }) => {
+      assert.deepEqual(state, { http: { etag: '"1"' }, lastGoodRead: '2026-12-01' });
+      relisted = [...archive.lines.values()].filter((line) => 'feed:bridge' in line.from).map((line) => line.entry);
+      return [{ input: 'feed:bridge', entries: relisted, notModified: true }];
+    },
+  };
+  const third = await day('2026-12-03', unchanged);
+  assert.equal(relisted.length, 10);
+  assert.deepEqual(record(), { ...good, lastGoodRead: '2026-12-03' });
+  assert.deepEqual(source().apps, first.apps);
+  assert.equal(source().website, 'https://bridge.example/');
+  assert.doesNotMatch(third.report, /Failed inputs/);
+});
+
+test('index.json and the page say since when a Source\'s feeds could not be read', async () => {
+  const out = temp();
+  const aggregateFile = join(temp(), 'repo.json');
+  const url = (host, name) => `https://${host}/${name}.ipa`;
+  const item = (host, name) => ({ name, bundleIdentifier: `com.example.${name}`, version: '1.0', versionDate: '2026-12-01', downloadURL: url(host, name), size: 1, iconURL: `https://${host}/icon.png` });
+  const listed = { broken: item('broken.example', 'broken'), same: item('same.example', 'same'), dead: item('shared.example', 'dead'), live: item('shared.example', 'live') };
+  const own = item('own.example', 'own');
+  writeFileSync(aggregateFile, JSON.stringify({ apps: [own] }));
+  const fetch = fakeFetch(Object.fromEntries([...Object.values(listed), own].map((entry) => [entry.downloadURL, makeIpa({ bundleID: entry.bundleIdentifier, version: '1.0', build: '1' })])));
+  const feed = (slug, entry, result = {}) => ({ id: `feed:${slug}`, collect: async () => [{ input: `feed:${slug}`, entries: [entry], ...result }] });
+  const failing = (slug) => ({ id: `feed:${slug}`, collect: async () => { throw new Error('HTTP 500'); } });
+  const host = (slug, name) => ({ slug, name: slug, kind: 'website', match: [{ host: name }] });
+  const options = {
+    config, out, aggregateFile, fetch, clock: fakeClock(), iconsDir: temp(),
+    sourcesFile: { sources: [host('own', 'own.example'), host('shared', 'shared.example')] },
+    feeds: ['broken', 'dead', 'live', 'same'].map((slug) => ({ slug, private: true })),
+  };
+  const day = (date, collectors) => runBuild({ ...options, now: () => new Date(`${date}T12:00:00Z`), collectors: [aggregateCollector(), ...collectors] });
+  const lastReads = (run) => Object.fromEntries(run.index.sources.map((s) => [s.slug, s.lastRead]));
+  const page = () => readFileSync(join(out, 'site', 'index.html'), 'utf8');
+  const row = (slug) => page().match(new RegExp(`<tr[^>]* data-slug="${slug}"[\\s\\S]*?</tr>`))[0];
+
+  const first = await day('2026-12-01', [feed('broken', listed.broken), feed('dead', listed.dead), feed('live', listed.live), feed('same', listed.same)]);
+  assert.deepEqual(lastReads(first), { broken: '2026-12-01', own: null, same: '2026-12-01', shared: '2026-12-01', unclassified: null });
+  assert.doesNotMatch(page(), /Not updated since/);
+
+  const later = await day('2026-12-16', [failing('broken'), failing('dead'), feed('live', listed.live), feed('same', listed.same, { notModified: true })]);
+  assert.deepEqual(lastReads(later), { broken: '2026-12-01', own: null, same: '2026-12-16', shared: '2026-12-16', unclassified: null });
+  assert.equal(JSON.parse(readFileSync(join(out, 'site', 'sources', 'broken.json'), 'utf8')).apps.length, 1);
+  assert.match(row('broken'), /Not updated since 2026-12-01/);
+  for (const slug of ['own', 'same', 'shared']) assert.doesNotMatch(row(slug), /Not updated since/, slug);
+
+  // A feed taken out of feeds.json no longer counts, though its Entries stay where they were.
+  const removed = await runBuild({ ...options, feeds: [], now: () => new Date('2026-12-17T12:00:00Z'), collectors: [aggregateCollector()] });
+  assert.equal(lastReads(removed).shared, null);
+});

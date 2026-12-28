@@ -1,6 +1,6 @@
 // feeds.json: the feeds contributors add, one line each, and the slug rules (spec "Feeds").
-// The file arrives by pull request from strangers, so a refusal names the line and the slug at fault. Nothing reads
-// the feeds themselves yet.
+// The file arrives by pull request from strangers, so a refusal names the line and the slug at fault. The feeds
+// themselves are read by src/feed-collector.js.
 import { readFile } from 'node:fs/promises';
 import { DEVELOPER_PREFIX, UNCLASSIFIED } from './sources.js';
 import { slugify } from './text.js';
@@ -131,6 +131,8 @@ export async function loadFeeds(path, { sources, aggregateURL }) {
     if (typeof value !== 'string' || !URL.canParse(value) || new URL(value).protocol !== 'https:') {
       fail(line, `${named} needs an https URL or "private".`);
     }
+    const { username, password } = new URL(value);
+    if (username || password) fail(line, `${named} needs a URL without a login in it.`);
     const url = requestURL(value);
     if (url === aggregate) fail(line, `${named} points at the Aggregate Repo, which is already read.`);
     if (urls.has(url)) fail(line, `${named} has the same URL as ${JSON.stringify(urls.get(url))}: list each feed once.`);
