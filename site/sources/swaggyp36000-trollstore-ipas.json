@@ -782,7 +782,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.otraku.app\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOtraku is an unofficial AniList client for tracking and browsing anime and manga, with a cleaner interface and richer stats than most App Store alternatives. This build is for iOS 16.6 and later.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.otraku.app.png",
       "icon": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.otraku.app.png",
-      "tintColor": "000000",
+      "tintColor": "4299e8",
       "versions": [
         {
           "version": "1.2.3",

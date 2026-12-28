@@ -41,6 +41,15 @@
       ],
       "versions": [
         {
+          "version": "6.4.28",
+          "buildVersion": "700017984587756881",
+          "date": "2026-12-28",
+          "downloadURL": "https://github.com/KolbyML/Manatan/releases/download/v6.4.28/Manatan-v6.4.28-iOS.ipa",
+          "size": 158345104,
+          "minOSVersion": "16.1",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: app.mangatan.mangatan\n• iOS 16.1 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nManatan helps you learn languages from anime, manga and novels, with built-in dictionary look-ups and sentence saving as you read or watch."
+        },
+        {
           "version": "6.4.22",
           "buildVersion": "700017979437339051",
           "date": "2026-12-22",
@@ -50,13 +59,13 @@
           "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: app.mangatan.mangatan\n• iOS 16.1 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nManatan helps you learn languages from anime, manga and novels, with built-in dictionary look-ups and sentence saving as you read or watch."
         }
       ],
-      "version": "6.4.22",
-      "versionDate": "2026-12-22",
+      "version": "6.4.28",
+      "versionDate": "2026-12-28",
       "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: app.mangatan.mangatan\n• iOS 16.1 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nManatan helps you learn languages from anime, manga and novels, with built-in dictionary look-ups and sentence saving as you read or watch.",
-      "downloadURL": "https://github.com/KolbyML/Manatan/releases/download/v6.4.22/Manatan-v6.4.22-iOS.ipa",
-      "size": 314643928,
+      "downloadURL": "https://github.com/KolbyML/Manatan/releases/download/v6.4.28/Manatan-v6.4.28-iOS.ipa",
+      "size": 158345104,
       "minOSVersion": "16.1",
-      "fullDate": "20261222000000",
+      "fullDate": "20261228000000",
       "type": 1
     }
   ]

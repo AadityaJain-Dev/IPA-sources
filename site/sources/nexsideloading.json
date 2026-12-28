@@ -142,7 +142,7 @@
       "localizedDescription": "• Tweaks: Ryujinx.Library, libMoltenVK, libavcodec, libavutil\n• Bundle ID: com.stossy11.MeloNX\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMeloNX is an open-source Nintendo Switch emulator for iPhone and iPad, letting you run Switch games on your device without a jailbreak.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/MeloNX.png",
       "icon": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/MeloNX.png",
-      "tintColor": "000000",
+      "tintColor": "7146b0",
       "versions": [
         {
           "version": "2.7",
@@ -172,7 +172,7 @@
       "localizedDescription": "• Tweaks: libAFNetworking, libAmethystAccountJNI, libOSMesa.8, libawt_xawt, libfreetype, libgl4es_114, liblwjgl, liblwjgl_nanovg, liblwjgl_opengl, liblwjgl_stb, liblwjgl_tinyfd, liblwjgl_vma, libmobileglues, libopenal, libshaderc, libtinygl4angle, libvirgl_test_server\n• Bundle ID: org.angelauramc.amethyst\n• iOS 14.0 or later · iPhone, iPad, Apple TV\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAngel Aura Amethyst is an iOS launcher for Minecraft: Java Edition, built on PojavLauncher, running versions from early betas to recent snapshots with mods, resource packs, shaders, multiple instances, and online servers. It needs JIT, auto-enabled via AltServer, TrollStore, or jailbreak.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/Amethyst.png",
       "icon": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/Amethyst.png",
-      "tintColor": "000000",
+      "tintColor": "749b9f",
       "versions": [
         {
           "version": "1.0",

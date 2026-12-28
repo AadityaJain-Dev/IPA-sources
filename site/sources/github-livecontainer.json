@@ -22,7 +22,7 @@
       "localizedDescription": "• Tweaks: LCSourceManagerAddOn, TestJITLess, TweakLoader\n• Bundle ID: com.kdt.livecontainer\n• iOS 15.0 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLiveContainer is an app launcher that runs iOS apps inside it without installing them, letting you keep unlimited apps and multiple versions of the same app using just one app ID. This build also bundles SideStore support.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/master/apps/LiveContainer+SideStore/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/master/apps/LiveContainer+SideStore/icon.webp",
-      "tintColor": "000000",
+      "tintColor": "0054ff",
       "versions": [
         {
           "version": "3.8.18",

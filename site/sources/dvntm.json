@@ -351,7 +351,7 @@
       "localizedDescription": "• Tweaks: Flow\n• Bundle ID: com.facebook.Messenger\n• iOS 15.1 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMessenger with Flow, which strips out ads, the stories banner and People You May Know, and adds anonymous message reading and story viewing, story downloads and looping, plus a call confirmation prompt.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/dayanch96/Flow/refs/heads/main/Sileo/icon.png",
       "icon": "https://raw.githubusercontent.com/dayanch96/Flow/refs/heads/main/Sileo/icon.png",
-      "tintColor": "000000",
+      "tintColor": "0866ff",
       "category": "social",
       "screenshots": {
         "iphone": [

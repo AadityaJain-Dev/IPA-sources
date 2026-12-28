@@ -2,7 +2,7 @@
   "name": "scholars lounge",
   "identifier": "io.github.aadityajain-dev.ipa-sources.scholars-lounge",
   "subtitle": "Telegram channel",
-  "description": "Apps from scholars lounge, a Telegram channel: 31 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
+  "description": "Apps from scholars lounge, a Telegram channel: 32 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/scholars-lounge.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/scholars-lounge.jpg",
   "website": "https://t.me/thescholarslounge",
@@ -12,6 +12,36 @@
   },
   "news": [],
   "apps": [
+    {
+      "name": "Filza",
+      "bundleIdentifier": "com.34306.filza5",
+      "bundleID": "com.34306.filza5",
+      "developerName": "scholars lounge",
+      "subtitle": "Filza is a file manager for browsing and editing files on iOS. This build is Filza Jailed 27, based on Filza 5.0.1, with support for iOS 17 through…",
+      "localizedDescription": "• Tweaks: FilzaApplySandboxExt\n• Bundle ID: com.34306.filza5\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nContains kernel exploit code, the kind jailbreak tools use.\n\nFilza is a file manager for browsing and editing files on iOS. This build is Filza Jailed 27, based on Filza 5.0.1, with support for iOS 17 through 26 and iOS 27.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/93917.png",
+      "icon": "https://fastsign.dev/tg-icon/scholars-lounge/93917.png",
+      "tintColor": "0aa1c6",
+      "versions": [
+        {
+          "version": "5.0.1",
+          "buildVersion": "8",
+          "date": "2026-12-28",
+          "downloadURL": "https://fastsign.dev/d/hc7sqikh/scholars-lounge/93917-FilzaJailed27.ipa",
+          "size": 21333602,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: FilzaApplySandboxExt\n• Bundle ID: com.34306.filza5\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nContains kernel exploit code, the kind jailbreak tools use.\n\nFilza is a file manager for browsing and editing files on iOS. This build is Filza Jailed 27, based on Filza 5.0.1, with support for iOS 17 through…"
+        }
+      ],
+      "version": "5.0.1",
+      "versionDate": "2026-12-28",
+      "versionDescription": "• Tweaks: FilzaApplySandboxExt\n• Bundle ID: com.34306.filza5\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nContains kernel exploit code, the kind jailbreak tools use.\n\nFilza is a file manager for browsing and editing files on iOS. This build is Filza Jailed 27, based on Filza 5.0.1, with support for iOS 17 through…",
+      "downloadURL": "https://fastsign.dev/d/hc7sqikh/scholars-lounge/93917-FilzaJailed27.ipa",
+      "size": 21333602,
+      "minOSVersion": "15.0",
+      "fullDate": "20261228000000",
+      "type": 1
+    },
     {
       "name": "Mornye",
       "bundleIdentifier": "com.zarz.mornye",
@@ -680,7 +710,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.zarz.spotiflac\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpotiFLAC Mobile is an open-source music utility for managing high-quality audio in your personal library, with no ads or subscriptions. Extensions require a separate setup tutorial to install.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/80645.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/80645.png",
-      "tintColor": "000000",
+      "tintColor": "1bab4e",
       "versions": [
         {
           "version": "5.2.0",

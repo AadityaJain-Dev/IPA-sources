@@ -100,7 +100,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.rileytestut.Delta\n• iOS 17.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDelta is an all-in-one retro game emulator for iOS and iPadOS, supporting NES, SNES, N64, Game Boy, Game Boy Advance, Nintendo DS, and Sega Genesis. It offers save states, fast forward, and customizable controller mappings for PS4, PS5, Xbox, and MFi gamepads.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://cdn.altstore.io/file/altstore/images/delta/Delta4.png",
       "icon": "https://cdn.altstore.io/file/altstore/images/delta/Delta4.png",
-      "tintColor": "000000",
+      "tintColor": "9019f8",
       "category": "entertainment",
       "screenshots": {
         "iphone": [

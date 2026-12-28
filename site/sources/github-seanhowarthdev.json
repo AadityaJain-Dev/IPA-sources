@@ -22,7 +22,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.roamcontrol\n• iOS 27.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRoam Control lets you set a fixed reported location, preview and simulate Apple Maps walking routes, and save favourites and history from a single map. It requires iOS 27 or newer and guided LocalDevVPN-compatible sessions for Wi-Fi and mobile data.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Roam-Control/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Roam-Control/icon.webp",
-      "tintColor": "000000",
+      "tintColor": "118ff7",
       "versions": [
         {
           "version": "0.9.9",

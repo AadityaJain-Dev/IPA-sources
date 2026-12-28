@@ -22,7 +22,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.noopapp.noop\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNOOP is an offline companion for WHOOP straps that pairs over Bluetooth and keeps your data on the device.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/ryanbr/noop/2a1de7609843b095505274ad6fc811757210be80/StrandiOS/Resources/Assets.xcassets/AppIcon-Navy.appiconset/icon_1024.png",
       "icon": "https://raw.githubusercontent.com/ryanbr/noop/2a1de7609843b095505274ad6fc811757210be80/StrandiOS/Resources/Assets.xcassets/AppIcon-Navy.appiconset/icon_1024.png",
-      "tintColor": "000000",
+      "tintColor": "02aa72",
       "versions": [
         {
           "version": "12.0.0",

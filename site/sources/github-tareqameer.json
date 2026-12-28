@@ -21,7 +21,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.tareq.chromasmith\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nChromasmith is an offline photo editor offering film looks, grain, RAW development, and masks for local editing.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/TareqAmeer/Chroma-App/f9970aca78fc5f6e8ad218f7721beed3bb1cf9f2/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
       "icon": "https://raw.githubusercontent.com/TareqAmeer/Chroma-App/f9970aca78fc5f6e8ad218f7721beed3bb1cf9f2/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
-      "tintColor": "000000",
+      "tintColor": "ff3a1e",
       "versions": [
         {
           "version": "1.2.10",

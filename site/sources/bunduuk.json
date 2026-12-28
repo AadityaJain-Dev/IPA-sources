@@ -22,7 +22,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: science.xnu.undecimus\n• iOS 11.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nunc0ver is a jailbreaking tool that unlocks root access on iOS, letting you customize the system, install tweaks, and reach hidden features. It supports iOS 11.0 through 14.3, excluding 13.5.1 and 13.3.1.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://bunduuk.github.io/altstore-source/img/unc0ver/icon.png",
       "icon": "https://bunduuk.github.io/altstore-source/img/unc0ver/icon.png",
-      "tintColor": "000000",
+      "tintColor": "949595",
       "versions": [
         {
           "version": "5.2.0",

@@ -21,7 +21,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.adeeteya.classipod\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nClassiPod is a music player that recreates the iPod Classic look and click-wheel feel for your local library, and it can also stream from Subsonic or Navidrome servers.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/adeeteya/Classipod/c92125d79afec31c9f1cca9e14dab05fd360d823/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
       "icon": "https://raw.githubusercontent.com/adeeteya/Classipod/c92125d79afec31c9f1cca9e14dab05fd360d823/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
-      "tintColor": "000000",
+      "tintColor": "644aee",
       "versions": [
         {
           "version": "2.1.0",

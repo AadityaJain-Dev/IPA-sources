@@ -21,7 +21,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.eltavine.zhihuhyperion\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA third-party client for Zhihu, the Chinese question-and-answer platform, that strips out adverts and paid content and can optionally generate AI summaries of answers. The interface is in Chinese.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/eltavine/Zhihu-Hyperion/1c43582346e4a110ec20ddccfdab24c32e213509/iosApp/ZhihuHyperion/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "icon": "https://raw.githubusercontent.com/eltavine/Zhihu-Hyperion/1c43582346e4a110ec20ddccfdab24c32e213509/iosApp/ZhihuHyperion/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "tintColor": "000000",
+      "tintColor": "0066ff",
       "versions": [
         {
           "version": "0.38",

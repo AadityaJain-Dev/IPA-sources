@@ -24,6 +24,15 @@
       "tintColor": "b09128",
       "versions": [
         {
+          "version": "0.19.1",
+          "buildVersion": "42",
+          "date": "2026-12-28",
+          "downloadURL": "https://github.com/dancancer/RawLab/releases/download/v0.19.1/RawLab-iOS-0.19.1-unsigned.ipa",
+          "size": 145338605,
+          "minOSVersion": "18.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.example.RawLab\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRawLab develops camera RAW and HDR photos with film simulation, lens corrections, local masks and AI noise reduction."
+        },
+        {
           "version": "0.19.0",
           "buildVersion": "41",
           "date": "2026-12-28",
@@ -33,11 +42,11 @@
           "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.example.RawLab\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRawLab develops camera RAW and HDR photos with film simulation, lens corrections, local masks and AI noise reduction."
         }
       ],
-      "version": "0.19.0",
+      "version": "0.19.1",
       "versionDate": "2026-12-28",
       "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.example.RawLab\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRawLab develops camera RAW and HDR photos with film simulation, lens corrections, local masks and AI noise reduction.",
-      "downloadURL": "https://github.com/dancancer/RawLab/releases/download/v0.19.0/RawLab-iOS-0.19.0-unsigned.ipa",
-      "size": 145314303,
+      "downloadURL": "https://github.com/dancancer/RawLab/releases/download/v0.19.1/RawLab-iOS-0.19.1-unsigned.ipa",
+      "size": 145338605,
       "minOSVersion": "18.0",
       "fullDate": "20261228000000",
       "type": 1

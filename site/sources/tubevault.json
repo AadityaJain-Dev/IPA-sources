@@ -3967,7 +3967,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: DontEatMyContent, LowContrastMode, MaxTubeExtras, VolumeBoostYT, YTABConfig, YTLite, YTLocalQueue 1.0.0, YTPlaybackFix 1.2, YTUHD 1.13.4, YTVideoOverlay, YTweaks, YouChooseQuality, YouGetCaption, YouGroupSettings, YouLoop, YouMute, YouPiP, YouQuality, YouShare, YouSpeed, YouTubeDislikesReturn\n• Bundle ID: com.google.ios.youtube\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified YouTube build with MaxTube at its core, adding over 100 options including ad blocking, background playback, downloads and SponsorBlock. It also bundles dislike counts, automatic quality selection, caption copying and a volume boost up to 2000%.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
       "icon": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
-      "tintColor": "000000",
+      "tintColor": "ff0033",
       "category": "photo-video",
       "screenshots": {
         "iphone": [
@@ -4014,7 +4014,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: EeveeSpotify, SpotifyGlassAppGroups, spotifyglass\n• Bundle ID: com.spotify.client\n• iOS 16.1 or later · iPhone, iPad · uses 6 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpotify with Chroma's Liquid Glass look and EeveeSpotifyReincarnated, which unlocks Premium features. Works with a free certificate too.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
       "icon": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
-      "tintColor": "000000",
+      "tintColor": "00ac3f",
       "category": "entertainment",
       "screenshots": {
         "iphone": [
@@ -4076,7 +4076,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: EeveeSpotify, SpotifyGlassAppGroups, VitrineCompatibilityFix, spotifyglass\n• Bundle ID: com.spotify.client\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpotify with Vitrine and EeveeSpotifyReincarnated together, which unlock Premium features, block ads and give the app a Liquid Glass look on iOS 26. Works with a free certificate too.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
       "icon": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
-      "tintColor": "000000",
+      "tintColor": "00ac3f",
       "category": "entertainment",
       "screenshots": {
         "iphone": [
@@ -4129,7 +4129,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: spotifyglass\n• Bundle ID: com.spotify.client\n• iOS 16.1 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpotify with Chroma, which gives the app a Liquid Glass look with word-by-word lyrics, animated covers, an equalizer and speed and pitch controls. It does not unlock Premium. Works with a free certificate too.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
       "icon": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
-      "tintColor": "000000",
+      "tintColor": "00ac3f",
       "category": "entertainment",
       "screenshots": {
         "iphone": [
@@ -4191,7 +4191,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: EeveeSpotify 6.6.8, spotifyglass\n• Bundle ID: com.spotify.client\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpotify with Chroma's Liquid Glass look and EeveeSpotifyReincarnated, which unlocks Premium features. Works with a free certificate too.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
       "icon": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
-      "tintColor": "000000",
+      "tintColor": "00ac3f",
       "category": "entertainment",
       "screenshots": {
         "iphone": [
@@ -4253,7 +4253,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: UncappedAVPlayer, YouGroupSettings, YouMod\n• Bundle ID: com.google.ios.youtube\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modded YouTube build that adds video, audio and subtitle downloads, built-in SponsorBlock, an OLED theme and keyboard, plus controls to hide player and feed elements. Playback speed is also uncapped beyond 2x, and all tweak options are grouped into one Tweaks section in YouTube's settings.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
       "icon": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
-      "tintColor": "000000",
+      "tintColor": "ff0033",
       "category": "photo-video",
       "screenshots": {
         "iphone": [

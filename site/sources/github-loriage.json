@@ -70,7 +70,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.nohitdev.Beszel\n• iOS 18.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAn unofficial native client for monitoring your servers through Beszel, giving you a quick way to check system stats and status from your phone. No tweaks or modifications are included in this build.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/icon.png",
       "icon": "https://fastsign.dev/icon.png",
-      "tintColor": "000000",
+      "tintColor": "748ff1",
       "category": "developer",
       "screenshots": {
         "iphone": [

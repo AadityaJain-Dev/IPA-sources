@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-28T16:17:28.247Z",
+  "generatedAt": "2026-12-28T16:55:34.608Z",
   "aggregate": {
-    "entries": 16612
+    "entries": 16617
   },
   "sources": [
     {
@@ -443,8 +443,8 @@
       "name": "scholars lounge",
       "kind": "telegram",
       "url": "https://ipa-sources.aadityajain.dev/sources/scholars-lounge.json",
-      "apps": 31,
-      "entries": 47,
+      "apps": 32,
+      "entries": 52,
       "unverified": 0,
       "trust": "trusted",
       "trustReason": "Listed on Champagne Wiki and recommended on r/sideloaded for clean tweaked IPAs (e.g., ad-free vanilla Reddit builds).",
@@ -1648,7 +1648,7 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-dancancer.json",
       "apps": 1,
-      "entries": 1,
+      "entries": 2,
       "unverified": 0,
       "trust": "standard",
       "trustReason": null,
@@ -3034,7 +3034,7 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-kolbyml.json",
       "apps": 1,
-      "entries": 1,
+      "entries": 2,
       "unverified": 0,
       "trust": "standard",
       "trustReason": null,

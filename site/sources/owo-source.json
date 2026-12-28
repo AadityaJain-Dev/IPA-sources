@@ -606,7 +606,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: wiki.qaq.Asspp\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAsspp lets you manage multiple Apple IDs across App Store regions, switch stores instantly, and download official IPAs from anywhere without signing out of your device. Downloads use your own Apple ID, so a secondary or burner account is strongly recommended.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/wiki.qaq.Asspp.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/wiki.qaq.Asspp.png",
-      "tintColor": "000000",
+      "tintColor": "078bff",
       "versions": [
         {
           "version": "2.2",

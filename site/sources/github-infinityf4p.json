@@ -22,7 +22,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: dev.infinityf4p.tiebapure\n• iOS 16.4 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTiebaPure is an unofficial native SwiftUI client for Baidu Tieba. Guests can browse forums, threads, replies, search, images and video, while signing in adds messages, follows, synced favorites, check-ins, likes and posting, plus blocking, reading position restore and an iPad split layout.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/icon.webp",
-      "tintColor": "000000",
+      "tintColor": "cf513a",
       "versions": [
         {
           "version": "1.4.15",

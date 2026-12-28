@@ -647,7 +647,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.ali.Mushare\n• iOS 27.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMushare finds songs and adds them to the Music app's library on your iPhone, with cover art and lyrics. It has to be paired with your iPhone first.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipastar/144.png",
       "icon": "https://fastsign.dev/tg-icon/ipastar/144.png",
-      "tintColor": "000000",
+      "tintColor": "fe0835",
       "versions": [
         {
           "version": "1.1",
