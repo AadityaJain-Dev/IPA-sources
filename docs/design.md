@@ -426,7 +426,7 @@ Re-running the same command resumes: URLs already `ok`, and `unreadable` ones no
 The daily build (not `seed`) asks Apple's public lookup API about the real bundle IDs in the facts of every IPA it knows ([ADR-0006](adr/0006-app-store-lookup.md), `app-store.js`), never a derived **Variant ID** or the JSON's ID. Nothing published uses the answers yet. An ID that is not letters, digits, `.`, `_` and `-` (at most 255) is not asked.
 
 - **Due**: every bundle ID with no record, at once; and a record 30 days (`appStore.recheckAfterDays`) after `checkedAt`, oldest first, at most a thirtieth of all records per run (at least `appStore.minRechecksPerRun`, 200).
-- **Requests**: `https://itunes.apple.com/lookup` with up to 200 comma-separated IDs (`appStore.idsPerRequest`). An app found before is asked by `id=` (its `trackId`) in the storefront it was found in. The others are asked by `bundleId=`, matched whatever the case, in `us`, then for what is still missing in `cn`, `jp` and `kr`.
+- **Requests**: `https://itunes.apple.com/lookup` with up to 100 comma-separated IDs (Apple answered `502` to every request with 200 bundle IDs, and took 150) (`appStore.idsPerRequest`). An app found before is asked by `id=` (its `trackId`) in the storefront it was found in. The others are asked by `bundleId=`, matched whatever the case, in `us`, then for what is still missing in `cn`, `jp` and `kr`.
 - **Politeness**: one at a time, 3.5 s apart (`appStore.delayMs`). A failed one (no answer, another status than 2xx, over 20 MB, not JSON, no `results` list) is retried once after 30 s (`appStore.retryAfterSeconds`). If it fails again its records stay as they were and are due next run; after a second 403, 429 or 503 nothing more is asked in that run. A lookup never fails the run.
 - **Records** (`app-store.jsonl`, one line per bundle ID, sorted):
   - found: `{ key, status: "ok", checkedAt, firstFoundAt, storefront }` and, of the answer, only `trackId`, `trackName`, `artistName`, `artistId`, `sellerName`, `primaryGenreId`, `primaryGenreName`, `genreIds`, `version`, `minimumOsVersion`, `releaseDate`, `currentVersionReleaseDate`, `price`, `currency`, `averageUserRating`, `userRatingCount`, `contentAdvisoryRating`, `trackViewUrl`, `description` and `screenshotUrls` (iPhone only), each with its type and length checked
@@ -739,7 +739,7 @@ Two settings are kept out of it, in the environment or `.env`: `BACKEND_REPO`, w
 - `minEntryRatio`
 - `stripDescriptionPatterns`
 - `ipaReads`: `maxPerRun`, `concurrency` per host plus a default, `delayMs`, `timeoutMs`, `maxTries` (3), `recheckAfterDays` (7), `pruneAfterDays` (30)
-- `appStore`: `delayMs` (3500), `retryAfterSeconds` (30), `idsPerRequest` (200), `recheckAfterDays` (30), `minRechecksPerRun` (200)
+- `appStore`: `delayMs` (3500), `retryAfterSeconds` (30), `idsPerRequest` (100), `recheckAfterDays` (30), `minRechecksPerRun` (200)
 - `hostBackoff`: `maxWaitMinutes`, `giveUpAfterMinutes`, `unreachableAfterTries` (3), `recheckAfterDays` (7)
 - `offline`
 - `excludedOrigins`

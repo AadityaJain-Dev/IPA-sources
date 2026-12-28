@@ -19,7 +19,7 @@ const DEFAULTS = {
     pruneAfterDays: 30,
     userAgent: 'ipa-sources-bot',
   },
-  appStore: { delayMs: 3500, retryAfterSeconds: 30, idsPerRequest: 200, recheckAfterDays: 30, minRechecksPerRun: 200 },
+  appStore: { delayMs: 3500, retryAfterSeconds: 30, idsPerRequest: 100, recheckAfterDays: 30, minRechecksPerRun: 200 },
   hostBackoff: { maxWaitMinutes: 30, giveUpAfterMinutes: 60, unreachableAfterTries: 3, recheckAfterDays: 7 },
   offline: { retryEverySeconds: 60, giveUpAfterMinutes: 15 },
   excludedOrigins: [],

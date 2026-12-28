@@ -110,11 +110,11 @@ test('with many records the cap is a thirtieth of them', () => {
   assert.equal(dueBundleIDs(records, ids, { now: NOW.getTime(), config }).length, 300);
 });
 
-test('requests hold at most 200 IDs and start 3.5 seconds apart', async () => {
+test('requests hold at most 100 IDs and start 3.5 seconds apart', async () => {
   const api = lookupAPI({ us: Array.from({ length: 450 }, (_, i) => app(`com.a.${i}`)) });
   await run(api, Array.from({ length: 450 }, (_, i) => `com.a.${i}`));
-  assert.deepEqual(api.requests.map((r) => r.bundleIds.length), [200, 200, 50]);
-  assert.deepEqual(api.requests.slice(1).map((r, i) => r.at - api.requests[i].at >= 3500), [true, true]);
+  assert.deepEqual(api.requests.map((r) => r.bundleIds.length), [100, 100, 100, 100, 50]);
+  assert.deepEqual(api.requests.slice(1).map((r, i) => r.at - api.requests[i].at >= 3500), [true, true, true, true]);
 });
 
 test('a 502 is retried once after 30 seconds', async () => {
