@@ -9,7 +9,7 @@ This is not an exception to what ADR-0004 decides:
 - **It brings no Entries.** ADR-0004 is about where **Entries** come from. The API only says more about apps already listed, and can add, move or remove none.
 - **It is Apple's own public JSON API**, with no account or key, not scraping a website.
 
-Apple's terms and limits shape how we use it: one request at a time, 3.5 seconds apart (Apple names about 20 a minute), up to 200 IDs in each, and a bundle ID is checked again only after 30 days. Lookup by `bundleId` works but is not in Apple's documentation, so an app found once is checked by its documented `id`.
+Apple's terms and limits shape how we use it: one request at a time, 3.5 seconds apart (Apple names about 20 a minute), up to 100 IDs in each, and a bundle ID is checked again only after 30 days. Lookup by `bundleId` works but is not in Apple's documentation, so an app found once is checked by its documented `id`.
 
 ## Considered Options
 

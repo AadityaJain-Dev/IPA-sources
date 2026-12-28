@@ -28,7 +28,7 @@
   "appStore": {
     "delayMs": 3500,
     "retryAfterSeconds": 30,
-    "idsPerRequest": 200,
+    "idsPerRequest": 100,
     "recheckAfterDays": 30,
     "minRechecksPerRun": 200
   },
