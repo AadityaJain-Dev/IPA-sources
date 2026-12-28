@@ -51,6 +51,8 @@ Leave out `--slug` to have one suggested. It reads the feed and what is publishe
 
 Your **Source**'s name, icon and website come from the feed itself, and it starts at the Standard **Trust Level**.
 
+**When your feed breaks**, nothing is removed: your **Entries** stay as last read and the run report names the feed. After more than 14 days without a good read of any of its feeds, the site shows "Not updated since <date>" under the **Source**'s name, until a read succeeds again. The maintainer may then mark it Caution or remove it.
+
 **A private feed** never goes in a pull request or an issue: both are public. Email its URL to the maintainer, at the address on their GitHub profile. The repository then holds only `"<slug>": "private"`.
 
 ## Wanted Lists

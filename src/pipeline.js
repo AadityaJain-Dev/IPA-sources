@@ -206,6 +206,22 @@ export async function runSeed({ config, stateDir, aggregateFile, fetch = globalT
 }
 
 /**
+ * The newest last good read (upstreams.json) of the feeds that list any of `entries`, by the Entry archive's `from`;
+ * null when none of `feedSlugs` does.
+ */
+function newestRead(entries, { lines, upstreams, feedSlugs }) {
+  let newest = null;
+  for (const entry of entries) {
+    const url = entry.downloadURL ?? entry.versions?.[0]?.downloadURL;
+    for (const input of Object.keys((url && lines.get(factsKey(url))?.from) || {})) {
+      const date = input.startsWith('feed:') && feedSlugs.has(input.slice(5)) ? upstreams[input]?.lastGoodRead : undefined;
+      if (date && (!newest || date > newest)) newest = date;
+    }
+  }
+  return newest;
+}
+
+/**
  * The full build into `out` (the publish work folder): the site in `out/site/`, state in `stateDir`, and
  * the files in `deployDir` (the hosting config, deploy/ on main) copied to the root of `out`.
  * Refuses to start when the site was published before but `stateDir` has no Variant registry.
@@ -279,7 +295,8 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
   const kept = archiveOnly.filter((entry) => resolveEntry(entry, store.facts).status !== STATUS.UNREADABLE);
   const keptURLs = new Set(kept.map((entry) => cleanURL(entry.downloadURL ?? entry.versions?.[0]?.downloadURL)));
   const sourceSlugOf = (entry) => entryArchive.lines.get(factsKey(entry.downloadURL ?? entry.versions?.[0]?.downloadURL))?.sourceSlug;
-  const { bySlug, unknownOrigins, unknownFeeds, developers } = classifyEntries([...listed, ...kept], sources, { knownDevelopers, sourceSlugOf, feedSlugs: new Set(feeds.map((feed) => feed.slug)) });
+  const feedSlugs = new Set(feeds.map((feed) => feed.slug));
+  const { bySlug, unknownOrigins, unknownFeeds, developers } = classifyEntries([...listed, ...kept], sources, { knownDevelopers, sourceSlugOf, feedSlugs });
   const publishedNames = new Map((previousIndex?.sources ?? []).map((s) => [s.slug, s.name]));
   // A feed that failed, or answered 304, gives no `meta`: its Source keeps the website published before.
   const previousWebsites = new Map(feeds.map(({ slug }) => [slug, join(site, 'sources', `${slug}.json`)])
@@ -328,7 +345,7 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
     publishedApps.push(...published.map((app) => ({ ...app, source: slug })));
     dropped.push(...left.map((d) => ({ ...d, source: slug })));
     writeJSON(join(site, 'sources', `${slug}.json`), file);
-    records.push({ slug, name: source.name, kind: source.kind, url: file.sourceURL, ...stats, ...trust.of(slug), icon: icons.get(slug)?.path ?? null });
+    records.push({ slug, name: source.name, kind: source.kind, url: file.sourceURL, ...stats, ...trust.of(slug), icon: icons.get(slug)?.path ?? null, lastRead: newestRead(entries, { lines: entryArchive.lines, upstreams: collected.upstreams, feedSlugs }) });
   }
   saveRegistry(registryPath, registry);
 
