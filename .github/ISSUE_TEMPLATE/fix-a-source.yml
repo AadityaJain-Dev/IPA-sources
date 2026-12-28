@@ -1,0 +1,29 @@
+name: Fix a Source
+description: A Source has the wrong name or icon, misses builds, holds another Source's builds, or deserves another Trust Level.
+body:
+  - type: input
+    id: slug
+    attributes:
+      label: Source slug
+      description: "The file name in the Source File's URL: `sources/<slug>.json`."
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What is wrong
+      options:
+        - Name
+        - Icon
+        - Missing builds
+        - Wrong Source
+        - Trust Level
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What you see, what it should be, and any links that show it. For a Trust Level, the level you suggest and the evidence.
+    validations:
+      required: true

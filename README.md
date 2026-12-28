@@ -64,6 +64,10 @@ More detail is in [docs/store-compatibility.md](docs/store-compatibility.md).
 
 Builds whose Source says they need TrollStore or a jailbreak are labelled "(TrollStore)". Builds without iPhone support are labelled "(iPad)" or "(Apple TV)". All of them are kept.
 
+## Contributing
+
+Report a bug, fix the code, add a feed or point out what has none: see [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## How it works
 
 1. Download `repo.json`. If it's broken or shrank by more than half, nothing is published that day.
@@ -87,6 +91,8 @@ The vocabulary is in [GLOSSARY.md](GLOSSARY.md). The reasons behind the big deci
 | `icons/` | Saved Source pictures, `<slug>.png` or `.jpg`. The build downloads Developer Sources' GitHub avatars itself; a Source without a picture gets a generated tile. Each saved file's origin is in `sources.json` (`iconFrom`) |
 | `src/`, `test/` | Code and tests (`npm test`). The index page is in `src/page/` |
 | `.github/workflows/publish.yml` | Daily build and publish |
+| `.github/workflows/test.yml` | Tests every pull request, read-only, without secrets |
+| `CONTRIBUTING.md`, `CONTRIBUTING-AGENTS.md`, `.github/ISSUE_TEMPLATE/` | The guides for contributors and their agents, and the issue forms |
 | `deploy/wrangler.jsonc` | Cloudflare Worker config, copied to the `publish` branch root by every build |
 | `docs/` | ADRs, Store research, data notes, GitHub limits |
 | `.scratch/` | Open specs, tickets and parked ideas, plus `closed.md` (local issue tracker) |
