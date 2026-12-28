@@ -67,6 +67,16 @@ export function mergeArchives(a, b) {
   return merged;
 }
 
+/** The lines of the archive folder `path`, by Facts key; writes nothing, and none when there is no folder. */
+export function readArchive(path) {
+  const lines = new Map();
+  for (const name of SHARD_FILES) {
+    const file = join(path, name);
+    if (existsSync(file)) addArchiveText(lines, readFileSync(file, 'utf8'));
+  }
+  return lines;
+}
+
 /**
  * Opens the archive folder `path`: `lines` is a Map by Facts key, `add` records that an input listed an Entry on a
  * day and appends the line immediately, `compact` rewrites the files whose lines changed, sorted by Facts key.
@@ -74,11 +84,7 @@ export function mergeArchives(a, b) {
 export function openArchive(path) {
   mkdirSync(path, { recursive: true });
   endLastLines(path);
-  const lines = new Map();
-  for (const name of SHARD_FILES) {
-    const file = join(path, name);
-    if (existsSync(file)) addArchiveText(lines, readFileSync(file, 'utf8'));
-  }
+  const lines = readArchive(path);
   /** Puts one listing of an Entry into `lines`; returns its Facts key. */
   const note = (entry, { input, position, date, sourceSlug }) => {
     const key = factsKey(urlOf(entry));

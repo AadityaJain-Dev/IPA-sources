@@ -1,0 +1,464 @@
+{
+  "index.json": {
+    "generatedAt": "2026-12-22T03:00:00.000Z",
+    "aggregate": {
+      "entries": 14
+    },
+    "sources": [
+      {
+        "slug": "ipavault",
+        "name": "@ipavault",
+        "kind": "telegram",
+        "url": "https://example.github.io/ipa-sources/sources/ipavault.json",
+        "apps": 2,
+        "entries": 4,
+        "unverified": 0,
+        "trust": "standard",
+        "trustReason": null,
+        "cautionReason": null,
+        "icon": "icons/ipavault.png"
+      },
+      {
+        "slug": "kamohacks",
+        "name": "@kamohacks",
+        "kind": "telegram",
+        "url": "https://example.github.io/ipa-sources/sources/kamohacks.json",
+        "apps": 1,
+        "entries": 2,
+        "unverified": 0,
+        "trust": "standard",
+        "trustReason": null,
+        "cautionReason": null,
+        "icon": "icons/kamohacks.png"
+      },
+      {
+        "slug": "apptesters",
+        "name": "AppTesters",
+        "kind": "repository",
+        "url": "https://example.github.io/ipa-sources/sources/apptesters.json",
+        "apps": 2,
+        "entries": 3,
+        "unverified": 0,
+        "trust": "standard",
+        "trustReason": null,
+        "cautionReason": null,
+        "icon": "icons/apptesters.png"
+      },
+      {
+        "slug": "tubevault",
+        "name": "TubeVault",
+        "kind": "website",
+        "url": "https://example.github.io/ipa-sources/sources/tubevault.json",
+        "apps": 1,
+        "entries": 2,
+        "unverified": 0,
+        "trust": "standard",
+        "trustReason": null,
+        "cautionReason": null,
+        "icon": "icons/tubevault.png"
+      },
+      {
+        "slug": "github-utmapp",
+        "name": "osy (utmapp)",
+        "kind": "developer",
+        "url": "https://example.github.io/ipa-sources/sources/github-utmapp.json",
+        "apps": 1,
+        "entries": 1,
+        "unverified": 1,
+        "trust": "standard",
+        "trustReason": null,
+        "cautionReason": null,
+        "icon": "icons/github-utmapp.png"
+      },
+      {
+        "slug": "unclassified",
+        "name": "Unclassified",
+        "kind": "mixed",
+        "url": "https://example.github.io/ipa-sources/sources/unclassified.json",
+        "apps": 2,
+        "entries": 2,
+        "unverified": 0,
+        "trust": "standard",
+        "trustReason": null,
+        "cautionReason": null,
+        "icon": "icons/unclassified.png"
+      }
+    ]
+  },
+  "sources/apptesters.json": {
+    "name": "AppTesters",
+    "identifier": "io.github.example.ipa-sources.apptesters",
+    "subtitle": "Repository",
+    "sourceURL": "https://example.github.io/ipa-sources/sources/apptesters.json",
+    "iconURL": "https://example.github.io/ipa-sources/icons/apptesters.png",
+    "website": "https://github.com/apptesters-org/AppTesters_Repo",
+    "META": {
+      "repoName": "AppTesters",
+      "repoIcon": "https://example.github.io/ipa-sources/icons/apptesters.png"
+    },
+    "news": [],
+    "apps": [
+      {
+        "name": "Ketoapp",
+        "bundleIdentifier": "com.lappir.keto",
+        "bundleID": "com.lappir.keto",
+        "developerName": "AppTesters IPA Repo",
+        "subtitle": "Injected with Pro",
+        "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.lappir.keto\n• iOS 15.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · example.github.io\n──────────\nA test app.",
+        "iconURL": "https://example.com/icon.png",
+        "icon": "https://example.com/icon.png",
+        "tintColor": "000000",
+        "versions": [
+          {
+            "version": "10.2",
+            "buildVersion": "10.2",
+            "date": "2026-12-21",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Ketoapp_10.2_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+            "size": 604,
+            "minOSVersion": "15.0",
+            "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.lappir.keto\n• iOS 15.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · example.github.io\n──────────\nA test app."
+          }
+        ],
+        "version": "10.2",
+        "versionDate": "2026-12-21",
+        "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.lappir.keto\n• iOS 15.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · example.github.io\n──────────\nA test app.",
+        "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Ketoapp_10.2_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+        "size": 604,
+        "minOSVersion": "15.0",
+        "fullDate": "20261221000000",
+        "type": 1
+      },
+      {
+        "name": "Fitia",
+        "bundleIdentifier": "com.ulisesolave.Fitia",
+        "bundleID": "com.ulisesolave.Fitia",
+        "developerName": "AppTesters IPA Repo",
+        "subtitle": "Injected with Pro",
+        "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.ulisesolave.Fitia\n• iOS 15.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · example.github.io\n──────────\nA test app.",
+        "iconURL": "https://example.com/icon.png",
+        "icon": "https://example.com/icon.png",
+        "tintColor": "000000",
+        "versions": [
+          {
+            "version": "25.5",
+            "buildVersion": "25.5",
+            "date": "2026-12-17",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/Fitia_25.5_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+            "size": 610,
+            "minOSVersion": "15.0",
+            "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.ulisesolave.Fitia\n• iOS 15.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · example.github.io\n──────────\nA test app."
+          },
+          {
+            "version": "25.4.5",
+            "buildVersion": "25.4.5",
+            "date": "2026-12-14",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Fitia_25.4.5_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+            "size": 612,
+            "minOSVersion": "15.0",
+            "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.ulisesolave.Fitia\n• iOS 15.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · example.github.io\n──────────\nA test app."
+          }
+        ],
+        "version": "25.5",
+        "versionDate": "2026-12-17",
+        "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.ulisesolave.Fitia\n• iOS 15.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · example.github.io\n──────────\nA test app.",
+        "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/Fitia_25.5_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+        "size": 610,
+        "minOSVersion": "15.0",
+        "fullDate": "20261217000000",
+        "type": 1
+      }
+    ]
+  },
+  "sources/github-utmapp.json": {
+    "name": "osy (utmapp)",
+    "identifier": "io.github.example.ipa-sources.github-utmapp",
+    "subtitle": "Developer’s own releases",
+    "sourceURL": "https://example.github.io/ipa-sources/sources/github-utmapp.json",
+    "iconURL": "https://example.github.io/ipa-sources/icons/github-utmapp.png",
+    "website": "https://github.com/utmapp",
+    "META": {
+      "repoName": "osy (utmapp)",
+      "repoIcon": "https://example.github.io/ipa-sources/icons/github-utmapp.png"
+    },
+    "news": [],
+    "apps": [
+      {
+        "name": "UTM",
+        "bundleIdentifier": "com.utmapp.UTM",
+        "bundleID": "com.utmapp.UTM",
+        "developerName": "osy",
+        "subtitle": "Virtual machines for iOS",
+        "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• iOS 14.0 or later\n──────────\nA test app.",
+        "iconURL": "https://example.com/icon.png",
+        "icon": "https://example.com/icon.png",
+        "tintColor": "000000",
+        "versions": [
+          {
+            "version": "4.6.4",
+            "date": "2024-03-01",
+            "downloadURL": "https://github.com/utmapp/UTM/releases/download/v4.6.4/UTM.ipa",
+            "size": 1000000,
+            "minOSVersion": "14.0",
+            "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• iOS 14.0 or later\n──────────\nA test app."
+          }
+        ],
+        "version": "4.6.4",
+        "versionDate": "2024-03-01",
+        "versionDescription": "⚠ Not yet verified; details below are the Source's\n• iOS 14.0 or later\n──────────\nA test app.",
+        "downloadURL": "https://github.com/utmapp/UTM/releases/download/v4.6.4/UTM.ipa",
+        "size": 1000000,
+        "minOSVersion": "14.0",
+        "fullDate": "20240301000000",
+        "type": 1
+      }
+    ]
+  },
+  "sources/ipavault.json": {
+    "name": "@ipavault",
+    "identifier": "io.github.example.ipa-sources.ipavault",
+    "subtitle": "Telegram channel",
+    "sourceURL": "https://example.github.io/ipa-sources/sources/ipavault.json",
+    "iconURL": "https://example.github.io/ipa-sources/icons/ipavault.png",
+    "website": "https://t.me/ipavault",
+    "META": {
+      "repoName": "@ipavault",
+      "repoIcon": "https://example.github.io/ipa-sources/icons/ipavault.png"
+    },
+    "news": [],
+    "apps": [
+      {
+        "name": "YouTube (YTPlus 6.0.3)",
+        "bundleIdentifier": "com.google.ios.youtube",
+        "bundleID": "com.google.ios.youtube",
+        "developerName": "@ipavault",
+        "subtitle": "Tweaks: YTLite",
+        "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.google.ios.youtube\n• iOS 15.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · example.github.io\n──────────\nA test app.",
+        "iconURL": "https://example.com/icon.png",
+        "icon": "https://example.com/icon.png",
+        "tintColor": "000000",
+        "versions": [
+          {
+            "version": "19.20.2",
+            "buildVersion": "19.20.2",
+            "date": "2026-12-21",
+            "downloadURL": "https://fastsign.dev/d/9esg0fvt/ipavault/2036-YouTube%2019.20.2%20%28YTPlus%206.0.3%29%20%5B@ipavault%5D.ipa",
+            "size": 614,
+            "minOSVersion": "15.0",
+            "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.google.ios.youtube\n• iOS 15.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · example.github.io\n──────────\nA test app."
+          }
+        ],
+        "version": "19.20.2",
+        "versionDate": "2026-12-21",
+        "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.google.ios.youtube\n• iOS 15.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · example.github.io\n──────────\nA test app.",
+        "downloadURL": "https://fastsign.dev/d/9esg0fvt/ipavault/2036-YouTube%2019.20.2%20%28YTPlus%206.0.3%29%20%5B@ipavault%5D.ipa",
+        "size": 614,
+        "minOSVersion": "15.0",
+        "fullDate": "20261221000000",
+        "type": 1
+      },
+      {
+        "name": "Spotify",
+        "bundleIdentifier": "com.spotify.client",
+        "bundleID": "com.spotify.client",
+        "developerName": "@ipavault",
+        "subtitle": "Tweaks: spotifyglass",
+        "localizedDescription": "• Tweaks: EeveeSpotify\n• Bundle ID: com.spotify.client\n• iOS 15.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · example.github.io\n──────────\nA test app.",
+        "iconURL": "https://example.com/icon.png",
+        "icon": "https://example.com/icon.png",
+        "tintColor": "000000",
+        "versions": [
+          {
+            "version": "9.2.10",
+            "buildVersion": "9.2.10",
+            "date": "2026-12-20",
+            "downloadURL": "https://fastsign.dev/d/9esg0fvt/ipavault/2041-Spotify%209.2.10%20%28Vitrine%201.0.0-b24%29%20No%20Plugins.ipa",
+            "size": 778,
+            "minOSVersion": "15.0",
+            "localizedDescription": "• Tweaks: EeveeSpotify\n• Bundle ID: com.spotify.client\n• iOS 15.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · example.github.io\n──────────\nA test app."
+          }
+        ],
+        "version": "9.2.10",
+        "versionDate": "2026-12-20",
+        "versionDescription": "• Tweaks: EeveeSpotify\n• Bundle ID: com.spotify.client\n• iOS 15.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · example.github.io\n──────────\nA test app.",
+        "downloadURL": "https://fastsign.dev/d/9esg0fvt/ipavault/2041-Spotify%209.2.10%20%28Vitrine%201.0.0-b24%29%20No%20Plugins.ipa",
+        "size": 778,
+        "minOSVersion": "15.0",
+        "fullDate": "20261220000000",
+        "type": 1
+      }
+    ]
+  },
+  "sources/kamohacks.json": {
+    "name": "@kamohacks",
+    "identifier": "io.github.example.ipa-sources.kamohacks",
+    "subtitle": "Telegram channel",
+    "sourceURL": "https://example.github.io/ipa-sources/sources/kamohacks.json",
+    "iconURL": "https://example.github.io/ipa-sources/icons/kamohacks.png",
+    "website": "https://t.me/kamohacks",
+    "META": {
+      "repoName": "@kamohacks",
+      "repoIcon": "https://example.github.io/ipa-sources/icons/kamohacks.png"
+    },
+    "news": [],
+    "apps": [
+      {
+        "name": "Car Parking",
+        "bundleIdentifier": "com.olzhas.carparking.multyplayer",
+        "bundleID": "com.olzhas.carparking.multyplayer",
+        "developerName": "@kamohacks",
+        "subtitle": "Injected with Pro",
+        "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.olzhas.carparking.multyplayer\n• iOS 15.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · example.github.io\n──────────\nA test app.",
+        "iconURL": "https://example.com/icon.png",
+        "icon": "https://example.com/icon.png",
+        "tintColor": "000000",
+        "versions": [
+          {
+            "version": "4.10.0",
+            "buildVersion": "4.10.0",
+            "date": "2026-12-15",
+            "downloadURL": "https://fastsign.dev/d/9esg0fvt/kamohacks/17162-Car%20Parking%20-%20KamoHacks%20%5B4.10.0%5D.ipa",
+            "size": 624,
+            "minOSVersion": "15.0",
+            "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.olzhas.carparking.multyplayer\n• iOS 15.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · example.github.io\n──────────\nA test app."
+          }
+        ],
+        "version": "4.10.0",
+        "versionDate": "2026-12-15",
+        "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.olzhas.carparking.multyplayer\n• iOS 15.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · example.github.io\n──────────\nA test app.",
+        "downloadURL": "https://fastsign.dev/d/9esg0fvt/kamohacks/17162-Car%20Parking%20-%20KamoHacks%20%5B4.10.0%5D.ipa",
+        "size": 624,
+        "minOSVersion": "15.0",
+        "fullDate": "20261215000000",
+        "type": 1
+      }
+    ]
+  },
+  "sources/tubevault.json": {
+    "name": "TubeVault",
+    "identifier": "io.github.example.ipa-sources.tubevault",
+    "subtitle": "Website",
+    "sourceURL": "https://example.github.io/ipa-sources/sources/tubevault.json",
+    "iconURL": "https://example.github.io/ipa-sources/icons/tubevault.png",
+    "META": {
+      "repoName": "TubeVault",
+      "repoIcon": "https://example.github.io/ipa-sources/icons/tubevault.png"
+    },
+    "news": [],
+    "apps": [
+      {
+        "name": "uYouEnhanced (3.0.6)",
+        "bundleIdentifier": "com.google.ios.youtube",
+        "bundleID": "com.google.ios.youtube",
+        "developerName": "TubeVault",
+        "subtitle": "Tweaks: uYouEnhanced",
+        "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.google.ios.youtube\n• iOS 15.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · example.github.io\n──────────\nA test app.",
+        "iconURL": "https://example.com/icon.png",
+        "icon": "https://example.com/icon.png",
+        "tintColor": "000000",
+        "versions": [
+          {
+            "version": "21.49.5",
+            "buildVersion": "21.49.5",
+            "date": "2026-12-20",
+            "downloadURL": "https://repo.ballermc.com/tubevault/uYouEnhanced%20v21.49.5-3.0.6.ipa",
+            "size": 614,
+            "minOSVersion": "15.0",
+            "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.google.ios.youtube\n• iOS 15.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · example.github.io\n──────────\nA test app."
+          },
+          {
+            "version": "21.50.4",
+            "buildVersion": "21.50.4",
+            "date": "2026-12-14",
+            "downloadURL": "https://repo.ballermc.com/tubevault/YTKACE_1.2.2_YouTube_21.50.4.ipa",
+            "size": 614,
+            "minOSVersion": "15.0",
+            "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.google.ios.youtube\n• iOS 15.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · example.github.io\n──────────\nA test app."
+          }
+        ],
+        "version": "21.49.5",
+        "versionDate": "2026-12-20",
+        "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.google.ios.youtube\n• iOS 15.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · example.github.io\n──────────\nA test app.",
+        "downloadURL": "https://repo.ballermc.com/tubevault/uYouEnhanced%20v21.49.5-3.0.6.ipa",
+        "size": 614,
+        "minOSVersion": "15.0",
+        "fullDate": "20261220000000",
+        "type": 1
+      }
+    ]
+  },
+  "sources/unclassified.json": {
+    "name": "Unclassified",
+    "identifier": "io.github.example.ipa-sources.unclassified",
+    "subtitle": "Mixed Sources",
+    "sourceURL": "https://example.github.io/ipa-sources/sources/unclassified.json",
+    "iconURL": "https://example.github.io/ipa-sources/icons/unclassified.png",
+    "META": {
+      "repoName": "Unclassified",
+      "repoIcon": "https://example.github.io/ipa-sources/icons/unclassified.png"
+    },
+    "news": [],
+    "apps": [
+      {
+        "name": "FastSign",
+        "bundleIdentifier": "dev.fastsign.app",
+        "bundleID": "dev.fastsign.app",
+        "developerName": "FastSign",
+        "subtitle": "Injected with Pro",
+        "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: dev.fastsign.app\n• iOS 15.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · example.github.io\n──────────\nA test app.",
+        "iconURL": "https://example.com/icon.png",
+        "icon": "https://example.com/icon.png",
+        "tintColor": "000000",
+        "category": "utilities",
+        "versions": [
+          {
+            "version": "1.1",
+            "buildVersion": "1.1",
+            "date": "2026-12-21",
+            "downloadURL": "https://fastsign.dev/ios/builds/FastSign-1.1-9.ipa",
+            "size": 604,
+            "minOSVersion": "15.0",
+            "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: dev.fastsign.app\n• iOS 15.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · example.github.io\n──────────\nA test app."
+          }
+        ],
+        "version": "1.1",
+        "versionDate": "2026-12-21",
+        "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: dev.fastsign.app\n• iOS 15.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · example.github.io\n──────────\nA test app.",
+        "downloadURL": "https://fastsign.dev/ios/builds/FastSign-1.1-9.ipa",
+        "size": 604,
+        "minOSVersion": "15.0",
+        "fullDate": "20261221000000",
+        "type": 1
+      },
+      {
+        "name": "LocSim_1.4.1k_TS (TrollStore)",
+        "bundleIdentifier": "com.locsim.app",
+        "bundleID": "com.locsim.app",
+        "developerName": "LocSim_1.4.1k_TS x CyPwn",
+        "subtitle": "Subscription unlocked. TrollStore/Jailbreak only",
+        "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: com.locsim.app\n• iOS 15.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · example.github.io\n──────────\nA test app.",
+        "iconURL": "https://example.com/icon.png",
+        "icon": "https://example.com/icon.png",
+        "tintColor": "000000",
+        "versions": [
+          {
+            "version": "1.4.1k",
+            "buildVersion": "1.4.1k",
+            "date": "2025-06-01",
+            "downloadURL": "https://ipa.cypwn.xyz/ipas/LocSim_1.4.1k_TS.ipa",
+            "size": 602,
+            "minOSVersion": "15.0",
+            "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: com.locsim.app\n• iOS 15.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · example.github.io\n──────────\nA test app."
+          }
+        ],
+        "version": "1.4.1k",
+        "versionDate": "2025-06-01",
+        "versionDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: com.locsim.app\n• iOS 15.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · example.github.io\n──────────\nA test app.",
+        "downloadURL": "https://ipa.cypwn.xyz/ipas/LocSim_1.4.1k_TS.ipa",
+        "size": 602,
+        "minOSVersion": "15.0",
+        "fullDate": "20250601000000",
+        "type": 1
+      }
+    ]
+  }
+}
