@@ -19,25 +19,26 @@ It must work in every common **Store**: AltStore, SideStore, Feather, Ksign, Bar
 
 ## Pipeline (one run)
 
-1. **Fetch** the **Aggregate Repo**. Keep the raw file only as a workflow artifact (14 days), never in git.
-2. **Sanity check.** Stop without publishing if any of these hold:
+1. **Collect** (`src/collect.js`). Each **Collector** gives one result per input it reads; their **Entries** go on in one list, input after input, each in its own order. There is one **Collector**, the **Aggregate Repo**. It downloads the file (or reads `--aggregate`); keep the raw file only as a workflow artifact (14 days), never in git.
+
+   Its sanity check: stop without publishing if any of these hold:
    - the download fails
    - the JSON is invalid
    - `apps` is missing
    - the **Entry** count is below `minEntryRatio` (0.5) of the previous run's count, taken from the published `index.json`
 
    Yesterday's published files then stay live. The check is on what `repo.json` itself holds, not on the **Entry** archive, and `index.json`'s **Aggregate Repo** count stays that of `repo.json`.
-3. **Keep** every listed **Entry** in the **Entry** archive (`entry-archive/` in the state folder; format under *Code and tests*), as it came, with `from: { "aggregate": <its position in repo.json> }`. Of two **Entries** with one **Facts key** (a few share a download URL), the first is kept. An **Entry** the **Aggregate Repo** no longer lists therefore stays known (see *What is published* below).
-4. **Clean** each **Entry**, today's and the ones only the archive has alike, so a changed rule applies to old lines too:
+2. **Keep** every listed **Entry** in the **Entry** archive (`entry-archive/` in the state folder; format under *Code and tests*), as it came, with `from: { "aggregate": <its position in repo.json> }`. Of two **Entries** with one **Facts key** (a few share a download URL), the first is kept. An **Entry** the **Aggregate Repo** no longer lists therefore stays known (see *What is published* below).
+3. **Clean** each **Entry**, today's and the ones only the archive has alike, so a changed rule applies to old lines too:
    - Drop the aggregator's appended promo line (`stripDescriptionPatterns` in `config.json`). Today that is the "Get pinged … discord.gg/mnJjP5qJRC" trailer, on 16,117 of 16,118 **Entries**. Each **Source**'s own text stays.
    - Drop the top-level `news` (a cert-seller ad).
    - Drop **Entries** whose **Download Origin** is in `excludedOrigins` (see *Sources*).
-5. **Inspect IPAs** that have no saved facts yet, within this run's budget, then run the **passes** over what they hold (see *IPA inspection*). This covers every **Entry** the build knows: today's, and every archived one not from an excluded origin, `unreadable` ones included.
+4. **Inspect IPAs** that have no saved facts yet, within this run's budget, then run the **passes** over what they hold (see *IPA inspection*). This covers every **Entry** the build knows: today's, and every archived one not from an excluded origin, `unreadable` ones included.
    Then **look up** the real bundle IDs of those facts in the App Store (see *App Store lookup*).
-6. **Classify** each published **Entry** into a **Source** by its **Download Origin** (see *Sources*). The classification is not stored, so a new rule can move an archived **Entry** too.
-7. **Group** each **Source**'s **Entries** into **Apps** (by real bundle ID), then into **Variants** (by **Fingerprint**), and give each **Variant** its **Variant ID** (see *Variants*).
-8. **Build** each **Source File** (see *Source File format*), plus `index.json`, `index.html` and the run report.
-9. **Save** the state to the **Backend**, then **publish** to the `publish` branch: commit only if something changed, keeping history.
+5. **Classify** each published **Entry** into a **Source** by its **Download Origin** (see *Sources*). The classification is not stored, so a new rule can move an archived **Entry** too.
+6. **Group** each **Source**'s **Entries** into **Apps** (by real bundle ID), then into **Variants** (by **Fingerprint**), and give each **Variant** its **Variant ID** (see *Variants*).
+7. **Build** each **Source File** (see *Source File format*), plus `index.json`, `index.html` and the run report.
+8. **Save** the state to the **Backend**, then **publish** to the `publish` branch: commit only if something changed, keeping history.
 
 **What is published**, none of it from an excluded origin:
 
@@ -395,7 +396,7 @@ Re-running the same command resumes: URLs already `ok`, and `unreadable` ones no
 
 ### Local seed run
 
-- `npm run seed`: inspects every IPA with no per-run limit, including each `ok` one below the current **Facts version**, then runs every pass with no limit (see *Passes*). An IPA in the local facts archive is moved back to the store instead of read. An old record stays in use until the new one replaces it, so a re-read stopped half way loses nothing. The first one (2026-12-21/22) took about 9 hours across two computers, at about 100 GitHub reads a minute; its results are in [docs/aggregate-repo.md](aggregate-repo.md). It writes the facts store and `hosts.json` under `.cache/_state/` (gitignored), and at the end of every run `.cache/seed-report.md`: this run's counts, where every IPA stands (ok, damaged, failed, unreadable, never tried), how many `ok` records are still below the current **Facts version**, a per-host table of what is left (those included), one line of counts per pass, unreachable hosts, upgrades that failed this run, and every failed or unreadable IPA with its reason.
+- `npm run seed`: runs *Collect* (see *Pipeline*) without the comparison with a previous count, and inspects every IPA of its **Entries** with no per-run limit, including each `ok` one below the current **Facts version**, then runs every pass with no limit (see *Passes*). An IPA in the local facts archive is moved back to the store instead of read. An old record stays in use until the new one replaces it, so a re-read stopped half way loses nothing. The first one (2026-12-21/22) took about 9 hours across two computers, at about 100 GitHub reads a minute; its results are in [docs/aggregate-repo.md](aggregate-repo.md). It writes the facts store and `hosts.json` under `.cache/_state/` (gitignored), and at the end of every run `.cache/seed-report.md`: this run's counts, where every IPA stands (ok, damaged, failed, unreadable, never tried), how many `ok` records are still below the current **Facts version**, a per-host table of what is left (those included), one line of counts per pass, unreachable hosts, upgrades that failed this run, and every failed or unreadable IPA with its reason.
 - **Which Backend.** The seed commands read its `owner/name` from `BACKEND_REPO`, in the environment or else in a gitignored `.env` in the repository folder (the environment wins). It is checked like a config value: missing, or not `owner/name`, stops the command before any git call with a message that does not repeat the value. The name is never written into `config.json`, a log line or a report: it is taken out of git's own error messages too. The remote is `https://github.com/<BACKEND_REPO>.git`, reached with the user's own git login (but see `BACKEND_DIR`).
 - The commands keep a clone of the **Backend** in `.cache/backend` (see *State folder sync*) and move state between it and `.cache/_state`. Which files move, and how two copies are merged, comes from the state-file list (see *Code and tests*): today the facts store, its archive, the **Entry** archive and every pass store go both ways and `bridges.json` only comes down, so a local seed can read private feeds. `hosts.json`, the avatars and `variants.json` are never copied into `.cache/_state` or out of it (the clone, being a full one, holds them).
 - **The user's own clone (`BACKEND_DIR`).** Optional, read like `BACKEND_REPO`: the path of an existing clone of the **Backend**, relative to the repository folder unless absolute. The commands then use it instead of `.cache/backend` and never clone. It is meant for a user whose HTTPS login cannot see the **Backend**: its `origin` is used as it is (SSH, say) and never rewritten. It should be a clone used for nothing else.
@@ -497,6 +498,8 @@ Top level:
 - `name`: the **Source** name
 - `identifier`: `<identifierPrefix>.<slug>`. It must be unique per file: Feather and BariStore treat a repeated `identifier` as the same source.
 - `subtitle`: the kind of **Source**, for example "Telegram channel"
+- `description`: written by the build, never by hand: "Apps from <name>, <kind>: <n> apps, builds checked from their IPAs and unchecked ones marked. Updated daily by <host of baseURL> from Alan’s Gigantic Repo and feeds." `<n>` counts the file's published apps; `<kind>` is "a Telegram channel", "a repository", "a website", "a developer’s own releases" or "mixed Sources" (**Unclassified**)
+- `tintColor`: six hex digits from the published **Source Icon**: a PNG's colour, worked out as for app icons (`src/tint.js`), or a generated tile's own background. Left out for a JPEG (it is not decoded), for a PNG that cannot be read, and when `sources.json` sets its own `iconURL`
 - `sourceURL`: `<baseURL>/sources/<slug>.json`
 - `iconURL`: `sources.json`'s `iconURL` if set, otherwise the **Source**'s published icon (see *Source icons*)
 - `website`: the **Source**'s homepage or channel link if known
@@ -538,6 +541,7 @@ AltStore, SideStore and Feather fail the **entire** source if any one app is inv
 - each version needs a string `version`, a `date` as `YYYY-MM-DD` or `YYYY-MM-DDTHH:MM:SS` with `Z` or `±HH:MM` (no fractional seconds), a valid `downloadURL` and an integer `size`
 - `minOSVersion` must be a string
 - `tintColor`, when present, must be six hex digits
+- the file's own `description` must be a non-empty string and its `tintColor`, when present, six hex digits. The build makes both, so a failure stops the build
 - `screenshotURLs`, when present, must be URLs; `screenshots`, when present, must be `{ iphone, ipad }`, with a size on every iPad screenshot
 - no `marketplaceID`
 - at least one version
@@ -750,7 +754,7 @@ Two settings are kept out of it, in the environment or `.env`: `BACKEND_REPO`, w
 
 - Node ≥ 22, ES modules. The pipeline uses built-ins only (`fetch`, `zlib`, `node:test`). The index page adds development dependencies: `tailwindcss` and `@tailwindcss/cli` (the stylesheet) and `lucide-static` (icons), installed with `npm ci` from `package-lock.json`.
 - Modules (`src/`), each testable without the network:
-  - aggregate fetch and sanity check
+  - *Collect* (`collect.js`) and the **Aggregate Repo** **Collector**: fetch and sanity check (`aggregate.js`)
   - **Source** classification
   - `feeds.json` and the slug rules (`feeds.js`, not yet used by the pipeline; see *Feeds*)
   - zip reader (central directory and single files)

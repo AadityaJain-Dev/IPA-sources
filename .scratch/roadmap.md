@@ -90,10 +90,9 @@ Everything below has no open blocker. Each item is one agent; check the shared-f
 
 **Agents, Track B first:**
 - source-categories 01 and app-store-lookup 02 (both edit `src/source-file.js`)
-- store-fields 02 (also edits `src/source-file.js`)
 
 **Agents, Track A, when there is room:**
-- entry-archive 03 (seed commands carry the Entry archive), collect-step 03 (the Aggregate Repo as the first Collector); both edit `src/pipeline.js`
+- collect-step 04 (merge Upstreams), entry-archive 03 (seed commands carry the Entry archive); both edit `src/pipeline.js`
 
 **You (the maintainer):**
 - telegram-bridge 01 (`needs-info`): research the four decisions and how fastsign does it.

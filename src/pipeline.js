@@ -1,14 +1,15 @@
-// The whole run, used by the CLI: fetch → keep in the Entry archive → clean → inspect IPAs → classify → Variants → Source Files →
+// The whole run, used by the CLI: collect → keep in the Entry archive → clean → inspect IPAs → classify → Variants → Source Files →
 // index and report.
 import { existsSync, mkdirSync, readFileSync, writeFileSync, readdirSync, statSync, rmSync, copyFileSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { fetchAggregate, checkSanity, cleanAggregate, includedEntries } from './aggregate.js';
+import { aggregateCollector, cleanAggregate, includedEntries } from './aggregate.js';
+import { collect } from './collect.js';
 import { publishIcons } from './icons.js';
 import { refreshAvatars, AVATARS_DIR } from './avatars.js';
 import { loadTrust } from './trust.js';
 import { loadSources, classifyEntries, orderedSources } from './sources.js';
-import { openArchive, ENTRY_ARCHIVE_DIR } from './entry-archive.js';
+import { openArchive, readArchive, ENTRY_ARCHIVE_DIR } from './entry-archive.js';
 import { openFactsStore, markAndPrune, restoreArchived, factsVersionOf, STATUS, FACTS_VERSION, FACTS_DIR, ARCHIVE_DIR } from './facts-store.js';
 import { createIpaReader } from './ipa-reader.js';
 import { inspect, realClock, hostKey } from './inspector.js';
@@ -44,13 +45,33 @@ export const PASSES = Object.freeze([
 const ICONS_DIR = fileURLToPath(new URL('../icons', import.meta.url));
 
 /**
- * Reads the IPAs and then runs the passes over what they hold, sharing one set of host rules with the saved host state;
- * `recheckHosts` forgets it first (e.g. on a new network). `unlimited` gives the passes no budget, as for the seed.
- * Returns the inspection summary, with `passes` and whatever stopped either of them early.
+ * The saved host state, loaded once so that Collect and inspection share it, and `save` to write it back.
+ * `recheckHosts` forgets it first (e.g. on a new network).
  */
-async function inspectAndRunPasses(urls, { stateDir, config, fetch, recheckHosts, store, readIpa, passes, unlimited = false, stopSignal, clock, log, onProgress, part, ...options }) {
+function openHostState(stateDir, recheckHosts) {
   const path = join(stateDir, HOSTS_FILE);
   const hostState = recheckHosts ? new Map() : loadHostState(path);
+  return { hostState, save: () => saveHostState(path, hostState) };
+}
+
+/** What every Collector gets (src/collect.js). The Entry archive is read only when a Collector asks for its lines. */
+function collectContext({ stateDir, ...ctx }) {
+  let lines;
+  const archive = {
+    get lines() {
+      return (lines ??= readArchive(join(stateDir, ENTRY_ARCHIVE_DIR)));
+    },
+  };
+  return { ...ctx, archive };
+}
+
+/**
+ * Reads the IPAs and then runs the passes over what they hold, sharing one set of host rules over `hosts`
+ * (openHostState), which is saved afterwards. `unlimited` gives the passes no budget, as for the seed.
+ * Returns the inspection summary, with `passes` and whatever stopped either of them early.
+ */
+async function inspectAndRunPasses(urls, { stateDir, config, fetch, hosts, store, readIpa, passes, unlimited = false, stopSignal, clock, log, onProgress, part, ...options }) {
+  const { hostState } = hosts;
   const checkInternet = internetCheck(config.aggregateURL, { fetch, userAgent: config.ipaReads.userAgent });
   const rules = createHostRules({ config, hostState, clock, checkInternet, log });
   const shared = { config, readIpa, rules, stopSignal, clock, log, onProgress, part };
@@ -72,19 +93,18 @@ async function inspectAndRunPasses(urls, { stateDir, config, fetch, recheckHosts
     }
     return { ...inspection, unreachableHosts: unreachable, skippedHosts: [...skipped.values()], stoppedReason: ran.stoppedReason, passes: ran.passes };
   } finally {
-    saveHostState(path, hostState);
+    hosts.save();
   }
 }
 
 const writeJSON = (path, value) => writeFileSync(path, `${JSON.stringify(value, null, 2)}\n`);
 
-/** Reads the Aggregate Repo from a local file or downloads it. Returns { data, text }. */
-export async function loadAggregate({ config, aggregateFile, fetch }) {
-  if (aggregateFile) {
-    const text = readFileSync(aggregateFile, 'utf8');
-    return { data: JSON.parse(text), text };
-  }
-  return fetchAggregate(config.aggregateURL, { fetch, userAgent: config.ipaReads.userAgent });
+/** Keeps the Aggregate Repo's raw file, as collected, at `path`. */
+function saveRawAggregate(path, results) {
+  const { text } = results.find((result) => result.input === 'aggregate') ?? {};
+  if (text === undefined) return;
+  mkdirSync(dirname(resolve(path)), { recursive: true });
+  writeFileSync(path, text);
 }
 
 /** Every IPA URL, newest Entries first, so a limited budget reads what is new before old backlog. */
@@ -167,20 +187,17 @@ export function progressLine(p) {
  * that part.
  * Returns the inspection summary.
  */
-export async function runSeed({ config, stateDir, aggregateFile, fetch = globalThis.fetch, clock = realClock, stopSignal, hardSignal, log = () => {}, onProgress = () => {}, saveAggregate, recheckHosts = false, factsVersion = FACTS_VERSION, passes = PASSES, part }) {
-  const { data, text } = await loadAggregate({ config, aggregateFile, fetch });
-  checkSanity(data, { minEntryRatio: config.minEntryRatio });
-  if (saveAggregate) {
-    mkdirSync(dirname(resolve(saveAggregate)), { recursive: true });
-    writeFileSync(saveAggregate, text);
-  }
+export async function runSeed({ config, stateDir, aggregateFile, fetch = globalThis.fetch, clock = realClock, stopSignal, hardSignal, log = () => {}, onProgress = () => {}, saveAggregate, recheckHosts = false, factsVersion = FACTS_VERSION, passes = PASSES, part, collectors = [aggregateCollector()] }) {
+  const hosts = openHostState(stateDir, recheckHosts);
+  const collected = await collect(collectors, collectContext({ stateDir, config, fetch, hostState: hosts.hostState, clock, log, aggregateFile }));
+  if (saveAggregate) saveRawAggregate(saveAggregate, collected.results);
   const store = openFactsStore(join(stateDir, FACTS_DIR), { log });
   const readIpa = createIpaReader({ fetch, userAgent: config.ipaReads.userAgent, timeoutMs: config.ipaReads.timeoutMs, signal: hardSignal });
-  const urls = ipaURLs(includedEntries(data.apps, config.excludedOrigins));
+  const urls = ipaURLs(includedEntries(collected.entries, config.excludedOrigins));
   restoreArchived(store, openFactsStore(join(stateDir, ARCHIVE_DIR), { log }), urls);
   const progress = part ? (p) => onProgress({ ...p, part }) : onProgress;
   // The whole list goes in even for a part: the passes find their keys in the facts of every IPA.
-  const inspection = await inspectAndRunPasses(urls, { stateDir, config, fetch, recheckHosts, store, readIpa, passes, unlimited: true, budget: Infinity, upgrade: true, factsVersion, part, stopSignal, clock, log, onProgress: progress });
+  const inspection = await inspectAndRunPasses(urls, { stateDir, config, fetch, hosts, store, readIpa, passes, unlimited: true, budget: Infinity, upgrade: true, factsVersion, part, stopSignal, clock, log, onProgress: progress });
   const own = urls.filter((url) => inPart(url, part));
   return { ...inspection, ...(part && { part }), totals: factTotals(store.facts, own, { factsVersion }) };
 }
@@ -200,16 +217,15 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
   }
   mkdirSync(stateDir, { recursive: true });
 
-  // 1. The Aggregate Repo, checked against the last run so a broken download never wipes the Sources.
+  // 1. Collect. The Aggregate Repo is checked against the last run, so a broken download never wipes the Sources.
   const previousIndexPath = [join(site, 'index.json'), join(out, 'index.json')].find((path) => existsSync(path)) ?? join(site, 'index.json');
   const previousIndex = existsSync(previousIndexPath) ? JSON.parse(readFileSync(previousIndexPath, 'utf8')) : null;
   const previousEntryCount = previousIndex?.aggregate?.entries ?? null;
-  const { data, text } = await loadAggregate({ config, aggregateFile, fetch });
-  const { entryCount } = checkSanity(data, { previousEntryCount, minEntryRatio: config.minEntryRatio });
-  if (saveAggregate) {
-    mkdirSync(dirname(resolve(saveAggregate)), { recursive: true });
-    writeFileSync(saveAggregate, text);
-  }
+  const hosts = openHostState(stateDir, recheckHosts);
+  const collected = await collect([aggregateCollector({ previousEntryCount })], collectContext({ stateDir, config, fetch, hostState: hosts.hostState, clock, log, aggregateFile }));
+  // index.json and the report count what repo.json itself holds.
+  const entryCount = collected.entries.length;
+  if (saveAggregate) saveRawAggregate(saveAggregate, collected.results);
 
   // 2. Sources.
   const sources = loadSources(sourcesFile);
@@ -221,9 +237,9 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
   // 3. The Entry archive: every Entry ever listed is kept, and today's ones join it as they came. Today's go on in
   // repo.json's order and the ones no input lists any more after them, so ties between builds resolve as before.
   const entryArchive = openArchive(join(stateDir, ENTRY_ARCHIVE_DIR));
-  const unlisted = entryArchive.recordListing(data.apps, { input: 'aggregate', date: now() });
+  const unlisted = entryArchive.recordListing(collected.entries, { input: 'aggregate', date: now() });
   // Both are cleaned with today's rules, and lose the excluded origins.
-  const listed = cleanAggregate(data, config).apps;
+  const listed = cleanAggregate({ apps: collected.entries }, config).apps;
   const archiveOnly = cleanAggregate({ apps: unlisted }, config).apps;
   const known = [...listed, ...archiveOnly];
 
@@ -235,7 +251,7 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
   // Before the reads, so that an IPA listed again is not downloaded again.
   const restored = restoreArchived(store, factsArchive, knownURLs);
   const readIpa = createIpaReader({ fetch, userAgent: config.ipaReads.userAgent, timeoutMs: config.ipaReads.timeoutMs, signal: hardSignal });
-  const inspection = await inspectAndRunPasses(knownURLs, { stateDir, config, fetch, recheckHosts, store, readIpa, passes, budget, factsVersion, stopSignal, clock, log, onProgress });
+  const inspection = await inspectAndRunPasses(knownURLs, { stateDir, config, fetch, hosts, store, readIpa, passes, budget, factsVersion, stopSignal, clock, log, onProgress });
   if (inspection.stoppedReason === 'interrupted') {
     return { interrupted: true, inspection };
   }
@@ -281,7 +297,7 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
     const grouped = groupVariants(slug, entries, { facts: store.facts, registry, config, overrides });
     newVariants.push(...grouped.newVariants);
     grouped.unknownLibraries.forEach((name) => unknownLibraries.add(name));
-    const { file, stats, dropped: left, ownIcons, published } = buildSourceFile(source, grouped, { config, facts: store.facts, iconURL: icons.get(slug)?.url, appIcon: appIcons.urlFor, appTint: appIcons.tintFor, passStores });
+    const { file, stats, dropped: left, ownIcons, published } = buildSourceFile(source, grouped, { config, facts: store.facts, iconURL: icons.get(slug)?.url, iconTint: icons.get(slug)?.tint, appIcon: appIcons.urlFor, appTint: appIcons.tintFor, passStores });
     appIcons.publish(ownIcons);
     ownIconApps += ownIcons.length;
     const archived = file.apps.flatMap((app) => app.versions).filter((version) => keptURLs.has(version.downloadURL)).length;

@@ -7,6 +7,8 @@ import { mainTweaks } from './summary-facts.js';
 
 const SEPARATOR = '──────────';
 const KIND_LABELS = { telegram: 'Telegram channel', repository: 'Repository', website: 'Website', developer: 'Developer’s own releases', mixed: 'Mixed Sources' };
+// The same kinds, as they read inside a Source File's description.
+const KIND_PHRASES = { telegram: 'a Telegram channel', repository: 'a repository', website: 'a website', developer: 'a developer’s own releases', mixed: 'mixed Sources' };
 const DEVICE_NAMES = { iphone: 'iPhone', ipad: 'iPad', appletv: 'Apple TV', watch: 'Apple Watch', mac: 'Mac' };
 
 // ---- Small helpers -----------------------------------------------------------
@@ -367,14 +369,27 @@ function defaultWebsite(source) {
   return null;
 }
 
+function sourceDescription(source, count, host) {
+  const apps = `${count.toLocaleString('en-US')} ${count === 1 ? 'app' : 'apps'}`;
+  return `Apps from ${source.name}, ${KIND_PHRASES[source.kind] ?? 'a Source'}: ${apps}, builds checked from their IPAs and unchecked ones marked. Updated daily by ${host} from Alan’s Gigantic Repo and feeds.`;
+}
+
+/** Checks the fields a Source File has about its Source. Returns a list of problems (empty when valid). */
+export function validateSourceFile(file) {
+  const problems = [];
+  if (typeof file.description !== 'string' || file.description.trim() === '') problems.push('missing description');
+  if (file.tintColor !== undefined && !/^[0-9a-f]{6}$/i.test(file.tintColor)) problems.push('bad tintColor');
+  return problems;
+}
+
 /**
- * Builds a Source File. `grouped` comes from groupVariants, `iconURL` from publishIcons, `appIcon(bundleID,
+ * Builds a Source File. `grouped` comes from groupVariants, `iconURL` and `iconTint` from publishIcons, `appIcon(bundleID,
  * fingerprintKey)` gives the address of the stored icon or null, `appTint` its tint or null, and `passStores` is what factsSummary takes. Returns
  * { file, stats, dropped, ownIcons, published }. `dropped` lists apps and versions left out by validation, for the
  * report; `ownIcons` the `[bundleID, fingerprintKey]` of each app published with the stored icon; `published` each
  * app's `{ bundleIdentifier, fingerprint }`, the Fingerprint key null when the Variant is unverified.
  */
-export function buildSourceFile(source, grouped, { config, facts, iconURL: sourceIcon, appIcon = () => null, appTint = () => null, passStores = {} }) {
+export function buildSourceFile(source, grouped, { config, facts, iconURL: sourceIcon, iconTint = null, appIcon = () => null, appTint = () => null, passStores = {} }) {
   const context = { source, facts, appIcon, appTint, passStores, ignoredLibraries: config.ignoredLibraries ?? [], host: new URL(config.baseURL).host };
   const items = [];
   const dropped = [];
@@ -409,17 +424,25 @@ export function buildSourceFile(source, grouped, { config, facts, iconURL: sourc
 
   const iconURL = cleanURL(source.iconURL) ?? cleanURL(sourceIcon);
   const website = defaultWebsite(source);
+  // The tint is our icon's, so it is left out when sources.json's own iconURL is shown instead.
+  const tintColor = cleanURL(source.iconURL) ? null : cleanTint(iconTint);
   const file = {
     name: source.name,
     identifier: `${config.identifierPrefix}.${source.slug}`,
     subtitle: KIND_LABELS[source.kind] ?? 'Source',
+    description: sourceDescription(source, items.length, context.host),
     sourceURL: `${config.baseURL}/sources/${source.slug}.json`,
     ...(iconURL ? { iconURL } : {}),
     ...(website ? { website } : {}),
+    ...(tintColor ? { tintColor } : {}),
     META: { repoName: source.name, ...(iconURL ? { repoIcon: iconURL } : {}) },
     news: [],
     apps: items.map((item) => item.app),
   };
+
+  // Both are made here, so a problem is a bug: better no build than a file a Store rejects.
+  const invalid = validateSourceFile(file);
+  if (invalid.length) throw new Error(`Source File ${source.slug}: ${invalid.join(', ')}`);
 
   const stats = {
     apps: items.length,

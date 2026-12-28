@@ -165,6 +165,13 @@ test('every Source File gets its own icon: a saved picture, or else a generated 
   assert.equal(readFileSync(join(out, 'site', 'icons', 'ipavault.jpg'), 'utf8'), 'saved picture');
   assert.equal(read('tubevault').iconURL, `${config.baseURL}/icons/tubevault.png`);
   assert.equal(readFileSync(join(out, 'site', 'icons', 'tubevault.png')).subarray(1, 4).toString(), 'PNG');
+  // Every Source File has a description, and a tint unless its icon is a JPEG.
+  for (const name of readdirSync(join(out, 'site', 'sources'))) {
+    const file = read(name.replace('.json', ''));
+    assert.match(file.description, /^Apps from .+ apps?, builds checked from their IPAs and unchecked ones marked\./, name);
+    if (name === 'ipavault.json') assert.equal(file.tintColor, undefined);
+    else assert.match(file.tintColor, /^[0-9a-f]{6}$/, name);
+  }
 });
 
 test('excluded origins publish nothing, and a Source File from an earlier build is removed', async () => {
