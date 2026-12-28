@@ -300,7 +300,7 @@
       "localizedDescription": "• Tweaks: dark, masterSideloadFix\n• Bundle ID: com.dedsec.mafia2\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMafia II is an open-world crime drama set in the fictional city of Empire Bay, following Vito Scaletta as he works his way up a mob family. This port brings the full game to iPhone with touch controls, haptics, and a launcher styled after the original.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipa-dark/1909.png",
       "icon": "https://fastsign.dev/tg-icon/ipa-dark/1909.png",
-      "tintColor": "000000",
+      "tintColor": "360906",
       "versions": [
         {
           "version": "1.2.16",
@@ -330,7 +330,7 @@
       "localizedDescription": "• Tweaks: masterSideloadFix\n• Bundle ID: com.alex.petnear\n• iOS 10.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nВслед is Sber's contactless payment app, which has been removed from the App Store.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipa-dark/1908.png",
       "icon": "https://fastsign.dev/tg-icon/ipa-dark/1908.png",
-      "tintColor": "000000",
+      "tintColor": "8d9a62",
       "versions": [
         {
           "version": "1.0.1",
@@ -360,7 +360,7 @@
       "localizedDescription": "• Tweaks: dark, masterSideloadFix\n• Bundle ID: com.playstack.solitaire\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nsolitaire(ish) is a relaxing card game with solitaire-style mechanics where you build wild stacks of cards, plan your moves, and chase an ever-increasing score target. This build unlocks the Apple Arcade exclusive, which is otherwise a paid title on the App Store.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipa-dark/1901.png",
       "icon": "https://fastsign.dev/tg-icon/ipa-dark/1901.png",
-      "tintColor": "000000",
+      "tintColor": "006f51",
       "versions": [
         {
           "version": "1.0",

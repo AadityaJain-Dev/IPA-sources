@@ -51,7 +51,7 @@
       "localizedDescription": "• Tweaks: AutoRcSideload\n• Bundle ID: com.dts.freefireth\n• iOS 12.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFree Fire is a battle royale shooter where you drop into a shrinking arena, scavenge weapons and supplies, and fight to be the last squad standing. This build adds Auto RevenueCat, which unlocks subscriptions and in-app purchases in apps that use RevenueCat.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/iosdecrypted/262209.png",
       "icon": "https://fastsign.dev/tg-icon/iosdecrypted/262209.png",
-      "tintColor": "000000",
+      "tintColor": "99966d",
       "versions": [
         {
           "version": "1.132.1",

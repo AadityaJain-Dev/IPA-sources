@@ -22,7 +22,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.rileytestut.AltStore\n• iOS 17.4 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAltStore is an alternative app store for non-jailbroken devices, letting you install Delta, an all-in-one emulator, and sideload other .ipa files straight from the Files app.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://user-images.githubusercontent.com/705880/65270980-1eb96f80-dad1-11e9-9367-78ccd25ceb02.png",
       "icon": "https://user-images.githubusercontent.com/705880/65270980-1eb96f80-dad1-11e9-9367-78ccd25ceb02.png",
-      "tintColor": "000000",
+      "tintColor": "308186",
       "versions": [
         {
           "version": "2.3.4",
@@ -61,7 +61,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.rileytestut.AltStore.Beta\n• iOS 17.4 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nThis beta build adds support for third party sources, so you can download apps from other developers directly through AltStore.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://user-images.githubusercontent.com/705880/65270980-1eb96f80-dad1-11e9-9367-78ccd25ceb02.png",
       "icon": "https://user-images.githubusercontent.com/705880/65270980-1eb96f80-dad1-11e9-9367-78ccd25ceb02.png",
-      "tintColor": "000000",
+      "tintColor": "308186",
       "versions": [
         {
           "version": "2.3.4b",

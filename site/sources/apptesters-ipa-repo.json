@@ -188,6 +188,207 @@
       "type": 1
     },
     {
+      "name": "CalculatorAir",
+      "bundleIdentifier": "com.CalculatorForiPad.InternetRocks",
+      "bundleID": "com.CalculatorForiPad.InternetRocks",
+      "developerName": "AppTesters IPA Repo",
+      "subtitle": "Calculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…",
+      "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 17.0 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the subscription features, so ignore the purchase page and restart the app if premium access doesn't appear right away.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.CalculatorForiPad.InternetRocks.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.CalculatorForiPad.InternetRocks.png",
+      "tintColor": "cc861e",
+      "versions": [
+        {
+          "version": "2026.12.3",
+          "buildVersion": "2026.12.3.1007",
+          "date": "2026-12-28",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-12-2026/CalculatorAir_2026.12.3_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 72233285,
+          "minOSVersion": "17.0",
+          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 17.0 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
+        },
+        {
+          "version": "2026.12.1",
+          "buildVersion": "2026.12.1.1009",
+          "date": "2026-12-16",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/CalculatorAir_2026.12.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 69493476,
+          "minOSVersion": "17.0",
+          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 17.0 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
+        },
+        {
+          "version": "2026.11.11",
+          "buildVersion": "2026.11.11.1007",
+          "date": "2026-12-10",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/CalculatorAir_2026.11.11_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 68916467,
+          "minOSVersion": "16.6",
+          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 16.6 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
+        },
+        {
+          "version": "2026.11.10",
+          "buildVersion": "2026.11.10.1007",
+          "date": "2026-12-04",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/CalculatorAir_2026.11.10_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 68321130,
+          "minOSVersion": "16.6",
+          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 16.6 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
+        },
+        {
+          "version": "2026.11.8",
+          "buildVersion": "2026.11.8.1003",
+          "date": "2026-11-22",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-11-2026/CalculatorAir_2026.11.8_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 68037403,
+          "minOSVersion": "16.6",
+          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 16.6 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
+        },
+        {
+          "version": "2026.11.4",
+          "buildVersion": "2026.11.4.1006",
+          "date": "2026-11-17",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-11-2026/CalculatorAir_2026.11.4_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 67275671,
+          "minOSVersion": "16.6",
+          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 16.6 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
+        },
+        {
+          "version": "2026.11.2",
+          "buildVersion": "2026.11.2.1006",
+          "date": "2026-11-08",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-11-2026/CalculatorAir_2026.11.2_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 66888112,
+          "minOSVersion": "16.6",
+          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 16.6 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
+        },
+        {
+          "version": "2026.10.14",
+          "buildVersion": "2026.10.14.1006",
+          "date": "2026-11-03",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/03-11-2026/CalculatorAir_2026.10.14_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 66554225,
+          "minOSVersion": "16.6",
+          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 16.6 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
+        },
+        {
+          "version": "2026.10.13",
+          "buildVersion": "2026.10.13.1003",
+          "date": "2026-10-28",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-10-2026/CalculatorAir_2026.10.13_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 66348306,
+          "minOSVersion": "16.6",
+          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 16.6 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
+        },
+        {
+          "version": "2026.10.11",
+          "buildVersion": "2026.10.11.1003",
+          "date": "2026-10-24",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-10-2026/CalculatorAir_2026.10.11_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 66517245,
+          "minOSVersion": "16.6",
+          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 16.6 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
+        },
+        {
+          "version": "2026.10.7",
+          "buildVersion": "2026.10.7.1003",
+          "date": "2026-10-21",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/CalculatorAir_2026.10.7_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 67040229,
+          "minOSVersion": "16.6",
+          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 16.6 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
+        },
+        {
+          "version": "2025.12.1",
+          "buildVersion": "2025.12.1.1006",
+          "date": "2025-12-12",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2025/CalculatorAir_2025.12.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 96924887,
+          "minOSVersion": "15.6",
+          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 15.6 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
+        },
+        {
+          "version": "2025.11.5",
+          "buildVersion": "2025.11.5.1006",
+          "date": "2025-12-09",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2025/CalculatorAir_2025.11.5_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 96924102,
+          "minOSVersion": "15.6",
+          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 15.6 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
+        },
+        {
+          "version": "2025.11.4",
+          "buildVersion": "2025.11.4.1004",
+          "date": "2025-12-01",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2025/CalculatorAir_2025.11.4_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 96924465,
+          "minOSVersion": "15.6",
+          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 15.6 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
+        },
+        {
+          "version": "2025.11.1",
+          "buildVersion": "2025.11.1.1002",
+          "date": "2025-11-24",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-11-2025/CalculatorAir_2025.11.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 96712134,
+          "minOSVersion": "15.6",
+          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 15.6 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
+        },
+        {
+          "version": "2025.10.4",
+          "buildVersion": "2025.10.4.1004",
+          "date": "2025-11-07",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-11-2025/CalculatorAir_2025.10.4_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 96765786,
+          "minOSVersion": "15.6",
+          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 15.6 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
+        },
+        {
+          "version": "2025.10.1",
+          "buildVersion": "2025.10.1.1002",
+          "date": "2025-10-07",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-10-2025/CalculatorAir_2025.10.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 268360975,
+          "minOSVersion": "15.6",
+          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 15.6 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
+        },
+        {
+          "version": "2025.8.5",
+          "buildVersion": "2025.8.5.1006",
+          "date": "2025-09-23",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-09-2025/CalculatorAir_2025.8.5_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 93420765,
+          "minOSVersion": "15.6",
+          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 15.6 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
+        },
+        {
+          "version": "2025.8.3",
+          "buildVersion": "2025.8.3.1005",
+          "date": "2025-08-25",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-08-2025/CalculatorAir_2025.8.3_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 184104760,
+          "minOSVersion": "15.6",
+          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 15.6 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
+        },
+        {
+          "version": "2025.7.4",
+          "buildVersion": "2025.7.4.1007",
+          "date": "2025-08-14",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-08-2025/CalculatorAir_2025.7.4_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 113898450,
+          "minOSVersion": "13.0",
+          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 13.0 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
+        }
+      ],
+      "version": "2026.12.3",
+      "versionDate": "2026-12-28",
+      "versionDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 17.0 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-12-2026/CalculatorAir_2026.12.3_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "size": 72233285,
+      "minOSVersion": "17.0",
+      "fullDate": "20261228000000",
+      "type": 1
+    },
+    {
       "name": "Action",
       "bundleIdentifier": "com.future.kapi",
       "bundleID": "com.future.kapi",
@@ -42797,198 +42998,6 @@
       "type": 1
     },
     {
-      "name": "CalculatorAir",
-      "bundleIdentifier": "com.CalculatorForiPad.InternetRocks",
-      "bundleID": "com.CalculatorForiPad.InternetRocks",
-      "developerName": "AppTesters IPA Repo",
-      "subtitle": "Calculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…",
-      "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 17.0 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the subscription features, so ignore the purchase page and restart the app if premium access doesn't appear right away.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.CalculatorForiPad.InternetRocks.png",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.CalculatorForiPad.InternetRocks.png",
-      "tintColor": "cc861e",
-      "versions": [
-        {
-          "version": "2026.12.1",
-          "buildVersion": "2026.12.1.1009",
-          "date": "2026-12-16",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/CalculatorAir_2026.12.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 69493476,
-          "minOSVersion": "17.0",
-          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 17.0 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
-        },
-        {
-          "version": "2026.11.11",
-          "buildVersion": "2026.11.11.1007",
-          "date": "2026-12-10",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/CalculatorAir_2026.11.11_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 68916467,
-          "minOSVersion": "16.6",
-          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 16.6 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
-        },
-        {
-          "version": "2026.11.10",
-          "buildVersion": "2026.11.10.1007",
-          "date": "2026-12-04",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/CalculatorAir_2026.11.10_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 68321130,
-          "minOSVersion": "16.6",
-          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 16.6 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
-        },
-        {
-          "version": "2026.11.8",
-          "buildVersion": "2026.11.8.1003",
-          "date": "2026-11-22",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-11-2026/CalculatorAir_2026.11.8_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 68037403,
-          "minOSVersion": "16.6",
-          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 16.6 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
-        },
-        {
-          "version": "2026.11.4",
-          "buildVersion": "2026.11.4.1006",
-          "date": "2026-11-17",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-11-2026/CalculatorAir_2026.11.4_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 67275671,
-          "minOSVersion": "16.6",
-          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 16.6 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
-        },
-        {
-          "version": "2026.11.2",
-          "buildVersion": "2026.11.2.1006",
-          "date": "2026-11-08",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-11-2026/CalculatorAir_2026.11.2_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 66888112,
-          "minOSVersion": "16.6",
-          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 16.6 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
-        },
-        {
-          "version": "2026.10.14",
-          "buildVersion": "2026.10.14.1006",
-          "date": "2026-11-03",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/03-11-2026/CalculatorAir_2026.10.14_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 66554225,
-          "minOSVersion": "16.6",
-          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 16.6 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
-        },
-        {
-          "version": "2026.10.13",
-          "buildVersion": "2026.10.13.1003",
-          "date": "2026-10-28",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-10-2026/CalculatorAir_2026.10.13_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 66348306,
-          "minOSVersion": "16.6",
-          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 16.6 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
-        },
-        {
-          "version": "2026.10.11",
-          "buildVersion": "2026.10.11.1003",
-          "date": "2026-10-24",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-10-2026/CalculatorAir_2026.10.11_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 66517245,
-          "minOSVersion": "16.6",
-          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 16.6 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
-        },
-        {
-          "version": "2026.10.7",
-          "buildVersion": "2026.10.7.1003",
-          "date": "2026-10-21",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/CalculatorAir_2026.10.7_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 67040229,
-          "minOSVersion": "16.6",
-          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 16.6 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
-        },
-        {
-          "version": "2025.12.1",
-          "buildVersion": "2025.12.1.1006",
-          "date": "2025-12-12",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2025/CalculatorAir_2025.12.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 96924887,
-          "minOSVersion": "15.6",
-          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 15.6 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
-        },
-        {
-          "version": "2025.11.5",
-          "buildVersion": "2025.11.5.1006",
-          "date": "2025-12-09",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2025/CalculatorAir_2025.11.5_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 96924102,
-          "minOSVersion": "15.6",
-          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 15.6 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
-        },
-        {
-          "version": "2025.11.4",
-          "buildVersion": "2025.11.4.1004",
-          "date": "2025-12-01",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2025/CalculatorAir_2025.11.4_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 96924465,
-          "minOSVersion": "15.6",
-          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 15.6 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
-        },
-        {
-          "version": "2025.11.1",
-          "buildVersion": "2025.11.1.1002",
-          "date": "2025-11-24",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-11-2025/CalculatorAir_2025.11.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 96712134,
-          "minOSVersion": "15.6",
-          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 15.6 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
-        },
-        {
-          "version": "2025.10.4",
-          "buildVersion": "2025.10.4.1004",
-          "date": "2025-11-07",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-11-2025/CalculatorAir_2025.10.4_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 96765786,
-          "minOSVersion": "15.6",
-          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 15.6 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
-        },
-        {
-          "version": "2025.10.1",
-          "buildVersion": "2025.10.1.1002",
-          "date": "2025-10-07",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-10-2025/CalculatorAir_2025.10.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 268360975,
-          "minOSVersion": "15.6",
-          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 15.6 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
-        },
-        {
-          "version": "2025.8.5",
-          "buildVersion": "2025.8.5.1006",
-          "date": "2025-09-23",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-09-2025/CalculatorAir_2025.8.5_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 93420765,
-          "minOSVersion": "15.6",
-          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 15.6 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
-        },
-        {
-          "version": "2025.8.3",
-          "buildVersion": "2025.8.3.1005",
-          "date": "2025-08-25",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-08-2025/CalculatorAir_2025.8.3_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 184104760,
-          "minOSVersion": "15.6",
-          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 15.6 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
-        },
-        {
-          "version": "2025.7.4",
-          "buildVersion": "2025.7.4.1007",
-          "date": "2025-08-14",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-08-2025/CalculatorAir_2025.7.4_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 113898450,
-          "minOSVersion": "13.0",
-          "localizedDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 13.0 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…"
-        }
-      ],
-      "version": "2026.12.1",
-      "versionDate": "2026-12-16",
-      "versionDescription": "• Tweaks: CalculatorAir, blatantsPatch\n• Bundle ID: com.CalculatorForiPad.InternetRocks\n• iOS 17.0 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalculator Air is a math app that combines a scientific calculator, photo-based problem solving, and homework help. This build unlocks the…",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/CalculatorAir_2026.12.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "size": 69493476,
-      "minOSVersion": "17.0",
-      "fullDate": "20261216000000",
-      "type": 1
-    },
-    {
       "name": "VlogNow",
       "bundleIdentifier": "com.frontrow.vlog",
       "bundleID": "com.frontrow.vlog",
@@ -46438,7 +46447,7 @@
       "localizedDescription": "• Tweaks: CuteWeather, blatantsPatch\n• Bundle ID: at.stefanstangl.CuteWeather\n• iOS 15.0 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCuteWeather is a customizable weather app with widgets, wallpapers, icons, and adjustable layouts, fonts, and colors. This build unlocks the premium subscription, and you may need to restart the app if it doesn't unlock right away.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/at.stefanstangl.CuteWeather.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/at.stefanstangl.CuteWeather.png",
-      "tintColor": "000000",
+      "tintColor": "c48671",
       "versions": [
         {
           "version": "6.0.8",
@@ -46558,7 +46567,7 @@
       "localizedDescription": "• Tweaks: SwipeWipe, blatantsPatch\n• Bundle ID: com.aoklab.fewerphotos\n• iOS 18.0 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSwipewipe turns camera roll cleanup into a simple swipe-through task, letting you sort and delete thousands of photos quickly to free up storage. This build is the premium version, unlocking the paid features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.aoklab.fewerphotos.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.aoklab.fewerphotos.png",
-      "tintColor": "000000",
+      "tintColor": "b53750",
       "versions": [
         {
           "version": "3.5.10",
@@ -47092,7 +47101,7 @@
       "localizedDescription": "• Tweaks: SnapCalc, blatantsPatch\n• Bundle ID: com.apalonapps.cameracalculator\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSnapCalc solves math problems from a photo, covering algebra through calculus and recognizing handwritten work. This build unlocks the subscription features, and you may need to restart the app if they don't activate right away.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.cameracalculator.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.cameracalculator.png",
-      "tintColor": "000000",
+      "tintColor": "00a97b",
       "versions": [
         {
           "version": "1.47.14",
@@ -47122,7 +47131,7 @@
       "localizedDescription": "• Tweaks: Sleepzy, blatantsPatch\n• Bundle ID: com.apalonapps.smartalarmfree\n• iOS 15.0 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSleepzy is a smart alarm clock that tracks your sleep patterns, wakes you during your lightest sleep phase, and analyzes your sleep quality. This build unlocks the subscription features, and you may need to restart the app if they don't activate right away.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.smartalarmfree.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.smartalarmfree.png",
-      "tintColor": "000000",
+      "tintColor": "132e3c",
       "versions": [
         {
           "version": "3.46.14",
@@ -47152,7 +47161,7 @@
       "localizedDescription": "• Tweaks: WallpapersForMe, blatantsPatch\n• Bundle ID: com.apalonapps.wallpaperspys\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA wallpaper app that offers themed backgrounds and collections to personalize your screen. This build has the subscription unlocked, so premium wallpapers are available without paying.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.wallpaperspys.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.wallpaperspys.png",
-      "tintColor": "000000",
+      "tintColor": "2e006b",
       "versions": [
         {
           "version": "5.22.19",
@@ -47182,7 +47191,7 @@
       "localizedDescription": "• Tweaks: Most, blatantsPatch\n• Bundle ID: com.most.stories\n• iOS 17.6 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMost is a photo editor for making aesthetic stories and posts from editable templates, with a long press on a template to preview it. This build unlocks the subscription features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.most.stories.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.most.stories.png",
-      "tintColor": "000000",
+      "tintColor": "949494",
       "versions": [
         {
           "version": "3.6.1",
@@ -47302,7 +47311,7 @@
       "localizedDescription": "• Tweaks: Picsart, blatantsPatch\n• Bundle ID: com.picsart.studio\n• iOS 15.0 or later · iPhone, iPad · uses 10 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPicsart is an all-in-one photo and video editor with AI tools for editing, design, and art creation. This build unlocks the premium subscription features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.picsart.studio.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.picsart.studio.png",
-      "tintColor": "000000",
+      "tintColor": "ca09c1",
       "versions": [
         {
           "version": "31.4.1",
@@ -47980,7 +47989,7 @@
       "localizedDescription": "• Tweaks: FreeYourMusic, blatantsPatch\n• Bundle ID: io.stampapp.Stamp\n• iOS 16.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFreeYourMusic moves your playlists, albums, artists and liked songs between major streaming services like Spotify, Apple Music, YouTube Music and TIDAL. This build has the subscription unlocked, so the paid transfer features are available without a purchase.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/io.stampapp.Stamp.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/io.stampapp.Stamp.png",
-      "tintColor": "000000",
+      "tintColor": "e35731",
       "versions": [
         {
           "version": "11.6.0",
@@ -48235,7 +48244,7 @@
       "localizedDescription": "• Tweaks: AdGuard, blatantsPatch\n• Bundle ID: com.adguard.AdguardExtension\n• iOS 15.0 or later · iPhone, iPad · uses 12 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAdGuard blocks ads and trackers in Safari, including on YouTube, and adds DNS filtering for extra privacy. This build has the premium subscription unlocked.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.adguard.AdguardExtension.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.adguard.AdguardExtension.png",
-      "tintColor": "000000",
+      "tintColor": "5ea36f",
       "versions": [
         {
           "version": "4.5.27",
@@ -48592,7 +48601,7 @@
       "localizedDescription": "• Tweaks: AlarmClockForMe, blatantsPatch\n• Bundle ID: com.apalonapps.alarmclockfree\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAlarmClockforMe is an alarm clock app with designer clock faces, weather info, a multifunction timer, and a built-in flashlight. This build is injected with Pro, unlocking the premium features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.alarmclockfree.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.alarmclockfree.png",
-      "tintColor": "000000",
+      "tintColor": "162c4f",
       "versions": [
         {
           "version": "3.19.24",
@@ -48676,7 +48685,7 @@
       "localizedDescription": "• Tweaks: LiveWallpaper, blatantsPatch\n• Bundle ID: com.apalonapps.livewallpapersfree\n• iOS 15.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLiveWallpapersFree offers animated time-lapse scenery, cute pets, and abstract patterns for your Lock Screen and home screen. This build unlocks the premium subscription, and you may need to restart the app if the subscription doesn't activate right away.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.livewallpapersfree.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.livewallpapersfree.png",
-      "tintColor": "000000",
+      "tintColor": "383839",
       "versions": [
         {
           "version": "2.42.33",
@@ -48706,7 +48715,7 @@
       "localizedDescription": "• Tweaks: PDFHero, blatantsPatch\n• Bundle ID: com.apalonapps.pdfeditor\n• iOS 15.0 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPDF Hero is a PDF editor and reader for viewing, searching, and editing PDF files on the go. This build unlocks the subscription features, so you can create PDFs from scratch and use the premium editing tools. Restart the app if the subscription doesn't activate right away.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.pdfeditor.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.pdfeditor.png",
-      "tintColor": "000000",
+      "tintColor": "4c96f0",
       "versions": [
         {
           "version": "2.14.23",
@@ -48745,7 +48754,7 @@
       "localizedDescription": "• Tweaks: Productive, blatantsPatch\n• Bundle ID: com.beHappy.Productive\n• iOS 15.0 or later · iPhone, iPad · uses 6 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nProductive is a habit tracker that helps you set personal goals, build routines, and follow your progress over time. This build unlocks the subscription features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.beHappy.Productive.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.beHappy.Productive.png",
-      "tintColor": "000000",
+      "tintColor": "1b8ef9",
       "versions": [
         {
           "version": "3.26.40",
@@ -48856,7 +48865,7 @@
       "localizedDescription": "• Tweaks: Stay, blatantsPatch\n• Bundle ID: com.dajiu.stay.pro\n• iOS 15.0 or later · iPhone, iPad · uses 10 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nStay is a Safari extension that syncs your browsing setup across devices and adds flexibility to how you use Safari. This build comes with Pro features unlocked.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dajiu.stay.pro.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dajiu.stay.pro.png",
-      "tintColor": "000000",
+      "tintColor": "d02aee",
       "versions": [
         {
           "version": "2.9.28",
@@ -48958,7 +48967,7 @@
       "localizedDescription": "• Tweaks: Converse, blatantsPatch\n• Bundle ID: com.itranslate.itranslateone\n• iOS 15.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niTranslate Converse turns your iPhone and Apple Watch into a two-way speech translator, letting two people talk face to face in different languages. This build unlocks the subscription features, and you may need to restart the app if they don't activate right away.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.itranslate.itranslateone.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.itranslate.itranslateone.png",
-      "tintColor": "000000",
+      "tintColor": "ef7006",
       "versions": [
         {
           "version": "1.6.40",
@@ -48988,7 +48997,7 @@
       "localizedDescription": "• Tweaks: Tachimanga, blatantsPatch\n• Bundle ID: com.mangacrush.ios\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTachimanga is a manga reader that lets you browse and read series from a range of sources in one place. This build comes with Premium unlocked, so the paid features are available without a subscription.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.mangacrush.ios.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.mangacrush.ios.png",
-      "tintColor": "000000",
+      "tintColor": "0a6ebd",
       "versions": [
         {
           "version": "5.6",
@@ -49198,7 +49207,7 @@
       "localizedDescription": "• Tweaks: Piano, blatantsPatch\n• Bundle ID: com.mwm.piano-app\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPiano is a keyboard learning app that teaches you to play hit songs on a virtual piano with guided lessons and games. This build unlocks the subscription, so just close any purchase page that appears.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.mwm.piano-app.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.mwm.piano-app.png",
-      "tintColor": "000000",
+      "tintColor": "362c11",
       "versions": [
         {
           "version": "3.67.00",
@@ -49381,7 +49390,7 @@
       "localizedDescription": "• Tweaks: AutoRcSideload, blatantsPatch\n• Bundle ID: com.neybox.Pillow\n• iOS 17.0 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPillow is a sleep tracker that uses your Apple Watch, iPhone, or iPad to analyze your sleep cycles automatically. This build unlocks the premium subscription features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.neybox.Pillow.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.neybox.Pillow.png",
-      "tintColor": "000000",
+      "tintColor": "892ed9",
       "versions": [
         {
           "version": "6.8",
@@ -49744,7 +49753,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: OsmosisMedical, blatantsPatch\n• Bundle ID: com.osmose-it.osmosis\n• iOS 16.6 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOsmosis is a medical study app with video lessons, flashcards and practice questions for med students preparing for board exams like the USMLE. This build unlocks the subscription features, giving you access to the full library of content.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.osmose-it.osmosis.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.osmose-it.osmosis.png",
-      "tintColor": "000000",
+      "tintColor": "bd8789",
       "versions": [
         {
           "version": "6.0.11",
@@ -49783,7 +49792,7 @@
       "localizedDescription": "• Tweaks: Stepz, blatantsPatch\n• Bundle ID: com.visualhype.pedometer\n• iOS 15.5 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nStepz is a simple pedometer that uses the iPhone's motion coprocessor to count your steps in the background while keeping battery use low, with Apple Watch support too. This build unlocks the subscription features, and you may need to restart the app if they don't activate right away.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.visualhype.pedometer.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.visualhype.pedometer.png",
-      "tintColor": "000000",
+      "tintColor": "2aab2a",
       "versions": [
         {
           "version": "4.10.37",
@@ -49903,7 +49912,7 @@
       "localizedDescription": "• Tweaks: Window, blatantsPatch\n• Bundle ID: tech.calstephens.Window\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWindow is an intermittent fasting tracker that helps you plan fasting windows, log meals, and follow personalized, expert-guided recommendations. This build unlocks the premium subscription features, and you may need to restart the app if they don't activate right away.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/tech.calstephens.Window.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/tech.calstephens.Window.png",
-      "tintColor": "000000",
+      "tintColor": "24a789",
       "versions": [
         {
           "version": "4.3.13",
@@ -49942,7 +49951,7 @@
       "localizedDescription": "• Tweaks: WeatherLive, blatantsPatch\n• Bundle ID: com.apalonapps.wlf\n• iOS 15.0 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWeatherLive is a weather app that shows customizable forecasts with detailed conditions and scenic backgrounds. This build has the premium subscription unlocked, so paid features are available without a purchase.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.wlf.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.wlf.png",
-      "tintColor": "000000",
+      "tintColor": "0d9ee0",
       "versions": [
         {
           "version": "7.24.46",
@@ -50062,7 +50071,7 @@
       "localizedDescription": "• Tweaks: BusuuLanguageLearning, blatantsPatch\n• Bundle ID: com.busuu.english.app\n• iOS 18.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBusuu is a language learning app that pairs structured lessons with feedback from native speakers. This build has Premium injected, unlocking the full course library and premium features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.busuu.english.app.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.busuu.english.app.png",
-      "tintColor": "000000",
+      "tintColor": "116eee",
       "versions": [
         {
           "version": "30.36.0",
@@ -50587,7 +50596,7 @@
       "localizedDescription": "• Tweaks: Carrot, blatantsPatch\n• Bundle ID: com.grailr.CARROTweather\n• iOS 15.0 or later · iPhone, iPad · uses 12 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCARROT Weather delivers forecasts with a sarcastic, snarky personality, covering real-time conditions, hourly and 7-day outlooks, and deep customization. Note that location services must be enabled for widgets to work, otherwise you'll hit a Network Error.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.grailr.CARROTweather.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.grailr.CARROTweather.png",
-      "tintColor": "000000",
+      "tintColor": "6f01b9",
       "versions": [
         {
           "version": "6.10.1",
@@ -50707,7 +50716,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: ScanHero, Splice, blatantsPatch\n• Bundle ID: com.path36.SpliceFree\n• iOS 15.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSplice is a mobile video editor for trimming, arranging, and exporting polished clips on iPhone and iPad. This build is injected with a subscription unlock, so premium editing features are available without a purchase.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.path36.SpliceFree.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.path36.SpliceFree.png",
-      "tintColor": "000000",
+      "tintColor": "d07c92",
       "versions": [
         {
           "version": "4.28.76",
@@ -50800,7 +50809,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: Shapr3DCADModelingPatch, blatantsPatch\n• Bundle ID: com.shapr3d.shapr\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nShapr3D is a professional 3D modeling and CAD app for iPad, Mac, and Windows that takes designs from concept to manufacturing. This build comes with Premium unlocked, giving you access to the full modeling toolset.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.shapr3d.shapr.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.shapr3d.shapr.png",
-      "tintColor": "000000",
+      "tintColor": "0453ff",
       "versions": [
         {
           "version": "26.230.0",
@@ -50830,7 +50839,7 @@
       "localizedDescription": "• Tweaks: SwiftgramEntitlementsFix, TGExtra, blatantsPatch\n• Bundle ID: app.swiftgram.ios\n• iOS 15.0 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSwiftgram is a privacy-focused Telegram client with ghost mode that hides your online, typing and read statuses, plus read receipts turned off, ads removed and a fake location you can set. This build also comes with Premium unlocked.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.swiftgram.ios.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.swiftgram.ios.png",
-      "tintColor": "000000",
+      "tintColor": "f36c2f",
       "versions": [
         {
           "version": "13.5",
@@ -50941,7 +50950,7 @@
       "localizedDescription": "• Tweaks: NotBoringCrack, blatantsPatch\n• Bundle ID: com.andyworks.calculator\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\n(Not Boring) Calculator is a playful, design-forward calculator app that aims to make everyday math feel fun again. This build unlocks the subscription features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.andyworks.calculator.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.andyworks.calculator.png",
-      "tintColor": "000000",
+      "tintColor": "949494",
       "versions": [
         {
           "version": "3.25",
@@ -51007,7 +51016,7 @@
       "localizedDescription": "• Tweaks: RunGo, blatantsPatch\n• Bundle ID: com.leapingcoyote.rungo\n• iOS 15 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRunGo is a running app that gives you voice navigation on your routes, helps you explore new cities like a local, and offers audio-guided races. This build has the subscription unlocked.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.leapingcoyote.rungo.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.leapingcoyote.rungo.png",
-      "tintColor": "000000",
+      "tintColor": "09a4b0",
       "versions": [
         {
           "version": "7.5.1",
@@ -51163,7 +51172,7 @@
       "localizedDescription": "• Tweaks: VideoLite, blatantsPatch\n• Bundle ID: com.videobrowser.ios\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nVideoLite is a browser for video websites with a native app feel, Chromecast support, picture-in-picture, dark mode, and a sleep timer. This build comes with Pro unlocked.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.videobrowser.ios.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.videobrowser.ios.png",
-      "tintColor": "000000",
+      "tintColor": "ff0000",
       "versions": [
         {
           "version": "630000",
@@ -51499,7 +51508,7 @@
       "localizedDescription": "• Tweaks: Dazzcam, blatantsPatch\n• Bundle ID: dazz.camera.vintagecamera\n• iOS 16.0 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDazz is a camera app that applies vintage film looks to photos and videos as you shoot, so there is no editing afterward. This build has Pro unlocked, giving you the full set of film effects and tools.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/dazz.camera.vintagecamera.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/dazz.camera.vintagecamera.png",
-      "tintColor": "000000",
+      "tintColor": "1daa53",
       "versions": [
         {
           "version": "2.18.2",
@@ -51763,7 +51772,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: SimplyCrack, blatantsPatch\n• Bundle ID: com.joytunes.asla\n• iOS 15.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSimply Piano teaches piano through interactive lessons that listen to you play on any real piano or keyboard. This build has the subscription unlocked, giving access to the full lesson library and courses.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.asla.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.asla.png",
-      "tintColor": "000000",
+      "tintColor": "7c16f3",
       "versions": [
         {
           "version": "9.11.13",
@@ -51919,7 +51928,7 @@
       "localizedDescription": "• Tweaks: Flacbox, blatantsPatch\n• Bundle ID: com.leshko.flap\n• iOS 15.5 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFlacbox is a hi-res music player for iPhone and iPad that plays lossless audio files, streams from NAS or cloud storage, and includes an equalizer. This build has the premium subscription unlocked.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.leshko.flap.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.leshko.flap.png",
-      "tintColor": "000000",
+      "tintColor": "b46d30",
       "versions": [
         {
           "version": "7.9",
@@ -52030,7 +52039,7 @@
       "localizedDescription": "• Tweaks: AutoRcSideload, blatantsPatch\n• Bundle ID: com.moonlab.unfoldstories\n• iOS 16.6 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUnfold is a toolkit for creating polished social media stories and posts, with templates and editing tools for brands and creators. This build has the subscription unlocked, so premium features are available without paying.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.moonlab.unfoldstories.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.moonlab.unfoldstories.png",
-      "tintColor": "000000",
+      "tintColor": "949494",
       "versions": [
         {
           "version": "8.170.0",
@@ -52267,7 +52276,7 @@
       "localizedDescription": "• Tweaks: AutoRcSideload, blatantsPatch\n• Bundle ID: com.touchbyte.PhotoSync\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPhotoSync transfers photos and videos between your iPhone or iPad and a computer, cloud service, or other device. This build comes with Premium unlocked, so the paid features are available without a purchase.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.touchbyte.PhotoSync.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.touchbyte.PhotoSync.png",
-      "tintColor": "000000",
+      "tintColor": "0059c4",
       "versions": [
         {
           "version": "4.11",
@@ -52324,7 +52333,7 @@
       "localizedDescription": "• Tweaks: Sketchar, blatantsPatch\n• Bundle ID: tech.sketchar.ios\n• iOS 16.0 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSketchar is a drawing app that teaches you to sketch through guided lessons and step-by-step tutorials. This build has the subscription unlocked, so the premium lessons and features are available without paying.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/tech.sketchar.ios.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/tech.sketchar.ios.png",
-      "tintColor": "000000",
+      "tintColor": "112eff",
       "versions": [
         {
           "version": "11.1",
@@ -52570,7 +52579,7 @@
       "localizedDescription": "• Tweaks: NotBoringCrack, blatantsPatch\n• Bundle ID: com.andyworks.vibes\n• iOS 26.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nVibes generates personalized music designed to boost focus, intensity, and concentration, drawing on science and video game inspired sound design. This build comes with the subscription unlocked, so the full music experience is available without paying.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.andyworks.vibes.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.andyworks.vibes.png",
-      "tintColor": "000000",
+      "tintColor": "949494",
       "versions": [
         {
           "version": "1.31",
@@ -52672,7 +52681,7 @@
       "localizedDescription": "• Tweaks: AutoRcSideload, blatantsPatch\n• Bundle ID: com.evolve.helm\n• iOS 15.0 or later · iPhone · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRest is a personalized AI sleep program that helps you build lasting habits through daily education, coaching and support, built with sleep experts from institutions like UCSF. This build has the subscription unlocked.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.evolve.helm.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.evolve.helm.png",
-      "tintColor": "000000",
+      "tintColor": "2e3948",
       "versions": [
         {
           "version": "3.214.0",
@@ -53161,7 +53170,7 @@
       "localizedDescription": "• Tweaks: HelloAI, blatantsPatch\n• Bundle ID: com.IpadWhatsapp.InternetRocks\n• iOS 16.6 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHelloAI is an all-in-one AI assistant for writing, planning, learning, and everyday productivity. This build comes with the subscription unlocked, so the paid features are available without a purchase.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.IpadWhatsapp.InternetRocks.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.IpadWhatsapp.InternetRocks.png",
-      "tintColor": "000000",
+      "tintColor": "252525",
       "versions": [
         {
           "version": "2026.11.10",
@@ -53218,7 +53227,7 @@
       "localizedDescription": "• Tweaks: OrangePhone, blatantsPatch\n• Bundle ID: com.orange.telephone\n• iOS 18.6 or later · iPhone · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOrangePhone is Orange's customer app for managing telecom services, tracking data usage, and paying bills on iPhone. This build has the subscription unlocked.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.orange.telephone.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.orange.telephone.png",
-      "tintColor": "000000",
+      "tintColor": "ee7100",
       "versions": [
         {
           "version": "7.3.6",
@@ -53275,7 +53284,7 @@
       "localizedDescription": "• Tweaks: Origami, blatantsPatch\n• Bundle ID: com.oribot.origami\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOrigami is a step-by-step guide to paper folding, with photo instructions for each design and a visual reference for every fold. This build has the subscription unlocked, so the full library of designs and guides is available.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.oribot.origami.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.oribot.origami.png",
-      "tintColor": "000000",
+      "tintColor": "027afe",
       "versions": [
         {
           "version": "5.7",
@@ -53467,7 +53476,7 @@
       "localizedDescription": "• Tweaks: AutoRcSideload, blatantsPatch\n• Bundle ID: com.roehl.habitkit\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHabitKit is a habit tracker that turns your daily check-ins into a colorful grid of tiles, so you can watch consistency build over time. This build comes with Pro unlocked, giving you the full feature set without a purchase.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.roehl.habitkit.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.roehl.habitkit.png",
-      "tintColor": "000000",
+      "tintColor": "42a76a",
       "versions": [
         {
           "version": "1.19.5",
@@ -53686,7 +53695,7 @@
       "localizedDescription": "• Tweaks: Dropshare, blatantsPatch\n• Bundle ID: net.mkswap.Dropshare-iOS\n• iOS 16.0 or later · iPhone, iPad · uses 6 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDropshare uploads files, photos, and videos from your iPhone or iPad to storage you already use, then gives you a shareable download link. This build has the subscription unlocked.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/net.mkswap.Dropshare-iOS.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/net.mkswap.Dropshare-iOS.png",
-      "tintColor": "000000",
+      "tintColor": "023727",
       "versions": [
         {
           "version": "3.69.1",
@@ -53869,7 +53878,7 @@
       "localizedDescription": "• Tweaks: AlohaBrowser, blatantsPatch\n• Bundle ID: com.alohabrowser.alohabrowser\n• iOS 16.0 or later · iPhone, iPad · uses 6 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAloha is a private browser that blocks ads and trackers and lets you download files, all in one app. This build has the premium subscription unlocked.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.alohabrowser.alohabrowser.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.alohabrowser.alohabrowser.png",
-      "tintColor": "000000",
+      "tintColor": "619fa1",
       "versions": [
         {
           "version": "8.14.1",
@@ -54205,7 +54214,7 @@
       "localizedDescription": "• Tweaks: NotBoringCrack, blatantsPatch\n• Bundle ID: com.andyworks.weather\n• iOS 18.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSimple Weather is a clean, minimal weather app that shows current conditions and forecasts at a glance. This build has the premium subscription unlocked, so paid features are available without a purchase.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.andyworks.weather.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.andyworks.weather.png",
-      "tintColor": "000000",
+      "tintColor": "fe2a19",
       "versions": [
         {
           "version": "3.55",
@@ -54325,7 +54334,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.dedsec.mafia2\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMafia II is an open-world crime drama set in the fictional city of Empire Bay, following Vito Scaletta as he works his way up a mob family. This port brings the full game to iPhone with touch controls, haptics, and a launcher styled after the original.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dedsec.mafia2.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dedsec.mafia2.png",
-      "tintColor": "000000",
+      "tintColor": "360906",
       "versions": [
         {
           "version": "1.2.16",
@@ -54355,7 +54364,7 @@
       "localizedDescription": "• Tweaks: Videoleap, blatantsPatch\n• Bundle ID: com.lightricks.Enlight-Video\n• iOS 17.0 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nVideoleap is a video editor with an intuitive timeline, premade templates, and AI tools for creating and editing videos. This build comes injected with the subscription unlocked, so premium features are available without paying.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lightricks.Enlight-Video.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lightricks.Enlight-Video.png",
-      "tintColor": "000000",
+      "tintColor": "fc524f",
       "versions": [
         {
           "version": "2.90",
@@ -54556,7 +54565,7 @@
       "localizedDescription": "• Tweaks: Stemz, blatantsPatch\n• Bundle ID: com.mwm.stems\n• iOS 17.6 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nStemz is a music editing and remixing app for splitting and manipulating tracks. This build has Premium unlocked.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.mwm.stems.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.mwm.stems.png",
-      "tintColor": "000000",
+      "tintColor": "d40551",
       "versions": [
         {
           "version": "6.00.09",
@@ -55000,7 +55009,7 @@
       "localizedDescription": "• Tweaks: ScanHero, blatantsPatch\n• Bundle ID: com.apalonapps.pdffree\n• iOS 15.0 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nScan Hero turns your iPhone into a portable document scanner, converting paperwork, receipts, and ID cards into PDFs or images you can sign, edit, and share. This build unlocks the full subscription, removing ads, watermarks, and usage limits.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.pdffree.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.pdffree.png",
-      "tintColor": "000000",
+      "tintColor": "363b56",
       "versions": [
         {
           "version": "4.24.37",
@@ -55111,7 +55120,7 @@
       "localizedDescription": "• Tweaks: AutoRcSideload, SatellaJailed-Dylib_1.0, blatantsPatch\n• Bundle ID: com.cloud-compiler\n• iOS 15.6 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCodeSnackIDE is a mobile coding environment for writing and running code on your phone. This build injects Satella to unlock in-app purchases, so tap Buy and then Cancel when prompted to activate the premium features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.cloud-compiler.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.cloud-compiler.png",
-      "tintColor": "000000",
+      "tintColor": "6c4bc5",
       "versions": [
         {
           "version": "6.9.0",
@@ -55240,7 +55249,7 @@
       "localizedDescription": "• Tweaks: AutoRcSideload, blatantsPatch\n• Bundle ID: com.crossforward.WidgetSmith\n• iOS 15.0 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWidgetsmith lets you build custom home screen widgets for photos, dates, weather, and more. This build has the subscription unlocked, so the premium widget styles and options are available without paying.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.crossforward.WidgetSmith.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.crossforward.WidgetSmith.png",
-      "tintColor": "000000",
+      "tintColor": "072435",
       "versions": [
         {
           "version": "9.1",
@@ -55432,7 +55441,7 @@
       "localizedDescription": "• Tweaks: BoxBox, blatantsPatch\n• Bundle ID: club.boxbox.widgets-ios\n• iOS 17.0 or later · iPhone, iPad · uses 8 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBoxBox is a Formula 1 companion app for following live race updates, race weekends, driver stats and championship standings. This build comes with Premium unlocked.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/club.boxbox.widgets-ios.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/club.boxbox.widgets-ios.png",
-      "tintColor": "000000",
+      "tintColor": "ed0706",
       "versions": [
         {
           "version": "5.5.8",
@@ -55633,7 +55642,7 @@
       "localizedDescription": "• Tweaks: NoFusion, blatantsPatch\n• Bundle ID: com.grey.swiftcamera\n• iOS 16.6 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNoFusion is a camera app that aims for more natural photos by cutting the heavy over-sharpening iPhone cameras usually apply. It supports Live Photo and Portrait Mode in any format, plus built-in film simulation recipes. This build comes with Pro unlocked.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.grey.swiftcamera.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.grey.swiftcamera.png",
-      "tintColor": "000000",
+      "tintColor": "242c37",
       "versions": [
         {
           "version": "2.5.63",
@@ -55807,7 +55816,7 @@
       "localizedDescription": "• Tweaks: Clarity, blatantsPatch\n• Bundle ID: com.moodtools.thoughtdiary\n• iOS 17.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nClarity is a mental health app for tracking mood, challenging negative thoughts, and practicing coping skills, with an AI chatbot for problem solving. This build has the Pro features unlocked.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.moodtools.thoughtdiary.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.moodtools.thoughtdiary.png",
-      "tintColor": "000000",
+      "tintColor": "1e6ca7",
       "versions": [
         {
           "version": "5.5.29",
@@ -56053,7 +56062,7 @@
       "localizedDescription": "• Tweaks: NeoServer, blatantsPatch\n• Bundle ID: com.neo.NeoMan\n• iOS 16.4 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNeoServer lets you connect to servers over SSH to monitor them, manage files, and operate containers, with no extra software needed on the remote machine. This build has the subscription unlocked, so premium features are available without paying.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.neo.NeoMan.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.neo.NeoMan.png",
-      "tintColor": "000000",
+      "tintColor": "7e96b5",
       "versions": [
         {
           "version": "9.0.1",
@@ -56461,7 +56470,7 @@
       "localizedDescription": "• Tweaks: Sofa, blatantsPatch\n• Bundle ID: com.astrio.Sofa\n• iOS 18.0 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSofa is a personal media organizer that keeps your watchlists for movies, TV shows, books, and games in one place. This build has the subscription unlocked, so the premium features are available without paying.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.astrio.Sofa.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.astrio.Sofa.png",
-      "tintColor": "000000",
+      "tintColor": "2955ab",
       "versions": [
         {
           "version": "5.5",
@@ -56644,7 +56653,7 @@
       "localizedDescription": "• Tweaks: libcarmechanicshopsimulator3d\n• Bundle ID: com.dmg.carmechanicshopsimulator\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA car repair and parts shop management game where you fix up vehicles and grow your garage business. This build is injected with unlimited currency, so you can buy parts and upgrades without grinding for cash.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dmg.carmechanicshopsimulator.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dmg.carmechanicshopsimulator.png",
-      "tintColor": "000000",
+      "tintColor": "c0886e",
       "versions": [
         {
           "version": "1.5.0",
@@ -56674,7 +56683,7 @@
       "localizedDescription": "• Tweaks: libbreakzeroseoulmagedefense\n• Bundle ID: com.noah.breakzero\n• iOS 10.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBreak Zero is a fast-paced action game where you fight monsters pouring out of a break in the sky over Seoul. This build adds an iGameGod overlay for memory editing, speed control and touch recording, plus cheats like god mode, one hit kill, infinite gold and a free in-run shop.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.noah.breakzero.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.noah.breakzero.png",
-      "tintColor": "000000",
+      "tintColor": "371a0e",
       "versions": [
         {
           "version": "0.0.11",
@@ -57238,7 +57247,7 @@
       "localizedDescription": "• Tweaks: libbedtimevsnightmares\n• Bundle ID: llc.greenfieldlabs.bedtimevsnightmares\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBedtime is a tower defense game where toys defend a sleeping kid from nightmares that emerge when the lights go out. This build adds iGameGod, an overlay toolkit for editing game memory, locking values, changing game speed, and recording touches.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/llc.greenfieldlabs.bedtimevsnightmares.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/llc.greenfieldlabs.bedtimevsnightmares.png",
-      "tintColor": "000000",
+      "tintColor": "322b6e",
       "versions": [
         {
           "version": "1.8.0",
@@ -57991,7 +58000,7 @@
       "localizedDescription": "• Tweaks: VideoMusic, blatantsPatch\n• Bundle ID: com.flyingnayeem.nmVideoMergerJune\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBackgroundMusic lets you pick a video from your gallery, lay a music track or voiceover under it, and save or share the result, aimed at casual clips like trips and birthdays. This build has the subscription unlocked.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.flyingnayeem.nmVideoMergerJune.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.flyingnayeem.nmVideoMergerJune.png",
-      "tintColor": "000000",
+      "tintColor": "f34e2e",
       "versions": [
         {
           "version": "5.4.33",
@@ -58855,7 +58864,7 @@
       "localizedDescription": "• Tweaks: HeavyBagPro, blatantsPatch\n• Bundle ID: com.opentechiz.heavybagpro\n• iOS 15.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHeavy Bag Pro is a boxing training app that guides punching bag and shadow boxing workouts with timed rounds and drills. This build has the subscription unlocked, so the premium training content is available without paying.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.opentechiz.heavybagpro.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.opentechiz.heavybagpro.png",
-      "tintColor": "000000",
+      "tintColor": "ef0c10",
       "versions": [
         {
           "version": "2.6.8",
@@ -59317,7 +59326,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: ColoringBook, blatantsPatch\n• Bundle ID: com.impalastudios.drawingcoloringbook\n• iOS 17.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nColoring Book for Me is a relaxing coloring app with a large library of illustrated pages to fill in and unwind. This build unlocks the subscription, giving you access to the full set of pictures and premium features. Restart the app if the subscription doesn't activate right away.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.clrbook.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.clrbook.png",
-      "tintColor": "000000",
+      "tintColor": "f95388",
       "versions": [
         {
           "version": "1.5.9",
@@ -66333,7 +66342,7 @@
       "localizedDescription": "• Tweaks: NotBoringCrack, blatantsPatch\n• Bundle ID: com.andyworks.streaks\n• iOS 18.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHabits is a productivity app that helps you build lasting daily routines instead of chasing unmanageable goals. This build comes with the subscription unlocked, so the premium features are available without paying.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dreamer.Habits.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dreamer.Habits.png",
-      "tintColor": "000000",
+      "tintColor": "949494",
       "versions": [
         {
           "version": "3.38",
@@ -68822,7 +68831,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: OsmosisNursing, blatantsPatch\n• Bundle ID: com.osmose-it.nursing\n• iOS 16.6 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOsmosis is a medical study app with video lessons, flashcards and practice questions for med students preparing for board exams like the USMLE. This build unlocks the subscription features, giving you access to the full library of content.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.osmose-it.osmosis.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.osmose-it.osmosis.png",
-      "tintColor": "000000",
+      "tintColor": "306bae",
       "versions": [
         {
           "version": "6.0.10",
@@ -82274,7 +82283,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: SoundCloudPlus\n• Bundle ID: com.soundcloud.TouchApp\n• iOS 10.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSoundCloud is a music streaming app for discovering and sharing tracks from emerging artists. This build unlocks Go+ features, enables HQ audio streaming, and removes ads and upgrade popups.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.soundcloud.TouchApp.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.soundcloud.TouchApp.png",
-      "tintColor": "000000",
+      "tintColor": "ff5500",
       "versions": [
         {
           "version": "8.63.1",
@@ -88862,7 +88871,7 @@
       "localizedDescription": "• Tweaks: VideoMaker, blatantsPatch\n• Bundle ID: com.muntaha.tasVideoMergerJune\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nVideoMusic lets you add background music and voiceovers to your vacation videos, turning plain clips into something more polished. This build comes with the subscription unlocked, so the full soundtrack and voiceover features are available without paying.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.flyingnayeem.nmVideoMergerJune.png",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.flyingnayeem.nmVideoMergerJune.png",
-      "tintColor": "000000",
+      "tintColor": "5050e4",
       "versions": [
         {
           "version": "3.7.23",

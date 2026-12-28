@@ -22,7 +22,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.torproject.orbot\n• iOS 15.0 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOrbot routes your device's traffic through the Tor network using a VPN connection, helping protect your privacy and bypass censorship. This build is a clean, unmodified release of the open-source Tor proxy app.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/guardianproject/orbot-apple/e8477de9444c8abc0082577a6e56ccd0748f8ab3/Shared/Assets.xcassets/App%20Icons/AppIcon.appiconset/orbot-ios-1024.png",
       "icon": "https://raw.githubusercontent.com/guardianproject/orbot-apple/e8477de9444c8abc0082577a6e56ccd0748f8ab3/Shared/Assets.xcassets/App%20Icons/AppIcon.appiconset/orbot-ios-1024.png",
-      "tintColor": "000000",
+      "tintColor": "b085c4",
       "versions": [
         {
           "version": "1.14.3",

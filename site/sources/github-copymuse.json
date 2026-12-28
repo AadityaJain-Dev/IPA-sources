@@ -21,7 +21,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.ireloc.ios\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niReloc simulates GPS location directly on your iPhone or iPad by posing as a virtual GPS accessory through the system's CoreAccessories framework. It needs no physical hardware, computer, VPN, or Wi-Fi and works over cellular data alone.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iReloc/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iReloc/icon.webp",
-      "tintColor": "000000",
+      "tintColor": "0270f4",
       "versions": [
         {
           "version": "1.1.0",

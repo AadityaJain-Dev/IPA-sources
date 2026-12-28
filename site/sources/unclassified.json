@@ -369,7 +369,7 @@
       "localizedDescription": "• Tweaks: sideloadFixerLol\n• Bundle ID: com.transluzu.app\n• iOS 18.6 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTransluzu is a translation app for quickly converting text and speech between languages, handy for on-the-spot conversations and reading foreign content.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipastar/155.png",
       "icon": "https://fastsign.dev/tg-icon/ipastar/155.png",
-      "tintColor": "000000",
+      "tintColor": "f16686",
       "versions": [
         {
           "version": "1.2",

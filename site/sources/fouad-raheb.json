@@ -142,7 +142,7 @@
       "localizedDescription": "• Tweaks: Regram, RegramExtension\n• Bundle ID: com.burbn.instagram\n• iOS 16.3 or later · iPad, iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInstagram with Regram, which lets you save posts, stories, reels and audio, browse stories and messages unseen, see who unfollows you, and switch to a cleaner grid feed. Open Regram settings by long-pressing the Home tab button, then sign in and activate a license to unlock everything.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/FouadRaheb/Watusi-for-WhatsApp/master/altstore/regram/ig.png",
       "icon": "https://raw.githubusercontent.com/FouadRaheb/Watusi-for-WhatsApp/master/altstore/regram/ig.png",
-      "tintColor": "000000",
+      "tintColor": "f102af",
       "versions": [
         {
           "version": "458.0.0",
@@ -172,7 +172,7 @@
       "localizedDescription": "• Tweaks: Regram, RegramExtension\n• Bundle ID: com.fouadraheb.regram\n• iOS 16.3 or later · iPad, iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRegram is a tweaked Instagram build that installs alongside the original app, letting you run two accounts side by side. Sign in or create an account from Regram Settings and activate your license to unlock all features. Open the settings by long-pressing the Home tab bar button or via Instagram settings.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/FouadRaheb/Watusi-for-WhatsApp/master/altstore/regram/ig.png",
       "icon": "https://raw.githubusercontent.com/FouadRaheb/Watusi-for-WhatsApp/master/altstore/regram/ig.png",
-      "tintColor": "000000",
+      "tintColor": "f102af",
       "versions": [
         {
           "version": "458.0.0",

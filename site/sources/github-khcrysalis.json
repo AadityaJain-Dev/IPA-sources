@@ -22,7 +22,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: thewonderofyou.Feather\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFeather is an on-device sideloader that installs IPAs over the air, supports AltStore repos, and lets you inject tweaks while signing. It handles multiple certificates with easy switching and resigning, and is built for Apple Developer Program accounts though other certificates can work.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/khcrysalis/Feather/main/Images/512@2x.png",
       "icon": "https://raw.githubusercontent.com/khcrysalis/Feather/main/Images/512@2x.png",
-      "tintColor": "000000",
+      "tintColor": "7784f9",
       "versions": [
         {
           "version": "2.2.2",

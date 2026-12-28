@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-28T10:30:55.668Z",
+  "generatedAt": "2026-12-28T11:00:57.147Z",
   "aggregate": {
-    "entries": 16606
+    "entries": 16607
   },
   "sources": [
     {
@@ -10,7 +10,7 @@
       "kind": "repository",
       "url": "https://ipa-sources.aadityajain.dev/sources/apptesters-ipa-repo.json",
       "apps": 1111,
-      "entries": 10823,
+      "entries": 10824,
       "unverified": 11,
       "trust": "trusted",
       "trustReason": "Widely used and recommended on r/sideloaded specifically for its IPA library with no confirmed malware reports; aggregates and re-hosts tweaked IPAs (often mirrored from Blatant's and other Telegram channels) under its own filenames.",
@@ -2779,7 +2779,7 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-knikt.json",
       "apps": 1,
-      "entries": 1,
+      "entries": 2,
       "unverified": 0,
       "trust": "standard",
       "trustReason": null,

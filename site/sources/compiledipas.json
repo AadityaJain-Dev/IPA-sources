@@ -21,7 +21,7 @@
       "localizedDescription": "• Tweaks: SoundCloudPlus\n• Bundle ID: com.soundcloud.TouchApp\n• iOS 10.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSoundCloud is a music streaming app for discovering and sharing tracks from emerging artists. This build unlocks Go+ features, enables HQ audio streaming, and removes ads and upgrade popups.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/compiledipas/1744.png",
       "icon": "https://fastsign.dev/tg-icon/compiledipas/1744.png",
-      "tintColor": "000000",
+      "tintColor": "ff5500",
       "versions": [
         {
           "version": "9.3.0",

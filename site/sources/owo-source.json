@@ -415,7 +415,7 @@
       "localizedDescription": "• Tweaks: Regram, RegramExtension\n• Bundle ID: com.burbn.instagram\n• iOS 15.1 or later · iPad, iPhone · uses 10 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInstagram with Regram, which lets you save posts, stories, reels and audio, view stories and messages anonymously, see who unfollows you, and switch to a grid feed layout.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.burbn.instagram.png",
       "icon": "https://raw.githubusercontent.com/owo-network/Repo/main/icons/com.burbn.instagram.png",
-      "tintColor": "000000",
+      "tintColor": "f102af",
       "versions": [
         {
           "version": "400.1.0",

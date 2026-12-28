@@ -22,7 +22,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.nostr.anagram\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA private messaging app built on Nostr, supporting direct messages, group chats, and audio or video calls.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/lnbits/anagram/5ece6cb33d7575685db7989d5ca8b1494b920265/static/pwa/icon-512.png",
       "icon": "https://raw.githubusercontent.com/lnbits/anagram/5ece6cb33d7575685db7989d5ca8b1494b920265/static/pwa/icon-512.png",
-      "tintColor": "000000",
+      "tintColor": "2877cc",
       "versions": [
         {
           "version": "0.13.0",

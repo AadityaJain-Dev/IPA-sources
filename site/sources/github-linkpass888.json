@@ -81,7 +81,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.linkpass888.airbeep\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUses hotd0g, an iOS exploit that can read and change other apps' files.\n\nAirBeep is an iOS utility that silences the built-in call-recording disclosure tones. Original tones are backed up automatically and can be restored at any time.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirBeep/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirBeep/icon.webp",
-      "tintColor": "000000",
+      "tintColor": "0179ff",
       "versions": [
         {
           "version": "3.0.8",

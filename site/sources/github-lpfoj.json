@@ -22,7 +22,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.llayerlinux.LSX4RuntimeProbe\n• iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLSX4 is an open-source PlayStation 4 and PlayStation 5 emulator for Android and iOS. This iOS build runs PS4 games and requires iOS 26 or later with JIT enabled.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LSX4/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LSX4/icon.webp",
-      "tintColor": "000000",
+      "tintColor": "061636",
       "versions": [
         {
           "version": "128.9955",

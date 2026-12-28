@@ -993,7 +993,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: DontEatMyContent, LowContrastMode, NoYTMPremium, UncappedAVPlayer, VolumeBoostYT 1.0.0, YTABConfig, YTUHD, YTVideoOverlay, YTweaks, YouGroupSettings, YouMod, YouPiP, YouQuality, YouSlider, YouTubeDislikesReturn, YouTubeNativeShare, libcolorpicker, libundirect\n• Bundle ID: com.google.ios.youtube\n• iOS 17.0 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA tweaked YouTube build bundling YouMod with extras like Return YouTube Dislike, uncapped playback speed, volume boost, PiP, and a notch-safe video view. Find the tweak options under your profile icon, then Settings, then YouMod, and relaunch the app after a clean install. Needs a paid certificate.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
       "icon": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
-      "tintColor": "000000",
+      "tintColor": "ff0033",
       "versions": [
         {
           "version": "21.50.4",
@@ -1194,7 +1194,7 @@
       "localizedDescription": "• Tweaks: Unbound, UnboundSpringBoard\n• Bundle ID: com.hammerandchisel.discord\n• iOS 16.0 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modded Discord build with Unbound injected, adding plugins, themes and fonts, a custom Home Screen icon, and blocking of tracking, ad attribution, Sentry and AppsFlyer.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://repo.ballermc.com/tubevault/discord-logo.jpg",
       "icon": "https://repo.ballermc.com/tubevault/discord-logo.jpg",
-      "tintColor": "000000",
+      "tintColor": "5662f6",
       "versions": [
         {
           "version": "357.1",
@@ -1224,7 +1224,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: DontEatMyContent, UncappedAVPlayer, YTABConfig, YouGroupSettings, YouMod, YouTubeDislikesReturn\n• Bundle ID: com.google.ios.youtube\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modded YouTube build that adds downloads for video, audio and subtitles, SponsorBlock, an OLED theme, and controls for hiding player and feed elements. Bonus tweaks bring back dislike counts, stop the notch or Dynamic Island covering videos, and unlock YouTube's hidden A/B test flags.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
       "icon": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
-      "tintColor": "000000",
+      "tintColor": "ff0033",
       "versions": [
         {
           "version": "21.33.6",
@@ -1320,7 +1320,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: DontEatMyContent, LowContrastMode, VolumeBoostYT, YTABConfig, YTHoldForSpeed, YTLite, YTVideoOverlay, YTweaks, YouChooseQuality, YouFixPlaybackIssues, YouGetCaption, YouGroupSettings, YouPiP, YouQuality, YouTubeDislikesReturn, YouTubeNativeShare\n• Bundle ID: com.google.ios.youtube\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified YouTube build bundling YTLite with tweaks for Picture in Picture, dislike counts, caption copying, swipe volume boost, automatic quality selection, and a cleaner share sheet. It also keeps videos clear of the notch or Dynamic Island and adds a Safari extension for opening links in YouTube.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
       "icon": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
-      "tintColor": "000000",
+      "tintColor": "ff0033",
       "versions": [
         {
           "version": "21.49.5",
@@ -1368,7 +1368,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: dev.ismaeltech.kickunblock\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKickUnblock is an open-source viewer for Kick livestreams, VODs and clips, with no ads and no account required. It uses the same Amazon IVS player as Kick for live streams, Apple's player for VODs and clips, and keeps your follows and saved clips on your device.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://repo.ballermc.com/tubevault/BitChord-Icon.png",
       "icon": "https://repo.ballermc.com/tubevault/BitChord-Icon.png",
-      "tintColor": "000000",
+      "tintColor": "38aa10",
       "versions": [
         {
           "version": "1.0",
@@ -1398,7 +1398,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.opentubex.app\n• iOS 17.4 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOpenTubeX is an open-source, privacy-focused YouTube client that plays videos without ads and needs no Google account. Subscriptions, playlists and history stay on your device unless you enable sync, and the iOS and iPadOS builds are experimental.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://repo.ballermc.com/tubevault/OpenTubeX-logo.png",
       "icon": "https://repo.ballermc.com/tubevault/OpenTubeX-logo.png",
-      "tintColor": "000000",
+      "tintColor": "2a2a2a",
       "versions": [
         {
           "version": "0.38.5",
@@ -1428,7 +1428,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: DontEatMyContent, LowContrastMode, YTABConfig, YTHoldForSpeed, YTLite, YTUHD 1.13.4, YTVideoOverlay, YTweaks, YouChooseQuality, YouFixPlaybackIssues, YouGetCaption, YouGroupSettings, YouPiP, YouQuality, YouTubeDislikesReturn, YouTubeNativeShare\n• Bundle ID: com.google.ios.youtube\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified YouTube build bundling YTLite with extras like video and audio downloads, SponsorBlock, native Picture in Picture, dislike counts, and a quality button on the player. It also adds notch and Dynamic Island protection for videos, plus controls for YouTube's hidden A/B test flags.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
       "icon": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
-      "tintColor": "000000",
+      "tintColor": "ff0033",
       "versions": [
         {
           "version": "20.21.6",
@@ -1458,7 +1458,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: DontEatMyContent, YTABConfig, YTLite, YTUHD 1.13.4, YTVideoOverlay, YouChooseQuality, YouFixPlaybackIssues, YouGetCaption, YouGroupSettings, YouPiP, YouQuality, YouTubeDislikesReturn\n• Bundle ID: com.google.ios.youtube\n• iOS 14.0 or later · iPad, iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified YouTube build bundling YTLite with extras like downloads, SponsorBlock, native Picture in Picture, dislike counts, and a quality button. It also keeps video clear of the notch or Dynamic Island and adds hidden A/B test toggles, with iOS 14 supported.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
       "icon": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
-      "tintColor": "000000",
+      "tintColor": "ff0000",
       "versions": [
         {
           "version": "19.20.2",
@@ -1488,7 +1488,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: SpotifyGlassAppGroups, spotifyglass\n• Bundle ID: com.spotify.client\n• iOS 16.1 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpotify with Vitrine, which unlocks Premium, blocks ads and gives the app a Liquid Glass look on iOS 26. Turn on No ads when it first opens, or find the switches later in the mod's settings. Works with a free certificate too.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
       "icon": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
-      "tintColor": "000000",
+      "tintColor": "00ac3f",
       "versions": [
         {
           "version": "9.2.2",

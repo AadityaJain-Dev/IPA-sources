@@ -471,7 +471,7 @@
       "localizedDescription": "• Tweaks: ASJTikTok\n• Bundle ID: com.zhiliaoapp.musically\n• iOS 15.0 or later · iPhone, iPad · uses 11 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nThis TikTok build adds ASJTikTok, which strips watermarks and ads, shows each video's country, and adds auto click and auto scroll options for hands-free browsing.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/91507.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/91507.png",
-      "tintColor": "000000",
+      "tintColor": "fd2a54",
       "versions": [
         {
           "version": "48.1.0",

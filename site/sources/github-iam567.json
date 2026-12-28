@@ -22,7 +22,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: pro.areu.rich4\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRich4Renew is an HD remake of the classic board game Richman 4, rebuilt in Vite and TypeScript and packaged for iOS with Capacitor. Rules are restored from the original game, plus a new Tycoon mode and a Kabukicho map, with iPhone and iPad support.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Rich4Renew/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Rich4Renew/icon.webp",
-      "tintColor": "000000",
+      "tintColor": "c18b06",
       "versions": [
         {
           "version": "1.4.2",
