@@ -237,14 +237,15 @@ function developerSource(slug, owner, name) {
  * are the Collectors' (their `meta` gives the name and website), and `previousNames` maps slug to the name published
  * before, kept when a feed gives none. A private feed's URL is not on the record.
  */
-export function feedSources(feeds, sources, { results = [], previousNames = new Map() } = {}) {
+export function feedSources(feeds, sources, { results = [], previousNames = new Map(), previousWebsites = new Map() } = {}) {
   const metas = new Map(results.map((result) => [result.input, result.meta]));
   const records = new Map();
   for (const { slug, url } of feeds) {
     if (sources.bySlug.has(slug)) continue;
     const meta = metas.get(`feed:${slug}`);
     const name = typeof meta?.name === 'string' ? meta.name.replace(/\s+/g, ' ').trim() : '';
-    const website = typeof meta?.website === 'string' && /^https?:/i.test(meta.website) ? meta.website : null;
+    const listed = meta ? meta.website : previousWebsites.get(slug);
+    const website = typeof listed === 'string' && /^https?:/i.test(listed) ? listed : null;
     records.set(slug, {
       slug,
       name: name || previousNames.get(slug) || slug,
