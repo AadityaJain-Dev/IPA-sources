@@ -1,0 +1,48 @@
+name: Add a feed
+description: Add an AltStore-format JSON feed as a Source. Public feeds only.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A feed is one line in `feeds.json`. To open the pull request yourself, follow [Adding a feed](https://github.com/AadityaJain-Dev/IPA-sources/blob/main/CONTRIBUTING.md#adding-a-feed).
+
+        **Never paste a private feed's URL here: issues are public.** Email it to the maintainer instead, at the address on their GitHub profile.
+
+        Feeds are not read yet, so nothing appears on the site until that is built.
+  - type: input
+    id: feed-url
+    attributes:
+      label: Feed URL (public only)
+      description: The HTTPS address of the AltStore-format JSON. Never a private one.
+    validations:
+      required: true
+  - type: input
+    id: slug
+    attributes:
+      label: Proposed slug
+      description: "Lowercase letters, digits and single dashes, made from the feed's name. It becomes part of a published URL."
+  - type: dropdown
+    id: owner
+    attributes:
+      label: Is the feed yours?
+      options:
+        - I run this feed
+        - Someone else runs it
+    validations:
+      required: true
+  - type: dropdown
+    id: trust-level
+    attributes:
+      label: Suggested Trust Level
+      description: Optional. Only the maintainer sets it, and a new feed starts at Standard.
+      options:
+        - Verified
+        - Trusted
+        - Standard
+        - Unverified
+        - Caution
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence for the Trust Level
+      description: Links that back up your suggestion.

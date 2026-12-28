@@ -16,7 +16,7 @@ Check here before proposing a feature. When a spec or ticket is built or rejecte
   - own-collection → [entry-archive](entry-archive/spec.md) (part 1), [feed-collector](feed-collector/spec.md) (part 2), [telegram-bridge](telegram-bridge/spec.md) (part 3, now a separate project), [leave-aggregate-repo](leave-aggregate-repo/spec.md) (part 4)
   - direct-sources → [github-collector](github-collector/spec.md) (part 1), [feed-collector](feed-collector/spec.md) (part 2)
   - website-scraping → [website-bridge](website-bridge/spec.md) (now a separate project)
-  - contributed-sources → [contributing](contributing/spec.md), [per-source-files](per-source-files/spec.md)
+  - contributed-sources → [contributing](contributing/spec.md), per-source-files (closed 2026-12-28, see *Built in wave 7*)
   - the shared "How it plugs into the pipeline" section → [collect-step](collect-step/spec.md)
 
 ## Built in wave 1 (2026-12-27)
@@ -74,6 +74,11 @@ Tickets deleted once merged; the behaviour is in [docs/design.md](../docs/design
 ## Built in wave 7 (2026-12-28)
 
 - **shared-bundle-ids** (spec and ticket 01): the stored app icons are keyed by bundle ID and **Fingerprint** and named `<crc32>-<size>.png`, so each tweak has its own, and the run report counts **Shared Bundle IDs**. The behaviour is in [docs/design.md](../docs/design.md). Rejected: keying by the icon's CRC32 alone, which needs a new **Facts version** and another full read. Known gap: builds of one tweak with different icons share the newest build's.
+- **ipa-reread 23**: a host that answered earlier in the run is skipped for the rest of that run only, with nothing written to `hosts.json`; a host that never answered keeps the 7-day rule. "Answered" is a finished read or any HTTP status. The run report lists every host skipped this run.
+- **ipa-reread 24**: the **Facts Summary** shows Tweaks, Bundle ID (the IPA's real one) and the iOS line with the App ID count. The Features, Tweak updated and Extensions lines are gone; their passes still run and keep their data. The filter that kept emails, links and handles out of feature names went with them: anything that shows feature names again must filter them first.
+- **entry-archive 02**: every Entry `repo.json` lists is kept in the Entry archive, and builds upstream drops stay published while their IPA is not `unreadable` (builds listed today keep their "Could not be verified" warning instead). Facts records are pruned only when no known Entry points to them. Open question for later: an archived build whose link dies stays listed, since a read IPA is never requested again.
+- **per-source-files 01** (the whole spec): `variantOverrides` lives in `variant-overrides.json`; a `sources.json` that still has the key fails the build. Published output unchanged.
+- **contributing 07 and 01**: the Wanted Lists (`wanted/github.json`, `telegram.json`, `websites.json`) with their format test; `CONTRIBUTING.md`, `CONTRIBUTING-AGENTS.md`, six issue forms, the PR template (with a `Breaking for users:` line) and the `test.yml` PR workflow. A Telegram owner may prove ownership with a post in the channel. The issue forms and `test.yml` are checked on GitHub only.
 
 ## Moved out (2026-12-28)
 

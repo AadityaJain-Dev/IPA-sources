@@ -1,0 +1,247 @@
+{
+  "index": {
+    "aggregate": {
+      "entries": 14
+    },
+    "sources": [
+      {
+        "slug": "ipavault",
+        "apps": 2,
+        "entries": 4,
+        "unverified": 0
+      },
+      {
+        "slug": "kamohacks",
+        "apps": 1,
+        "entries": 2,
+        "unverified": 0
+      },
+      {
+        "slug": "apptesters",
+        "apps": 2,
+        "entries": 3,
+        "unverified": 0
+      },
+      {
+        "slug": "tubevault",
+        "apps": 1,
+        "entries": 2,
+        "unverified": 0
+      },
+      {
+        "slug": "github-utmapp",
+        "apps": 1,
+        "entries": 1,
+        "unverified": 1
+      },
+      {
+        "slug": "unclassified",
+        "apps": 2,
+        "entries": 2,
+        "unverified": 0
+      }
+    ]
+  },
+  "files": {
+    "apptesters.json": {
+      "identifier": "io.github.example.ipa-sources.apptesters",
+      "apps": [
+        {
+          "name": "Ketoapp",
+          "bundleIdentifier": "com.lappir.keto",
+          "developerName": "AppTesters IPA Repo",
+          "iconURL": "https://example.com/icon.png",
+          "versions": [
+            {
+              "version": "10.2",
+              "buildVersion": "10.2",
+              "date": "2026-12-21",
+              "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Ketoapp_10.2_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+              "size": 604,
+              "minOSVersion": "15.0",
+              "text": "A test app."
+            }
+          ]
+        },
+        {
+          "name": "Fitia",
+          "bundleIdentifier": "com.ulisesolave.Fitia",
+          "developerName": "AppTesters IPA Repo",
+          "iconURL": "https://example.com/icon.png",
+          "versions": [
+            {
+              "version": "25.5",
+              "buildVersion": "25.5",
+              "date": "2026-12-17",
+              "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/Fitia_25.5_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+              "size": 610,
+              "minOSVersion": "15.0",
+              "text": "A test app."
+            },
+            {
+              "version": "25.4.5",
+              "buildVersion": "25.4.5",
+              "date": "2026-12-14",
+              "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Fitia_25.4.5_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+              "size": 612,
+              "minOSVersion": "15.0",
+              "text": "A test app."
+            }
+          ]
+        }
+      ]
+    },
+    "github-utmapp.json": {
+      "identifier": "io.github.example.ipa-sources.github-utmapp",
+      "apps": [
+        {
+          "name": "UTM",
+          "bundleIdentifier": "com.utmapp.UTM",
+          "developerName": "osy",
+          "iconURL": "https://example.com/icon.png",
+          "versions": [
+            {
+              "version": "4.6.4",
+              "date": "2024-03-01",
+              "downloadURL": "https://github.com/utmapp/UTM/releases/download/v4.6.4/UTM.ipa",
+              "size": 1000000,
+              "minOSVersion": "14.0",
+              "text": "A test app."
+            }
+          ]
+        }
+      ]
+    },
+    "ipavault.json": {
+      "identifier": "io.github.example.ipa-sources.ipavault",
+      "apps": [
+        {
+          "name": "YouTube (YTPlus 6.0.3)",
+          "bundleIdentifier": "com.google.ios.youtube",
+          "developerName": "@ipavault",
+          "iconURL": "https://example.com/icon.png",
+          "versions": [
+            {
+              "version": "19.20.2",
+              "buildVersion": "19.20.2",
+              "date": "2026-12-21",
+              "downloadURL": "https://fastsign.dev/d/9esg0fvt/ipavault/2036-YouTube%2019.20.2%20%28YTPlus%206.0.3%29%20%5B@ipavault%5D.ipa",
+              "size": 614,
+              "minOSVersion": "15.0",
+              "text": "A test app."
+            }
+          ]
+        },
+        {
+          "name": "Spotify",
+          "bundleIdentifier": "com.spotify.client",
+          "developerName": "@ipavault",
+          "iconURL": "https://example.com/icon.png",
+          "versions": [
+            {
+              "version": "9.2.10",
+              "buildVersion": "9.2.10",
+              "date": "2026-12-20",
+              "downloadURL": "https://fastsign.dev/d/9esg0fvt/ipavault/2041-Spotify%209.2.10%20%28Vitrine%201.0.0-b24%29%20No%20Plugins.ipa",
+              "size": 778,
+              "minOSVersion": "15.0",
+              "text": "A test app."
+            }
+          ]
+        }
+      ]
+    },
+    "kamohacks.json": {
+      "identifier": "io.github.example.ipa-sources.kamohacks",
+      "apps": [
+        {
+          "name": "Car Parking",
+          "bundleIdentifier": "com.olzhas.carparking.multyplayer",
+          "developerName": "@kamohacks",
+          "iconURL": "https://example.com/icon.png",
+          "versions": [
+            {
+              "version": "4.10.0",
+              "buildVersion": "4.10.0",
+              "date": "2026-12-15",
+              "downloadURL": "https://fastsign.dev/d/9esg0fvt/kamohacks/17162-Car%20Parking%20-%20KamoHacks%20%5B4.10.0%5D.ipa",
+              "size": 624,
+              "minOSVersion": "15.0",
+              "text": "A test app."
+            }
+          ]
+        }
+      ]
+    },
+    "tubevault.json": {
+      "identifier": "io.github.example.ipa-sources.tubevault",
+      "apps": [
+        {
+          "name": "uYouEnhanced (3.0.6)",
+          "bundleIdentifier": "com.google.ios.youtube",
+          "developerName": "TubeVault",
+          "iconURL": "https://example.com/icon.png",
+          "versions": [
+            {
+              "version": "21.49.5",
+              "buildVersion": "21.49.5",
+              "date": "2026-12-20",
+              "downloadURL": "https://repo.ballermc.com/tubevault/uYouEnhanced%20v21.49.5-3.0.6.ipa",
+              "size": 614,
+              "minOSVersion": "15.0",
+              "text": "A test app."
+            },
+            {
+              "version": "21.50.4",
+              "buildVersion": "21.50.4",
+              "date": "2026-12-14",
+              "downloadURL": "https://repo.ballermc.com/tubevault/YTKACE_1.2.2_YouTube_21.50.4.ipa",
+              "size": 614,
+              "minOSVersion": "15.0",
+              "text": "A test app."
+            }
+          ]
+        }
+      ]
+    },
+    "unclassified.json": {
+      "identifier": "io.github.example.ipa-sources.unclassified",
+      "apps": [
+        {
+          "name": "FastSign",
+          "bundleIdentifier": "dev.fastsign.app",
+          "developerName": "FastSign",
+          "iconURL": "https://example.com/icon.png",
+          "versions": [
+            {
+              "version": "1.1",
+              "buildVersion": "1.1",
+              "date": "2026-12-21",
+              "downloadURL": "https://fastsign.dev/ios/builds/FastSign-1.1-9.ipa",
+              "size": 604,
+              "minOSVersion": "15.0",
+              "text": "A test app."
+            }
+          ]
+        },
+        {
+          "name": "LocSim_1.4.1k_TS (TrollStore)",
+          "bundleIdentifier": "com.locsim.app",
+          "developerName": "LocSim_1.4.1k_TS x CyPwn",
+          "iconURL": "https://example.com/icon.png",
+          "versions": [
+            {
+              "version": "1.4.1k",
+              "buildVersion": "1.4.1k",
+              "date": "2025-06-01",
+              "downloadURL": "https://ipa.cypwn.xyz/ipas/LocSim_1.4.1k_TS.ipa",
+              "size": 602,
+              "minOSVersion": "15.0",
+              "text": "A test app."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

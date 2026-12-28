@@ -42,6 +42,8 @@ Adding fields, apps, versions or Sources is not breaking. Neither is changing de
 
 ## Git workflow for agents
 
+Working for a contributor (a fork and a pull request)? Follow [CONTRIBUTING-AGENTS.md](CONTRIBUTING-AGENTS.md) too.
+
 - **Never open a pull request.** Do not run `gh pr create`, bind a PR, or enable auto-merge. The maintainer opens the PR.
 - **Commit and push** your work to your own branch when a task is done. Never push to `main` or the `publish` branch.
 - When a task is done, write the PR title and description to **`PR.md`** in the repo root (first line `# <title>`, then the description) and tell the maintainer. `PR.md` is gitignored: never commit it and never include it in the PR.

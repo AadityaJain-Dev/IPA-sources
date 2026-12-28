@@ -1,7 +1,7 @@
 // The feature names of a tweak's Settings Bundle: the labels of its Root.plist, or without one the values of its
 // English strings that read as feature names. See .scratch/ipa-reread/spec.md, "Separate passes".
 //
-// The text is third-party and is shown to people, so every label is one clean, short line, and nothing here throws.
+// The text is third-party and may be shown to people, so every label is one clean, short line, and nothing here throws.
 
 export const MAX_LABELS = 300;
 const MAX_LABEL_LENGTH = 80;

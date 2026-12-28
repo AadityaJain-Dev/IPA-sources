@@ -1,6 +1,6 @@
 # IPA-sources
 
-Splits **Alan's Gigantic Repo** ([fastsign.dev](https://fastsign.dev), `repo.json`) into **one source per upstream Source**: one per Telegram channel, app repository or website. Your sideloading app then shows who really publishes each app, and you add only the Sources you trust. Every build also gets a short **Facts Summary**, read from the IPA itself: its tweaks, their features, its extensions, minimum iOS and supported devices, plus any warnings.
+Splits **Alan's Gigantic Repo** ([fastsign.dev](https://fastsign.dev), `repo.json`) into **one source per upstream Source**: one per Telegram channel, app repository or website. Your sideloading app then shows who really publishes each app, and you add only the Sources you trust. Every build also gets a short **Facts Summary**, read from the IPA itself: its tweaks, bundle ID, minimum iOS and supported devices, plus any warnings.
 
 The files are rebuilt every day by GitHub Actions and published to the `publish` branch. A Cloudflare Worker serves its `site/` folder as static files at <https://ipa-sources.aadityajain.dev>.
 
@@ -23,19 +23,17 @@ Warnings come first, then the facts, each only when it applies:
 | Line | Meaning |
 |---|---|
 | Tweaks | The tweaks added to the app, with a version where the tweak states one. Libraries that only another tweak uses are left out. "none" means the app is unmodified. |
-| Tweak updated | The tweak changed since the previous build of the same app version. |
-| Features | Up to 8 setting names from the tweak's settings screen or text files, then how many more there are. |
-| Extensions | What they are (widgets, Share, Notifications…) and the number of App IDs the install uses. A free Apple ID gets 10 App IDs every 7 days. |
-| iOS | The minimum iOS and the devices. |
+| Bundle ID | The ID the app has once installed. It would replace an installed app that has the same one. |
+| iOS | The minimum iOS and the devices, then the number of App IDs the install uses when it is more than 1. A free Apple ID gets 10 App IDs every 7 days. |
 
-Versions, Features and extension types are filled in bit by bit as the daily runs read them. Until then a build lists every tweak library by name and its extensions by folder name.
+Tweak versions are filled in bit by bit as the daily runs read them. Until then a build lists every tweak library by name, without one.
 
 The last line says how much was checked in the IPA:
 
 | Last line | Meaning |
 |---|---|
 | ✔ Verified from the IPA | The facts above it were read from the IPA. |
-| ✔ Partly verified from the IPA (file list only) | Tweaks and extensions come from the IPA. The IPA's `Info.plist` couldn't be read, so lines marked "(Source says)" come from the Source. |
+| ✔ Partly verified from the IPA (file list only) | Tweaks and the App ID count come from the IPA. The IPA's `Info.plist` couldn't be read, so lines marked "(Source says)" come from the Source. |
 
 A build without either line wasn't checked. Its first line says why:
 
@@ -64,6 +62,10 @@ More detail is in [docs/store-compatibility.md](docs/store-compatibility.md).
 
 Builds whose Source says they need TrollStore or a jailbreak are labelled "(TrollStore)". Builds without iPhone support are labelled "(iPad)" or "(Apple TV)". All of them are kept.
 
+## Contributing
+
+Report a bug, fix the code, add a feed or point out what has none: see [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## How it works
 
 1. Download `repo.json`. If it's broken or shrank by more than half, nothing is published that day.
@@ -80,12 +82,16 @@ The vocabulary is in [GLOSSARY.md](GLOSSARY.md). The reasons behind the big deci
 | Path | What |
 |---|---|
 | `config.json` | Settings: Aggregate Repo URL, `baseURL`, `identifierPrefix`, IPA-reading limits, pass budgets, library ignore list, maker names |
-| `sources.json` | Source mapping, maintained by hand: slug, name, kind, matching rules, Variant overrides |
+| `sources.json` | Source mapping, maintained by hand: slug, name, kind, matching rules |
+| `variant-overrides.json` | Manual merges and splits of [Variants](docs/design.md#variants), maintained by hand |
 | `trust.json` | Trust Level per Source, maintained by hand: `trusted`, `standard` (also when not listed) or `caution` with a one-line reason |
 | `feeds.json` | AltStore feeds added by pull request: Source slug → feed URL, or `"private"`. Not read by the build yet ([rules](docs/design.md#feeds)) |
+| `wanted/` | Wanted Lists: GitHub repositories, Telegram channels and websites that have no feed yet. Never fetched ([format](docs/design.md#wanted-lists)) |
 | `icons/` | Saved Source pictures, `<slug>.png` or `.jpg`. The build downloads Developer Sources' GitHub avatars itself; a Source without a picture gets a generated tile. Each saved file's origin is in `sources.json` (`iconFrom`) |
 | `src/`, `test/` | Code and tests (`npm test`). The index page is in `src/page/` |
 | `.github/workflows/publish.yml` | Daily build and publish |
+| `.github/workflows/test.yml` | Tests every pull request, read-only, without secrets |
+| `CONTRIBUTING.md`, `CONTRIBUTING-AGENTS.md`, `.github/ISSUE_TEMPLATE/` | The guides for contributors and their agents, and the issue forms |
 | `deploy/wrangler.jsonc` | Cloudflare Worker config, copied to the `publish` branch root by every build |
 | `docs/` | ADRs, Store research, data notes, GitHub limits |
 | `.scratch/` | Open specs, tickets and parked ideas, plus `closed.md` (local issue tracker) |
@@ -115,11 +121,11 @@ Where the seed keeps its results (all under `.cache/` in the repository folder, 
 
 - `.cache/seed-report.md`: written at the end of every seed run. It shows how many IPAs are ok, damaged, failed, unreadable or never tried, which hosts still have work left, and every failed IPA with its reason.
 - `.cache/_state/ipa-facts/`: the facts store, one line per IPA download URL with everything read from it, in 16 files. An older `ipa-facts.jsonl` is moved into the folder by the next `seed`.
-- `.cache/_state/hosts.json`: hosts that gave no answer while the internet worked. They are skipped for a week. On another network or a VPN, run `npm run seed -- --recheck-hosts` to try them now.
+- `.cache/_state/hosts.json`: hosts that gave no answer at all in a run while the internet worked. They are skipped for a week. On another network or a VPN, run `npm run seed -- --recheck-hosts` to try them now.
 
 A broken IPA is tried 3 times (a day or two apart), then marked unreadable and checked again once a week. An IPA whose zip index is damaged is still published, with a "⚠ Damaged zip" line in its description. One packed with LZMA is published as "Unchecked".
 
-Some internet providers block GitHub's download host (`release-assets.githubusercontent.com`) or `files.catbox.moe`. The seed then marks the host unreachable after 3 tries and skips it for a week. Finish on another network or a VPN with `npm run seed -- --recheck-hosts`, or let the daily workflow read what's left.
+Some internet providers block GitHub's download host (`release-assets.githubusercontent.com`) or `files.catbox.moe`. The seed then marks the host unreachable after 3 tries and skips it for a week. A host that answered earlier in the same run and then stops is only skipped until the next run. Finish on another network or a VPN with `npm run seed -- --recheck-hosts`, or let the daily workflow read what's left.
 
 ### Running the seed
 

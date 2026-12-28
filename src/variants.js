@@ -135,7 +135,7 @@ function uniqueID(base, used) {
 
 // ---- Overrides -------------------------------------------------------------
 
-/** Checks `variantOverrides` from sources.json. Two kinds: merge Fingerprints, or split Entries out by URL. */
+/** Checks the list in variant-overrides.json. Two kinds: merge Fingerprints, or split Entries out by URL. */
 export function validateOverrides(overrides) {
   if (!Array.isArray(overrides)) throw new VariantsError('variantOverrides must be a list.');
   return overrides.map((override, i) => {

@@ -288,3 +288,21 @@ test('progress is reported under the pass name', async () => {
   await run(undefined, { onProgress: (p) => seen.push([p.label, p.done, p.total]) });
   assert.deepEqual(seen, [['fake', 0, 1], ['fake', 1, 1]]);
 });
+
+test('a host that stops answering mid-pass is skipped for the run; its keys wait for the next one, unblamed', async () => {
+  const timesOut = () => {
+    throw Object.assign(new TypeError('fetch failed'), { cause: { code: 'UND_ERR_CONNECT_TIMEOUT' } });
+  };
+  const ipas = { [url(1)]: ['a.dylib'], [url(2)]: ['b.dylib', 'c.dylib'] };
+  const hostState = new Map();
+  const { run, records, stateDir } = setup(ipas, { files: { [url(2)]: timesOut }, ipaReads: { concurrency: { default: 1 } } });
+  const [summary] = (await run(undefined, { hostState, checkInternet: async () => true })).passes;
+  assert.deepEqual([summary.ok, summary.failed, summary.unreadable, summary.notAttempted], [1, 0, 0, 2]);
+  assert.deepEqual(summary.skippedHosts.map((h) => [h.host, h.notRead]), [['files.example.com', 2]]);
+  assert.deepEqual(summary.unreachableHosts, []);
+  assert.equal(hostState.size, 0);
+  assert.deepEqual([...records().keys()], ['a.dylib']);
+
+  const [next] = (await setup(ipas, { stateDir }).run(undefined, { hostState })).passes;
+  assert.deepEqual([next.total, next.ok], [2, 2]);
+});

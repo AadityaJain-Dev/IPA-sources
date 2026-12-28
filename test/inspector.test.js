@@ -218,3 +218,41 @@ test('a host is not marked unreachable when the internet itself is down', async 
   assert.equal(summary.stoppedReason, 'offline');
   assert.equal(hostState.size, 0);
 });
+
+const oneAtATime = validateConfig({ ...config, ipaReads: { ...config.ipaReads, concurrency: { default: 1 } } });
+
+test('a host that answered this run and then stops answering is skipped for the run only, not for a week', async () => {
+  const urls = [gh(1), gh(2), gh(3), other(1)];
+  let down = true; // for gh(2) and gh(3), after gh(1) was read
+  const ipa = makeIpa();
+  const flaky = (r) => (down ? timesOut() : r.serve(ipa));
+  const { fetch, store, run } = setup({ [gh(1)]: ipa, [gh(2)]: flaky, [gh(3)]: flaky, [other(1)]: ipa });
+  const hostState = new Map();
+  const messages = [];
+  const options = { config: oneAtATime, hostState, checkInternet: async () => true };
+  const summary = await run(urls, { ...options, log: (m) => messages.push(m) });
+  assert.equal(summary.ok, 2);
+  assert.equal(summary.stoppedReason, null);
+  assert.equal(fetch.requests.filter((r) => r.url === gh(2)).length, 3, 'hostBackoff.unreachableAfterTries');
+  assert.equal(store.facts.has(gh(2)), false, 'not blamed on the file');
+  assert.deepEqual(summary.skippedHosts.map((h) => [h.host, h.notRead]), [['github.com', 2]]);
+  assert.match(summary.skippedHosts[0].reason, /UND_ERR_CONNECT_TIMEOUT/);
+  assert.deepEqual(summary.unreachableHosts, []);
+  assert.equal(hostState.size, 0, 'nothing for hosts.json');
+  assert.ok(messages.some((m) => /^Skipping github\.com for the rest of this run/.test(m)), messages.join('\n'));
+
+  down = false;
+  const later = await run(urls, options);
+  assert.equal(later.ok, 2, 'the next run asks the host as usual');
+  assert.deepEqual(later.unreachableHosts, []);
+});
+
+test('a host that answered this run is not skipped when the internet itself is down', async () => {
+  let down = false;
+  const fetch = fakeFetch({ [gh(1)]: (r) => (down ? timesOut() : r.serve(makeIpa())), [gh(2)]: () => { down = true; return timesOut(); } });
+  const clock = fakeClock();
+  const summary = await inspect([gh(1), gh(2)], { store: openFactsStore(tempStore()), readIpa: createIpaReader({ fetch, now: clock.now }), config: oneAtATime, clock, checkInternet: async () => false });
+  assert.equal(summary.ok, 1);
+  assert.equal(summary.stoppedReason, 'offline');
+  assert.deepEqual(summary.skippedHosts, []);
+});

@@ -1,10 +1,11 @@
 // The Facts key: the same file under a rotating URL token is one IPA (spec "State").
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { factsKey, FactsMap, readFactsFile, markAndPrune, openFactsStore } from '../src/facts-store.js';
+import { ENTRY_ARCHIVE_DIR } from '../src/entry-archive.js';
 import { selectWork } from '../src/inspector.js';
 import { neverAttempted, runBuild } from '../src/pipeline.js';
 import { validateConfig } from '../src/config.js';
@@ -130,10 +131,12 @@ test('the report names the hosts of new IPAs and warns when most URLs are new', 
   assert.doesNotMatch(renderReport({ ...run, inspection: { ...run.inspection, neverTried: 2, neverTriedByHost: [{ host: 'github.com', count: 2 }] } }), /Unusually many/);
 });
 
-test('regression: records of IPAs gone from the Aggregate Repo are kept 30 days, then archived', async () => {
+test('regression: records of IPAs no kept Entry points to are kept 30 days, then archived', async () => {
   const out = temp();
   const day = (n) => ({ config, out, sourcesFile, clock: fakeClock(), now: () => new Date(NOW + n * DAY) });
   await runBuild({ ...day(0), fetch: network('tokenone', 5) });
+  // Two Entries left before the Entry archive kept them.
+  rmSync(join(out, '_state', ENTRY_ARCHIVE_DIR), { recursive: true });
   await runBuild({ ...day(1), fetch: network('tokenone', 3) });
   const read = () => storeLines(join(out, '_state', 'ipa-facts')).map((l) => JSON.parse(l));
   assert.equal(read().length, 5);

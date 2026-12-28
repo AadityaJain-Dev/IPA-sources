@@ -73,7 +73,7 @@ A bundle identifier that more than one **Source File** publishes, often for diff
 _Avoid_: bundle ID collision, duplicate ID
 
 **Facts Summary**:
-The verified facts about a build (tweaks, features, extensions, minimum iOS, devices) and its warnings, placed at the top of its description in a **Source File**.
+The verified facts about a build (tweaks, bundle ID, minimum iOS, devices, App IDs) and its warnings, placed at the top of its description in a **Source File**.
 _Avoid_: header, metadata block
 
 **Facts key**:

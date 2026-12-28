@@ -26,16 +26,24 @@ It must work in every common **Store**: AltStore, SideStore, Feather, Ksign, Bar
    - `apps` is missing
    - the **Entry** count is below `minEntryRatio` (0.5) of the previous run's count, taken from the published `index.json`
 
-   Yesterday's published files then stay live.
-3. **Clean** each **Entry**:
+   Yesterday's published files then stay live. The check is on what `repo.json` itself holds, not on the **Entry** archive, and `index.json`'s **Aggregate Repo** count stays that of `repo.json`.
+3. **Keep** every listed **Entry** in the **Entry** archive (`entry-archive/` in the state folder; format under *Code and tests*), as it came, with `from: { "aggregate": <its position in repo.json> }`. Of two **Entries** with one **Facts key** (a few share a download URL), the first is kept. An **Entry** the **Aggregate Repo** no longer lists therefore stays known (see *What is published* below).
+4. **Clean** each **Entry**, today's and the ones only the archive has alike, so a changed rule applies to old lines too:
    - Drop the aggregator's appended promo line (`stripDescriptionPatterns` in `config.json`). Today that is the "Get pinged … discord.gg/mnJjP5qJRC" trailer, on 16,117 of 16,118 **Entries**. Each **Source**'s own text stays.
    - Drop the top-level `news` (a cert-seller ad).
    - Drop **Entries** whose **Download Origin** is in `excludedOrigins` (see *Sources*).
-4. **Classify** each **Entry** into a **Source** by its **Download Origin** (see *Sources*).
-5. **Inspect IPAs** that have no saved facts yet, within this run's budget, then run the **passes** over what they hold (see *IPA inspection*).
-6. **Group** each **Source**'s **Entries** into **Apps** (by real bundle ID), then into **Variants** (by **Fingerprint**), and give each **Variant** its **Variant ID** (see *Variants*).
-7. **Build** each **Source File** (see *Source File format*), plus `index.json`, `index.html` and the run report.
-8. **Save** the state to the **Backend**, then **publish** to the `publish` branch: commit only if something changed, keeping history.
+5. **Inspect IPAs** that have no saved facts yet, within this run's budget, then run the **passes** over what they hold (see *IPA inspection*). This covers every **Entry** the build knows: today's, and every archived one not from an excluded origin, `unreadable` ones included.
+6. **Classify** each published **Entry** into a **Source** by its **Download Origin** (see *Sources*). The classification is not stored, so a new rule can move an archived **Entry** too.
+7. **Group** each **Source**'s **Entries** into **Apps** (by real bundle ID), then into **Variants** (by **Fingerprint**), and give each **Variant** its **Variant ID** (see *Variants*).
+8. **Build** each **Source File** (see *Source File format*), plus `index.json`, `index.html` and the run report.
+9. **Save** the state to the **Backend**, then **publish** to the `publish` branch: commit only if something changed, keeping history.
+
+**What is published**, none of it from an excluded origin:
+
+- every **Entry** `repo.json` lists today, whatever its IPA's state (an `unreadable` one carries a warning, see *Facts Summary*)
+- every archived **Entry** that is no longer listed, while its IPA is not `unreadable` in the facts store. A build therefore stays in its **Source File** for as long as its IPA can still be downloaded, even when the **Aggregate Repo** drops it or disappears. A good weekly recheck brings an `unreadable` one back.
+
+The listed **Entries** go to cleaning, classification and grouping first, in `repo.json`'s order, then the archive-only ones in **Facts key** order, so ties between builds resolve as they would without the archive.
 
 ## Sources
 
@@ -100,6 +108,34 @@ Contributors add an AltStore-format feed with one line in **`feeds.json`** on `m
 `suggestSlug(name)` makes a slug from a feed's `name`: accents folded, apostrophes dropped, other characters turned into dashes, then cut at a dash to 40 characters ("Blatant's IPA Library" → `blatants-ipa-library`). It gives nothing when no slug passing the rules is left. `duplicateIdentifiers` finds the feeds whose AltStore `identifier` repeats an earlier one in slug order, for when the feeds are read.
 
 The other rules need the feed itself or the published files, so `source:check` will check them ([.scratch/contributing](../.scratch/contributing/spec.md), not built yet): that the slug was made from the feed's `name`; that a slug shared with `sources.json` really is that **Source**; that its `identifier` is not already listed; and that no published slug was renamed.
+
+## Wanted Lists
+
+What has no feed is listed in **`wanted/`** on `main`, so that someone can build a **Bridge** for it in another repository ([ADR-0004](adr/0004-read-only-json.md)). Anyone may add to a list by pull request.
+
+| File | What it lists | One entry |
+|---|---|---|
+| `wanted/github.json` | GitHub repositories that publish IPAs | `owner/repo` |
+| `wanted/telegram.json` | Telegram channels | the channel handle alone (5 to 32 letters, digits or `_`, starting with a letter): no `@`, no link |
+| `wanted/websites.json` | websites with IPA downloads | the host, then an optional path, with every `.` written `(dot)`: `www(dot)example(dot)com`. No scheme, so it is never a working link |
+
+- Each file is a JSON array of strings in `Array.prototype.sort()` order (capitals before small letters), without duplicates ignoring case, one entry a line, indented 2 spaces, with a final newline.
+- The build never reads them, and nothing here fetches what they name. **Bridges** built elsewhere read them from `main`.
+- `test/wanted.test.js` checks only this format, naming the file and the entry at fault. It never checks that a repository, channel or site exists.
+- An entry stays after a **Bridge** covers it; the maintainer may remove one that has a feed in `feeds.json`.
+- They started from the three Bridge specs in `.scratch/` and from the sources in [other-sources.md](other-sources.md) that none of those specs carried. The website Bridge's out-of-scope sites are not on them.
+
+## Contributing
+
+Anyone may contribute through GitHub issues and pull requests, under the repository's GPL-3.0, with no agreement to sign. A pull request does one of three things:
+
+- **adds a feed**: one line in `feeds.json` (see *Feeds*); nothing else adds a **Source**
+- **adds to a Wanted List** (see *Wanted Lists*)
+- **changes code**, documentation included
+
+Two guides say how: [CONTRIBUTING.md](../CONTRIBUTING.md) for people and [CONTRIBUTING-AGENTS.md](../CONTRIBUTING-AGENTS.md) for AI agents working for a contributor. They describe only what is built, so a change to what a contributor can do updates them.
+
+The issue forms in `.github/ISSUE_TEMPLATE/` (blank issues are off) are **Add a feed**, **Wanted Source**, **Fix a Source**, **Remove my Source**, **Bug report** and **Feature request**. A private feed's URL goes in none of them: its owner emails it to the maintainer. `.github/pull_request_template.md` is the checklist for a pull request.
 
 ## Trust Levels
 
@@ -191,7 +227,7 @@ Every record carries `factsVersion`, the **Facts version** it was written with; 
 
 The store is a folder, `ipa-facts/` in the state folder, of 16 files, `0.jsonl` … `f.jsonl`, one JSON record per line, so that no file nears GitHub's 100 MiB limit as the records grow. A record goes to the file named by the first hex digit of the SHA-1 of its **Facts key**, so the files stay even whatever the URLs look like. Every file is read; compacting rewrites only the files whose content changes, so one changed record rewrites one file.
 
-**The facts archive.** A record no published **Entry** points to is moved, not deleted (see *Failure handling*): what took hours to read stays, with the day it went missing, for a returning IPA and for later statistics. The archive is a second folder of the same shape, `ipa-facts-archive/`, written by the same code. It is split because it only ever grows: at about 1.7 kB a record, one file would reach GitHub's 100 MiB limit at about 60,000 records, and one large **Source** changing its URLs could archive 10,000 at once.
+**The facts archive.** A record no known **Entry** points to is moved, not deleted (see *Failure handling*): what took hours to read stays, with the day it went missing, for a returning IPA and for later statistics. The archive is a second folder of the same shape, `ipa-facts-archive/`, written by the same code. It is split because it only ever grows: at about 1.7 kB a record, one file would reach GitHub's 100 MiB limit at about 60,000 records, and one large **Source** changing its URLs could archive 10,000 at once.
 
 A move writes the copy before it removes the original (archiving: archive, then store; coming back: store, then archive), so a run stopped half way leaves the record in one of them or in both. A record in both becomes one again, the better of the two (an `ok` record wins, then the higher **Facts version**, then the newer attempt).
 
@@ -269,9 +305,9 @@ One record per key: `{ "key": …, "status": "ok", "checkedAt": …, <the pass's
 - **Cost:** about 10,000–15,000 distinct files in the 16,933 IPAs of 2026-12-27 (estimated), 816 kB compressed on average (median 20 kB), so 9–13 GB in a full re-read, plus opening the IPAs that hold them.
 #### Settings bundles pass
 
-`settingsBundles` (`src/settings-pass.js`, store `settings-bundles.jsonl`) reads the setting names of each distinct **Settings Bundle** and keeps them as its record's `features`, which the **Facts Summary** shows as its Features line.
+`settingsBundles` (`src/settings-pass.js`, store `settings-bundles.jsonl`) reads the setting names of each distinct **Settings Bundle** and keeps them as its record's `features`. Nothing shows them at present (see *Facts Summary*). A name can hold a home path, an email address, a link or an `@handle`, so whatever shows them must leave those out first.
 
-- **Which builds.** Only a build with a tweak library: one in `libraries`. An app's SDK can ship a bundle with a `Root.plist` that looks like a tweak's (`ALBBAdress.bundle`, in an untweaked build of the 50-IPA sample), so without a library there are no Features, whatever the bundles hold. `settingsBundlesOf(facts, ignoredLibraries)` gives the bundles that count for a build, and whatever shows Features asks it with `config.ignoredLibraries`, which are no tweak. The pass itself asks without them, so it may read a bundle that no build shows. A tweaked build of an app that has such an SDK bundle cannot be told apart, and gets its names too.
+- **Which builds.** Only a build with a tweak library: one in `libraries`. An app's SDK can ship a bundle with a `Root.plist` that looks like a tweak's (`ALBBAdress.bundle`, in an untweaked build of the 50-IPA sample), so without a library there are no Features, whatever the bundles hold. `settingsBundlesOf(facts, ignoredLibraries)` gives the bundles that count for a build, and whatever shows Features must ask it with `config.ignoredLibraries`, which are no tweak. The pass itself asks without them, so it may read a bundle of a build that has no tweak. A tweaked build of an app that has such an SDK bundle cannot be told apart, and gets its names too.
 - **Which bundles.** The `*.bundle` folders that `tweakFiles` holds a `Root.plist` or an English `.strings` file of. The English files are those in `en.lproj`, or in `Base.lproj` when there is no `en.lproj`.
 - **Key.** The `crc32:size` of the bundle's `Root.plist`; without one, the `crc32:size` of each English `.strings` file, in path order, joined with commas. So a bundle whose `Root.plist` is unchanged is not read again when only its strings change.
 - **Reading.** At most the first 16 English `.strings` files (one over 1 MiB is not downloaded), and the `Root.plist` (at most 1 MiB). With a `Root.plist` the names come from `settingsLabels`, otherwise from `featureLabelsFromStrings` (see *Code and tests*).
@@ -322,12 +358,12 @@ The pass `extensionTypes` (`extension-pass.js`, store `extension-types.json`) re
 |---|---|
 | Every host failing at once (no internet) | Retry every 60 s for up to 15 min, then stop cleanly: "Stopped: no internet. Run the same command to resume." |
 | One host returns 429/403/503 | Back off **that host only**: honour `Retry-After`, otherwise wait 1, 2, 4… minutes up to 30. Other hosts continue. Still blocked after about 60 min: skip that host for the rest of the run and report it. A rate limit never marks a host unreachable. |
-| One host gives no answer (connection refused or timed out) while the internet works | After `hostBackoff.unreachableAfterTries` (3) tries, spaced by the backoff above, mark the host **unreachable** in `hosts.json` and skip its URLs for `hostBackoff.recheckAfterDays` (7) days. "The internet works" means another host answered in the last 5 minutes, or a `HEAD` to `aggregateURL` gets any answer. Its files get no record, so they are not blamed. The first answer from the host clears it. `--recheck-hosts` forgets the saved state (for example on another network or a VPN). |
+| One host gives no answer (connection refused or timed out) while the internet works | After `hostBackoff.unreachableAfterTries` (3) tries, spaced by the backoff above, skip the host. "The internet works" means another host answered in the last 5 minutes, or a `HEAD` to `aggregateURL` gets any answer. Its files get no record, so they are not blamed. **A host that has not answered at all in this run** is marked **unreachable** in `hosts.json` and its URLs are skipped for `hostBackoff.recheckAfterDays` (7) days. **A host that did answer in this run** (a finished read, or any HTTP status, a 429 too) had a passing fault: it is skipped for the rest of this run only, nothing is written to `hosts.json`, the report lists it under *Hosts skipped this run* with the reason, and the next run asks it as usual. The first answer from an unreachable host clears it. `--recheck-hosts` forgets the saved state (for example on another network or a VPN). |
 | One file is broken (404, not a zip, no Info.plist) | Record `failed` with the reason and the try count. Retry after 1, then 2 days. After `ipaReads.maxTries` (3) mark it `unreadable` and recheck it every `ipaReads.recheckAfterDays` (7) days, forever; a failed recheck stays `unreadable`, a good one makes it `ok`. That **Entry** stays unverified meanwhile and is listed in the report. |
 | An upgrade fails (the URL already has an `ok` record below the current **Facts version**) | A failure never replaces facts that exist: the old record stays as it is, with no try count, and the next `seed` tries again. A read that succeeds but no longer gets the bundle ID the old record has (a damaged or unchecked IPA) counts as failed too. The seed report lists these with their reasons. A host in trouble is handled as above. |
 | Ctrl+C or sleep | First Ctrl+C: finish in-flight reads, save, exit. Second Ctrl+C: exit at once. |
-| No published **Entry** points to a record's IPA any more | The record is kept, with `missingSince` set to the day the build first found it missing; if the IPA comes back the field is removed. After `ipaReads.pruneAfterDays` (30) days missing, the build moves the record to the facts archive (see *Facts store files*). Published means every **Entry** the build publishes, whatever it came from: today the **Aggregate Repo**'s. Only the daily build marks and archives, after the sanity check passed (never `seed`), and only records that change are rewritten. A short outage of one upstream feed therefore costs nothing. |
-| An archived IPA is published again | `build` and `seed` move its record back to the facts store before they choose what to read, so it is not downloaded again. |
+| No known **Entry** points to a record's IPA any more | The record is kept, with `missingSince` set to the day the build first found it missing; if the IPA comes back the field is removed. After `ipaReads.pruneAfterDays` (30) days missing, the build moves the record to the facts archive (see *Facts store files*). Known means every **Entry** listed today or kept in the **Entry** archive, except those from an excluded origin. `unreadable` ones count too, so their records are never pruned and then read again as new. Since a listed **Entry** stays in the **Entry** archive, records go missing only when an origin is excluded, or for **Entries** that left before the archive kept them. Only the daily build marks and archives, after the sanity check passed (never `seed`), and only records that change are rewritten. A short outage of one upstream feed therefore costs nothing. |
+| An IPA with an archived record is known again | `build` and `seed` move its record back to the facts store before they choose what to read, so it is not downloaded again. |
 | Crash mid-write | During a run the facts store is append-only: one JSON line per result, written right away to its file. An unparseable last line is ignored on the next start. At the end of each run (and in `seed:upload`) it is compacted: the latest record per URL is kept and each file's lines are sorted by URL, so git stores only small daily differences. |
 
 Re-running the same command resumes: URLs already `ok`, and `unreadable` ones not yet due for their weekly recheck, are skipped. The one exception is that `seed` reads `ok` records below the current **Facts version** again. Work order: never-tried URLs, then due retries, then upgrades (`seed` only), then due rechecks. A live progress line shows: done / total · failed · paused hosts · estimated time left, under "IPA reads" or the pass's name, followed by the part in a split seed (`IPA reads (part 1 of 2)`).
@@ -382,7 +418,7 @@ Consequences, all deliberate:
 
 **Unverified Entries** (IPA not read yet, or its Info.plist not read) are grouped by their **exact** name within the **App**, and their **Variant IDs** are provisional (not pinned). When the IPA is read later, the **Entry** joins its **Fingerprint**'s **Variant**.
 
-Manual overrides in `sources.json` (`variantOverrides`) can merge or split **Variants** for the rare cases the rule gets wrong:
+Manual overrides in `variant-overrides.json` (a list on `main`, edited only by the maintainer) can merge or split **Variants** for the rare cases the rule gets wrong. A missing file means no overrides. An override names a **Source** by its slug, which may be a **Developer Source**. The build stops on a `sources.json` that still has a `variantOverrides` key, so an override is never silently ignored:
 
 - `{ "source": "<slug>", "bundleID": "<real ID>", "merge": ["<Fingerprint>", "<Fingerprint>"] }`: these **Fingerprints** become one **Variant** (it takes the first one's ID).
 - `{ "source": "<slug>", "split": ["<download URL>", …], "as": "<label>" }`: these **Entries** form their own **Variant**.
@@ -411,7 +447,7 @@ A **Fingerprint** is written as the sorted library names joined by `+` (or `none
 
 ### Versions inside a Variant
 
-- Sorted newest first by `versionDate`; ties keep the **Aggregate Repo**'s order. Every **Store** treats the first version as the latest.
+- Sorted newest first by `versionDate`; ties keep the order of *What is published*: `repo.json`'s, and an **Entry** only the archive has loses to a listed one. Every **Store** treats the first version as the latest.
 - When a version repeats (same `version` and `buildVersion`), only the first after sorting is kept. AltStore rejects a source with duplicate versions inside one app.
 
 ## Source File format
@@ -472,16 +508,14 @@ Safe repairs are made first (percent-encode URLs, turn numeric versions into str
 
 ### Facts Summary
 
-At the top of each description: the warnings that apply, then the facts, then a footer saying how far the IPA was read. Built by `source-file.js` (the layout) and `summary-facts.js` (what comes from the passes).
+At the top of each description: the warnings that apply, then the facts, then a footer saying how far the IPA was read. Built by `source-file.js` (the layout) and `summary-facts.js` (the tweaks and their versions).
 
 ```
 ⚠ Source says: TrollStore/Jailbreak only
 ⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.
 • Tweaks: YTLite 5.2, YouPiP
-• Tweak updated
-• Features: Background playback, Hide Shorts, Download videos, Hide ads, Old quality picker, Portrait fullscreen, Skip intro, Auto speed… and 40 more
-• Extensions: 2 widgets, Share, Notifications, OpenInYTKACE · uses 7 App IDs
-• iOS 15.0 or later · iPhone, iPad
+• Bundle ID: com.google.ios.youtube
+• iOS 15.0 or later · iPhone, iPad · uses 7 App IDs
 ✔ Verified from the IPA · ipa-sources.aadityajain.dev
 ──────────
 <the Source's original description>
@@ -498,24 +532,21 @@ At the top of each description: the warnings that apply, then the facts, then a 
 
 **Facts:**
 
-- `• Tweaks:` the main tweaks: the injected libraries, without the ignored ones and without helpers, each with its version where one is known; `none (unmodified app)` when there are no libraries.
-- `• Tweak updated`, when the tweak changed under the same app version (below).
-- `• Features:` the setting names of the build's **Settings Bundles**, at most 8, then `… and N more`. No line without one.
-- `• Extensions:` what they are, and the App IDs the install uses (one for the app and one per extension). No line when the build has no extensions.
-- The iOS line: minimum iOS and device families, leaving out what is not known. When Info.plist could not be read (damaged or unchecked), the minimum iOS comes from the JSON, marked `(Source says)`.
+- `• Tweaks:` the main tweaks: the injected libraries, without the ignored ones and without helpers, each with its version where one is known; `none (unmodified app)` when there are no libraries. It is what tells two builds apart when their names match.
+- `• Bundle ID:` the IPA's own bundle ID, which the app has once installed, also on a **Variant** with a derived **Variant ID**. With a **Shared Bundle ID** it shows which installed app this one would replace. No line when Info.plist could not be read. It is third-party text, so line breaks and control characters in it become spaces.
+- The iOS line: minimum iOS, device families and, for a build with extensions, `uses N App IDs` (one for the app and one per extension), leaving out what is not known. A free Apple ID can register 10 App IDs in 7 days, so the count can decide whether an install works. With neither minimum iOS nor devices known, the line is `• Uses N App IDs`. When Info.plist could not be read (damaged or unchecked), the minimum iOS comes from the JSON, marked `(Source says)`.
 - An unverified or unreadable build has only the iOS line, from the JSON.
 
-**From the passes.** The first five lines use the *Passes*' stores, but only for a build with version 2 facts, and only as far as the passes have read its keys. Otherwise the line has its plain form (every injected library by name; `• Extensions: 6 (IntentsExtension, OpenInYTKACE, NotificationContentExtension…)`, the count and up to three folder names) or is not there. So a **Source File** does not change until there is something to show.
+**From the passes.** Only the Tweaks line uses a *Passes* store, the tweak files pass's, and only for a build with version 2 facts, as far as the pass has read its keys. Otherwise it lists every injected library by name, without a version.
 
 - **Helpers.** A helper is a library that another tweak loads (that tweak's `loads` in the *Tweak files pass*) and the app does not (the record's `main.loads`); the two are compared by file name. An ignored library is no tweak, so what it loads stays. A library nothing is seen to load stays, because it may be loaded by a framework, an extension or at run time. Nothing is left out when the main program was not read, or when every library would be. Every other tweak is listed: there is no maker-patch rule.
 - **Tweak versions** come from the pass's `strings`: a version of two to four numbers written right after the library's own name (`YTLite 5.2`, `YTLite v5.2`, `YTLite-5.2`, `YTLite (5.2)`, `YTLite version 5.2`), ignoring case. A tweak holds many other versions, so none is shown when two differ, and the app's own version never counts. URLs are not looked at. A name under 3 characters, or one that already ends in a version, gets none.
-- **Tweak updated.** Compared with the next older build of the same **Variant** that has the same `version` and `buildVersion` (that one is not published, being a repeated version), a **Tweak File** both have has another checksum. The same download listed twice counts as one build. A library is matched by its normalized name, as in the **Fingerprint**, so a version in its file name hides no change; a settings file by its path. Ignored libraries do not count. Said only once the *Tweak files pass* has read the newer build's tweak. A re-signed copy of the same tweak can have another checksum too.
-- **Features.** The bundles are those of `settingsBundlesOf(facts, config.ignoredLibraries)`. When a build has several, those whose name starts with a listed tweak's (`YTLite`, `YTLitePrefs`) come first, in the Tweaks line's order, then the others by folder path: an app's SDK can ship a bundle of its own. Repeats (ignoring case) are listed once. A name holding a home path, an email address, a link or an `@handle` is left out and not counted.
-- **Extension types** are listed as `describeExtensions` writes them (widgets, Share, Notifications…), worked out from the record's `extensionPoint`, so a label added later also applies to what was read before. An extension whose type is not read yet keeps its folder name, after the types; at most 3, then `and N more`. With no type read at all, the plain form stays.
+
+**Collected but not shown** (the maintainer, 2026-12-28): the feature names of the **Settings Bundles**, what the extensions are and whether a **Tweak File** changed between two builds mean little to most people installing an app. The reads and the **Backend**'s data stay, for another use such as app pages on the website.
 
 **Footer:** `✔ Verified from the IPA · <host of baseURL>`, or `✔ Partly verified from the IPA (file list only) · <host of baseURL>` when Info.plist could not be read (damaged or unchecked). An unverified or unreadable build has none.
 
-Load paths and tweak strings come from third-party build machines and can name people, so no load path is ever shown, and of a tweak's strings only a version number. The size and the bundle ID are not listed: a **Store** shows the size from `size`, and a raw bundle ID gives the user nothing to act on.
+Load paths and tweak strings come from third-party build machines and can name people, so no load path is ever shown, and of a tweak's strings only a version number. The size is not listed: a **Store** shows it from `size`.
 
 ## Outputs on the `publish` branch
 
@@ -548,12 +579,14 @@ wrangler.jsonc             the Worker config, copied from deploy/
   - slugs in `trust.json` that match no **Source**
   - unknown **Download Origins**
   - the **Unclassified** count
+  - **Entries** published only from the archive (listed by no input today), per **Source**, counted as the versions they add to the **Source Files**
   - the number of **Developer Sources**, and the ones new this run
   - IPAs failed or unreadable, retries and weekly rechecks due or waiting
   - one line per pass, counts only: read, ok, failed, unreadable, left for later runs, waiting for a retry, held back, not read
   - IPAs never tried before this run, by host, with a warning when they are more than 3% of all IPA URLs (a host that changes its URLs, like the fastsign token, shows up here first)
-  - facts records newly missing from the **Aggregate Repo**, back (and how many of those came from the archive), and archived after 30 days
+  - facts records newly without a known **Entry**, back (and how many of those came from the facts archive), and archived after 30 days
   - unreachable hosts and their next check
+  - hosts skipped this run, by the IPA reads or a pass, with the reason: one row per host, with what was left on it (IPAs, or a pass's keys) when it was first skipped
   - values corrected by the IPA (min iOS, size, bundle ID, version)
   - unknown libraries
   - new **Variants** and **Variant IDs**
@@ -574,9 +607,9 @@ wrangler.jsonc             the Worker config, copied from deploy/
 The **Backend** is a private repository, on its `main` branch ([ADR-0005](adr/0005-private-state-public-code.md)). Its `owner/name` is the repository secret `BACKEND_REPO` and is never written into code, config or docs. Its root is the state folder. It holds the files of the state-file list (see *Code and tests*):
 
 - `ipa-facts/`: the facts store, 16 files of one line per download URL (see *Facts store files*)
-- `ipa-facts-archive/`: the facts archive, records no published **Entry** points to, in the same 16 files
+- `ipa-facts-archive/`: the facts archive, records no known **Entry** points to, in the same 16 files
 - `variants.json`: the **Variant** registry
-- `entry-archive/`: the **Entry** archive, every **Entry** ever collected, in 16 files (not the facts archive above; see *Code and tests*). Nothing writes it yet
+- `entry-archive/`: the **Entry** archive, every **Entry** ever collected, in 16 files (not the facts archive above; its line format is under *Code and tests*). The daily build writes it and publishes from it; the seed commands do not use it yet
 - `hosts.json`: hosts unreachable from GitHub Actions, with the date of their next check
 - `avatars/`: cached **Developer Source** avatars and `avatars.json`, their download dates
 - `bridges.json`: **Source** slug → URL of a feed shared privately, edited by hand (the build does not read it yet)
@@ -619,6 +652,12 @@ A state folder that is a git clone is kept in step with its remote by `backend.j
 - The bot's name and email are set on both repositories.
 - The repo is public, so Actions minutes are free. A job can run at most 6 h. The per-run IPA budget keeps daily runs to minutes.
 - Cloudflare serves the site as a static-assets Worker named `ipa-sources` (Cloudflare recommends Workers over Pages for new Git-connected sites). Workers Builds deploys the `publish` branch on every push: production branch `publish`, preview builds off, no build command, deploy command `npx wrangler deploy`. `deploy/wrangler.jsonc` on `main` (`name`, `compatibility_date`, `assets.directory: ./site`, no `main` script) is copied to the root of `publish` by every build; `name` must match the Worker's name. Custom domain `ipa-sources.aadityajain.dev`. Free plan: 20,000 files, 25 MiB per file.
+
+## Workflow (`.github/workflows/test.yml`)
+
+- Trigger: `pull_request` to `main`, from a fork too. Never `pull_request_target`, which would run a contributor's code with rights to this repository.
+- `permissions: contents: read`, no secrets, and the checkout keeps no token (`persist-credentials: false`).
+- Steps: check out the pull request; set up Node from `.nvmrc`; `npm ci`; `npm test`.
 
 ## Workflow (`.github/workflows/token-monitor.yml`)
 
@@ -679,8 +718,8 @@ Two settings are kept out of it, in the environment or `.env`: `BACKEND_REPO`, w
   - Mach-O reader (`macho.js`, used for the main program): from the start of a program or tweak dylib, the libraries it loads (without system and Swift ones), its install name, whether it is encrypted and its minimum iOS. A fat file is read from its arm64 slice. A file it cannot read within its byte cap gives a reason, never an error
   - app icon converter (`cgbi.js`): turns Apple's altered CgBI PNG into a standard PNG and returns a standard PNG as is. Anything else gives `null`: a broken file, one over 1024×1024 or 4 MB (read or written), or an interlaced or non-RGB(A) 8-bit CgBI. Each row keeps its PNG filter type, so the result is about as small as the input. Used by the app icons pass
   - app icons (`icon-pass.js`): the pass, and the copies a build publishes
-  - extension point labels (`extension-points.js`: what each app extension is, from its extension point identifier, and one line that lists a build's extensions)
-  - what the **Facts Summary** takes from the passes' stores (`summary-facts.js`: main tweaks and versions, "Tweak updated", Features, extension types)
+  - extension point labels (`extension-points.js`: what each app extension is, from its extension point identifier)
+  - what the **Facts Summary** takes from the tweak files pass's store (`summary-facts.js`: main tweaks and versions)
   - App Store facts from `iTunesMetadata.plist` (`itunes-metadata.js`, not read by the inspector yet). The file also holds the downloader's Apple ID, name and purchase details, so it is read through an allowlist: `itemId`, `softwareVersionBundleId`, `itemName`, `artistName`, `artistId`, `genre`, `genreId`, `subgenres` (`{ genreId, genre }`, in the plist's order, at most 16) and `releaseDate`. Every key is present, `null` when missing or of the wrong type (a string of digits counts as a number; a string over 256 characters is `null`). Apple's genre names are kept as they are. A file that is broken, not a dictionary or over 128 KiB gives `null`, and no error is raised
   - strings file reader (`strings-file.js`, used by the settings bundles pass): a `.strings` file as keys and text, in the file's order. It reads old-style `"key" = "value";` in UTF-8 or UTF-16 (with or without a BOM), with comments and escapes, and XML or binary plists through the plist reader. A file over 1 MiB or a broken plist gives nothing; a key over 256 characters or a value over 1,000 is left out; at most 5,000 entries are kept. In an old-style file, a string or comment that never closes ends the reading
   - **Settings Bundle** feature names (`settings-bundle.js`, used by the settings bundles pass):
@@ -693,10 +732,11 @@ Two settings are kept out of it, in the environment or `.env`: `BACKEND_REPO`, w
     - `skipped`: `[{ reason, count }]`, for versions without an HTTPS `downloadURL`, apps or versions that are not objects, and versions over the limit. A reason never quotes the feed
     - a document that is not a feed (not JSON, no `apps` list, over 40 MB) throws `FeedError`, whose message never quotes it, so a private feed's URL cannot reach a log
     - a feed is untrusted data: only the AltStore fields used to build a **Source File** are copied, each with its type checked (`appPermissions`, `marketplaceID` and ESign's own fields are not), links must be http(s), at most 50,000 **Entries** and 50 screenshots a list are kept, names and subtitles are cut at 512 characters and descriptions at 20,000, and an over-long bundle ID, version, date or URL is left out
-  - **Entry** archive (`entry-archive.js`, not yet used by the pipeline): keeps every **Entry** ever collected, so a build can stay published after its **Entry** disappears upstream. It is not the facts archive, which keeps IPA facts records.
+  - **Entry** archive (`entry-archive.js`): keeps every **Entry** ever collected, so a build can stay published after its **Entry** disappears upstream (see *Pipeline*). It is not the facts archive, which keeps IPA facts records.
     - It is the folder `entry-archive/` in the state folder: one JSON line per **Facts key**, in 16 files named as the facts store's are (see *Facts store files*). One file would be about 24 MB for the 16,149 download URLs of 2026-12-22 and grow with every new build, past GitHub's 50 MiB warning in about two years.
     - A line is `{ key, entry, firstSeen, lastSeen, from, sourceSlug? }`: the raw **Entry** as collected, with the newest real download URL; the days it was first and last listed; each input that listed it on `lastSeen` (`aggregate`, `feed:<slug>`) with its position in that input's list; and `sourceSlug`, kept from the first line that has one. An **Entry** without a download URL has no **Facts key** and is not kept.
     - `add` appends the line at once, so a crash loses at most one line, and an unparseable last line is ignored. `compact` keeps one line per key, sorted by key, and rewrites only the files that changed. Nothing is ever removed.
+    - `recordListing`, which the build uses, takes a whole input's list at once, keeps the first **Entry** of each key, writes each file once (compacted) and returns the **Entries** the list does not hold, in **Facts key** order.
     - `mergeArchives` is the union of two copies. Per key the newer `lastSeen` wins with its `entry` and `from`; on the same day `from` holds the inputs of both and the second copy's `entry` wins. `firstSeen` is the earlier one, and `sourceSlug` comes from the earlier line (the first copy's on the same day).
   - **Fingerprint**
   - **Variant** grouping and **Variant ID** registry
@@ -744,17 +784,18 @@ Two settings are kept out of it, in the environment or `.env`: `BACKEND_REPO`, w
   - a binary plist
   - hostile plists: shared references, loops, deep nesting, impossible counts and unclosed XML, each refused at once
   - `.strings` files in every encoding, and the feature names taken from a `Root.plist` or from the strings alone
-  - the Facts Summary from the passes: helpers, tweak versions, "Tweak updated", Features and extension types, a build unchanged while the stores are empty, and one whole build over a small IPA
+  - the Facts Summary over version 2 facts: helpers, tweak versions, the Bundle ID and App ID lines, a build the passes have not read, and one whole build over a small IPA
   - the settings bundles pass: which builds and bundles count (the SDK bundle included), the keys, child panes and their caps, and a changed or broken file
   - resume after a partial facts store
   - the facts store's 16 files, and the move from the old single file
-  - archiving records no published **Entry** points to, and taking them back
+  - archiving records no known **Entry** points to, and taking them back
   - the **Entry** archive: one line per **Facts key**, damaged lines, and merging two copies
+  - a build publishing, reading and pruning from the **Entry** archive, with a snapshot of the fixture build's **Source Files** (`test/fixtures/published.snapshot.json`, without the **Facts Summary**)
   - host backoff and the offline stop
   - the passes: which keys and from which IPA, budgets, retries, resume, a `.json` journal, and merging two copies of a store and its folder
   - the polite fetcher: redirects, size and HTTPS limits, a pause shared with IPA inspection, and a `label` keeping the URL out of logs and errors
 - `publish.yml` runs `npm test` before building, and nothing is published if tests fail. The token monitor runs no tests, deliberately.
-- The workflows are tested from their YAML: for `publish.yml`, the order of the secret check, the **Backend** checkout and the two pushes, and what the run artifact holds.
+- The workflows are tested from their YAML: for `publish.yml`, the order of the secret check, the **Backend** checkout and the two pushes, and what the run artifact holds; for `test.yml`, its trigger, permissions and commands, and that it names no secret. The issue forms are tested the same way, from their text.
 - `scripts/sample-ipa-contents.js` is a one-off measurement for [.scratch/ipa-reread](../.scratch/ipa-reread/spec.md) 02, not part of the pipeline: it reads about 50 IPAs from a copy of the facts store and writes `.cache/sample-report.md`. It asks a host for one thing at a time, `ipaReads.delayMs` apart, stops asking a host that answers 403, 429 or 503, and never requests `iTunesMetadata.plist`.
 
 ## Comments

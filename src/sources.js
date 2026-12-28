@@ -74,6 +74,8 @@ function checkIconFrom(iconFrom, slug) {
 /** Validates the parsed sources.json and indexes it by slug and by Download Origin. */
 export function loadSources(file) {
   if (!file || !Array.isArray(file.sources)) throw new SourcesError('sources.json needs a "sources" list.');
+  // Ignoring the old key would silently regroup the Variants it names.
+  if ('variantOverrides' in file) throw new SourcesError('sources.json no longer takes "variantOverrides": move the list to variant-overrides.json.');
   const bySlug = new Map();
   const byOrigin = new Map();
   const byGithubOwner = new Map();
@@ -109,7 +111,7 @@ export function loadSources(file) {
     bySlug.set(slug, source);
   }
   bySlug.set(UNCLASSIFIED.slug, UNCLASSIFIED);
-  return { bySlug, byOrigin, byGithubOwner, variantOverrides: file.variantOverrides ?? [] };
+  return { bySlug, byOrigin, byGithubOwner };
 }
 
 /** The slug of the Developer Source for a GitHub owner, or null if nothing usable is left. */

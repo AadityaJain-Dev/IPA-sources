@@ -1,11 +1,12 @@
 // The facts archive: records no published Entry points to are kept there instead of deleted (spec "Failure handling").
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, readdirSync, readFileSync } from 'node:fs';
+import { mkdtempSync, readdirSync, readFileSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { openFactsStore, markAndPrune, restoreArchived, readFacts, ARCHIVE_DIR, FACTS_DIR, SHARD_FILES } from '../src/facts-store.js';
 import { runBuild, runSeed } from '../src/pipeline.js';
+import { ENTRY_ARCHIVE_DIR } from '../src/entry-archive.js';
 import { validateConfig } from '../src/config.js';
 import { fakeFetch, fakeClock, makeIpa } from './helpers/fake-host.js';
 import { storeLines } from './helpers/facts.js';
@@ -146,10 +147,14 @@ const network = (count) => {
 };
 const day = (n) => ({ config, sourcesFile, clock: fakeClock(), now: () => new Date(NOW + n * DAY) });
 
-/** Builds five apps, then three for more than the window, so two records are archived. */
+/**
+ * Builds five apps, then three for more than the window, so two records are archived. The two Entries left before the
+ * Entry archive kept them: it is removed after the first build, or their records would stay.
+ */
 async function archivedTwo() {
   const out = temp();
   await runBuild({ ...day(0), out, fetch: network(5) });
+  rmSync(join(out, '_state', ENTRY_ARCHIVE_DIR), { recursive: true });
   await runBuild({ ...day(1), out, fetch: network(3) });
   const last = await runBuild({ ...day(32), out, fetch: network(3) });
   return { out, stateDir: join(out, '_state'), last };
@@ -160,7 +165,7 @@ test('the build archives unpublished records and reports the count', async () =>
   assert.equal(storeLines(join(stateDir, FACTS_DIR)).length, 3);
   assert.equal(storeLines(join(stateDir, ARCHIVE_DIR)).length, 2);
   assert.equal(last.run.pruned.archived, 2);
-  assert.match(last.report, /Facts records: 0 newly missing from the Aggregate Repo, 0 back, 2 archived after 30 days$/m);
+  assert.match(last.report, /Facts records: 0 newly without an Entry, 0 back, 2 archived after 30 days$/m);
 });
 
 test('the build takes a listed-again IPA back from the archive without reading it', async () => {

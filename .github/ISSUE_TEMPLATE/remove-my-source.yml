@@ -1,0 +1,26 @@
+name: Remove my Source
+description: You own a Source and want it gone from this project.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This project hosts no IPAs: every download comes from someone else's host. **Send a takedown notice to the host that serves the file.**
+
+        The maintainer decides on removals. See [Owners](https://github.com/AadityaJain-Dev/IPA-sources/blob/main/CONTRIBUTING.md#owners).
+  - type: input
+    id: slug
+    attributes:
+      label: Source slug
+      description: "The file name in the Source File's URL: `sources/<slug>.json`."
+    validations:
+      required: true
+  - type: input
+    id: link-back
+    attributes:
+      label: Link back
+      description: "Proof that the Source is yours: a line in your repository's README, a file on your host or a post in your channel that names this issue. Open the issue first, then add the link here or in a comment."
+  - type: textarea
+    id: reason
+    attributes:
+      label: Reason
+      description: Optional.

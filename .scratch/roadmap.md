@@ -61,15 +61,14 @@ store-fields 01 app tint ─> 02 Source description and tint
 
 | Spec | What it does | Needs first |
 | --- | --- | --- |
-| [per-source-files](per-source-files/spec.md) | Only `variant-overrides.json` now; `sources.json` stays one file (decision 24) | nothing |
 | [entry-archive](entry-archive/spec.md) | Keep every **Entry** ever seen, keyed by **Facts key**; inspect and prune every published **Entry** | nothing; its 03 needs private-state 05 |
 | [collect-step](collect-step/spec.md) | ADR-0004, `feeds.json` and slug rules, the **Collector** contract, merging, per-feed failures, a shared polite fetcher | entry-archive 02 (for 03) |
 | [feed-collector](feed-collector/spec.md) | Read the feeds in `feeds.json`, including private ones from the **Backend** | collect-step 05, 06 |
 | [leave-aggregate-repo](leave-aggregate-repo/spec.md) | Read both inputs side by side, measure coverage, then switch | feed-collector 02 |
 | [contributing](contributing/spec.md) | Guides, templates, PR tests, **Wanted Lists**, `source:check` for one feed, "Not updated since" | collect-step 02 |
-| [github-collector](github-collector/spec.md) | **Separate project** (`ready-for-human`): a **Bridge** that reads `wanted/github.json` and publishes a feed | contributing 07 |
-| [telegram-bridge](telegram-bridge/spec.md) | **Separate project** (`needs-info`): mirror Telegram channels as a feed | its decisions; contributing 07 |
-| [website-bridge](website-bridge/spec.md) | **Separate project** (`ready-for-human`): read websites without a feed and publish a feed | contributing 07 |
+| [github-collector](github-collector/spec.md) | **Separate project** (`ready-for-human`): a **Bridge** that reads `wanted/github.json` and publishes a feed | nothing (the Wanted Lists are built) |
+| [telegram-bridge](telegram-bridge/spec.md) | **Separate project** (`needs-info`): mirror Telegram channels as a feed | its decisions |
+| [website-bridge](website-bridge/spec.md) | **Separate project** (`ready-for-human`): read websites without a feed and publish a feed | nothing (the Wanted Lists are built) |
 
 ```
 entry-archive 01 ─> 02 ─> collect-step 03 ─┐
@@ -80,7 +79,7 @@ feed-collector 02 ─┬─> 03 gap feeds ─> 05 remaining feeds ─┐
                    ├─> 04 private feeds (+ private-state 04)│
                    └─> leave-aggregate-repo 01 ─> 02 coverage (+ private-state 03) ─┴─> 04 switch (you)
 
-contributing 07 Wanted Lists (now) ─┬─> 01 guides (+ collect-step 02) ─┬─> 02 source:check (+ feed-collector 01)
+contributing 07 Wanted Lists (done) ─┬─> 01 guides (done) ─┬─> 02 source:check (+ feed-collector 01)
                                     │                                  └─> 06 Not updated since (+ collect-step 05)
                                     └─> leave-aggregate-repo 03, and the three Bridge projects
 ```
@@ -90,11 +89,11 @@ contributing 07 Wanted Lists (now) ─┬─> 01 guides (+ collect-step 02) ─�
 Everything below has no open blocker. Each item is one agent; check the shared-files table before running two agents on the same file.
 
 **Agents, Track B first:**
-- ipa-reread 23 (a host that answered this run is skipped for the run only)
+- app-store-lookup 01, then source-categories 01 and app-store-lookup 02
+- store-fields 01, then 02
 
 **Agents, Track A, when there is room:**
-- entry-archive 02, per-source-files 01, contributing 07, ipa-reread 24, app-store-lookup 01, store-fields 01
-- After app-store-lookup 01: source-categories 01 and app-store-lookup 02. After store-fields 01: store-fields 02.
+- entry-archive 03 (seed commands carry the Entry archive), contributing 02 (`source:check`)
 
 **You (the maintainer):**
 - telegram-bridge 01 (`needs-info`): research the four decisions and how fastsign does it.
@@ -106,25 +105,25 @@ Two agents editing the same file at the same time will conflict. Run these one a
 
 | File | Touched by |
 | --- | --- |
-| `src/cli.js` | private-state 05; ipa-reread 12; per-source-files 01; entry-archive 03 |
-| `src/pipeline.js` | ipa-reread 12; per-source-files 01; source-categories 01; entry-archive 02, 03; collect-step 03–05; feed-collector 02; leave-aggregate-repo 01, 02; contributing 06; app-store-lookup 01; app-store-lookup 02 |
+| `src/cli.js` | private-state 05; ipa-reread 12; entry-archive 03 |
+| `src/pipeline.js` | ipa-reread 12; source-categories 01; entry-archive 03; collect-step 03–05; feed-collector 02; leave-aggregate-repo 01, 02; contributing 06; app-store-lookup 01; app-store-lookup 02 |
 | `src/collect.js` (new) | collect-step 03–05; feed-collector 02; leave-aggregate-repo 01 |
 | `src/state-files.js` | ipa-reread 21; private-state 07; ipa-reread 12–16; entry-archive 03; collect-step 05; feed-collector 04; leave-aggregate-repo 02 |
-| `src/source-file.js`, `src/summary-facts.js` | ipa-reread 01, 16, 18, 24; source-categories 01; app-store-lookup 02; store-fields 01, 02 |
+| `src/source-file.js`, `src/summary-facts.js` | ipa-reread 01, 16, 18; source-categories 01; app-store-lookup 02; store-fields 01, 02 |
 | `src/icon-pass.js` | store-fields 01 |
-| `src/site.js` (report, `index.json`) | source-categories 01; collect-step 05; entry-archive 02; leave-aggregate-repo 02; contributing 06 |
+| `src/site.js` (report, `index.json`) | source-categories 01; collect-step 05; leave-aggregate-repo 02; contributing 06 |
 | `src/facts-store.js` | ipa-reread 04, 21; private-state 07 |
 | `src/zip.js`, `src/ipa-reader.js` | ipa-reread 04; `ipa-reader.js` also 10, 11 |
 | `src/inspector.js`, `src/limited-fetch.js` | collect-step 06; ipa-reread 12 |
-| `src/polite-fetch.js` | ipa-reread 23; app-store-lookup 01 |
-| `src/sources.js` | per-source-files 01; collect-step 04 |
+| `src/polite-fetch.js` | app-store-lookup 01 |
+| `src/sources.js` | collect-step 04 |
 | `src/config.js`, `config.json` | private-state 05; ipa-reread 12; leave-aggregate-repo 01; app-store-lookup 01 |
 | `src/seed-upload.js` | ipa-reread 21; private-state 05; entry-archive 03; app-store-lookup 01 |
 | `src/page/` | contributing 06 (one label; the website is otherwise on hold) |
 | `feeds.json` | collect-step 02; feed-collector 03, 05 |
 | `.github/workflows/publish.yml` | private-state 04 |
-| `.github/workflows/test.yml` | contributing 01, 02 |
-| `AGENTS.md`, `README.md` | private-state 04; contributing 01, 07 |
+| `.github/workflows/test.yml` | contributing 02 |
+| `AGENTS.md`, `README.md` | private-state 04; contributing |
 | `GLOSSARY.md` | collect-step 01; ipa-reread 03, 04, 06, 20 |
 | `docs/design.md` | almost every step (keep each edit to its own section) |
 

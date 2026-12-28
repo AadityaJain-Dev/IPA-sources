@@ -79,6 +79,14 @@ export function openArchive(path) {
     const file = join(path, name);
     if (existsSync(file)) addArchiveText(lines, readFileSync(file, 'utf8'));
   }
+  /** Puts one listing of an Entry into `lines`; returns its Facts key. */
+  const note = (entry, { input, position, date, sourceSlug }) => {
+    const key = factsKey(urlOf(entry));
+    const day = new Date(date).toISOString().slice(0, 10);
+    addLine(lines, { key, entry, firstSeen: day, lastSeen: day, from: { [input]: position }, ...(sourceSlug !== undefined && { sourceSlug }) });
+    return key;
+  };
+  const compact = () => writeShards(path, lines);
   return {
     path,
     lines,
@@ -87,16 +95,25 @@ export function openArchive(path) {
      * that input's list; `date` is anything `Date` reads, and only its day is kept. Returns false for an Entry without
      * a download URL, which has no Facts key.
      */
-    add(entry, { input, position, date, sourceSlug }) {
+    add(entry, listing) {
       if (!hasURL(entry)) return false;
-      const key = factsKey(urlOf(entry));
-      const day = new Date(date).toISOString().slice(0, 10);
-      addLine(lines, { key, entry, firstSeen: day, lastSeen: day, from: { [input]: position }, ...(sourceSlug !== undefined && { sourceSlug }) });
+      const key = note(entry, listing);
       appendFileSync(join(path, shardFileOf(key)), `${JSON.stringify(lines.get(key))}\n`);
       return true;
     },
-    compact() {
-      writeShards(path, lines);
+    /**
+     * Records everything one input lists on `date`: the first Entry of each Facts key, at its position in `entries`, so
+     * that of two Entries with one download URL the archive keeps the one that wins a tie today. Writes each file once,
+     * compacted, and returns the Entries of the lines this listing does not hold, in Facts key order.
+     */
+    recordListing(entries, { input, date }) {
+      const listed = new Set();
+      entries.forEach((entry, position) => {
+        if (hasURL(entry) && !listed.has(factsKey(urlOf(entry)))) listed.add(note(entry, { input, position, date }));
+      });
+      compact();
+      return [...lines.keys()].filter((key) => !listed.has(key)).sort().map((key) => lines.get(key).entry);
     },
+    compact,
   };
 }

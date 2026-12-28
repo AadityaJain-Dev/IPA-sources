@@ -2,8 +2,8 @@
 // name labels and clash resolution, and validation so one bad app never breaks the file (spec "Source File format").
 import { normalizeLibraryName } from './ipa-contents.js';
 import { fingerprintOf } from './variants.js';
-import { STATUS, factsKey } from './facts-store.js';
-import { mainTweaks, tweakUpdated, features, extensionKinds } from './summary-facts.js';
+import { STATUS } from './facts-store.js';
+import { mainTweaks } from './summary-facts.js';
 
 const SEPARATOR = '──────────';
 const KIND_LABELS = { telegram: 'Telegram channel', repository: 'Repository', website: 'Website', developer: 'Developer’s own releases', mixed: 'Mixed Sources' };
@@ -145,32 +145,27 @@ function summaryWarnings({ facts }, { record, trollStoreOnly, changedBundleID })
 }
 
 /**
- * Tweaks, Features, extensions, then iOS and devices. A build that was not read has only the Source's minimum iOS.
- * What the passes have not read (summary-facts.js) keeps its plain form or has no line.
+ * Tweaks and the bundle ID, then iOS, devices and App IDs. A build that was not read has only the Source's minimum iOS.
+ * A tweak the tweak files pass has not read (summary-facts.js) keeps its file name, with no version.
  */
-function summaryBullets({ facts, entry }, { ignoredLibraries, passStores, previous }) {
+function summaryBullets({ facts, entry }, { ignoredLibraries, passStores }) {
   if (!facts) {
     const minOS = sourceMinOS(entry);
     return minOS ? [`• iOS ${minOS} or later`] : [];
   }
-  const tweakRead = { ignoredLibraries, store: passStores.tweakFiles };
-  const tweaks = mainTweaks(facts, tweakRead);
+  const tweaks = mainTweaks(facts, { ignoredLibraries, store: passStores.tweakFiles });
   const shown = tweaks.map(({ name, version }) => (version ? `${name} ${version}` : name));
   const lines = [`• Tweaks: ${shown.length ? shown.join(', ') : 'none (unmodified app)'}`];
-  if (tweakUpdated(facts, previous?.facts, tweakRead)) lines.push('• Tweak updated');
-  const found = features(facts, { ignoredLibraries, store: passStores.settingsBundles, tweaks });
-  if (found) lines.push(`• Features: ${found.names.join(', ')}${found.more ? `… and ${found.more} more` : ''}`);
-  const extensions = facts.extensions ?? [];
-  if (extensions.length) {
-    const kinds = extensionKinds(facts, { store: passStores.extensionTypes })
-      ?? `${extensions.length} (${extensions.slice(0, 3).join(', ')}${extensions.length > 3 ? '…' : ''})`;
-    // Each extension takes an App ID of its own, besides the app's: a free Apple ID gets 10 in 7 days.
-    lines.push(`• Extensions: ${kinds} · uses ${extensions.length + 1} App IDs`);
-  }
+  // The IPA's own, which the app has once installed, also under a derived Variant ID. It is third-party text, so line
+  // breaks and control characters become spaces: it cannot add lines of its own.
+  if (facts.bundleID) lines.push(`• Bundle ID: ${facts.bundleID.replace(/[\s\p{C}]+/gu, ' ')}`);
   // Without the Info.plist (no bundle ID), the minimum iOS can only be what the Source says.
   const minOS = facts.minOSVersion ?? (facts.bundleID ? null : sourceMinOS(entry));
   const devices = (facts.deviceFamilies ?? []).map((d) => DEVICE_NAMES[d]).filter(Boolean);
   const support = [minOS ? `iOS ${minOS} or later${facts.minOSVersion ? '' : ' (Source says)'}` : null, devices.join(', ')].filter(Boolean);
+  // Each extension takes an App ID of its own, besides the app's: a free Apple ID gets 10 in 7 days.
+  const appIDs = (facts.extensions?.length ?? 0) + 1;
+  if (appIDs > 1) support.push(`${support.length ? 'uses' : 'Uses'} ${appIDs} App IDs`);
   if (support.length) lines.push(`• ${support.join(' · ')}`);
   return lines;
 }
@@ -184,11 +179,10 @@ function summaryFooter({ facts }, { host }) {
 
 /**
  * The Facts Summary that goes at the top of a description (spec "Facts Summary"). `host` is the site's, for the
- * footer. `passStores` are the passes' records by key, `{ tweakFiles, settingsBundles, extensionTypes }`, each
- * optional; `previous` is the older build that "Tweak updated" compares with.
+ * footer. `passStores` are the passes' records by key that it shows from, `{ tweakFiles }`, optional.
  */
-export function factsSummary(build, { record = null, trollStoreOnly = false, changedBundleID = false, ignoredLibraries = [], host = null, passStores = {}, previous = null } = {}) {
-  const options = { record, trollStoreOnly, changedBundleID, ignoredLibraries, host, passStores, previous };
+export function factsSummary(build, { record = null, trollStoreOnly = false, changedBundleID = false, ignoredLibraries = [], host = null, passStores = {} } = {}) {
+  const options = { record, trollStoreOnly, changedBundleID, ignoredLibraries, host, passStores };
   return [summaryWarnings, summaryBullets, summaryFooter].flatMap((part) => part(build, options)).join('\n');
 }
 
@@ -198,14 +192,6 @@ function describe(summary, original) {
 }
 
 // ---- Apps --------------------------------------------------------------------
-
-/**
- * The next older file of the same Variant under the same app version and build. Only the newest of a version is
- * published, so it is among the duplicates.
- */
-function previousBuild(build, variant) {
-  return variant.duplicates.find((older) => older.version === build.version && older.buildVersion === build.buildVersion && factsKey(older.url) !== factsKey(build.url));
-}
 
 /**
  * One published version per kept build; a build that cannot be made valid is dropped (and reported).
@@ -231,7 +217,6 @@ function versionFor(build, variant, context) {
     ignoredLibraries: context.ignoredLibraries,
     host: context.host,
     passStores: context.passStores,
-    previous: previousBuild(build, variant),
   });
   const published = { version, ...(build.buildVersion ? { buildVersion: text(build.buildVersion) } : {}), date, downloadURL, size };
   if (minOSVersion) published.minOSVersion = minOSVersion;
