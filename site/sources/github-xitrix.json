@@ -2,7 +2,7 @@
   "name": "XITRIX",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-xitrix",
   "subtitle": "Developer’s own releases",
-  "description": "Apps from XITRIX, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
+  "description": "Apps from XITRIX, a developer’s own releases: 4 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-xitrix.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-xitrix.jpg",
   "website": "https://github.com/XITRIX",
@@ -17,47 +17,413 @@
       "bundleIdentifier": "com.xitrix.iTorrent2",
       "bundleID": "com.xitrix.iTorrent2",
       "developerName": "XITRIX",
-      "subtitle": "iTorrent is a torrent client for iOS with Files app support, background downloads, magnet link and Share menu adding, and Live Activity progress in…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.xitrix.iTorrent2\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niTorrent is a torrent client for iOS with Files app support, background downloads, magnet link and Share menu adding, and Live Activity progress in the Dynamic Island. It also offers sequential downloads for streaming in VLC, RSS feeds, and a built-in WebDAV server.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "subtitle": "Torrent client for iOS",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.xitrix.iTorrent2\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niTorrent officially in the AltStore!\n\nIt is an ordinary torrent client for iOS with Files app support and much more.\n\nWhat can this app do:\n\n• Download in the background\n• Live Activity and Dynamic Island progress bar\n• Downloading on external drives\n• Sequential download (use VLC to watch films while loading)\n• Add torrent files from Share menu (Safari and other apps)\n• Add magnet links directly from Safari\n• Store files in Files app\n• File sharing directly from app\n• Download torrent by url\n• Download torrent by magnet\n• Show progress in Dynamic Island\n• Send notification on torrent downloaded\n• Web/WebDav Server\n• Select files download priority\n• Change UI to dark theme\n• Color personalization\n• RSS Feed\n• ???",
       "iconURL": "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/icon.png",
       "icon": "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/icon.png",
-      "tintColor": "c98458",
+      "tintColor": "F19E69",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/screenshots/1.PNG",
+          "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/screenshots/2.PNG",
+          "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/screenshots/3.PNG",
+          "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/screenshots/4.PNG"
+        ]
+      },
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/screenshots/1.PNG",
+        "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/screenshots/2.PNG",
+        "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/screenshots/3.PNG",
+        "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/screenshots/4.PNG"
+      ],
       "versions": [
         {
           "version": "2.3.0",
           "buildVersion": "1",
-          "date": "2026-12-01",
+          "date": "2026-12-01T13:25:01Z",
           "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
           "size": 25073464,
           "minOSVersion": "16.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.xitrix.iTorrent2\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niTorrent is a torrent client for iOS with Files app support, background downloads, magnet link and Share menu adding, and Live Activity progress in…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.xitrix.iTorrent2\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\n#443: Turkish language added"
+        },
+        {
+          "version": "2.2.0",
+          "buildVersion": "1",
+          "date": "2026-07-19T09:59:41Z",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.2.0-1/iTorrent.ipa",
+          "size": 24288935,
+          "minOSVersion": "16.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.xitrix.iTorrent2\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\n## What's new:\r\n* Meet the new built-in VLC player. Play compatible video and audio files directly in iTorrent, even while they are still downloading.\r\n* Enjoy Picture in Picture, playback speeds from 0.5x to 2x, audio and subtitle track selection, precise seeking, and system media controls.\r\n* Take playback to a bigger screen with AirPlay or a compatible player discovered on your local network.\r\n* Choose how pieces are downloaded with Sequential and First & Last priority modes, making it easier to start watching sooner.\r\n* Select and share multiple completed files or entire folders in one go.\r\n\r\n## Improvements:\r\n* Refreshed the interface for iOS 26, with Liquid Glass styling, cleaner dialogs, and more polished navigation.\r\n* Made torrent details smoother and easier to use, with clearer download-priority controls and private-torrent information.\r\n* Improved media previewing so iTorrent can offer the best available player for each file.\r\n* Updated the torrent and media engines for better compatibility, stability, and recovery from unexpected errors.\r\n* Expanded and refined translations across all supported languages.\r\n\r\n## Fixes:\r\n* Fixed cases where magnet links could be saved incorrectly.\r\n* Fixed a startup race condition that could interfere with launching the app or completing initial setup.\r\n* Fixed toolbars and navigation behaving incorrectly in iPad split-screen mode.\r\n* Fixed RSS downloads returning to the wrong screen.\r\n* Fixed torrent details sometimes getting stuck in a continuous update loop.\r\n* Fixed several playback, AirPlay, and local-device connection issues.\r\n\r\n**Full Changelog**: https://github.com/XITRIX/iTorrent/compare/v2.1.1-1...v2.2.0-1"
+        },
+        {
+          "version": "2.1.1",
+          "buildVersion": "1",
+          "date": "2025-12-18T09:43:35Z",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.1.1-1/iTorrent.ipa",
+          "size": 8362011,
+          "minOSVersion": "16.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.xitrix.iTorrent2\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\n## What’s new\r\n* Import/Export of RSS channels\r\n\r\n## Improvements\r\n* Files thumbnails now looks properly\r\n* Minor UI changes\r\n\r\n## Fixes\r\n* HTTPS trackers now works!\r\n* App crash on launch fixed\r\n* RSS magnet links now works\r\n\r\n**Full Changelog**: https://github.com/XITRIX/iTorrent/compare/v2.1.0-1...v2.1.1-1"
+        },
+        {
+          "version": "2.1.0",
+          "buildVersion": "1",
+          "date": "2025-10-25T08:40:14Z",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.1.0-1/iTorrent.ipa",
+          "size": 7092275,
+          "minOSVersion": "16.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.xitrix.iTorrent2\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\n## What’s new\r\n* iOS 26 Support, iTorrent fully adopted new Liquid Glass design\r\n* LibTorrent updated to version 2.0.11\r\n* On first launch, app will ask if you'd like to use Cellular connection, instead of disabling it by default\r\n* Added German localization by @soebbing in https://github.com/XITRIX/iTorrent/pull/369\r\n* Added Italian localization by @fraucs in https://github.com/XITRIX/iTorrent/pull/385\r\n* Added Polish localization by @yaptx in https://github.com/XITRIX/iTorrent/pull/391\r\n* Added Spanish localization  by @Deci8BelioS in https://github.com/XITRIX/iTorrent/pull/396\r\n\r\n## Fixes\r\n* Crash on iOS <18 fixed\r\n\r\n## New Contributors\r\n* @soebbing made their first contribution in https://github.com/XITRIX/iTorrent/pull/369\r\n* @fraucs made their first contribution in https://github.com/XITRIX/iTorrent/pull/385\r\n* @yaptx made their first contribution in https://github.com/XITRIX/iTorrent/pull/391\r\n\r\n**Full Changelog**: https://github.com/XITRIX/iTorrent/compare/v2.0.14-1...v2.1.0-1"
+        },
+        {
+          "version": "2.0.15",
+          "buildVersion": "1",
+          "date": "2025-09-21T23:04:40Z",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.0.15-1/iTorrent.ipa",
+          "size": 7090878,
+          "minOSVersion": "16.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.xitrix.iTorrent2\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\n## What’s new\r\n* iOS 26 Support, iTorrent fully adopted new Liquid Glass design\r\n* LibTorrent updated to version 2.0.11\r\n* On first launch, app will ask if you'd like to use Cellular connection, instead of disabling it by default\r\n* Added German localization by @soebbing in https://github.com/XITRIX/iTorrent/pull/369\r\n* Added Italian localization by @fraucs in https://github.com/XITRIX/iTorrent/pull/385\r\n* Added Polish localization by @yaptx in https://github.com/XITRIX/iTorrent/pull/391\r\n* Added Spanish localization  by @Deci8BelioS in https://github.com/XITRIX/iTorrent/pull/396\r\n\r\n## New Contributors\r\n* @soebbing made their first contribution in https://github.com/XITRIX/iTorrent/pull/369\r\n* @fraucs made their first contribution in https://github.com/XITRIX/iTorrent/pull/385\r\n* @yaptx made their first contribution in https://github.com/XITRIX/iTorrent/pull/391\r\n\r\n**Full Changelog**: https://github.com/XITRIX/iTorrent/compare/v2.0.14-1...v2.0.15-1"
         },
         {
           "version": "2.0.14",
           "buildVersion": "1",
-          "date": "2024-11-19",
+          "date": "2024-11-29T17:59:41Z",
           "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.0.14-1/iTorrent.ipa",
           "size": 7027297,
           "minOSVersion": "16.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.xitrix.iTorrent2\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niTorrent is a torrent client for iOS with Files app support, background downloads, magnet link and Share menu adding, and Live Activity progress in…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.xitrix.iTorrent2\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFixes: \r\n- Background downloading crash fix and performance improvements\r\n\r\n---\r\nv2.0.13\r\n\r\nWhat’s new:\r\n- Status filters in navigation bar\r\n\r\nImprovements:\r\n- Core performance refactoring\r\n\r\nFixes:\r\n- Background download improvements\r\n- #314: End live activities on app termination\r\n- #353: Fixed incorrect byte counting\r\n- Rare crash in torrent trackers list\r\n\r\n**Full Changelog**: https://github.com/XITRIX/iTorrent/compare/v2.0.12-1...v2.0.14-1"
+        },
+        {
+          "version": "2.0.13",
+          "buildVersion": "2",
+          "date": "2024-11-23T16:53:53Z",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.0.13-2/iTorrent.ipa",
+          "size": 7025619,
+          "minOSVersion": "16.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.xitrix.iTorrent2\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\n## THIS BUILD CONTAINS CRITICAL BUG, DO NOT INSTALL IT AS PRIMARY VERSION!!!\r\n\r\nWhat’s new:\r\n- Status filters in navigation bar\r\n\r\nImprovements:\r\n- Core performance refactoring\r\n\r\nFixes:\r\n- Background download improvements\r\n- #314: End live activities on app termination\r\n- #353: Fixed incorrect byte counting\r\n- Rare crash in torrent trackers list\r\n\r\n**Full Changelog**: https://github.com/XITRIX/iTorrent/compare/v2.0.12-1...v2.0.13-2"
+        },
+        {
+          "version": "2.0.12",
+          "buildVersion": "1",
+          "date": "2024-11-11T22:11:49Z",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.0.12-1/iTorrent.ipa",
+          "size": 7002771,
+          "minOSVersion": "16.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.xitrix.iTorrent2\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFixes:\r\n- `Default port` setting now work properly\r\n- Navigation glitches leading to unresponsive UI fixed\r\n- Improvements for Chinese translation"
+        },
+        {
+          "version": "2.0.11",
+          "buildVersion": "3",
+          "date": "2024-10-05T23:16:54Z",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.0.11-3/iTorrent.ipa",
+          "size": 7002901,
+          "minOSVersion": "16.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.xitrix.iTorrent2\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWhat’s new:\r\n- iOS 18 support\r\n- WatchOS 11 Downloading widget\r\n- Chinese translation\r\n- Remote and local tracker source lists"
         },
         {
           "version": "2.0.10",
           "buildVersion": "1",
-          "date": "2024-09-19",
+          "date": "2024-07-29T22:10:24Z",
           "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.0.10-1/iTorrent.ipa",
           "size": 6581661,
           "minOSVersion": "16.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.xitrix.iTorrent2\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niTorrent is a torrent client for iOS with Files app support, background downloads, magnet link and Share menu adding, and Live Activity progress in…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.xitrix.iTorrent2\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWhat’s new:\r\n- Spanish localization\r\n- Trackers reannouncement\r\n- Enabled LibTorrent Extensions\r\n- Fixed client name on announcement\r\n- Live Activity UI update throttling"
+        },
+        {
+          "version": "2.0.9",
+          "buildVersion": "1",
+          "date": "2024-07-24T21:40:15Z",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.0.9-1/iTorrent.ipa",
+          "size": 6555495,
+          "minOSVersion": "16.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.xitrix.iTorrent2\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWhat’s new:\r\n- RSS improvements\r\n- Added null checks for required RSS fields\r\n- RSS download reworked\r\n- Crashlytics fix\r\n\r\n— v2.0.8 —\r\niTorrent's first official release for EU marketplace!\r\n\r\nWhat's new:\r\n- App was rewritten from scratch!\r\n- Powered by latest version of LibTorrent core 2.0.10\r\n- External disks support\r\n- Background download with Live Activity and Dynamic Island progress monitoring\r\n- VPN safety! App will not try to use your direct WiFi or Cellular interfaces, if you will not allow it explicitly\r\n- And much-much more changes under the hood in the same well known design"
+        },
+        {
+          "version": "2.0.8",
+          "buildVersion": "1",
+          "date": "2024-07-18T09:12:49Z",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.0.8-1/iTorrent.ipa",
+          "size": 6917810,
+          "minOSVersion": "16.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.xitrix.iTorrent2\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niTorrent's first official release for EU marketplace!\r\n\r\nWhat's new:\r\n- App was rewritten from scratch!\r\n- Powered by latest version of LibTorrent core 2.0.10\r\n- External disks support\r\n- Background download with Live Activity and Dynamic Island progress monitoring\r\n- VPN safety! App will not try to use your direct WiFi or Cellular interfaces, if you will not allow it explicitly\r\n- And much-much more changes under the hood in the same well known design"
+        },
+        {
+          "version": "2.0.7",
+          "buildVersion": "5",
+          "date": "2024-07-13T20:58:19Z",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.0.7-5/iTorrent.ipa",
+          "size": 6917642,
+          "minOSVersion": "16.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.xitrix.iTorrent2\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niTorrent officially in the AltStore!\n\nIt is an ordinary torrent client for iOS with Files app support and much more.\n\nWhat can this app do:\n\n• Download in the background\n• Live Activity and Dynamic Island progress bar\n• Downloading on external drives\n• Sequential download (use VLC to watch films while loading)\n• Add torrent files from Share menu (Safari and other apps)\n• Add magnet links directly from Safari\n• Store files in Files app\n• File sharing directly from app\n• Download torrent by url\n• Download torrent by magnet\n• Show progress in Dynamic Island\n• Send notification on torrent downloaded\n• Web/WebDav Server\n• Select files download priority\n• Change UI to dark theme\n• Color personalization\n• RSS Feed\n• ???"
+        },
+        {
+          "version": "2.0.7",
+          "buildVersion": "4",
+          "date": "2024-07-13T13:06:36Z",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.0.7-4/iTorrent.ipa",
+          "size": 6916445,
+          "minOSVersion": "16.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.xitrix.iTorrent2\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niTorrent officially in the AltStore!\n\nIt is an ordinary torrent client for iOS with Files app support and much more.\n\nWhat can this app do:\n\n• Download in the background\n• Live Activity and Dynamic Island progress bar\n• Downloading on external drives\n• Sequential download (use VLC to watch films while loading)\n• Add torrent files from Share menu (Safari and other apps)\n• Add magnet links directly from Safari\n• Store files in Files app\n• File sharing directly from app\n• Download torrent by url\n• Download torrent by magnet\n• Show progress in Dynamic Island\n• Send notification on torrent downloaded\n• Web/WebDav Server\n• Select files download priority\n• Change UI to dark theme\n• Color personalization\n• RSS Feed\n• ???"
+        },
+        {
+          "version": "2.0.7",
+          "buildVersion": "3",
+          "date": "2024-07-13T10:31:49Z",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.0.7-3/iTorrent.ipa",
+          "size": 6912532,
+          "minOSVersion": "16.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.xitrix.iTorrent2\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niTorrent officially in the AltStore!\n\nIt is an ordinary torrent client for iOS with Files app support and much more.\n\nWhat can this app do:\n\n• Download in the background\n• Live Activity and Dynamic Island progress bar\n• Downloading on external drives\n• Sequential download (use VLC to watch films while loading)\n• Add torrent files from Share menu (Safari and other apps)\n• Add magnet links directly from Safari\n• Store files in Files app\n• File sharing directly from app\n• Download torrent by url\n• Download torrent by magnet\n• Show progress in Dynamic Island\n• Send notification on torrent downloaded\n• Web/WebDav Server\n• Select files download priority\n• Change UI to dark theme\n• Color personalization\n• RSS Feed\n• ???"
+        },
+        {
+          "version": "2.0.7",
+          "buildVersion": "2",
+          "date": "2024-07-10T21:04:58Z",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v.2.0.7-2/iTorrent.ipa",
+          "size": 6755521,
+          "minOSVersion": "16.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.xitrix.iTorrent2\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBeta preview release, report any bugs you find, please"
         }
       ],
       "version": "2.3.0",
-      "versionDate": "2026-12-01",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.xitrix.iTorrent2\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niTorrent is a torrent client for iOS with Files app support, background downloads, magnet link and Share menu adding, and Live Activity progress in…",
+      "versionDate": "2026-12-01T13:25:01Z",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.xitrix.iTorrent2\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\n#443: Turkish language added",
       "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
       "size": 25073464,
       "minOSVersion": "16.0",
-      "fullDate": "20261201000000",
+      "fullDate": "20261201132501",
+      "type": 1
+    },
+    {
+      "name": "iTorrent (unmodified)",
+      "bundleIdentifier": "ru.nonamedude.iTorrent.unmodified",
+      "bundleID": "ru.nonamedude.iTorrent.unmodified",
+      "developerName": "XITRIX",
+      "subtitle": "Torrent client for iOS",
+      "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: none (unmodified app)\n• Bundle ID: ru.nonamedude.iTorrent\n• iOS 12.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niTorrent officially in the AltStore!\n\nIt is an ordinary torrent client for iOS with Files app support and much more.\n\nWhat can this app do:\n\n• Download in the background\n• Live Activity and Dynamic Island progress bar\n• Downloading on external drives\n• Sequential download (use VLC to watch films while loading)\n• Add torrent files from Share menu (Safari and other apps)\n• Add magnet links directly from Safari\n• Store files in Files app\n• File sharing directly from app\n• Download torrent by url\n• Download torrent by magnet\n• Show progress in Dynamic Island\n• Send notification on torrent downloaded\n• Web/WebDav Server\n• Select files download priority\n• Change UI to dark theme\n• Color personalization\n• RSS Feed\n• ???",
+      "iconURL": "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/icon.png",
+      "icon": "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/icon.png",
+      "tintColor": "F19E69",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/screenshots/1.PNG",
+          "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/screenshots/2.PNG",
+          "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/screenshots/3.PNG",
+          "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/screenshots/4.PNG"
+        ]
+      },
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/screenshots/1.PNG",
+        "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/screenshots/2.PNG",
+        "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/screenshots/3.PNG",
+        "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/screenshots/4.PNG"
+      ],
+      "versions": [
+        {
+          "version": "1.9",
+          "buildVersion": "25.0",
+          "date": "2023-12-12T10:45:41Z",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v1.9-pre/iTorrent.ipa",
+          "size": 18278936,
+          "minOSVersion": "12.0",
+          "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: none (unmodified app)\n• Bundle ID: ru.nonamedude.iTorrent\n• iOS 12.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWhat's new:\r\n- Full iOS 17 support\r\n- Life Activity background progress\r\n- Dynamic Island background progress\r\n- More stable \"Location manager\" background mode (required for Life Activity and Dynamic island)\r\n- Functionality to add batch of trackers at once\r\n- Hash v2 and Hybrid Torrents support\r\n- LibTorrent upgraded to v2.0.9\r\n- Different minor UI changes and fixes\r\n\r\nUP - 16.12.23:\r\n- Build re-uploaded"
+        }
+      ],
+      "version": "1.9",
+      "versionDate": "2023-12-12T10:45:41Z",
+      "versionDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: none (unmodified app)\n• Bundle ID: ru.nonamedude.iTorrent\n• iOS 12.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWhat's new:\r\n- Full iOS 17 support\r\n- Life Activity background progress\r\n- Dynamic Island background progress\r\n- More stable \"Location manager\" background mode (required for Life Activity and Dynamic island)\r\n- Functionality to add batch of trackers at once\r\n- Hash v2 and Hybrid Torrents support\r\n- LibTorrent upgraded to v2.0.9\r\n- Different minor UI changes and fixes\r\n\r\nUP - 16.12.23:\r\n- Build re-uploaded",
+      "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v1.9-pre/iTorrent.ipa",
+      "size": 18278936,
+      "minOSVersion": "12.0",
+      "fullDate": "20231212104541",
+      "type": 1
+    },
+    {
+      "name": "iTorrent (No Plugins)",
+      "bundleIdentifier": "ru.nonamedude.iTorrent",
+      "bundleID": "ru.nonamedude.iTorrent",
+      "developerName": "XITRIX",
+      "subtitle": "Torrent client for iOS",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: ru.nonamedude.iTorrent\n• iOS 9.3 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niTorrent officially in the AltStore!\n\nIt is an ordinary torrent client for iOS with Files app support and much more.\n\nWhat can this app do:\n\n• Download in the background\n• Live Activity and Dynamic Island progress bar\n• Downloading on external drives\n• Sequential download (use VLC to watch films while loading)\n• Add torrent files from Share menu (Safari and other apps)\n• Add magnet links directly from Safari\n• Store files in Files app\n• File sharing directly from app\n• Download torrent by url\n• Download torrent by magnet\n• Show progress in Dynamic Island\n• Send notification on torrent downloaded\n• Web/WebDav Server\n• Select files download priority\n• Change UI to dark theme\n• Color personalization\n• RSS Feed\n• ???",
+      "iconURL": "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/icon.png",
+      "icon": "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/icon.png",
+      "tintColor": "F19E69",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/screenshots/1.PNG",
+          "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/screenshots/2.PNG",
+          "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/screenshots/3.PNG",
+          "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/screenshots/4.PNG"
+        ]
+      },
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/screenshots/1.PNG",
+        "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/screenshots/2.PNG",
+        "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/screenshots/3.PNG",
+        "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/screenshots/4.PNG"
+      ],
+      "versions": [
+        {
+          "version": "1.8.3",
+          "buildVersion": "20.0",
+          "date": "2020-09-20T20:18:35Z",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v1.8.3/iTorrent.ipa",
+          "size": 21247865,
+          "minOSVersion": "9.3",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: ru.nonamedude.iTorrent\n• iOS 9.3 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWhat's new:\r\n- Patreon fix on iOS 14\r\n- Libtorrent updated to 1.2.10"
+        },
+        {
+          "version": "1.8.2",
+          "buildVersion": "19.0",
+          "date": "2020-08-30T14:08:54Z",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v1.8.2/iTorrent.ipa",
+          "size": 21200353,
+          "minOSVersion": "9.3",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: ru.nonamedude.iTorrent\n• iOS 9.3 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWhat's new:\r\n- Text accessibility support added\r\n- Huge backend refactoring\r\n- Libtorrent updated to 1.2.9\r\n- Minor UI improvements\r\n- Many bugs fixed (possibly new ones added)"
+        },
+        {
+          "version": "1.8",
+          "buildVersion": "17.0",
+          "date": "2020-04-29T21:43:00Z",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v1.8/iTorrent.ipa",
+          "size": 20945778,
+          "minOSVersion": "9.3",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: ru.nonamedude.iTorrent\n• iOS 9.3 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWhat's new:\r\n- Most of the application was rewritten from scratch, no more memory leaks\r\n- Significantly improved stability of the app\r\n- Memory management implemented\r\n- Memory allocation for files before downloading\r\n- Libtorrent updated to 1.2.6\r\n- UI improvements, noticeable and not so much\r\n- Added integration with Patreon"
+        },
+        {
+          "version": "1.7.4.1",
+          "buildVersion": "16.0",
+          "date": "2020-03-19T16:09:56Z",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/1.7.4Hotfix/iTorrent.ipa",
+          "size": 20119366,
+          "minOSVersion": "9.3",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: ru.nonamedude.iTorrent\n• iOS 9.3 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFixed:\r\n- Background mode not work if zero speed limit disabled\r\n\r\nWhat's new:\r\n- Added https protocol support for trackers!\r\n- FTP server replaced by WebDAV, file sharing is now possible through a web browser\r\n- Added background stop when downloading at zero speed\r\n- Clicking on a notification now opens a specific window\r\n- UI improvements"
+        },
+        {
+          "version": "1.7.4",
+          "buildVersion": "15.0",
+          "date": "2020-03-10T22:31:52Z",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/1.7.4/iTorrent.ipa",
+          "size": 20108956,
+          "minOSVersion": "9.3",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: ru.nonamedude.iTorrent\n• iOS 9.3 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWhat's new:\r\n- Added https protocol support for trackers!\r\n- FTP server replaced by WebDAV, file sharing is now possible through a web browser\r\n- Added background stop when downloading at zero speed\r\n- Clicking on a notification now opens a specific window\r\n- UI improvements\r\n \r\nIssues:\r\n- Background mode not work if zero speed limit disabled"
+        },
+        {
+          "version": "1.7.3",
+          "buildVersion": "14.0",
+          "date": "2019-10-13T21:25:54Z",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/1.7.3/iTorrent.ipa",
+          "size": 20052139,
+          "minOSVersion": "9.3",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: ru.nonamedude.iTorrent\n• iOS 9.3 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWhat's new:\r\n- All core libraries updated to the latest versions\r\n- Added launch screen\r\n- iOS 13 automatic theme switcher\r\n- Huge code refactoring\r\n- Tons of bugs fixed\r\n\r\nKnown issues:\r\n- Torrent files not opening on iOS 13\r\nIt happens if ipa file was resigned (i.e. by Impactor), so any app compiled for iOS 13 will not open torrent file correctly.\r\nYou can use Chrome, Telegram or any another app which was build for older iOS version, to open files.\r\nAlso you can add it by URL or place .torrent file directly into _Config folder using Files app."
+        },
+        {
+          "version": "1.7.2",
+          "buildVersion": "13.0",
+          "date": "2019-08-15T08:39:14Z",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/1.7.2/iTorrent.ipa",
+          "size": 19767090,
+          "minOSVersion": "9.3",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: ru.nonamedude.iTorrent\n• iOS 9.3 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\n- Added iOS 13 support\r\n- Added sequential files download\r\n- Added an ability to change trackers\r\n- Added search by your torrents\r\n- Localization fixes\r\n- Theme fixes\r\n- Income call crash fixed\r\n- Minor improvements"
+        },
+        {
+          "version": "1.7",
+          "buildVersion": "12.0",
+          "date": "2019-06-27T20:41:04Z",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/1.7/iTorrent.ipa",
+          "size": 14882089,
+          "minOSVersion": "9.3",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: ru.nonamedude.iTorrent\n• iOS 9.3 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\n- Added iOS 13 support\r\n- Added sequential files download\r\n- Added an ability to change trackers\r\n- Added search by your torrents\r\n- Localization fixes\r\n- Minor improvements\r\n\r\n!Known issues!:\r\n- Cannot open .torrent files from Safari and Files on iOS13\r\nTemporary solution: \r\n- Download files with Chrome, it can send them to iTorrent, or copy .torrent url and add it in app\r\nI think it's iOS bug, and will be fixed in next several updates of OS"
+        },
+        {
+          "version": "1.6.1",
+          "buildVersion": "12.0",
+          "date": "2019-01-08T12:59:10Z",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/1.6.1/iTorrent.ipa",
+          "size": 27244338,
+          "minOSVersion": "9.3",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: ru.nonamedude.iTorrent\n• iOS 9.3 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\n- Added sending a group of files\r\n- Added file download priority selection\r\n- Localization fixes\r\n- Minor improvements"
+        },
+        {
+          "version": "1.6",
+          "buildVersion": "11.0",
+          "date": "2018-08-21T22:31:07Z",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v1.6/iTorrent.ipa",
+          "size": 25474754,
+          "minOSVersion": "9.3",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: ru.nonamedude.iTorrent\n• iOS 9.3 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\n- Added Russian localization\r\n- Added restoration of previous file selection when updating a torrent\r\n- Added small ad banner to support the developer\r\n- Minor improvements\r\n- Bug fixes"
+        },
+        {
+          "version": "1.5",
+          "buildVersion": "10.0",
+          "date": "2018-07-03T23:45:23Z",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v1.5/iTorrent.ipa",
+          "size": 34581435,
+          "minOSVersion": "9.3",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: ru.nonamedude.iTorrent\n• iOS 9.3 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAdded:\r\n- Seed limit\r\n- Speed limit\r\n- Torrent share\r\n- Trackers list\r\n- Marquee title\r\n\r\nAnd minor improvements"
+        },
+        {
+          "version": "1.4",
+          "buildVersion": "9.0",
+          "date": "2018-06-25T23:12:03Z",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v1.4/iTorrent.ipa",
+          "size": 34292734,
+          "minOSVersion": "9.3",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: ru.nonamedude.iTorrent\n• iOS 9.3 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\n- Implemented theme system to easy theme creating\r\n- Added dark theme\r\n- Added some alert views with errors instead of app crashing\r\n- Fixed a lot of bugs and fatal exceptions"
+        }
+      ],
+      "version": "1.8.3",
+      "versionDate": "2020-09-20T20:18:35Z",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: ru.nonamedude.iTorrent\n• iOS 9.3 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWhat's new:\r\n- Patreon fix on iOS 14\r\n- Libtorrent updated to 1.2.10",
+      "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v1.8.3/iTorrent.ipa",
+      "size": 21247865,
+      "minOSVersion": "9.3",
+      "fullDate": "20200920201835",
+      "type": 1
+    },
+    {
+      "name": "iTorrent (No Plugins) 2",
+      "bundleIdentifier": "ru.xitrix.iTorrent",
+      "bundleID": "ru.xitrix.iTorrent",
+      "developerName": "XITRIX",
+      "subtitle": "Torrent client for iOS",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: ru.xitrix.iTorrent\n• iOS 9.3 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niTorrent officially in the AltStore!\n\nIt is an ordinary torrent client for iOS with Files app support and much more.\n\nWhat can this app do:\n\n• Download in the background\n• Live Activity and Dynamic Island progress bar\n• Downloading on external drives\n• Sequential download (use VLC to watch films while loading)\n• Add torrent files from Share menu (Safari and other apps)\n• Add magnet links directly from Safari\n• Store files in Files app\n• File sharing directly from app\n• Download torrent by url\n• Download torrent by magnet\n• Show progress in Dynamic Island\n• Send notification on torrent downloaded\n• Web/WebDav Server\n• Select files download priority\n• Change UI to dark theme\n• Color personalization\n• RSS Feed\n• ???",
+      "iconURL": "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/icon.png",
+      "icon": "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/icon.png",
+      "tintColor": "F19E69",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/screenshots/1.PNG",
+          "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/screenshots/2.PNG",
+          "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/screenshots/3.PNG",
+          "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/screenshots/4.PNG"
+        ]
+      },
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/screenshots/1.PNG",
+        "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/screenshots/2.PNG",
+        "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/screenshots/3.PNG",
+        "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/screenshots/4.PNG"
+      ],
+      "versions": [
+        {
+          "version": "1.8.1",
+          "buildVersion": "18.0",
+          "date": "2020-07-22T15:52:17Z",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v1.8.1/iTorrent.ipa",
+          "size": 21569387,
+          "minOSVersion": "9.3",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: ru.xitrix.iTorrent\n• iOS 9.3 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWhat's new:\r\n- Added RSS feed\r\n- Improved section partitioning\r\n- Added support for other P2P protocols\r\n- Added support for proxy server\r\n- Added port selection\r\n- Added custom choice of speed limitations\r\n- Libtorrent updated to 1.2.7\r\n- Other, less noticeable interface improvements\r\n- Many bugs fixed (possibly new ones added)"
+        }
+      ],
+      "version": "1.8.1",
+      "versionDate": "2020-07-22T15:52:17Z",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: ru.xitrix.iTorrent\n• iOS 9.3 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWhat's new:\r\n- Added RSS feed\r\n- Improved section partitioning\r\n- Added support for other P2P protocols\r\n- Added support for proxy server\r\n- Added port selection\r\n- Added custom choice of speed limitations\r\n- Libtorrent updated to 1.2.7\r\n- Other, less noticeable interface improvements\r\n- Many bugs fixed (possibly new ones added)",
+      "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v1.8.1/iTorrent.ipa",
+      "size": 21569387,
+      "minOSVersion": "9.3",
+      "fullDate": "20200722155217",
       "type": 1
     }
   ]

@@ -19,7 +19,7 @@
       "bundleID": "com.mobile.scrcpy-ios",
       "developerName": "wsvn53",
       "subtitle": "Scrcpy Remote lets you control Linux, Windows, or macOS desktops from your iPhone or iPad, with built-in VNC server support for remote work and…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.mobile.scrcpy-ios\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nScrcpy Remote lets you control Linux, Windows, or macOS desktops from your iPhone or iPad, with built-in VNC server support for remote work and device management. This build brings scrcpy to iOS.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.mobile.scrcpy-ios\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nScrcpy Remote lets you control Linux, Windows, or macOS desktops from your iPhone or iPad, with built-in VNC server support for remote work and device management. This build brings scrcpy to iOS.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/wsvn53/scrcpy-mobile/cdbc6ac7d9d2eca1d1cada5281a8f46d800d5b09/scrcpy-ios/scrcpy-ios/Assets.xcassets/AppIcon.appiconset/1024.png",
       "icon": "https://raw.githubusercontent.com/wsvn53/scrcpy-mobile/cdbc6ac7d9d2eca1d1cada5281a8f46d800d5b09/scrcpy-ios/scrcpy-ios/Assets.xcassets/AppIcon.appiconset/1024.png",
       "tintColor": "000000",

@@ -19,11 +19,20 @@
       "bundleID": "dev.margbug.mydouyin.ios",
       "developerName": "margbug01",
       "subtitle": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: dev.margbug.mydouyin.ios\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with AVFoundation hardware decoding and shares a Go core.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: dev.margbug.mydouyin.ios\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with AVFoundation hardware decoding and shares a Go core.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
       "tintColor": "252835",
       "versions": [
+        {
+          "version": "0.4.21",
+          "buildVersion": "1",
+          "date": "2026-12-28",
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.21/mydouyin-ios-0.4.21-unsigned.ipa",
+          "size": 22698622,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: dev.margbug.mydouyin.ios\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with…"
+        },
         {
           "version": "0.4.20",
           "buildVersion": "1",
@@ -34,13 +43,13 @@
           "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: dev.margbug.mydouyin.ios\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with…"
         }
       ],
-      "version": "0.4.20",
-      "versionDate": "2026-12-27",
+      "version": "0.4.21",
+      "versionDate": "2026-12-28",
       "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: dev.margbug.mydouyin.ios\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with…",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.20/mydouyin-ios-0.4.20-unsigned.ipa",
-      "size": 22596887,
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.21/mydouyin-ios-0.4.21-unsigned.ipa",
+      "size": 22698622,
       "minOSVersion": "15.0",
-      "fullDate": "20261227000000",
+      "fullDate": "20261228000000",
       "type": 1
     }
   ]

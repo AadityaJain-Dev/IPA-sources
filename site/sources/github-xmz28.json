@@ -18,11 +18,20 @@
       "bundleID": "com.hanlinzhou.SameDeviceCarPlayPoC",
       "developerName": "xmz28",
       "subtitle": "CarWithin runs and controls CarPlay directly on your iPhone, and can stream the screen to a car head unit, tablet, computer, or another phone on…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.hanlinzhou.SameDeviceCarPlayPoC\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCarWithin runs and controls CarPlay directly on your iPhone, and can stream the screen to a car head unit, tablet, computer, or another phone on your local network. The browser receiver supports touch input back to the iPhone.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.hanlinzhou.SameDeviceCarPlayPoC\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCarWithin runs and controls CarPlay directly on your iPhone, and can stream the screen to a car head unit, tablet, computer, or another phone on your local network. The browser receiver supports touch input back to the iPhone.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarWithin/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarWithin/icon.webp",
       "tintColor": "02a88b",
       "versions": [
+        {
+          "version": "1.4.0",
+          "buildVersion": "32",
+          "date": "2026-12-28",
+          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.4.0/CarWithin-1.4.0-unsigned.ipa",
+          "size": 7551605,
+          "minOSVersion": "16.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.hanlinzhou.SameDeviceCarPlayPoC\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCarWithin runs and controls CarPlay directly on your iPhone, and can stream the screen to a car head unit, tablet, computer, or another phone on…"
+        },
         {
           "version": "1.3.0",
           "buildVersion": "31",
@@ -33,13 +42,13 @@
           "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.hanlinzhou.SameDeviceCarPlayPoC\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCarWithin runs and controls CarPlay directly on your iPhone, and can stream the screen to a car head unit, tablet, computer, or another phone on…"
         }
       ],
-      "version": "1.3.0",
-      "versionDate": "2026-12-25",
+      "version": "1.4.0",
+      "versionDate": "2026-12-28",
       "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.hanlinzhou.SameDeviceCarPlayPoC\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCarWithin runs and controls CarPlay directly on your iPhone, and can stream the screen to a car head unit, tablet, computer, or another phone on…",
-      "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.3.0/CarWithin-1.3.0-unsigned.ipa",
-      "size": 7427485,
+      "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.4.0/CarWithin-1.4.0-unsigned.ipa",
+      "size": 7551605,
       "minOSVersion": "16.0",
-      "fullDate": "20261225000000",
+      "fullDate": "20261228000000",
       "type": 1
     }
   ]

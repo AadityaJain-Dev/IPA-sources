@@ -19,7 +19,7 @@
       "bundleID": "io.nekohasekai.swipterm.unmodified",
       "developerName": "swipt-automation",
       "subtitle": "Swipterm runs ARM64 Linux distributions in a terminal on iPhone and iPad, giving you a portable Linux environment.",
-      "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: none (unmodified app)\n• Bundle ID: io.nekohasekai.swipterm\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSwipterm runs ARM64 Linux distributions in a terminal on iPhone and iPad, giving you a portable Linux environment.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: none (unmodified app)\n• Bundle ID: io.nekohasekai.swipterm\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSwipterm runs ARM64 Linux distributions in a terminal on iPhone and iPad, giving you a portable Linux environment.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/icon.png",
       "icon": "https://fastsign.dev/icon.png",
       "tintColor": "35454d",
@@ -49,10 +49,10 @@
       "bundleID": "io.nekohasekai.swipt",
       "developerName": "nekohasekai",
       "subtitle": "Swipt lets you automate your iPhone or iPad with JavaScript swiplets, bundling a TypeScript SDK built on CoreDevice and the accessibility services…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: io.nekohasekai.swipt\n• iOS 16.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSwipt lets you automate your iPhone or iPad with JavaScript swiplets, bundling a TypeScript SDK built on CoreDevice and the accessibility services. It also exposes an MCP-compatible API for driving and debugging swiplets from your computer.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: io.nekohasekai.swipt\n• iOS 16.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSwipt lets you automate your iPhone or iPad with JavaScript swiplets, bundling a TypeScript SDK built on CoreDevice and the accessibility services. It also exposes an MCP-compatible API for driving and debugging swiplets from your computer.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/icon.webp",
-      "tintColor": "000000",
+      "tintColor": "455a64",
       "versions": [
         {
           "version": "0.1.0",

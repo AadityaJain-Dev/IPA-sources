@@ -19,10 +19,10 @@
       "bundleID": "app.seanime.tenji",
       "developerName": "5rahim",
       "subtitle": "Seanime Tenji is a client for your own Seanime server, letting you stream anime and read manga with offline support for downloaded content.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: app.seanime.tenji\n• iOS 16.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSeanime Tenji is a client for your own Seanime server, letting you stream anime and read manga with offline support for downloaded content.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: app.seanime.tenji\n• iOS 16.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSeanime Tenji is a client for your own Seanime server, letting you stream anime and read manga with offline support for downloaded content.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/5rahim/seanime-tenji/cc29022fcc986e7ab8a3810b6922da4ec7e626c7/src/assets/images/icon.png",
       "icon": "https://raw.githubusercontent.com/5rahim/seanime-tenji/cc29022fcc986e7ab8a3810b6922da4ec7e626c7/src/assets/images/icon.png",
-      "tintColor": "000000",
+      "tintColor": "1e164f",
       "versions": [
         {
           "version": "0.4.0",

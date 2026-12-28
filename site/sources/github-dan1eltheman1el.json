@@ -19,7 +19,7 @@
       "bundleID": "danielthemaniel.DynamicRedirect",
       "developerName": "DanielTheManiel",
       "subtitle": "LiveRedirect is a Safari extension that opens matching webpages in LiveContainer instead of Safari. Manage URL or domain patterns in the popup, with…",
-      "localizedDescription": "• Tweaks: LiveRedirect.debug, __preview\n• Bundle ID: danielthemaniel.DynamicRedirect\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLiveRedirect is a Safari extension that opens matching webpages in LiveContainer instead of Safari. Manage URL or domain patterns in the popup, with clipboard import and export. Sideload with app extensions enabled or it won't work.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: LiveRedirect.debug, __preview\n• Bundle ID: danielthemaniel.DynamicRedirect\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLiveRedirect is a Safari extension that opens matching webpages in LiveContainer instead of Safari. Manage URL or domain patterns in the popup, with clipboard import and export. Sideload with app extensions enabled or it won't work.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Dan1elTheMan1el/LiveRedirect/refs/heads/main/DynamicRedirect%20Extension/images/icon-256.png",
       "icon": "https://raw.githubusercontent.com/Dan1elTheMan1el/LiveRedirect/refs/heads/main/DynamicRedirect%20Extension/images/icon-256.png",
       "tintColor": "000000",

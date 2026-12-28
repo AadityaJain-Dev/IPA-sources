@@ -1,0 +1,46 @@
+{
+  "name": "capbeard",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-capbeard",
+  "subtitle": "Developer’s own releases",
+  "description": "Apps from capbeard, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-capbeard.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-capbeard.jpg",
+  "website": "https://github.com/capbeard",
+  "META": {
+    "repoName": "capbeard",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-capbeard.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Polaris",
+      "bundleIdentifier": "app.polaris.ios",
+      "bundleID": "app.polaris.ios",
+      "developerName": "capbeard",
+      "subtitle": "Polaris is a sideloading companion that searches curated open-source apps, custom AltSource and TeleStore feeds, and GitHub Releases, then hands off…",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: app.polaris.ios\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPolaris is a sideloading companion that searches curated open-source apps, custom AltSource and TeleStore feeds, and GitHub Releases, then hands off to your sideloader of choice. Update tracking stays local, with no account or backend required.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Polaris/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Polaris/icon.webp",
+      "tintColor": "2d3546",
+      "versions": [
+        {
+          "version": "0.6.0",
+          "buildVersion": "23",
+          "date": "2026-12-28",
+          "downloadURL": "https://github.com/capbeard/polaris/releases/download/ipa-v0.6.0/polaris-v0.6.0-unsigned.ipa",
+          "size": 2225886,
+          "minOSVersion": "16.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: app.polaris.ios\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPolaris is a sideloading companion that searches curated open-source apps, custom AltSource and TeleStore feeds, and GitHub Releases, then hands off…"
+        }
+      ],
+      "version": "0.6.0",
+      "versionDate": "2026-12-28",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: app.polaris.ios\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPolaris is a sideloading companion that searches curated open-source apps, custom AltSource and TeleStore feeds, and GitHub Releases, then hands off…",
+      "downloadURL": "https://github.com/capbeard/polaris/releases/download/ipa-v0.6.0/polaris-v0.6.0-unsigned.ipa",
+      "size": 2225886,
+      "minOSVersion": "16.0",
+      "fullDate": "20261228000000",
+      "type": 1
+    }
+  ]
+}

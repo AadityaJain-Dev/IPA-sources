@@ -19,7 +19,7 @@
       "bundleID": "org.spotube.spotube.Spotube",
       "developerName": "team-spotube",
       "subtitle": "Spotube is an open-source music streaming app that pulls metadata, playlists, and audio from sources you choose via community plugins. It offers…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.spotube.spotube.Spotube\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpotube is an open-source music streaming app that pulls metadata, playlists, and audio from sources you choose via community plugins. It offers time-synced lyrics, downloadable tracks, and no telemetry or user data collection.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.spotube.spotube.Spotube\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpotube is an open-source music streaming app that pulls metadata, playlists, and audio from sources you choose via community plugins. It offers time-synced lyrics, downloadable tracks, and no telemetry or user data collection.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Spotube/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Spotube/icon.webp",
       "tintColor": "001050",

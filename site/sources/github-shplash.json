@@ -18,7 +18,7 @@
       "bundleID": "com.shplash.ipaid",
       "developerName": "shplash",
       "subtitle": "IPAID lets you edit an IPA file directly on your device, changing the bundle ID, app name, icon, URL schemes and extensions, then exporting a fresh…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.shplash.ipaid\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nIPAID lets you edit an IPA file directly on your device, changing the bundle ID, app name, icon, URL schemes and extensions, then exporting a fresh copy.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.shplash.ipaid\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nIPAID lets you edit an IPA file directly on your device, changing the bundle ID, app name, icon, URL schemes and extensions, then exporting a fresh copy.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/shplash/IPAID/8701816a1d6e19c465a52c4b7e2877e0572109ff/App/Assets.xcassets/AppIcon.appiconset/AppIconSource.png",
       "icon": "https://raw.githubusercontent.com/shplash/IPAID/8701816a1d6e19c465a52c4b7e2877e0572109ff/App/Assets.xcassets/AppIcon.appiconset/AppIconSource.png",
       "tintColor": "7d97b9",

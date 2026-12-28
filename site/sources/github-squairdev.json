@@ -19,7 +19,7 @@
       "bundleID": "xyz.squair.Flake",
       "developerName": "squairdev",
       "subtitle": "Flake lets you set custom wallpapers on iOS 17 through 27.3 without a jailbreak.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: xyz.squair.Flake\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUses hotd0g, an iOS exploit that can read and change other apps' files.\n\nFlake lets you set custom wallpapers on iOS 17 through 27.3 without a jailbreak.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: xyz.squair.Flake\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUses hotd0g, an iOS exploit that can read and change other apps' files.\n\nFlake lets you set custom wallpapers on iOS 17 through 27.3 without a jailbreak.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/squairdev/Flake/4f4ae1932ca8ed95525ba6598f7381629e3adf52/Flake.png",
       "icon": "https://raw.githubusercontent.com/squairdev/Flake/4f4ae1932ca8ed95525ba6598f7381629e3adf52/Flake.png",
       "tintColor": "a64ed5",

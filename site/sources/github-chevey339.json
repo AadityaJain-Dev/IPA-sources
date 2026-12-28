@@ -18,7 +18,7 @@
       "bundleID": "psyche.kelivo",
       "developerName": "Chevey339",
       "subtitle": "Kelivo is a chat app that connects to many AI models using your own API keys or supported subscriptions, with web search, MCP tools and workspaces…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: psyche.kelivo\n• iOS 15.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKelivo is a chat app that connects to many AI models using your own API keys or supported subscriptions, with web search, MCP tools and workspaces built in. No tweaks are included in this build.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: psyche.kelivo\n• iOS 15.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKelivo is a chat app that connects to many AI models using your own API keys or supported subscriptions, with web search, MCP tools and workspaces built in. No tweaks are included in this build.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Chevey339/kelivo/561fcd0f13367fb0a9dd82b4465106a18c0bf495/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/Chevey339/kelivo/561fcd0f13367fb0a9dd82b4465106a18c0bf495/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "000000",

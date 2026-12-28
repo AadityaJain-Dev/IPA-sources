@@ -19,10 +19,10 @@
       "bundleID": "G7YU7X7KRJ.SworIM",
       "developerName": "monal-im",
       "subtitle": "Monal is an XMPP chat client with end-to-end encryption support, giving you a private messaging option that works with standard XMPP servers.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: G7YU7X7KRJ.SworIM\n• iOS 14.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMonal is an XMPP chat client with end-to-end encryption support, giving you a private messaging option that works with standard XMPP servers.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: G7YU7X7KRJ.SworIM\n• iOS 14.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMonal is an XMPP chat client with end-to-end encryption support, giving you a private messaging option that works with standard XMPP servers.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/monal-im/Monal/27f4e04ca9aeec35108ce3b127cce956befdc74f/Monal/Images.xcassets/AppIcon.appiconset/Monal-ios_1024.png",
       "icon": "https://raw.githubusercontent.com/monal-im/Monal/27f4e04ca9aeec35108ce3b127cce956befdc74f/Monal/Images.xcassets/AppIcon.appiconset/Monal-ios_1024.png",
-      "tintColor": "000000",
+      "tintColor": "22a3af",
       "category": "social",
       "screenshots": {
         "iphone": [

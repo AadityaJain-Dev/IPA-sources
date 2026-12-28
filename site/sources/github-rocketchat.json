@@ -19,10 +19,10 @@
       "bundleID": "chat.rocket.ios",
       "developerName": "RocketChat",
       "subtitle": "Rocket.Chat is the mobile client for Rocket.Chat team messaging servers, bringing channels, direct messages and file sharing to your phone.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: chat.rocket.ios\n• iOS 16.4 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRocket.Chat is the mobile client for Rocket.Chat team messaging servers, bringing channels, direct messages and file sharing to your phone.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: chat.rocket.ios\n• iOS 16.4 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRocket.Chat is the mobile client for Rocket.Chat team messaging servers, bringing channels, direct messages and file sharing to your phone.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/RocketChat/Rocket.Chat.ReactNative/386d4b729920c80bf01f868ac5b7c71fcc7b25c5/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "icon": "https://raw.githubusercontent.com/RocketChat/Rocket.Chat.ReactNative/386d4b729920c80bf01f868ac5b7c71fcc7b25c5/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-      "tintColor": "000000",
+      "tintColor": "ff2d59",
       "category": "utilities",
       "screenshots": {
         "iphone": [

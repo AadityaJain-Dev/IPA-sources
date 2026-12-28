@@ -18,7 +18,7 @@
       "bundleID": "com.kryptos.app",
       "developerName": "swisslite",
       "subtitle": "Kryptos encrypts your messages through a custom keyboard, so you can send them over any messenger app. Everything runs fully offline, with no…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.kryptos.app\n• iOS 17.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKryptos encrypts your messages through a custom keyboard, so you can send them over any messenger app. Everything runs fully offline, with no network connection needed to encrypt.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.kryptos.app\n• iOS 17.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKryptos encrypts your messages through a custom keyboard, so you can send them over any messenger app. Everything runs fully offline, with no network connection needed to encrypt.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/swisslite/Kryptos/887ae22751c753a1347e129453b0890b7f0812a8/fastlane/metadata/android/en-US/images/icon.png",
       "icon": "https://raw.githubusercontent.com/swisslite/Kryptos/887ae22751c753a1347e129453b0890b7f0812a8/fastlane/metadata/android/en-US/images/icon.png",
       "tintColor": "5b6bf0",
