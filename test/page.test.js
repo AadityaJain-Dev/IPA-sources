@@ -90,3 +90,9 @@ test('the filters are all there', () => {
   for (const id of ['q', 'f-trusted', 'f-verified', 'f-apps', 'f-versions', 'all', 'none', 'list', 'copyall', 'count']) assert.ok(html.includes(`id="${id}"`), id);
   assert.deepEqual([...html.matchAll(/data-type="([a-z]+)"/g)].map((m) => m[1]), ['telegram', 'repository', 'website', 'developer', 'mixed']);
 });
+
+test('a Source not read for more than 14 days says so under its name', () => {
+  const read = (lastRead) => renderIndexHTML(buildIndex({ generatedAt: '2026-12-22T03:00:00.000Z', entryCount: 1, sources: [source('old', { lastRead })] }));
+  assert.match(read('2026-12-07'), /<span class="name">old<\/span><span class="stale">Not updated since 2026-12-07<\/span>/);
+  for (const lastRead of ['2026-12-08', '2026-12-22', null, undefined]) assert.doesNotMatch(read(lastRead), /Not updated since/, String(lastRead));
+});

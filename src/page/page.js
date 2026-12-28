@@ -33,7 +33,16 @@ function sourceIcon(source) {
   return `<span class="avatar initial" aria-hidden="true">${escapeHTML([...String(source.name)][0] ?? '?')}</span>`;
 }
 
-function row(source, highest, icon) {
+/** Days without a good read of any of its feeds before a Source says so. */
+const STALE_DAYS = 14;
+
+/** The note under the name of a Source whose `lastRead` (a day) is too long before the run. */
+function staleNote(lastRead, generatedAt) {
+  const days = (Date.parse(generatedAt.slice(0, 10)) - Date.parse(lastRead)) / 86_400_000;
+  return days > STALE_DAYS ? `<span class="stale">Not updated since ${escapeHTML(lastRead)}</span>` : '';
+}
+
+function row(source, highest, icon, generatedAt) {
   const name = escapeHTML(source.name);
   const url = escapeHTML(source.url);
   // In two parts, so a narrow column shortens the host and keeps the file name, the part that differs.
@@ -52,7 +61,7 @@ function row(source, highest, icon) {
   return `
         <tr data-slug="${escapeHTML(source.slug)}" data-name="${name}" data-kind="${escapeHTML(source.kind)}" data-trust="${escapeHTML(source.trust ?? 'standard')}" data-apps="${Number(source.apps)}" data-entries="${Number(source.entries)}" data-unverified="${Number(source.unverified)}">
           <td class="c-pick"><input type="checkbox" class="pick" value="${url}" aria-label="Select ${name}"></td>
-          <td class="c-name"><div class="who">${sourceIcon(source)}<div class="min-w-0"><span class="name">${name}</span>${reason}</div></div></td>
+          <td class="c-name"><div class="who">${sourceIcon(source)}<div class="min-w-0"><span class="name">${name}</span>${staleNote(source.lastRead, generatedAt)}${reason}</div></div></td>
           <td class="c-trust">${badge}</td>
           <td class="c-kind"><span class="kind">${icon(KIND_ICONS[source.kind] ?? 'globe')}${kind}</span></td>
           <td class="c-num" data-label="Apps">${count(source.apps)}</td>
@@ -143,7 +152,7 @@ ${symbols}
             ${headers}
           </tr>
       </thead>
-      <tbody id="rows">${sources.map((source) => row(source, highest, icon)).join('')}
+      <tbody id="rows">${sources.map((source) => row(source, highest, icon, index.generatedAt)).join('')}
       </tbody>
     </table>
     <p class="empty" id="empty" hidden>No source matches these filters.</p>

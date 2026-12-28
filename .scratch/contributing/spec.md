@@ -145,7 +145,7 @@ Checks:
 | --- | --- | --- | --- |
 | 01 | Guides, issue forms, PR template and PR tests | 07, collect-step/02 | done 2026-12-28 |
 | 02 | source:check for one feed | 01, collect-step/02, feed-collector/01 | done 2026-12-28 |
-| 06 | ["Not updated since" for broken feeds](issues/06-not-updated-since.md) | 01, collect-step/05 | ready-for-agent |
+| 06 | "Not updated since" for broken feeds | 01, collect-step/05 | done 2026-12-28 |
 | 07 | Wanted Lists | nothing | done 2026-12-28 |
 
 Steps 03 (requested **Sources**), 04 (open feeds and **Bridges**) and 05 (open GitHub) were dropped in triage (roadmap 25).
