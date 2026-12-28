@@ -1,6 +1,6 @@
 # IPA-sources
 
-Splits **Alan's Gigantic Repo** ([fastsign.dev](https://fastsign.dev), `repo.json`) into **one source per upstream Source**: one per Telegram channel, app repository or website. Your sideloading app then shows who really publishes each app, and you add only the Sources you trust. Every build also gets a short **Facts Summary**, read from the IPA itself: its tweaks, their features, its extensions, minimum iOS and supported devices, plus any warnings.
+Splits **Alan's Gigantic Repo** ([fastsign.dev](https://fastsign.dev), `repo.json`) into **one source per upstream Source**: one per Telegram channel, app repository or website. Your sideloading app then shows who really publishes each app, and you add only the Sources you trust. Every build also gets a short **Facts Summary**, read from the IPA itself: its tweaks, bundle ID, minimum iOS and supported devices, plus any warnings.
 
 The files are rebuilt every day by GitHub Actions and published to the `publish` branch. A Cloudflare Worker serves its `site/` folder as static files at <https://ipa-sources.aadityajain.dev>.
 
@@ -23,19 +23,17 @@ Warnings come first, then the facts, each only when it applies:
 | Line | Meaning |
 |---|---|
 | Tweaks | The tweaks added to the app, with a version where the tweak states one. Libraries that only another tweak uses are left out. "none" means the app is unmodified. |
-| Tweak updated | The tweak changed since the previous build of the same app version. |
-| Features | Up to 8 setting names from the tweak's settings screen or text files, then how many more there are. |
-| Extensions | What they are (widgets, Share, Notifications…) and the number of App IDs the install uses. A free Apple ID gets 10 App IDs every 7 days. |
-| iOS | The minimum iOS and the devices. |
+| Bundle ID | The ID the app has once installed. It would replace an installed app that has the same one. |
+| iOS | The minimum iOS and the devices, then the number of App IDs the install uses when it is more than 1. A free Apple ID gets 10 App IDs every 7 days. |
 
-Versions, Features and extension types are filled in bit by bit as the daily runs read them. Until then a build lists every tweak library by name and its extensions by folder name.
+Tweak versions are filled in bit by bit as the daily runs read them. Until then a build lists every tweak library by name, without one.
 
 The last line says how much was checked in the IPA:
 
 | Last line | Meaning |
 |---|---|
 | ✔ Verified from the IPA | The facts above it were read from the IPA. |
-| ✔ Partly verified from the IPA (file list only) | Tweaks and extensions come from the IPA. The IPA's `Info.plist` couldn't be read, so lines marked "(Source says)" come from the Source. |
+| ✔ Partly verified from the IPA (file list only) | Tweaks and the App ID count come from the IPA. The IPA's `Info.plist` couldn't be read, so lines marked "(Source says)" come from the Source. |
 
 A build without either line wasn't checked. Its first line says why:
 
