@@ -141,6 +141,19 @@ test('a list may be checked out with CRLF line ends', () => {
   assert.deepEqual(problems(LISTS.github, '[\r\n  "a/b"\r\n]\r\n'), []);
 });
 
+test('every Telegram channel the Aggregate Repo proxies is on the Telegram Wanted List', async () => {
+  const { sources } = JSON.parse(await read('sources.json'));
+  const proxied = sources.filter((source) => source.match.some((rule) => rule.telegram));
+  assert.equal(proxied.length, 14);
+  const listed = new Set(JSON.parse(await read(LISTS.telegram.file)).map((handle) => handle.toLowerCase()));
+  // A match rule names the folder in fastsign's links, which is not always the handle ("ipa-dark" is t.me/ipa_dark),
+  // so the handle is the one the Source's website links to.
+  for (const { slug, website } of proxied) {
+    const [, handle] = website.match(/^https:\/\/t\.me\/(\w+)$/) ?? [];
+    assert.ok(handle && listed.has(handle.toLowerCase()), `${slug}: ${website} is not in ${LISTS.telegram.file}`);
+  }
+});
+
 test('no code under src/ reads wanted/', async () => {
   const src = new URL('../src/', import.meta.url);
   const files = (await readdir(src, { recursive: true, withFileTypes: true })).filter((file) => file.isFile());

@@ -60,6 +60,7 @@ The listed **Entries** go to cleaning, classification and grouping first, in `re
   - optional `iconFrom`, where the saved icon in `icons/` came from (see *Source icons*)
   - optional `website`; without it, a Telegram **Source** links to `t.me/<handle>` and a GitHub one to its repository
 - **Bootstrap**: a one-time script builds a first `sources.json` from today's data and from the **Source** list on the **Aggregate Repo**'s homepage. That is the 14 Telegram handles plus the repository and host origins with ≥3 **Entries**. A human reviews it.
+- The Telegram **Sources** depend on fastsign's proxy, so their channels are on the **Wanted List** `wanted/telegram.json` (see *Wanted Lists*).
 - **Developer Sources**: an **Entry** that matches no rule but links to an app's own GitHub releases (`github.com/<owner>/<repo>/…`) goes to the **Developer Source** of that GitHub owner. The build makes these; they are not in `sources.json`.
   - one per GitHub owner, compared case-insensitively, whatever the repository
   - `slug`: `github-<owner>`, lowercase, anything not `a–z`/`0–9` turned into `-`. The prefix `github-` is reserved: `sources.json` may not use it.
