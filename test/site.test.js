@@ -24,6 +24,7 @@ test('the report lists what needs attention, escaped', () => {
     entryCount: 10,
     unclassified: 2,
     unknownTrustSlugs: ['gone-source'],
+    unratedSlugs: ['new-channel'],
     sources: [{ apps: 3, unverified: 1 }],
     inspection: { total: 4, done: 3, ok: 2, failed: 1, unreadable: 0, failures: [{ status: 'failed', tries: 1, reason: 'HTTP 404', url: 'https://h/a|b.ipa' }], skippedHosts: [{ host: 'slow.example', notRead: 1, reason: 'HTTP 503' }], stoppedReason: null },
     corrections: { minOSVersion: 2, size: 3, bundleID: 1, version: 0 },
@@ -39,6 +40,7 @@ test('the report lists what needs attention, escaped', () => {
   assert.match(report, /com\.google\.ios\.youtube\.ytkace/);
   assert.match(report, /Broken Icon: iconURL is not a valid URL/);
   assert.match(report, /trust\.json[^\n]*\n\n- gone-source/);
+  assert.match(report, /no Trust Level[^\n]*\n\n- new-channel/);
   assert.match(report, /Minimum iOS: 2 · size: 3 · bundle ID: 1/);
 });
 

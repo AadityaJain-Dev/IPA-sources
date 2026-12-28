@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { loadTrust, TrustError } from '../src/trust.js';
+import { DEVELOPER_DEFAULT, loadTrust, TrustError } from '../src/trust.js';
 
 test('a listed Source gets its Trust Level and reason; Caution must give a reason', () => {
   const trust = loadTrust({
@@ -18,9 +18,16 @@ test('a listed Source gets its Trust Level and reason; Caution must give a reaso
   assert.deepEqual(trust.of('glesign'), { trust: 'caution', trustReason: 'Bundles ads', cautionReason: 'Bundles ads' });
 });
 
-test('a Source that is not listed is standard', () => {
-  const trust = loadTrust({});
-  for (const slug of ['github-utmapp', 'unclassified', 'constructor']) assert.deepEqual(trust.of(slug), { trust: 'standard', trustReason: null, cautionReason: null }, slug);
+test('a Source that is not listed is standard, unless it is a Developer Source', () => {
+  const trust = loadTrust({ 'github-notrifty1': { level: 'unverified', reason: 'Re-hosts paid games' } });
+  for (const [slug, kind] of [['unclassified', 'mixed'], ['constructor', 'telegram'], ['ipavault', undefined]]) {
+    assert.deepEqual(trust.of(slug, kind), { trust: 'standard', trustReason: null, cautionReason: null }, slug);
+  }
+  assert.deepEqual(trust.of('github-utmapp', 'developer'), { ...DEVELOPER_DEFAULT });
+  assert.equal(trust.of('github-utmapp', 'developer').trust, 'verified');
+  assert.deepEqual(trust.of('github-notrifty1', 'developer'), { trust: 'unverified', trustReason: 'Re-hosts paid games', cautionReason: null });
+  assert.equal(trust.rated('github-notrifty1'), true);
+  assert.equal(trust.rated('github-utmapp'), false);
 });
 
 for (const [label, file, message] of [
@@ -46,12 +53,12 @@ test('listed slugs that match no Source are named', () => {
   assert.deepEqual(trust.unknownSlugs(['ipavault', 'unclassified']), ['github-nobody', 'gone']);
 });
 
-test('the committed trust.json lists every Source in sources.json, and nothing else', async () => {
+test('the committed trust.json lists every Source in sources.json, plus only Unclassified and Developer Sources', async () => {
   const read = async (name) => JSON.parse(await readFile(new URL(`../${name}`, import.meta.url), 'utf8'));
   const { sources } = await read('sources.json');
   const file = await read('trust.json');
   const trust = loadTrust(file);
   const slugs = sources.map((s) => s.slug);
   assert.deepEqual(slugs.filter((slug) => !Object.hasOwn(file, slug)), []);
-  assert.deepEqual(trust.unknownSlugs(slugs), []);
+  assert.deepEqual(trust.unknownSlugs(slugs).filter((slug) => slug !== 'unclassified' && !slug.startsWith('github-')), []);
 });

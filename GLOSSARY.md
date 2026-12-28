@@ -45,7 +45,7 @@ Said of an **Entry** whose IPA, or the details file inside it, has not been read
 _Avoid_: not checked, unsafe
 
 **Trust Level**:
-The maintainer's hand-given rating of a **Source**, best first: Verified, Trusted, Standard, Unverified or Caution, with an optional reason (Caution must give one). Never worked out from data. The Unverified level is about the **Source**'s reputation; an **Unverified** **Entry** is about its IPA not being read.
+The rating of a **Source**, best first: Verified, Trusted, Standard, Unverified or Caution, with an optional reason (Caution must give one). The maintainer gives it by hand. A **Developer Source** the maintainer has not rated is Verified, because it is the **Developer**'s own releases; any other unrated **Source** is Standard. Never worked out from what a **Source** publishes. The Unverified level is about the **Source**'s reputation; an **Unverified** **Entry** is about its IPA not being read.
 _Avoid_: popularity, safety score
 
 **App**:

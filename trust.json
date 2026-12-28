@@ -1,119 +1,119 @@
 {
   "apptesters-ipa-repo": {
     "level": "trusted",
-    "reason": "Widely used and recommended on r/sideloaded specifically for its IPA library with no confirmed malware reports; aggregates and re-hosts tweaked IPAs (often mirrored from Blatant's and other Telegram channels) under its own filenames."
+    "reason": "Widely used and recommended on r/sideloaded; large, very active tweaked-IPA library that re-hosts builds on its own GitHub releases; listed on FMHY, no known malware reports."
   },
   "neoncat-og-trollstore-ipas": {
     "level": "trusted",
-    "reason": "Well-maintained GitHub continuation of TrollStore-IPAs; transparently credits original tweak authors and documents unauthorized reposters."
+    "reason": "Copy of TrollStore-IPAs made after its end (Sep 2024); credits tweak authors and lists reposters; listed on FMHY; last release Apr 2026."
   },
   "iosdecrypted": {
     "level": "trusted",
-    "reason": "Consistently recommended on r/sideloaded and curated community source lists for decrypted and tweaked IPAs."
+    "reason": "Recommended on r/sideloaded and listed on FMHY and community channel lists for modded social apps and hard-to-find decrypted apps; very active."
   },
   "swaggyp36000-trollstore-ipas": {
     "level": "caution",
-    "reason": "Historically well-regarded IPA library, but the official GitHub repo was taken down and declared EOL in Sep 2024; remaining mirrors and builds are unmaintained and outdated."
+    "reason": "Once the go-to TrollStore IPA library; its owner declared it end-of-life in Sep 2024 and does not endorse forks. No releases since Sep 2024, so its builds are outdated."
   },
   "sa1y0miii": {
     "level": "unverified",
-    "reason": "Listed on some community Telegram IPA gists, but lacks broad independent IPA safety vetting or Reddit reviews."
+    "reason": "Listed on FMHY and community channel lists of tweaked-app channels; no independent review of its builds found."
   },
   "kamohacks": {
     "level": "trusted",
-    "reason": "No confirmed malware in its IPAs, but repeatedly flagged on r/sideloaded and Neoncat-OG's reposter notice for repackaging modded IPAs from iOSGods and other creators under its own branding without credit, with user reports of broken/unmodded builds."
+    "reason": "One of the largest Telegram IPA channels; reposts mods from iOSGods and others without credit (TrollStore-IPAs reposter list, Aug 2024)."
   },
   "cypwn-ipa-library": {
     "level": "trusted",
-    "reason": "Listed on FMHY and consistently vouched for as malware-free on r/Piracy and r/jailbreak_; piracy-focused aggregator that occasionally reposts without credit."
+    "reason": "Listed on FMHY; named as a reposter in the TrollStore-IPAs notices; no new builds since Jul 2026."
   },
   "tubevault": {
     "level": "trusted",
-    "reason": "Transparent community-curated YouTube IPA repo run by u/ballermc123 on r/YoutubePlusSideloaded; collaborates directly with tweak developers and credits sources."
+    "reason": "YouTube, YouTube Music and Spotify tweak archive run by BallerMC (u/ballermc123), recommended on r/YoutubePlusSideloaded; listed on FMHY."
   },
   "ipavault": {
     "level": "trusted",
-    "reason": "Regularly recommended on r/sideloaded (late 2026) for updated social media tweaks and directly mirrored/credited by trusted community repos like TubeVault on r/YoutubePlusSideloaded."
+    "reason": "Recommended on r/sideloaded and listed on FMHY for modded social apps; TubeVault mirrors its builds with credit. Ships a cracked YouTube Plus (crack by Spy_G)."
   },
   "owo-source": {
     "level": "trusted",
-    "reason": "Transparent GPL-3.0 GitHub IPA repo (OwO-Network/Repo) with strict naming rules for injected plugins and an explicit ban on ad-injected IPAs."
+    "reason": "GPL-3.0 GitHub IPA repo (OwO-Network/Repo) with strict naming rules for injected plugins and a rule against IPAs that advertise a channel; active."
   },
   "ipa-dark": {
     "level": "unverified",
-    "reason": "Russian-language Telegram IPA channel listed on some community gists; limited independent IPA auditing on English sideloading forums."
+    "reason": "Russian-language channel focused on games; listed on FMHY and community channel lists, with no independent review of its builds found."
   },
   "riftysipalibrary": {
     "level": "trusted",
-    "reason": "Frequently recommended on r/sideloaded as a clean Telegram IPA library with no malware reports."
+    "reason": "Recommended on r/sideloaded and listed on FMHY and community channel lists as a tweaked-app library; no malware reports found."
   },
   "tdmbest-ipas": {
     "level": "unverified",
-    "reason": "Small Telegram channel sharing self-compiled/tested IPAs; minimal independent community reviews or safety audits."
+    "reason": "Small channel of game ports made and tested by TDMBest; listed on FMHY, no independent review found. No new builds since Nov 2025."
   },
   "blatants": {
     "level": "trusted",
-    "reason": "Very popular on r/sideloaded, starred on FMHY, and listed on Champagne Wiki, but closed-source Telegram repacks inject channel dylibs and a Lightroom tweak dylib referencing t.me/blatants was flagged in VirusTotal's Nov 2025 AI malware/phishing analysis."
+    "reason": "Very popular on r/sideloaded, starred on FMHY and listed on Champagne Wiki. VirusTotal flagged a Lightroom tweak linking here for stealing Adobe logins (Nov 2025)."
   },
   "scholars-lounge": {
     "level": "trusted",
-    "reason": "Listed on Champagne Wiki and recommended on r/sideloaded for clean tweaked IPAs (e.g., ad-free vanilla Reddit builds)."
+    "reason": "Recommended on r/sideloaded and listed on Champagne Wiki and FMHY for clean tweaked apps such as Reddit, Apollo and YouTube builds."
   },
   "glesign": {
-    "level": "trusted",
-    "reason": "Regularly recommended alongside binnichtaktiv and riftys on r/sideloaded and curated community IPA lists."
+    "level": "standard",
+    "reason": "Russian certificate-signing service whose channel posts game ports and apps; listed on FMHY and community channel lists."
   },
   "wuxu-s-library": {
     "level": "trusted",
-    "reason": "Actively maintained, transparent GitHub AltStore IPA source with frequent updates and strong positive reputation across r/AltStore and r/sideloaded."
+    "reason": "Actively updated GitHub AltStore source (MIT) of emulators, utilities and tweaked apps, recommended on r/AltStore and r/sideloaded and widely listed in source directories."
   },
   "quantum-source": {
     "level": "caution",
-    "reason": "Historically reputable QuarkSources IPA repo, but officially archived read-only by its owner on Jan 16, 2026; hosted IPAs are no longer updated."
+    "reason": "Former QuarkSources aggregator; its owner archived the repo and turned off its update job in Jan 2026, so its apps no longer update."
   },
   "dvntm": {
     "level": "verified",
-    "reason": "Official AltStore repo of dvntm0 (dayanch96), respected first-party developer of YTLite / YouTubePlus tweaks."
+    "reason": "Official AltStore source of Dan's Workshop (dvntm, GitHub dayanch96), author of YouTube Plus (formerly YTLite)."
   },
   "bunduuk": {
-    "level": "unverified",
-    "reason": "Small personal AltStore IPA repo updated only at the owner's convenience; minimal independent community review."
+    "level": "caution",
+    "reason": "Personal AltStore source re-hosting other people's apps, cracked ones included; untouched since Jun 2020, so every build is badly outdated."
   },
   "altstore": {
     "level": "verified",
     "reason": "Official AltStore CDN and first-party app distribution infrastructure."
   },
   "ryuksign": {
-    "level": "trusted",
-    "reason": "Active, well-reviewed IPA repo (source.ryuksign.com) recommended on r/sideloaded in late 2026, notably hosting RyukGram builds including no-plugins variants."
+    "level": "verified",
+    "reason": "The RyukGram developer's own source, linked from the RyukGram README; carries only RyukGram builds, including no-plugins variants. Started Nov 2026."
   },
   "ciesipas": {
     "level": "unverified",
-    "reason": "Small Telegram IPA channel (@VAXMG, who also contributes tweaks to WuXu's Library), but the standalone channel has limited independent forum vetting."
+    "reason": "Channel run by @VAXMG, listed on FMHY and community channel lists; no independent review of its builds found."
   },
   "spyg-vault": {
     "level": "unverified",
-    "reason": "Small Telegram IPA channel (Spy_G's vault) with virtually no independent community vetting on Reddit or sideloading forums."
+    "reason": "Small channel by Spy_G, credited with cracking YouTube Plus's paywall for IPA Vault builds; listed on FMHY, no independent review found."
   },
   "fouad-raheb": {
     "level": "verified",
-    "reason": "Official repository of Fouad Raheb, long-standing first-party iOS tweak developer since 2014 (Watusi, Rocket)."
+    "reason": "Official source of Fouad Raheb, iOS tweak developer since 2014 (Watusi for WhatsApp, Regram for Instagram)."
   },
   "binnichtaktivsipas": {
-    "level": "trusted",
-    "reason": "Listed on Champagne Wiki and consistently cited among the safest Telegram IPA channels on r/sideloaded; maintainer actively engages on Reddit to troubleshoot builds."
+    "level": "standard",
+    "reason": "Listed on Champagne Wiki and FMHY; some of its IPAs added intrusive ads and were pulled (TrollStore-IPAs notice, Sep 2024)."
   },
   "nexsideloading": {
-    "level": "unverified",
-    "reason": "Active GitHub AltStore-format IPA repo (NexSideloading/app-source, hosting NexStore and community IPAs) with no malware reports, but minimal independent IPA vetting on Reddit or FMHY."
+    "level": "standard",
+    "reason": "App source of the NexSideloading project (makers of NexStore, starred on FMHY), mostly re-hosting other projects' sideloading tools and emulators."
   },
   "ramramzz": {
     "level": "unverified",
-    "reason": "Obscure GitHub IPA repository (ramramzz/descfsr) with virtually no public community reviews or independent audits."
+    "reason": "Anonymous GitHub repo (ramramzz/descfsr) publishing IPAs as frequent releases; no community reviews found."
   },
   "randomblock1-altstore": {
     "level": "caution",
-    "reason": "Archived read-only on Jan 27, 2025; last IPA releases date from 2020-2022 and are severely outdated. Same repository as the Randomblock1 Source."
+    "reason": "Archived read-only in Jan 2025; last IPA releases date from 2020-2022 and are severely outdated. Same repository as the Randomblock1 Source."
   },
   "randomblock1": {
     "level": "caution",
@@ -121,7 +121,7 @@
   },
   "compiledipas": {
     "level": "trusted",
-    "reason": "Listed on Champagne Wiki (as Random IPAs), stickied by r/eeveespotifyipa moderators in Dec 2026 as an official EeveeSpotify distribution channel, and recommended on r/sideloaded for updated social/media IPAs."
+    "reason": "Channel of jaydenjcpy, an EeveeSpotifyReincarnated maintainer, recommended on r/sideloaded; listed on Champagne Wiki (as Random IPAs) and FMHY (as Jayden's IPAs)."
   },
   "sidestore-connect": {
     "level": "verified",
@@ -133,11 +133,11 @@
   },
   "hot-tub": {
     "level": "verified",
-    "reason": "Official first-party developer source by c1d3r (distributed via AltStore PAL & Classic); NSFW adult video browser, not malware."
+    "reason": "Official source of c1d3r's Hot Tub, an adult video browser notarized by Apple and sold on AltStore PAL since Feb 2025; NSFW, not malware."
   },
   "madari-media": {
     "level": "verified",
-    "reason": "Official first-party open-source media manager (github.com/madari-media) with transparent CI IPA builds."
+    "reason": "First-party download host of Madari, an open-source media manager (GitHub madari-media); its main website was offline in Dec 2026."
   },
   "libretro": {
     "level": "verified",
@@ -153,10 +153,22 @@
   },
   "crystall1ne": {
     "level": "verified",
-    "reason": "Official PojavLauncher source; explicitly listed in AltStore's official Trusted Sources directory."
+    "reason": "Official source of PojavLauncher's iOS developer, now shipping its successor Angel Aura Amethyst; listed in AltStore's Trusted Sources."
   },
   "melonx": {
     "level": "verified",
-    "reason": "Official first-party MeloNX (iOS Switch emulator) project repository."
+    "reason": "Official MeloNX (iOS Switch emulator) project host; downloads moved from git.ryujinx.app to starforgejo.dev, which melonx.org links."
+  },
+  "unclassified": {
+    "level": "unverified",
+    "reason": "Entries no known Source claims; where they come from is not reviewed."
+  },
+  "github-notrifty1": {
+    "level": "unverified",
+    "reason": "Personal re-host of other developers' paid games (repo riftysrepo, now rifty600); not the developer's own releases."
+  },
+  "github-kosthi": {
+    "level": "standard",
+    "reason": "The GitHub account no longer exists, so who published these releases cannot be checked."
   }
 }

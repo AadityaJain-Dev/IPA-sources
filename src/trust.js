@@ -1,9 +1,14 @@
-// Trust Levels: the maintainer's hand-given rating per Source, from trust.json (never worked out from data).
+// Trust Levels: the maintainer's rating per Source, from trust.json. An unrated Developer Source is Verified (the
+// developer's own releases); any other unrated Source is Standard. Never worked out from what a Source publishes.
 import { TRUST_LEVELS } from './page/logic.js';
 
 export class TrustError extends Error {}
 
 const LEVELS = Object.keys(TRUST_LEVELS);
+/** What an unrated Developer Source gets. */
+export const DEVELOPER_DEFAULT = Object.freeze({ trust: 'verified', trustReason: "The developer's own GitHub releases.", cautionReason: null });
+const STANDARD = Object.freeze({ trust: 'standard', trustReason: null, cautionReason: null });
+
 const isObject = (value) => value !== null && typeof value === 'object' && !Array.isArray(value);
 
 /** Validates the parsed trust.json: { "<slug>": { "level": ..., "reason": ... } }. Any level may give a one-line reason; Caution must. */
@@ -22,7 +27,10 @@ export function loadTrust(file) {
     bySlug.set(slug, { trust: level, trustReason: why, cautionReason: level === 'caution' ? why : null });
   }
   return {
-    of: (slug) => ({ ...(bySlug.get(slug) ?? { trust: 'standard', trustReason: null, cautionReason: null }) }),
+    /** The Trust Level of the Source `slug` of `kind`: its trust.json line, else the default for its kind. */
+    of: (slug, kind) => ({ ...(bySlug.get(slug) ?? (kind === 'developer' ? DEVELOPER_DEFAULT : STANDARD)) }),
+    /** Whether trust.json rates `slug`. */
+    rated: (slug) => bySlug.has(slug),
     /** Listed slugs that are none of `known`, sorted. */
     unknownSlugs(known) {
       const have = new Set(known);
