@@ -5,6 +5,12 @@
     },
     "sources": [
       {
+        "slug": "apptesters",
+        "apps": 2,
+        "entries": 3,
+        "unverified": 0
+      },
+      {
         "slug": "ipavault",
         "apps": 2,
         "entries": 4,
@@ -14,12 +20,6 @@
         "slug": "kamohacks",
         "apps": 1,
         "entries": 2,
-        "unverified": 0
-      },
-      {
-        "slug": "apptesters",
-        "apps": 2,
-        "entries": 3,
         "unverified": 0
       },
       {
