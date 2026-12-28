@@ -281,7 +281,7 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
     const grouped = groupVariants(slug, entries, { facts: store.facts, registry, config, overrides });
     newVariants.push(...grouped.newVariants);
     grouped.unknownLibraries.forEach((name) => unknownLibraries.add(name));
-    const { file, stats, dropped: left, ownIcons, published } = buildSourceFile(source, grouped, { config, facts: store.facts, iconURL: icons.get(slug)?.url, appIcon: appIcons.urlFor, appTint: appIcons.tintFor, passStores });
+    const { file, stats, dropped: left, ownIcons, published } = buildSourceFile(source, grouped, { config, facts: store.facts, iconURL: icons.get(slug)?.url, iconTint: icons.get(slug)?.tint, appIcon: appIcons.urlFor, appTint: appIcons.tintFor, passStores });
     appIcons.publish(ownIcons);
     ownIconApps += ownIcons.length;
     const archived = file.apps.flatMap((app) => app.versions).filter((version) => keptURLs.has(version.downloadURL)).length;

@@ -4,7 +4,7 @@ import { readFile } from 'node:fs/promises';
 import { cleanAggregate } from '../src/aggregate.js';
 import { loadSources, classifyEntries } from '../src/sources.js';
 import { emptyRegistry, groupVariants } from '../src/variants.js';
-import { buildSourceFile, validateApp, factsSummary, saysTrollStoreOnly, cleanURL, storeDate, cleanTint, cleanScreenshots } from '../src/source-file.js';
+import { buildSourceFile, validateApp, validateSourceFile, factsSummary, saysTrollStoreOnly, cleanURL, storeDate, cleanTint, cleanScreenshots } from '../src/source-file.js';
 
 const raw = JSON.parse(await readFile(new URL('./fixtures/repo.json', import.meta.url), 'utf8'));
 const config = {
@@ -317,4 +317,43 @@ test('an app takes the Entry\'s tint unless it is black, else the icon\'s, else 
   assert.equal(tinted('blue', 'dc141e'), 'dc141e');
   assert.equal(tinted('000000', null), '000000');
   assert.equal(tinted(undefined, null), '000000');
+});
+
+// ---- The Source's description and tint ---------------------------------------
+
+const emptySource = (source, options = {}) => buildSourceFile({ slug: 'x', match: [], ...source }, { apps: [] }, { config, facts: new Map(), ...options }).file;
+const ENDING = 'each build checked from its IPA. Updated daily by example.github.io from Alan’s Gigantic Repo and feeds.';
+
+test('the description says what a Telegram Source is, how many apps it has and where they come from', () => {
+  const { file, stats } = build('ipavault');
+  assert.ok(stats.apps > 1);
+  assert.equal(file.description, `Apps from @ipavault, a Telegram channel: ${stats.apps} apps, ${ENDING}`);
+});
+
+test('a Developer Source is described as a developer’s own releases', () => {
+  const file = emptySource({ name: 'osy (utmapp)', kind: 'developer' });
+  assert.equal(file.description, `Apps from osy (utmapp), a developer’s own releases: 0 apps, ${ENDING}`);
+});
+
+test('each kind of Source has its own words', () => {
+  for (const [kind, words] of [['repository', 'a repository'], ['website', 'a website'], ['mixed', 'mixed Sources']]) {
+    assert.ok(emptySource({ name: 'N', kind }).description.startsWith(`Apps from N, ${words}: 0 apps,`), kind);
+  }
+});
+
+test('the Source’s tint is its icon’s, and left out without one', () => {
+  const source = { name: 'N', kind: 'telegram' };
+  assert.equal(emptySource(source, { iconTint: '2f6fde' }).tintColor, '2f6fde');
+  assert.equal('tintColor' in emptySource(source), false);
+  assert.equal('tintColor' in emptySource(source, { iconTint: null }), false);
+  // sources.json's own iconURL is shown instead of ours, so our icon's colour is not used for it.
+  assert.equal('tintColor' in emptySource({ ...source, iconURL: 'https://example.com/i.png' }, { iconTint: '2f6fde' }), false);
+});
+
+test('a Source File’s description and tint are validated', () => {
+  assert.deepEqual(validateSourceFile({ description: 'd' }), []);
+  assert.deepEqual(validateSourceFile({ description: 'd', tintColor: '0f8a7e' }), []);
+  assert.deepEqual(validateSourceFile({ description: ' ' }), ['missing description']);
+  assert.deepEqual(validateSourceFile({ description: 'd', tintColor: '#0f8a7e' }), ['bad tintColor']);
+  assert.deepEqual(validateSourceFile({ description: 'd', tintColor: 'ff0f8a7e' }), ['bad tintColor']);
 });
