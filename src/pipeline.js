@@ -207,16 +207,19 @@ export async function runSeed({ config, stateDir, aggregateFile, fetch = globalT
 }
 
 /**
- * The newest last good read (upstreams.json) of the feeds that list any of `entries`, by the Entry archive's `from`;
- * null when none of `feedSlugs` does.
+ * The newest last good read (upstreams.json) of the inputs that list any of `entries`, by the Entry archive's `from`:
+ * the feeds in `feedSlugs`, and the Aggregate Repo where its last good read still listed the Entry. Null when none does.
  */
 function newestRead(entries, { lines, upstreams, feedSlugs }) {
   let newest = null;
   for (const entry of entries) {
     const url = entry.downloadURL ?? entry.versions?.[0]?.downloadURL;
-    for (const input of Object.keys((url && lines.get(factsKey(url))?.from) || {})) {
-      const date = input.startsWith('feed:') && feedSlugs.has(input.slice(5)) ? upstreams[input]?.lastGoodRead : undefined;
-      if (date && (!newest || date > newest)) newest = date;
+    const line = url && lines.get(factsKey(url));
+    for (const input of Object.keys(line?.from ?? {})) {
+      const date = upstreams[input]?.lastGoodRead;
+      // An Entry the Aggregate Repo dropped keeps it in `from`, with an older `lastSeen`.
+      const counts = input === 'aggregate' ? line.lastSeen >= date : input.startsWith('feed:') && feedSlugs.has(input.slice(5));
+      if (counts && date && (!newest || date > newest)) newest = date;
     }
   }
   return newest;

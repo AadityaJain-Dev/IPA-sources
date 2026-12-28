@@ -10,6 +10,10 @@ Check here before proposing a feature. When a spec or ticket is built or rejecte
 - **Seed merges the publish branch's facts first** (spec and ticket 01), 2026-12-26. `npm run seed` now merges `_state/ipa-facts.jsonl` from `publish` on every run, with a 30 s timeout, and `--no-download` skips it, so a seed never re-reads an IPA that `publish` already has. The behaviour is in [docs/design.md](../docs/design.md) *Local seed run*.
 - **Token monitor** (spec and tickets 01–03), 2026-12-26. An hourly workflow, `token-monitor.yml`, and the `token-check` command log every change of the `<token>` in `fastsign.dev/d/<token>/…` links to `token-log.jsonl` on the `token-log` branch, with a one-byte `GET` on the previous token. The behaviour is in [docs/design.md](../docs/design.md). Deliberately left open, to decide after one or two weeks of log data: whether old tokens stop working, whether a token change should trigger `publish.yml`, and whether stores cache Source Files for longer than the token lives.
 
+## Rejected
+
+- **Matching apps whose bundle ID was changed to the App Store**, 2026-12-28. No ID in an IPA survives every mod. The Aggregate Repo's bundle ID and matching by program name and frameworks would recover about 60 of 1,467 unmatched builds, with some wrong matches. Skipped as too small a gain.
+
 ## Rewritten
 
 - **own-collection, direct-sources, website-scraping and contributed-sources**, 2026-12-22. Written at different times, they repeated one pipeline section three times, designed the Feed **Collector** twice, disagreed on where upstreams are declared, kept old **Entries** two ways and left content decisions open that another had settled. Rewritten into nine specs with small steps, listed in the [roadmap](roadmap.md):
@@ -110,8 +114,9 @@ Tickets deleted once merged; the behaviour is in [docs/design.md](../docs/design
 Tickets deleted once merged; the behaviour is in [docs/design.md](../docs/design.md).
 
 - **collect-step 05** (the last of the spec): a feed that fails or shrinks too far keeps its **Entries** published and the run goes on; each input's last good read is kept in the **Backend**'s `upstreams.json`.
+- **feed-collector 03**: the first feeds are listed: AppTesters, CyPwn, Neoncat-OG and iTorrent, with 338 new IPA URLs. CyPwn answered GitHub's runner with HTTP 403 once; it stays on watch for at least three publish runs. driftywinds is left out, because its entries are mostly in the `ramramzz` Source.
 - **feed-collector 02**: public feeds in `feeds.json` are read, one **Collector** each. A feed gives up on 403, 429 and 503 after about 5 minutes, and `%40` in GitHub release links is read as `@`. No feed is listed yet, and no real feed host has been asked.
-- **contributing 06** (the last of the spec): `index.json` has `lastRead` per **Source**, and the page says "Not updated since" after 14 days. A **Source** also in the **Aggregate Repo** shows its feed's date; the note was not checked in a browser.
+- **contributing 06** (the last of the spec): `index.json` has `lastRead` per **Source**, and the page says "Not updated since" after 14 days. The **Aggregate Repo** counts too, for an **Entry** it still lists (changed 2026-12-28); the note was not checked in a browser.
 
 ## Moved out (2026-12-28)
 

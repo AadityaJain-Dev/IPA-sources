@@ -17,7 +17,7 @@
         "trustReason": null,
         "cautionReason": null,
         "icon": "icons/apptesters.png",
-        "lastRead": null
+        "lastRead": "2026-12-22"
       },
       {
         "slug": "ipavault",
@@ -31,7 +31,7 @@
         "trustReason": null,
         "cautionReason": null,
         "icon": "icons/ipavault.png",
-        "lastRead": null
+        "lastRead": "2026-12-22"
       },
       {
         "slug": "kamohacks",
@@ -45,7 +45,7 @@
         "trustReason": null,
         "cautionReason": null,
         "icon": "icons/kamohacks.png",
-        "lastRead": null
+        "lastRead": "2026-12-22"
       },
       {
         "slug": "tubevault",
@@ -59,7 +59,7 @@
         "trustReason": null,
         "cautionReason": null,
         "icon": "icons/tubevault.png",
-        "lastRead": null
+        "lastRead": "2026-12-22"
       },
       {
         "slug": "github-utmapp",
@@ -73,7 +73,7 @@
         "trustReason": null,
         "cautionReason": null,
         "icon": "icons/github-utmapp.png",
-        "lastRead": null
+        "lastRead": "2026-12-22"
       },
       {
         "slug": "unclassified",
@@ -87,7 +87,7 @@
         "trustReason": null,
         "cautionReason": null,
         "icon": "icons/unclassified.png",
-        "lastRead": null
+        "lastRead": "2026-12-22"
       }
     ]
   },

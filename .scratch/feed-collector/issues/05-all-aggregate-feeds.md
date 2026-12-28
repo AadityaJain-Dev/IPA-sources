@@ -20,3 +20,5 @@ Spec: [../spec.md](../spec.md), *Which feeds*
 - `npm test` passes, including the real `feeds.json` check.
 
 ## Comments
+
+- 2026-12-28: driftywinds is left out (maintainer's decision).

@@ -1,6 +1,6 @@
 # 04: Private feeds from the Backend's bridges.json
 
-Status: ready-for-agent
+Status: needs-info
 Blocked by: 02, private-state/04
 
 Spec: [../spec.md](../spec.md), *Private feeds*
@@ -22,3 +22,5 @@ Test-first.
 - A test that captures the report, the logs and every error string for a run with a failing private feed finds no part of its URL or host.
 
 ## Comments
+
+- 2026-12-28: on hold. The maintainer has no private feed to add yet.
