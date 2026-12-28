@@ -33,3 +33,7 @@ Spec: [../spec.md](../spec.md), *Which feeds*
 ### 2026-12-28: AppTesters URLs are percent-encoded differently
 
 `source:check` found that the AppTesters feed writes `%40` where the published download URLs have `@`, so all 11,098 of its URLs count as never read. The build's **Facts key** would likely treat them as new too and list builds twice (not confirmed). Settle this before adding the feed.
+
+### 2026-12-28: `%40` fixed in `parseFeed`; dates still differ
+
+`parseFeed` now turns `%40` into `@` in GitHub release links. Measured before the fix: 10,824 of AppTesters' 11,100 URLs match `repo.json` that way, 276 are only in the feed. The feed's copy wins, so adding it changes the date (by a day or more) on 478 paired builds and the name on 11. Check those in this step's trial build.

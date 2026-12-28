@@ -38,11 +38,20 @@ function identity(value, max = FEED_LIMITS.id) {
   return text && text.length <= max ? text : undefined;
 }
 
-/** The link as written (the Facts key is made from it), when it starts as `scheme` asks and is a URL. */
+/** The link as written, when it starts as `scheme` asks and is a URL. */
 function link(value, scheme) {
   const url = identity(value, FEED_LIMITS.url);
   return url && scheme.test(url) && URL.canParse(url) ? url : undefined;
 }
+
+/** The path part of a GitHub release download link, up to any query or fragment. */
+const GITHUB_RELEASE = /^(https:\/\/github\.com\/[^/?#]+\/[^/?#]+\/releases\/download\/)([^?#]*)/i;
+
+/**
+ * A download link as the Aggregate Repo writes it, so that one file has one Facts key: in a GitHub release link a feed
+ * may write `%40` for `@` (the AppTesters feed does), and GitHub serves the same file under both.
+ */
+const downloadLink = (value) => link(value, HTTPS)?.replace(GITHUB_RELEASE, (_, start, path) => start + path.replaceAll('%40', '@'));
 
 /** A size in bytes, given as a number or a string of digits. */
 function bytes(value) {
@@ -148,7 +157,7 @@ export function parseFeed(text) {
         skip('version is not an object');
         continue;
       }
-      const downloadURL = link(version.downloadURL, HTTPS);
+      const downloadURL = downloadLink(version.downloadURL);
       if (!downloadURL) skip('no HTTPS downloadURL');
       else if (entries.length >= FEED_LIMITS.entries) skip(`over the limit of ${FEED_LIMITS.entries} versions`);
       else entries.push(entryOf((fields ??= appFields(app)), version, downloadURL));

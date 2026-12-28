@@ -117,6 +117,16 @@ test('a version without an HTTPS downloadURL is skipped and counted', () => {
   assert.deepEqual(result.skipped, [{ reason: 'no HTTPS downloadURL', count: bad.length + 1 }]);
 });
 
+test('%40 becomes @ in the path of a GitHub release download link, and nowhere else', () => {
+  const download = (downloadURL) => parseFeed(feed(app({ downloadURL }))).entries[0].downloadURL;
+  const release = 'https://github.com/o/r/releases/download/v1/';
+
+  assert.equal(download(`${release}A%40b%40c.ipa?x=%40`), `${release}A@b@c.ipa?x=%40`);
+  for (const url of [`${release}A%2540.ipa`, 'https://example.com/o/r/releases/download/v1/A%40.ipa', 'https://github.com/o/r/raw/main/A%40.ipa']) {
+    assert.equal(download(url), url);
+  }
+});
+
 test('a document that is not a feed throws FeedError, without quoting it', () => {
   const documents = ['null', '<!DOCTYPE html><html><body>secret-token</body></html>', '{ "apps": "x" }', '{ "name": "secret-token" }', '[]', '"secret-token"', '5', '', '{ "apps": [] ', `${'['.repeat(200000)}`];
   for (const text of documents) {
