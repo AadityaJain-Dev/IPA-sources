@@ -33,7 +33,7 @@ test('a missing secret stops the run before the Backend checkout', () => {
 
 test('checks the Backend out into ./backend, named only by the secrets', () => {
   const checkout = stepWith(CHECKOUT);
-  assert.match(checkout, /uses: actions\/checkout@v4/);
+  assert.match(checkout, /uses: actions\/checkout@v7/);
   assert.match(checkout, /token: \$\{\{ secrets\.BACKEND_TOKEN \}\}/);
   assert.match(checkout, /path: backend\n/);
   assert.deepEqual(text.match(/^ *repository:.*$/gm).map((line) => line.trim()), ['repository: ${{ secrets.BACKEND_REPO }}']);

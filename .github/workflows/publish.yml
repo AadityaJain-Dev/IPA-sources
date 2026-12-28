@@ -32,10 +32,10 @@ jobs:
           fi
 
       - name: Check out main
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version-file: .nvmrc
 
@@ -60,7 +60,7 @@ jobs:
       # After npm ci and the tests, so the token is not on disk while they run.
       - name: Check out the Backend into ./backend
         id: backend
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: ${{ secrets.BACKEND_REPO }}
           token: ${{ secrets.BACKEND_TOKEN }}
@@ -84,7 +84,7 @@ jobs:
 
       - name: Keep repo.json and the report for 14 days
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: run-${{ github.run_id }}
           path: |
