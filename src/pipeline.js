@@ -261,12 +261,13 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
   const pruned = { ...markAndPrune(store.facts, knownURLs, { now: now().getTime(), pruneAfterDays, archive: factsArchive }), restored, pruneAfterDays };
   store.compact();
 
-  // The App Store's details of each real bundle ID the IPAs hold, kept in the state. Only the genre is published, as a
-  // category. A failed lookup never stops the run.
+  // The App Store's details of each real bundle ID the IPAs hold, kept in the state. Only the genre (as a category)
+  // and the screenshots are published. A failed lookup never stops the run.
   const appStorePath = join(stateDir, APP_STORE_FILE);
   const bundleIDs = knownURLs.map((url) => store.facts.get(url)?.bundleID).filter(Boolean);
   const lookup = await lookUpApps({ records: readPassStore(appStorePath), bundleIDs, config, fetch, clock, now, stopSignal, hardSignal, log });
   if (lookup.records.size) writePassStore(appStorePath, lookup.records);
+  const storeScreenshots = new Map([...lookup.records].filter(([, record]) => record.status === 'ok').map(([bundleID, record]) => [bundleID, record.screenshotUrls]));
   if (stopSignal?.aborted) return { interrupted: true, inspection };
 
   // What is published: every listed Entry, and each one only the archive has while its IPA is not unreadable.
@@ -309,7 +310,7 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
     const grouped = groupVariants(slug, entries, { facts: store.facts, registry, config, overrides });
     newVariants.push(...grouped.newVariants);
     grouped.unknownLibraries.forEach((name) => unknownLibraries.add(name));
-    const { file, stats, dropped: left, ownIcons, published, unknownCategories: unknown } = buildSourceFile(source, grouped, { config, facts: store.facts, iconURL: icons.get(slug)?.url, iconTint: icons.get(slug)?.tint, appIcon: appIcons.urlFor, appTint: appIcons.tintFor, passStores, genres });
+    const { file, stats, dropped: left, ownIcons, published, unknownCategories: unknown } = buildSourceFile(source, grouped, { config, facts: store.facts, iconURL: icons.get(slug)?.url, iconTint: icons.get(slug)?.tint, appIcon: appIcons.urlFor, appTint: appIcons.tintFor, passStores, genres, storeScreenshots });
     for (const value of unknown) unknownCategories.set(value, (unknownCategories.get(value) ?? 0) + 1);
     appIcons.publish(ownIcons);
     ownIconApps += ownIcons.length;

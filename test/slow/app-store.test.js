@@ -1,9 +1,10 @@
-// The App Store lookup inside a whole build: what it keeps in the state, and that it changes nothing published.
+// The App Store lookup inside a whole build: what it keeps in the state, and what of it is published.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, mkdtempSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
+import { validateApp } from '../../src/source-file.js';
 import { validateConfig } from '../../src/config.js';
 import { runBuild } from '../../src/pipeline.js';
 import { readPassStore } from '../../src/pass-store.js';
@@ -36,7 +37,7 @@ function network(lookup) {
   return Object.assign(fetch, { asked });
 }
 
-const build = (out, fetch) => runBuild({ config, out, sourcesFile, fetch, clock: fakeClock(), now: () => new Date('2026-12-28T03:00:00Z') });
+const build = (out, fetch, options) => runBuild({ ...options, config, out, sourcesFile, fetch, clock: fakeClock(), now: () => new Date('2026-12-28T03:00:00Z') });
 const sourceFiles = (out) => readdirSync(join(out, 'site', 'sources')).sort().map((name) => [name, readFileSync(join(out, 'site', 'sources', name), 'utf8')]);
 
 test('the build records what the App Store says about the IPA\'s bundle ID, and publishes only the category', async () => {
@@ -49,6 +50,26 @@ test('the build records what the App Store says about the IPA\'s bundle ID, and 
   for (const [name, text] of sourceFiles(out)) assert.ok(!text.includes('FromTheStore'), name);
   const apps = sourceFiles(out).flatMap(([, text]) => JSON.parse(text).apps);
   assert.deepEqual(apps.map((app) => app.category), ['utilities']);
+});
+
+test('the App Store\'s iPhone screenshots are published, never iPad ones, and none for an app the store lacks', async () => {
+  const out = temp();
+  const results = [{ trackId: 1, bundleId: 'com.utmapp.UTM', screenshotUrls: ['https://a/s.png', 'nope'], ipadScreenshotUrls: ['https://a/pad.png'] }];
+  await build(out, network(() => new Response(JSON.stringify({ results }))));
+  const apps = () => sourceFiles(out).flatMap(([, text]) => JSON.parse(text).apps);
+  const expected = { iphone: ['https://a/s.png'] };
+  assert.deepEqual(apps()[0].screenshots, expected);
+  assert.deepEqual(apps()[0].screenshotURLs, expected.iphone);
+  assert.deepEqual(validateApp(apps()[0]), []);
+
+  // A later run that reads no IPA still has them, from the state.
+  await build(out, network(() => new Response('{"results":[]}')), { budget: 0 });
+  assert.deepEqual(apps()[0].screenshots, expected);
+
+  const none = temp();
+  await build(none, network(() => new Response('{"results":[]}')));
+  assert.equal(readPassStore(join(none, '_state', 'app-store.jsonl')).get('com.utmapp.UTM').status, 'missing');
+  for (const [name, text] of sourceFiles(none)) assert.ok(!text.includes('screenshot'), name);
 });
 
 test('a run whose every lookup fails still publishes the same files, and says so', async () => {

@@ -72,6 +72,15 @@ export function cleanScreenshots(entry) {
   return result;
 }
 
+/**
+ * The App Store record's iPhone screenshots, at most 10, for an Entry that has none. The record is untrusted. iPad ones
+ * are never taken: without their sizes AltStore rejects the whole source.
+ */
+function appStoreScreenshots(urls) {
+  const iphone = (Array.isArray(urls) ? urls : []).map(cleanURL).filter(Boolean).slice(0, 10);
+  return cleanScreenshots({ screenshots: iphone });
+}
+
 /** Problems with already-cleaned screenshots (a last guard; see cleanScreenshots). */
 function screenshotProblems(app) {
   const problems = [];
@@ -280,7 +289,9 @@ function appFor(variant, context) {
   app.tintColor = (chosen !== '000000' && chosen) || (verified && context.appTint(verified.bundleID, fingerprint)) || '000000';
   const { category, unknown } = categoryFor(variant, entry, context.genres);
   if (category) app.category = category;
-  Object.assign(app, cleanScreenshots(entry));
+  const own = cleanScreenshots(entry);
+  // The real bundle ID only, from the IPA facts: an unverified app gets none.
+  Object.assign(app, Object.keys(own).length ? own : appStoreScreenshots(context.storeScreenshots.get(newest.build.facts?.bundleID)));
   app.versions = versions;
   const latest = versions[0];
   Object.assign(app, {
@@ -402,15 +413,15 @@ export function validateSourceFile(file) {
 
 /**
  * Builds a Source File. `grouped` comes from groupVariants, `iconURL` and `iconTint` from publishIcons, `appIcon(bundleID,
- * fingerprintKey)` gives the address of the stored icon or null, `appTint` its tint or null, `passStores` is what factsSummary takes, and `genres` maps a real bundle ID to its App
- * Store genre (category.js). Returns
+ * fingerprintKey)` gives the address of the stored icon or null, `appTint` its tint or null, `passStores` is what factsSummary takes, `genres` maps a real
+ * bundle ID to its App Store genre (category.js) and `storeScreenshots` to its App Store record's iPhone screenshot URLs. Returns
  * { file, stats, dropped, ownIcons, published, unknownCategories }. `dropped` lists apps and versions left out by validation, for the
  * report; `ownIcons` the `[bundleID, fingerprintKey]` of each app published with the stored icon; `published` each
  * app's `{ bundleIdentifier, fingerprint }`, the Fingerprint key null when the Variant is unverified; `unknownCategories` the Entry
  * `category` of each published app that needed it and could not be mapped.
  */
-export function buildSourceFile(source, grouped, { config, facts, iconURL: sourceIcon, iconTint = null, appIcon = () => null, appTint = () => null, passStores = {}, genres = new Map() }) {
-  const context = { source, facts, appIcon, appTint, passStores, genres, ignoredLibraries: config.ignoredLibraries ?? [], host: new URL(config.baseURL).host };
+export function buildSourceFile(source, grouped, { config, facts, iconURL: sourceIcon, iconTint = null, appIcon = () => null, appTint = () => null, passStores = {}, genres = new Map(), storeScreenshots = new Map() }) {
+  const context = { source, facts, appIcon, appTint, passStores, genres, storeScreenshots, ignoredLibraries: config.ignoredLibraries ?? [], host: new URL(config.baseURL).host };
   const items = [];
   const dropped = [];
   for (const appGroup of grouped.apps) {

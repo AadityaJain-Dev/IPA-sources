@@ -430,7 +430,7 @@ Re-running the same command resumes: URLs already `ok`, and `unreadable` ones no
 
 ## App Store lookup
 
-The daily build (not `seed`) asks Apple's public lookup API about the real bundle IDs in the facts of every IPA it knows ([ADR-0006](adr/0006-app-store-lookup.md), `app-store.js`), never a derived **Variant ID** or the JSON's ID. Only the genre is published so far, as a `category` (see *Source File format*). An ID that is not letters, digits, `.`, `_` and `-` (at most 255) is not asked.
+The daily build (not `seed`) asks Apple's public lookup API about the real bundle IDs in the facts of every IPA it knows ([ADR-0006](adr/0006-app-store-lookup.md), `app-store.js`), never a derived **Variant ID** or the JSON's ID. Of the answers, a **Source File** uses only the genre, as a `category`, and the screenshots (see *Source File format*). An ID that is not letters, digits, `.`, `_` and `-` (at most 255) is not asked.
 
 - **Due**: every bundle ID with no record, at once; and a record 30 days (`appStore.recheckAfterDays`) after `checkedAt`, oldest first, at most a thirtieth of all records per run (at least `appStore.minRechecksPerRun`, 200).
 - **Requests**: `https://itunes.apple.com/lookup` with up to 100 comma-separated IDs (Apple answered `502` to every request with 200 bundle IDs, and took 150) (`appStore.idsPerRequest`). An app found before is asked by `id=` (its `trackId`) in the storefront it was found in. The others are asked by `bundleId=`, matched whatever the case, in `us`, then for what is still missing in `cn`, `jp` and `kr`.
@@ -528,7 +528,7 @@ Each app (**Variant**):
 
   A genre is mapped by its number, else (with no number) by its English name; an unknown number is `other`, game subgenres 7001 to 7019 are `games`, and an unknown name with no number is no genre
 - `tintColor`: six hex digits without `#`, on every app. It is the newest **Entry**'s, unless that is missing, unusable or `000000` (which the **Aggregate Repo** writes for every app). Three digits are widened (`f80` → `ff8800`); eight are left out, because AltStore reads them as ARGB and Feather as RGBA. Else it is the `tint` of the stored icon (see *App icons pass*) of the **Variant**'s newest verified build, also when the app shows the **Source**'s own icon. Else `000000`
-- `screenshots` and `screenshotURLs`: from the newest **Entry**, rewritten into one shape (see [store-compatibility.md](store-compatibility.md)):
+- `screenshots` and `screenshotURLs`: from the newest **Entry**, rewritten into one shape (see [store-compatibility.md](store-compatibility.md)). When the **Entry** has none that can be used, they are Apple's: the `screenshotUrls` of the found **App Store** record (see *App Store lookup*) of the newest version's real bundle ID, from its IPA facts, at most 10, as iPhone screenshots only. An unverified app gets none. They show the App Store app, not the tweaked build:
   - `screenshots` is `{ iphone: [...], ipad: [...] }`. Each item is a URL, or `{ imageURL, width, height }` when both sizes are whole numbers from 1 to 32767 (AltStore reads them as Int16).
   - an iPad screenshot without a size is left out: AltStore and SideStore reject the whole source for one
   - `screenshotURLs` lists the iPhone URLs (Feather and Ksign show only this field). It is the **Entry**'s own `screenshotURLs` when it has no iPhone `screenshots`

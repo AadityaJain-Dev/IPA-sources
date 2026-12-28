@@ -2,7 +2,7 @@
 
 Status: ready-for-agent
 
-Raised by the maintainer on 2026-12-28, after the re-read found an `iTunesMetadata.plist` in only 1 of 16,569 IPAs. Vocabulary: [GLOSSARY.md](../../GLOSSARY.md). Nothing in a **Source File** uses this data yet: it is collected now so it is there when a feature needs it ([source-categories](../source-categories/spec.md), [website-features](../website-features/spec.md)).
+Raised by the maintainer on 2026-12-28, after the re-read found an `iTunesMetadata.plist` in only 1 of 16,569 IPAs. Vocabulary: [GLOSSARY.md](../../GLOSSARY.md). A **Source File** uses only the screenshots so far; the rest is collected so it is there when a feature needs it ([source-categories](../source-categories/spec.md), [website-features](../website-features/spec.md)).
 
 ## Goal
 
@@ -48,7 +48,7 @@ The daily run asks Apple's public lookup API about the real bundle IDs we know, 
 | # | Ticket | Blocked by | Status |
 | --- | --- | --- | --- |
 | 01 | The App Store lookup step ([ADR-0006](../../docs/adr/0006-app-store-lookup.md)) | nothing | done |
-| 02 | [App Store screenshots in Source Files](issues/02-screenshots.md) | 01 | ready-for-agent |
+| 02 | App Store screenshots in Source Files | 01 | done |
 
 ## Not in scope
 
