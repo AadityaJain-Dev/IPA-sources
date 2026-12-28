@@ -123,7 +123,7 @@ test('a failing feed leaves the run green: its Entries stay published, and its r
   const unchanged = {
     id: 'feed:bridge',
     collect: async ({ archive, state }) => {
-      assert.deepEqual(state, { http: { etag: '"1"' } });
+      assert.deepEqual(state, { http: { etag: '"1"' }, lastGoodRead: '2026-12-01' });
       relisted = [...archive.lines.values()].filter((line) => 'feed:bridge' in line.from).map((line) => line.entry);
       return [{ input: 'feed:bridge', entries: relisted, notModified: true }];
     },

@@ -209,6 +209,9 @@ function noAnswerError(error, { timeoutMs, label }) {
   return new ConnectionError((label === undefined && error?.message) || 'connection failed');
 }
 
+/** HTTPS without a login: fetch refuses a URL with one, which would read as a host that does not answer. */
+const askable = (url) => url.protocol === 'https:' && !url.username && !url.password;
+
 /**
  * Makes `get(url, { maxBytes, maxHops, headers, label })`, a limitedFetch that keeps the host rules. It takes the
  * options of createHostRules, or `rules` to share with IPA inspection (hostState, checkInternet and log are then
@@ -216,7 +219,7 @@ function noAnswerError(error, { timeoutMs, label }) {
  *
  * `get` resolves to { response, url, data } for every answer but 403, 429 and 503, which pause the host before it
  * is asked again. It throws HostTroubleError when the host cannot be used (skipped, unreachable, no internet) and
- * FileError for a URL it cannot ask. Only HTTPS is asked, redirects included. `label` stands for the URL and host
+ * FileError for a URL it cannot ask. Only HTTPS without a login is asked, redirects included. `label` stands for the URL and host
  * in every log line and error, for feeds whose address is private.
  */
 export function createPoliteFetch({ fetch = globalThis.fetch, config, hostState, clock = realClock, checkInternet, log, rules = createHostRules({ config, hostState, clock, checkInternet, log }) }) {
@@ -242,7 +245,7 @@ export function createPoliteFetch({ fetch = globalThis.fetch, config, hostState,
   return async function get(address, { maxBytes, maxHops = 5, headers, label } = {}) {
     if (!(maxBytes >= 0)) throw new TypeError('get needs maxBytes');
     const name = label ?? String(address);
-    if (!URL.canParse(address) || new URL(address).protocol !== 'https:') throw new FileError(`${name}: not an HTTPS URL`);
+    if (!URL.canParse(address) || !askable(new URL(address))) throw new FileError(`${name}: not an HTTPS URL`);
     const sent = { ...Object.fromEntries(new Headers(headers)), 'user-agent': userAgent };
 
     for (;;) {
@@ -281,7 +284,7 @@ export function createPoliteFetch({ fetch = globalThis.fetch, config, hostState,
             fetch,
             headers: sent,
             signal: () => AbortSignal.timeout(timeoutMs),
-            follow: (next) => next.protocol === 'https:',
+            follow: askable,
             maxHops,
             maxBytes,
             before,

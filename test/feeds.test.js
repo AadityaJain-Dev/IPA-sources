@@ -202,3 +202,11 @@ test('the real feeds.json passes', async () => {
   const feeds = await loadFeeds(new URL('../feeds.json', import.meta.url), { sources: real, aggregateURL });
   assert.ok(Array.isArray(feeds));
 });
+
+test('loadFeeds refuses a URL with a login in it, without echoing it', async () => {
+  for (const url of ['https://user:secretword@a.example/apps.json', 'https://secretword@a.example/apps.json']) {
+    const message = await refusal(`{\n  "a-feed": "${url}"\n}`);
+    assert.match(message, /line 2.*"a-feed".*without a login/);
+    assert.doesNotMatch(message, /secretword/);
+  }
+});

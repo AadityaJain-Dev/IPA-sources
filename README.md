@@ -85,7 +85,7 @@ The vocabulary is in [GLOSSARY.md](GLOSSARY.md). The reasons behind the big deci
 | `sources.json` | Source mapping, maintained by hand: slug, name, kind, matching rules |
 | `variant-overrides.json` | Manual merges and splits of [Variants](docs/design.md#variants), maintained by hand |
 | `trust.json` | Trust Level per Source, maintained by hand: `trusted`, `standard` (also when not listed) or `caution` with a one-line reason |
-| `feeds.json` | AltStore feeds added by pull request: Source slug → feed URL, or `"private"`. Not read by the build yet ([rules](docs/design.md#feeds)) |
+| `feeds.json` | AltStore feeds added by pull request: Source slug → feed URL, or `"private"`. Private feeds are not read yet ([rules](docs/design.md#feeds)) |
 | `wanted/` | Wanted Lists: GitHub repositories, Telegram channels and websites that have no feed yet. Never fetched ([format](docs/design.md#wanted-lists)) |
 | `icons/` | Saved Source pictures, `<slug>.png` or `.jpg`. The build downloads Developer Sources' GitHub avatars itself; a Source without a picture gets a generated tile. Each saved file's origin is in `sources.json` (`iconFrom`) |
 | `src/`, `test/` | Code and tests (`npm test`; the slow ones are in `test/slow/`, `npm run test:all` runs everything). The index page is in `src/page/` |

@@ -7,8 +7,6 @@ body:
         A feed is one line in `feeds.json`. To open the pull request yourself, follow [Adding a feed](https://github.com/AadityaJain-Dev/IPA-sources/blob/main/CONTRIBUTING.md#adding-a-feed).
 
         **Never paste a private feed's URL here: issues are public.** Email it to the maintainer instead, at the address on their GitHub profile.
-
-        Feeds are not read yet, so nothing appears on the site until that is built.
   - type: input
     id: feed-url
     attributes:

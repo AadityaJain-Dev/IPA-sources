@@ -98,6 +98,10 @@ export function renderReport(run) {
       lines.push(`  - ${escapeMarkdown(input.replace(/^feed:/, ''))}: ${escapeMarkdown(error)} (last good read ${escapeMarkdown(lastGoodRead ?? 'never')})`);
     }
   }
+  if (run.skippedVersions?.length) {
+    const feeds = run.skippedVersions.map(({ input, skipped }) => `${escapeMarkdown(input.replace(/^feed:/, ''))}: ${skipped.map((s) => `${escapeMarkdown(s.reason)} ${s.count}`).join(', ')}`);
+    lines.push(`- Skipped versions in feeds: ${feeds.join('; ')}`);
+  }
   if (run.emptyFeeds?.length) lines.push(`- Feeds with no Entries: ${run.emptyFeeds.map(escapeMarkdown).join(', ')}`);
   if (run.unknownFeeds?.length) lines.push(`- Entries of feeds no longer in feeds.json (now Unclassified): ${run.unknownFeeds.map(([slug, n]) => `${escapeMarkdown(slug)} ${n}`).join(', ')}`);
   if (run.developerSources) {
