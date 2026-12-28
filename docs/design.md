@@ -498,6 +498,8 @@ Top level:
 - `name`: the **Source** name
 - `identifier`: `<identifierPrefix>.<slug>`. It must be unique per file: Feather and BariStore treat a repeated `identifier` as the same source.
 - `subtitle`: the kind of **Source**, for example "Telegram channel"
+- `description`: written by the build, never by hand: "Apps from <name>, <kind>: <n> apps, each build checked from its IPA. Updated daily by <host of baseURL> from Alan’s Gigantic Repo and feeds." `<n>` counts the file's published apps; `<kind>` is "a Telegram channel", "a repository", "a website", "a developer’s own releases" or "mixed Sources" (**Unclassified**)
+- `tintColor`: six hex digits from the published **Source Icon**: a PNG's colour, worked out as for app icons (`src/tint.js`), or a generated tile's own background. Left out for a JPEG (it is not decoded), for a PNG that cannot be read, and when `sources.json` sets its own `iconURL`
 - `sourceURL`: `<baseURL>/sources/<slug>.json`
 - `iconURL`: `sources.json`'s `iconURL` if set, otherwise the **Source**'s published icon (see *Source icons*)
 - `website`: the **Source**'s homepage or channel link if known
@@ -539,6 +541,7 @@ AltStore, SideStore and Feather fail the **entire** source if any one app is inv
 - each version needs a string `version`, a `date` as `YYYY-MM-DD` or `YYYY-MM-DDTHH:MM:SS` with `Z` or `±HH:MM` (no fractional seconds), a valid `downloadURL` and an integer `size`
 - `minOSVersion` must be a string
 - `tintColor`, when present, must be six hex digits
+- the file's own `description` must be a non-empty string and its `tintColor`, when present, six hex digits. The build makes both, so a failure stops the build
 - `screenshotURLs`, when present, must be URLs; `screenshots`, when present, must be `{ iphone, ipad }`, with a size on every iPad screenshot
 - no `marketplaceID`
 - at least one version

@@ -1,6 +1,6 @@
 # Store fields: tint colours and Source descriptions
 
-Status: ready-for-agent
+Status: done
 
 Written 2026-12-28, after comparing our **Source Files** with the JSON BariStore publishes for its own apps. Vocabulary: [GLOSSARY.md](../../GLOSSARY.md). How Stores read these fields: [docs/store-compatibility.md](../../docs/store-compatibility.md), *Dates, colours and screenshots*.
 
@@ -24,6 +24,6 @@ Written 2026-12-28, after comparing our **Source Files** with the JSON BariStore
 | # | Ticket | Blocked by | Status |
 | --- | --- | --- | --- |
 | 01 | An app's tint from its icon | nothing | done |
-| 02 | [A Source's description and tint](issues/02-source-description-tint.md) | 01, done (shares the colour code) | ready-for-agent |
+| 02 | A Source's description and tint | 01, done (shares the colour code) | done |
 
 Breaking for users: none. Both fill fields that are empty or always black.

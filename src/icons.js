@@ -1,8 +1,9 @@
 // Source icons (spec "Source icons"): a saved picture from icons/, a Developer Source's cached avatar, or a generated
 // tile with the Source's initial.
-import { copyFileSync, existsSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { extname, join } from 'node:path';
 import { crc32, deflateSync } from 'node:zlib';
+import { tintOf } from './tint.js';
 
 const SIZE = 256;
 const EXTENSIONS = ['png', 'jpg'];
@@ -83,9 +84,12 @@ function chunk(type, data) {
   return out;
 }
 
+/** A tile's background colour, picked from the slug. White text can be read on each. */
+const tileColour = (slug) => COLOURS[crc32(Buffer.from(slug)) % COLOURS.length];
+
 /** A 256 x 256 PNG: the name's initial in white on a colour picked from the slug. */
 export function tilePNG(name, slug) {
-  const colour = COLOURS[crc32(Buffer.from(slug)) % COLOURS.length];
+  const colour = tileColour(slug);
   const background = [1, 3, 5].map((i) => parseInt(colour.slice(i, i + 2), 16));
   const lines = segments(initialOf(name));
   const scale = SIZE * 0.09; // pixels per grid unit: the 6-high glyph fills a bit over half the tile
@@ -119,7 +123,8 @@ export function tilePNG(name, slug) {
 /**
  * Writes one icon per Source into `<site>/icons/`, replacing what was there: `<iconsDir>/<slug>.png|jpg`
  * when saved, else the file `avatars` holds for the slug, otherwise a tile. Returns a map of slug to
- * { url, path }: the published URL, and the path relative to the site root.
+ * { url, path, tint }: the published URL, the path relative to the site root, and six hex digits for the icon's colour
+ * (null for a JPEG, which is not decoded).
  */
 export function publishIcons(sources, { iconsDir, site, baseURL, avatars = new Map() }) {
   const out = join(site, 'icons');
@@ -133,7 +138,8 @@ export function publishIcons(sources, { iconsDir, site, baseURL, avatars = new M
     if (from) copyFileSync(from, join(out, file));
     else writeFileSync(join(out, file), tilePNG(source.name, slug));
     const path = `icons/${file}`;
-    published.set(slug, { url: `${baseURL}/${path}`, path });
+    const tint = from ? (extname(file) === '.png' ? tintOf(readFileSync(from)) : null) : tileColour(slug).slice(1);
+    published.set(slug, { url: `${baseURL}/${path}`, path, tint });
   }
   return published;
 }
