@@ -25,6 +25,13 @@
     "extensionTypes": { "maxPerRun": 500 },
     "appIcons": { "maxPerRun": 200 }
   },
+  "appStore": {
+    "delayMs": 3500,
+    "retryAfterSeconds": 30,
+    "idsPerRequest": 200,
+    "recheckAfterDays": 30,
+    "minRechecksPerRun": 200
+  },
   "hostBackoff": {
     "maxWaitMinutes": 30,
     "giveUpAfterMinutes": 60,

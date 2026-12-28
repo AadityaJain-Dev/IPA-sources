@@ -2,7 +2,7 @@
 
 Status: ready-for-agent
 
-Step 02 (the website) is on hold (roadmap decision 23). Step 01 waits for [app-store-lookup 01](../app-store-lookup/issues/01-lookup-step.md): the re-read found an `iTunesMetadata.plist` in only 1 of 16,569 IPAs, so genres come from Apple's lookup API instead (decided 2026-12-28).
+Step 02 (the website) is on hold (roadmap decision 23). Step 01 waits for [app-store-lookup 01](../app-store-lookup/spec.md): the re-read found an `iTunesMetadata.plist` in only 1 of 16,569 IPAs, so genres come from Apple's lookup API instead (decided 2026-12-28).
 
 Written 2026-12-27. Part of the [roadmap](../roadmap.md). Vocabulary: [GLOSSARY.md](../../GLOSSARY.md). How each Store reads `category`: [docs/store-compatibility.md](../../docs/store-compatibility.md), "`category` and `appPermissions` across Stores".
 

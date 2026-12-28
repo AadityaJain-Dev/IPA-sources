@@ -33,6 +33,7 @@ It must work in every common **Store**: AltStore, SideStore, Feather, Ksign, Bar
    - Drop the top-level `news` (a cert-seller ad).
    - Drop **Entries** whose **Download Origin** is in `excludedOrigins` (see *Sources*).
 5. **Inspect IPAs** that have no saved facts yet, within this run's budget, then run the **passes** over what they hold (see *IPA inspection*). This covers every **Entry** the build knows: today's, and every archived one not from an excluded origin, `unreadable` ones included.
+   Then **look up** the real bundle IDs of those facts in the App Store (see *App Store lookup*).
 6. **Classify** each published **Entry** into a **Source** by its **Download Origin** (see *Sources*). The classification is not stored, so a new rule can move an archived **Entry** too.
 7. **Group** each **Source**'s **Entries** into **Apps** (by real bundle ID), then into **Variants** (by **Fingerprint**), and give each **Variant** its **Variant ID** (see *Variants*).
 8. **Build** each **Source File** (see *Source File format*), plus `index.json`, `index.html` and the run report.
@@ -396,6 +397,19 @@ Re-running the same command resumes: URLs already `ok`, and `unreadable` ones no
   - a **Backend** with no `variants.json`: it has not been filled from `publish` yet, or `BACKEND_REPO` names another repository
 - No seed command writes this repository or its `publish` branch.
 
+## App Store lookup
+
+The daily build (not `seed`) asks Apple's public lookup API about the real bundle IDs in the facts of every IPA it knows ([ADR-0006](adr/0006-app-store-lookup.md), `app-store.js`), never a derived **Variant ID** or the JSON's ID. Nothing published uses the answers yet. An ID that is not letters, digits, `.`, `_` and `-` (at most 255) is not asked.
+
+- **Due**: every bundle ID with no record, at once; and a record 30 days (`appStore.recheckAfterDays`) after `checkedAt`, oldest first, at most a thirtieth of all records per run (at least `appStore.minRechecksPerRun`, 200).
+- **Requests**: `https://itunes.apple.com/lookup` with up to 200 comma-separated IDs (`appStore.idsPerRequest`). An app found before is asked by `id=` (its `trackId`) in the storefront it was found in. The others are asked by `bundleId=`, matched whatever the case, in `us`, then for what is still missing in `cn`, `jp` and `kr`.
+- **Politeness**: one at a time, 3.5 s apart (`appStore.delayMs`). A failed one (no answer, another status than 2xx, over 20 MB, not JSON, no `results` list) is retried once after 30 s (`appStore.retryAfterSeconds`). If it fails again its records stay as they were and are due next run; after a second 403, 429 or 503 nothing more is asked in that run. A lookup never fails the run.
+- **Records** (`app-store.jsonl`, one line per bundle ID, sorted):
+  - found: `{ key, status: "ok", checkedAt, firstFoundAt, storefront }` and, of the answer, only `trackId`, `trackName`, `artistName`, `artistId`, `sellerName`, `primaryGenreId`, `primaryGenreName`, `genreIds`, `version`, `minimumOsVersion`, `releaseDate`, `currentVersionReleaseDate`, `price`, `currency`, `averageUserRating`, `userRatingCount`, `contentAdvisoryRating`, `trackViewUrl`, `description` and `screenshotUrls` (iPhone only), each with its type and length checked
+  - found before and no longer returned: the same record with its last facts and `missingSince`, which goes when it comes back
+  - found nowhere: `{ key, status: "missing", checkedAt }`, only after all four storefronts answered
+- The run report has one line: requests made, bundle IDs found and missing, requests failed and why.
+
 ## Variants
 
 ### App
@@ -618,6 +632,7 @@ The **Backend** is a private repository, on its `main` branch ([ADR-0005](adr/00
   - `settings-bundles.jsonl`: the setting names of each distinct **Settings Bundle** (see *Settings bundles pass*)
   - `extension-types.json`: what each app extension is (see *Extension types*)
   - `app-icons.json` and `app-icons/`: one record per bundle ID and **Fingerprint**, and the converted icons, named `<crc32>-<size>.png` (see *App icons pass*)
+- `app-store.jsonl`: what the App Store says about each real bundle ID (see *App Store lookup*)
 
 Nothing from it goes into a public output: the run summary and artifact keep counts, URLs and names, never state records.
 
@@ -699,6 +714,7 @@ Two settings are kept out of it, in the environment or `.env`: `BACKEND_REPO`, w
 - `minEntryRatio`
 - `stripDescriptionPatterns`
 - `ipaReads`: `maxPerRun`, `concurrency` per host plus a default, `delayMs`, `timeoutMs`, `maxTries` (3), `recheckAfterDays` (7), `pruneAfterDays` (30)
+- `appStore`: `delayMs` (3500), `retryAfterSeconds` (30), `idsPerRequest` (200), `recheckAfterDays` (30), `minRechecksPerRun` (200)
 - `hostBackoff`: `maxWaitMinutes`, `giveUpAfterMinutes`, `unreachableAfterTries` (3), `recheckAfterDays` (7)
 - `offline`
 - `excludedOrigins`
@@ -748,6 +764,7 @@ Two settings are kept out of it, in the environment or `.env`: `BACKEND_REPO`, w
   - the index page (its HTML, and filtering, sorting and the URL hash)
   - IPA inspector with backoff (network behind an injectable fetch); its queue loop (`runByHost`) also runs the passes
   - the pass runner (`passes.js`) and the pass stores (`pass-store.js`), tested with a fake pass
+  - the App Store lookup (`app-store.js`, see *App Store lookup*), tested with a fake lookup API
   - the Tweak files pass (`tweak-files.js`; see *Tweak files pass*)
   - the settings bundles pass (`settings-pass.js`)
   - the extension types pass (`extension-pass.js`, see *Extension types*), tested with the real runner over small IPAs
@@ -768,6 +785,7 @@ Two settings are kept out of it, in the environment or `.env`: `BACKEND_REPO`, w
   | `avatars/` | `ours`, file by file | neither |
   | `bridges.json` | `theirs`: edited by hand on the remote, never committed by a push | download only |
   | a pass's store | `newer`: union by key; for one both writers changed, an `ok` record wins over a failure, otherwise the newer `checkedAt` | download and upload |
+  | `app-store.jsonl` | `newer`, as a pass's store: a found app (`ok`) wins over a `missing` record | download and upload |
   | a pass's folder | `follows`, file by file: with two differing copies, the one whose record in the index (naming it in `file`) `newer` would keep | download and upload |
 
 - Tests run against a small hand-made `repo.json` fixture plus tiny zip, plist and Mach-O fixtures. Together they cover:

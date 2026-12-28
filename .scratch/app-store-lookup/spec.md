@@ -47,7 +47,7 @@ The daily run asks Apple's public lookup API about the real bundle IDs we know, 
 
 | # | Ticket | Blocked by | Status |
 | --- | --- | --- | --- |
-| 01 | [The App Store lookup step](issues/01-lookup-step.md) | nothing | ready-for-agent |
+| 01 | The App Store lookup step ([ADR-0006](../../docs/adr/0006-app-store-lookup.md)) | nothing | done |
 | 02 | [App Store screenshots in Source Files](issues/02-screenshots.md) | 01 | ready-for-agent |
 
 ## Not in scope

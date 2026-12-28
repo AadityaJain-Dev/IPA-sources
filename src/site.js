@@ -97,6 +97,11 @@ export function renderReport(run) {
     lines.push(`- Developer Sources: ${total}${added.length ? `, new this run: ${added.map(escapeMarkdown).join(', ')}` : ''}`);
   }
   if (run.repoSizeBytes !== undefined) lines.push(`- Publish folder size: ${(run.repoSizeBytes / 1e6).toFixed(1)} MB`);
+  if (run.appStore) {
+    const { requests, found, missing, failed, failures } = run.appStore;
+    const why = failures.length ? ` (${failures.map(escapeMarkdown).join(', ')})` : '';
+    lines.push(`- App Store lookup: ${requests} requests, ${found} found, ${missing} missing, ${failed} failed${why}`);
+  }
   lines.push('');
   lines.push('## IPA reads', '');
   lines.push(`- Read this run: ${i.done ?? 0} of ${i.total ?? 0} (ok ${i.ok ?? 0}, failed ${i.failed ?? 0}, unreadable ${i.unreadable ?? 0})`);
