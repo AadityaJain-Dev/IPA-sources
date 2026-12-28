@@ -50,7 +50,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: dev.voxel.game\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nVoxel is a native Minecraft Java Edition client for iOS built on Rust with Metal graphics, running without JIT or a jailbreak. It supports two game versions, 26.3 and 1.12.2 (Beta), plus skins, shaders and resource packs from Modrinth, touch controls, gamepad and gyro support, and online play with friends.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/Voxel.png",
       "icon": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/Voxel.png",
-      "tintColor": "000000",
+      "tintColor": "0c936f",
       "versions": [
         {
           "version": "0.17.1",

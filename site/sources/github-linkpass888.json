@@ -50,7 +50,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.carcanvas.wq\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUses hotd0g and worse_query, iOS exploits that can read and change other apps' files.\n\nCarCanvas lets you replace the CarPlay wallpaper with your own photos, keeping a backup of the original cache so you can restore it later. It requires iOS 16.0 through 27.3 RC, and later versions are not blocked.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarCanvas/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarCanvas/icon.webp",
-      "tintColor": "000000",
+      "tintColor": "1a2943",
       "versions": [
         {
           "version": "3.0.4",

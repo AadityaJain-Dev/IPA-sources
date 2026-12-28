@@ -50,7 +50,7 @@
       "localizedDescription": "• Tweaks: dark, masterSideloadFix\n• Bundle ID: llc.itdev.incy\n• iOS 15.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nINCY is a client for adding and managing VPN subscriptions, letting you connect to your servers from iPhone, iPad, and Mac. It is not available in the Russian App Store, so installing it requires a developer certificate.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipa-dark/1921.png",
       "icon": "https://fastsign.dev/tg-icon/ipa-dark/1921.png",
-      "tintColor": "000000",
+      "tintColor": "04391b",
       "versions": [
         {
           "version": "2.8.0",
@@ -89,7 +89,7 @@
       "localizedDescription": "• Tweaks: Beegram, BeegramNSE, dark, masterSideloadFix\n• Bundle ID: com.burbn.instagram\n• iOS 16.0 or later · iPad, iPhone · uses 9 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInstagram with the Beegram mod, adding anonymous story, message and live viewing, silent DM screenshots, saving deleted and disappearing content, call recording and voice changing. Hold the Home icon or tap the Beegram icon on the Home tab to open its settings.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipa-dark/1920.png",
       "icon": "https://fastsign.dev/tg-icon/ipa-dark/1920.png",
-      "tintColor": "000000",
+      "tintColor": "b19204",
       "versions": [
         {
           "version": "458.0.0",
@@ -119,7 +119,7 @@
       "localizedDescription": "• Tweaks: WGold, dark, masterSideloadFix\n• Bundle ID: net.whatsapp.WhatsApp\n• iOS 15.5 or later · iPhone, iPad · uses 11 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified WhatsApp build with WGold, adding ghost mode with excluded contacts, hidden status views, ghost forwarding without the forwarded label, and custom app icons. Open WGold from the Profile tab to reach its settings.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipa-dark/1919.png",
       "icon": "https://fastsign.dev/tg-icon/ipa-dark/1919.png",
-      "tintColor": "000000",
+      "tintColor": "b29101",
       "versions": [
         {
           "version": "26.49.74",
@@ -269,7 +269,7 @@
       "localizedDescription": "• Tweaks: libHomescapes\n• Bundle ID: com.playrix.gardenscapes-sweethome\n• iOS 13.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA match-3 puzzle game where you renovate a grand mansion and fill it with cozy decor. This build adds unlimited moves, lives and boosters, plus a seasonal pass unlock that appears after you tap Buy, exit the pass area and return.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipa-dark/1910.png",
       "icon": "https://fastsign.dev/tg-icon/ipa-dark/1910.png",
-      "tintColor": "000000",
+      "tintColor": "6f0b34",
       "versions": [
         {
           "version": "9.3.601",

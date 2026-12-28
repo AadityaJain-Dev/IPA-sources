@@ -20,7 +20,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.thatcube.Plozz.selfbuild\n• iOS 18.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPlozz is a media player that streams from Jellyfin, Plex, Emby, network shares and IPTV, with offline downloads for watching without a connection.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/brandomoore/Plozz/a140add87707af0b5af87db3037ada3e6d989677/App/PlozziOS/Assets.xcassets/AppIcon.appiconset/PlozzAppIcon.png",
       "icon": "https://raw.githubusercontent.com/brandomoore/Plozz/a140add87707af0b5af87db3037ada3e6d989677/App/PlozziOS/Assets.xcassets/AppIcon.appiconset/PlozzAppIcon.png",
-      "tintColor": "000000",
+      "tintColor": "a989bb",
       "versions": [
         {
           "version": "2026.12.23",

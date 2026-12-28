@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T09:30:04.255Z",
+  "generatedAt": "2026-12-28T10:00:58.253Z",
   "aggregate": {
     "entries": 16606
   },
@@ -10,7 +10,7 @@
       "kind": "repository",
       "url": "https://ipa-sources.aadityajain.dev/sources/apptesters-ipa-repo.json",
       "apps": 1111,
-      "entries": 10822,
+      "entries": 10823,
       "unverified": 11,
       "trust": "trusted",
       "trustReason": "Widely used and recommended on r/sideloaded specifically for its IPA library with no confirmed malware reports; aggregates and re-hosts tweaked IPAs (often mirrored from Blatant's and other Telegram channels) under its own filenames.",

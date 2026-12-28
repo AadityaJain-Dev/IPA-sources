@@ -20,7 +20,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: dev.clq.Cosmos-Music-Player\n• iOS 18.5 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCosmos is a music player for audio files stored locally on your device or in iCloud Drive. It plays your own library without needing a streaming subscription.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/clquwu/Cosmos-Music-Player/ed780306c657af9b7f2f858a5b73ea3085ceb205/Cosmos%20Music%20Player/Assets.xcassets/AppIcon.appiconset/output-onlinepngtools%282%29.png",
       "icon": "https://raw.githubusercontent.com/clquwu/Cosmos-Music-Player/ed780306c657af9b7f2f858a5b73ea3085ceb205/Cosmos%20Music%20Player/Assets.xcassets/AppIcon.appiconset/output-onlinepngtools%282%29.png",
-      "tintColor": "000000",
+      "tintColor": "140437",
       "versions": [
         {
           "version": "1.3.2",

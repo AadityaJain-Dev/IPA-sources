@@ -20,7 +20,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.local.STV\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\ni短剧 is a cross-platform video and reading framework for iOS and iPadOS that ships with no built-in sources. You add your own content through plugins, TVBox configs, local novels, and Telegram channel imports, then watch video, read comics, or listen to novels.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/icon.webp",
-      "tintColor": "000000",
+      "tintColor": "f9526c",
       "versions": [
         {
           "version": "1.0.38",

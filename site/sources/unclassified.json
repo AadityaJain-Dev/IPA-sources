@@ -247,7 +247,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: app.teledark\n• iOS 15.0 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTeledark is a modified Telegram client adding ghost mode for unseen messages and stories, deleted message saving, disappearing photo and story downloads, voice changing, translation, call recording and restricted channel access. Mod settings live under Settings, then Teledark Settings.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipastar/159.png",
       "icon": "https://fastsign.dev/tg-icon/ipastar/159.png",
-      "tintColor": "000000",
+      "tintColor": "949494",
       "versions": [
         {
           "version": "13.5",

@@ -20,7 +20,7 @@
       "localizedDescription": "• Tweaks: DontEatMyContent, YTABConfig, YTLite, YTVideoOverlay, YouGroupSettings, YouPiP, YouQuality, YouTubeDislikesReturn\n• Bundle ID: com.google.ios.youtube\n• iOS 14.0 or later · iPad, iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA tweaked YouTube build adding video, audio and thumbnail downloads, SponsorBlock, feed cleanup, tab reordering, OLED mode and player gestures, plus Picture in Picture, a quality button, dislike counts and notch-safe video. YouTube Plus settings live inside YouTube's settings screen.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/icon.png",
       "icon": "https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/icon.png",
-      "tintColor": "000000",
+      "tintColor": "ff0033",
       "versions": [
         {
           "version": "19.20.2",

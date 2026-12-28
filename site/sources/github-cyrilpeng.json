@@ -20,7 +20,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.github.cyrilpeng.veneranext\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nVeneraNext is a cross-platform comic reader built with Flutter that handles local comic files, WebDAV libraries, and third-party online comic sources. It runs on iOS alongside Android, Windows, Linux, and macOS.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/icon.webp",
-      "tintColor": "000000",
+      "tintColor": "16547a",
       "versions": [
         {
           "version": "1.21.0",

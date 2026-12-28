@@ -20,7 +20,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.mori.downloader\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMori saves videos, photos and audio from TikTok, Instagram, YouTube, X, Spotify, Apple Music, Pinterest, Facebook, Reddit and more, all on-device. It adds stream sniffing, audio extraction, image conversion and PDF compression, with no accounts, ads or tracking.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mori/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mori/icon.webp",
-      "tintColor": "000000",
+      "tintColor": "949494",
       "versions": [
         {
           "version": "4.10.0",

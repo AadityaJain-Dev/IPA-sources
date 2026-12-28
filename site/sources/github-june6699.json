@@ -20,7 +20,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.xycz.simple-live\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSimple Live is an open source live streaming aggregator that pulls streams and chat from Huya, Douyu, Bilibili, Douyin and Kuaishou, plus built-in public IPTV sources. It adds follows, tags, watch history, chat keyword filters, and config import/export with sync over LAN or WebDAV.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/June6699/dart_simple_live/8ba46dd3a254e8cd7854b52abba9ca27691eebce/simple_live_app/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "icon": "https://raw.githubusercontent.com/June6699/dart_simple_live/8ba46dd3a254e8cd7854b52abba9ca27691eebce/simple_live_app/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
-      "tintColor": "000000",
+      "tintColor": "229ddd",
       "versions": [
         {
           "version": "1.13.5",

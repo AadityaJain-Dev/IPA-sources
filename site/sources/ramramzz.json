@@ -50,7 +50,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: DontEatMyContent, VolumeBoostYT, YTABConfig, YTKACE, YTweaks, YouGroupSettings, YouSlider, libcolorpicker\n• Bundle ID: com.google.ios.youtube\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modded YouTube build with YTKACE at its core, adding ad blocking, downloads, background audio, Picture in Picture, SponsorBlock and Return YouTube Dislike. It also bundles notch fixes, volume boost, custom slider colours, A/B test toggles and extra fullscreen options.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/YTLitePlus/YTLitePlus-Altstore/main/Youtube_logo-512.png",
       "icon": "https://raw.githubusercontent.com/YTLitePlus/YTLitePlus-Altstore/main/Youtube_logo-512.png",
-      "tintColor": "000000",
+      "tintColor": "ff0033",
       "versions": [
         {
           "version": "21.51.1",

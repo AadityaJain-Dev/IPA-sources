@@ -20,7 +20,7 @@
       "localizedDescription": "• Tweaks: BHTwitter, CallessKit, libbhFLEX\n• Bundle ID: com.atebits.Tweetie2\n• iOS 15.4 or later · iPhone, iPad · uses 6 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified X (Twitter) build that restores classic Twitter branding and adds BHTwitter extras like video downloads, ad removal, premium features, themes and custom tab bar options. To open the NeoFreeBird settings, hold the Twitter/X icon at the top of the main feed.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NeoFreeBird/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NeoFreeBird/icon.webp",
-      "tintColor": "000000",
+      "tintColor": "1c1c1c",
       "versions": [
         {
           "version": "12.53",

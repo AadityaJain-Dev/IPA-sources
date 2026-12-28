@@ -20,7 +20,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.liuyu.aether.aether\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAether is a visual novel player that runs your own games from several engines, including Ren'Py, TyranoScript and Flash.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/AetherKiri/Aether/1263e7b3cb1bdfbc078869cc2fecb73e7fdf8f75/apps/flutter_app/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "icon": "https://raw.githubusercontent.com/AetherKiri/Aether/1263e7b3cb1bdfbc078869cc2fecb73e7fdf8f75/apps/flutter_app/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "tintColor": "000000",
+      "tintColor": "939498",
       "versions": [
         {
           "version": "1.2.7",

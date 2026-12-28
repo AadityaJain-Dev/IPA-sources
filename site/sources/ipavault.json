@@ -1520,7 +1520,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: BHTwitter, CallessKit, libbhFLEX\n• Bundle ID: com.atebits.Tweetie2\n• iOS 15.4 or later · iPhone, iPad · uses 6 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified X (Twitter) build that restores classic Twitter branding and adds BHTwitter extras like video downloads, ad removal, premium features, themes and custom tab bar options. To open the NeoFreeBird settings, hold the Twitter/X icon at the top of the main feed.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/2122.png",
       "icon": "https://fastsign.dev/tg-icon/ipavault/2122.png",
-      "tintColor": "000000",
+      "tintColor": "1c1c1c",
       "versions": [
         {
           "version": "12.55",
@@ -1586,7 +1586,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: BHTwitter, CallessKit, Twitter DL v1.3, libbhFLEX\n• Bundle ID: com.atebits.Tweetie2\n• iOS 15.4 or later · iPhone, iPad · uses 6 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified build of X that bundles BHTwitter for ad removal, video downloads, Twitter Blue features, themes and custom tab bar options. To reach the NeoFreeBird settings, press and hold the app icon at the top of the screen.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/2123.png",
       "icon": "https://fastsign.dev/tg-icon/ipavault/2123.png",
-      "tintColor": "000000",
+      "tintColor": "1c1c1c",
       "versions": [
         {
           "version": "12.55",
@@ -1625,7 +1625,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: SPKSideloadFix, Sparkle, libFLEX\n• Bundle ID: com.burbn.instagram\n• iOS 15.0 or later · iPad, iPhone · uses 10 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInstagram with Sparkle adds photo, video and audio downloads, custom app icons and fonts, plus ad and suggested content hiding. Needs a paid certificate.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/2114.png",
       "icon": "https://fastsign.dev/tg-icon/ipavault/2114.png",
-      "tintColor": "000000",
+      "tintColor": "f102af",
       "versions": [
         {
           "version": "460.0.0",
@@ -1673,7 +1673,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: SPKSideloadFix, Sparkle, libFLEX\n• Bundle ID: com.burbn.instagram\n• iOS 15.0 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified Instagram build with Sparkle, adding photo, video and audio downloads, custom app icons and fonts, plus ad and suggested content hiding. Works with a free certificate too.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/2115.png",
       "icon": "https://fastsign.dev/tg-icon/ipavault/2115.png",
-      "tintColor": "000000",
+      "tintColor": "f102af",
       "versions": [
         {
           "version": "460.0.0",
@@ -1721,7 +1721,7 @@
       "localizedDescription": "• Tweaks: PathRedirect, YTMACE\n• Bundle ID: com.google.ios.youtubemusic\n• iOS 17.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nYouTube Music with YTMACE, which adds song, album and playlist downloads, ad and Premium prompt blocking, background play and Picture in Picture, plus SponsorBlock and Return YouTube Dislike. To save a download, open it from the Downloads tab, press and hold the track, then tap Share. Needs a paid certificate.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/2110.png",
       "icon": "https://fastsign.dev/tg-icon/ipavault/2110.png",
-      "tintColor": "000000",
+      "tintColor": "ff0033",
       "versions": [
         {
           "version": "9.51.1",
@@ -1787,7 +1787,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: PathRedirect, YTMACE\n• Bundle ID: com.google.ios.youtubemusic\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nYouTube Music with YTMACE, which adds song, album and playlist downloads, ad and Premium prompt blocking, background play and Picture in Picture, plus SponsorBlock and Return YouTube Dislike. To save a download, open it from the Downloads tab, press and hold the track, then tap Share.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/2113.png",
       "icon": "https://fastsign.dev/tg-icon/ipavault/2113.png",
-      "tintColor": "000000",
+      "tintColor": "ff0033",
       "versions": [
         {
           "version": "9.51.1",
@@ -1835,7 +1835,7 @@
       "localizedDescription": "• Tweaks: MoesReddit, RedditSideloadFix\n• Bundle ID: com.reddit.Reddit\n• iOS 16.0 or later · iPhone, iPad · uses 8 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRedditFilter adds feed filters to Reddit, letting you hide promoted and recommended posts, NSFW content, spoilers, and AI boxes, plus block keywords and subreddits. Open its settings by pressing and holding anywhere with three fingers for a couple of seconds.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/2119.png",
       "icon": "https://fastsign.dev/tg-icon/ipavault/2119.png",
-      "tintColor": "000000",
+      "tintColor": "ff4500",
       "versions": [
         {
           "version": "2026.50.0",
@@ -1865,7 +1865,7 @@
       "localizedDescription": "• Tweaks: MessengerPlus\n• Bundle ID: com.facebook.Messenger\n• iOS 15.1 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified build of Messenger that blocks ads and suppresses read receipts and story view notifications. It is known to have bugs including call problems and crashes, and it offers no customizable settings.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/2080.png",
       "icon": "https://fastsign.dev/tg-icon/ipavault/2080.png",
-      "tintColor": "000000",
+      "tintColor": "0866ff",
       "versions": [
         {
           "version": "592.0.0",
@@ -1904,7 +1904,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.goldenshq.goldennuggetmobile\n• iOS 26.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUses hotd0g, an iOS exploit that can read and change other apps' files.\n\nGoldenNugget is a device customization tool that lets you set animated wallpapers and disable background daemons. On Windows or Linux, install the required dependencies first before using it.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/2068.png",
       "icon": "https://fastsign.dev/tg-icon/ipavault/2068.png",
-      "tintColor": "000000",
+      "tintColor": "ae931a",
       "versions": [
         {
           "version": "10.1",
@@ -1934,7 +1934,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: Lead\n• Bundle ID: com.seastar.turrit\n• iOS 15.0 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTurrit is a Telegram-based messenger focused on privacy and control. This build adds the Lead tweak, which brings ghost mode with per-chat exceptions, kept deleted messages and edit history, saved restricted media, and ad removal. To enable Lead, open Turrit Settings and press and hold About Turrit.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/2087.png",
       "icon": "https://fastsign.dev/tg-icon/ipavault/2087.png",
-      "tintColor": "000000",
+      "tintColor": "068afe",
       "versions": [
         {
           "version": "1.6.4",
@@ -1973,7 +1973,7 @@
       "localizedDescription": "• Tweaks: Infinitok\n• Bundle ID: com.zhiliaoapp.musically\n• iOS 14.0 or later · iPhone, iPad · uses 11 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA TikTok build with Infinitok, adding watermark-free downloads for videos, photos and music, a media vault, anonymous story viewing, ghost mode and feed options. Infinitok settings live under Settings and Privacy in the Account section, and a clean install is recommended if the app crashes.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/2073.png",
       "icon": "https://fastsign.dev/tg-icon/ipavault/2073.png",
-      "tintColor": "000000",
+      "tintColor": "fd2a54",
       "versions": [
         {
           "version": "48.3.0",
@@ -2021,7 +2021,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: GTok\n• Bundle ID: com.zhiliaoapp.musically\n• iOS 15.0 or later · iPhone, iPad · uses 11 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nThis TikTok build adds GTok, which lets you download videos, audio and covers without a watermark, plus faster feed scrolling and auto-expanded comments. To reach its options, open your profile, tap the menu icon, then Settings and Privacy, and gtok settings appears at the top.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/2074.png",
       "icon": "https://fastsign.dev/tg-icon/ipavault/2074.png",
-      "tintColor": "000000",
+      "tintColor": "fd2a54",
       "versions": [
         {
           "version": "48.3.0",
@@ -2060,7 +2060,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: FLEXing, ___RXTikTok, libFLEX\n• Bundle ID: com.zhiliaoapp.musically\n• iOS 15.0 or later · iPhone, iPad · uses 11 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRXTikTok is an all-in-one modification for TikTok that requires a license key. It adds media downloads, ad blocking, anonymous story viewing, region switching, and options to hide parts of the interface, with settings found under Settings and Privacy in your profile.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/2075.png",
       "icon": "https://fastsign.dev/tg-icon/ipavault/2075.png",
-      "tintColor": "000000",
+      "tintColor": "fd2a54",
       "versions": [
         {
           "version": "48.3.0",
@@ -2099,7 +2099,7 @@
       "localizedDescription": "• Tweaks: RenovateAIPatch\n• Bundle ID: app.renovateai\n• iOS 16.4 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRenovate AI lets you redesign rooms and spaces from photos, generating new looks for interiors and exteriors. This build unlocks the Pro features, so you can use the full set of design tools without a subscription.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/2028.png",
       "icon": "https://fastsign.dev/tg-icon/ipavault/2028.png",
-      "tintColor": "000000",
+      "tintColor": "09a1cb",
       "versions": [
         {
           "version": "5.9.0",
@@ -2138,7 +2138,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: ThreadSaver, sideloadFixerLol\n• Bundle ID: com.burbn.barcelona\n• iOS 16.3 or later · iPad, iPhone · uses 6 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nThreads with ThreadSaver, which blocks ads and lets you download photos and videos from a post's three-dot menu.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/2045.png",
       "icon": "https://fastsign.dev/tg-icon/ipavault/2045.png",
-      "tintColor": "000000",
+      "tintColor": "444444",
       "versions": [
         {
           "version": "460.0.0",
@@ -2177,7 +2177,7 @@
       "localizedDescription": "• Tweaks: YTABConfig, YTLite, YTVideoOverlay, YouGroupSettings, YouPiP, YouQuality, YouTubeDislikesReturn\n• Bundle ID: com.google.ios.youtube\n• iOS 17.0 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified YouTube build that adds downloads for video, audio and thumbnails, SponsorBlock, OLED mode, feed cleanup and tab reordering, plus dislike counts, native Picture in Picture and a quick quality button on the player. Tweak options live in a grouped Tweaks section inside YouTube's settings.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/2058.png",
       "icon": "https://fastsign.dev/tg-icon/ipavault/2058.png",
-      "tintColor": "000000",
+      "tintColor": "ff0033",
       "versions": [
         {
           "version": "21.51.1",
@@ -2243,7 +2243,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: YTABConfig, YTKACE\n• Bundle ID: com.google.ios.youtube\n• iOS 17.0 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nYTKACE is a free YouTube enhancer that blocks video, feed and Shorts ads, adds downloads for videos, Shorts and playlists, and enables background audio and Picture in Picture. It also includes SponsorBlock, Return YouTube Dislike, and a YTABConfig settings page for toggling YouTube's hidden A/B test flags.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/2063.png",
       "icon": "https://fastsign.dev/tg-icon/ipavault/2063.png",
-      "tintColor": "000000",
+      "tintColor": "ff0033",
       "versions": [
         {
           "version": "21.51.1",
@@ -2273,7 +2273,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: DontEatMyContent, LowContrastMode, MaxTubeSections, NoYTMPremium, VolumeBoostYT 1.0.0, YTABConfig, YTGIFBar, YTLite, YTLocalQueue 1.1.0, YTUHD 1.13.4, YTVideoOverlay, YTweaks, YouChooseQuality, YouGetCaption, YouGroupSettings, YouPiP, YouQuality, YouSpeed, YouTubeDislikesReturn\n• Bundle ID: com.google.ios.youtube\n• iOS 17.0 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified YouTube build that adds downloads, ad-free background playback, SponsorBlock, layout and player controls, dislike counts, and a volume boost up to 2000%. It also keeps video clear of the notch or Dynamic Island and bundles extra tweaks like PiP, speed controls, and caption copying.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/2062.png",
       "icon": "https://fastsign.dev/tg-icon/ipavault/2062.png",
-      "tintColor": "000000",
+      "tintColor": "ff0033",
       "versions": [
         {
           "version": "21.51.1",
@@ -2339,7 +2339,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: DontEatMyContent, LowContrastMode, MaxTubeSections, NoYTMPremium, YTABConfig, YTGIFBar, YTLite, YTLocalQueue 1.1.0, YTUHD 1.13.4, YTVideoOverlay, YTweaks, YouChooseQuality, YouGetCaption, YouGroupSettings, YouPiP, YouQuality, YouSpeed, YouTubeDislikesReturn\n• Bundle ID: com.google.ios.youtube\n• iOS 14.0 or later · iPad, iPhone · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nThis YouTube build bundles YouTube Plus with MaxTube, adding downloads, ad blocking, background playback, SponsorBlock, Return YouTube Dislike counts, Picture in Picture, and default quality controls. YouTube Plus settings live under your profile icon, then the gear icon, then YouTube Plus.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/2036.png",
       "icon": "https://fastsign.dev/tg-icon/ipavault/2036.png",
-      "tintColor": "000000",
+      "tintColor": "ff0000",
       "versions": [
         {
           "version": "19.20.2",
@@ -2378,7 +2378,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: Lead\n• Bundle ID: xyz.nextalone.nagram\n• iOS 15.0 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNagram is a Telegram client with extra localization and efficiency settings. This build adds Lead, giving ghost mode with per-chat exceptions, kept deleted messages and edit history, saved restricted media, and ad removal. Enable it by holding Ask a Question in Telegram Settings.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/2010.png",
       "icon": "https://fastsign.dev/tg-icon/ipavault/2010.png",
-      "tintColor": "000000",
+      "tintColor": "018eff",
       "versions": [
         {
           "version": "13.5",

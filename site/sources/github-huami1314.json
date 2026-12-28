@@ -50,7 +50,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.huami.gestultx\n• iOS 26.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUses hotd0g and worse_query, iOS exploits that can read and change other apps' files.\n\nGestaltX is a MobileGestalt editor for iOS 27 that lets you change region codes and sales regions, apply device presets, back up your current values, and edit fields directly. It needs iOS 27 for on-device MobileGestalt access, and re-signing requires a shared App Group.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GestaltX/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GestaltX/icon.webp",
-      "tintColor": "000000",
+      "tintColor": "97948d",
       "versions": [
         {
           "version": "1.2.4",
@@ -80,7 +80,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.huami.facet\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUses hotd0g, an iOS exploit that can read and change other apps' files.\n\nFacet is an iOS customization utility that lets you change Apple Wallet card artwork, app icons and badges, status bar overrides, Camera switches, call-recording tones, and Control Center widgets. It also supports system tweaks and Shortcuts, and requires iOS 16 or later.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Facet/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Facet/icon.webp",
-      "tintColor": "000000",
+      "tintColor": "97948e",
       "versions": [
         {
           "version": "0.2.6",

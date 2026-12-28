@@ -149,7 +149,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: app.vesper\n• iOS 27.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nVesper is a native iOS content hub that brings movie and TV discovery, Stremio add-ons, and playback together on iPhone and iPad. Find something to watch, save titles for later, and pick up where you left off. For Dolby Vision and HDR playback, choose AVPlayer.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/93075.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/93075.png",
-      "tintColor": "000000",
+      "tintColor": "373636",
       "versions": [
         {
           "version": "0.7",
@@ -188,7 +188,7 @@
       "localizedDescription": "• Tweaks: BHTwitter, CallessKit, libbhFLEX\n• Bundle ID: com.atebits.Tweetie2\n• iOS 15.4 or later · iPhone, iPad · uses 6 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified X (Twitter) build that restores classic Twitter branding and adds BHTwitter extras like video downloads, ad removal, premium features, themes and custom tab bar options. To open the NeoFreeBird settings, hold the Twitter/X icon at the top of the main feed.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/93021.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/93021.png",
-      "tintColor": "000000",
+      "tintColor": "1c1c1c",
       "versions": [
         {
           "version": "12.54.1",
@@ -323,7 +323,7 @@
       "localizedDescription": "• Tweaks: DontEatMyContent, LowContrastMode, VolumeBoostYT, YTABConfig, YTLite, YTUHD, YTVideoOverlay, YTweaks, YouChooseQuality, YouGetCaption, YouGroupSettings, YouPiP, YouQuality, YouTubeDislikesReturn\n• Bundle ID: com.google.ios.youtube\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nYouTubePlus is a tweaked build of YouTube that adds Return YouTube Dislike counts, native Picture in Picture, a player quality button, automatic quality selection, caption viewing and copying, and volume boost up to 2000% via an edge swipe. It also keeps videos clear of the notch or Dynamic Island and requires iOS 17 or later.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/92800.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/92800.png",
-      "tintColor": "000000",
+      "tintColor": "ff0033",
       "versions": [
         {
           "version": "21.51.1",

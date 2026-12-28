@@ -20,7 +20,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: me.ssus.gestaltedit1\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUses hotd0g and worse_query, iOS exploits that can read and change other apps' files.\n\nGestaltEdit lets you edit iOS MobileGestalt settings directly on your device to change feature flags, with built-in backup and restore so you can revert changes.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/frs0n/GestaltEdit/d624aa15609fe20698cc6bf72bc83f9c68b8d7f0/docs/icon.png",
       "icon": "https://raw.githubusercontent.com/frs0n/GestaltEdit/d624aa15609fe20698cc6bf72bc83f9c68b8d7f0/docs/icon.png",
-      "tintColor": "000000",
+      "tintColor": "748ef9",
       "versions": [
         {
           "version": "3.0.4",
