@@ -136,39 +136,44 @@ test('a failing feed leaves the run green: its Entries stay published, and its r
   assert.doesNotMatch(third.report, /Failed inputs/);
 });
 
-test('index.json and the page say since when a Source\'s feeds could not be read', async () => {
+test('index.json and the page say since when a Source\'s inputs could not be read', async () => {
   const out = temp();
   const aggregateFile = join(temp(), 'repo.json');
   const url = (host, name) => `https://${host}/${name}.ipa`;
   const item = (host, name) => ({ name, bundleIdentifier: `com.example.${name}`, version: '1.0', versionDate: '2026-12-01', downloadURL: url(host, name), size: 1, iconURL: `https://${host}/icon.png` });
   const listed = { broken: item('broken.example', 'broken'), same: item('same.example', 'same'), dead: item('shared.example', 'dead'), live: item('shared.example', 'live') };
   const own = item('own.example', 'own');
-  writeFileSync(aggregateFile, JSON.stringify({ apps: [own] }));
-  const fetch = fakeFetch(Object.fromEntries([...Object.values(listed), own].map((entry) => [entry.downloadURL, makeIpa({ bundleID: entry.bundleIdentifier, version: '1.0', build: '1' })])));
+  // Listed by its feed and by the Aggregate Repo.
+  const both = item('both.example', 'both');
+  writeFileSync(aggregateFile, JSON.stringify({ apps: [own, both] }));
+  const fetch = fakeFetch(Object.fromEntries([...Object.values(listed), own, both].map((entry) => [entry.downloadURL, makeIpa({ bundleID: entry.bundleIdentifier, version: '1.0', build: '1' })])));
   const feed = (slug, entry, result = {}) => ({ id: `feed:${slug}`, collect: async () => [{ input: `feed:${slug}`, entries: [entry], ...result }] });
   const failing = (slug) => ({ id: `feed:${slug}`, collect: async () => { throw new Error('HTTP 500'); } });
   const host = (slug, name) => ({ slug, name: slug, kind: 'website', match: [{ host: name }] });
   const options = {
     config, out, aggregateFile, fetch, clock: fakeClock(), iconsDir: temp(),
-    sourcesFile: { sources: [host('own', 'own.example'), host('shared', 'shared.example')] },
-    feeds: ['broken', 'dead', 'live', 'same'].map((slug) => ({ slug, private: true })),
+    sourcesFile: { sources: [host('both', 'both.example'), host('own', 'own.example'), host('shared', 'shared.example')] },
+    feeds: ['both', 'broken', 'dead', 'live', 'same'].map((slug) => ({ slug, private: true })),
   };
   const day = (date, collectors) => runBuild({ ...options, now: () => new Date(`${date}T12:00:00Z`), collectors: [aggregateCollector(), ...collectors] });
   const lastReads = (run) => Object.fromEntries(run.index.sources.map((s) => [s.slug, s.lastRead]));
   const page = () => readFileSync(join(out, 'site', 'index.html'), 'utf8');
   const row = (slug) => page().match(new RegExp(`<tr[^>]* data-slug="${slug}"[\\s\\S]*?</tr>`))[0];
 
-  const first = await day('2026-12-01', [feed('broken', listed.broken), feed('dead', listed.dead), feed('live', listed.live), feed('same', listed.same)]);
-  assert.deepEqual(lastReads(first), { broken: '2026-12-01', own: null, same: '2026-12-01', shared: '2026-12-01', unclassified: null });
+  const first = await day('2026-12-01', [feed('both', both), feed('broken', listed.broken), feed('dead', listed.dead), feed('live', listed.live), feed('same', listed.same)]);
+  assert.deepEqual(lastReads(first), { both: '2026-12-01', broken: '2026-12-01', own: '2026-12-01', same: '2026-12-01', shared: '2026-12-01', unclassified: null });
   assert.doesNotMatch(page(), /Not updated since/);
 
-  const later = await day('2026-12-16', [failing('broken'), failing('dead'), feed('live', listed.live), feed('same', listed.same, { notModified: true })]);
-  assert.deepEqual(lastReads(later), { broken: '2026-12-01', own: null, same: '2026-12-16', shared: '2026-12-16', unclassified: null });
+  const later = await day('2026-12-16', [failing('both'), failing('broken'), failing('dead'), feed('live', listed.live), feed('same', listed.same, { notModified: true })]);
+  assert.deepEqual(lastReads(later), { both: '2026-12-16', broken: '2026-12-01', own: '2026-12-16', same: '2026-12-16', shared: '2026-12-16', unclassified: null });
   assert.equal(JSON.parse(readFileSync(join(out, 'site', 'sources', 'broken.json'), 'utf8')).apps.length, 1);
   assert.match(row('broken'), /Not updated since 2026-12-01/);
-  for (const slug of ['own', 'same', 'shared']) assert.doesNotMatch(row(slug), /Not updated since/, slug);
+  for (const slug of ['both', 'own', 'same', 'shared']) assert.doesNotMatch(row(slug), /Not updated since/, slug);
 
-  // A feed taken out of feeds.json no longer counts, though its Entries stay where they were.
+  // A feed taken out of feeds.json no longer counts, nor the Aggregate Repo for an Entry it dropped.
+  writeFileSync(aggregateFile, JSON.stringify({ apps: [own] }));
   const removed = await runBuild({ ...options, feeds: [], now: () => new Date('2026-12-17T12:00:00Z'), collectors: [aggregateCollector()] });
   assert.equal(lastReads(removed).shared, null);
+  assert.equal(lastReads(removed).both, null);
+  assert.equal(lastReads(removed).own, '2026-12-17');
 });
