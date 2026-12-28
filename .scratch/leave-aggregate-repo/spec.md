@@ -69,7 +69,7 @@ The 14 channels' handles go on the **Wanted List** `wanted/telegram.json` (handl
 | --- | --- | --- | --- |
 | 01 | [The input setting](issues/01-input-mode.md) | feed-collector/02 | ready-for-agent |
 | 02 | [Coverage table](issues/02-coverage-report.md) | 01, private-state/03 | ready-for-agent |
-| 03 | [Put the 14 Telegram channels on the Wanted List](issues/03-telegram-wanted.md) | contributing/07 | ready-for-agent |
+| 03 | Put the 14 Telegram channels on the Wanted List | contributing/07 | done |
 | 04 | [Run both, then switch](issues/04-switch-to-own.md) | 02, feed-collector/05 | ready-for-human |
 
 ## Comments
