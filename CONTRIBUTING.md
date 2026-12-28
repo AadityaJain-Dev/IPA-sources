@@ -21,9 +21,7 @@ Contributions arrive as issues and pull requests on GitHub. `.scratch/` is the m
 
 ## Adding a feed
 
-**Feeds are not read yet:** a line added now is kept, but nothing appears on the site until the reader is built ([roadmap](.scratch/roadmap.md)).
-
-A feed is an AltStore-format JSON file of apps. Publishing it, and keeping it working, is its owner's job. A GitHub project that publishes its own source JSON is an ordinary feed.
+A feed is an AltStore-format JSON file of apps. The daily run reads each listed feed. Publishing it, and keeping it working, is its owner's job. A GitHub project that publishes its own source JSON is an ordinary feed.
 
 Add one line to [`feeds.json`](feeds.json), `"<slug>": "<feed URL>"`, keeping the lines sorted by slug. That line is the only way a contribution adds a **Source**. `sources.json` is the maintainer's list for the **Aggregate Repo**, so don't edit it.
 

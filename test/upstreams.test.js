@@ -28,7 +28,7 @@ test('a Collector gets its input\'s saved http as ctx.state.http, an empty objec
   const seen = [];
   const collector = (id) => ({ id, collect: async (ctx) => (seen.push(ctx.state), [{ input: id, entries: items(20) }]) });
   const { upstreams } = await collect([collector('feed:b'), collector('feed:a')], { config }, { saved: { 'feed:b': before }, date: '2026-12-28' });
-  assert.deepEqual(seen, [{ http: { etag: '"old"' } }, { http: {} }]);
+  assert.deepEqual(seen, [{ http: { etag: '"old"' }, lastGoodRead: before.lastGoodRead }, { http: {} }]);
   assert.deepEqual(Object.keys(upstreams), ['feed:a', 'feed:b'], 'sorted by key');
   assert.deepEqual(upstreams['feed:b'].http, {}, 'a 200 without http forgets the old one');
 });

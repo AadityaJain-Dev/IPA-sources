@@ -19,13 +19,19 @@ It must work in every common **Store**: AltStore, SideStore, Feather, Ksign, Bar
 
 ## Pipeline (one run)
 
-1. **Collect** (`src/collect.js`). Each **Collector** gives one result per input it reads; their **Entries** are merged into one list, the **Aggregate Repo**'s first and then each feed's in slug order, each in its own order. There is one **Collector** so far, the **Aggregate Repo**; a feed's result (`feed:<slug>`, with the feed's `meta`) is handled but nothing makes one yet. The **Aggregate Repo** **Collector** downloads the file (or reads `--aggregate`); keep the raw file only as a workflow artifact (14 days), never in git.
+1. **Collect** (`src/collect.js`). Each **Collector** gives one result per input it reads; their **Entries** are merged into one list, the **Aggregate Repo**'s first and then each feed's in slug order, each in its own order. There are two kinds: the **Aggregate Repo**'s, which runs first, and the **Feed Collector**, one per public feed in `feeds.json`, in slug order; `build` and `seed` run both. With no feeds only the first runs. The **Aggregate Repo** **Collector** downloads the file (or reads `--aggregate`); keep the raw file only as a workflow artifact (14 days), never in git.
 
    **Merge**: two **Entries** that two inputs list with one **Facts key** are one, never compared by raw URL. A feed's copy wins over the **Aggregate Repo**'s, and between two feeds the slug that sorts first. The URL kept is the **Aggregate Repo**'s where it lists the file: URLs with one **Facts key** differ only in a fastsign token, and its own is the newest. One input's own **Entries** are never merged, so without feeds the merge changes nothing.
 
    **Sanity check per input**: a feed is failed for the run when its **Collector** throws, returns an error or no list, or gives fewer than `minEntryRatio` of its `count` in `upstreams.json`. A failed feed never stops the run: its **Entries** are not refreshed, so they stay published from the **Entry** archive, where they keep it in their `from`, and its record stays as it was. Its **Source** keeps the name and website published before. An answer of `notModified` (HTTP 304) is a good read that keeps the previous `count`. Only the **Aggregate Repo**'s failure stops publishing.
 
-   **Contract**: `collect(ctx)` returns one result per input, `{ input, entries, meta?, notModified?, http?, text? }` or `{ input, error }`. A feed **Collector**'s `id` is its input (`feed:<slug>`), one per feed: `ctx.state.http` is then that feed's saved `etag` and `lastModified`, and a throw fails only that feed. A `200` returns the new `http` (none forgets the old one); `notModified` lists its **Entries** from `ctx.archive` and may leave `http` out.
+   **Contract**: `collect(ctx)` returns one result per input, `{ input, entries, meta?, notModified?, http?, text? }` or `{ input, error }`. A feed **Collector**'s `id` is its input (`feed:<slug>`), one per feed: `ctx.state` is then that feed's saved `http` (`etag`, `lastModified`), `lastGoodRead` and `identifier`, and a throw fails only that feed. A `200` returns the new `http` (none forgets the old one); `notModified` lists its **Entries** from `ctx.archive` and may leave `http` out.
+
+   **Feed Collector** (`src/feed-collector.js`): one `GET` per feed per run (see *Budget and politeness*), parsed with `parseFeed`. A private feed is not read yet.
+   - It sends `If-None-Match` / `If-Modified-Since` from the saved `http`, but only when the **Entry** archive holds lines for the feed, so a `304` always has something to list.
+   - A `304` is a good read without a parse. Its **Entries** are the archived lines whose `from` names the feed and that were listed at or after its last good read, in their saved positions. The `identifier` of that read is carried over.
+   - Its **Entries** are cleaned with the **Aggregate Repo**'s rules (step 3).
+   - It fails for the run, with a line in the run report, when the feed is over 40 MB, is not HTTPS (or has a login in its URL), redirects somewhere that is not followed, answers with an error, does not parse, has no version with an HTTPS `downloadURL`, or repeats the `identifier` of an earlier feed in slug order. An earlier feed that answers `304` or fails today counts with the `identifier` of its last good read.
 
    The **Aggregate Repo**'s sanity check: stop without publishing if any of these hold:
    - the download fails
@@ -88,7 +94,7 @@ The listed **Entries** go to cleaning, classification and grouping first, in `re
 
 ## Feeds
 
-Contributors add an AltStore-format feed with one line in **`feeds.json`** on `main`, by pull request. **Nothing fetches the feeds yet**: the build loads the file, for the slugs a `sourceSlug` may name and the **Sources** they make (see *Sources*), but reads none of them.
+Contributors add an AltStore-format feed with one line in **`feeds.json`** on `main`, by pull request. The build and the seed read every public feed (see *Pipeline*, *Collect*) and make the **Sources** they name (see *Sources*). Private feeds are not read yet.
 
 ```json
 {
@@ -108,6 +114,7 @@ Contributors add an AltStore-format feed with one line in **`feeds.json`** on `m
 - a slug listed twice (found in the raw text, because `JSON.parse` keeps only one of two equal keys)
 - keys out of slug order
 - a value that is neither an HTTPS URL nor `"private"`
+- a URL with a login in it (`https://user:password@host/`), which cannot be requested
 - the same URL twice, or the **Aggregate Repo**'s URL (both compared as parsed URLs without their fragment)
 - a slug that breaks a slug rule
 
@@ -117,7 +124,7 @@ Contributors add an AltStore-format feed with one line in **`feeds.json`** on `m
 - not only the generic words `repo`, `ipa`, `ipas`, `source`, `store` and `library` (`repo-ipa` is refused, `owo-source` is fine)
 - `unclassified` and anything starting with `github-` are reserved, so a feed never takes a slug the build makes
 
-`suggestSlug(name)` makes a slug from a feed's `name`: accents folded, apostrophes dropped, other characters turned into dashes, then cut at a dash to 40 characters ("Blatant's IPA Library" → `blatants-ipa-library`). It gives nothing when no slug passing the rules is left. `duplicateIdentifiers` finds the feeds whose AltStore `identifier` repeats an earlier one in slug order, for when the feeds are read.
+`suggestSlug(name)` makes a slug from a feed's `name`: accents folded, apostrophes dropped, other characters turned into dashes, then cut at a dash to 40 characters ("Blatant's IPA Library" → `blatants-ipa-library`). It gives nothing when no slug passing the rules is left. `duplicateIdentifiers` finds the feeds whose AltStore `identifier` repeats an earlier one in slug order, which the **Feed Collector** uses.
 
 The other rules need the feed itself or the published files, so `source:check` checks them (see *source:check* under *Contributing*).
 
@@ -381,10 +388,11 @@ The pass `extensionTypes` (`extension-pass.js`, store `extension-types.json`) re
 - Concurrency per host: 6 for `github.com` release assets, 2 for everything else, plus a short delay between requests (`ipaReads.delayMs`).
 - These limits are per computer. A seed split over two computers on two networks (`seed --part`, see *Local seed run*) asks a host at twice the rate in all, as the first seed did on two computers.
 - A generic User-Agent (`ipa-sources-bot`) that carries nothing personal.
-- Feeds and IPAs share one polite fetcher (`polite-fetch.js`). The concurrency and delay above and the host rows under *Failure handling* apply to both, and one set of these rules can serve both, so a host that has feeds and IPAs has one pause. IPA inspection uses the rules today. The fetcher's `get`, for feeds, has no caller yet:
-  - It asks over HTTPS only, redirects included, and each hop goes by its own host's rules. The caller gives the largest body and the most redirects.
+- Feeds and IPAs share one polite fetcher (`polite-fetch.js`). The concurrency and delay above and the host rows under *Failure handling* apply to both, and one set of these rules can serve both, so a host that has feeds and IPAs has one pause. IPA inspection uses the rules, and feeds are read with the fetcher's `get`, which keeps its own set, shared by all feeds of a run:
+  - It asks over HTTPS only and never a URL with a login, redirects included, and each hop goes by its own host's rules. The caller gives the largest body and the most redirects.
   - A 403, 429 or 503 pauses the host and `get` then asks again. Any other answer is returned as it is. A host that is skipped, unreachable or cut off by the offline stop is an error.
-  - A `label` stands for the URL and host in every log line and error, for a feed whose address is private.
+  - A `label` stands for the URL and host in every log line and error, for a feed whose address is private. The **Feed Collector** gives the slug.
+  - A feed must not hold the daily run. Its limits are 40 MB and 5 redirects, one request at a time, and it gives up on a host that keeps answering 403, 429 or 503, or not at all, after about 5 minutes (backoff of at most 2 minutes, and the offline stop after 5). Any other error, a 500 or 502 included, fails the feed for the run without a retry. A host given up on is skipped for the run's other feeds too.
 - An **Entry** whose IPA has not been read yet is published as **unverified** (see *Variants*).
 - The passes have their own budgets and follow the same rules (see *Passes*).
 
@@ -638,6 +646,7 @@ wrangler.jsonc             the Worker config, copied from deploy/
   - unknown **Download Origins**
   - the **Unclassified** count
   - inputs that failed, with the error (addresses taken out) and the last good read; a feed by its slug only
+  - versions a feed lists that were skipped, per feed and reason
   - feeds with no **Entries** for their own **Source**, by slug
   - **Entries** of feeds no longer in `feeds.json`, per slug (now **Unclassified**)
   - **Entries** published only from the archive (listed by no input today), per **Source**, counted as the versions they add to the **Source Files**
@@ -675,7 +684,7 @@ The **Backend** is a private repository, on its `main` branch ([ADR-0005](adr/00
 - `hosts.json`: hosts unreachable from GitHub Actions, with the date of their next check
 - `avatars/`: cached **Developer Source** avatars and `avatars.json`, their download dates
 - `bridges.json`: **Source** slug → URL of a feed shared privately, edited by hand (the build does not read it yet)
-- `upstreams.json`: per input, `aggregate` or `feed:<slug>`, its last good read: `{ "lastGoodRead": "YYYY-MM-DD", "count": <Entries>, "http": { "etag"?, "lastModified"? } }`, sorted by input. Only the daily build reads and writes it
+- `upstreams.json`: per input, `aggregate` or `feed:<slug>`, its last good read: `{ "lastGoodRead": "YYYY-MM-DD", "count": <Entries>, "http": { "etag"?, "lastModified"? }, "identifier"? }` (`identifier`: a feed's AltStore one), sorted by input. Only the daily build reads and writes it
 - one store per pass, and for some a folder of files (see *Pass stores*):
   - `tweak-files.jsonl`: one record per distinct tweak `.dylib` (see *Tweak files pass*)
   - `settings-bundles.jsonl`: the setting names of each distinct **Settings Bundle** (see *Settings bundles pass*)
@@ -781,7 +790,8 @@ Two settings are kept out of it, in the environment or `.env`: `BACKEND_REPO`, w
   - `feeds.json` and the slug rules (`feeds.js`; see *Feeds*)
   - zip reader (central directory and single files)
   - plist reader (XML and binary)
-  - the host rules and the polite fetcher (`polite-fetch.js`, `get` not yet used by the pipeline)
+  - the host rules and the polite fetcher (`polite-fetch.js`)
+  - the **Feed Collector** (`feed-collector.js`; see *Pipeline*)
   - Mach-O reader (`macho.js`, used for the main program): from the start of a program or tweak dylib, the libraries it loads (without system and Swift ones), its install name, whether it is encrypted and its minimum iOS. A fat file is read from its arm64 slice. A file it cannot read within its byte cap gives a reason, never an error
   - app icon converter (`cgbi.js`): turns Apple's altered CgBI PNG into a standard PNG and returns a standard PNG as is. Anything else gives `null`: a broken file, one over 1024×1024 or 4 MB (read or written), or an interlaced or non-RGB(A) 8-bit CgBI. Each row keeps its PNG filter type, so the result is about as small as the input. Used by the app icons pass
   - app icons (`icon-pass.js`): the pass, and the copies a build publishes
@@ -794,7 +804,7 @@ Two settings are kept out of it, in the environment or `.env`: `BACKEND_REPO`, w
     - with a `Root.plist` (`settingsLabels`): the `label` of each item, translated through the English strings when the label is a key there; a label with no translation is shown as written. Group titles (`PSGroupCell`) are left out
     - without one (`featureLabelsFromStrings`): the English values of at most 6 words that do not end in `.`, `?`, `!` or `…`, hold no format placeholder (`%@`, `%d`) or link, are on one line and are not a common interface word (`OK`, `Cancel`, `Settings`, `Error`…, listed in the module)
     - in both, each name is one line without control characters or a closing colon, at most 80 characters. Blanks, bare keys (one word with an underscore, such as `HIDE_SHORTS`) and repeats (ignoring case) are left out, and at most 300 names are kept, in the file's order
-  - feed parser (`feed-parser.js`, not yet used by the pipeline): `parseFeed(text)` turns one AltStore-format feed into `{ entries, meta, skipped }`, with no network:
+  - feed parser (`feed-parser.js`): `parseFeed(text)` turns one AltStore-format feed into `{ entries, meta, skipped }`, with no network:
     - `entries`: one **Entry** per version, in feed order and in the **Aggregate Repo**'s shape (app fields, one item in `versions[]`, the same values in the flat fields). An app without a `versions` list is read from its flat `version`, `versionDate`, `versionDescription`, `downloadURL`, `size` and `minOSVersion`. That is the only difference between the two shapes, and no format (ESign, Feather) has code of its own. SideStore's `releaseChannels` are not read
     - `meta`: the feed's `name`, `identifier`, `iconURL` and `website`, each `null` when missing
     - `skipped`: `[{ reason, count }]`, for versions without an HTTPS `downloadURL`, apps or versions that are not objects, and versions over the limit. A reason never quotes the feed

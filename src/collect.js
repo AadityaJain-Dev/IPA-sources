@@ -1,7 +1,8 @@
 // Collect, the first step of a run (spec "Pipeline"). A Collector is `{ id, collect(ctx) }`; `collect` returns one
 // result per input it reads: `{ input, entries, meta?, notModified?, http?, text? }` or `{ input, error }`, where an
 // Entry has the Aggregate Repo's shape. A feed Collector's `id` is its input, so that it gets that input's saved state
-// as `ctx.state` and a throw fails only that input. Each input's last good read is kept in `upstreams.json`.
+// as `ctx.state` (`http`, `lastGoodRead`, `identifier`) and a throw fails only that input. Each input's last good read is
+// kept in `upstreams.json`.
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { factsKey } from './facts-store.js';
 
@@ -105,16 +106,17 @@ const validators = (http) => Object.fromEntries(['etag', 'lastModified'].flatMap
 
 /**
  * Checks one input's result against its previous record: { record } for a good read, or { error }. A 304
- * (`notModified`) keeps the previous count. The Aggregate Repo has its own sanity check (aggregate.js).
+ * (`notModified`) keeps the previous count and identifier. The Aggregate Repo has its own sanity check (aggregate.js).
  */
-function judge({ input, entries, error, notModified, http }, previous, { minEntryRatio, date }) {
+function judge({ input, entries, error, notModified, http, meta }, previous, { minEntryRatio, date }) {
   if (error !== undefined) return { error };
   if (!Array.isArray(entries)) return { error: 'it gave no list of Entries' };
   const count = notModified ? previous?.count ?? entries.length : entries.length;
   if (input !== AGGREGATE && previous && count < previous.count * minEntryRatio) {
     return { error: `it has ${count} Entries, fewer than ${minEntryRatio} of the previous ${previous.count}` };
   }
-  return { record: { lastGoodRead: date, count, http: validators(http ?? (notModified ? previous?.http : undefined)) } };
+  const identifier = notModified ? previous?.identifier : meta?.identifier;
+  return { record: { lastGoodRead: date, count, http: validators(http ?? (notModified ? previous?.http : undefined)), ...(identifier && { identifier }) } };
 }
 
 /**
@@ -129,7 +131,9 @@ export async function collect(collectors, ctx, { saved = {}, date = new Date().t
   const all = [];
   for (const collector of collectors) {
     try {
-      all.push(...(await collector.collect({ ...ctx, state: { http: { ...saved[collector.id]?.http } } })));
+      const { http, lastGoodRead, identifier } = saved[collector.id] ?? {};
+      const state = { http: { ...http }, ...(lastGoodRead && { lastGoodRead }), ...(identifier && { identifier }) };
+      all.push(...(await collector.collect({ ...ctx, state })));
     } catch (error) {
       if (collector.id === AGGREGATE) throw error;
       all.push({ input: collector.id, error });

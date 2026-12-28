@@ -4,6 +4,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync, readdirSync, statSy
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { aggregateCollector, cleanAggregate, includedEntries } from './aggregate.js';
+import { feedCollectors } from './feed-collector.js';
 import { collect, readUpstreams, writeUpstreams, UPSTREAMS_FILE } from './collect.js';
 import { publishIcons } from './icons.js';
 import { refreshAvatars, AVATARS_DIR } from './avatars.js';
@@ -188,7 +189,7 @@ export function progressLine(p) {
  * that part.
  * Returns the inspection summary.
  */
-export async function runSeed({ config, stateDir, aggregateFile, fetch = globalThis.fetch, clock = realClock, stopSignal, hardSignal, log = () => {}, onProgress = () => {}, saveAggregate, recheckHosts = false, factsVersion = FACTS_VERSION, passes = PASSES, part, collectors = [aggregateCollector()] }) {
+export async function runSeed({ config, stateDir, aggregateFile, fetch = globalThis.fetch, clock = realClock, stopSignal, hardSignal, log = () => {}, onProgress = () => {}, saveAggregate, recheckHosts = false, factsVersion = FACTS_VERSION, passes = PASSES, part, feeds = [], collectors = [aggregateCollector(), ...feedCollectors(feeds)] }) {
   const hosts = openHostState(stateDir, recheckHosts);
   const collected = await collect(collectors, collectContext({ stateDir, config, fetch, hostState: hosts.hostState, clock, log, aggregateFile }));
   if (saveAggregate) saveRawAggregate(saveAggregate, collected.results);
@@ -226,7 +227,7 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
   const previousEntryCount = previousIndex?.aggregate?.entries ?? null;
   const hosts = openHostState(stateDir, recheckHosts);
   const upstreamsPath = join(stateDir, UPSTREAMS_FILE);
-  const collected = await collect(collectors ?? [aggregateCollector({ previousEntryCount })], collectContext({ stateDir, config, fetch, hostState: hosts.hostState, clock, log, aggregateFile }), { saved: readUpstreams(upstreamsPath), date: now().toISOString().slice(0, 10) });
+  const collected = await collect(collectors ?? [aggregateCollector({ previousEntryCount }), ...feedCollectors(feeds)], collectContext({ stateDir, config, fetch, hostState: hosts.hostState, clock, log, aggregateFile }), { saved: readUpstreams(upstreamsPath), date: now().toISOString().slice(0, 10) });
   // index.json and the report count what repo.json itself holds.
   const entryCount = collected.results.find((result) => result.input === 'aggregate')?.entries.length ?? 0;
   if (saveAggregate) saveRawAggregate(saveAggregate, collected.results);
@@ -350,6 +351,7 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
     fromArchive,
     emptyFeeds,
     failedInputs: collected.failed,
+    skippedVersions: collected.results.flatMap(({ input, skipped }) => (skipped?.length ? [{ input, skipped }] : [])),
     unknownFeeds: [...unknownFeeds],
     developerSources: {
       total: developers.size,
