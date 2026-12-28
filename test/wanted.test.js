@@ -63,9 +63,9 @@ for (const list of Object.values(LISTS)) {
   });
 }
 
-test('wanted/ holds only the three lists', async () => {
+test('wanted/ holds only the three lists and their notes', async () => {
   const names = await readdir(new URL('../wanted/', import.meta.url));
-  assert.deepEqual(names.sort().map((name) => `wanted/${name}`), Object.values(LISTS).map((list) => list.file));
+  assert.deepEqual(names.sort().map((name) => `wanted/${name}`), [...Object.values(LISTS).map((list) => list.file), 'wanted/findings.md'].sort());
 });
 
 for (const [name, entries] of [
