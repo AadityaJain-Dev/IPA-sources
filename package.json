@@ -35,7 +35,8 @@
     "seed": "node src/cli.js seed",
     "seed:upload": "node src/cli.js seed-upload",
     "seed:download": "node src/cli.js seed-download",
-    "icons:check": "node scripts/check-icons.js"
+    "icons:check": "node scripts/check-icons.js",
+    "source:check": "node scripts/check-source.js"
   },
   "devDependencies": {
     "@tailwindcss/cli": "^4.3.5",

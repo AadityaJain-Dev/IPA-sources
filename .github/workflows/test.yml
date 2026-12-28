@@ -18,6 +18,8 @@ jobs:
         uses: actions/checkout@v4
         with:
           persist-credentials: false
+          # The base branch's commit, to see which lines of feeds.json changed.
+          fetch-depth: 2
 
       - name: Set up Node
         uses: actions/setup-node@v4
@@ -29,3 +31,10 @@ jobs:
 
       - name: Test
         run: npm run test:all
+
+      # The feed URLs and slugs are a stranger's: the script reads them from the files, so none reaches this shell.
+      - name: Check added or changed feeds
+        shell: bash
+        run: |
+          git show HEAD^1:feeds.json > "$RUNNER_TEMP/base-feeds.json" || echo '{}' > "$RUNNER_TEMP/base-feeds.json"
+          npm run --silent source:check -- --changed "$RUNNER_TEMP/base-feeds.json" | tee -a "$GITHUB_STEP_SUMMARY"

@@ -144,7 +144,7 @@ Checks:
 | # | Step | Blocked by | Status |
 | --- | --- | --- | --- |
 | 01 | Guides, issue forms, PR template and PR tests | 07, collect-step/02 | done 2026-12-28 |
-| 02 | [source:check for one feed](issues/02-source-check.md) | 01, collect-step/02, feed-collector/01 | ready-for-agent |
+| 02 | source:check for one feed | 01, collect-step/02, feed-collector/01 | done 2026-12-28 |
 | 06 | ["Not updated since" for broken feeds](issues/06-not-updated-since.md) | 01, collect-step/05 | ready-for-agent |
 | 07 | Wanted Lists | nothing | done 2026-12-28 |
 
