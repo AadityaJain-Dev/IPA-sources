@@ -189,7 +189,8 @@ test('the same IPA under a new fastsign token the next day stays one line and is
   await build(out, 0, [entry(1, { downloadURL: tg('tokenone') })], { [tg('tokenone')]: ipa(1) });
   const second = await build(out, 1, [entry(1, { downloadURL: tg('tokentwo') })], { [tg('tokentwo')]: ipa(1) });
   assert.equal(second.run.inspection.total, 0);
-  assert.deepEqual(second.fetch.requests.map((r) => r.url), [config.aggregateURL]);
+  // The App Store lookup failed in the first run, so it is asked again.
+  assert.deepEqual(second.fetch.requests.map((r) => r.url).filter((u) => !u.startsWith('https://itunes.apple.com/')), [config.aggregateURL]);
   const lines = archiveLines(out);
   assert.equal(lines.length, 1);
   assert.equal(lines[0].entry.downloadURL, tg('tokentwo'), 'the newest real URL');

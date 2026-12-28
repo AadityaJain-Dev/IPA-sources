@@ -45,6 +45,8 @@ export const STATE_FILES = Object.freeze([
   ...passStoreRows('settings-bundles.jsonl'),
   ...passStoreRows('extension-types.json'),
   ...passStoreRows('app-icons.json', { folder: true }),
+  // The App Store lookup's records (app-store.js), in a pass store's shape and merged like one.
+  ...passStoreRows('app-store.jsonl'),
 ]);
 
 function copyOrRemove(from, to) {

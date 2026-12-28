@@ -83,11 +83,13 @@ test('build writes the whole publish tree, and a second run keeps every ID', asy
 
   const allIDs = () => readdirSync(join(out, 'site', 'sources')).flatMap((f) => JSON.parse(readFileSync(join(out, 'site', 'sources', f), 'utf8')).apps.map((a) => a.bundleIdentifier)).sort();
   const before = allIDs();
-  const requestsBefore = fetch.requests.length;
+  // A failed App Store lookup is due again at once, so those requests are left out.
+  const fetched = () => fetch.requests.filter((r) => !r.url.startsWith('https://itunes.apple.com/')).length;
+  const requestsBefore = fetched();
   const second = await runBuild(options);
   assert.deepEqual(allIDs(), before);
   assert.equal(second.run.inspection.total, 0, 'nothing re-read: ok URLs skipped, the 404 waits for its retry day');
-  assert.equal(fetch.requests.length - requestsBefore, 1, 'only the Aggregate Repo was fetched');
+  assert.equal(fetched() - requestsBefore, 1, 'only the Aggregate Repo was fetched');
   assert.equal(second.run.newVariants.length, 0);
   assert.match(second.report, /Developer Sources: 1\n/, 'not new the second time');
 });
@@ -207,18 +209,22 @@ test('seed then seed-upload puts the facts store in the Backend, and another com
   assert.ok(existsSync(join(stateDir, 'hosts.json')));
   assert.equal(neverAttempted(fixture.apps, readFacts(join(stateDir, 'ipa-facts'))).length, 0);
 
+  // The daily build writes this one; the seed commands carry it like the other stores.
+  writeFileSync(join(stateDir, 'app-store.jsonl'), `${JSON.stringify({ key: 'com.a.one', status: 'missing', checkedAt: '2026-12-28T00:00:00.000Z' })}\n`);
+
   const backend = { repo: 'owner/backend', url: remote };
   const first = seedUpload({ backend, backendDir: join(root, 'one', 'backend'), stateDir, aggregateFile, env });
   assert.deepEqual(first, { records: fixture.apps.length, pushed: true });
   const tracked = git(['ls-tree', '-r', '--name-only', 'main'], remote).split('\n');
   assert.equal(tracked.filter((path) => path.startsWith('ipa-facts/')).length, 16);
-  assert.deepEqual(tracked.filter((path) => !path.startsWith('ipa-facts/')), ['app-icons.json', 'extension-types.json', 'settings-bundles.jsonl', 'tweak-files.jsonl', 'variants.json'], 'hosts.json stays local');
+  assert.deepEqual(tracked.filter((path) => !path.startsWith('ipa-facts/')), ['app-icons.json', 'app-store.jsonl', 'extension-types.json', 'settings-bundles.jsonl', 'tweak-files.jsonl', 'variants.json'], 'hosts.json stays local');
 
   // Another computer: a fresh clone gets the uploaded facts.
   const cloneState = join(root, 'two', '_state');
   const downloaded = seedDownload({ backend, backendDir: join(root, 'two', 'backend'), stateDir: cloneState, env });
   assert.deepEqual(downloaded, { downloaded: fixture.apps.length, records: fixture.apps.length });
   assert.equal(readFacts(join(cloneState, 'ipa-facts')).size, fixture.apps.length);
+  assert.match(readFileSync(join(cloneState, 'app-store.jsonl'), 'utf8'), /com\.a\.one/);
 });
 
 test('seed: a host that never answers is saved as unreachable, skipped next time, and --recheck-hosts tries it again', async () => {
