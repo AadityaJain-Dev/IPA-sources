@@ -269,9 +269,9 @@ One record per key: `{ "key": …, "status": "ok", "checkedAt": …, <the pass's
 - **Cost:** about 10,000–15,000 distinct files in the 16,933 IPAs of 2026-12-27 (estimated), 816 kB compressed on average (median 20 kB), so 9–13 GB in a full re-read, plus opening the IPAs that hold them.
 #### Settings bundles pass
 
-`settingsBundles` (`src/settings-pass.js`, store `settings-bundles.jsonl`) reads the setting names of each distinct **Settings Bundle** and keeps them as its record's `features`, which the **Facts Summary** shows as its Features line.
+`settingsBundles` (`src/settings-pass.js`, store `settings-bundles.jsonl`) reads the setting names of each distinct **Settings Bundle** and keeps them as its record's `features`. Nothing shows them at present (see *Facts Summary*). A name can hold a home path, an email address, a link or an `@handle`, so whatever shows them must leave those out first.
 
-- **Which builds.** Only a build with a tweak library: one in `libraries`. An app's SDK can ship a bundle with a `Root.plist` that looks like a tweak's (`ALBBAdress.bundle`, in an untweaked build of the 50-IPA sample), so without a library there are no Features, whatever the bundles hold. `settingsBundlesOf(facts, ignoredLibraries)` gives the bundles that count for a build, and whatever shows Features asks it with `config.ignoredLibraries`, which are no tweak. The pass itself asks without them, so it may read a bundle that no build shows. A tweaked build of an app that has such an SDK bundle cannot be told apart, and gets its names too.
+- **Which builds.** Only a build with a tweak library: one in `libraries`. An app's SDK can ship a bundle with a `Root.plist` that looks like a tweak's (`ALBBAdress.bundle`, in an untweaked build of the 50-IPA sample), so without a library there are no Features, whatever the bundles hold. `settingsBundlesOf(facts, ignoredLibraries)` gives the bundles that count for a build, and whatever shows Features must ask it with `config.ignoredLibraries`, which are no tweak. The pass itself asks without them, so it may read a bundle of a build that has no tweak. A tweaked build of an app that has such an SDK bundle cannot be told apart, and gets its names too.
 - **Which bundles.** The `*.bundle` folders that `tweakFiles` holds a `Root.plist` or an English `.strings` file of. The English files are those in `en.lproj`, or in `Base.lproj` when there is no `en.lproj`.
 - **Key.** The `crc32:size` of the bundle's `Root.plist`; without one, the `crc32:size` of each English `.strings` file, in path order, joined with commas. So a bundle whose `Root.plist` is unchanged is not read again when only its strings change.
 - **Reading.** At most the first 16 English `.strings` files (one over 1 MiB is not downloaded), and the `Root.plist` (at most 1 MiB). With a `Root.plist` the names come from `settingsLabels`, otherwise from `featureLabelsFromStrings` (see *Code and tests*).
@@ -472,16 +472,14 @@ Safe repairs are made first (percent-encode URLs, turn numeric versions into str
 
 ### Facts Summary
 
-At the top of each description: the warnings that apply, then the facts, then a footer saying how far the IPA was read. Built by `source-file.js` (the layout) and `summary-facts.js` (what comes from the passes).
+At the top of each description: the warnings that apply, then the facts, then a footer saying how far the IPA was read. Built by `source-file.js` (the layout) and `summary-facts.js` (the tweaks and their versions).
 
 ```
 ⚠ Source says: TrollStore/Jailbreak only
 ⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.
 • Tweaks: YTLite 5.2, YouPiP
-• Tweak updated
-• Features: Background playback, Hide Shorts, Download videos, Hide ads, Old quality picker, Portrait fullscreen, Skip intro, Auto speed… and 40 more
-• Extensions: 2 widgets, Share, Notifications, OpenInYTKACE · uses 7 App IDs
-• iOS 15.0 or later · iPhone, iPad
+• Bundle ID: com.google.ios.youtube
+• iOS 15.0 or later · iPhone, iPad · uses 7 App IDs
 ✔ Verified from the IPA · ipa-sources.aadityajain.dev
 ──────────
 <the Source's original description>
@@ -498,24 +496,21 @@ At the top of each description: the warnings that apply, then the facts, then a 
 
 **Facts:**
 
-- `• Tweaks:` the main tweaks: the injected libraries, without the ignored ones and without helpers, each with its version where one is known; `none (unmodified app)` when there are no libraries.
-- `• Tweak updated`, when the tweak changed under the same app version (below).
-- `• Features:` the setting names of the build's **Settings Bundles**, at most 8, then `… and N more`. No line without one.
-- `• Extensions:` what they are, and the App IDs the install uses (one for the app and one per extension). No line when the build has no extensions.
-- The iOS line: minimum iOS and device families, leaving out what is not known. When Info.plist could not be read (damaged or unchecked), the minimum iOS comes from the JSON, marked `(Source says)`.
+- `• Tweaks:` the main tweaks: the injected libraries, without the ignored ones and without helpers, each with its version where one is known; `none (unmodified app)` when there are no libraries. It is what tells two builds apart when their names match.
+- `• Bundle ID:` the IPA's own bundle ID, which the app has once installed, also on a **Variant** with a derived **Variant ID**. With a **Shared Bundle ID** it shows which installed app this one would replace. No line when Info.plist could not be read. It is third-party text, so line breaks and control characters in it become spaces.
+- The iOS line: minimum iOS, device families and, for a build with extensions, `uses N App IDs` (one for the app and one per extension), leaving out what is not known. A free Apple ID can register 10 App IDs in 7 days, so the count can decide whether an install works. With neither minimum iOS nor devices known, the line is `• Uses N App IDs`. When Info.plist could not be read (damaged or unchecked), the minimum iOS comes from the JSON, marked `(Source says)`.
 - An unverified or unreadable build has only the iOS line, from the JSON.
 
-**From the passes.** The first five lines use the *Passes*' stores, but only for a build with version 2 facts, and only as far as the passes have read its keys. Otherwise the line has its plain form (every injected library by name; `• Extensions: 6 (IntentsExtension, OpenInYTKACE, NotificationContentExtension…)`, the count and up to three folder names) or is not there. So a **Source File** does not change until there is something to show.
+**From the passes.** Only the Tweaks line uses a *Passes* store, the tweak files pass's, and only for a build with version 2 facts, as far as the pass has read its keys. Otherwise it lists every injected library by name, without a version.
 
 - **Helpers.** A helper is a library that another tweak loads (that tweak's `loads` in the *Tweak files pass*) and the app does not (the record's `main.loads`); the two are compared by file name. An ignored library is no tweak, so what it loads stays. A library nothing is seen to load stays, because it may be loaded by a framework, an extension or at run time. Nothing is left out when the main program was not read, or when every library would be. Every other tweak is listed: there is no maker-patch rule.
 - **Tweak versions** come from the pass's `strings`: a version of two to four numbers written right after the library's own name (`YTLite 5.2`, `YTLite v5.2`, `YTLite-5.2`, `YTLite (5.2)`, `YTLite version 5.2`), ignoring case. A tweak holds many other versions, so none is shown when two differ, and the app's own version never counts. URLs are not looked at. A name under 3 characters, or one that already ends in a version, gets none.
-- **Tweak updated.** Compared with the next older build of the same **Variant** that has the same `version` and `buildVersion` (that one is not published, being a repeated version), a **Tweak File** both have has another checksum. The same download listed twice counts as one build. A library is matched by its normalized name, as in the **Fingerprint**, so a version in its file name hides no change; a settings file by its path. Ignored libraries do not count. Said only once the *Tweak files pass* has read the newer build's tweak. A re-signed copy of the same tweak can have another checksum too.
-- **Features.** The bundles are those of `settingsBundlesOf(facts, config.ignoredLibraries)`. When a build has several, those whose name starts with a listed tweak's (`YTLite`, `YTLitePrefs`) come first, in the Tweaks line's order, then the others by folder path: an app's SDK can ship a bundle of its own. Repeats (ignoring case) are listed once. A name holding a home path, an email address, a link or an `@handle` is left out and not counted.
-- **Extension types** are listed as `describeExtensions` writes them (widgets, Share, Notifications…), worked out from the record's `extensionPoint`, so a label added later also applies to what was read before. An extension whose type is not read yet keeps its folder name, after the types; at most 3, then `and N more`. With no type read at all, the plain form stays.
+
+**Collected but not shown** (the maintainer, 2026-12-28): the feature names of the **Settings Bundles**, what the extensions are and whether a **Tweak File** changed between two builds mean little to most people installing an app. The reads and the **Backend**'s data stay, for another use such as app pages on the website.
 
 **Footer:** `✔ Verified from the IPA · <host of baseURL>`, or `✔ Partly verified from the IPA (file list only) · <host of baseURL>` when Info.plist could not be read (damaged or unchecked). An unverified or unreadable build has none.
 
-Load paths and tweak strings come from third-party build machines and can name people, so no load path is ever shown, and of a tweak's strings only a version number. The size and the bundle ID are not listed: a **Store** shows the size from `size`, and a raw bundle ID gives the user nothing to act on.
+Load paths and tweak strings come from third-party build machines and can name people, so no load path is ever shown, and of a tweak's strings only a version number. The size is not listed: a **Store** shows it from `size`.
 
 ## Outputs on the `publish` branch
 
@@ -679,8 +674,8 @@ Two settings are kept out of it, in the environment or `.env`: `BACKEND_REPO`, w
   - Mach-O reader (`macho.js`, used for the main program): from the start of a program or tweak dylib, the libraries it loads (without system and Swift ones), its install name, whether it is encrypted and its minimum iOS. A fat file is read from its arm64 slice. A file it cannot read within its byte cap gives a reason, never an error
   - app icon converter (`cgbi.js`): turns Apple's altered CgBI PNG into a standard PNG and returns a standard PNG as is. Anything else gives `null`: a broken file, one over 1024×1024 or 4 MB (read or written), or an interlaced or non-RGB(A) 8-bit CgBI. Each row keeps its PNG filter type, so the result is about as small as the input. Used by the app icons pass
   - app icons (`icon-pass.js`): the pass, and the copies a build publishes
-  - extension point labels (`extension-points.js`: what each app extension is, from its extension point identifier, and one line that lists a build's extensions)
-  - what the **Facts Summary** takes from the passes' stores (`summary-facts.js`: main tweaks and versions, "Tweak updated", Features, extension types)
+  - extension point labels (`extension-points.js`: what each app extension is, from its extension point identifier)
+  - what the **Facts Summary** takes from the tweak files pass's store (`summary-facts.js`: main tweaks and versions)
   - App Store facts from `iTunesMetadata.plist` (`itunes-metadata.js`, not read by the inspector yet). The file also holds the downloader's Apple ID, name and purchase details, so it is read through an allowlist: `itemId`, `softwareVersionBundleId`, `itemName`, `artistName`, `artistId`, `genre`, `genreId`, `subgenres` (`{ genreId, genre }`, in the plist's order, at most 16) and `releaseDate`. Every key is present, `null` when missing or of the wrong type (a string of digits counts as a number; a string over 256 characters is `null`). Apple's genre names are kept as they are. A file that is broken, not a dictionary or over 128 KiB gives `null`, and no error is raised
   - strings file reader (`strings-file.js`, used by the settings bundles pass): a `.strings` file as keys and text, in the file's order. It reads old-style `"key" = "value";` in UTF-8 or UTF-16 (with or without a BOM), with comments and escapes, and XML or binary plists through the plist reader. A file over 1 MiB or a broken plist gives nothing; a key over 256 characters or a value over 1,000 is left out; at most 5,000 entries are kept. In an old-style file, a string or comment that never closes ends the reading
   - **Settings Bundle** feature names (`settings-bundle.js`, used by the settings bundles pass):
@@ -744,7 +739,7 @@ Two settings are kept out of it, in the environment or `.env`: `BACKEND_REPO`, w
   - a binary plist
   - hostile plists: shared references, loops, deep nesting, impossible counts and unclosed XML, each refused at once
   - `.strings` files in every encoding, and the feature names taken from a `Root.plist` or from the strings alone
-  - the Facts Summary from the passes: helpers, tweak versions, "Tweak updated", Features and extension types, a build unchanged while the stores are empty, and one whole build over a small IPA
+  - the Facts Summary over version 2 facts: helpers, tweak versions, the Bundle ID and App ID lines, a build the passes have not read, and one whole build over a small IPA
   - the settings bundles pass: which builds and bundles count (the SDK bundle included), the keys, child panes and their caps, and a changed or broken file
   - resume after a partial facts store
   - the facts store's 16 files, and the move from the old single file

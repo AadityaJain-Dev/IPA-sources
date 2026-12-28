@@ -238,8 +238,8 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
   const icons = publishIcons(new Map([...sources.bySlug, ...developers]), { iconsDir, site, baseURL: config.baseURL, avatars });
   const appIcons = openAppIcons({ stateDir, site, baseURL: config.baseURL });
   let ownIconApps = 0;
-  // What the Facts Summary shows from the passes, as far as they have read.
-  const passStores = Object.fromEntries([tweakFilesPass, settingsBundlesPass, extensionTypesPass].map((pass) => [pass.name, readPassStore(join(stateDir, pass.store))]));
+  // What the Facts Summary shows from the passes, as far as they have read. The other stores are only kept.
+  const passStores = { tweakFiles: readPassStore(join(stateDir, tweakFilesPass.store)) };
   const registry = loadRegistry(registryPath);
   const records = [];
   const newVariants = [];

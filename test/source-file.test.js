@@ -81,8 +81,8 @@ test('the Facts Summary leads every description', () => {
   const youtube = file.apps.find((app) => app.bundleIdentifier === 'com.google.ios.youtube');
   assert.equal(youtube.localizedDescription, [
     '• Tweaks: YTLite',
-    '• Extensions: 4 (A, B, C…) · uses 5 App IDs',
-    '• iOS 15.0 or later · iPhone, iPad',
+    '• Bundle ID: com.google.ios.youtube',
+    '• iOS 15.0 or later · iPhone, iPad · uses 5 App IDs',
     FOOTER,
     '──────────',
     'A test app.',
@@ -100,6 +100,14 @@ test('the changed bundle ID note is on the derived-ID Variant only, above the fa
   }
   for (const text of [derived.localizedDescription, derived.versionDescription, ...derived.versions.map((v) => v.localizedDescription)]) {
     assert.equal(text.split('\n')[0], CHANGED_ID);
+  }
+});
+
+test('a derived-ID Variant shows the IPA\'s real bundle ID, the one it installs as', () => {
+  const { file } = build('ipavault');
+  const derived = file.apps.find((app) => app.bundleIdentifier.startsWith('com.spotify.client.'));
+  for (const text of [derived.localizedDescription, derived.versionDescription, ...derived.versions.map((v) => v.localizedDescription)]) {
+    assert.match(text, /^• Bundle ID: com\.spotify\.client$/m);
   }
 });
 
@@ -131,6 +139,7 @@ test('labels: iPad-only and TrollStore builds; invalid apps are dropped and repo
   const cypwn = build('cypwn');
   assert.equal(cypwn.file.apps[0].name, 'LocSim_1.4.1k_TS (TrollStore)');
   assert.match(cypwn.file.apps[0].localizedDescription, /^⚠ Not yet verified/);
+  assert.doesNotMatch(cypwn.file.apps[0].localizedDescription, /Bundle ID:/, 'an unverified build has no bundle ID line');
   assert.match(cypwn.file.apps[0].localizedDescription, /⚠ Source says: TrollStore\/Jailbreak only/);
   assert.equal(cypwn.file.website, 'https://ipa.cypwn.xyz');
 });
@@ -226,12 +235,14 @@ const verified = { size: 128_000_000, bundleID: 'a.b', minOSVersion: '15.0', dev
 const fileListOnly = { size: 5_000_000, libraries: ['Tweak.dylib'], extensions: [], bundleID: null, minOSVersion: null, deviceFamilies: null, version: null, buildVersion: null };
 const summaryOf = (facts, { entry = {}, ...options } = {}) => factsSummary({ facts, entry, jsonBundleID: 'a.b' }, { host: HOST, ...options });
 
-test('a verified build: tweaks, the iOS line and the footer, and no Extensions line when there are none', () => {
-  assert.equal(summaryOf(verified), ['• Tweaks: YouPiP', '• iOS 15.0 or later · iPhone, iPad', FOOTER].join('\n'));
+const ID = '• Bundle ID: a.b';
+
+test('a verified build: tweaks, bundle ID, the iOS line and the footer, with the App IDs when it has extensions', () => {
+  assert.equal(summaryOf(verified), ['• Tweaks: YouPiP', ID, '• iOS 15.0 or later · iPhone, iPad', FOOTER].join('\n'));
   assert.equal(summaryOf({ ...verified, libraries: [], extensions: ['Widget'] }), [
     '• Tweaks: none (unmodified app)',
-    '• Extensions: 1 (Widget) · uses 2 App IDs',
-    '• iOS 15.0 or later · iPhone, iPad',
+    ID,
+    '• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs',
     FOOTER,
   ].join('\n'));
 });
@@ -240,6 +251,8 @@ test('the iOS line leaves out what is not known', () => {
   assert.match(summaryOf({ ...verified, minOSVersion: null }, { entry: { minOSVersion: '12.0' } }), /^• iPhone, iPad$/m);
   assert.match(summaryOf({ ...verified, deviceFamilies: [] }), /^• iOS 15\.0 or later$/m);
   assert.equal(summaryOf(fileListOnly), ['• Tweaks: Tweak', PARTLY].join('\n'));
+  // With neither iOS nor devices known, the App IDs have the line to themselves.
+  assert.equal(summaryOf({ ...fileListOnly, extensions: ['Share'] }), ['• Tweaks: Tweak', '• Uses 2 App IDs', PARTLY].join('\n'));
 });
 
 test('warnings come first: damaged zip, TrollStore only, not made for iPhone, changed bundle ID', () => {
@@ -250,6 +263,7 @@ test('warnings come first: damaged zip, TrollStore only, not made for iPhone, ch
     '⚠ Not made for iPhone',
     CHANGED_ID,
     '• Tweaks: YouPiP',
+    ID,
     '• iOS 15.0 or later · iPad',
     FOOTER,
   ].join('\n'));
@@ -270,8 +284,7 @@ test('an unchecked IPA keeps its warning on top and is partly verified, not dama
   assert.equal(summaryOf(facts, { entry: { versions: [{ minOSVersion: '15.0' }] } }), [
     '⚠ Unchecked: Info.plist is packed with LZMA, which is not read here; details marked "Source says" are not from the IPA',
     '• Tweaks: none (unmodified app)',
-    '• Extensions: 1 (Share) · uses 2 App IDs',
-    '• iOS 15.0 or later (Source says)',
+    '• iOS 15.0 or later (Source says) · uses 2 App IDs',
     PARTLY,
   ].join('\n'));
 });

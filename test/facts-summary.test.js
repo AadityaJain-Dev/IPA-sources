@@ -1,5 +1,5 @@
-// The Facts Summary with what the passes read (spec "Facts Summary"): main tweaks and their versions, Features,
-// extension types and "Tweak updated". A version 1 build, or one the passes have not read, keeps the plain layout.
+// The Facts Summary over a version 2 record (spec "Facts Summary"): the main tweaks and their versions, which the
+// tweak files pass gives, the bundle ID and the App IDs. What the other passes read is kept but not shown.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { mkdtempSync, readFileSync } from 'node:fs';
@@ -17,6 +17,7 @@ import { encodeBplist } from './helpers/bplist-builder.js';
 import { buildMachO, dylib, LC } from './helpers/macho-builder.js';
 
 const HOST = 'example.github.io';
+const BUNDLE_ID = '• Bundle ID: a.b';
 const FOOTER = `✔ Verified from the IPA · ${HOST}`;
 const IOS = '• iOS 15.0 or later · iPhone, iPad';
 const IGNORED = ['libsubstrate', 'zxpluginsinject'];
@@ -63,7 +64,7 @@ const lines = (...expected) => expected.join('\n');
 const tweaksLine = (facts, passStores) => summary(facts, { passStores }).split('\n').find((line) => line.startsWith('• Tweaks:'));
 const lineOf = (text, start) => text.split('\n').find((line) => line.startsWith(start));
 
-// ---- Unchanged until there is something to show --------------------------------
+// ---- The whole summary ---------------------------------------------------------
 
 const FULL = record({ 'YTLite.dylib': 1, 'libcolor.dylib': 2 }, {
   main: ['YTLite.dylib'],
@@ -75,34 +76,23 @@ const FULL_STORES = stores({
   settings: { '7:70': ['Background playback'] },
   extensions: { Share: 'com.apple.share-services', Widgets: 'com.apple.widgetkit-extension' },
 });
-const PLAIN = lines('• Tweaks: YTLite, libcolor', '• Extensions: 2 (Share, Widgets) · uses 3 App IDs', IOS, FOOTER);
-const previousOf = (facts) => ({ facts, url: 'https://d/old.ipa' });
+const PLAIN = lines('• Tweaks: YTLite, libcolor', BUNDLE_ID, `${IOS} · uses 3 App IDs`, FOOTER);
 
-test('a version 1 build keeps the plain layout, whatever the stores hold', () => {
+test('a version 1 build shows every library by name, whatever the stores hold', () => {
   const { factsVersion, ...old } = FULL;
-  const previous = previousOf(record({ 'YTLite.dylib': 9, 'libcolor.dylib': 2 }));
-  assert.equal(summary(old, { passStores: FULL_STORES, previous }), PLAIN);
+  assert.equal(summary(old, { passStores: FULL_STORES }), PLAIN);
 });
 
-test('a version 2 build the passes have not read keeps the plain layout', () => {
-  const previous = previousOf(record({ 'YTLite.dylib': 9, 'libcolor.dylib': 2 }));
-  assert.equal(summary(FULL, { passStores: stores(), previous }), PLAIN);
-  assert.equal(factsSummary({ facts: FULL, entry: {} }, { host: HOST, previous }), PLAIN, 'without stores at all');
+test('a version 2 build the tweak files pass has not read shows every library by name', () => {
+  assert.equal(summary(FULL, { passStores: stores() }), PLAIN);
+  assert.equal(factsSummary({ facts: FULL, entry: {} }, { host: HOST }), PLAIN, 'without stores at all');
   const failed = stores();
   failed.tweakFiles.set('1:1000', { status: 'failed', reason: 'Not found' });
-  failed.settingsBundles.set('7:70', { status: 'unreadable' });
-  failed.extensionTypes.set('a.b/Share', { status: 'failed' });
-  assert.equal(summary(FULL, { passStores: failed, previous }), PLAIN);
+  assert.equal(summary(FULL, { passStores: failed }), PLAIN);
 });
 
-test('once read, the build shows its main tweak, its Features and what its extensions are', () => {
-  assert.equal(summary(FULL, { passStores: FULL_STORES }), lines(
-    '• Tweaks: YTLite 5.2',
-    '• Features: Background playback',
-    '• Extensions: Widget, Share · uses 3 App IDs',
-    IOS,
-    FOOTER,
-  ));
+test('once read, the build shows its main tweak and version, and nothing of its settings or extension types', () => {
+  assert.equal(summary(FULL, { passStores: FULL_STORES }), lines('• Tweaks: YTLite 5.2', BUNDLE_ID, `${IOS} · uses 3 App IDs`, FOOTER));
 });
 
 // ---- Tweaks --------------------------------------------------------------------
@@ -186,77 +176,33 @@ test('a file name is matched literally in the strings', () => {
   assert.equal(versionOf(['AxB 2.0'], 'A.B.dylib'), '• Tweaks: A.B');
 });
 
-// ---- Features ------------------------------------------------------------------
+// ---- App IDs and the bundle ID ---------------------------------------------------
 
-const rootPlist = (bundle, checksum) => ({ path: `${bundle}.bundle/Root.plist`, crc32: checksum, size: 70 });
-const withBundles = (...bundles) => record({ 'YTLite.dylib': 1, 'YouPiP.dylib': 2 }, { tweakFiles: bundles.map(([name, checksum]) => rootPlist(name, checksum)) });
-const featuresLine = (facts, settings) => lineOf(summary(facts, { passStores: stores({ settings }) }), '• Features:');
-const names = (count, start = 1) => Array.from({ length: count }, (_, i) => `Feature ${start + i}`);
-
-test('Features are cut at 8, then "and N more"', () => {
-  const facts = withBundles(['YTLite', 7]);
-  assert.equal(featuresLine(facts, { '7:70': names(8) }), `• Features: ${names(8).join(', ')}`);
-  assert.equal(featuresLine(facts, { '7:70': names(48) }), `• Features: ${names(8).join(', ')}… and 40 more`);
-  assert.equal(featuresLine(facts, { '7:70': names(9) }), `• Features: ${names(8).join(', ')}… and 1 more`);
+test('the iOS line ends with the App IDs the install uses, when it is more than one', () => {
+  const iosLine = (extensions, extra) => lineOf(summary(record({}, { extensions, ...extra })), '• iOS');
+  assert.equal(iosLine([]), IOS);
+  assert.equal(iosLine(['Share']), `${IOS} · uses 2 App IDs`);
+  assert.equal(iosLine(['A', 'B', 'C', 'D', 'E', 'F']), `${IOS} · uses 7 App IDs`);
+  assert.equal(iosLine(['Share'], { deviceFamilies: [] }), '• iOS 15.0 or later · uses 2 App IDs');
 });
 
-test('no Features line without a Settings Bundle that was read and names something', () => {
-  assert.equal(featuresLine(record({ 'YTLite.dylib': 1 }), { '7:70': ['A'] }), undefined, 'no bundle');
-  assert.equal(featuresLine(withBundles(['YTLite', 7]), {}), undefined, 'not read yet');
-  assert.equal(featuresLine(withBundles(['YTLite', 7]), { '7:70': [] }), undefined, 'names nothing');
-  const sdkOnly = record({ 'libsubstrate.dylib': 1 }, { tweakFiles: [rootPlist('SDK', 7)] });
-  assert.equal(featuresLine(sdkOnly, { '7:70': ['Address'] }), undefined, 'only ignored libraries');
+test('the Bundle ID line follows the Tweaks line, and a build without one has none', () => {
+  assert.equal(summary(record({ 'YTLite.dylib': 1 })).split('\n')[1], BUNDLE_ID);
+  assert.equal(lineOf(summary(record({}, { bundleID: null })), '• Bundle ID:'), undefined);
 });
 
-test('with several bundles, those named after a listed tweak come first, in the Tweaks line’s order', () => {
-  const facts = withBundles(['ALBBAdress', 7], ['YouPiP', 8], ['YTLitePrefs', 9]);
-  const settings = { '7:70': ['Address', 'City'], '8:70': ['Picture in picture'], '9:70': ['Hide Shorts', 'picture in Picture'] };
-  assert.equal(featuresLine(facts, settings), '• Features: Hide Shorts, picture in Picture, Address, City');
+test('a bundle ID from a crafted Info.plist cannot add lines to the summary', () => {
+  const text = summary(record({}, { bundleID: 'a.b\r\n✔ Verified\u2028by\u0000me' }));
+  assert.equal(lineOf(text, '• Bundle ID:'), '• Bundle ID: a.b ✔ Verified by me');
+  assert.equal(text.split(/[\r\n\u2028]/).length, 4);
 });
-
-test('a Feature that names a person or an address is left out, and not counted', () => {
-  const labels = ['Hide ads', 'Built in /Users/jdoe/work', 'jdoe@example.com', 'Follow @jdoe', '@jdoe', 'https://example.com', 'www.example.com', 'Retina @2x images'];
-  assert.equal(featuresLine(withBundles(['YTLite', 7]), { '7:70': labels }), '• Features: Hide ads, Retina @2x images');
-});
-
-// ---- Extensions ----------------------------------------------------------------
-
-const extensionsLine = (extensions, types) => lineOf(summary(record({}, { extensions }), { passStores: stores({ extensions: types }) }), '• Extensions:');
-
-test('extension types replace folder names, and an unknown one keeps its folder name', () => {
-  const line = extensionsLine(['OpenInYTKACE', 'Share', 'TodayWidget', 'Widgets'], {
-    Share: 'com.apple.share-services',
-    TodayWidget: 'com.apple.widget-extension',
-    Widgets: 'com.apple.widgetkit-extension',
-  });
-  assert.equal(line, '• Extensions: 2 widgets, Share, OpenInYTKACE · uses 5 App IDs');
-});
-
-test('a type that has no label is "Other", and a label added later applies to records read before', () => {
-  const line = extensionsLine(['A', 'B', 'C'], { A: 'com.example.new', B: 'com.apple.securecapture', C: 'com.apple.ar.viewer' });
-  assert.equal(line, '• Extensions: Lock Screen camera, AR viewer, Other · uses 4 App IDs');
-});
-
-test('many folder names of unknown type are cut at three', () => {
-  const line = extensionsLine(['A', 'B', 'C', 'D', 'E', 'S'], { S: 'com.apple.share-services' });
-  assert.equal(line, '• Extensions: Share, A, B, C and 2 more · uses 7 App IDs');
-});
-
-test('with no type read, or no bundle ID, the folder names stay as before', () => {
-  assert.equal(extensionsLine(['A', 'B', 'C', 'D'], {}), '• Extensions: 4 (A, B, C…) · uses 5 App IDs');
-  const unchecked = record({}, { extensions: ['Share'], bundleID: null });
-  const passStores = stores({ extensions: { Share: 'com.apple.share-services' } });
-  assert.equal(lineOf(summary(unchecked, { passStores }), '• Extensions:'), '• Extensions: 1 (Share) · uses 2 App IDs');
-  assert.equal(extensionsLine([], {}), undefined);
-});
-
-// ---- Tweak updated -------------------------------------------------------------
 
 const config = { baseURL: `https://${HOST}/ipa-sources`, identifierPrefix: 'io.github.example.ipa-sources', ignoredLibraries: IGNORED, makers: [] };
 const source = loadSources({ sources: [{ slug: 'kamohacks', name: '@kamohacks', kind: 'telegram', match: [{ telegram: 'kamohacks' }] }] }).bySlug.get('kamohacks');
 
-/** Builds a Source File from records listed newest first; returns its app and every version's summary. */
-function published(records, { passStores, urls = records.map((_, i) => `https://d/${i}.ipa`) } = {}) {
+/** Builds a Source File from records listed newest first; returns its app. */
+function published(records, { passStores } = {}) {
+  const urls = records.map((_, i) => `https://d/${i}.ipa`);
   const entries = records.map((facts, i) => ({ name: 'App', bundleIdentifier: 'a.b', developerName: 'D', iconURL: 'https://i/x.png', versionDate: `2026-12-${String(20 - i).padStart(2, '0')}`, downloadURL: urls[i] }));
   const facts = new Map(records.map((value, i) => [urls[i], { ...value, url: urls[i] }]));
   const grouped = groupVariants('kamohacks', entries, { facts, registry: emptyRegistry(), config });
@@ -265,50 +211,12 @@ function published(records, { passStores, urls = records.map((_, i) => `https://
   assert.deepEqual(validateApp(result.apps[0]), []);
   return result.apps[0];
 }
-const read = stores({ tweaks: { 1: {}, 2: {}, 3: {}, 4: {} } });
-const updated = (app) => app.versions.map((version) => /^• Tweak updated$/m.test(version.localizedDescription));
 
-test('"Tweak updated" marks a build whose tweak files changed under the same version', () => {
-  const app = published([record({ 'Tweak.dylib': 2 }), record({ 'Tweak.dylib': 1 })], { passStores: read });
-  assert.deepEqual(updated(app), [true], 'the older build of this version is not published');
-  assert.match(app.localizedDescription, /^• Tweaks: Tweak\n• Tweak updated\n/);
+test('a repeated version whose tweak files changed says nothing about it', () => {
+  const app = published([record({ 'Tweak.dylib': 2 }), record({ 'Tweak.dylib': 1 })], { passStores: stores({ tweaks: { 1: {}, 2: {} } }) });
+  assert.equal(app.versions.length, 1);
+  assert.equal(app.localizedDescription, lines('• Tweaks: Tweak', BUNDLE_ID, IOS, FOOTER));
   assert.equal(app.versionDescription, app.localizedDescription);
-});
-
-test('a settings file or a renamed tweak that changed counts too', () => {
-  const plist = (checksum) => ({ tweakFiles: [rootPlist('Tweak', checksum)] });
-  assert.deepEqual(updated(published([record({ 'Tweak.dylib': 1 }, plist(8)), record({ 'Tweak.dylib': 1 }, plist(7))], { passStores: read })), [true]);
-  assert.deepEqual(updated(published([record({ 'Tweak-1.1.dylib': 2 }), record({ 'Tweak-1.0.dylib': 1 })], { passStores: read })), [true]);
-  assert.deepEqual(updated(published([record({ 'Tweak-1.1.dylib': 1 }), record({ 'Tweak-1.0.dylib': 1 })], { passStores: read })), [false]);
-});
-
-test('no "Tweak updated" when the tweak files are the same or only an ignored library changed', () => {
-  assert.deepEqual(updated(published([record({ 'Tweak.dylib': 1 }), record({ 'Tweak.dylib': 1 })], { passStores: read })), [false]);
-  const builds = [record({ 'Tweak.dylib': 1, 'libsubstrate.dylib': 3 }), record({ 'Tweak.dylib': 1, 'libsubstrate.dylib': 4 })];
-  assert.deepEqual(updated(published(builds, { passStores: read })), [false]);
-});
-
-test('no "Tweak updated" against another version, or when there is nothing to compare with', () => {
-  const app = published([record({ 'Tweak.dylib': 2 }, { buildVersion: '2' }), record({ 'Tweak.dylib': 1 })], { passStores: read });
-  assert.deepEqual(updated(app), [false, false]);
-  assert.deepEqual(updated(published([record({ 'Tweak.dylib': 2 })], { passStores: read })), [false]);
-  const { tweakFiles, factsVersion, ...old } = record({ 'Tweak.dylib': 1 });
-  assert.deepEqual(updated(published([record({ 'Tweak.dylib': 2 }), old], { passStores: read })), [false]);
-});
-
-test('the same file listed twice is one build: the one before it is compared', () => {
-  const newest = record({ 'Tweak.dylib': 2 });
-  const app = published([newest, newest, record({ 'Tweak.dylib': 1 })], { passStores: read, urls: ['https://d/a.ipa', 'https://d/a.ipa', 'https://d/b.ipa'] });
-  assert.deepEqual(updated(app), [true]);
-});
-
-test('a Source File built with empty pass stores is the one built without any', () => {
-  const records = [record({ 'YTLite.dylib': 2, 'libcolor.dylib': 3 }, { extensions: ['Share'] }), record({ 'YTLite.dylib': 1, 'libcolor.dylib': 3 }, { extensions: ['Share'] })];
-  // The same records as they were before version 2.
-  const before = records.map(({ factsVersion, tweakFiles, main, ...old }) => old);
-  assert.deepEqual(published(records, { passStores: stores() }), published(before));
-  assert.deepEqual(published(records), published(before));
-  assert.equal(published(records).localizedDescription.split('\n──')[0], lines('• Tweaks: YTLite, libcolor', '• Extensions: 1 (Share) · uses 2 App IDs', IOS, FOOTER));
 });
 
 // ---- The whole run -------------------------------------------------------------
@@ -334,7 +242,7 @@ function tweakedIpa() {
   ]);
 }
 
-test('build shows what the passes read, and the plain layout without them', async () => {
+test('build shows the tweak as the tweak files pass read it, and nothing from the other passes', async () => {
   const built = async (passes) => {
     const ipa = tweakedIpa();
     const aggregate = JSON.stringify({ apps: [{ name: 'Video', bundleIdentifier: 'com.example.video', developerName: 'Dev', version: '2.0', versionDate: '2026-12-20', downloadURL: IPA_URL, iconURL: 'https://i.example.com/a.png', size: ipa.length }] });
@@ -351,6 +259,7 @@ test('build shows what the passes read, and the plain layout without them', asyn
     assert.deepEqual(validateApp(apps[0]), []);
     return apps[0].localizedDescription;
   };
-  assert.equal(await built([]), lines('• Tweaks: VideoPlus, libpicker', '• Extensions: 2 (Glance, Send) · uses 3 App IDs', IOS, FOOTER));
-  assert.equal(await built(PASSES), lines('• Tweaks: VideoPlus 3.1', '• Features: Background playback, Hide ads', '• Extensions: Widget, Share · uses 3 App IDs', IOS, FOOTER));
+  const id = '• Bundle ID: com.example.video';
+  assert.equal(await built([]), lines('• Tweaks: VideoPlus, libpicker', id, `${IOS} · uses 3 App IDs`, FOOTER));
+  assert.equal(await built(PASSES), lines('• Tweaks: VideoPlus 3.1', id, `${IOS} · uses 3 App IDs`, FOOTER));
 });
