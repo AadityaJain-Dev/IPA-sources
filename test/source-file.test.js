@@ -298,3 +298,23 @@ test('unverified and unreadable builds show the warnings and the iOS line only, 
   );
   assert.equal(summaryOf(null), '⚠ Not yet verified; details below are the Source\'s');
 });
+
+test('an app takes the Entry\'s tint unless it is black, else the icon\'s, else black', () => {
+  const tinted = (tintColor, iconTint) => {
+    const entry = { name: 'A', bundleIdentifier: 'a.b', version: '1.0', versionDate: '2026-12-10', downloadURL: 'https://d/a.ipa', developerName: 'D', iconURL: 'https://i/x.png', tintColor };
+    const facts = new Map([[entry.downloadURL, { status: 'ok', bundleID: 'a.b', version: '1.0', buildVersion: '1.0', libraries: [], extensions: [] }]]);
+    const grouped = groupVariants('apptesters', [entry], { facts, registry: emptyRegistry(), config });
+    const asked = [];
+    const appTint = (...pair) => (asked.push(pair.join('|')), iconTint);
+    const { file } = buildSourceFile(sources.bySlug.get('apptesters'), grouped, { config, facts, appTint });
+    assert.ok(asked.every((key) => key === 'a.b|none|noext'));
+    return file.apps[0].tintColor;
+  };
+  assert.equal(tinted('#ff8800', 'dc141e'), 'ff8800');
+  assert.equal(tinted('000000', 'dc141e'), 'dc141e');
+  assert.equal(tinted('#000', 'dc141e'), 'dc141e');
+  assert.equal(tinted(undefined, 'dc141e'), 'dc141e');
+  assert.equal(tinted('blue', 'dc141e'), 'dc141e');
+  assert.equal(tinted('000000', null), '000000');
+  assert.equal(tinted(undefined, null), '000000');
+});
