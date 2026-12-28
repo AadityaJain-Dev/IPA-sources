@@ -131,8 +131,9 @@ export function createHostRules({ config, hostState = new Map(), clock = realClo
     log(`Pausing ${name} for ${Math.round(wait / 1000)} s (${error.message}).`);
   };
 
-  // A host that gives no answer several times while the internet works is unreachable from here:
-  // skip it, and check it again after hostBackoff.recheckAfterDays days.
+  // A host that gives no answer several times while the internet works is skipped. One that never answered in this run
+  // is unreachable from here and checked again after hostBackoff.recheckAfterDays days. One that did answer had a
+  // passing fault: it is skipped for this run only, and nothing is saved.
   const otherHostAnswered = (host) => [...hosts.values()].some((h) => h !== host && clock.now() - h.lastAnswerAt < 5 * MINUTE);
   /** Counts a request the host did not answer. True when the host is skipped, so nothing else is to be done. */
   const unreachable = async (host, error, requestStartedAt, events = {}) => {
@@ -147,17 +148,22 @@ export function createHostRules({ config, hostState = new Map(), clock = realClo
     if (online && !host.skipped) mark(host, error, events);
     return host.skipped;
   };
-  const mark = (host, error, { name = host.key, onUnreachable = () => {} }) => {
+  const mark = (host, error, { name = host.key, onUnreachable = () => {}, onGiveUp = () => {} }) => {
     const now = clock.now();
     host.skipped = true;
     host.skipReason = error.message;
-    const record = { reason: error.message, since: new Date(now).toISOString(), nextCheckAt: new Date(now + hostBackoff.recheckAfterDays * DAY).toISOString() };
-    hostState.set(host.key, record);
-    onUnreachable(record);
     // The internet works, so this was not an outage.
     network.streak = 0;
     network.streakHosts.clear();
     network.offlineSince = null;
+    if (host.lastAnswerAt > -Infinity) {
+      onGiveUp();
+      log(`Skipping ${name} for the rest of this run: it answered earlier, then stopped answering (${error.message}).`);
+      return true;
+    }
+    const record = { reason: error.message, since: new Date(now).toISOString(), nextCheckAt: new Date(now + hostBackoff.recheckAfterDays * DAY).toISOString() };
+    hostState.set(host.key, record);
+    onUnreachable(record);
     log(`${name} is unreachable from here (${error.message}); skipping it until ${record.nextCheckAt.slice(0, 10)}.`);
     return true;
   };

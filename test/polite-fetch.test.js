@@ -278,3 +278,19 @@ test('a redirect on the way to a refusal does not start the backoff over', async
   await assert.rejects(get(feed, LIMIT), (error) => error instanceof HostTroubleError && error.status === 429);
   assert.ok(sent.length < 30, `${sent.length} requests`);
 });
+
+test('get: a host that answered and then stops answering is skipped for the run, with nothing saved', async () => {
+  const hostState = new Map();
+  const files = { [feed]: BODY, [second]: noAnswer() };
+  const { get, sent, messages } = setup(files, { hostState });
+  await get(feed, LIMIT);
+  await assert.rejects(get(second, LIMIT), (error) => error instanceof HostTroubleError && error.message === `${second}: ENOTFOUND`);
+  assert.equal(sent.length, 4);
+  await assert.rejects(get(feed, LIMIT), /skipped for the rest of this run/);
+  assert.equal(sent.length, 4);
+  assert.equal(hostState.size, 0);
+  assert.ok(messages.some((m) => /^Skipping feeds\.example\.com for the rest of this run/.test(m)));
+
+  const next = setup({ [feed]: BODY }, { hostState });
+  assert.equal((await next.get(feed, LIMIT)).response.status, 200);
+});

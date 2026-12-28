@@ -64,7 +64,12 @@ async function inspectAndRunPasses(urls, { stateDir, config, fetch, recheckHosts
     const builds = urls.map((url) => ({ url, facts: store.facts.get(url) })).filter((build) => build.facts?.status === STATUS.OK);
     const ran = await runPasses(passes, { ...shared, builds, stateDir, unlimited });
     const unreachable = [...inspection.unreachableHosts, ...ran.passes.flatMap((pass) => pass.unreachableHosts)];
-    return { ...inspection, unreachableHosts: unreachable, stoppedReason: ran.stoppedReason, passes: ran.passes };
+    // One row per skipped host, the first that gave up on it: each pass after that meets the host again.
+    const skipped = new Map();
+    for (const row of [inspection, ...ran.passes].flatMap((part) => part.skippedHosts)) {
+      if (!skipped.has(row.host)) skipped.set(row.host, row);
+    }
+    return { ...inspection, unreachableHosts: unreachable, skippedHosts: [...skipped.values()], stoppedReason: ran.stoppedReason, passes: ran.passes };
   } finally {
     saveHostState(path, hostState);
   }

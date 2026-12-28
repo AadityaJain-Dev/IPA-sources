@@ -123,11 +123,11 @@ Where the seed keeps its results (all under `.cache/` in the repository folder, 
 
 - `.cache/seed-report.md`: written at the end of every seed run. It shows how many IPAs are ok, damaged, failed, unreadable or never tried, which hosts still have work left, and every failed IPA with its reason.
 - `.cache/_state/ipa-facts/`: the facts store, one line per IPA download URL with everything read from it, in 16 files. An older `ipa-facts.jsonl` is moved into the folder by the next `seed`.
-- `.cache/_state/hosts.json`: hosts that gave no answer while the internet worked. They are skipped for a week. On another network or a VPN, run `npm run seed -- --recheck-hosts` to try them now.
+- `.cache/_state/hosts.json`: hosts that gave no answer at all in a run while the internet worked. They are skipped for a week. On another network or a VPN, run `npm run seed -- --recheck-hosts` to try them now.
 
 A broken IPA is tried 3 times (a day or two apart), then marked unreadable and checked again once a week. An IPA whose zip index is damaged is still published, with a "⚠ Damaged zip" line in its description. One packed with LZMA is published as "Unchecked".
 
-Some internet providers block GitHub's download host (`release-assets.githubusercontent.com`) or `files.catbox.moe`. The seed then marks the host unreachable after 3 tries and skips it for a week. Finish on another network or a VPN with `npm run seed -- --recheck-hosts`, or let the daily workflow read what's left.
+Some internet providers block GitHub's download host (`release-assets.githubusercontent.com`) or `files.catbox.moe`. The seed then marks the host unreachable after 3 tries and skips it for a week. A host that answered earlier in the same run and then stops is only skipped until the next run. Finish on another network or a VPN with `npm run seed -- --recheck-hosts`, or let the daily workflow read what's left.
 
 ### Running the seed
 
