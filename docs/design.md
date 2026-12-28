@@ -101,6 +101,34 @@ Contributors add an AltStore-format feed with one line in **`feeds.json`** on `m
 
 The other rules need the feed itself or the published files, so `source:check` will check them ([.scratch/contributing](../.scratch/contributing/spec.md), not built yet): that the slug was made from the feed's `name`; that a slug shared with `sources.json` really is that **Source**; that its `identifier` is not already listed; and that no published slug was renamed.
 
+## Wanted Lists
+
+What has no feed is listed in **`wanted/`** on `main`, so that someone can build a **Bridge** for it in another repository ([ADR-0004](adr/0004-read-only-json.md)). Anyone may add to a list by pull request.
+
+| File | What it lists | One entry |
+|---|---|---|
+| `wanted/github.json` | GitHub repositories that publish IPAs | `owner/repo` |
+| `wanted/telegram.json` | Telegram channels | the channel handle alone (5 to 32 letters, digits or `_`, starting with a letter): no `@`, no link |
+| `wanted/websites.json` | websites with IPA downloads | the host, then an optional path, with every `.` written `(dot)`: `www(dot)example(dot)com`. No scheme, so it is never a working link |
+
+- Each file is a JSON array of strings in `Array.prototype.sort()` order (capitals before small letters), without duplicates ignoring case, one entry a line, indented 2 spaces, with a final newline.
+- The build never reads them, and nothing here fetches what they name. **Bridges** built elsewhere read them from `main`.
+- `test/wanted.test.js` checks only this format, naming the file and the entry at fault. It never checks that a repository, channel or site exists.
+- An entry stays after a **Bridge** covers it; the maintainer may remove one that has a feed in `feeds.json`.
+- They started from the three Bridge specs in `.scratch/` and from the sources in [other-sources.md](other-sources.md) that none of those specs carried. The website Bridge's out-of-scope sites are not on them.
+
+## Contributing
+
+Anyone may contribute through GitHub issues and pull requests, under the repository's GPL-3.0, with no agreement to sign. A pull request does one of three things:
+
+- **adds a feed**: one line in `feeds.json` (see *Feeds*); nothing else adds a **Source**
+- **adds to a Wanted List** (see *Wanted Lists*)
+- **changes code**, documentation included
+
+Two guides say how: [CONTRIBUTING.md](../CONTRIBUTING.md) for people and [CONTRIBUTING-AGENTS.md](../CONTRIBUTING-AGENTS.md) for AI agents working for a contributor. They describe only what is built, so a change to what a contributor can do updates them.
+
+The issue forms in `.github/ISSUE_TEMPLATE/` (blank issues are off) are **Add a feed**, **Wanted Source**, **Fix a Source**, **Remove my Source**, **Bug report** and **Feature request**. A private feed's URL goes in none of them: its owner emails it to the maintainer. `.github/pull_request_template.md` is the checklist for a pull request.
+
 ## Trust Levels
 
 - `trust.json` on `main`, maintained by the maintainer: one object keyed by `slug`, for example `{ "ipavault": { "level": "trusted" }, "glesign": { "level": "caution", "reason": "…" } }`.
@@ -620,6 +648,12 @@ A state folder that is a git clone is kept in step with its remote by `backend.j
 - The repo is public, so Actions minutes are free. A job can run at most 6 h. The per-run IPA budget keeps daily runs to minutes.
 - Cloudflare serves the site as a static-assets Worker named `ipa-sources` (Cloudflare recommends Workers over Pages for new Git-connected sites). Workers Builds deploys the `publish` branch on every push: production branch `publish`, preview builds off, no build command, deploy command `npx wrangler deploy`. `deploy/wrangler.jsonc` on `main` (`name`, `compatibility_date`, `assets.directory: ./site`, no `main` script) is copied to the root of `publish` by every build; `name` must match the Worker's name. Custom domain `ipa-sources.aadityajain.dev`. Free plan: 20,000 files, 25 MiB per file.
 
+## Workflow (`.github/workflows/test.yml`)
+
+- Trigger: `pull_request` to `main`, from a fork too. Never `pull_request_target`, which would run a contributor's code with rights to this repository.
+- `permissions: contents: read`, no secrets, and the checkout keeps no token (`persist-credentials: false`).
+- Steps: check out the pull request; set up Node from `.nvmrc`; `npm ci`; `npm test`.
+
 ## Workflow (`.github/workflows/token-monitor.yml`)
 
 Watches the `<token>` in `fastsign.dev/d/<token>/<handle>/<file>` links, which changes over time. It runs separately from `publish.yml` and never touches the `publish` branch.
@@ -754,7 +788,7 @@ Two settings are kept out of it, in the environment or `.env`: `BACKEND_REPO`, w
   - the passes: which keys and from which IPA, budgets, retries, resume, a `.json` journal, and merging two copies of a store and its folder
   - the polite fetcher: redirects, size and HTTPS limits, a pause shared with IPA inspection, and a `label` keeping the URL out of logs and errors
 - `publish.yml` runs `npm test` before building, and nothing is published if tests fail. The token monitor runs no tests, deliberately.
-- The workflows are tested from their YAML: for `publish.yml`, the order of the secret check, the **Backend** checkout and the two pushes, and what the run artifact holds.
+- The workflows are tested from their YAML: for `publish.yml`, the order of the secret check, the **Backend** checkout and the two pushes, and what the run artifact holds; for `test.yml`, its trigger, permissions and commands, and that it names no secret. The issue forms are tested the same way, from their text.
 - `scripts/sample-ipa-contents.js` is a one-off measurement for [.scratch/ipa-reread](../.scratch/ipa-reread/spec.md) 02, not part of the pipeline: it reads about 50 IPAs from a copy of the facts store and writes `.cache/sample-report.md`. It asks a host for one thing at a time, `ipaReads.delayMs` apart, stops asking a host that answers 403, 429 or 503, and never requests `iTunesMetadata.plist`.
 
 ## Comments

@@ -1,0 +1,31 @@
+# Runs the tests on every pull request to main, from a fork too. It runs the contributor's own code, so it can only
+# read the repository and gets no secrets. Never make it pull_request_target. See docs/design.md "Workflow".
+name: Test
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out the pull request
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+
+      - name: Install the packages (Tailwind and the icons)
+        run: npm ci
+
+      - name: Test
+        run: npm test

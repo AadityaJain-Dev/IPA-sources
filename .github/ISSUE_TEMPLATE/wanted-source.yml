@@ -1,0 +1,31 @@
+name: Wanted Source
+description: List a GitHub repository, Telegram channel or website that has no feed yet.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        What has no feed goes on a [Wanted List](https://github.com/AadityaJain-Dev/IPA-sources/blob/main/CONTRIBUTING.md#wanted-lists). This project never reads it: someone builds a **Bridge** (a feed of their own, in another repository) and submits that feed like any other.
+
+        If you can open a pull request, add the entry to the list yourself. If the project already publishes an AltStore-format feed, use **Add a feed** instead.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - GitHub repository
+        - Telegram channel
+        - Website
+    validations:
+      required: true
+  - type: input
+    id: entry
+    attributes:
+      label: Entry
+      description: "GitHub: `owner/repo`. Telegram: the channel handle alone, no `@` and no link. Website: the host and an optional path with every dot written `(dot)`, such as `www(dot)example(dot)com`, never a working link."
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: What it publishes
+      description: Optional. The apps you find there.

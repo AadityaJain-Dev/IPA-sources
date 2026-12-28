@@ -1,0 +1,21 @@
+name: Bug report
+description: Something on the site, in a Source File or in the code works wrongly.
+body:
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      description: And the steps that lead to it.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: The page or Source slug, and the Store app with its version if it happened there.

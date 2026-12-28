@@ -1,0 +1,17 @@
+name: Feature request
+description: Something this project should do.
+body:
+  - type: textarea
+    id: request
+    attributes:
+      label: What you want, and why
+      description: The problem it solves matters more than the solution.
+    validations:
+      required: true
+  - type: checkboxes
+    id: closed
+    attributes:
+      label: Checked before
+      options:
+        - label: I checked [.scratch/closed.md](https://github.com/AadityaJain-Dev/IPA-sources/blob/main/.scratch/closed.md), the features already built or rejected
+          required: true
