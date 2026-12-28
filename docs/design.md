@@ -101,6 +101,22 @@ Contributors add an AltStore-format feed with one line in **`feeds.json`** on `m
 
 The other rules need the feed itself or the published files, so `source:check` will check them ([.scratch/contributing](../.scratch/contributing/spec.md), not built yet): that the slug was made from the feed's `name`; that a slug shared with `sources.json` really is that **Source**; that its `identifier` is not already listed; and that no published slug was renamed.
 
+## Wanted Lists
+
+What has no feed is listed in **`wanted/`** on `main`, so that someone can build a **Bridge** for it in another repository ([ADR-0004](adr/0004-read-only-json.md)). Anyone may add to a list by pull request.
+
+| File | What it lists | One entry |
+|---|---|---|
+| `wanted/github.json` | GitHub repositories that publish IPAs | `owner/repo` |
+| `wanted/telegram.json` | Telegram channels | the channel handle alone (5 to 32 letters, digits or `_`, starting with a letter): no `@`, no link |
+| `wanted/websites.json` | websites with IPA downloads | the host, then an optional path, with every `.` written `(dot)`: `www(dot)example(dot)com`. No scheme, so it is never a working link |
+
+- Each file is a JSON array of strings in `Array.prototype.sort()` order (capitals before small letters), without duplicates ignoring case, one entry a line, indented 2 spaces, with a final newline.
+- The build never reads them, and nothing here fetches what they name. **Bridges** built elsewhere read them from `main`.
+- `test/wanted.test.js` checks only this format, naming the file and the entry at fault. It never checks that a repository, channel or site exists.
+- An entry stays after a **Bridge** covers it; the maintainer may remove one that has a feed in `feeds.json`.
+- They started from the three Bridge specs in `.scratch/` and from the sources in [other-sources.md](other-sources.md) that none of those specs carried. The website Bridge's out-of-scope sites are not on them.
+
 ## Trust Levels
 
 - `trust.json` on `main`, maintained by the maintainer: one object keyed by `slug`, for example `{ "ipavault": { "level": "trusted" }, "glesign": { "level": "caution", "reason": "…" } }`.

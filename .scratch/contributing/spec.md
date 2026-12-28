@@ -82,7 +82,7 @@ Three files in `wanted/`, each a JSON array of strings in `Array.prototype.sort(
 | File | One entry | Example |
 | --- | --- | --- |
 | `wanted/github.json` | `owner/repo` | `viktor-svirsky/tether` |
-| `wanted/telegram.json` | the channel handle (5–32 letters, digits or `_`, starting with a letter): no `@`, no `t.me` link | `MelonsIPAs` |
+| `wanted/telegram.json` | the channel handle (5–32 letters, digits or `_`, starting with a letter): no `@`, no `t.me` link | `melonipas` |
 | `wanted/websites.json` | the host, then an optional path, with every `.` written `(dot)`; no scheme, so never a working link | `www(dot)example(dot)com`, `archive(dot)org/details/iOSObscura` |
 
 - This repository never fetches them. They are input for **Bridges** built elsewhere, which read them from `main`.
@@ -146,7 +146,7 @@ Checks:
 | 01 | [Guides, issue forms, PR template and PR tests](issues/01-guides-templates-tests.md) | 07, collect-step/02 | ready-for-agent |
 | 02 | [source:check for one feed](issues/02-source-check.md) | 01, collect-step/02, feed-collector/01 | ready-for-agent |
 | 06 | ["Not updated since" for broken feeds](issues/06-not-updated-since.md) | 01, collect-step/05 | ready-for-agent |
-| 07 | [Wanted Lists](issues/07-wanted-lists.md) | nothing | ready-for-agent |
+| 07 | Wanted Lists | nothing | done 2026-12-28 |
 
 Steps 03 (requested **Sources**), 04 (open feeds and **Bridges**) and 05 (open GitHub) were dropped in triage (roadmap 25).
 
