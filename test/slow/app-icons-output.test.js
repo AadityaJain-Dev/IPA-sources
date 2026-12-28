@@ -5,22 +5,22 @@ import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, statSync
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { crc32 } from 'node:zlib';
-import { validateConfig } from '../src/config.js';
-import { loadSources } from '../src/sources.js';
-import { emptyRegistry, groupVariants } from '../src/variants.js';
-import { buildSourceFile, validateApp } from '../src/source-file.js';
-import { runBuild } from '../src/pipeline.js';
-import { appIconsPass, openAppIcons } from '../src/icon-pass.js';
-import { readPassStore, writePassStore } from '../src/pass-store.js';
-import { tilePNG } from '../src/icons.js';
-import { fakeFetch, fakeClock, makeIpa } from './helpers/fake-host.js';
-import { buildZip } from './helpers/zip-builder.js';
-import { encodeBplist } from './helpers/bplist-builder.js';
-import { standardPNG } from './helpers/png-builder.js';
+import { validateConfig } from '../../src/config.js';
+import { loadSources } from '../../src/sources.js';
+import { emptyRegistry, groupVariants } from '../../src/variants.js';
+import { buildSourceFile, validateApp } from '../../src/source-file.js';
+import { runBuild } from '../../src/pipeline.js';
+import { appIconsPass, openAppIcons } from '../../src/icon-pass.js';
+import { readPassStore, writePassStore } from '../../src/pass-store.js';
+import { tilePNG } from '../../src/icons.js';
+import { fakeFetch, fakeClock, makeIpa } from '../helpers/fake-host.js';
+import { buildZip } from '../helpers/zip-builder.js';
+import { encodeBplist } from '../helpers/bplist-builder.js';
+import { standardPNG } from '../helpers/png-builder.js';
 
-const fixtureText = readFileSync(new URL('./fixtures/repo.json', import.meta.url), 'utf8');
+const fixtureText = readFileSync(new URL('../fixtures/repo.json', import.meta.url), 'utf8');
 const fixture = JSON.parse(fixtureText);
-const sourcesFile = JSON.parse(readFileSync(new URL('../sources.json', import.meta.url), 'utf8'));
+const sourcesFile = JSON.parse(readFileSync(new URL('../../sources.json', import.meta.url), 'utf8'));
 const config = validateConfig({
   aggregateURL: 'https://fastsign.dev/repo.json',
   baseURL: 'https://example.github.io/ipa-sources',

@@ -6,10 +6,10 @@ import { appendFileSync, chmodSync, cpSync, existsSync, mkdirSync, mkdtempSync, 
 import { dirname, join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { pathToFileURL } from 'node:url';
-import { pullState, pushState, redact } from '../src/backend.js';
-import { PinConflictError } from '../src/state-files.js';
-import { openFactsStore } from '../src/facts-store.js';
-import { main } from '../src/cli.js';
+import { pullState, pushState, redact } from '../../src/backend.js';
+import { PinConflictError } from '../../src/state-files.js';
+import { openFactsStore } from '../../src/facts-store.js';
+import { main } from '../../src/cli.js';
 
 const env = { GIT_AUTHOR_NAME: 'Test', GIT_AUTHOR_EMAIL: 'test@example.invalid', GIT_COMMITTER_NAME: 'Test', GIT_COMMITTER_EMAIL: 'test@example.invalid' };
 const git = (args, cwd) => execFileSync('git', ['-c', 'core.autocrlf=false', ...args], { cwd, env: { ...process.env, ...env }, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }).trim();

@@ -4,16 +4,16 @@ import assert from 'node:assert/strict';
 import { mkdtempSync, readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
-import { validateConfig } from '../src/config.js';
-import { runBuild, runSeed, progressLine } from '../src/pipeline.js';
-import { renderSeedReport } from '../src/site.js';
-import { readPassStore } from '../src/pass-store.js';
-import { tilePNG } from '../src/icons.js';
-import { fakeFetch, fakeClock, makeIpa } from './helpers/fake-host.js';
+import { validateConfig } from '../../src/config.js';
+import { runBuild, runSeed, progressLine } from '../../src/pipeline.js';
+import { renderSeedReport } from '../../src/site.js';
+import { readPassStore } from '../../src/pass-store.js';
+import { tilePNG } from '../../src/icons.js';
+import { fakeFetch, fakeClock, makeIpa } from '../helpers/fake-host.js';
 
-const fixtureText = readFileSync(new URL('./fixtures/repo.json', import.meta.url), 'utf8');
+const fixtureText = readFileSync(new URL('../fixtures/repo.json', import.meta.url), 'utf8');
 const fixture = JSON.parse(fixtureText);
-const sourcesFile = JSON.parse(readFileSync(new URL('../sources.json', import.meta.url), 'utf8'));
+const sourcesFile = JSON.parse(readFileSync(new URL('../../sources.json', import.meta.url), 'utf8'));
 const config = validateConfig({
   aggregateURL: 'https://fastsign.dev/repo.json',
   baseURL: 'https://example.github.io/ipa-sources',

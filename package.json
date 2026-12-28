@@ -28,7 +28,9 @@
     "node": ">=22"
   },
   "scripts": {
-    "test": "node --test \"test/**/*.test.js\"",
+    "test": "node --test --test-reporter=./test/reporter.js \"test/*.test.js\"",
+    "test:slow": "node --test --test-reporter=./test/reporter.js \"test/slow/*.test.js\"",
+    "test:all": "node --test --test-reporter=./test/reporter.js \"test/*.test.js\" \"test/slow/*.test.js\"",
     "build": "node src/cli.js build",
     "seed": "node src/cli.js seed",
     "seed:upload": "node src/cli.js seed-upload",

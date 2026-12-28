@@ -93,7 +93,7 @@ You need Node.js 22 or newer.
 
 ```sh
 npm ci      # install the packages
-npm test    # run the tests
+npm test    # run the fast tests; GitHub runs all of them on your pull request
 ```
 
 [Running it](README.md#running-it) shows how to build the site locally; use the small trial there.

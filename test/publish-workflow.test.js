@@ -39,7 +39,7 @@ test('checks the Backend out into ./backend, named only by the secrets', () => {
   assert.deepEqual(text.match(/^ *repository:.*$/gm).map((line) => line.trim()), ['repository: ${{ secrets.BACKEND_REPO }}']);
   // The token is not on disk while dependencies install and tests run.
   assert.ok(indexOf(/npm ci/) < indexOf(CHECKOUT));
-  assert.ok(indexOf(/npm test/) < indexOf(CHECKOUT));
+  assert.ok(indexOf(/npm run test:all/) < indexOf(CHECKOUT));
 });
 
 test('a failed Backend checkout stops the run with its own message, before building', () => {

@@ -6,12 +6,12 @@ import { chmodSync, cpSync, existsSync, mkdirSync, mkdtempSync, readdirSync, rea
 import { basename, dirname, join, resolve } from 'node:path';
 import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
-import { main } from '../src/cli.js';
-import { loadBackend, ConfigError } from '../src/config.js';
-import { mergeBackendState, BACKEND_TIMEOUT_MS } from '../src/seed-upload.js';
-import { FactsMap, readFacts, writeFactsFolder, FACTS_DIR } from '../src/facts-store.js';
-import { openArchive, ENTRY_ARCHIVE_DIR } from '../src/entry-archive.js';
-import { namesGitHubRepo } from '../src/backend.js';
+import { main } from '../../src/cli.js';
+import { loadBackend, ConfigError } from '../../src/config.js';
+import { mergeBackendState, BACKEND_TIMEOUT_MS } from '../../src/seed-upload.js';
+import { FactsMap, readFacts, writeFactsFolder, FACTS_DIR } from '../../src/facts-store.js';
+import { openArchive, ENTRY_ARCHIVE_DIR } from '../../src/entry-archive.js';
+import { namesGitHubRepo } from '../../src/backend.js';
 
 const identity = { GIT_AUTHOR_NAME: 'Test', GIT_AUTHOR_EMAIL: 'test@example.invalid', GIT_COMMITTER_NAME: 'Test', GIT_COMMITTER_EMAIL: 'test@example.invalid' };
 const git = (args, cwd) => execFileSync('git', ['-c', 'core.autocrlf=false', ...args], { cwd, env: { ...process.env, ...identity }, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }).trim();
@@ -383,7 +383,7 @@ test('no seed command writes _state, or anything else, to publish', async () => 
 });
 
 test('backend.js is the only code that runs git, so no command can reach publish on its own', () => {
-  const src = fileURLToPath(new URL('../src', import.meta.url));
+  const src = fileURLToPath(new URL('../../src', import.meta.url));
   const running = readdirSync(src, { recursive: true })
     .filter((name) => name.endsWith('.js') && readFileSync(join(src, name), 'utf8').includes('node:child_process'))
     .map((name) => name.replaceAll('\\', '/'));

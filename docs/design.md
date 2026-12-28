@@ -641,7 +641,7 @@ A state folder that is a git clone is kept in step with its remote by `backend.j
   1. stop with `BACKEND_TOKEN or BACKEND_REPO missing` when either secret is empty (an empty repository name would make `actions/checkout` check out this repository)
   2. check out `main`
   3. set up Node 22
-  4. `npm ci`, then `npm test`
+  4. `npm ci`, then `npm run test:all` (the slow tests too)
   5. check out `publish` into a work folder (create it as an orphan branch if it does not exist)
   6. check out the **Backend** into `./backend` (gitignored), after the tests so the token is not on disk while they run; if that fails, stop with `BACKEND_TOKEN missing or expired`
   7. build into the work folder with `--state backend`
@@ -657,7 +657,7 @@ A state folder that is a git clone is kept in step with its remote by `backend.j
 
 - Trigger: `pull_request` to `main`, from a fork too. Never `pull_request_target`, which would run a contributor's code with rights to this repository.
 - `permissions: contents: read`, no secrets, and the checkout keeps no token (`persist-credentials: false`).
-- Steps: check out the pull request; set up Node from `.nvmrc`; `npm ci`; `npm test`.
+- Steps: check out the pull request; set up Node from `.nvmrc`; `npm ci`; `npm run test:all`.
 
 ## Workflow (`.github/workflows/token-monitor.yml`)
 
@@ -794,7 +794,8 @@ Two settings are kept out of it, in the environment or `.env`: `BACKEND_REPO`, w
   - host backoff and the offline stop
   - the passes: which keys and from which IPA, budgets, retries, resume, a `.json` journal, and merging two copies of a store and its folder
   - the polite fetcher: redirects, size and HTTPS limits, a pause shared with IPA inspection, and a `label` keeping the URL out of logs and errors
-- `publish.yml` runs `npm test` before building, and nothing is published if tests fail. The token monitor runs no tests, deliberately.
+- **Fast and slow tests.** `test/*.test.js` are the fast tests (`npm test`, about 10 seconds). `test/slow/` holds the tests that create git repositories or run whole builds (`npm run test:slow`, about 3 minutes); `npm run test:all` runs both. Both workflows run `test:all`. `test/reporter.js` prints only failures and one line of totals.
+- `publish.yml` runs `npm run test:all` before building, and nothing is published if tests fail. The token monitor runs no tests, deliberately.
 - The workflows are tested from their YAML: for `publish.yml`, the order of the secret check, the **Backend** checkout and the two pushes, and what the run artifact holds; for `test.yml`, its trigger, permissions and commands, and that it names no secret. The issue forms are tested the same way, from their text.
 - `scripts/sample-ipa-contents.js` is a one-off measurement for [.scratch/ipa-reread](../.scratch/ipa-reread/spec.md) 02, not part of the pipeline: it reads about 50 IPAs from a copy of the facts store and writes `.cache/sample-report.md`. It asks a host for one thing at a time, `ipaReads.delayMs` apart, stops asking a host that answers 403, 429 or 503, and never requests `iTunesMetadata.plist`.
 

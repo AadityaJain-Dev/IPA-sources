@@ -5,11 +5,11 @@ import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, writeFil
 import { join, resolve } from 'node:path';
 import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
-import { main } from '../src/cli.js';
-import { validateConfig } from '../src/config.js';
-import { runBuild } from '../src/pipeline.js';
-import { tilePNG } from '../src/icons.js';
-import { fakeFetch, fakeClock, makeIpa } from './helpers/fake-host.js';
+import { main } from '../../src/cli.js';
+import { validateConfig } from '../../src/config.js';
+import { runBuild } from '../../src/pipeline.js';
+import { tilePNG } from '../../src/icons.js';
+import { fakeFetch, fakeClock, makeIpa } from '../helpers/fake-host.js';
 
 const config = validateConfig({
   aggregateURL: 'https://fastsign.dev/repo.json',
@@ -128,7 +128,7 @@ test('seed keeps its state in .cache/_state unless --state names another folder'
   const io = () => ({ ...capture(), download, env: { BACKEND_REPO: 'owner/backend' } });
   await main(['seed', '--aggregate', missing], io());
   await main(['seed', '--aggregate', missing, '--state', state], io());
-  assert.deepEqual(seen, [fileURLToPath(new URL('../.cache/_state', import.meta.url)), resolve(state)]);
+  assert.deepEqual(seen, [fileURLToPath(new URL('../../.cache/_state', import.meta.url)), resolve(state)]);
 });
 
 test('seed --state is where the reading itself keeps its files', async () => {

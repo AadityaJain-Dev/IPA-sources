@@ -40,6 +40,17 @@ The site is live: people have our Source Files in their Stores and apps installe
 
 Adding fields, apps, versions or Sources is not breaking. Neither is changing description text, the run report or the **Backend**'s internal files, as long as the next run reads them.
 
+## Tests
+
+Tests cost time and context, so run as few as tell you something.
+
+- `npm test` runs the fast tests (`test/*.test.js`, about 10 seconds). `test/slow/` holds the tests that create git repositories or run whole builds (`npm run test:slow`, about 3 minutes). `npm run test:all` runs both; the PR and publish workflows run it.
+- In a new worktree, run `npm ci` first.
+- While working, run only the test files of the code you change: `node --test --test-reporter=./test/reporter.js test/zip.test.js`.
+- Before committing, run `npm test` once, plus each `test/slow/` file that imports a module you changed (`grep -l "src/<module>.js" test/slow/*.js`). Run `npm run test:all` only when you change the **Backend**, seed or state code.
+- The reporter prints each failure in full and one line of totals. Don't re-run a passing suite to read more of it.
+- A new test that creates a git repository or calls `runBuild` goes in `test/slow/`.
+
 ## Git workflow for agents
 
 Working for a contributor (a fork and a pull request)? Follow [CONTRIBUTING-AGENTS.md](CONTRIBUTING-AGENTS.md) too.
@@ -54,7 +65,8 @@ Working for a contributor (a fork and a pull request)? Follow [CONTRIBUTING-AGEN
 ## Commands
 
 ```sh
-npm test             # node --test
+npm test             # the fast tests (about 10 seconds)
+npm run test:all     # every test, the slow git and build tests too (about 4 minutes)
 npm run icons:check  # compare saved Source Icons with the Sources' current pictures (report only)
 npm run build        # full run into the local publish work folder
 npm run seed         # first full IPA read, resumable; report in .cache/seed-report.md

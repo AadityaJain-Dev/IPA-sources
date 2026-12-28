@@ -12,7 +12,7 @@
 
 ## Checks
 
-- [ ] `npm test` passes
+- [ ] `npm test` passes (GitHub also runs `npm run test:all`, the slow tests included)
 - [ ] No published identity changed (a Source's slug or identifier, `identifierPrefix`, `baseURL`, a Variant ID)
 - [ ] No new npm package, or why it is needed:
 - [ ] For a behaviour change: `docs/design.md` is updated

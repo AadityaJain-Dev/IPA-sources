@@ -4,14 +4,14 @@ import assert from 'node:assert/strict';
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
-import { factsKey, FactsMap, readFactsFile, markAndPrune, openFactsStore } from '../src/facts-store.js';
-import { ENTRY_ARCHIVE_DIR } from '../src/entry-archive.js';
-import { selectWork } from '../src/inspector.js';
-import { neverAttempted, runBuild } from '../src/pipeline.js';
-import { validateConfig } from '../src/config.js';
-import { renderReport } from '../src/site.js';
-import { fakeFetch, fakeClock, makeIpa } from './helpers/fake-host.js';
-import { storeLines } from './helpers/facts.js';
+import { factsKey, FactsMap, readFactsFile, markAndPrune, openFactsStore } from '../../src/facts-store.js';
+import { ENTRY_ARCHIVE_DIR } from '../../src/entry-archive.js';
+import { selectWork } from '../../src/inspector.js';
+import { neverAttempted, runBuild } from '../../src/pipeline.js';
+import { validateConfig } from '../../src/config.js';
+import { renderReport } from '../../src/site.js';
+import { fakeFetch, fakeClock, makeIpa } from '../helpers/fake-host.js';
+import { storeLines } from '../helpers/facts.js';
 
 const DAY = 86_400_000;
 const NOW = Date.parse('2026-12-26T03:00:00Z');
@@ -101,7 +101,7 @@ const config = validateConfig({
   identifierPrefix: 'io.github.example.ipa-sources',
   ipaReads: { maxPerRun: 1000, concurrency: { default: 2 }, delayMs: 0, timeoutMs: 5000, maxTries: 5, pruneAfterDays: 30 },
 });
-const sourcesFile = JSON.parse(readFileSync(new URL('../sources.json', import.meta.url), 'utf8'));
+const sourcesFile = JSON.parse(readFileSync(new URL('../../sources.json', import.meta.url), 'utf8'));
 const entry = (token, n) => ({ name: `App ${n}`, bundleIdentifier: `com.example.app${n}`, version: '1.0', versionDate: '2026-12-01', downloadURL: tg(token, `${n}-App.ipa`), size: 100 });
 const aggregate = (token, count) => JSON.stringify({ name: 'Test', apps: Array.from({ length: count }, (_, i) => entry(token, i)) });
 const network = (token, count) => {

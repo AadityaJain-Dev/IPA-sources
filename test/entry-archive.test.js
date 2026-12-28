@@ -1,5 +1,5 @@
 // The Entry archive: one line for every Entry ever seen, by Facts key (.scratch/entry-archive/spec.md). Not the facts
-// archive (`ipa-facts-archive/`, test/facts-archive.test.js), which keeps IPA facts records.
+// archive (`ipa-facts-archive/`, test/slow/facts-archive.test.js), which keeps IPA facts records.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
