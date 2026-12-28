@@ -357,3 +357,48 @@ test('a Source File’s description and tint are validated', () => {
   assert.deepEqual(validateSourceFile({ description: 'd', tintColor: '#0f8a7e' }), ['bad tintColor']);
   assert.deepEqual(validateSourceFile({ description: 'd', tintColor: 'ff0f8a7e' }), ['bad tintColor']);
 });
+
+// ---- category (.scratch/source-categories) ----------------------------------
+
+const categoryApps = (builds, { genres } = {}) => {
+  const source = sources.bySlug.get('ipavault');
+  const entries = builds.map(({ name, category }, n) => ({ name, category, bundleIdentifier: `c.${name}`, version: '1', versionDate: `2026-01-0${n + 1}`, downloadURL: `https://c/${n}.ipa`, iconURL: 'https://i/x.png' }));
+  const read = new Map(builds.map(({ name, appStore }, n) => ok(`https://c/${n}.ipa`, { bundleID: `c.${name}`, version: '1', buildVersion: String(n), appStore })));
+  const grouped = groupVariants('ipavault', entries, { facts: read, registry: emptyRegistry(), config });
+  const built = buildSourceFile(source, grouped, { config, facts: read, genres });
+  return { ...built, categories: Object.fromEntries(built.file.apps.map((app) => [app.name, app.category])) };
+};
+
+test('category: the Variant\'s own genre, else the App\'s, else the Entry\'s, else none', () => {
+  const genres = new Map([['c.own', { genreId: 6014 }], ['c.app', { genreId: 6005 }]]);
+  const { categories, file, unknownCategories } = categoryApps([
+    { name: 'own', appStore: { genreId: 6008 }, category: 'games' },
+    { name: 'app', appStore: null, category: 'games' },
+    { name: 'entry', category: 'Game' },
+    { name: 'v1', appStore: { genreId: null, genre: null } },
+    { name: 'unknown', category: 'Tweaked' },
+    { name: 'again', category: ' tweaked ' },
+  ], { genres });
+  assert.deepEqual(categories, { own: 'photo-video', app: 'social', entry: 'games', v1: undefined, unknown: undefined, again: undefined });
+  assert.ok(!('category' in file.apps.find((app) => app.name === 'v1')));
+  assert.deepEqual(unknownCategories, ['tweaked', 'tweaked']);
+});
+
+test('category: an unknown Entry value is not counted when a genre decides', () => {
+  assert.deepEqual(categoryApps([{ name: 'own', appStore: { genreId: 6014 }, category: 'Tweaked' }]).unknownCategories, []);
+});
+
+test('category: an older build of the Variant supplies the genre the newest lacks', () => {
+  const source = sources.bySlug.get('ipavault');
+  const entries = [1, 2].map((n) => ({ name: 'Two', bundleIdentifier: 'c.two', version: String(n), versionDate: `2026-01-0${n}`, downloadURL: `https://c/two${n}.ipa`, iconURL: 'https://i/x.png' }));
+  const read = new Map([1, 2].map((n) => ok(`https://c/two${n}.ipa`, { bundleID: 'c.two', version: String(n), appStore: n === 1 ? { genreId: 6026 } : null })));
+  const grouped = groupVariants('ipavault', entries, { facts: read, registry: emptyRegistry(), config });
+  const { file } = buildSourceFile(source, grouped, { config, facts: read, genres: new Map([['c.two', { genreId: 6014 }]]) });
+  assert.equal(file.apps[0].category, 'developer');
+});
+
+test('validateApp rejects a category that is not one of the eight', () => {
+  const app = build('ipavault').file.apps[0];
+  assert.deepEqual(validateApp({ ...app, category: 'photo-video' }), []);
+  for (const category of ['Photo & Video', 'Games', 6014, '', null]) assert.deepEqual(validateApp({ ...app, category }), ['bad category'], String(category));
+});

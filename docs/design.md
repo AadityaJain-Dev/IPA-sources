@@ -279,7 +279,7 @@ A build counts as verified only when its Info.plist was read (the IPA gave a bun
 - The file is read only when the file list has it (`hasITunesMetadata`), with one `readZipEntry` capped at 128 KB, so an IPA without it costs no extra request.
 - It also holds the downloader's Apple ID, name and purchase details, so only an allowlist is kept (`src/itunes-metadata.js`): `itemId`, `softwareVersionBundleId`, `itemName`, `artistName`, `artistId`, `genre`, `genreId`, `subgenres` (each only `genreId` and `genre`, at most 16, in the plist's order) and `releaseDate`. A key that is missing or of the wrong type is `null`, and so is a string over 256 characters. The file itself is never stored, logged or quoted in an error.
 - `appStore` is `null` when the file is not there, is not a plist dictionary, is over the cap or cannot be unpacked. A host in trouble during the read is not a missing file: it is handled like any other (see the errors table).
-- A version 1 record, `appStore: null` and `genreId: null` all mean "no genre".
+- A version 1 record, `appStore: null` and `genreId: null` all mean "no genre" (unless a `genre` name the category table knows stands without an ID).
 
 **Single files.** Any other file inside an IPA is read with `readZipEntry(name, { maxCompressed, maxBytes, partial })`, on an IPA opened with the reader's `open(url)` (its size and file list).
 
@@ -430,7 +430,7 @@ Re-running the same command resumes: URLs already `ok`, and `unreadable` ones no
 
 ## App Store lookup
 
-The daily build (not `seed`) asks Apple's public lookup API about the real bundle IDs in the facts of every IPA it knows ([ADR-0006](adr/0006-app-store-lookup.md), `app-store.js`), never a derived **Variant ID** or the JSON's ID. Nothing published uses the answers yet. An ID that is not letters, digits, `.`, `_` and `-` (at most 255) is not asked.
+The daily build (not `seed`) asks Apple's public lookup API about the real bundle IDs in the facts of every IPA it knows ([ADR-0006](adr/0006-app-store-lookup.md), `app-store.js`), never a derived **Variant ID** or the JSON's ID. Only the genre is published so far, as a `category` (see *Source File format*). An ID that is not letters, digits, `.`, `_` and `-` (at most 255) is not asked.
 
 - **Due**: every bundle ID with no record, at once; and a record 30 days (`appStore.recheckAfterDays`) after `checkedAt`, oldest first, at most a thirtieth of all records per run (at least `appStore.minRechecksPerRun`, 200).
 - **Requests**: `https://itunes.apple.com/lookup` with up to 100 comma-separated IDs (Apple answered `502` to every request with 200 bundle IDs, and took 150) (`appStore.idsPerRequest`). An app found before is asked by `id=` (its `trackId`) in the storefront it was found in. The others are asked by `bundleId=`, matched whatever the case, in `us`, then for what is still missing in `cn`, `jp` and `kr`.
@@ -520,8 +520,13 @@ Each app (**Variant**):
   - Names are otherwise left as the **Source** wrote them.
 - `bundleIdentifier` and `bundleID`: the **Variant ID**
 - `iconURL` and `icon`: the newest **Entry**'s `iconURL`, else its `icon`. Only when the **Entry** has neither as an http(s) URL, they are the stored icon, `<baseURL>/app-icons/<crc32>-<size>.png` (see *App icons pass*), looked up by the bundle ID and **Fingerprint** of the **Variant**'s newest verified build. A **Variant** with no verified build gets none. A **Source**'s own icon is never replaced. An app with no icon from either is left out (see *Validation*)
-- `developerName`, `subtitle`, `category`: from the newest **Entry**, unchanged (`category` is to be mapped onto AltStore's list: [.scratch/source-categories](../.scratch/source-categories/spec.md))
-- `category` (decided 2026-12-27): always one of AltStore's eight lowercase values (`developer`, `entertainment`, `games`, `lifestyle`, `photo-video`, `social`, `utilities`, `other`), or absent. Never a free-form genre: AltStore, SideStore and BariStore would file the app under Other. Until the mapping is built, the **Entry**'s own value is still copied as it is (only FastSign's own app has one)
+- `developerName`, `subtitle`: from the newest **Entry**, unchanged
+- `category`: always one of AltStore's eight lowercase values (`developer`, `entertainment`, `games`, `lifestyle`, `photo-video`, `social`, `utilities`, `other`), or absent (decided 2026-12-27). Never a free-form genre: AltStore, SideStore and BariStore would file the app under Other. The first of these that gives one (`src/category.js`, which holds the genre table):
+  1. the App Store genre in `iTunesMetadata.plist` of the newest build of the **Variant** that has one
+  2. the genre of the same **App** (real bundle ID) across all **Sources**: the newest build's with a plist genre, else the primary genre of its *App Store lookup* record (a `missing` record has none; an app the store stopped returning keeps its last one). An unverified **Variant** has no real bundle ID, so it skips this
+  3. the newest **Entry**'s own `category`, trimmed and lowercased, when it is one of the eight or an alias: `game`; `photo & video`, `photo and video`, `photo`, `video`; `utility`, `tools`; `social networking`; `developer tools`. Anything else is dropped and counted in the run report
+
+  A genre is mapped by its number, else (with no number) by its English name; an unknown number is `other`, game subgenres 7001 to 7019 are `games`, and an unknown name with no number is no genre
 - `tintColor`: six hex digits without `#`, on every app. It is the newest **Entry**'s, unless that is missing, unusable or `000000` (which the **Aggregate Repo** writes for every app). Three digits are widened (`f80` → `ff8800`); eight are left out, because AltStore reads them as ARGB and Feather as RGBA. Else it is the `tint` of the stored icon (see *App icons pass*) of the **Variant**'s newest verified build, also when the app shows the **Source**'s own icon. Else `000000`
 - `screenshots` and `screenshotURLs`: from the newest **Entry**, rewritten into one shape (see [store-compatibility.md](store-compatibility.md)):
   - `screenshots` is `{ iphone: [...], ipad: [...] }`. Each item is a URL, or `{ imageURL, width, height }` when both sizes are whole numbers from 1 to 32767 (AltStore reads them as Int16).
@@ -549,6 +554,7 @@ AltStore, SideStore and Feather fail the **entire** source if any one app is inv
 - `tintColor`, when present, must be six hex digits
 - the file's own `description` must be a non-empty string and its `tintColor`, when present, six hex digits. The build makes both, so a failure stops the build
 - `screenshotURLs`, when present, must be URLs; `screenshots`, when present, must be `{ iphone, ipad }`, with a size on every iPad screenshot
+- `category`, when present, must be one of the eight values (see *Source File format*)
 - no `marketplaceID`
 - at least one version
 
@@ -639,6 +645,7 @@ wrangler.jsonc             the Worker config, copied from deploy/
   - hosts skipped this run, by the IPA reads or a pass, with the reason: one row per host, with what was left on it (IPAs, or a pass's keys) when it was first skipped
   - values corrected by the IPA (min iOS, size, bundle ID, version)
   - unknown libraries
+  - **Entry** `category` values that were left out because they map to none of the eight, with how many published apps had each
   - new **Variants** and **Variant IDs**
   - apps dropped by validation
   - apps published with our icon, when there are any
