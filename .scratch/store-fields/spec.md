@@ -8,7 +8,7 @@ Written 2026-12-28, after comparing our **Source Files** with the JSON BariStore
 
 - 448 **Source Files**, 4,744 apps. Every app's `tintColor` is `000000`, copied from its **Entry**: the **Aggregate Repo** writes black for every app. AltStore and SideStore colour an app's buttons and banner with it, so every app looks the same, and black is hard to see in dark mode.
 - A **Source File** has `name`, `identifier`, `subtitle` (the kind of **Source**), `sourceURL`, `iconURL`, `website`, `META` and `news`. It has no `description` and no `tintColor`, which AltStore shows on a source's page.
-- Category and screenshots are covered elsewhere: [source-categories 01](../source-categories/issues/01-category-in-source-files.md) and [app-store-lookup 02](../app-store-lookup/issues/02-screenshots.md).
+- Category and screenshots are covered elsewhere: [source-categories 01](../source-categories/spec.md) and [app-store-lookup 02](../app-store-lookup/issues/02-screenshots.md).
 - Not possible, recorded in [closed.md](../closed.md): `sha256`, `releaseChannels`, `featuredApps`.
 
 ## Decisions (maintainer, 2026-12-28)

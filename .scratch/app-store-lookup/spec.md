@@ -40,7 +40,7 @@ The daily run asks Apple's public lookup API about the real bundle IDs we know, 
 - **Not found anywhere** is a record too (`missing`, with `checkedAt`), checked again monthly like the others: a sideload-only app can reach the App Store later.
 - **Politeness.** One request at a time to `itunes.apple.com`, at least 3.5 seconds apart (under Apple's 20 a minute), up to 100 IDs each (200 bundle IDs were answered `502` on 2026-12-28). A failed request is retried once after 30 seconds; if it fails again, its records are left as they were and are due again next run.
 - **Failures never fail the run.** A failed or reshaped answer is logged in the run report (requests made, found, missing, failed), and yesterday's records stay.
-- **Published only through other steps.** The store lives in the **Backend**. Two steps use it in **Source Files**: [source-categories 01](../source-categories/issues/01-category-in-source-files.md) maps its genre to a `category`, and step 02 gives an app without screenshots Apple's iPhone screenshots.
+- **Published only through other steps.** The store lives in the **Backend**. Two steps use it in **Source Files**: [source-categories 01](../source-categories/spec.md) maps its genre to a `category`, and step 02 gives an app without screenshots Apple's iPhone screenshots.
 - **Screenshots, knowingly** (maintainer, 2026-12-28): they show the App Store app, not the tweaked build, and Apple's terms on the page cover app icons as "Promo Content" without naming screenshots. iPhone only, because AltStore and SideStore reject a whole **Source File** for an iPad screenshot without a size.
 
 ## Tickets

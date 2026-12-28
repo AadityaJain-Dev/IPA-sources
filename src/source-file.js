@@ -4,6 +4,7 @@ import { normalizeLibraryName } from './ipa-contents.js';
 import { fingerprintOf } from './variants.js';
 import { STATUS } from './facts-store.js';
 import { mainTweaks } from './summary-facts.js';
+import { CATEGORIES, categoryOfGenre, categoryOfText } from './category.js';
 
 const SEPARATOR = '──────────';
 const KIND_LABELS = { telegram: 'Telegram channel', repository: 'Repository', website: 'Website', developer: 'Developer’s own releases', mixed: 'Mixed Sources' };
@@ -89,6 +90,21 @@ function fullDate(date) {
 }
 
 const text = (value) => (typeof value === 'string' ? value.trim() : typeof value === 'number' ? String(value) : '');
+
+/**
+ * The app's Store category (spec "Source File format"): from the genre of the newest build of the Variant that has
+ * one, else of the same App (`genres`, by real bundle ID), else from the newest Entry's own `category`. Returns
+ * { category, unknown }: at most one is set, `unknown` being an Entry value that maps to nothing.
+ */
+function categoryFor(variant, entry, genres) {
+  const own = variant.builds.map((build) => categoryOfGenre(build.facts?.appStore)).find(Boolean);
+  if (own) return { category: own };
+  const shared = categoryOfGenre(genres.get(variant.builds.find((build) => build.verified)?.bundleID));
+  if (shared) return { category: shared };
+  const category = categoryOfText(entry.category);
+  if (category) return { category };
+  return { unknown: text(entry.category).toLowerCase().slice(0, 64) || undefined };
+}
 
 /** Library names as shown to people: basename without `.dylib`, generic helpers left out. */
 export function tweakNames(libraries = [], ignoredLibraries = []) {
@@ -262,7 +278,8 @@ function appFor(variant, context) {
   // Black is what the Aggregate Repo writes for every app, so only another colour was chosen by a feed.
   const chosen = cleanTint(entry.tintColor);
   app.tintColor = (chosen !== '000000' && chosen) || (verified && context.appTint(verified.bundleID, fingerprint)) || '000000';
-  if (text(entry.category)) app.category = text(entry.category);
+  const { category, unknown } = categoryFor(variant, entry, context.genres);
+  if (category) app.category = category;
   Object.assign(app, cleanScreenshots(entry));
   app.versions = versions;
   const latest = versions[0];
@@ -281,7 +298,7 @@ function appFor(variant, context) {
   const device = deviceLabel(newest.build.facts);
   if (device) labels.push(device);
   const ownIcon = ours && iconURL === ours ? [verified.bundleID, fingerprint] : null;
-  return { app, labels, variant, fingerprint, newestTime: newest.build.time, problems, ownIcon };
+  return { app, labels, variant, fingerprint, newestTime: newest.build.time, problems, ownIcon, unknownCategory: unknown };
 }
 
 /** Checks one app against the rules every Store relies on. Returns a list of problems (empty when valid). */
@@ -301,6 +318,7 @@ export function validateApp(app) {
   }
   if (app.tintColor !== undefined && !/^#?[0-9a-f]{6}$/i.test(app.tintColor)) problems.push('bad tintColor');
   problems.push(...screenshotProblems(app));
+  if (app.category !== undefined && !CATEGORIES.includes(app.category)) problems.push('bad category');
   if ('marketplaceID' in app) problems.push('has marketplaceID');
   const seen = new Set();
   for (const version of app.versions ?? []) {
@@ -384,13 +402,15 @@ export function validateSourceFile(file) {
 
 /**
  * Builds a Source File. `grouped` comes from groupVariants, `iconURL` and `iconTint` from publishIcons, `appIcon(bundleID,
- * fingerprintKey)` gives the address of the stored icon or null, `appTint` its tint or null, and `passStores` is what factsSummary takes. Returns
- * { file, stats, dropped, ownIcons, published }. `dropped` lists apps and versions left out by validation, for the
+ * fingerprintKey)` gives the address of the stored icon or null, `appTint` its tint or null, `passStores` is what factsSummary takes, and `genres` maps a real bundle ID to its App
+ * Store genre (category.js). Returns
+ * { file, stats, dropped, ownIcons, published, unknownCategories }. `dropped` lists apps and versions left out by validation, for the
  * report; `ownIcons` the `[bundleID, fingerprintKey]` of each app published with the stored icon; `published` each
- * app's `{ bundleIdentifier, fingerprint }`, the Fingerprint key null when the Variant is unverified.
+ * app's `{ bundleIdentifier, fingerprint }`, the Fingerprint key null when the Variant is unverified; `unknownCategories` the Entry
+ * `category` of each published app that needed it and could not be mapped.
  */
-export function buildSourceFile(source, grouped, { config, facts, iconURL: sourceIcon, iconTint = null, appIcon = () => null, appTint = () => null, passStores = {} }) {
-  const context = { source, facts, appIcon, appTint, passStores, ignoredLibraries: config.ignoredLibraries ?? [], host: new URL(config.baseURL).host };
+export function buildSourceFile(source, grouped, { config, facts, iconURL: sourceIcon, iconTint = null, appIcon = () => null, appTint = () => null, passStores = {}, genres = new Map() }) {
+  const context = { source, facts, appIcon, appTint, passStores, genres, ignoredLibraries: config.ignoredLibraries ?? [], host: new URL(config.baseURL).host };
   const items = [];
   const dropped = [];
   for (const appGroup of grouped.apps) {
@@ -451,5 +471,6 @@ export function buildSourceFile(source, grouped, { config, facts, iconURL: sourc
     duplicateVersions: grouped.apps.reduce((sum, app) => sum + app.variants.reduce((s, v) => s + v.duplicates.length, 0), 0),
   };
   const published = items.map((item) => ({ bundleIdentifier: item.app.bundleIdentifier, fingerprint: item.fingerprint }));
-  return { file, stats, dropped, ownIcons: items.map((item) => item.ownIcon).filter(Boolean), published };
+  const unknownCategories = items.map((item) => item.unknownCategory).filter(Boolean);
+  return { file, stats, dropped, ownIcons: items.map((item) => item.ownIcon).filter(Boolean), published, unknownCategories };
 }

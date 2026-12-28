@@ -98,7 +98,7 @@ The site is built from our own records (the facts store and the **Variants**), n
 
 | # | Step | Blocked by | Status |
 | --- | --- | --- | --- |
-| 01 | [Category from the App Store genre or the Entry](issues/01-category-in-source-files.md) | app-store-lookup/01 | ready-for-agent |
+| 01 | Category from the App Store genre or the Entry | app-store-lookup/01 | done |
 | 02 | [Genres and categories on the website](issues/02-categories-on-the-site.md) | 01, the website redesign (on hold) | needs-triage |
 
 ## Comments

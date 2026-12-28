@@ -19,7 +19,7 @@ const config = validateConfig({
 const sourcesFile = JSON.parse(readFileSync(new URL('../../sources.json', import.meta.url), 'utf8'));
 const temp = () => mkdtempSync(join(tmpdir(), 'app-store-'));
 const ipaURL = 'https://github.com/utmapp/UTM/releases/download/v1/UTM.ipa';
-const aggregate = JSON.stringify({ apps: [{ name: 'UTM', bundleIdentifier: 'com.json.UTM', version: '4.6.4', versionDate: '2026-12-01', size: 1, downloadURL: ipaURL }] });
+const aggregate = JSON.stringify({ apps: [{ name: 'UTM', bundleIdentifier: 'com.json.UTM', version: '4.6.4', versionDate: '2026-12-01', size: 1, downloadURL: ipaURL, iconURL: 'https://github.com/utmapp.png?size=256' }] });
 
 function network(lookup) {
   const files = fakeFetch({
@@ -39,14 +39,16 @@ function network(lookup) {
 const build = (out, fetch) => runBuild({ config, out, sourcesFile, fetch, clock: fakeClock(), now: () => new Date('2026-12-28T03:00:00Z') });
 const sourceFiles = (out) => readdirSync(join(out, 'site', 'sources')).sort().map((name) => [name, readFileSync(join(out, 'site', 'sources', name), 'utf8')]);
 
-test('the build records what the App Store says about the IPA\'s bundle ID, and publishes none of it', async () => {
+test('the build records what the App Store says about the IPA\'s bundle ID, and publishes only the category', async () => {
   const out = temp();
-  const fetch = network(() => new Response(JSON.stringify({ results: [{ trackId: 1, bundleId: 'com.utmapp.UTM', trackName: 'FromTheStore' }] })));
+  const fetch = network(() => new Response(JSON.stringify({ results: [{ trackId: 1, bundleId: 'com.utmapp.UTM', trackName: 'FromTheStore', primaryGenreId: 6002, primaryGenreName: 'Utilities' }] })));
   const { report } = await build(out, fetch);
   assert.deepEqual(fetch.asked.map((url) => url.searchParams.get('bundleId')), ['com.utmapp.UTM'], 'the IPA\'s bundle ID, not the JSON\'s or the Variant ID');
   assert.equal(readPassStore(join(out, '_state', 'app-store.jsonl')).get('com.utmapp.UTM').trackName, 'FromTheStore');
   assert.match(report, /^- App Store lookup: 1 requests, 1 found, 0 missing, 0 failed$/m);
   for (const [name, text] of sourceFiles(out)) assert.ok(!text.includes('FromTheStore'), name);
+  const apps = sourceFiles(out).flatMap(([, text]) => JSON.parse(text).apps);
+  assert.deepEqual(apps.map((app) => app.category), ['utilities']);
 });
 
 test('a run whose every lookup fails still publishes the same files, and says so', async () => {

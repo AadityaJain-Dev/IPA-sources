@@ -24,6 +24,7 @@ import { lookUpApps, APP_STORE_FILE } from './app-store.js';
 import { loadHostState, saveHostState, internetCheck, HOSTS_FILE } from './host-state.js';
 import { loadRegistry, saveRegistry, groupVariants, validateOverrides, resolveEntry } from './variants.js';
 import { buildSourceFile, cleanURL } from './source-file.js';
+import { genresByBundleID } from './category.js';
 import { buildIndex, renderReport } from './site.js';
 import { writePage } from './page/write.js';
 import { inPart, partName } from './seed-part.js';
@@ -260,8 +261,8 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
   const pruned = { ...markAndPrune(store.facts, knownURLs, { now: now().getTime(), pruneAfterDays, archive: factsArchive }), restored, pruneAfterDays };
   store.compact();
 
-  // The App Store's details of each real bundle ID the IPAs hold. Kept in the state only; a failed lookup never
-  // stops the run.
+  // The App Store's details of each real bundle ID the IPAs hold, kept in the state. Only the genre is published, as a
+  // category. A failed lookup never stops the run.
   const appStorePath = join(stateDir, APP_STORE_FILE);
   const bundleIDs = knownURLs.map((url) => store.facts.get(url)?.bundleID).filter(Boolean);
   const lookup = await lookUpApps({ records: readPassStore(appStorePath), bundleIDs, config, fetch, clock, now, stopSignal, hardSignal, log });
@@ -291,13 +292,16 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
   const dropped = [];
   const publishedApps = [];
   const fromArchive = [];
+  const unknownCategories = new Map();
+  const genres = genresByBundleID([...listed, ...kept], store.facts, lookup.records);
   for (const source of orderedSources(sources, developers)) {
     const { slug } = source;
     const entries = bySlug.get(slug) ?? [];
     const grouped = groupVariants(slug, entries, { facts: store.facts, registry, config, overrides });
     newVariants.push(...grouped.newVariants);
     grouped.unknownLibraries.forEach((name) => unknownLibraries.add(name));
-    const { file, stats, dropped: left, ownIcons, published } = buildSourceFile(source, grouped, { config, facts: store.facts, iconURL: icons.get(slug)?.url, iconTint: icons.get(slug)?.tint, appIcon: appIcons.urlFor, appTint: appIcons.tintFor, passStores });
+    const { file, stats, dropped: left, ownIcons, published, unknownCategories: unknown } = buildSourceFile(source, grouped, { config, facts: store.facts, iconURL: icons.get(slug)?.url, iconTint: icons.get(slug)?.tint, appIcon: appIcons.urlFor, appTint: appIcons.tintFor, passStores, genres });
+    for (const value of unknown) unknownCategories.set(value, (unknownCategories.get(value) ?? 0) + 1);
     appIcons.publish(ownIcons);
     ownIconApps += ownIcons.length;
     const archived = file.apps.flatMap((app) => app.versions).filter((version) => keptURLs.has(version.downloadURL)).length;
@@ -337,6 +341,7 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
     unknownLibraries: [...unknownLibraries].sort(),
     newVariants,
     dropped,
+    unknownCategories: [...unknownCategories].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])),
     unknownTrustSlugs: trust.unknownSlugs(records.map((r) => r.slug)),
     repoSizeBytes: folderSize(out),
   };
