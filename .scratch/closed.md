@@ -114,7 +114,7 @@ Tickets deleted once merged; the behaviour is in [docs/design.md](../docs/design
 Tickets deleted once merged; the behaviour is in [docs/design.md](../docs/design.md).
 
 - **collect-step 05** (the last of the spec): a feed that fails or shrinks too far keeps its **Entries** published and the run goes on; each input's last good read is kept in the **Backend**'s `upstreams.json`.
-- **feed-collector 03**: the first feeds are listed: AppTesters, Neoncat-OG and iTorrent, with 303 new IPA URLs. CyPwn's host refuses GitHub's runners (HTTP 403), so it is left out. driftywinds is left out, because its entries are mostly in the `ramramzz` Source.
+- **feed-collector 03**: the first feeds are listed: AppTesters, CyPwn, Neoncat-OG and iTorrent, with 338 new IPA URLs. CyPwn answered GitHub's runner with HTTP 403 once; it stays on watch for at least three publish runs. driftywinds is left out, because its entries are mostly in the `ramramzz` Source.
 - **feed-collector 02**: public feeds in `feeds.json` are read, one **Collector** each. A feed gives up on 403, 429 and 503 after about 5 minutes, and `%40` in GitHub release links is read as `@`. No feed is listed yet, and no real feed host has been asked.
 - **contributing 06** (the last of the spec): `index.json` has `lastRead` per **Source**, and the page says "Not updated since" after 14 days. The **Aggregate Repo** counts too, for an **Entry** it still lists (changed 2026-12-28); the note was not checked in a browser.
 
