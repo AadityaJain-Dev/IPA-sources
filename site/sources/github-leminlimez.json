@@ -22,7 +22,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.leemin.Cowabunga\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCowabunga is a jailed customization toolbox for iOS 14.0 through 16.1.2 that uses CVE-2022-46689 to apply system tweaks without a jailbreak. On iOS 14 to 14.8.1 the changes are permanent, so use it at your own risk.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://user-images.githubusercontent.com/52459150/215552092-9dc1e029-da35-43da-867f-17279e3dc180.png",
       "icon": "https://user-images.githubusercontent.com/52459150/215552092-9dc1e029-da35-43da-867f-17279e3dc180.png",
-      "tintColor": "000000",
+      "tintColor": "339310",
       "versions": [
         {
           "version": "10.3.2",

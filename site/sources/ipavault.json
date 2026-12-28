@@ -387,8 +387,8 @@
       "developerName": "@ipavault",
       "subtitle": "Tweaks: astral",
       "localizedDescription": "• Tweaks: AstralGroups, astral\n• Bundle ID: com.hammerandchisel.discord\n• iOS 16.0 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAstral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the top of the Settings page. The slim build omits React Native and Hermes, so use the full build if Discord disables the native client.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2196.png",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/2196.png",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2172.png",
+      "icon": "https://fastsign.dev/tg-icon/ipavault/2172.png",
       "tintColor": "5662f6",
       "category": "social",
       "screenshots": {
@@ -411,20 +411,20 @@
       ],
       "versions": [
         {
-          "version": "359.1_0.82.1",
-          "buildVersion": "128162",
-          "date": "2026-12-27",
-          "downloadURL": "https://fastsign.dev/d/hc7sqikh/ipavault/2196-Discord%20359.1%20%28astral%200.82.1%29%20%5B@ipavault%5D.ipa",
-          "size": 115829184,
-          "minOSVersion": "16.0",
-          "localizedDescription": "• Tweaks: AstralGroups, astral\n• Bundle ID: com.hammerandchisel.discord\n• iOS 16.0 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAstral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the…"
-        },
-        {
           "version": "359.1_0.81.0",
           "buildVersion": "128162",
           "date": "2026-12-27",
           "downloadURL": "https://fastsign.dev/d/hc7sqikh/ipavault/2172-Discord%20359.1%20%28astral%200.81.0%29%20%5B@ipavault%5D.ipa",
           "size": 115826888,
+          "minOSVersion": "16.0",
+          "localizedDescription": "• Tweaks: AstralGroups, astral\n• Bundle ID: com.hammerandchisel.discord\n• iOS 16.0 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAstral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the…"
+        },
+        {
+          "version": "359.1_0.82.1",
+          "buildVersion": "128162",
+          "date": "2026-12-27",
+          "downloadURL": "https://fastsign.dev/d/hc7sqikh/ipavault/2196-Discord%20359.1%20%28astral%200.82.1%29%20%5B@ipavault%5D.ipa",
+          "size": 115829184,
           "minOSVersion": "16.0",
           "localizedDescription": "• Tweaks: AstralGroups, astral\n• Bundle ID: com.hammerandchisel.discord\n• iOS 16.0 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAstral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the…"
         },
@@ -636,11 +636,11 @@
           "localizedDescription": "• Tweaks: AstralGroups, astral\n• Bundle ID: com.hammerandchisel.discord\n• iOS 18.0 or later · iPhone, iPad · uses 6 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAstral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the…"
         }
       ],
-      "version": "359.1_0.82.1",
+      "version": "359.1_0.81.0",
       "versionDate": "2026-12-27",
       "versionDescription": "• Tweaks: AstralGroups, astral\n• Bundle ID: com.hammerandchisel.discord\n• iOS 16.0 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAstral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the…",
-      "downloadURL": "https://fastsign.dev/d/hc7sqikh/ipavault/2196-Discord%20359.1%20%28astral%200.82.1%29%20%5B@ipavault%5D.ipa",
-      "size": 115829184,
+      "downloadURL": "https://fastsign.dev/d/hc7sqikh/ipavault/2172-Discord%20359.1%20%28astral%200.81.0%29%20%5B@ipavault%5D.ipa",
+      "size": 115826888,
       "minOSVersion": "16.0",
       "fullDate": "20261227000000",
       "type": 1
@@ -809,15 +809,15 @@
       "type": 1
     },
     {
-      "name": "Spotify (Spotifix 1.5.2)",
+      "name": "Spotify (Retrine 1.0.5 b6)",
       "bundleIdentifier": "com.spotify.client.retrine",
       "bundleID": "com.spotify.client.retrine",
       "developerName": "@ipavault",
       "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe",
-      "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: SpotifyAudioProbe, SpotifyGlassAppGroups, spotifyglass\n• Bundle ID: com.spotify.client\n• iOS 16.1 or later · iPhone, iPad · uses 9 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modded Spotify build from IPAVault that unlocks free Premium features and adds a Liquid Glass redesign on iOS 26 and later, plus word-by-word lyrics, Sing, animated covers and sound controls. Needs a paid certificate.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2193.png",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/2193.png",
-      "tintColor": "280952",
+      "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: SpotifyAudioProbe, SpotifyGlassAppGroups, spotifyglass\n• Bundle ID: com.spotify.client\n• iOS 16.1 or later · iPhone, iPad · uses 9 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpotify with Retrine, a version of Vitrine that unlocks Premium, blocks ads and adds word-synced lyrics, karaoke and a Liquid Glass look on iOS 26. The switches are in Mod Settings, under Premium, ads & privacy. Needs a paid certificate.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2191.png",
+      "icon": "https://fastsign.dev/tg-icon/ipavault/2191.png",
+      "tintColor": "00ac3f",
       "category": "entertainment",
       "screenshots": {
         "iphone": [
@@ -846,10 +846,10 @@
           "version": "9.2.10",
           "buildVersion": "921003040",
           "date": "2026-12-27",
-          "downloadURL": "https://fastsign.dev/d/hc7sqikh/ipavault/2193-Spotify%209.2.10%20%28Spotifix%201.5.2%29%20%5B@ipavault%5D.ipa",
-          "size": 245288449,
+          "downloadURL": "https://fastsign.dev/d/hc7sqikh/ipavault/2191-Spotify%209.2.10%20%28Retrine%201.0.5-b6%29%20%5B@ipavault%5D.ipa",
+          "size": 201023524,
           "minOSVersion": "16.1",
-          "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: SpotifyAudioProbe, SpotifyGlassAppGroups, spotifyglass\n• Bundle ID: com.spotify.client\n• iOS 16.1 or later · iPhone, iPad · uses 9 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modded Spotify build from IPAVault that unlocks free Premium features and adds a Liquid Glass redesign on iOS 26 and later, plus word-by-word…"
+          "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: SpotifyAudioProbe, SpotifyGlassAppGroups, spotifyglass\n• Bundle ID: com.spotify.client\n• iOS 16.1 or later · iPhone, iPad · uses 9 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpotify with Retrine, a version of Vitrine that unlocks Premium, blocks ads and adds word-synced lyrics, karaoke and a Liquid Glass look on iOS 26…"
         },
         {
           "version": "9.2.6",
@@ -872,23 +872,23 @@
       ],
       "version": "9.2.10",
       "versionDate": "2026-12-27",
-      "versionDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: SpotifyAudioProbe, SpotifyGlassAppGroups, spotifyglass\n• Bundle ID: com.spotify.client\n• iOS 16.1 or later · iPhone, iPad · uses 9 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modded Spotify build from IPAVault that unlocks free Premium features and adds a Liquid Glass redesign on iOS 26 and later, plus word-by-word…",
-      "downloadURL": "https://fastsign.dev/d/hc7sqikh/ipavault/2193-Spotify%209.2.10%20%28Spotifix%201.5.2%29%20%5B@ipavault%5D.ipa",
-      "size": 245288449,
+      "versionDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: SpotifyAudioProbe, SpotifyGlassAppGroups, spotifyglass\n• Bundle ID: com.spotify.client\n• iOS 16.1 or later · iPhone, iPad · uses 9 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpotify with Retrine, a version of Vitrine that unlocks Premium, blocks ads and adds word-synced lyrics, karaoke and a Liquid Glass look on iOS 26…",
+      "downloadURL": "https://fastsign.dev/d/hc7sqikh/ipavault/2191-Spotify%209.2.10%20%28Retrine%201.0.5-b6%29%20%5B@ipavault%5D.ipa",
+      "size": 201023524,
       "minOSVersion": "16.1",
       "fullDate": "20261227000000",
       "type": 1
     },
     {
-      "name": "Spotify (Spotifix 1.5.2 · no plugins)",
+      "name": "Spotify (Retrine 1.0.5 b6 · no plugins)",
       "bundleIdentifier": "com.spotify.client.retrine-no-plugins",
       "bundleID": "com.spotify.client.retrine-no-plugins",
       "developerName": "@ipavault",
       "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe",
-      "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: SpotifyAudioProbe, SpotifyGlassAppGroups, spotifyglass\n• Bundle ID: com.spotify.client\n• iOS 16.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA Retrine mod build of Spotify that adds a Liquid Glass look, an OpenInSpotify Safari extension, and a Pixie download manager. Works with a free certificate too.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2194.png",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/2194.png",
-      "tintColor": "280952",
+      "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: SpotifyAudioProbe, SpotifyGlassAppGroups, spotifyglass\n• Bundle ID: com.spotify.client\n• iOS 16.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpotify with Retrine, a version of Vitrine that unlocks Premium, blocks ads and adds word-synced lyrics, karaoke and a Liquid Glass look on iOS 26. The switches are in Mod Settings, under Premium, ads & privacy. Works with a free certificate too.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2192.png",
+      "icon": "https://fastsign.dev/tg-icon/ipavault/2192.png",
+      "tintColor": "00ac3f",
       "category": "entertainment",
       "screenshots": {
         "iphone": [
@@ -917,10 +917,10 @@
           "version": "9.2.10",
           "buildVersion": "921003040",
           "date": "2026-12-27",
-          "downloadURL": "https://fastsign.dev/d/hc7sqikh/ipavault/2194-Spotify%209.2.10%20%28Spotifix%201.5.2%29%20No%20Plugins.ipa",
-          "size": 243771139,
+          "downloadURL": "https://fastsign.dev/d/hc7sqikh/ipavault/2192-Spotify%209.2.10%20%28Retrine%201.0.5-b6%29%20No%20Plugins.ipa",
+          "size": 199479985,
           "minOSVersion": "16.1",
-          "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: SpotifyAudioProbe, SpotifyGlassAppGroups, spotifyglass\n• Bundle ID: com.spotify.client\n• iOS 16.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA Retrine mod build of Spotify that adds a Liquid Glass look, an OpenInSpotify Safari extension, and a Pixie download manager. Works with a free…"
+          "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: SpotifyAudioProbe, SpotifyGlassAppGroups, spotifyglass\n• Bundle ID: com.spotify.client\n• iOS 16.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpotify with Retrine, a version of Vitrine that unlocks Premium, blocks ads and adds word-synced lyrics, karaoke and a Liquid Glass look on iOS 26…"
         },
         {
           "version": "9.2.6",
@@ -943,9 +943,9 @@
       ],
       "version": "9.2.10",
       "versionDate": "2026-12-27",
-      "versionDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: SpotifyAudioProbe, SpotifyGlassAppGroups, spotifyglass\n• Bundle ID: com.spotify.client\n• iOS 16.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA Retrine mod build of Spotify that adds a Liquid Glass look, an OpenInSpotify Safari extension, and a Pixie download manager. Works with a free…",
-      "downloadURL": "https://fastsign.dev/d/hc7sqikh/ipavault/2194-Spotify%209.2.10%20%28Spotifix%201.5.2%29%20No%20Plugins.ipa",
-      "size": 243771139,
+      "versionDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: SpotifyAudioProbe, SpotifyGlassAppGroups, spotifyglass\n• Bundle ID: com.spotify.client\n• iOS 16.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpotify with Retrine, a version of Vitrine that unlocks Premium, blocks ads and adds word-synced lyrics, karaoke and a Liquid Glass look on iOS 26…",
+      "downloadURL": "https://fastsign.dev/d/hc7sqikh/ipavault/2192-Spotify%209.2.10%20%28Retrine%201.0.5-b6%29%20No%20Plugins.ipa",
+      "size": 199479985,
       "minOSVersion": "16.1",
       "fullDate": "20261227000000",
       "type": 1
@@ -2293,9 +2293,9 @@
       "bundleID": "com.google.ios.youtubemusic",
       "developerName": "@ipavault",
       "subtitle": "Tweaks: PathRedirect, YTMACE",
-      "localizedDescription": "• Tweaks: PathRedirect, YTMACE\n• Bundle ID: com.google.ios.youtubemusic\n• iOS 17.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nYouTube Music with YTMACE, which adds song, album and playlist downloads, ad and Premium prompt blocking, background play and Picture in Picture, plus SponsorBlock and Return YouTube Dislike. To save a download, open it from the Downloads tab, press and hold the track, then tap Share. Needs a paid certificate.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2110.png",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/2110.png",
+      "localizedDescription": "• Tweaks: PathRedirect, YTMACE\n• Bundle ID: com.google.ios.youtubemusic\n• iOS 15.0 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nYouTube Music with YTMACE, which adds song, album and playlist downloads, ad and Premium prompt blocking, background play and Picture in Picture, plus SponsorBlock and Return YouTube Dislike. To save a download, open it from the Downloads tab, press and hold the track, then tap Share. Needs a paid certificate.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2108.png",
+      "icon": "https://fastsign.dev/tg-icon/ipavault/2108.png",
       "tintColor": "ff0033",
       "category": "entertainment",
       "screenshots": {
@@ -2316,15 +2316,6 @@
       ],
       "versions": [
         {
-          "version": "9.51.1",
-          "buildVersion": "9.51.1",
-          "date": "2026-12-23",
-          "downloadURL": "https://fastsign.dev/d/hc7sqikh/ipavault/2110-YT%20Music%209.51.1%20%28YTMACE%200.2.1%29%20%5B@ipavault%5D.ipa",
-          "size": 115154881,
-          "minOSVersion": "17.0",
-          "localizedDescription": "• Tweaks: PathRedirect, YTMACE\n• Bundle ID: com.google.ios.youtubemusic\n• iOS 17.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nYouTube Music with YTMACE, which adds song, album and playlist downloads, ad and Premium prompt blocking, background play and Picture in Picture…"
-        },
-        {
           "version": "8.21.3",
           "buildVersion": "8.21.3",
           "date": "2026-12-23",
@@ -2341,6 +2332,15 @@
           "size": 110067474,
           "minOSVersion": "16.0",
           "localizedDescription": "• Tweaks: PathRedirect, YTMACE\n• Bundle ID: com.google.ios.youtubemusic\n• iOS 16.0 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nYouTube Music with YTMACE, which adds song, album and playlist downloads, ad and Premium prompt blocking, background play and Picture in Picture…"
+        },
+        {
+          "version": "9.51.1",
+          "buildVersion": "9.51.1",
+          "date": "2026-12-23",
+          "downloadURL": "https://fastsign.dev/d/hc7sqikh/ipavault/2110-YT%20Music%209.51.1%20%28YTMACE%200.2.1%29%20%5B@ipavault%5D.ipa",
+          "size": 115154881,
+          "minOSVersion": "17.0",
+          "localizedDescription": "• Tweaks: PathRedirect, YTMACE\n• Bundle ID: com.google.ios.youtubemusic\n• iOS 17.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nYouTube Music with YTMACE, which adds song, album and playlist downloads, ad and Premium prompt blocking, background play and Picture in Picture…"
         },
         {
           "version": "9.50.2",
@@ -2361,12 +2361,12 @@
           "localizedDescription": "• Tweaks: PathRedirect, YTMACE\n• Bundle ID: com.google.ios.youtubemusic\n• iOS 17.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nYouTube Music with YTMACE, which adds song, album and playlist downloads, ad and Premium prompt blocking, background play and Picture in Picture…"
         }
       ],
-      "version": "9.51.1",
+      "version": "8.21.3",
       "versionDate": "2026-12-23",
-      "versionDescription": "• Tweaks: PathRedirect, YTMACE\n• Bundle ID: com.google.ios.youtubemusic\n• iOS 17.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nYouTube Music with YTMACE, which adds song, album and playlist downloads, ad and Premium prompt blocking, background play and Picture in Picture…",
-      "downloadURL": "https://fastsign.dev/d/hc7sqikh/ipavault/2110-YT%20Music%209.51.1%20%28YTMACE%200.2.1%29%20%5B@ipavault%5D.ipa",
-      "size": 115154881,
-      "minOSVersion": "17.0",
+      "versionDescription": "• Tweaks: PathRedirect, YTMACE\n• Bundle ID: com.google.ios.youtubemusic\n• iOS 15.0 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nYouTube Music with YTMACE, which adds song, album and playlist downloads, ad and Premium prompt blocking, background play and Picture in Picture…",
+      "downloadURL": "https://fastsign.dev/d/hc7sqikh/ipavault/2108-YT%20Music%208.21.3%20%28YTMACE%200.2.1%29%20%5B@ipavault%5D.ipa",
+      "size": 95131019,
+      "minOSVersion": "15.0",
       "fullDate": "20261223000000",
       "type": 1
     },
@@ -2376,9 +2376,9 @@
       "bundleID": "com.google.ios.youtubemusic.youtube-music-ytmace-no-plugins",
       "developerName": "@ipavault",
       "subtitle": "Tweaks: PathRedirect, YTMACE",
-      "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: PathRedirect, YTMACE\n• Bundle ID: com.google.ios.youtubemusic\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nYouTube Music with YTMACE, which adds song, album and playlist downloads, ad and Premium prompt blocking, background play and Picture in Picture, plus SponsorBlock and Return YouTube Dislike. To save a download, open it from the Downloads tab, press and hold the track, then tap Share.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2113.png",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/2113.png",
+      "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: PathRedirect, YTMACE\n• Bundle ID: com.google.ios.youtubemusic\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nYouTube Music with YTMACE, which adds song, album and playlist downloads, ad and Premium prompt blocking, background play and Picture in Picture, plus SponsorBlock and Return YouTube Dislike. To save a download, open it from the Downloads tab, press and hold the track, then tap Share.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2111.png",
+      "icon": "https://fastsign.dev/tg-icon/ipavault/2111.png",
       "tintColor": "ff0033",
       "category": "entertainment",
       "screenshots": {
@@ -2399,15 +2399,6 @@
       ],
       "versions": [
         {
-          "version": "9.51.1",
-          "buildVersion": "9.51.1",
-          "date": "2026-12-23",
-          "downloadURL": "https://fastsign.dev/d/hc7sqikh/ipavault/2113-YT%20Music%209.51.1%20%28YTMACE%200.2.1%29%20No%20Plugins.ipa",
-          "size": 113560277,
-          "minOSVersion": "17.0",
-          "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: PathRedirect, YTMACE\n• Bundle ID: com.google.ios.youtubemusic\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nYouTube Music with YTMACE, which adds song, album and playlist downloads, ad and Premium prompt blocking, background play and Picture in Picture…"
-        },
-        {
           "version": "8.21.3",
           "buildVersion": "8.21.3",
           "date": "2026-12-23",
@@ -2424,14 +2415,23 @@
           "size": 108435905,
           "minOSVersion": "16.0",
           "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: PathRedirect, YTMACE\n• Bundle ID: com.google.ios.youtubemusic\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nYouTube Music with YTMACE, which adds song, album and playlist downloads, ad and Premium prompt blocking, background play and Picture in Picture…"
+        },
+        {
+          "version": "9.51.1",
+          "buildVersion": "9.51.1",
+          "date": "2026-12-23",
+          "downloadURL": "https://fastsign.dev/d/hc7sqikh/ipavault/2113-YT%20Music%209.51.1%20%28YTMACE%200.2.1%29%20No%20Plugins.ipa",
+          "size": 113560277,
+          "minOSVersion": "17.0",
+          "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: PathRedirect, YTMACE\n• Bundle ID: com.google.ios.youtubemusic\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nYouTube Music with YTMACE, which adds song, album and playlist downloads, ad and Premium prompt blocking, background play and Picture in Picture…"
         }
       ],
-      "version": "9.51.1",
+      "version": "8.21.3",
       "versionDate": "2026-12-23",
-      "versionDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: PathRedirect, YTMACE\n• Bundle ID: com.google.ios.youtubemusic\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nYouTube Music with YTMACE, which adds song, album and playlist downloads, ad and Premium prompt blocking, background play and Picture in Picture…",
-      "downloadURL": "https://fastsign.dev/d/hc7sqikh/ipavault/2113-YT%20Music%209.51.1%20%28YTMACE%200.2.1%29%20No%20Plugins.ipa",
-      "size": 113560277,
-      "minOSVersion": "17.0",
+      "versionDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: PathRedirect, YTMACE\n• Bundle ID: com.google.ios.youtubemusic\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nYouTube Music with YTMACE, which adds song, album and playlist downloads, ad and Premium prompt blocking, background play and Picture in Picture…",
+      "downloadURL": "https://fastsign.dev/d/hc7sqikh/ipavault/2111-YT%20Music%208.21.3%20%28YTMACE%200.2.1%29%20No%20Plugins.ipa",
+      "size": 93357569,
+      "minOSVersion": "15.0",
       "fullDate": "20261223000000",
       "type": 1
     },
@@ -4177,7 +4177,7 @@
       "localizedDescription": "• Tweaks: TelegramScreenshotBypass, iMePremium, iQTele\n• Bundle ID: com.olcorporation.olai\n• iOS 13.0 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niMe is a Telegram-based messenger that adds AI in every chat, a translator, voice-to-text and support for up to 30 accounts. This build also includes iQTele, which logs deleted messages and edit history and can send files as voice or round video messages.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/359.png",
       "icon": "https://fastsign.dev/tg-icon/ipavault/359.png",
-      "tintColor": "000000",
+      "tintColor": "1668e6",
       "category": "social",
       "screenshots": {
         "iphone": [

@@ -22,7 +22,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.haxi0.KillMyOTA\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKillMyOTA is a small utility that blocks automatic iOS OTA system updates on supported firmware. It works on iOS 15.0 through 16.1.2.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/haxi0/KillMyOTA/master/KillMyOTA-modified.png",
       "icon": "https://raw.githubusercontent.com/haxi0/KillMyOTA/master/KillMyOTA-modified.png",
-      "tintColor": "000000",
+      "tintColor": "da7e00",
       "versions": [
         {
           "version": "1.1",

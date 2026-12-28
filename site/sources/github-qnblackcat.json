@@ -22,7 +22,7 @@
       "localizedDescription": "• Tweaks: RedditFilter, RedditSideloadFix\n• Bundle ID: com.reddit.Reddit\n• iOS 10.0 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRedditFilter lets you hide unwanted posts and content from your Reddit feed, with filters you configure right in the app's settings. It's a lightweight tweak for anyone who wants a cleaner, more focused feed.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/qnblackcat/AltStore/main/ScreenShot/free-reddit-logo-icon-2436-thumb.png",
       "icon": "https://raw.githubusercontent.com/qnblackcat/AltStore/main/ScreenShot/free-reddit-logo-icon-2436-thumb.png",
-      "tintColor": "000000",
+      "tintColor": "ff4500",
       "category": "entertainment",
       "screenshots": {
         "iphone": [
@@ -71,7 +71,7 @@
       "localizedDescription": "• Tweaks: BHTwitter, BHTwitterPlus\n• Bundle ID: com.atebits.Tweetie2\n• iOS 13.4 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBHTwitter is a modified build of X (Twitter) that adds video downloads (including from private accounts), ad removal, Twitter Blue features, custom tab bar and themes, and saving posts as images. Note that the Skip Analytics URL option can break embedded pictures.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/qnblackcat/My-AltStore-repo/main/ScreenShot/553d345e375ad6042571f427_twitter.png",
       "icon": "https://raw.githubusercontent.com/qnblackcat/My-AltStore-repo/main/ScreenShot/553d345e375ad6042571f427_twitter.png",
-      "tintColor": "000000",
+      "tintColor": "1d9bf0",
       "category": "entertainment",
       "screenshots": {
         "iphone": [

@@ -157,7 +157,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.fiore.trolldecrypt\n• iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTrollDecrypt is a utility for TrollStore users that decrypts installed apps into IPA files you can back up or reinstall. It runs on-device, so no computer is needed to dump an app's decrypted payload.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/TrollDecrypt_1.2.3.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/TrollDecrypt_1.2.3.png",
-      "tintColor": "000000",
+      "tintColor": "24a4a4",
       "versions": [
         {
           "version": "1.2.3",
@@ -315,7 +315,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.vanson.modifier\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nVansonMod is an open-source memory editor for iPhone and iPad that lets you scan, edit, and control live memory values inside running apps. It installs via TrollStore and is aimed at users who want to hunt specific values or apply live patches.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/VansonMod_2.3.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/VansonMod_2.3.png",
-      "tintColor": "000000",
+      "tintColor": "0b2b38",
       "versions": [
         {
           "version": "2.3",
@@ -681,7 +681,7 @@
       "localizedDescription": "• Tweaks: libxar.1\n• Bundle ID: mumu.ProcFlowGG.OtoolsGG\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOtoolsGG v1.3-2\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/OtoolsGG_1.3.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/OtoolsGG_1.3.png",
-      "tintColor": "000000",
+      "tintColor": "949594",
       "versions": [
         {
           "version": "1.3",
@@ -1150,7 +1150,7 @@
       "localizedDescription": "• Tweaks: CopyLog\n• Bundle ID: me.tomt000.ts.copylog\n• iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCopyLog is a clipboard history manager for iPhone and iPad that keeps track of what you copy so you can find it again later. This build is intended for iOS 16 and 17, with only limited support on iPad.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/CopyLog_1.7.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/CopyLog_1.7.png",
-      "tintColor": "000000",
+      "tintColor": "a19461",
       "versions": [
         {
           "version": "1.7",
@@ -1263,7 +1263,7 @@
       "localizedDescription": "• Tweaks: libAFNetworking, libAmethystAccountJNI, libOSMesa.8, libawt_xawt, libfreetype, libgl4es_114, liblwjgl, liblwjgl_nanovg, liblwjgl_opengl, liblwjgl_stb, liblwjgl_tinyfd, liblwjgl_vma, libopenal, libshaderc, libtinygl4angle, libvirgl_test_server\n• Bundle ID: org.angelauramc.amethystTS\n• iOS 14.0 or later · iPhone, iPad, Apple TV\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA TrollStore build of Amethyst, a Minecraft launcher for iOS that lets you run the game with custom versions and mods. This TS variant is installed through TrollStore rather than a sideloading certificate.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/AmethystTS_1.0.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/AmethystTS_1.0.png",
-      "tintColor": "000000",
+      "tintColor": "749b9f",
       "versions": [
         {
           "version": "1.0",
@@ -1327,7 +1327,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.developlab.AnimationSpeed\n• iOS 12.2 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA small TrollStore utility that lets you change the speed of iOS animations, so you can make the interface feel snappier or slower. This build adds English support, a new icon, and a cleaner interface.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/Animation_Speed_1.0.1.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/Animation_Speed_1.0.1.png",
-      "tintColor": "000000",
+      "tintColor": "2f9ddc",
       "versions": [
         {
           "version": "1.0.1",
@@ -1397,7 +1397,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.sergy.immortalizerts\n• iOS 12.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nImmortalizerTS is a TrollStore build of the Immortalizer tweak that keeps apps running in the foreground indefinitely, even when they are in the background. It works on iOS 15 and above without a jailbreak.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/ImmortalizerTS.1.0b.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/ImmortalizerTS.1.0b.png",
-      "tintColor": "000000",
+      "tintColor": "38046e",
       "versions": [
         {
           "version": "1.0",
@@ -1427,7 +1427,7 @@
       "localizedDescription": "• Tweaks: SpeedGGEnglish\n• Bundle ID: com.mumu.Speed\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpeedGG is a small utility that shows a floating network speed indicator on your screen, displaying live upload and download rates. It is designed for TrollStore on iOS 15 through 17.0.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/SpeedGG_3.3_Eng.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/SpeedGG_3.3_Eng.png",
-      "tintColor": "000000",
+      "tintColor": "2077c7",
       "versions": [
         {
           "version": "3.3",
@@ -1457,7 +1457,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: chaoge.ChargeLimiter\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nChargeLimiter is a battery health utility that caps charging at a set maximum capacity and stops charging if the battery gets too hot, then resumes once it drops to your minimum threshold. It runs a background daemon to keep monitoring battery level and temperature.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/ChargeLimiter_1.7.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/ChargeLimiter_1.7.png",
-      "tintColor": "000000",
+      "tintColor": "306f33",
       "versions": [
         {
           "version": "1.7",
@@ -1520,7 +1520,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.tigisoftware.ADManager\n• iOS 12.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAppsManager is a TrollStore utility for managing installed apps without a jailbreak. It lets you create and restore app data backups, wipe app data, and view app details, all from a simple on-device interface.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/Apps_Manager_1.8.4_Cracked.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/Apps_Manager_1.8.4_Cracked.png",
-      "tintColor": "000000",
+      "tintColor": "d24909",
       "versions": [
         {
           "version": "1.8",
@@ -1550,7 +1550,7 @@
       "localizedDescription": "• Tweaks: libintl.8, libplist-2.0.3, libxar.1\n• Bundle ID: com.charlieleung.TrollOpen\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTrollOpen is a quick, convenient app launcher for iOS. This free build gives you a lightweight way to open your apps fast, though it is the free version rather than the full release.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/TrollOpen_2.1_FreeVersion.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/TrollOpen_2.1_FreeVersion.png",
-      "tintColor": "000000",
+      "tintColor": "949493",
       "versions": [
         {
           "version": "2.1",
@@ -1717,7 +1717,7 @@
       "bundleID": "cn.bswbw.TrollBackgrounder",
       "developerName": "TrollBackgrounder_1.5 x CyPwn",
       "subtitle": "TrollBackgrounder is a small utility that keeps your apps running in the background instead of letting iOS suspend them. This build is aimed at…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• iOS 14.0 or later\n──────────\nTrollBackgrounder is a small utility that keeps your apps running in the background instead of letting iOS suspend them. This build is aimed at TrollStore setups on iOS 14 and later.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• iOS 14.0 or later\n──────────\nTrollBackgrounder is a small utility that keeps your apps running in the background instead of letting iOS suspend them. This build is aimed at TrollStore setups on iOS 14 and later.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/TrollBackgrounder_1.5.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/TrollBackgrounder_1.5.png",
       "tintColor": "000000",
@@ -1728,12 +1728,12 @@
           "downloadURL": "https://ipa.cypwn.xyz/ipas/TrollBackgrounder_1.5.ipa",
           "size": 936888,
           "minOSVersion": "14.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• iOS 14.0 or later\n──────────\nTrollBackgrounder is a small utility that keeps your apps running in the background instead of letting iOS suspend them. This build is aimed at…"
+          "localizedDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• iOS 14.0 or later\n──────────\nTrollBackgrounder is a small utility that keeps your apps running in the background instead of letting iOS suspend them. This build is aimed at…"
         }
       ],
       "version": "1.5",
       "versionDate": "2025-05-17",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• iOS 14.0 or later\n──────────\nTrollBackgrounder is a small utility that keeps your apps running in the background instead of letting iOS suspend them. This build is aimed at…",
+      "versionDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• iOS 14.0 or later\n──────────\nTrollBackgrounder is a small utility that keeps your apps running in the background instead of letting iOS suspend them. This build is aimed at…",
       "downloadURL": "https://ipa.cypwn.xyz/ipas/TrollBackgrounder_1.5.ipa",
       "size": 936888,
       "minOSVersion": "14.0",
@@ -1749,7 +1749,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.developlab.BatteryInfo\n• iOS 12.2 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBattery Info is a small utility that shows details about your iPhone's battery, including charge level and health data. This build adds a home screen widget for checking battery information at a glance.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/Battery_Info_1.2.0.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/Battery_Info_1.2.0.png",
-      "tintColor": "000000",
+      "tintColor": "309ddc",
       "versions": [
         {
           "version": "1.2.0",
@@ -1876,7 +1876,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: cn.gblw.AppsDump\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAppsDump3 is a utility for dumping and inspecting installed iOS apps, and this build adds a one-click option to allow paste in all apps without the usual pop-up prompt. It is distributed as an IPA for TrollStore 2 installation.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/AppsDump3_4.0.9.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/AppsDump3_4.0.9.png",
-      "tintColor": "000000",
+      "tintColor": "31686e",
       "versions": [
         {
           "version": "4.0.9",
@@ -2128,7 +2128,7 @@
       "localizedDescription": "• Tweaks: libintl.8, libxar.1\n• Bundle ID: wiki.qaq.TrollFools\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTrollFools is an experimental utility that injects tweak bundles into App Store apps on TrollStore-compatible iOS versions. It works by patching installed apps directly, so keep a backup before modifying anything.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/TrollFools_3.7-42.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/TrollFools_3.7-42.png",
-      "tintColor": "000000",
+      "tintColor": "008eff",
       "versions": [
         {
           "version": "3.7",
@@ -2504,7 +2504,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.82flex.reveil\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nReveil is a small utility app for iOS, distributed as an IPA for TrollStore or certificate-based sideloading. This build is the full version, and it requires iOS 14 or later to install.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/Reveil_2_0_6.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/Reveil_2_0_6.png",
-      "tintColor": "000000",
+      "tintColor": "253334",
       "versions": [
         {
           "version": "2.0",
@@ -2632,7 +2632,7 @@
       "localizedDescription": "• Tweaks: libintl.8, liblzma.5, libmd.0, libplist-2.0.3, libxar.1, libz-ng.2, libzstd.1\n• Bundle ID: com.huami.TrollFools\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTrollFools lets you inject tweaks into apps on your device, adding modifications without needing a separate patched build. This huamidev build is a slim variant of the tool.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/TrollFools_2.11-28_huamidev.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/TrollFools_2.11-28_huamidev.png",
-      "tintColor": "000000",
+      "tintColor": "d57496",
       "versions": [
         {
           "version": "2.11",
@@ -2662,7 +2662,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.82flex.SFSymbolsPreview\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA lightweight utility that lets you browse the full SF Symbols icon set directly on your iPhone, so you can pick icons for apps or tweaks without a Mac. Useful for developers and designers who need to preview symbol names and appearances on the go.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/SF_Symbols_51.2.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/SF_Symbols_51.2.png",
-      "tintColor": "000000",
+      "tintColor": "7799ab",
       "versions": [
         {
           "version": "51.2",
@@ -2789,7 +2789,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.developlab.iDiskTidy.ClearResidue\n• iOS 12.2 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nClearResidue is a small utility that removes leftover residue files left behind by apps like Filza. It is intended for TrollStore setups and is also cited as a fix for Brawl Stars crashes on iOS 17 or lower.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/ClearResidue_1.0.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/ClearResidue_1.0.png",
-      "tintColor": "000000",
+      "tintColor": "309ddc",
       "versions": [
         {
           "version": "1.0",
@@ -2919,7 +2919,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.netskao.dumpdecrypter\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDumpDecrypter is a utility for decrypting iOS apps and their plugins, letting you dump decrypted binaries from installed apps. It is aimed at jailbroken or TrollStore setups rather than standard sideloading.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/DumpDecrypter_1.4-8.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/DumpDecrypter_1.4-8.png",
-      "tintColor": "000000",
+      "tintColor": "0067fe",
       "versions": [
         {
           "version": "1.4-8",
@@ -2946,7 +2946,7 @@
       "bundleID": "com.cokepokes.AppStorePlus",
       "developerName": "AppStore++_NewAPI x CyPwn",
       "subtitle": "AppStore++ lets you downgrade or upgrade App Store apps to any version you choose, installed through TrollStore. It works alongside the App Store to…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• iOS 14.0 or later\n──────────\nAppStore++ lets you downgrade or upgrade App Store apps to any version you choose, installed through TrollStore. It works alongside the App Store to give you control over which release of an app you run.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• iOS 14.0 or later\n──────────\nAppStore++ lets you downgrade or upgrade App Store apps to any version you choose, installed through TrollStore. It works alongside the App Store to give you control over which release of an app you run.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/AppStore++_NewAPI.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/AppStore++_NewAPI.png",
       "tintColor": "000000",
@@ -2957,12 +2957,12 @@
           "downloadURL": "https://ipa.cypwn.xyz/ipas/AppStore++_NewAPI.ipa",
           "size": 15917383,
           "minOSVersion": "14.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• iOS 14.0 or later\n──────────\nAppStore++ lets you downgrade or upgrade App Store apps to any version you choose, installed through TrollStore. It works alongside the App Store to…"
+          "localizedDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• iOS 14.0 or later\n──────────\nAppStore++ lets you downgrade or upgrade App Store apps to any version you choose, installed through TrollStore. It works alongside the App Store to…"
         }
       ],
       "version": "1.0.3",
       "versionDate": "2024-10-14",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• iOS 14.0 or later\n──────────\nAppStore++ lets you downgrade or upgrade App Store apps to any version you choose, installed through TrollStore. It works alongside the App Store to…",
+      "versionDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• iOS 14.0 or later\n──────────\nAppStore++ lets you downgrade or upgrade App Store apps to any version you choose, installed through TrollStore. It works alongside the App Store to…",
       "downloadURL": "https://ipa.cypwn.xyz/ipas/AppStore++_NewAPI.ipa",
       "size": 15917383,
       "minOSVersion": "14.0",
@@ -3114,7 +3114,7 @@
       "bundleID": "com.burbn.instagram.regram-2",
       "developerName": "Meta",
       "subtitle": "Instagram with Regram, which lets you save posts, stories, reels and audio, view stories and messages anonymously, see who unfollows you, and switch…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• iOS 14.0 or later\n──────────\nInstagram with Regram, which lets you save posts, stories, reels and audio, view stories and messages anonymously, see who unfollows you, and switch to a grid feed layout.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• iOS 14.0 or later\n──────────\nInstagram with Regram, which lets you save posts, stories, reels and audio, view stories and messages anonymously, see who unfollows you, and switch to a grid feed layout.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://cdn.omnidev.org/com_burbn_instagram-DD.png",
       "icon": "https://cdn.omnidev.org/com_burbn_instagram-DD.png",
       "tintColor": "000000",
@@ -3125,12 +3125,12 @@
           "downloadURL": "https://ipa.cypwn.xyz/ipas/Regram_1.0-b10_351.0.1.ip",
           "size": 195238232,
           "minOSVersion": "14.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• iOS 14.0 or later\n──────────\nInstagram with Regram, which lets you save posts, stories, reels and audio, view stories and messages anonymously, see who unfollows you, and switch…"
+          "localizedDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• iOS 14.0 or later\n──────────\nInstagram with Regram, which lets you save posts, stories, reels and audio, view stories and messages anonymously, see who unfollows you, and switch…"
         }
       ],
       "version": "349.0.8",
       "versionDate": "2024-09-25",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• iOS 14.0 or later\n──────────\nInstagram with Regram, which lets you save posts, stories, reels and audio, view stories and messages anonymously, see who unfollows you, and switch…",
+      "versionDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• iOS 14.0 or later\n──────────\nInstagram with Regram, which lets you save posts, stories, reels and audio, view stories and messages anonymously, see who unfollows you, and switch…",
       "downloadURL": "https://ipa.cypwn.xyz/ipas/Regram_1.0-b10_351.0.1.ip",
       "size": 195238232,
       "minOSVersion": "14.0",
@@ -3143,7 +3143,7 @@
       "bundleID": "com.grailr.CARROTweather.carrot",
       "developerName": "Brian Muller",
       "subtitle": "CARROT Weather delivers forecasts with a sarcastic, snarky personality, covering real-time conditions, hourly and 7-day outlooks, and deep…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• iOS 14.0 or later\n──────────\nCARROT Weather delivers forecasts with a sarcastic, snarky personality, covering real-time conditions, hourly and 7-day outlooks, and deep customization. Note that location services must be enabled for widgets to work, otherwise you'll hit a Network Error.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• iOS 14.0 or later\n──────────\nCARROT Weather delivers forecasts with a sarcastic, snarky personality, covering real-time conditions, hourly and 7-day outlooks, and deep customization. Note that location services must be enabled for widgets to work, otherwise you'll hit a Network Error.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://cdn.omnidev.org/Carrot_Premium_6_1-dS.png",
       "icon": "https://cdn.omnidev.org/Carrot_Premium_6_1-dS.png",
       "tintColor": "000000",
@@ -3154,12 +3154,12 @@
           "downloadURL": "https://ipa.cypwn.xyz/ipas/CarrotPremium_6.1.ipa",
           "size": 104857600,
           "minOSVersion": "14.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• iOS 14.0 or later\n──────────\nCARROT Weather delivers forecasts with a sarcastic, snarky personality, covering real-time conditions, hourly and 7-day outlooks, and deep…"
+          "localizedDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• iOS 14.0 or later\n──────────\nCARROT Weather delivers forecasts with a sarcastic, snarky personality, covering real-time conditions, hourly and 7-day outlooks, and deep…"
         }
       ],
       "version": "6.1",
       "versionDate": "2024-09-16",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• iOS 14.0 or later\n──────────\nCARROT Weather delivers forecasts with a sarcastic, snarky personality, covering real-time conditions, hourly and 7-day outlooks, and deep…",
+      "versionDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• iOS 14.0 or later\n──────────\nCARROT Weather delivers forecasts with a sarcastic, snarky personality, covering real-time conditions, hourly and 7-day outlooks, and deep…",
       "downloadURL": "https://ipa.cypwn.xyz/ipas/CarrotPremium_6.1.ipa",
       "size": 104857600,
       "minOSVersion": "14.0",
@@ -3208,7 +3208,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.epicgames.FortniteGame\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFortnite is Epic's battle royale and creative sandbox where you drop in, loot, and fight to be the last squad standing across Battle Royale, Zero Build, and more. This decrypted build installs through TrollStore and is limited to iOS 16.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/Fortnite-31.00-Decrypted.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/Fortnite-31.00-Decrypted.png",
-      "tintColor": "000000",
+      "tintColor": "8e2dfc",
       "category": "games",
       "screenshots": {
         "iphone": [
@@ -3761,7 +3761,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: com.netskao.downgradeapp\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA utility that lets you downgrade installed apps to older versions by showing historical version IDs. It requires TrollStore, so it only works on supported iOS versions from 14 up to 17.0.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/DowngradeApp_1.1-9.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/DowngradeApp_1.1-9.png",
-      "tintColor": "000000",
+      "tintColor": "759d8b",
       "versions": [
         {
           "version": "1.1-9",
@@ -3978,7 +3978,7 @@
       "localizedDescription": "• Tweaks: macked.app\n• Bundle ID: com.simloc.app\n• iOS 14.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSimLoc is a location spoofing tool that lets you search for a place or long press the map to pick coordinates, then fake your position for one chosen app at a time. This build unlocks the unlimited trial, and Wi-Fi simulation is not supported.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/SimLoc_1.8.5.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/SimLoc_1.8.5.png",
-      "tintColor": "000000",
+      "tintColor": "009688",
       "versions": [
         {
           "version": "1.8.5",
@@ -4471,7 +4471,7 @@
       "localizedDescription": "• Tweaks: SatellaJailed\n• Bundle ID: com.qingbin.Addons\n• iOS 10.0 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAddons is a Safari extension with userscripts, ad blocking and smart search. This build includes Satella Jailed, which tries to unlock in-app purchases.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/Addons_3.2.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/Addons_3.2.png",
-      "tintColor": "000000",
+      "tintColor": "2a9ed7",
       "category": "utilities",
       "screenshots": {
         "iphone": [
@@ -4588,7 +4588,7 @@
       "localizedDescription": "• Tweaks: libMoltenVK, libdolphin\n• Bundle ID: me.oatmealdome.DolphiniOS-ts-patreon-beta\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDolphiniOS is a port of the Dolphin emulator that lets you play GameCube and Wii games on iPhone and iPad. This beta is the first build based on the rewritten DolphiniOS code and requires iOS 14 or later.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/DolphiniOS_4.0.0b7.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/DolphiniOS_4.0.0b7.png",
-      "tintColor": "000000",
+      "tintColor": "ea3355",
       "versions": [
         {
           "version": "4.0.0b7",
@@ -4618,7 +4618,7 @@
       "localizedDescription": "• Tweaks: AudioRecorderTSCrack\n• Bundle ID: net.limneos.AudioRecorder\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAudioRecorderTS is a voice recording app with a broad set of customization options, including biometric authentication, server management, backups, cloud linking, notification and sound settings, and a toggle for the recorder itself. Recording laws vary by region, so make sure you have consent where required.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/AudioRecorderTS-NoDropbox.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/AudioRecorderTS-NoDropbox.png",
-      "tintColor": "000000",
+      "tintColor": "db1515",
       "versions": [
         {
           "version": "6.0.3",
@@ -4648,7 +4648,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: 0LocSim\n• Bundle ID: com.mika.LocationSimulation\n• iOS 14.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA simple GPS location spoofer for iOS that lets you fake your device's location. This build is not affiliated with udevs' locsim tool.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/LocSim_1.4.1k_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/LocSim_1.4.1k_TS.png",
-      "tintColor": "000000",
+      "tintColor": "3198c2",
       "versions": [
         {
           "version": "1.4.1",
@@ -4813,7 +4813,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.xina.jailbreak\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nXina2 is a jailbreak tool for iOS 14 and later, and this build is a refreshed fork of it. It's aimed at users who want the jailbreak experience with fixes and improvements over the original.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/Xina2_2.1.6~f1.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/Xina2_2.1.6~f1.png",
-      "tintColor": "000000",
+      "tintColor": "232a30",
       "versions": [
         {
           "version": "2.1.6~f1",
@@ -5143,7 +5143,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: com.powen.ModMyIPA\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nModMyIPA lets you edit an IPA's app info, such as its name and bundle ID, before installing. It is mainly useful for installing duplicate copies of the same app side by side.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/ModMyIPA_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/ModMyIPA_TS.png",
-      "tintColor": "000000",
+      "tintColor": "272c3a",
       "versions": [
         {
           "version": "1.0.1",
@@ -5173,7 +5173,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: NoAds4YahooMail\n• Bundle ID: com.yahoo.Aerogram\n• iOS 15.0 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nYahoo Mail is a smart inbox app for managing email, with spam and phishing protection built in. This build disables the ads that normally appear throughout the app.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/YahooMailNoAds_7.18.0_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/YahooMailNoAds_7.18.0_TS.png",
-      "tintColor": "000000",
+      "tintColor": "6c2fe9",
       "category": "utilities",
       "screenshots": {
         "iphone": [
@@ -5332,7 +5332,7 @@
       "localizedDescription": "• Tweaks: Surge4Advanced\n• Bundle ID: com.nssurge.kernel.surge-ios.enterprise\n• iOS 14.0 or later · iPhone, iPad · uses 6 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSurge 5 is a developer-focused network toolbox for capturing and routing traffic, with proxy, takeover, and rule-based workflow tools. This enterprise build is aimed at professional users who already know their way around network debugging.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/Surge5.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/Surge5.png",
-      "tintColor": "000000",
+      "tintColor": "27a2b9",
       "versions": [
         {
           "version": "5.2.1",
@@ -5406,7 +5406,7 @@
       "localizedDescription": "• Tweaks: AIChatVIP\n• Bundle ID: com.enjoy.aichat.chatbot.openchat\n• iOS 10.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGPTalk AI Chat Bot is a language assistant app built on GPT and Gemini models, pitched at students, professionals, and casual chatters alike. This build is a cracked release, so expect the premium features to be unlocked without a subscription.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/AI_Chat_1.0.2.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/AI_Chat_1.0.2.png",
-      "tintColor": "000000",
+      "tintColor": "3c91a5",
       "category": "utilities",
       "screenshots": {
         "iphone": [
@@ -5528,7 +5528,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: one.keycap.Fugu15\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFugu15Max is a jailbreak tool for iOS 15 to 16 that installs a package manager and bootstrap environment on supported devices. This beta build ships Sileo 2.4.4 with a redesigned interface and in-app logs, and drops Zebra from the bootstrap.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/Fugu15Max.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/Fugu15Max.png",
-      "tintColor": "000000",
+      "tintColor": "141357",
       "versions": [
         {
           "version": "1.0~beta8",
@@ -5893,7 +5893,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: com.tijo.opener.Opener\n• iOS 7.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOpener is a small utility that opens links in their matching apps instead of the browser. This CyPwn build keeps that behavior in a lightweight package for iOS 14 and later.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/Opener_1.11.9_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/Opener_1.11.9_TS.png",
-      "tintColor": "000000",
+      "tintColor": "21a87e",
       "category": "utilities",
       "screenshots": {
         "iphone": [
@@ -6233,7 +6233,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: FilzaCrack\n• Bundle ID: com.tigisoftware.Filza\n• iOS 7.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFilza is a file manager for iPhone and iPad that lets you browse the filesystem, edit plists, and manage files. This build is a cracked version of Filza 4.0.0 with premium features unlocked.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/FilzaCracked_4.0.0_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/FilzaCracked_4.0.0_TS.png",
-      "tintColor": "000000",
+      "tintColor": "0aa1c6",
       "versions": [
         {
           "version": "4.0",
@@ -6263,7 +6263,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: com.avangelista.Appabetical\n• iOS 14.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAppabetical is a small utility that rearranges your home screen apps alphabetically or by color. This TrollStore build is a one-tap install with no computer needed.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/Appabetical-0.9_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/Appabetical-0.9_TS.png",
-      "tintColor": "000000",
+      "tintColor": "8c52fe",
       "versions": [
         {
           "version": "0.9",
@@ -6293,7 +6293,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: PreferenceLoader, libprefs\n• Bundle ID: com.creaturecoding.tweaksettings\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA standalone Tweak Settings app that gives XinaA15 jailbroken devices a dedicated place to manage tweak preferences. It is built specifically for XinaA15 jailbreaks only, so it will not work with other jailbreak setups.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/TweakSettings_for_Xina_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/TweakSettings_for_Xina_TS.png",
-      "tintColor": "000000",
+      "tintColor": "474748",
       "versions": [
         {
           "version": "1.0.6",
@@ -6323,7 +6323,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: ws.hbang.Terminal3\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNewTerm3 is a terminal emulator for iOS, giving you a command line on your device. This build is intended for XinaA15 jailbreaks only, so it will not work on other jailbreak setups.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/NewTerm3_for_Xina_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/NewTerm3_for_Xina_TS.png",
-      "tintColor": "000000",
+      "tintColor": "1e1e1e",
       "versions": [
         {
           "version": "3.0b1",
@@ -6353,7 +6353,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: net.sourceloc.TrollTools\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA customization tool for iOS 15 that lets you apply icon, badge, and passcode themes to your device.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/TrollTools_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/TrollTools_TS.png",
-      "tintColor": "000000",
+      "tintColor": "00a1cb",
       "versions": [
         {
           "version": "2.2",
@@ -6416,7 +6416,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: Novus, libsubstitute.0, libsubstitute\n• Bundle ID: com.nicho1asdev.novus-arm64\n• iOS 15.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNovus is a redesign of the iPhone Phone app that unifies the dialer, recents, and contacts into a cleaner layout. This build is ARM64 only, so it targets iPhone X and older devices on iOS 14 or 15 via TrollStore.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/NovusPhone_36-b1_arm64_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/NovusPhone_36-b1_arm64_TS.png",
-      "tintColor": "000000",
+      "tintColor": "3aa94d",
       "versions": [
         {
           "version": "36",
@@ -6446,7 +6446,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: Novus, libsubstitute.0, libsubstitute\n• Bundle ID: com.nicho1asdev.novus-arm64e\n• iOS 15.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNovus is a tweak that completely redesigns the Phone app with a more unified look than the stock dialer. This build is for arm64e devices only (iPhone XS and newer) on iOS 14.x through 15.x via TrollStore.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/NovusPhone_36-b1_arm64e_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/NovusPhone_36-b1_arm64e_TS.png",
-      "tintColor": "000000",
+      "tintColor": "1b9ede",
       "versions": [
         {
           "version": "36",
@@ -6539,7 +6539,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: net.sourceloc.AirTroller\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAirTroller is a prank tool that floods nearby devices with AirDrop requests to annoy friends.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/AirTroller-1.1.1_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/AirTroller-1.1.1_TS.png",
-      "tintColor": "000000",
+      "tintColor": "68a44a",
       "versions": [
         {
           "version": "1.1.1",
@@ -6635,7 +6635,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: BackupAZCrack\n• Bundle ID: com.synnyg.BackupAZ4\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBackupAZ4 is a utility for backing up and restoring app data on jailbroken devices. This build is a cracked version intended for TrollStore users, so expect it to work only in that setup.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/BackupAZ4_Crack_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/BackupAZ4_Crack_TS.png",
-      "tintColor": "000000",
+      "tintColor": "0090a2",
       "versions": [
         {
           "version": "1.3.1",
@@ -6698,7 +6698,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: Carrot\n• Bundle ID: com.grailr.CARROTweather\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCarrot Weather is a forecast app with a snarky AI personality and detailed radar, alerts, and widgets. This build unlocks the Ultra tier, opening up premium features like extra data sources and customization without a subscription.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/CarrotUltra_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/CarrotUltra_TS.png",
-      "tintColor": "000000",
+      "tintColor": "7e97b7",
       "category": "utilities",
       "screenshots": {
         "iphone": [
@@ -6755,7 +6755,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: Sys\n• Bundle ID: com.julioverne.pandolife\n• iOS 5.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA companion app for Pandora builds with the Pandolife tweak injected, letting you play and manage downloaded music and adjust Pandolife settings from a separate app. Install it only if you already have Pandora with Pandolife injected.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/PandolifeApp_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/PandolifeApp_TS.png",
-      "tintColor": "000000",
+      "tintColor": "28304c",
       "versions": [
         {
           "version": "1.6",
@@ -6884,7 +6884,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: com.opa334.trollnonce\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTrollNonce_TS is a nonce setter for iOS 15.0 to 15.1.1 on A10 to A15 devices and 15.2 to 15.5 beta 4 on A12 and newer, though not every device and version combination is supported yet. It only works when installed through TrollStore 1.0.9 or newer.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/TrollNonce_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/TrollNonce_TS.png",
-      "tintColor": "000000",
+      "tintColor": "38a94d",
       "versions": [
         {
           "version": "1.1.2",
@@ -6946,7 +6946,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: com.netskao.networkmanager\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNetworkManager lets you control network access on a per-app basis, so you can block or allow connections for individual apps. This build provides that same app-by-app network control.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/NetworkManager1.1-2_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/NetworkManager1.1-2_TS.png",
-      "tintColor": "000000",
+      "tintColor": "6c86fd",
       "versions": [
         {
           "version": "1.1-2",
@@ -7074,7 +7074,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: com.AppInstalleriOS.AppInstaller-iOS\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAppInstalleriOS_TS is a sideloading tool for installing IPA files on iOS, with a handful of extra features beyond basic installation. It is a random, lightly documented project, so expect rough edges.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/AppInstalleriOS_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/AppInstalleriOS_TS.png",
-      "tintColor": "000000",
+      "tintColor": "1f0a38",
       "versions": [
         {
           "version": "6.0.0",
@@ -7104,7 +7104,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: com.AppInstalleriOS.Control-Center--\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA utility that lets you rearrange the modules in your iOS Control Center, including hidden ones, so you can decide exactly what appears there. It is aimed at iOS 15 and 16.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/ControlCenter++_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/ControlCenter++_TS.png",
-      "tintColor": "000000",
+      "tintColor": "01ac46",
       "versions": [
         {
           "version": "1.0",
@@ -7224,7 +7224,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: com.cisc0freak.cardio\n• iOS 14.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCardio lets you customize the Apple Pay cards shown in Wallet, changing how they look when you pay. This build is version 1.1 of the tweak.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/Cardio_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/Cardio_TS.png",
-      "tintColor": "000000",
+      "tintColor": "443796",
       "versions": [
         {
           "version": "1.0",
@@ -7254,7 +7254,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: com.crazymind90.itheosmaker\n• iOS 10.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA utility for creating, managing, and building Theos projects, bundling more than 10 features into a single app. It is aimed at developers who want to set up and compile Theos tweaks without working entirely from the command line.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/ITheosMaker_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/ITheosMaker_TS.png",
-      "tintColor": "000000",
+      "tintColor": "a69600",
       "versions": [
         {
           "version": "1.0",
@@ -7314,7 +7314,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: libloader 0.1\n• Bundle ID: com.DebianArch.ScarletPersonalXYZ\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nScarlet_TS is a third-party app installer and repository manager for sideloading apps and tweaks on iOS. This build focuses on managing repos and installing packages from them.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/Scarlet_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/Scarlet_TS.png",
-      "tintColor": "000000",
+      "tintColor": "b42632",
       "versions": [
         {
           "version": "1.0",
@@ -7344,7 +7344,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: com.dynamicallyloaded.WiFiFoFumProJB\n• iOS 7.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWiFiFoFum Pro is a Wi-Fi scanner that logs nearby networks and plots access points on a live surveying map view. This Pro build adds the advanced logging tools and map-based survey display.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/WiFiFoFumPro_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/WiFiFoFumPro_TS.png",
-      "tintColor": "000000",
+      "tintColor": "fb6500",
       "versions": [
         {
           "version": "1.1.1",
@@ -7374,7 +7374,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: libkernrw.0, libkrw.0\n• Bundle ID: com.gamegod.igg\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nIGameGod_TS is a game modification tool for editing in-game values and cheats. This build is an early work in progress and is not fully functioning yet, so expect features to be incomplete.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/IGameGod_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/IGameGod_TS.png",
-      "tintColor": "000000",
+      "tintColor": "f25077",
       "versions": [
         {
           "version": "1.0",
@@ -7404,7 +7404,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: com.iconfactory.TotMobile\n• iOS 13.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTotPocket is a small text companion app for keeping quick notes and short snippets close at hand. It is a lightweight, simple place to jot things down and refer back to them.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/TotPocket_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/TotPocket_TS.png",
-      "tintColor": "000000",
+      "tintColor": "561c6e",
       "category": "utilities",
       "screenshots": {
         "iphone": [
@@ -7451,7 +7451,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: com.ikilledappl3.theostips\n• iOS 11.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTheosTips_TS is a small reference app that walks you through the basics of building iOS tweaks with Theos. It is a standalone guide with no tweaks or modifications of its own, aimed at newcomers who want to learn tweak development.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/TheosTips_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/TheosTips_TS.png",
-      "tintColor": "000000",
+      "tintColor": "a187d6",
       "versions": [
         {
           "version": "1.0",
@@ -7481,7 +7481,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: camscanner\n• Bundle ID: com.intsig.CamScannerLite\n• iOS 10.0 or later · iPhone · uses 8 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCamScanner turns your iPhone into a document scanner, handling capture, cropping, OCR and PDF export. This build has the Gold membership unlocked, so the paid scanning and export features are available without a subscription.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/CamScannerGold_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/CamScannerGold_TS.png",
-      "tintColor": "000000",
+      "tintColor": "1e2939",
       "category": "utilities",
       "screenshots": {
         "iphone": [
@@ -7536,7 +7536,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: com.itaysoft.wifilist\n• iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA small utility that lets you view saved Wi-Fi passwords on your device and share them. This build is distributed through TrollStore, so it installs without a computer or certificate.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/WifiList_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/WifiList_TS.png",
-      "tintColor": "000000",
+      "tintColor": "529fb6",
       "versions": [
         {
           "version": "1.0",
@@ -7566,7 +7566,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: com.joey-gm.Aphrodite\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAphrodite_TS is an asset catalog editor, letting you browse and edit the image and color assets inside an app's catalog.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/Aphrodite_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/Aphrodite_TS.png",
-      "tintColor": "000000",
+      "tintColor": "242737",
       "versions": [
         {
           "version": "0.6.12",
@@ -7596,7 +7596,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: com.junesiphone.screenshotx\n• iOS 9.3 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nScreenshotX_TS is a small utility for framing and mocking up iPhone screenshots, letting you place captures inside device frames for a polished look. This build is distributed through TrollStore, so it installs directly on supported iOS versions without a computer.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/ScreenshotX_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/ScreenshotX_TS.png",
-      "tintColor": "000000",
+      "tintColor": "5f78ea",
       "versions": [
         {
           "version": "1.0",
@@ -7626,7 +7626,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: com.kobisnir.YouTuber\n• iOS 6.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nYouTuber is a utility for downloading YouTube videos and converting them to audio or ringtone files. This build is version 3.6 of that tool.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/YouTuber_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/YouTuber_TS.png",
-      "tintColor": "000000",
+      "tintColor": "f50c1b",
       "versions": [
         {
           "version": "3.6",
@@ -7656,7 +7656,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: myfitnesspal\n• Bundle ID: com.myfitnesspal.mfp\n• iOS 14.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMyFitnessPal is a calorie and food tracking app for logging meals, exercise, and weight goals. This build unlocks the Premium tier, removing ads and opening the paid features like food insights and macro tracking.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/MyFitnessPal_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/MyFitnessPal_TS.png",
-      "tintColor": "000000",
+      "tintColor": "0066ee",
       "category": "lifestyle",
       "screenshots": {
         "iphone": [
@@ -7713,7 +7713,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: com.netskao.ringtonesmanager\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA utility that lets you import custom ringtones straight into the stock Ringtones section of Settings, so they appear alongside your built-in tones. This build is version 1.1-2 by Netskao.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/RingTonesManager_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/RingTonesManager_TS.png",
-      "tintColor": "000000",
+      "tintColor": "d15c70",
       "versions": [
         {
           "version": "1.1-2",
@@ -7773,7 +7773,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: com.nrkvv.wifiscanner\n• iOS 7.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA simple utility that scans for nearby WiFi networks and lists what it finds.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/WiFiScanner_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/WiFiScanner_TS.png",
-      "tintColor": "000000",
+      "tintColor": "8595b8",
       "versions": [
         {
           "version": "1.0",
@@ -7803,7 +7803,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: com.opa334.u0launcher\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA helper for TrollStore users that fixes the codesign error during the unc0ver jailbreak process. Install unc0ver through TrollStore as well, then launch this app instead of unc0ver, which applies the fix and hands off to unc0ver so you can tap Jailbreak.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/Unc0verLauncher_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/Unc0verLauncher_TS.png",
-      "tintColor": "000000",
+      "tintColor": "949495",
       "versions": [
         {
           "version": "1.0.1",
@@ -7833,7 +7833,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: com.rbtdigital.BatteryLife\n• iOS 9.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBatteryLife_TS shows detailed battery health, charging info, and usage statistics for your device. This build focuses on advanced battery diagnostics and monitoring.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/BatteryLife_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/BatteryLife_TS.png",
-      "tintColor": "000000",
+      "tintColor": "32aa4b",
       "versions": [
         {
           "version": "3.2.1",
@@ -7912,7 +7912,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: com.simplycode.PostBox\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPostBox_TS is a utility for searching Cydia repositories and downloading deb files, though it cannot install them. This build is a beta release.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/PostBox_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/PostBox_TS.png",
-      "tintColor": "000000",
+      "tintColor": "949494",
       "versions": [
         {
           "version": "0.8.1",
@@ -7951,7 +7951,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: com.swiftkey.SwiftKeyApp\n• iOS 10.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMicrosoft SwiftKey Keyboard is a predictive keyboard app that Microsoft has since discontinued on iOS and pulled from the App Store. This build still works when installed through TrollStore, but you need to switch it to a \"User\" app inside TrollStore first.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/SwiftKey_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/SwiftKey_TS.png",
-      "tintColor": "000000",
+      "tintColor": "3e6aef",
       "category": "utilities",
       "screenshots": {
         "iphone": [
@@ -8004,7 +8004,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: none (unmodified app)\n• Bundle ID: com.textasticapp.textastic-universal\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTextastic is a code and text editor for iOS with syntax highlighting, SFTP and SSH support. This CyPwn build packages the app for sideloading.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/Textastic_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/Textastic_TS.png",
-      "tintColor": "000000",
+      "tintColor": "598fe8",
       "category": "developer",
       "screenshots": {
         "iphone": [
@@ -8055,7 +8055,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: com.yiming.iMemScan\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nIMemScan_TS is a utility for viewing and editing the memory of running applications on iOS. This build is distributed through TrollStore, so it installs directly on device without a computer or certificate.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/IMemScan_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/IMemScan_TS.png",
-      "tintColor": "000000",
+      "tintColor": "4d9bd7",
       "versions": [
         {
           "version": "1.2.6",
@@ -8082,7 +8082,7 @@
       "bundleID": "cypwn.AppStore++_TS.1.0.3",
       "developerName": "AppStore++_TS x CyPwn",
       "subtitle": "A TrollStore build of AppStore++ that lets you downgrade App Store apps to older versions. It also installs account-authorized IPAs natively…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n⚠ Source says: TrollStore/Jailbreak only\n• iOS 14.0 or later\n──────────\nA TrollStore build of AppStore++ that lets you downgrade App Store apps to older versions. It also installs account-authorized IPAs natively, preferring appstored so compatible installs keep their App Store identity.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n⚠ Source says: TrollStore/Jailbreak only\n• iOS 14.0 or later\n──────────\nA TrollStore build of AppStore++ that lets you downgrade App Store apps to older versions. It also installs account-authorized IPAs natively, preferring appstored so compatible installs keep their App Store identity.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/AppStore++_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/AppStore++_TS.png",
       "tintColor": "000000",
@@ -8093,12 +8093,12 @@
           "downloadURL": "https://ipa.cypwn.xyz/ipas/AppStore++_TS.ipa",
           "size": 17584619,
           "minOSVersion": "14.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n⚠ Source says: TrollStore/Jailbreak only\n• iOS 14.0 or later\n──────────\nA TrollStore build of AppStore++ that lets you downgrade App Store apps to older versions. It also installs account-authorized IPAs natively…"
+          "localizedDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n⚠ Source says: TrollStore/Jailbreak only\n• iOS 14.0 or later\n──────────\nA TrollStore build of AppStore++ that lets you downgrade App Store apps to older versions. It also installs account-authorized IPAs natively…"
         }
       ],
       "version": "1.0.3",
       "versionDate": "2022-11-04",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n⚠ Source says: TrollStore/Jailbreak only\n• iOS 14.0 or later\n──────────\nA TrollStore build of AppStore++ that lets you downgrade App Store apps to older versions. It also installs account-authorized IPAs natively…",
+      "versionDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n⚠ Source says: TrollStore/Jailbreak only\n• iOS 14.0 or later\n──────────\nA TrollStore build of AppStore++ that lets you downgrade App Store apps to older versions. It also installs account-authorized IPAs natively…",
       "downloadURL": "https://ipa.cypwn.xyz/ipas/AppStore++_TS.ipa",
       "size": 17584619,
       "minOSVersion": "14.0",
@@ -8114,7 +8114,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: de.pinauten.Fugu15\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFugu15 is a semi-untethered permasigned jailbreak for iOS 15, installable straight from Safari with no computer needed. It supports arm64e devices only and does not include tweak injection, so tweaks will not work.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/Fugu15_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/Fugu15_TS.png",
-      "tintColor": "000000",
+      "tintColor": "141357",
       "versions": [
         {
           "version": "1.0",
@@ -8144,7 +8144,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: de.saadatbaig.BIDFetcher\n• iOS 12.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBIDFetcher_TS is a small utility that pulls app icons straight from the App Store by bundle ID. Pair it with Bundlr to look up the bundle ID first, then fetch the matching icon.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/BIDFetcher_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/BIDFetcher_TS.png",
-      "tintColor": "000000",
+      "tintColor": "e90053",
       "versions": [
         {
           "version": "1.0",
@@ -8174,7 +8174,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: dev.ayden.ios.serial\n• iOS 11.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSerial_TS looks up details about Apple devices from their serial numbers.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/Serial_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/Serial_TS.png",
-      "tintColor": "000000",
+      "tintColor": "323751",
       "versions": [
         {
           "version": "1.0.3",
@@ -8204,7 +8204,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: me.gmoran.ClassicPlayer\n• iOS 9.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nClassicPlayer turns your iPhone into a nostalgic click wheel iPod simulator, complete with the classic scroll wheel interface for browsing and playing your music. This build is a clean release of the simulator.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/ClassicPlayer_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/ClassicPlayer_TS.png",
-      "tintColor": "000000",
+      "tintColor": "0870d4",
       "versions": [
         {
           "version": "1.0.3",
@@ -8294,7 +8294,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: net.sourceloc.deb-to-ipa-app\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDebToIPA_TS converts .deb packages into .ipa files for installation through TrollStore. It only works with debs that contain an Applications folder, so other package types will not convert.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/DebToIPA_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/DebToIPA_TS.png",
-      "tintColor": "000000",
+      "tintColor": "0175fe",
       "versions": [
         {
           "version": "1.0.2",
@@ -8354,7 +8354,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: ru.domo.cocoatop64\n• iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCocoaTop_TS is a graphical process viewer for iOS that lists running processes with their CPU, memory, and other details. This build is a TrollStore-compatible repackaging of CocoaTop for iOS 14 and later.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/CocoaTop_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/CocoaTop_TS.png",
-      "tintColor": "000000",
+      "tintColor": "2cab2a",
       "versions": [
         {
           "version": "1.0",
@@ -8384,7 +8384,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: xyz.skitty.WallpaperSetter\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA small utility that lets you set separate wallpapers for Light Mode and Dark Mode on iOS. It is designed for TrollStore on iOS 14 through 15.1.1, so it will not work on newer firmware.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/WallpaperSetter_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/WallpaperSetter_TS.png",
-      "tintColor": "000000",
+      "tintColor": "6a70dd",
       "versions": [
         {
           "version": "1.0.1",
@@ -8414,7 +8414,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: xyz.willy.Zebra\n• iOS 9.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nZebra is a jailbreak package manager for browsing and installing repositories and tweaks. This CyPwn build is a rootless variant for iOS 14 and later.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://ipa.cypwn.xyz/serve/icons/Zebra_TS.png",
       "icon": "https://ipa.cypwn.xyz/serve/icons/Zebra_TS.png",
-      "tintColor": "000000",
+      "tintColor": "949596",
       "versions": [
         {
           "version": "1.1.28",

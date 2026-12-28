@@ -21,7 +21,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.growpixel.blackbox.store.Thermometer\n• iOS 13.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nThermometer is a simple utility that shows your iPhone's thermal state as a cucumber or one to three fire emojis, so you can tell whether slow animations are caused by throttling or just a hot device. A Today widget is included for quick checks.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/warpling/Thermometer/master/iOS/AppIcon.appiconset/Thermometer-83.5@2x.png",
       "icon": "https://raw.githubusercontent.com/warpling/Thermometer/master/iOS/AppIcon.appiconset/Thermometer-83.5@2x.png",
-      "tintColor": "000000",
+      "tintColor": "f56570",
       "versions": [
         {
           "version": "1.0",

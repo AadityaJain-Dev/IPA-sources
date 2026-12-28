@@ -202,7 +202,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.majicjungle.blockheads\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nThe Blockheads is a 2D side-scrolling sandbox game where you explore vast simulated worlds, mine and craft, and build your way to advanced technology. Worlds span thousands of blocks with climate, seasons and frozen poles, plus caves, flowing water and deserts to survive.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/Blockheads.png",
       "icon": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/Blockheads.png",
-      "tintColor": "000000",
+      "tintColor": "b28e70",
       "category": "games",
       "screenshots": {
         "iphone": [

@@ -21,7 +21,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: media.madari.madariClient\n• iOS 15.5 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMadari is a modular media center that works across platforms and supports Stremio addons, letting you pull in streams and catalogs from your existing addon setup. This build is a client for that service.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://downloads.madari.media/icon_new.jpg",
       "icon": "https://downloads.madari.media/icon_new.jpg",
-      "tintColor": "000000",
+      "tintColor": "ae0f13",
       "versions": [
         {
           "version": "1.0.2",

@@ -13,25 +13,16 @@
   "news": [],
   "apps": [
     {
-      "name": "Retrine (1.0.5 Beta 6 - Patched) oneulddu (9.2.6)",
+      "name": "Retrine (1.0.5 Beta 6 - Patched) oneulddu",
       "bundleIdentifier": "app.retrine.player",
       "bundleID": "app.retrine.player",
       "developerName": "TubeVault",
       "subtitle": "Tweaks: spotifyglass, SpotifyAudioProbe",
-      "localizedDescription": "• Tweaks: SpotifyAudioProbe, SpotifyGlassAppGroups, libsgwg, spotifyglass\n• Bundle ID: app.retrine.player\n• iOS 16.1 or later · iPhone, iPad · uses 8 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modded Spotify build that unlocks Premium features for free and adds a Liquid Glass redesign, plus word-by-word lyrics, Sing, animated covers and sound controls. Needs a paid certificate.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: SpotifyAudioProbe, SpotifyGlassAppGroups, libsgwg, spotifyglass\n• Bundle ID: app.retrine.player\n• iOS 16.1 or later · iPhone, iPad · uses 9 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modded Spotify build that unlocks Premium features for free and adds a Liquid Glass redesign, plus word-by-word lyrics, Sing, animated covers and sound controls. Needs a paid certificate.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
       "icon": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
       "tintColor": "00ac3f",
       "versions": [
-        {
-          "version": "9.2.6",
-          "buildVersion": "920602785",
-          "date": "2026-12-27",
-          "downloadURL": "https://repo.ballermc.com/tubevault/retrine-1.0.5-beta.6-spotify-9.2.6-paid.ipa",
-          "size": 184196365,
-          "minOSVersion": "16.1",
-          "localizedDescription": "• Tweaks: SpotifyAudioProbe, SpotifyGlassAppGroups, libsgwg, spotifyglass\n• Bundle ID: app.retrine.player\n• iOS 16.1 or later · iPhone, iPad · uses 8 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modded Spotify build that unlocks Premium features for free and adds a Liquid Glass redesign, plus word-by-word lyrics, Sing, animated covers and…"
-        },
         {
           "version": "9.2.10",
           "buildVersion": "921003040",
@@ -40,13 +31,22 @@
           "size": 169288817,
           "minOSVersion": "16.1",
           "localizedDescription": "• Tweaks: SpotifyAudioProbe, SpotifyGlassAppGroups, libsgwg, spotifyglass\n• Bundle ID: app.retrine.player\n• iOS 16.1 or later · iPhone, iPad · uses 9 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modded Spotify build that unlocks Premium features for free and adds a Liquid Glass redesign, plus word-by-word lyrics, Sing, animated covers and…"
+        },
+        {
+          "version": "9.2.6",
+          "buildVersion": "920602785",
+          "date": "2026-12-27",
+          "downloadURL": "https://repo.ballermc.com/tubevault/retrine-1.0.5-beta.6-spotify-9.2.6-paid.ipa",
+          "size": 184196365,
+          "minOSVersion": "16.1",
+          "localizedDescription": "• Tweaks: SpotifyAudioProbe, SpotifyGlassAppGroups, libsgwg, spotifyglass\n• Bundle ID: app.retrine.player\n• iOS 16.1 or later · iPhone, iPad · uses 8 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modded Spotify build that unlocks Premium features for free and adds a Liquid Glass redesign, plus word-by-word lyrics, Sing, animated covers and…"
         }
       ],
-      "version": "9.2.6",
+      "version": "9.2.10",
       "versionDate": "2026-12-27",
-      "versionDescription": "• Tweaks: SpotifyAudioProbe, SpotifyGlassAppGroups, libsgwg, spotifyglass\n• Bundle ID: app.retrine.player\n• iOS 16.1 or later · iPhone, iPad · uses 8 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modded Spotify build that unlocks Premium features for free and adds a Liquid Glass redesign, plus word-by-word lyrics, Sing, animated covers and…",
-      "downloadURL": "https://repo.ballermc.com/tubevault/retrine-1.0.5-beta.6-spotify-9.2.6-paid.ipa",
-      "size": 184196365,
+      "versionDescription": "• Tweaks: SpotifyAudioProbe, SpotifyGlassAppGroups, libsgwg, spotifyglass\n• Bundle ID: app.retrine.player\n• iOS 16.1 or later · iPhone, iPad · uses 9 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modded Spotify build that unlocks Premium features for free and adds a Liquid Glass redesign, plus word-by-word lyrics, Sing, animated covers and…",
+      "downloadURL": "https://repo.ballermc.com/tubevault/retrine-1.0.5-beta.6-paid.ipa",
+      "size": 169288817,
       "minOSVersion": "16.1",
       "fullDate": "20261227000000",
       "type": 1
@@ -155,7 +155,7 @@
       "type": 1
     },
     {
-      "name": "Retrine (1.0.5 Beta 6 - Not Patched) oneulddu (9.2.6)",
+      "name": "Retrine (1.0.5 Beta 6 - Not Patched) oneulddu",
       "bundleIdentifier": "com.spotify.client.retrine-not-patched-oneulddu",
       "bundleID": "com.spotify.client.retrine-not-patched-oneulddu",
       "developerName": "TubeVault",
@@ -189,15 +189,6 @@
       ],
       "versions": [
         {
-          "version": "9.2.6",
-          "buildVersion": "920602785",
-          "date": "2026-12-27",
-          "downloadURL": "https://repo.ballermc.com/tubevault/retrine-1.0.5-beta.6-spotify-9.2.6-free.ipa",
-          "size": 182655989,
-          "minOSVersion": "16.1",
-          "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: SpotifyAudioProbe, SpotifyGlassAppGroups, libsgwg, spotifyglass\n• Bundle ID: com.spotify.client\n• iOS 16.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modded Spotify build that unlocks Premium features for free and adds a Liquid Glass redesign, plus word-by-word lyrics, Sing, animated covers and…"
-        },
-        {
           "version": "9.2.10",
           "buildVersion": "921003040",
           "date": "2026-12-27",
@@ -205,13 +196,22 @@
           "size": 167731916,
           "minOSVersion": "16.1",
           "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: SpotifyAudioProbe, SpotifyGlassAppGroups, libsgwg, spotifyglass\n• Bundle ID: com.spotify.client\n• iOS 16.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modded Spotify build that unlocks Premium features for free and adds a Liquid Glass redesign, plus word-by-word lyrics, Sing, animated covers and…"
+        },
+        {
+          "version": "9.2.6",
+          "buildVersion": "920602785",
+          "date": "2026-12-27",
+          "downloadURL": "https://repo.ballermc.com/tubevault/retrine-1.0.5-beta.6-spotify-9.2.6-free.ipa",
+          "size": 182655989,
+          "minOSVersion": "16.1",
+          "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: SpotifyAudioProbe, SpotifyGlassAppGroups, libsgwg, spotifyglass\n• Bundle ID: com.spotify.client\n• iOS 16.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modded Spotify build that unlocks Premium features for free and adds a Liquid Glass redesign, plus word-by-word lyrics, Sing, animated covers and…"
         }
       ],
-      "version": "9.2.6",
+      "version": "9.2.10",
       "versionDate": "2026-12-27",
       "versionDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: SpotifyAudioProbe, SpotifyGlassAppGroups, libsgwg, spotifyglass\n• Bundle ID: com.spotify.client\n• iOS 16.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modded Spotify build that unlocks Premium features for free and adds a Liquid Glass redesign, plus word-by-word lyrics, Sing, animated covers and…",
-      "downloadURL": "https://repo.ballermc.com/tubevault/retrine-1.0.5-beta.6-spotify-9.2.6-free.ipa",
-      "size": 182655989,
+      "downloadURL": "https://repo.ballermc.com/tubevault/retrine-1.0.5-beta.6-free.ipa",
+      "size": 167731916,
       "minOSVersion": "16.1",
       "fullDate": "20261227000000",
       "type": 1
@@ -821,7 +821,7 @@
       "localizedDescription": "• Tweaks: SpotifyAudioProbe, SpotifyGlassAppGroups, spotifyglass\n• Bundle ID: com.spotify.client\n• iOS 16.1 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpotify with Vitrine, which unlocks Premium, blocks ads and gives the app a Liquid Glass look on iOS 26. It also has EeveeSpotify's app icons. Turn on No ads when it first opens, or find the switches later in the mod's settings. Needs a paid certificate.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
       "icon": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
-      "tintColor": "280952",
+      "tintColor": "00ac3f",
       "category": "entertainment",
       "screenshots": {
         "iphone": [
@@ -4309,7 +4309,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: DontEatMyContent, YTABConfig, YTLite, YTUHD 1.13.4, YTVideoOverlay, YouGroupSettings, YouPiP, YouQuality, YouTubeDislikesReturn\n• Bundle ID: com.google.ios.youtube\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified YouTube build that adds downloads, layout and player controls, SponsorBlock, dislike counts, Picture in Picture, and 1440p/4K playback. It also keeps videos clear of the notch or Dynamic Island and lets you toggle YouTube's hidden A/B test flags.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
       "icon": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
-      "tintColor": "000000",
+      "tintColor": "ff0033",
       "category": "photo-video",
       "screenshots": {
         "iphone": [
@@ -4383,7 +4383,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: EeveeSpotify, _ipa_by_iosdecrypted_[sideloadKeychainFix]\n• Bundle ID: com.spotify.client\n• iOS 16.1 or later · iPhone, iPad · uses 6 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpotify with EeveeSpotifyReincarnated, which unlocks Premium features and adds word-by-word lyrics. Needs a paid certificate.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
       "icon": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
-      "tintColor": "000000",
+      "tintColor": "00ac3f",
       "category": "entertainment",
       "screenshots": {
         "iphone": [
@@ -4436,7 +4436,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: GSpotify, _ipa_by_iosdecrypted_[sideloadKeychainFix]\n• Bundle ID: com.spotify.client\n• iOS 16.1 or later · iPhone, iPad · uses 6 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGSpotify is a patched Spotify build that unlocks Premium features, giving you ad-free listening, unlimited skips, and offline downloads without a subscription. Needs a paid certificate.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
       "icon": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
-      "tintColor": "000000",
+      "tintColor": "00ac3f",
       "category": "entertainment",
       "screenshots": {
         "iphone": [
@@ -4489,7 +4489,7 @@
       "localizedDescription": "• Tweaks: EeveeSpotify\n• Bundle ID: com.spotify.client.2TL3L98KKA\n• iOS 15.0 or later · iPhone, iPad · uses 6 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpotify with EeveeSpotifyReincarnated, which unlocks Premium features and adds word-by-word lyrics. It also turns on Spotify's Liquid Glass look. Needs a paid certificate.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
       "icon": "https://repo.ballermc.com/tubevault/spotify-logo.jpg",
-      "tintColor": "000000",
+      "tintColor": "00ac3f",
       "versions": [
         {
           "version": "9.1.76",
@@ -4519,7 +4519,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: FLEXHelperForYT 1.1.1, YTABConfig, YTAnotherMiniplayer, YTHoldForSpeed, YTUHD 1.13.4, YTVideoOverlay, YTweaks, YouChooseQuality, YouGetCaption, YouGroupSettings, YouLoop, YouMod, YouMute, YouPiP, YouShare, YouSlider, YouTubeDislikesReturn, libcolorpicker\n• Bundle ID: com.google.ios.youtube\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modded YouTube build that adds downloads, SponsorBlock, ad-free viewing, background playback, Picture in Picture, dislike counts, caption copying, and a loop button. Tweak options are grouped into a single Tweaks section in YouTube's settings.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
       "icon": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
-      "tintColor": "000000",
+      "tintColor": "ff0033",
       "category": "photo-video",
       "screenshots": {
         "iphone": [
@@ -4566,7 +4566,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: DontEatMyContent, MadeByMohkg, YTABConfig, YTClassicVideoQuality, YTUHD 2.9, YTVideoOverlay, YouChooseQuality, YouGroupSettings, YouLoop, YouMod, YouMute, YouPiP, YouQuality, YouSpeed, YouTubeDislikesReturn, YouTubeNativeShare, iSponsorBlock, libcolorpicker, libundirect, sideloadFixerLol\n• Bundle ID: com.google.ios.youtube\n• iOS 16.0 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modded YouTube build that bundles tweaks for playback control, including a loop button, mute button, quick quality switching, 1440p and 4K support, picture in picture, speed controls, and SponsorBlock skipping. It also restores the dislike count and the classic quality menu.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
       "icon": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
-      "tintColor": "000000",
+      "tintColor": "ff0033",
       "category": "photo-video",
       "screenshots": {
         "iphone": [
@@ -4613,7 +4613,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: DontEatMyContent, MadeByMohkg, YTABConfig, YTClassicVideoQuality, YTUHD 2.9, YTVideoOverlay, YouChooseQuality, YouGroupSettings, YouLoop, YouMute, YouPiP, YouPro 1.0, YouQuality, YouSpeed, YouTubeDislikesReturn, YouTubeNativeShare, iSponsorBlock, libcolorpicker, libundirect, sideloadFixerLol\n• Bundle ID: com.google.ios.youtube\n• iOS 16.0 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nThis modded YouTube build unlocks Premium features, video and audio downloads, and up to 4K playback, plus a Liquid Glass interface. It also bundles tweaks for looping, muting, SponsorBlock, dislike counts, Picture in Picture, playback speed, and quick quality controls.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
       "icon": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
-      "tintColor": "000000",
+      "tintColor": "ff0033",
       "category": "photo-video",
       "screenshots": {
         "iphone": [
@@ -4660,7 +4660,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: DontEatMyContent, Gonerino, PleaseDontStopTheMusic, VolumeBoostYT, YTABConfig, YTHoldForSpeed, YTLite, YTUHD 1.13.4, YTVideoOverlay, YTweaks, YouChooseQuality, YouFixPlaybackIssues, YouGetCaption, YouGroupSettings, YouPiP, YouQuality, YouTubeDislikesReturn, YouTubeNativeShare\n• Bundle ID: com.google.ios.youtube\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified YouTube build bundling YTLite with extra tweaks: dislike counts, Picture in Picture, caption copying, volume boost, channel and keyword blocking, and the iOS share sheet. The cracked build removes the DRM check so premium tweak features work without a subscription.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
       "icon": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
-      "tintColor": "000000",
+      "tintColor": "ff0033",
       "category": "photo-video",
       "screenshots": {
         "iphone": [
@@ -4707,7 +4707,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: DontEatMyContent, Gonerino, IAmYouTube, PleaseDontStopTheMusic, YTABConfig, YTHoldForSpeed, YTUHD 1.13.4, YTVideoOverlay, YTweaks, YouChooseQuality, YouFixPlaybackIssues, YouGetCaption, YouGroupSettings, YouLoop, YouMod, YouMute, YouPiP, YouQuality, YouSlider, YouSpeed, YouTubeDislikesReturn, iSponsorBlock, libcolorpicker\n• Bundle ID: com.google.ios.youtube\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nThis modded YouTube build adds downloads for video, audio and subtitles, SponsorBlock skipping, an OLED theme, dislike counts, caption copying and playback controls like speed, quality and background audio. Extra tweaks block channels and keywords and keep the notch off videos.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
       "icon": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
-      "tintColor": "000000",
+      "tintColor": "ff0033",
       "category": "photo-video",
       "screenshots": {
         "iphone": [

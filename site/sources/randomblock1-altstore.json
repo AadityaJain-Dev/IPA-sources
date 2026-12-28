@@ -51,7 +51,7 @@
       "localizedDescription": "• Tweaks: YouTubeReborn, YouTubeReborn13, YouTubeReborn14, Youtube, libsubstitute.0, libsubstitute\n• Bundle ID: com.google.ios.youtube\n• iOS 13.0 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nYouTube Reborn strips ads from videos and the home feed, adds background playback, Picture-in-Picture, and video or audio downloads to the Camera Roll, and unlocks UHD quality plus HD over cellular. You can also hide tabs, comments, and other interface elements.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://is3-ssl.mzstatic.com/image/thumb/Purple125/v4/a7/b6/b7/a7b6b7e9-7542-6fd9-9423-4cbb7db548a6/source/512x512bb.jpg",
       "icon": "https://is3-ssl.mzstatic.com/image/thumb/Purple125/v4/a7/b6/b7/a7b6b7e9-7542-6fd9-9423-4cbb7db548a6/source/512x512bb.jpg",
-      "tintColor": "000000",
+      "tintColor": "ff0000",
       "category": "photo-video",
       "screenshots": {
         "iphone": [
@@ -98,7 +98,7 @@
       "localizedDescription": "• Tweaks: Rocket, RocketLoader\n• Bundle ID: com.burbn.instagram\n• iOS 13.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInstagram++ is a modified build of Instagram that adds Rocket, a tweak for browsing anonymously. It lets you view stories and messages without notifying the other person, brings back a grid layout for the home feed, saves photos and videos to your gallery, and shows whether someone follows you back.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Randomblock1/randomsource/master/assets/rocket.jpg",
       "icon": "https://raw.githubusercontent.com/Randomblock1/randomsource/master/assets/rocket.jpg",
-      "tintColor": "000000",
+      "tintColor": "ef0472",
       "category": "photo-video",
       "screenshots": {
         "iphone": [

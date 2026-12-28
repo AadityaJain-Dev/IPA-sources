@@ -19,16 +19,16 @@
       "developerName": "scholars lounge",
       "subtitle": "Filza is a file manager for browsing and editing files on iOS. This build is Filza Jailed 27, based on Filza 5.0.1, with support for iOS 17 through…",
       "localizedDescription": "• Tweaks: FilzaApplySandboxExt\n• Bundle ID: com.34306.filza5\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nContains kernel exploit code, the kind jailbreak tools use.\n\nFilza is a file manager for browsing and editing files on iOS. This build is Filza Jailed 27, based on Filza 5.0.1, with support for iOS 17 through 26 and iOS 27.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/93917.png",
-      "icon": "https://fastsign.dev/tg-icon/scholars-lounge/93917.png",
+      "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/93960.png",
+      "icon": "https://fastsign.dev/tg-icon/scholars-lounge/93960.png",
       "tintColor": "0aa1c6",
       "versions": [
         {
           "version": "5.0.1",
           "buildVersion": "8",
           "date": "2026-12-28",
-          "downloadURL": "https://fastsign.dev/d/hc7sqikh/scholars-lounge/93917-FilzaJailed27.ipa",
-          "size": 21333602,
+          "downloadURL": "https://fastsign.dev/d/hc7sqikh/scholars-lounge/93960-FilzaJailed27.ipa",
+          "size": 21285184,
           "minOSVersion": "15.0",
           "localizedDescription": "• Tweaks: FilzaApplySandboxExt\n• Bundle ID: com.34306.filza5\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nContains kernel exploit code, the kind jailbreak tools use.\n\nFilza is a file manager for browsing and editing files on iOS. This build is Filza Jailed 27, based on Filza 5.0.1, with support for iOS 17 through…"
         }
@@ -36,8 +36,8 @@
       "version": "5.0.1",
       "versionDate": "2026-12-28",
       "versionDescription": "• Tweaks: FilzaApplySandboxExt\n• Bundle ID: com.34306.filza5\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nContains kernel exploit code, the kind jailbreak tools use.\n\nFilza is a file manager for browsing and editing files on iOS. This build is Filza Jailed 27, based on Filza 5.0.1, with support for iOS 17 through…",
-      "downloadURL": "https://fastsign.dev/d/hc7sqikh/scholars-lounge/93917-FilzaJailed27.ipa",
-      "size": 21333602,
+      "downloadURL": "https://fastsign.dev/d/hc7sqikh/scholars-lounge/93960-FilzaJailed27.ipa",
+      "size": 21285184,
       "minOSVersion": "15.0",
       "fullDate": "20261228000000",
       "type": 1
@@ -740,7 +740,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.aone.Keka-iOS\n• iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKeka is a file archiver for iOS that compresses and extracts files across many formats, with optional encryption for secure sharing. This beta build is distributed through TestFlight and is injected with zxPluginsInject.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/74128.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/74128.png",
-      "tintColor": "000000",
+      "tintColor": "6e514c",
       "category": "utilities",
       "screenshots": {
         "iphone": [
@@ -793,7 +793,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.emexlabs.nyxian\n• iOS 18.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNyxian is an on-device IDE for building native iOS apps on unjailbroken devices, using a certificate and a kernel virtualization layer to run them. It officially supports iOS 18.4 through the latest releases, including iOS and iPadOS 27 beta.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/73977.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/73977.png",
-      "tintColor": "000000",
+      "tintColor": "a489c6",
       "versions": [
         {
           "version": "0.11.4",
@@ -823,7 +823,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.zarz.spotiflacAndroid\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpotiFLAC Mobile is a Flutter app with a Go backend that downloads Spotify tracks as true FLAC sourced from Tidal, Qobuz, and Amazon Music. It needs no account, ads, or subscription.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/73560.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/73560.png",
-      "tintColor": "000000",
+      "tintColor": "1bab4e",
       "versions": [
         {
           "version": "4.9.6",
@@ -853,7 +853,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: me.cranci.sigma6741\n• iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLuna is a small indie app distributed through TestFlight, and nothing in the notes describes what it does or what this build changes.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/71061.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/71061.png",
-      "tintColor": "000000",
+      "tintColor": "080808",
       "versions": [
         {
           "version": "1.1.0",
@@ -883,7 +883,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: me.cranci.sulfur\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSora is a modular media player for iOS and macOS that lets you browse and play your media through a customizable, plugin-based setup.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/71062.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/71062.png",
-      "tintColor": "000000",
+      "tintColor": "bc8c41",
       "versions": [
         {
           "version": "1.3.0",
@@ -913,7 +913,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: dev.fusionapp.Fusion\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFusion is a scholars lounge app that was pulled from the App Store, and this unsigned build lets you sideload it yourself. The developer is working on a v3 release for the App Store, so this is the interim way to get it.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/70452.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/70452.png",
-      "tintColor": "000000",
+      "tintColor": "6a6a6a",
       "versions": [
         {
           "version": "1.2026.192",
@@ -943,7 +943,7 @@
       "localizedDescription": "• Tweaks: RespritePatch, blatantsPatch\n• Bundle ID: com.fengeon.respriteapp\n• iOS 10.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nResprite is a pixel art editor built for touch and stylus, with desktop-class tools for drawing and animating sprites. This build unlocks the subscription features, so the premium tools are available without a purchase.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/69784.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/69784.png",
-      "tintColor": "000000",
+      "tintColor": "d077b4",
       "category": "photo-video",
       "screenshots": {
         "iphone": [
@@ -996,7 +996,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.cr4zy.nyxian\n• iOS 18.4 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNyxian is an on-device IDE for writing and building native iOS apps without a jailbreak, using a kernel virtualization layer to run them. It works with just a certificate and officially supports iOS 18.4 through the latest releases.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/69702.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/69702.png",
-      "tintColor": "000000",
+      "tintColor": "a489c6",
       "versions": [
         {
           "version": "0.11.0",
@@ -1026,7 +1026,7 @@
       "localizedDescription": "• Tweaks: Fitplan, blatantsPatch\n• Bundle ID: io.fitplan.momentus.1\n• iOS 10.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFitplan is a workout app offering training programs from elite coaches and athletes for home or gym sessions. This build has the subscription unlocked, so premium programs and features are available without paying.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/69510.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/69510.png",
-      "tintColor": "000000",
+      "tintColor": "414142",
       "category": "lifestyle",
       "screenshots": {
         "iphone": [
@@ -1075,7 +1075,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.voidlinkextreme.iOS\n• iOS 12.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nVoidLink is a game streaming client built on the Sunshine and Moonlight community's work, letting you stream games from your own PC to your iPhone or iPad. This build is the paid Extreme edition, which unlocks the app's full feature set.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/62290.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/62290.png",
-      "tintColor": "000000",
+      "tintColor": "01a793",
       "category": "games",
       "screenshots": {
         "iphone": [
@@ -1122,7 +1122,7 @@
       "localizedDescription": "• Tweaks: SatellaJailed\n• Bundle ID: com.kfirapps.testi\n• iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTesti helps UK learner drivers book a driving test and find earlier cancellation slots. This build is injected with Satella, and the app is no longer available on the App Store.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/61739.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/61739.png",
-      "tintColor": "000000",
+      "tintColor": "ff2735",
       "category": "utilities",
       "screenshots": {
         "iphone": [
@@ -1171,7 +1171,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: net.obdsoftware.obdfusion\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOBD Fusion connects to a Bluetooth or Wi-Fi OBD2 adapter to read live vehicle data, clear check engine lights, pull diagnostic trouble codes, and build custom dashboards. This build is the paid app unlocked, with no tweaks applied.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/59748.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/59748.png",
-      "tintColor": "000000",
+      "tintColor": "6699c8",
       "category": "lifestyle",
       "screenshots": {
         "iphone": [
@@ -1228,7 +1228,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.nuvio.hub\n• iOS 15.1 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNuvio is a cross-platform media hub for discovering and managing your library, with a playback-focused interface that can pull in the Stremio addon ecosystem through user-installed extensions. This build is the GitHub version, which supports plugins.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/54806.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/54806.png",
-      "tintColor": "000000",
+      "tintColor": "b04ef1",
       "versions": [
         {
           "version": "1.4.2",
@@ -1258,7 +1258,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.monochrome-music.monochrome\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMonochrome is a native music app for iOS, built as an open-source alternative client. This build is the unsigned release from the project's own repository, so it installs and runs without any tweaks or modifications applied.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/49662.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/49662.png",
-      "tintColor": "000000",
+      "tintColor": "4a4a4a",
       "versions": [
         {
           "version": "0.1",
@@ -1288,7 +1288,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.x.chat.beta.testflight\n• iOS 26.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nxChat is a chat app, and this beta build requires iOS 26 to run. It comes prepatched, so no extra tweaks are needed.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/45983.png?rev=20260309a",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/45983.png?rev=20260309a",
-      "tintColor": "000000",
+      "tintColor": "0c0c0c",
       "versions": [
         {
           "version": "11.71",
@@ -1318,7 +1318,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.nuvio.app\n• iOS 15.1 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNuvio Media Hub is a cross-platform media manager and discovery app with a playback-focused interface. It can connect to the Stremio addon ecosystem through user-installed extensions.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/45301.png?rev=20260309a",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/45301.png?rev=20260309a",
-      "tintColor": "000000",
+      "tintColor": "b04ef1",
       "versions": [
         {
           "version": "1.4.1",
@@ -1348,7 +1348,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: me.cranci.AnimeGen\n• iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSora is a modular media player for iOS that lets you add custom modules to stream media from your own sources. This build is the latest decrypted release, since the TestFlight beta is currently full.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/39040.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/39040.png",
-      "tintColor": "000000",
+      "tintColor": "bc8c41",
       "versions": [
         {
           "version": "3.0.0",

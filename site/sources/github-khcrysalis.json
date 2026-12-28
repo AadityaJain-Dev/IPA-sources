@@ -52,7 +52,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: kh.crysalis.feather\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFeather is an on-device IPA installer and signer for sideloading apps with your own certificates.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://feather-ios.com/assets/logo-squire.webp",
       "icon": "https://feather-ios.com/assets/logo-squire.webp",
-      "tintColor": "000000",
+      "tintColor": "818cf2",
       "versions": [
         {
           "version": "1.2.0",

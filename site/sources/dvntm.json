@@ -165,7 +165,7 @@
       "localizedDescription": "• Tweaks: Tweach\n• Bundle ID: tv.twitch\n• iOS 16.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTweach adds downloads for Twitch VODs, live streams and clips in your chosen quality, including audio only, plus player control hiding, a stats overlay, tab bar customization and profile image downloads. Find its settings in Twitch settings or by swiping up on the tab bar.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/dayanch96/Tweach/refs/heads/main/sileo/icon.png",
       "icon": "https://raw.githubusercontent.com/dayanch96/Tweach/refs/heads/main/sileo/icon.png",
-      "tintColor": "000000",
+      "tintColor": "9246ff",
       "category": "photo-video",
       "screenshots": {
         "iphone": [
@@ -214,7 +214,7 @@
       "localizedDescription": "• Tweaks: YTMusicUltimate\n• Bundle ID: com.google.ios.youtubemusic\n• iOS 14.0 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified YouTube Music build with YTMusicUltimate, which unlocks background playback, audio and cover art downloads, ad removal, and SponsorBlock skipping.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/dayanch96/YTMusicUltimate/refs/heads/main/Resources/icon.png",
       "icon": "https://raw.githubusercontent.com/dayanch96/YTMusicUltimate/refs/heads/main/Resources/icon.png",
-      "tintColor": "000000",
+      "tintColor": "ff0000",
       "category": "entertainment",
       "screenshots": {
         "iphone": [
@@ -270,7 +270,7 @@
       "localizedDescription": "• Tweaks: OrwellVK\n• Bundle ID: com.vk.vkclient\n• iOS 16.6 or later · iPhone, iPad · uses 8 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA tweak for VK that adds media downloads for videos, clips, songs, stories and voice messages, plus incognito browsing for posts, messages and stories. It also hides VK ID and VK Pay, and its settings live in VK's own Settings and side menu.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/dayanch96/OrwellVK/refs/heads/main/Sileo/icon.png",
       "icon": "https://raw.githubusercontent.com/dayanch96/OrwellVK/refs/heads/main/Sileo/icon.png",
-      "tintColor": "000000",
+      "tintColor": "0077ff",
       "versions": [
         {
           "version": "8.144.1",
@@ -300,7 +300,7 @@
       "localizedDescription": "• Tweaks: Glow\n• Bundle ID: com.facebook.Facebook\n• iOS 15.1 or later · iPhone, iPad · uses 10 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGlow adds downloads for videos, images, Reels and stories, anonymous story viewing, like confirmations and ad removal to Facebook. Its settings open by long pressing any tab.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/dayanch96/Glow/refs/heads/main/Sileo/icon.png",
       "icon": "https://raw.githubusercontent.com/dayanch96/Glow/refs/heads/main/Sileo/icon.png",
-      "tintColor": "000000",
+      "tintColor": "0866ff",
       "category": "social",
       "screenshots": {
         "iphone": [

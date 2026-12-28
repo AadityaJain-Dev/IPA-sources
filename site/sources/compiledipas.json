@@ -72,7 +72,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.chengzu.book\n• iOS 15.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified Netflix build (HDFlix) that adds an ad-blocking tweak. It does not include a real Netflix subscription, so you still need your own account to stream.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/compiledipas/1342.png",
       "icon": "https://fastsign.dev/tg-icon/compiledipas/1342.png",
-      "tintColor": "000000",
+      "tintColor": "b1050f",
       "versions": [
         {
           "version": "3.3.4",

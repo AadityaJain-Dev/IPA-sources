@@ -158,7 +158,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.rileytestut.Delta.Beta\n• iOS 17.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDelta is a retro game emulator for iPhone and iPad that plays classic console titles. This beta build adds support for Nintendo DS and Sega Genesis games alongside the existing systems.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://cdn.altstore.io/file/altstore/images/delta/Delta4.png",
       "icon": "https://cdn.altstore.io/file/altstore/images/delta/Delta4.png",
-      "tintColor": "000000",
+      "tintColor": "8f19f7",
       "versions": [
         {
           "version": "2.0.2",
@@ -206,7 +206,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.rileytestut.Clip\n• iOS 16.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nClip is a clipboard manager that keeps saving text, URLs, and images even while running in the background, so you don't have to open an app before copying. You can copy, delete, or share any saved clipping and set your own history limit.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://user-images.githubusercontent.com/705880/63391981-5326f800-c37a-11e9-99d8-760fd06bb601.png",
       "icon": "https://user-images.githubusercontent.com/705880/63391981-5326f800-c37a-11e9-99d8-760fd06bb601.png",
-      "tintColor": "000000",
+      "tintColor": "ee0d87",
       "versions": [
         {
           "version": "1.2",
@@ -245,7 +245,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.rileytestut.Clip.Beta\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nClip is a clipboard manager that keeps saving text, URLs, and images even while running in the background, so you never lose something you copied. It lets you copy, delete, or share saved clippings and set a custom history limit.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://user-images.githubusercontent.com/705880/63391981-5326f800-c37a-11e9-99d8-760fd06bb601.png",
       "icon": "https://user-images.githubusercontent.com/705880/63391981-5326f800-c37a-11e9-99d8-760fd06bb601.png",
-      "tintColor": "000000",
+      "tintColor": "ee0d87",
       "versions": [
         {
           "version": "1.2b",
@@ -284,7 +284,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.rileytestut.Delta.Alpha\n• iOS 12.2 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDelta is a multi-system emulator for iOS, and this alpha build adds Nintendo DS support. You can play DS games with save states and a hold button, though fast forward, cheats, and a proper controller skin are still in progress.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://user-images.githubusercontent.com/705880/63391976-4d311700-c37a-11e9-91a8-4fb0c454413d.png",
       "icon": "https://user-images.githubusercontent.com/705880/63391976-4d311700-c37a-11e9-91a8-4fb0c454413d.png",
-      "tintColor": "000000",
+      "tintColor": "510aac",
       "versions": [
         {
           "version": "1.3a9",
@@ -314,7 +314,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.rileytestut.Delta.Lite.Beta\n• iOS 12.2 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDelta Lite is a lightweight emulator that plays NES and Game Boy Color games on iPhone. This beta build adds GBC support alongside NES, and it is distributed through AltStore Classic and SideStore rather than the App Store.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://user-images.githubusercontent.com/705880/63391976-4d311700-c37a-11e9-91a8-4fb0c454413d.png",
       "icon": "https://user-images.githubusercontent.com/705880/63391976-4d311700-c37a-11e9-91a8-4fb0c454413d.png",
-      "tintColor": "000000",
+      "tintColor": "510aac",
       "versions": [
         {
           "version": "1.0b",

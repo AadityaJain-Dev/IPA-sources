@@ -21,7 +21,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.kellyvv.phoneclaw\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPhoneClaw is a local AI assistant that runs models directly on your phone and connects to your calendar, reminders, contacts, and health data.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/kellyvv/PhoneClaw/848a0cc491f3f38b29fa879fac921471120d6a38/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "icon": "https://raw.githubusercontent.com/kellyvv/PhoneClaw/848a0cc491f3f38b29fa879fac921471120d6a38/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-      "tintColor": "000000",
+      "tintColor": "8c4e29",
       "versions": [
         {
           "version": "1.4.0",

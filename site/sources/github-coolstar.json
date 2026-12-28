@@ -22,7 +22,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.electrateam.chimera\n• iOS 12.2 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nChimera is a jailbreak tool for iOS 12 devices. Support varies by version: all devices are covered on 12.0 to 12.1.2, while 12.1.3 to 12.5.1 works only on A7 to A11 hardware, and 12.1.2 to 12.3 plus 12.4 on A12 get a nonce setter only.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://chimera.coolstar.org/img/icon.png",
       "icon": "https://chimera.coolstar.org/img/icon.png",
-      "tintColor": "000000",
+      "tintColor": "36a395",
       "versions": [
         {
           "version": "1.6.4",

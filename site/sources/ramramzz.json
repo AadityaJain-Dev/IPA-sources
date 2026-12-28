@@ -169,7 +169,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: MadeByMohkg, Nyx, sideloadFixerLol\n• Bundle ID: com.burbn.instagram\n• iOS 16.3 or later · iPad, iPhone · uses 10 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInstagramNyx adds a Nyx tweak to Instagram with photo and video downloads in any quality, private browsing with adaptive activity status, hidden suggested posts, and a profile tracker with growth stats. Open the Nyx menu by shaking your device or holding the Home Button.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/qnblackcat/AltStore/main/ScreenShot/800px-Instagram_logo_2016.svg.png",
       "icon": "https://raw.githubusercontent.com/qnblackcat/AltStore/main/ScreenShot/800px-Instagram_logo_2016.svg.png",
-      "tintColor": "000000",
+      "tintColor": "f202ae",
       "category": "photo-video",
       "screenshots": {
         "iphone": [
@@ -222,7 +222,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: MadeByMohkg, Theta, sideloadFixerLol\n• Bundle ID: com.burbn.instagram\n• iOS 16.3 or later · iPad, iPhone · uses 10 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInstagram with Theta adds media downloads for posts, reels, profile pictures and audio, plus ad hiding, privacy controls for stories and messages, and confirmation prompts. To open the tweak's settings, restart the app and then hold down the home button.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/qnblackcat/AltStore/main/ScreenShot/800px-Instagram_logo_2016.svg.png",
       "icon": "https://raw.githubusercontent.com/qnblackcat/AltStore/main/ScreenShot/800px-Instagram_logo_2016.svg.png",
-      "tintColor": "000000",
+      "tintColor": "f202ae",
       "category": "photo-video",
       "screenshots": {
         "iphone": [

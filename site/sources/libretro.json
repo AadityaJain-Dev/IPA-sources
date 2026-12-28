@@ -22,7 +22,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.libretro.RetroArchiOS11\n• iOS 12.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRetroArch is a frontend that runs classic games through downloadable emulator cores, with unified settings, custom themes, touchscreen controls, shaders, netplay, and rewind. This build targets legacy iOS 11 devices.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://github.com/libretro/RetroArch/raw/master/pkg/apple/iOS/Resources/Media.xcassets/AppIcon.appiconset/Icon-83.5-3.png",
       "icon": "https://github.com/libretro/RetroArch/raw/master/pkg/apple/iOS/Resources/Media.xcassets/AppIcon.appiconset/Icon-83.5-3.png",
-      "tintColor": "000000",
+      "tintColor": "535353",
       "versions": [
         {
           "version": "1.22.2",

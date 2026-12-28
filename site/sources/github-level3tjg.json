@@ -22,7 +22,7 @@
       "localizedDescription": "• Tweaks: RedditFilter, RedditSideloadFix\n• Bundle ID: com.reddit.Reddit\n• iOS 15.0 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nReddit with RedditFilter, which removes promoted, recommended, NSFW and livestream posts from your feed and can hide awards and vote counts.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://cdn.omnidev.org/unnamed_7-7v.png",
       "icon": "https://cdn.omnidev.org/unnamed_7-7v.png",
-      "tintColor": "000000",
+      "tintColor": "ff4500",
       "category": "entertainment",
       "screenshots": {
         "iphone": [

@@ -22,7 +22,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: MikeMichael225.qBitControl\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nqBitControl is a remote client for managing qBittorrent downloads from your iPhone, letting you add torrents, browse files, monitor progress, and view real-time statistics in a native iOS interface.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/qBitControl/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/qBitControl/icon.webp",
-      "tintColor": "000000",
+      "tintColor": "508cd6",
       "versions": [
         {
           "version": "1.4.1",

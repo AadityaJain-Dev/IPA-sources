@@ -22,7 +22,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.miguel.psx3ios\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPSX3IOS is a PlayStation 3 emulator for iPhone and iPad built on RPCS3, letting real games boot and play. It exposes the full emulator core with community game patches, trophies, play time, save data and 14 languages, and works with or without JIT.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PSX3IOS/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PSX3IOS/icon.webp",
-      "tintColor": "000000",
+      "tintColor": "283150",
       "versions": [
         {
           "version": "beta.0.2.7",

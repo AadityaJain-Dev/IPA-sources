@@ -25,6 +25,15 @@
       "tintColor": "35454d",
       "versions": [
         {
+          "version": "0.2.4",
+          "buildVersion": "81",
+          "date": "2026-12-28",
+          "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.2.4/Swipterm.ipa",
+          "size": 46053020,
+          "minOSVersion": "15.0",
+          "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: none (unmodified app)\n• Bundle ID: io.nekohasekai.swipterm\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSwipterm runs ARM64 Linux distributions in a terminal on iPhone and iPad, giving you a portable Linux environment."
+        },
+        {
           "version": "0.2.3",
           "buildVersion": "79",
           "date": "2026-12-28",
@@ -34,11 +43,11 @@
           "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: none (unmodified app)\n• Bundle ID: io.nekohasekai.swipterm\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSwipterm runs ARM64 Linux distributions in a terminal on iPhone and iPad, giving you a portable Linux environment."
         }
       ],
-      "version": "0.2.3",
+      "version": "0.2.4",
       "versionDate": "2026-12-28",
       "versionDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: none (unmodified app)\n• Bundle ID: io.nekohasekai.swipterm\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSwipterm runs ARM64 Linux distributions in a terminal on iPhone and iPad, giving you a portable Linux environment.",
-      "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.2.3/Swipterm.ipa",
-      "size": 46064880,
+      "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.2.4/Swipterm.ipa",
+      "size": 46053020,
       "minOSVersion": "15.0",
       "fullDate": "20261228000000",
       "type": 1

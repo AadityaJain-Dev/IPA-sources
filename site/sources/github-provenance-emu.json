@@ -100,7 +100,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.provenance-emu.provenance\n• iOS 16.0 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nProvenance is a multi-console emulator that plays retro games from more than 60 systems, including NES, SNES, N64, Genesis, PlayStation, and GBA. It offers iCloud sync, controller skins, RetroAchievements support, and a native interface.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork@2x.png",
       "icon": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork@2x.png",
-      "tintColor": "000000",
+      "tintColor": "1d72f2",
       "category": "entertainment",
       "screenshots": {
         "iphone": [
@@ -156,7 +156,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.provenance-emu.provenance\n• iOS 8.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nProvenance is a multi-system retro emulator that bundles classic console emulation into one app for iPhone and iPad, with support for Apple game controllers. It covers a wide range of vintage systems in a single frontend.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://pbs.twimg.com/profile_images/980683701628497920/Iv0DTyQA_400x400.jpg",
       "icon": "https://pbs.twimg.com/profile_images/980683701628497920/Iv0DTyQA_400x400.jpg",
-      "tintColor": "000000",
+      "tintColor": "1d70f2",
       "versions": [
         {
           "version": "1.4",

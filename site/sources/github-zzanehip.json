@@ -51,7 +51,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.zurac.OldOS\n• iOS 14.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOldOS recreates the iOS 4 interface on modern iPhones, letting you browse and use a nostalgic early-iOS style home screen and built-in apps. It is a standalone emulation project rather than a modification of the system itself.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/zzanehip/The-OldOS-Project/master/OldOS/OldOS/Assets.xcassets/AppIcon.appiconset/1024.png",
       "icon": "https://raw.githubusercontent.com/zzanehip/The-OldOS-Project/master/OldOS/OldOS/Assets.xcassets/AppIcon.appiconset/1024.png",
-      "tintColor": "000000",
+      "tintColor": "595959",
       "versions": [
         {
           "version": "1.0",

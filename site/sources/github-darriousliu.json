@@ -24,6 +24,15 @@
       "tintColor": "009ee0",
       "versions": [
         {
+          "version": "2.9.3",
+          "buildVersion": "20903",
+          "date": "2026-12-28",
+          "downloadURL": "https://github.com/darriousliu/PiPixiv/releases/download/v2.9.3/PiPixiv-v2.9.3-ios.ipa",
+          "size": 25208808,
+          "minOSVersion": "18.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.mrl.pixiv.PiPixiv\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPiPixiv is a third-party client for browsing illustrations, manga and novels on Pixiv, with built-in downloads and novel translation. No tweaks are…"
+        },
+        {
           "version": "2.9.2",
           "buildVersion": "20902",
           "date": "2026-12-20",
@@ -33,13 +42,13 @@
           "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.mrl.pixiv.PiPixiv\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPiPixiv is a third-party client for browsing illustrations, manga and novels on Pixiv, with built-in downloads and novel translation. No tweaks are…"
         }
       ],
-      "version": "2.9.2",
-      "versionDate": "2026-12-20",
+      "version": "2.9.3",
+      "versionDate": "2026-12-28",
       "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.mrl.pixiv.PiPixiv\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPiPixiv is a third-party client for browsing illustrations, manga and novels on Pixiv, with built-in downloads and novel translation. No tweaks are…",
-      "downloadURL": "https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-ios.ipa",
-      "size": 24707986,
+      "downloadURL": "https://github.com/darriousliu/PiPixiv/releases/download/v2.9.3/PiPixiv-v2.9.3-ios.ipa",
+      "size": 25208808,
       "minOSVersion": "18.0",
-      "fullDate": "20261220000000",
+      "fullDate": "20261228000000",
       "type": 1
     }
   ]

@@ -52,7 +52,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: TestJITLess, TweakLoader, ZSign\n• Bundle ID: com.kdt.livecontainer\n• iOS 15.0 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLiveContainer lets you run iOS apps without actually installing them, keeping your home screen clean and letting you launch apps from inside the container.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/AppIcon1024.png",
       "icon": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/AppIcon1024.png",
-      "tintColor": "000000",
+      "tintColor": "0054ff",
       "versions": [
         {
           "version": "3.8.0",

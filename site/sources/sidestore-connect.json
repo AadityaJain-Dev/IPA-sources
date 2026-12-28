@@ -22,7 +22,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.stossy11.SideJIT\n• iOS 17.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSideJIT lets you enable JIT on iOS 17 devices from a Mac or Windows PC running SideJITServer, without touching the computer once it is set up. The server must be running with administrator rights for the connection to work.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://connect.sidestore.io/public/apps/com.stossy11.SideJIT/icon.png",
       "icon": "https://connect.sidestore.io/public/apps/com.stossy11.SideJIT/icon.png",
-      "tintColor": "000000",
+      "tintColor": "9013b3",
       "versions": [
         {
           "version": "1.0",
@@ -52,7 +52,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.NCX-Programming.RNGToolMobile\n• iOS 15.6 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRNGTool is a simple randomizer for iPhone and iPad that generates numbers, flips coins, rolls dice, draws cards, and picks random letters. It covers five modes, with limits like 50 coins, 9 dice, 7 cards, and 9 marbles per roll on iOS.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://connect.sidestore.io/public/apps/com.NCX-Programming.RNGToolMobile/icon.png",
       "icon": "https://connect.sidestore.io/public/apps/com.NCX-Programming.RNGToolMobile/icon.png",
-      "tintColor": "000000",
+      "tintColor": "fe5035",
       "versions": [
         {
           "version": "3.0.0",

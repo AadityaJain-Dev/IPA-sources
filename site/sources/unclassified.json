@@ -677,7 +677,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: ali.Bawa\n• iOS 26.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBawa is a streaming app for movies and TV series, with trending and top rated lists and plenty of Turkish and Arabic titles.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipastar/131.png",
       "icon": "https://fastsign.dev/tg-icon/ipastar/131.png",
-      "tintColor": "000000",
+      "tintColor": "494745",
       "versions": [
         {
           "version": "1.4.6",
@@ -707,7 +707,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.stario.app\n• iOS 17.6 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nStario is an IPTV player for live channels, movies and series. Add your own provider or M3U link, then search, save favourites and pick up where you left off.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipastar/121.png",
       "icon": "https://fastsign.dev/tg-icon/ipastar/121.png",
-      "tintColor": "000000",
+      "tintColor": "ae8f78",
       "category": "entertainment",
       "screenshots": {
         "iphone": [
@@ -752,7 +752,7 @@
       "localizedDescription": "• Tweaks: CinemanaTweak\n• Bundle ID: com.shabakaty.cinemanaa\n• iOS 10.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCinemana is a streaming app for watching movies and TV shows, offering a library of Arabic and international titles on your device.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipastar/87.png",
       "icon": "https://fastsign.dev/tg-icon/ipastar/87.png",
-      "tintColor": "000000",
+      "tintColor": "c8150c",
       "versions": [
         {
           "version": "4.1.0",
@@ -782,7 +782,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: DontEatMyContent, NoYTPremium, YTABConfig, YTClassicVideoQuality, YTUHD, YTVideoOverlay, YouGroupSettings, YouMute, YouPiP, YouQuality, YouSpeed, YouTubeDislikesReturn, YouTubeX, iSponsorBlock, libFLEX, uYou, uYouPlus\n• Bundle ID: com.google.ios.youtube\n• iOS 16.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified YouTube build that adds downloads, offline playback, background audio and ad blocking, plus SponsorBlock skipping, Return YouTube Dislike counts, native Picture in Picture and 1440p/4K playback. Tweak settings live in a grouped Tweaks section inside YouTube's own settings.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/therealFoxster/AltSource/master/assets/icons/uYou.png",
       "icon": "https://raw.githubusercontent.com/therealFoxster/AltSource/master/assets/icons/uYou.png",
-      "tintColor": "000000",
+      "tintColor": "ff0033",
       "category": "photo-video",
       "screenshots": {
         "iphone": [
@@ -829,7 +829,7 @@
       "localizedDescription": "• Tweaks: EeveeSpotify, Sposify, SposifyFix\n• Bundle ID: com.yodaluca23.SpotCPlusPlus\n• iOS 16.1 or later · iPhone, iPad · uses 6 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpotC++ is a modified Spotify build that unlocks Premium features like ad removal, unlimited skips and third-party lyrics, plus Sposify extras such as importing your own music, True Shuffle and saving Canvas videos. Offline downloads still won't work since that's handled server-side.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://github.com/SpotCompiled/SpotC-AltStore-Repo/raw/main/SpotC++%20AppIcon.png",
       "icon": "https://github.com/SpotCompiled/SpotC-AltStore-Repo/raw/main/SpotC++%20AppIcon.png",
-      "tintColor": "000000",
+      "tintColor": "18ab4c",
       "versions": [
         {
           "version": "2.6.3",
@@ -859,7 +859,7 @@
       "localizedDescription": "• Tweaks: EeveeSpotify\n• Bundle ID: com.yodaluca23.SpotveeC\n• iOS 16.1 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpotveeC is a modified Spotify build using the archived EeveeSpotify tweak, unlocking Premium-style features like ad removal, unlimited skips, and third-party lyrics from Genius, LRCLIB, Musixmatch, or PetitLyrics. Offline downloads won't work since that's handled server-side.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://github.com/SpotCompiled/SpotC-AltStore-Repo/raw/main/SpotilifeC%20AppIcon.png",
       "icon": "https://github.com/SpotCompiled/SpotC-AltStore-Repo/raw/main/SpotilifeC%20AppIcon.png",
-      "tintColor": "000000",
+      "tintColor": "18ab4c",
       "versions": [
         {
           "version": "3.5.3",
@@ -889,7 +889,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: appstartv.Appstartv\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAppstartv is an IPTV player for streaming live TV channels and on-demand video from your own playlist or provider subscription.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipastar/63.png",
       "icon": "https://fastsign.dev/tg-icon/ipastar/63.png",
-      "tintColor": "000000",
+      "tintColor": "2f2f2f",
       "versions": [
         {
           "version": "1.1",
@@ -919,7 +919,7 @@
       "localizedDescription": "• Tweaks: DontEatMyContent, YTLite, YTUHD, YTVideoOverlay, YouGroupSettings, YouPiP, YouQuality, YouTubeDislikesReturn\n• Bundle ID: com.google.ios.youtube\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified YouTube build that adds downloads, SponsorBlock, layout and player controls, plus Return YouTube Dislike counts, native Picture in Picture, a quality button, and 1440p/4K playback. Casting requires version 20.10.4.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/YTLitePlus/YTLitePlus-Altstore/main/Youtube_logo-512.png",
       "icon": "https://raw.githubusercontent.com/YTLitePlus/YTLitePlus-Altstore/main/Youtube_logo-512.png",
-      "tintColor": "000000",
+      "tintColor": "ff0033",
       "category": "photo-video",
       "screenshots": {
         "iphone": [
@@ -1010,7 +1010,7 @@
       "bundleID": "bsd.suitcase.release",
       "developerName": "Supercell",
       "subtitle": "BSD Brawl is a private server client for Brawl Stars, letting you play the game on custom servers with unlocked brawlers, skins and currencies. It…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• iOS 14.0 or later\n──────────\nBSD Brawl is a private server client for Brawl Stars, letting you play the game on custom servers with unlocked brawlers, skins and currencies. It installs as its own app alongside the real game.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• iOS 14.0 or later\n──────────\nBSD Brawl is a private server client for Brawl Stars, letting you play the game on custom servers with unlocked brawlers, skins and currencies. It installs as its own app alongside the real game.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://cdn.omnidev.org/512x512bb_1-lM.png",
       "icon": "https://cdn.omnidev.org/512x512bb_1-lM.png",
       "tintColor": "000000",
@@ -1021,12 +1021,12 @@
           "downloadURL": "https://bsdbrawl.com/bsd_brawl_v57.325_%2826%29.ipa",
           "size": 195238232,
           "minOSVersion": "14.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• iOS 14.0 or later\n──────────\nBSD Brawl is a private server client for Brawl Stars, letting you play the game on custom servers with unlocked brawlers, skins and currencies. It…"
+          "localizedDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• iOS 14.0 or later\n──────────\nBSD Brawl is a private server client for Brawl Stars, letting you play the game on custom servers with unlocked brawlers, skins and currencies. It…"
         }
       ],
       "version": "57.325",
       "versionDate": "2024-10-10",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• iOS 14.0 or later\n──────────\nBSD Brawl is a private server client for Brawl Stars, letting you play the game on custom servers with unlocked brawlers, skins and currencies. It…",
+      "versionDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• iOS 14.0 or later\n──────────\nBSD Brawl is a private server client for Brawl Stars, letting you play the game on custom servers with unlocked brawlers, skins and currencies. It…",
       "downloadURL": "https://bsdbrawl.com/bsd_brawl_v57.325_%2826%29.ipa",
       "size": 195238232,
       "minOSVersion": "14.0",
@@ -1068,7 +1068,7 @@
       "bundleID": "nb.nb.ios",
       "developerName": "Supercell",
       "subtitle": "Null's Brawl is a private Brawl Stars server that gives you every brawler, skin, and item unlocked from the start, so you can jump straight into…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• iOS 14.0 or later\n──────────\nNull's Brawl is a private Brawl Stars server that gives you every brawler, skin, and item unlocked from the start, so you can jump straight into matches without grinding or spending.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "⚠ Could not be verified (HEAD: HTTP 404; rechecked weekly); details below are the Source's\n• iOS 14.0 or later\n──────────\nNull's Brawl is a private Brawl Stars server that gives you every brawler, skin, and item unlocked from the start, so you can jump straight into matches without grinding or spending.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://cdn.omnidev.org/Nulls_Brawl-G8.png",
       "icon": "https://cdn.omnidev.org/Nulls_Brawl-G8.png",
       "tintColor": "000000",
@@ -1079,12 +1079,12 @@
           "downloadURL": "https://tempweb.nullsusercontent.com/ipa/nb57.325_b67e0e9d.ipa",
           "size": 195238232,
           "minOSVersion": "14.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• iOS 14.0 or later\n──────────\nNull's Brawl is a private Brawl Stars server that gives you every brawler, skin, and item unlocked from the start, so you can jump straight into…"
+          "localizedDescription": "⚠ Could not be verified (HEAD: HTTP 404; rechecked weekly); details below are the Source's\n• iOS 14.0 or later\n──────────\nNull's Brawl is a private Brawl Stars server that gives you every brawler, skin, and item unlocked from the start, so you can jump straight into…"
         }
       ],
       "version": "57.325",
       "versionDate": "2024-09-20",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• iOS 14.0 or later\n──────────\nNull's Brawl is a private Brawl Stars server that gives you every brawler, skin, and item unlocked from the start, so you can jump straight into…",
+      "versionDescription": "⚠ Could not be verified (HEAD: HTTP 404; rechecked weekly); details below are the Source's\n• iOS 14.0 or later\n──────────\nNull's Brawl is a private Brawl Stars server that gives you every brawler, skin, and item unlocked from the start, so you can jump straight into…",
       "downloadURL": "https://tempweb.nullsusercontent.com/ipa/nb57.325_b67e0e9d.ipa",
       "size": 195238232,
       "minOSVersion": "14.0",
@@ -1100,7 +1100,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: DontEatMyContent, YTABConfig, YTHoldForSpeed, YTLite, YTLitePlus, YTUHD, YTVideoOverlay, YouGroupSettings, YouLoop, YouMute, YouPiP, YouQuality, YouTimeStamp, YouTubeDislikesReturn, iSponsorBlock, libcolorpicker\n• Bundle ID: com.google.ios.youtube\n• iOS 15.0 or later · iPad, iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nYTLitePlus is a heavily modified YouTube build that bundles downloads, SponsorBlock skipping, 1440p and 4K playback, native Picture in Picture, dislike counts, and a mute button, plus layout and feed controls. Most tweak settings live inside YouTube's own settings menu.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/YTLitePlus/YTLitePlus-Altstore/main/Youtube_logo-512.png",
       "icon": "https://raw.githubusercontent.com/YTLitePlus/YTLitePlus-Altstore/main/Youtube_logo-512.png",
-      "tintColor": "000000",
+      "tintColor": "ff0000",
       "category": "photo-video",
       "screenshots": {
         "iphone": [
@@ -1144,7 +1144,7 @@
       "bundleID": "com.unknown.paidminecraft",
       "developerName": "SamHub",
       "subtitle": "Minecraft is the sandbox game where you explore infinite worlds and build anything from a simple home to a grand castle. This build is offered as a…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• iOS 14.0 or later\n──────────\nMinecraft is the sandbox game where you explore infinite worlds and build anything from a simple home to a grand castle. This build is offered as a paid certificate version, so it needs a paid signing certificate rather than a free 7-day one.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• iOS 14.0 or later\n──────────\nMinecraft is the sandbox game where you explore infinite worlds and build anything from a simple home to a grand castle. This build is offered as a paid certificate version, so it needs a paid signing certificate rather than a free 7-day one.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/32/f8/e6/32f8e65f-4979-da2a-1f27-0e51ab444ed4/source/100x100bb.jpg",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/32/f8/e6/32f8e65f-4979-da2a-1f27-0e51ab444ed4/source/100x100bb.jpg",
       "tintColor": "000000",
@@ -1155,12 +1155,12 @@
           "downloadURL": "https://files.ipaspot.app/minecraft.ipa",
           "size": 72351744,
           "minOSVersion": "14.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• iOS 14.0 or later\n──────────\nMinecraft is the sandbox game where you explore infinite worlds and build anything from a simple home to a grand castle. This build is offered as a…"
+          "localizedDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• iOS 14.0 or later\n──────────\nMinecraft is the sandbox game where you explore infinite worlds and build anything from a simple home to a grand castle. This build is offered as a…"
         }
       ],
       "version": "auto-updates",
       "versionDate": "2024-02-14",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• iOS 14.0 or later\n──────────\nMinecraft is the sandbox game where you explore infinite worlds and build anything from a simple home to a grand castle. This build is offered as a…",
+      "versionDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• iOS 14.0 or later\n──────────\nMinecraft is the sandbox game where you explore infinite worlds and build anything from a simple home to a grand castle. This build is offered as a…",
       "downloadURL": "https://files.ipaspot.app/minecraft.ipa",
       "size": 72351744,
       "minOSVersion": "14.0",
@@ -1173,7 +1173,7 @@
       "bundleID": "com.unknown.hackedangrybirds2",
       "developerName": "SamHub",
       "subtitle": "Angry Birds 2 is the physics-based slingshot puzzler where you fling birds at pig-built structures across hundreds of levels. This hacked build adds…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• iOS 14.0 or later\n──────────\nAngry Birds 2 is the physics-based slingshot puzzler where you fling birds at pig-built structures across hundreds of levels. This hacked build adds infinite currencies, though you may need to spend some first before the total updates.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• iOS 14.0 or later\n──────────\nAngry Birds 2 is the physics-based slingshot puzzler where you fling birds at pig-built structures across hundreds of levels. This hacked build adds infinite currencies, though you may need to spend some first before the total updates.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://is3-ssl.mzstatic.com/image/thumb/Purple123/v4/28/9e/07/289e07cd-3bd4-bea5-95c9-bcf37b150713/source/512x512bb.jpg",
       "icon": "https://is3-ssl.mzstatic.com/image/thumb/Purple123/v4/28/9e/07/289e07cd-3bd4-bea5-95c9-bcf37b150713/source/512x512bb.jpg",
       "tintColor": "000000",
@@ -1184,12 +1184,12 @@
           "downloadURL": "https://files.ipaspot.app/angry2hack.ipa",
           "size": 72351744,
           "minOSVersion": "14.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• iOS 14.0 or later\n──────────\nAngry Birds 2 is the physics-based slingshot puzzler where you fling birds at pig-built structures across hundreds of levels. This hacked build adds…"
+          "localizedDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• iOS 14.0 or later\n──────────\nAngry Birds 2 is the physics-based slingshot puzzler where you fling birds at pig-built structures across hundreds of levels. This hacked build adds…"
         }
       ],
       "version": "3.15.4",
       "versionDate": "2024-02-13",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• iOS 14.0 or later\n──────────\nAngry Birds 2 is the physics-based slingshot puzzler where you fling birds at pig-built structures across hundreds of levels. This hacked build adds…",
+      "versionDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• iOS 14.0 or later\n──────────\nAngry Birds 2 is the physics-based slingshot puzzler where you fling birds at pig-built structures across hundreds of levels. This hacked build adds…",
       "downloadURL": "https://files.ipaspot.app/angry2hack.ipa",
       "size": 72351744,
       "minOSVersion": "14.0",
@@ -1202,7 +1202,7 @@
       "bundleID": "com.unknown.tweakedpicsart",
       "developerName": "SamHub",
       "subtitle": "A modified build of Picsart, the photo and video editor for retouching, enhancing and adding creative effects to images. This tweaked version is…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• iOS 14.0 or later\n──────────\nA modified build of Picsart, the photo and video editor for retouching, enhancing and adding creative effects to images. This tweaked version is reported to unlock the premium subscription features without a paid plan.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• iOS 14.0 or later\n──────────\nA modified build of Picsart, the photo and video editor for retouching, enhancing and adding creative effects to images. This tweaked version is reported to unlock the premium subscription features without a paid plan.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://files.ipaspot.app/img/593.png",
       "icon": "https://files.ipaspot.app/img/593.png",
       "tintColor": "000000",
@@ -1213,12 +1213,12 @@
           "downloadURL": "https://files.ipaspot.app/picsart.ipa",
           "size": 72351744,
           "minOSVersion": "14.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• iOS 14.0 or later\n──────────\nA modified build of Picsart, the photo and video editor for retouching, enhancing and adding creative effects to images. This tweaked version is…"
+          "localizedDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• iOS 14.0 or later\n──────────\nA modified build of Picsart, the photo and video editor for retouching, enhancing and adding creative effects to images. This tweaked version is…"
         }
       ],
       "version": "23.1.2",
       "versionDate": "2024-02-13",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• iOS 14.0 or later\n──────────\nA modified build of Picsart, the photo and video editor for retouching, enhancing and adding creative effects to images. This tweaked version is…",
+      "versionDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• iOS 14.0 or later\n──────────\nA modified build of Picsart, the photo and video editor for retouching, enhancing and adding creative effects to images. This tweaked version is…",
       "downloadURL": "https://files.ipaspot.app/picsart.ipa",
       "size": 72351744,
       "minOSVersion": "14.0",
@@ -1231,7 +1231,7 @@
       "bundleID": "com.burbn.instagram.rocket-for",
       "developerName": "Alfhaily & Qn_",
       "subtitle": "Rocket is a tweak bundle for Instagram that adds missing features and deeper control over the app. It brings a grid home feed, post and Story…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• iOS 14.0 or later\n──────────\nRocket is a tweak bundle for Instagram that adds missing features and deeper control over the app. It brings a grid home feed, post and Story downloads, reposting, caption copying, zoom on long press, silent Story viewing, and options to disable read receipts and screenshot alerts in DMs.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• iOS 14.0 or later\n──────────\nRocket is a tweak bundle for Instagram that adds missing features and deeper control over the app. It brings a grid home feed, post and Story downloads, reposting, caption copying, zoom on long press, silent Story viewing, and options to disable read receipts and screenshot alerts in DMs.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/qnblackcat/AltStore/main/ScreenShot/800px-Instagram_logo_2016.svg.png",
       "icon": "https://raw.githubusercontent.com/qnblackcat/AltStore/main/ScreenShot/800px-Instagram_logo_2016.svg.png",
       "tintColor": "000000",
@@ -1242,12 +1242,12 @@
           "downloadURL": "https://27man-my.sharepoint.com/:u:/g/personal/qn____27man_onmicrosoft_com/EdNlrmF07-VKts4Vb-ZNdn8Bl_HIJjiUKwnNGHEzOsmW4g?download=1",
           "size": 91750400,
           "minOSVersion": "14.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• iOS 14.0 or later\n──────────\nRocket is a tweak bundle for Instagram that adds missing features and deeper control over the app. It brings a grid home feed, post and Story…"
+          "localizedDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• iOS 14.0 or later\n──────────\nRocket is a tweak bundle for Instagram that adds missing features and deeper control over the app. It brings a grid home feed, post and Story…"
         }
       ],
       "version": "312.0.0",
       "versionDate": "2024-01-05",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• iOS 14.0 or later\n──────────\nRocket is a tweak bundle for Instagram that adds missing features and deeper control over the app. It brings a grid home feed, post and Story…",
+      "versionDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• iOS 14.0 or later\n──────────\nRocket is a tweak bundle for Instagram that adds missing features and deeper control over the app. It brings a grid home feed, post and Story…",
       "downloadURL": "https://27man-my.sharepoint.com/:u:/g/personal/qn____27man_onmicrosoft_com/EdNlrmF07-VKts4Vb-ZNdn8Bl_HIJjiUKwnNGHEzOsmW4g?download=1",
       "size": 91750400,
       "minOSVersion": "14.0",
@@ -1260,7 +1260,7 @@
       "bundleID": "com.facebook.Facebook",
       "developerName": "Michael Lema & Qn_",
       "subtitle": "A modified Facebook build with Wolf, which blocks feed and story ads, stops read receipts and typing indicators, and lets you save stories and feed…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• iOS 14.0 or later\n──────────\nA modified Facebook build with Wolf, which blocks feed and story ads, stops read receipts and typing indicators, and lets you save stories and feed videos. Wolf's developer hasn't updated it in a while, so some features may not work correctly. Tweak settings live in Facebook's own settings page.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• iOS 14.0 or later\n──────────\nA modified Facebook build with Wolf, which blocks feed and story ads, stops read receipts and typing indicators, and lets you save stories and feed videos. Wolf's developer hasn't updated it in a while, so some features may not work correctly. Tweak settings live in Facebook's own settings page.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/qnblackcat/AltStore/main/ScreenShot/Facebook-icon.png",
       "icon": "https://raw.githubusercontent.com/qnblackcat/AltStore/main/ScreenShot/Facebook-icon.png",
       "tintColor": "000000",
@@ -1271,12 +1271,12 @@
           "downloadURL": "https://27man-my.sharepoint.com/:u:/g/personal/qn____27man_onmicrosoft_com/Efkyz3QAKyFNouUBvVdZbi0ByCqJToLW78ctOkSB5ayBUw?download=1",
           "size": 152672665,
           "minOSVersion": "14.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• iOS 14.0 or later\n──────────\nA modified Facebook build with Wolf, which blocks feed and story ads, stops read receipts and typing indicators, and lets you save stories and feed…"
+          "localizedDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• iOS 14.0 or later\n──────────\nA modified Facebook build with Wolf, which blocks feed and story ads, stops read receipts and typing indicators, and lets you save stories and feed…"
         }
       ],
       "version": "402.0",
       "versionDate": "2023-02-22",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• iOS 14.0 or later\n──────────\nA modified Facebook build with Wolf, which blocks feed and story ads, stops read receipts and typing indicators, and lets you save stories and feed…",
+      "versionDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• iOS 14.0 or later\n──────────\nA modified Facebook build with Wolf, which blocks feed and story ads, stops read receipts and typing indicators, and lets you save stories and feed…",
       "downloadURL": "https://27man-my.sharepoint.com/:u:/g/personal/qn____27man_onmicrosoft_com/Efkyz3QAKyFNouUBvVdZbi0ByCqJToLW78ctOkSB5ayBUw?download=1",
       "size": 152672665,
       "minOSVersion": "14.0",
@@ -1292,7 +1292,7 @@
       "localizedDescription": "• Tweaks: libMoltenVK\n• Bundle ID: com.virtualapplications.play\n• iOS 12.2 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPlay! is a portable PlayStation 2 emulator built around high-level emulation, so no BIOS file is needed and games run without per-title configuration tweaks. Just load your game disc and play, with the same experience across platforms.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://i.imgur.com/NOi1cdl.png",
       "icon": "https://i.imgur.com/NOi1cdl.png",
-      "tintColor": "000000",
+      "tintColor": "8f8fcf",
       "versions": [
         {
           "version": "0.58-8-g70a126e3",
@@ -1322,7 +1322,7 @@
       "localizedDescription": "• Tweaks: Spotilife\n• Bundle ID: com.yodaluca23.SpotilifeC\n• iOS 12.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA compiled build of Spotilife for Spotify that removes ads, lifts the skip limit, and unlocks most other premium features. Offline downloads still won't work since that's handled server-side.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://github.com/SpotCompiled/SpotC-AltStore-Repo/raw/main/SpotilifeC%20AppIcon.png",
       "icon": "https://github.com/SpotCompiled/SpotC-AltStore-Repo/raw/main/SpotilifeC%20AppIcon.png",
-      "tintColor": "000000",
+      "tintColor": "18ab4c",
       "versions": [
         {
           "version": "1.2.3",
@@ -1349,7 +1349,7 @@
       "bundleID": "com.google.ios.youtubecercubelegacy",
       "developerName": "Alfhaily & Qn_",
       "subtitle": "A legacy iOS 12 build of YouTube with CercubePlus tweaks, including ad blocking, background playback, and SponsorBlock skipping. Its bundle ID was…",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• iOS 14.0 or later\n──────────\nA legacy iOS 12 build of YouTube with CercubePlus tweaks, including ad blocking, background playback, and SponsorBlock skipping. Its bundle ID was changed to avoid install conflicts, so download and sideload the IPA directly rather than using a store-style installer.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• iOS 14.0 or later\n──────────\nA legacy iOS 12 build of YouTube with CercubePlus tweaks, including ad blocking, background playback, and SponsorBlock skipping. Its bundle ID was changed to avoid install conflicts, so download and sideload the IPA directly rather than using a store-style installer.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/qnblackcat/My-AltStore-repo/main/ScreenShot/youtube-512.png",
       "icon": "https://raw.githubusercontent.com/qnblackcat/My-AltStore-repo/main/ScreenShot/youtube-512.png",
       "tintColor": "000000",
@@ -1360,12 +1360,12 @@
           "downloadURL": "https://27man-my.sharepoint.com/:u:/g/personal/qn____27man_onmicrosoft_com/Eeeh0Cxz3nFLh9DKqUIs3C0BIbPTA60ipOgEPW4O78qfqQ?download=1",
           "size": 112617062,
           "minOSVersion": "14.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n• iOS 14.0 or later\n──────────\nA legacy iOS 12 build of YouTube with CercubePlus tweaks, including ad blocking, background playback, and SponsorBlock skipping. Its bundle ID was…"
+          "localizedDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• iOS 14.0 or later\n──────────\nA legacy iOS 12 build of YouTube with CercubePlus tweaks, including ad blocking, background playback, and SponsorBlock skipping. Its bundle ID was…"
         }
       ],
       "version": "17.36.4",
       "versionDate": "2022-09-16",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n• iOS 14.0 or later\n──────────\nA legacy iOS 12 build of YouTube with CercubePlus tweaks, including ad blocking, background playback, and SponsorBlock skipping. Its bundle ID was…",
+      "versionDescription": "⚠ Could not be verified (Not a zip: no end-of-central-directory record found.; rechecked weekly); details below are the Source's\n• iOS 14.0 or later\n──────────\nA legacy iOS 12 build of YouTube with CercubePlus tweaks, including ad blocking, background playback, and SponsorBlock skipping. Its bundle ID was…",
       "downloadURL": "https://27man-my.sharepoint.com/:u:/g/personal/qn____27man_onmicrosoft_com/Eeeh0Cxz3nFLh9DKqUIs3C0BIbPTA60ipOgEPW4O78qfqQ?download=1",
       "size": 112617062,
       "minOSVersion": "14.0",
@@ -1381,7 +1381,7 @@
       "localizedDescription": "• Tweaks: Sposify, SposifyFix, Spotilife\n• Bundle ID: com.spotify.client\n• iOS 12.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nThis Spotify build strips out ads and adds customization options through Spotilife and Sposify, letting you tailor the listening experience beyond the standard app.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/therealFoxster/AltSource/master/assets/icons/Spotify.png",
       "icon": "https://raw.githubusercontent.com/therealFoxster/AltSource/master/assets/icons/Spotify.png",
-      "tintColor": "000000",
+      "tintColor": "18ab4c",
       "category": "entertainment",
       "screenshots": {
         "iphone": [
