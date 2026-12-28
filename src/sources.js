@@ -145,15 +145,18 @@ function commonName(names) {
  * 1. a match rule in sources.json wins;
  * 2. otherwise a link to an app's own GitHub releases goes to the Developer Source of that GitHub owner,
  *    made here and named after the owner's most common developerName;
- * 3. anything else goes to Unclassified, and its Download Origin is counted in `unknownOrigins`
+ * 3. otherwise the Source of the feed that first listed it, if `sourceSlugOf(entry)` is in `feedSlugs`; a slug no
+ *    longer there is counted in `unknownFeeds`;
+ * 4. anything else goes to Unclassified, and its Download Origin is counted in `unknownOrigins`
  *    (origin "invalid" for unreadable links).
  * `knownDevelopers` lists Developer Sources from earlier runs ({ slug, name }); they are kept, even without Entries,
- * so a published Source File never vanishes. Returns { bySlug, unknownOrigins, developers }, where `developers` maps
+ * so a published Source File never vanishes. Returns { bySlug, unknownOrigins, unknownFeeds, developers }, where `developers` maps
  * slug to Source record.
  */
-export function classifyEntries(entries, sources, { knownDevelopers = [] } = {}) {
+export function classifyEntries(entries, sources, { knownDevelopers = [], sourceSlugOf = () => undefined, feedSlugs = new Set() } = {}) {
   const bySlug = new Map();
   const unknownOrigins = new Map();
+  const unknownFeeds = new Map();
   const owners = new Map();
   for (const entry of entries) {
     const url = entry.downloadURL ?? entry.versions?.[0]?.downloadURL;
@@ -169,6 +172,11 @@ export function classifyEntries(entries, sources, { knownDevelopers = [] } = {})
         const name = typeof entry.developerName === 'string' ? entry.developerName.trim() : '';
         if (name) owners.get(slug).names.push(name);
       }
+    }
+    if (!slug) {
+      const listedBy = sourceSlugOf(entry);
+      if (feedSlugs.has(listedBy)) slug = listedBy;
+      else if (listedBy) unknownFeeds.set(listedBy, (unknownFeeds.get(listedBy) ?? 0) + 1);
     }
     if (!slug) {
       slug = UNCLASSIFIED.slug;
@@ -193,7 +201,7 @@ export function classifyEntries(entries, sources, { knownDevelopers = [] } = {})
   const seen = new Map();
   for (const dev of developers.values()) seen.set(fold(dev.name), (seen.get(fold(dev.name)) ?? 0) + 1);
   for (const dev of developers.values()) if (seen.get(fold(dev.name)) > 1) dev.name = withOwner(dev.name, dev.owner);
-  return { bySlug, unknownOrigins, developers };
+  return { bySlug, unknownOrigins, unknownFeeds, developers };
 }
 
 /** Lowercase letters and digits only, accents removed, for comparing names. */
@@ -225,11 +233,36 @@ function developerSource(slug, owner, name) {
 }
 
 /**
- * Every Source to write, in the order of index.json: sources.json's own, then Developer Sources by name,
- * then Unclassified.
+ * The Sources that feeds.json names and sources.json does not, by slug. `feeds` is what loadFeeds returns, `results`
+ * are the Collectors' (their `meta` gives the name and website), and `previousNames` maps slug to the name published
+ * before, kept when a feed gives none. A private feed's URL is not on the record.
  */
-export function orderedSources(sources, developers) {
-  const own = [...sources.bySlug.values()].filter((s) => s.slug !== UNCLASSIFIED.slug);
+export function feedSources(feeds, sources, { results = [], previousNames = new Map() } = {}) {
+  const metas = new Map(results.map((result) => [result.input, result.meta]));
+  const records = new Map();
+  for (const { slug, url } of feeds) {
+    if (sources.bySlug.has(slug)) continue;
+    const meta = metas.get(`feed:${slug}`);
+    const name = typeof meta?.name === 'string' ? meta.name.replace(/\s+/g, ' ').trim() : '';
+    const website = typeof meta?.website === 'string' && /^https?:/i.test(meta.website) ? meta.website : null;
+    records.set(slug, {
+      slug,
+      name: name || previousNames.get(slug) || slug,
+      kind: 'repository',
+      match: [],
+      ...(website && { website }),
+      ...(url && { iconFrom: { catalog: url } }),
+    });
+  }
+  return records;
+}
+
+/**
+ * Every Source to write, in the order of index.json: the named ones (sources.json's and feeds') by slug, then
+ * Developer Sources by name, then Unclassified.
+ */
+export function orderedSources(sources, developers, fed = new Map()) {
+  const named = [...sources.bySlug.values(), ...fed.values()].filter((s) => s.slug !== UNCLASSIFIED.slug).sort((a, b) => (a.slug < b.slug ? -1 : 1));
   const devs = [...developers.values()].sort((a, b) => a.name.localeCompare(b.name, 'en', { sensitivity: 'base' }) || a.slug.localeCompare(b.slug));
-  return [...own, ...devs, UNCLASSIFIED];
+  return [...named, ...devs, UNCLASSIFIED];
 }

@@ -19,23 +19,25 @@ It must work in every common **Store**: AltStore, SideStore, Feather, Ksign, Bar
 
 ## Pipeline (one run)
 
-1. **Collect** (`src/collect.js`). Each **Collector** gives one result per input it reads; their **Entries** go on in one list, input after input, each in its own order. There is one **Collector**, the **Aggregate Repo**. It downloads the file (or reads `--aggregate`); keep the raw file only as a workflow artifact (14 days), never in git.
+1. **Collect** (`src/collect.js`). Each **Collector** gives one result per input it reads; their **Entries** are merged into one list, the **Aggregate Repo**'s first and then each feed's in slug order, each in its own order. There is one **Collector** so far, the **Aggregate Repo**; a feed's result (`feed:<slug>`, with the feed's `meta`) is handled but nothing makes one yet. The **Aggregate Repo** **Collector** downloads the file (or reads `--aggregate`); keep the raw file only as a workflow artifact (14 days), never in git.
 
-   Its sanity check: stop without publishing if any of these hold:
+   **Merge**: two **Entries** that two inputs list with one **Facts key** are one, never compared by raw URL. A feed's copy wins over the **Aggregate Repo**'s, and between two feeds the slug that sorts first. The URL kept is the **Aggregate Repo**'s where it lists the file: URLs with one **Facts key** differ only in a fastsign token, and its own is the newest. One input's own **Entries** are never merged, so without feeds the merge changes nothing.
+
+   The **Aggregate Repo**'s sanity check: stop without publishing if any of these hold:
    - the download fails
    - the JSON is invalid
    - `apps` is missing
    - the **Entry** count is below `minEntryRatio` (0.5) of the previous run's count, taken from the published `index.json`
 
    Yesterday's published files then stay live. The check is on what `repo.json` itself holds, not on the **Entry** archive, and `index.json`'s **Aggregate Repo** count stays that of `repo.json`.
-2. **Keep** every listed **Entry** in the **Entry** archive (`entry-archive/` in the state folder; format under *Code and tests*), as it came, with `from: { "aggregate": <its position in repo.json> }`. Of two **Entries** with one **Facts key** (a few share a download URL), the first is kept. An **Entry** the **Aggregate Repo** no longer lists therefore stays known (see *What is published* below).
+2. **Keep** every listed **Entry** in the **Entry** archive (`entry-archive/` in the state folder; format under *Code and tests*), as it came (after the merge), with `from`: each input that listed it, with its position there. A line made for the first time also gets `sourceSlug`, the slug of the first feed in slug order that listed it; a line that exists never gets one later. Of two **Entries** with one **Facts key** (a few share a download URL), the first is kept. An **Entry** the **Aggregate Repo** no longer lists therefore stays known (see *What is published* below).
 3. **Clean** each **Entry**, today's and the ones only the archive has alike, so a changed rule applies to old lines too:
    - Drop the aggregator's appended promo line (`stripDescriptionPatterns` in `config.json`). Today that is the "Get pinged … discord.gg/mnJjP5qJRC" trailer, on 16,117 of 16,118 **Entries**. Each **Source**'s own text stays.
    - Drop the top-level `news` (a cert-seller ad).
    - Drop **Entries** whose **Download Origin** is in `excludedOrigins` (see *Sources*).
 4. **Inspect IPAs** that have no saved facts yet, within this run's budget, then run the **passes** over what they hold (see *IPA inspection*). This covers every **Entry** the build knows: today's, and every archived one not from an excluded origin, `unreadable` ones included.
    Then **look up** the real bundle IDs of those facts in the App Store (see *App Store lookup*).
-5. **Classify** each published **Entry** into a **Source** by its **Download Origin** (see *Sources*). The classification is not stored, so a new rule can move an archived **Entry** too.
+5. **Classify** each published **Entry** into a **Source**, the first of these that fits (see *Sources*): a `sources.json` rule for its **Download Origin**; a **Developer Source**, for a GitHub release, wherever it was first seen; the feed of its `sourceSlug`; **Unclassified**. A `sourceSlug` that `feeds.json` no longer lists goes to **Unclassified** and is counted in the run report. Apart from `sourceSlug` the classification is not stored, so a new rule can move an archived **Entry** too.
 6. **Group** each **Source**'s **Entries** into **Apps** (by real bundle ID), then into **Variants** (by **Fingerprint**), and give each **Variant** its **Variant ID** (see *Variants*).
 7. **Build** each **Source File** (see *Source File format*), plus `index.json`, `index.html` and the run report.
 8. **Save** the state to the **Backend**, then **publish** to the `publish` branch: commit only if something changed, keeping history.
@@ -62,6 +64,9 @@ The listed **Entries** go to cleaning, classification and grouping first, in `re
   - optional `website`; without it, a Telegram **Source** links to `t.me/<handle>` and a GitHub one to its repository
 - **Bootstrap**: a one-time script builds a first `sources.json` from today's data and from the **Source** list on the **Aggregate Repo**'s homepage. That is the 14 Telegram handles plus the repository and host origins with ≥3 **Entries**. A human reviews it.
 - The Telegram **Sources** depend on fastsign's proxy, so their channels are on the **Wanted List** `wanted/telegram.json` (see *Wanted Lists*).
+- **Sources named by feeds**: a `feeds.json` slug that `sources.json` does not have gets a record from the feed's `meta`: `name` (when missing, the name in the previous `index.json`, else the slug), `website` (left out when missing), `kind: "repository"` and `iconFrom: { "catalog": <feed URL> }`, which a private feed never gets. Its **Trust Level** is Standard unless `trust.json` says otherwise. With no **Entries** it gets no **Source File** (one already published is written again) and the run report names it.
+- **sourceSlug** is set once, when an **Entry** is first archived, and never changes. An **Entry** first seen through the **Aggregate Repo** has none, so it never moves to a feed's **Source** later.
+- **Order**: the named **Sources** (`sources.json`'s and `feeds.json`'s together) by slug, then **Developer Sources** by name, then **Unclassified**.
 - **Developer Sources**: an **Entry** that matches no rule but links to an app's own GitHub releases (`github.com/<owner>/<repo>/…`) goes to the **Developer Source** of that GitHub owner. The build makes these; they are not in `sources.json`.
   - one per GitHub owner, compared case-insensitively, whatever the repository
   - `slug`: `github-<owner>`, lowercase, anything not `a–z`/`0–9` turned into `-`. The prefix `github-` is reserved: `sources.json` may not use it.
@@ -79,7 +84,7 @@ The listed **Entries** go to cleaning, classification and grouping first, in `re
 
 ## Feeds
 
-Contributors add an AltStore-format feed with one line in **`feeds.json`** on `main`, by pull request. **Nothing reads the feeds yet**: the build neither loads the file nor fetches from it, so only the tests check it.
+Contributors add an AltStore-format feed with one line in **`feeds.json`** on `main`, by pull request. **Nothing fetches the feeds yet**: the build loads the file, for the slugs a `sourceSlug` may name and the **Sources** they make (see *Sources*), but reads none of them.
 
 ```json
 {
@@ -185,6 +190,7 @@ Each **Source File** has its own icon, so none borrows the **Aggregate Repo**'s.
   - `{ "telegram": "<handle>" }`: the `og:image` of `https://t.me/<handle>`; the image links themselves expire (rule 2)
   - `{ "image": "<https URL>" }`: that file (rule 2)
   - `{ "github": "<owner>" }`: `https://github.com/<owner>.png?size=256` (rule 3)
+- A **Source** named only by a public feed has the feed's URL as its `iconFrom` catalog (see *Sources*), and `icons:check` includes it; a saved icon for it is optional.
 - `iconFrom` is for people and `icons:check`; the build downloads nothing because of it. A malformed one is a config error like any other in `sources.json`. A test checks that every file in `icons/` belongs to a **Source** and has an `iconFrom`, and that every `iconFrom` has a saved icon.
 - `npm run icons:check` (`scripts/check-icons.js`) notices a **Source** that changed its picture. It runs locally, never on GitHub Actions, and changes nothing in `icons/`.
   - For each **Source** with `iconFrom` it downloads the current picture and compares its SHA-256 with the saved file's. It prints one line per **Source**: `same`, `changed`, `unreachable` (with the reason) or `no iconFrom` (a saved icon without one), then the counts.
@@ -604,7 +610,7 @@ wrangler.jsonc             the Worker config, copied from deploy/
 
 - The branch holds nothing else: the run's state is in the **Backend**. A `_state/` folder left from before the move is deleted by the workflow's next commit; it stays in the branch's history.
 - Only `site/` is served (the Worker's `assets.directory`). A build writes `sources/`, `icons/` and `app-icons/` from nothing, so a removed **Source** disappears. A build removes the `index.html`, `index.json` and `sources/` that builds before the move left at the root; the sanity check reads the old root `index.json` once if `site/index.json` does not exist yet.
-- `index.json` contains `generatedAt`, the **Aggregate Repo**'s **Entry** count, and per **Source**: `slug`, `name`, `kind`, `url`, `apps` (**Variants**), `entries`, `unverified`, `trust` (the **Trust Level**), `trustReason` (its reason, `null` when none), `cautionReason` (`null` unless Caution; kept for older readers), `icon` (the published icon's path relative to the site root, such as `icons/ipavault.jpg`; `null` for a **Source** with no published icon).
+- `index.json` contains `generatedAt`, the **Aggregate Repo**'s **Entry** count, and per **Source**, in the order under *Sources*: `slug`, `name`, `kind`, `url`, `apps` (**Variants**), `entries`, `unverified`, `trust` (the **Trust Level**), `trustReason` (its reason, `null` when none), `cautionReason` (`null` unless Caution; kept for older readers), `icon` (the published icon's path relative to the site root, such as `icons/ipavault.jpg`; `null` for a **Source** with no published icon).
 - `index.html` (static; every row is written into the HTML, so it needs no data request). Built on 2026-12-22. Light theme, for a first-time visitor:
   - a short introduction, three steps, and a card defining **Source**, Apps, Versions (the **Entry** count), Unverified, Developer, Mixed and the **Trust Levels**
   - a table of **Sources**: checkbox, icon and name, **Trust Level** (Verified blue, Trusted green, Unverified grey, Caution amber with its reason under the name, cut to two lines; Standard unlabelled). A badge with a reason is a button: a mouse hover, a tap or a click opens the reason in a popover under it, which closes on scroll, type, apps, versions, unverified, URL with a copy button. Below 1024 px each row becomes a card and a "Sort by" list replaces the column headers
@@ -621,6 +627,8 @@ wrangler.jsonc             the Worker config, copied from deploy/
   - slugs in `trust.json` that match no **Source**
   - unknown **Download Origins**
   - the **Unclassified** count
+  - feeds with no **Entries** for their own **Source**, by slug
+  - **Entries** of feeds no longer in `feeds.json`, per slug (now **Unclassified**)
   - **Entries** published only from the archive (listed by no input today), per **Source**, counted as the versions they add to the **Source Files**
   - the number of **Developer Sources**, and the ones new this run
   - IPAs failed or unreadable, retries and weekly rechecks due or waiting
@@ -754,9 +762,9 @@ Two settings are kept out of it, in the environment or `.env`: `BACKEND_REPO`, w
 
 - Node ≥ 22, ES modules. The pipeline uses built-ins only (`fetch`, `zlib`, `node:test`). The index page adds development dependencies: `tailwindcss` and `@tailwindcss/cli` (the stylesheet) and `lucide-static` (icons), installed with `npm ci` from `package-lock.json`.
 - Modules (`src/`), each testable without the network:
-  - *Collect* (`collect.js`) and the **Aggregate Repo** **Collector**: fetch and sanity check (`aggregate.js`)
+  - *Collect* and the merge by **Facts key** (`collect.js`) and the **Aggregate Repo** **Collector**: fetch and sanity check (`aggregate.js`)
   - **Source** classification
-  - `feeds.json` and the slug rules (`feeds.js`, not yet used by the pipeline; see *Feeds*)
+  - `feeds.json` and the slug rules (`feeds.js`; see *Feeds*)
   - zip reader (central directory and single files)
   - plist reader (XML and binary)
   - the host rules and the polite fetcher (`polite-fetch.js`, `get` not yet used by the pipeline)
@@ -780,10 +788,10 @@ Two settings are kept out of it, in the environment or `.env`: `BACKEND_REPO`, w
     - a feed is untrusted data: only the AltStore fields used to build a **Source File** are copied, each with its type checked (`appPermissions`, `marketplaceID` and ESign's own fields are not), links must be http(s), at most 50,000 **Entries** and 50 screenshots a list are kept, names and subtitles are cut at 512 characters and descriptions at 20,000, and an over-long bundle ID, version, date or URL is left out
   - **Entry** archive (`entry-archive.js`): keeps every **Entry** ever collected, so a build can stay published after its **Entry** disappears upstream (see *Pipeline*). It is not the facts archive, which keeps IPA facts records.
     - It is the folder `entry-archive/` in the state folder: one JSON line per **Facts key**, in 16 files named as the facts store's are (see *Facts store files*). One file would be about 24 MB for the 16,149 download URLs of 2026-12-22 and grow with every new build, past GitHub's 50 MiB warning in about two years.
-    - A line is `{ key, entry, firstSeen, lastSeen, from, sourceSlug? }`: the raw **Entry** as collected, with the newest real download URL; the days it was first and last listed; each input that listed it on `lastSeen` (`aggregate`, `feed:<slug>`) with its position in that input's list; and `sourceSlug`, kept from the first line that has one. An **Entry** without a download URL has no **Facts key** and is not kept.
+    - A line is `{ key, entry, firstSeen, lastSeen, from, sourceSlug? }`: the raw **Entry** as collected, with the newest real download URL; the days it was first and last listed; each input that listed it on `lastSeen` (`aggregate`, `feed:<slug>`) with its position in that input's list; and `sourceSlug`, set only when the line is made. An **Entry** without a download URL has no **Facts key** and is not kept.
     - `add` appends the line at once, so a crash loses at most one line, and an unparseable last line is ignored. `compact` keeps one line per key, sorted by key, and rewrites only the files that changed. Nothing is ever removed.
     - `recordListing`, which the build uses, takes a whole input's list at once, keeps the first **Entry** of each key, writes each file once (compacted) and returns the **Entries** the list does not hold, in **Facts key** order.
-    - `mergeArchives` is the union of two copies. Per key the newer `lastSeen` wins with its `entry` and `from`; on the same day `from` holds the inputs of both and the second copy's `entry` wins. `firstSeen` is the earlier one, and `sourceSlug` comes from the earlier line (the first copy's on the same day).
+    - `mergeArchives` is the union of two copies. Per key the newer `lastSeen` wins with its `entry` and `from`; on the same day `from` holds the inputs of both and the second copy's `entry` wins. `firstSeen` is the earlier one, and `sourceSlug` is the earlier line's, none if it has none (first seen on the same day, the first copy's, else the second's).
   - **Fingerprint**
   - **Variant** grouping and **Variant ID** registry
   - **Source File** builder and validation
@@ -810,7 +818,7 @@ Two settings are kept out of it, in the environment or `.env`: `BACKEND_REPO`, w
   | `ipa-facts.jsonl` | `retired`: the old single file. A push commits its removal after the records moved into the folder; if another writer changed it meanwhile it stays, and is reported as left over | neither |
   | `ipa-facts-archive/` | `facts`, as `ipa-facts/` | download and upload |
   | `variants.json` | `registry`: union by key; the pin already on the remote wins | neither |
-  | `entry-archive/` | `entries`, file by file: `mergeArchives`. On the same `lastSeen` the pushing writer's `entry` wins and the remote's `sourceSlug` stays (in a seed merge the **Backend**'s `entry` wins) | download and upload |
+  | `entry-archive/` | `entries`, file by file: `mergeArchives`. On the same `lastSeen` the pushing writer's `entry` wins; `sourceSlug` is that of the line first seen earlier, or on the same day the remote's (in a seed merge the **Backend**'s `entry` wins) | download and upload |
   | `hosts.json` | `ours`: the pushing writer's copy | neither |
   | `avatars/` | `ours`, file by file | neither |
   | `bridges.json` | `theirs`: edited by hand on the remote, never committed by a push | download only |

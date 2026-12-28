@@ -6,6 +6,8 @@ import { writeFileSync, readFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join, resolve, dirname } from 'node:path';
 import { loadConfig, loadBackend } from './config.js';
 import { runBuild, runSeed, progressLine } from './pipeline.js';
+import { loadFeeds } from './feeds.js';
+import { loadSources } from './sources.js';
 import { renderSeedReport } from './site.js';
 import { seedUpload, seedDownload, mergeBackendState, checkBackendDir } from './seed-upload.js';
 import { runTokenCheck } from './token-log.js';
@@ -159,11 +161,13 @@ const COMMANDS = {
     const sourcesFile = readList('sources.json');
     const trustFile = readList('trust.json');
     const variantOverrides = existsSync(join(root, 'variant-overrides.json')) ? readList('variant-overrides.json') : [];
+    const feedsPath = join(root, 'feeds.json');
+    const feeds = existsSync(feedsPath) ? await loadFeeds(feedsPath, { sources: loadSources(sourcesFile), aggregateURL: config.aggregateURL }) : [];
     const signals = interruptHandling(err);
     const printer = progressPrinter(err);
     try {
       const result = await runBuild({
-        config, out: resolve(values.out), stateDir: values.state ? resolve(values.state) : undefined, fetch, sourcesFile, trustFile, variantOverrides, aggregateFile: values.aggregate, budget, deployDir: join(ROOT, 'deploy'),
+        config, out: resolve(values.out), stateDir: values.state ? resolve(values.state) : undefined, fetch, sourcesFile, trustFile, variantOverrides, feeds, aggregateFile: values.aggregate, budget, deployDir: join(ROOT, 'deploy'),
         saveAggregate: values['save-aggregate'], recheckHosts: values['recheck-hosts'], stopSignal: signals.graceful, hardSignal: signals.hard,
         log: printer.log, onProgress: printer.onProgress,
       });

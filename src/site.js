@@ -92,6 +92,8 @@ export function renderReport(run) {
     const bySource = run.fromArchive.map((row) => `${escapeMarkdown(row.slug)} ${row.count}`).join(', ');
     lines.push(`- Entries published only from the archive (no input lists them today): ${total}${total ? ` (${bySource})` : ''}`);
   }
+  if (run.emptyFeeds?.length) lines.push(`- Feeds with no Entries: ${run.emptyFeeds.map(escapeMarkdown).join(', ')}`);
+  if (run.unknownFeeds?.length) lines.push(`- Entries of feeds no longer in feeds.json (now Unclassified): ${run.unknownFeeds.map(([slug, n]) => `${escapeMarkdown(slug)} ${n}`).join(', ')}`);
   if (run.developerSources) {
     const { total, added } = run.developerSources;
     lines.push(`- Developer Sources: ${total}${added.length ? `, new this run: ${added.map(escapeMarkdown).join(', ')}` : ''}`);

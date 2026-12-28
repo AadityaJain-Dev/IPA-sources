@@ -90,16 +90,28 @@ test('two inputs on one day are both in from, with their positions; a later day 
   assert.deepEqual(reread(dir).get(gh(1)).from, { 'feed:demo': 4 });
 });
 
-test('sourceSlug is kept from the first line that has one', () => {
+test('sourceSlug is set when an Entry is first archived and never changes', () => {
   const dir = temp();
   const archive = openArchive(dir);
-  archive.add(entry(gh(1)), seen('2026-12-20'));
-  assert.equal('sourceSlug' in archive.lines.get(gh(1)), false);
-  archive.add(entry(gh(1)), seen('2026-12-21', 0, { sourceSlug: 'first' }));
-  archive.add(entry(gh(1)), seen('2026-12-22', 0, { sourceSlug: 'second' }));
-  archive.add(entry(gh(1)), seen('2026-12-23'));
+  archive.add(entry(gh(1)), seen('2026-12-20', 0, { sourceSlug: 'first' }));
+  archive.add(entry(gh(1)), seen('2026-12-21', 0, { sourceSlug: 'second' }));
+  archive.add(entry(gh(1)), seen('2026-12-22'));
   assert.equal(archive.lines.get(gh(1)).sourceSlug, 'first');
   assert.equal(reread(dir).get(gh(1)).sourceSlug, 'first');
+  // First seen without one: a feed that lists it later does not get it, not even on the same day.
+  archive.add(entry(gh(2)), seen('2026-12-20'));
+  archive.add(entry(gh(2)), seen('2026-12-20', 0, { sourceSlug: 'late' }));
+  archive.recordListing([entry(gh(2))], { date: '2026-12-23', listings: new Map([[gh(2), { from: { 'feed:late': 0 }, sourceSlug: 'late' }]]) });
+  assert.equal('sourceSlug' in archive.lines.get(gh(2)), false);
+  assert.equal('sourceSlug' in reread(dir).get(gh(2)), false);
+});
+
+test('recordListing takes the inputs and sourceSlug of each new line from the merge', () => {
+  const archive = openArchive(temp());
+  const listings = new Map([[gh(1), { from: { aggregate: 4, 'feed:demo': 0 }, sourceSlug: 'demo' }]]);
+  archive.recordListing([entry(gh(1))], { date: '2026-12-20', listings });
+  assert.deepEqual(archive.lines.get(gh(1)).from, { aggregate: 4, 'feed:demo': 0 });
+  assert.equal(archive.lines.get(gh(1)).sourceSlug, 'demo');
 });
 
 test('an Entry\'s URL may be only in its first version', () => {
@@ -208,7 +220,8 @@ test('merging takes firstSeen from the earlier line and sourceSlug with it', () 
     assert.equal(merged.get(gh(1)).sourceSlug, 'early');
   }
   const unset = linesOf([entry(gh(1)), seen('2026-11-01')]);
-  assert.equal(mergeArchives(unset, late).get(gh(1)).sourceSlug, 'late', 'an earlier line without one takes the other\'s');
+  assert.equal('sourceSlug' in mergeArchives(unset, late).get(gh(1)), false, 'first seen without one, so it never gets one');
+  assert.equal('sourceSlug' in mergeArchives(late, unset).get(gh(1)), false);
 });
 
 test('merging two lines of one day: both inputs, the second\'s Entry, and the first\'s sourceSlug', () => {

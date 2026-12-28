@@ -10,7 +10,8 @@ import { avatarURL, signatureOf } from '../src/avatars.js';
 import { loadConfig } from '../src/config.js';
 import { savedIcon } from '../src/icons.js';
 import { limitedFetch, SLOW_DOWN } from '../src/limited-fetch.js';
-import { loadSources } from '../src/sources.js';
+import { loadSources, feedSources } from '../src/sources.js';
+import { loadFeeds } from '../src/feeds.js';
 
 const MAX_PICTURE_MB = 5;
 /** Catalog files list every app: AppTesters' is over 10 MB. */
@@ -125,8 +126,10 @@ export async function checkIcons(sources, { iconsDir, outDir, fetch, userAgent, 
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
   const { ipaReads } = await loadConfig();
-  const { bySlug } = loadSources(JSON.parse(readFileSync(join(root, 'sources.json'), 'utf8')));
-  process.exitCode = await checkIcons([...bySlug.values()], {
+  const sources = loadSources(JSON.parse(readFileSync(join(root, 'sources.json'), 'utf8')));
+  const { aggregateURL } = await loadConfig();
+  const fed = feedSources(await loadFeeds(join(root, 'feeds.json'), { sources, aggregateURL }), sources);
+  process.exitCode = await checkIcons([...sources.bySlug.values(), ...fed.values()], {
     iconsDir: join(root, 'icons'),
     outDir: join(root, '.cache', 'icons-check'),
     fetch: globalThis.fetch,
