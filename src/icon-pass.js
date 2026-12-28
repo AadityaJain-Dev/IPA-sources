@@ -1,11 +1,12 @@
 // App icons (spec "IPA inspection", *App icons pass*): the pass that reads one icon per bundle ID and Fingerprint from an
 // IPA into the state folder, and the copies a build publishes for Entries that give no icon. An icon is an image from an
 // untrusted IPA: only a standard PNG that cgbi.js hands back is ever stored.
-import { copyFileSync, existsSync, mkdirSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { isDeepStrictEqual } from 'node:util';
 import { crc32 } from 'node:zlib';
 import { toStandardPNG, MAX_BYTES } from './cgbi.js';
+import { tintOf } from './tint.js';
 import { replaceFile } from './fs-safe.js';
 import { readPassStore } from './pass-store.js';
 import { FileError } from './ipa-reader.js';
@@ -44,7 +45,8 @@ const sorted = (names) => [...(names ?? [])].sort();
 /**
  * One record per bundle ID and Fingerprint, so each tweak of an app has its own icon: { file (the PNG in app-icons/, or
  * null when there is none), url (the build last read), iconFiles (the newest build's icon names, which a re-read is
- * decided by) }. Keys whose pictures are the same file share one PNG.
+ * decided by), tint (the colour worked out from the file, or null; added by `tidy`) }. Keys whose pictures are the same
+ * file share one PNG.
  */
 export const appIconsPass = Object.freeze({
   name: 'appIcons',
@@ -93,7 +95,8 @@ export const appIconsPass = Object.freeze({
 
   /**
    * Records from before the Fingerprint was part of the key (no `|`) are never asked for again, so they go, and with
-   * them, as with any picture that was replaced, the files no record names.
+   * them, as with any picture that was replaced, the files no record names. A record with a file and no tint gets one
+   * from the stored file, so a new or changed picture, or a record from before tints, needs no download for it.
    */
   tidy(records, { stateDir }) {
     for (const key of records.keys()) if (!key.includes('|')) records.delete(key);
@@ -101,12 +104,20 @@ export const appIconsPass = Object.freeze({
     if (!existsSync(folder)) return;
     const named = new Set([...records.values()].map((record) => record.file));
     for (const name of readdirSync(folder)) if (!named.has(name)) rmSync(join(folder, name), { force: true });
+
+    const tints = new Map(); // file → tint: keys share files
+    for (const [key, record] of records) {
+      const { file } = record;
+      if (record.tint !== undefined || !ICON_FILE.test(file) || !existsSync(join(folder, file))) continue;
+      if (!tints.has(file)) tints.set(file, tintOf(readFileSync(join(folder, file))));
+      records.set(key, { ...record, tint: tints.get(file) });
+    }
   },
 });
 
 /**
  * The stored icons as a build uses them. Removes `<site>/app-icons/`; `urlFor(bundleID, fingerprintKey)` is the address
- * an app may use, or null; `publish(pairs)` copies the icons of the `[bundleID, fingerprintKey]` pairs that do.
+ * an app may use, or null; `tintFor(bundleID, fingerprintKey)` is the icon's tint, or null; `publish(pairs)` copies the icons of the `[bundleID, fingerprintKey]` pairs that do.
  */
 export function openAppIcons({ stateDir, site, baseURL }) {
   const out = join(site, FOLDER);
@@ -120,6 +131,10 @@ export function openAppIcons({ stateDir, site, baseURL }) {
     urlFor(bundleID, fingerprintKey) {
       const name = fileOf(bundleID, fingerprintKey);
       return name ? `${baseURL}/${FOLDER}/${name}` : null;
+    },
+    tintFor(bundleID, fingerprintKey) {
+      const tint = records.get(iconKey(bundleID, fingerprintKey))?.tint;
+      return typeof tint === 'string' && /^[0-9a-f]{6}$/.test(tint) ? tint : null;
     },
     publish(pairs) {
       for (const name of new Set(pairs.map((pair) => fileOf(...pair)).filter(Boolean))) {

@@ -24,12 +24,12 @@ export function toStandardPNG(buffer) {
   return image.cgbi ? convert(image) : buffer;
 }
 
-/** Walks every chunk and checks its length, type, CRC and place. */
-function readPNG(buffer) {
+/** Walks every chunk and checks its length, type, CRC and place. Null for anything that is not a whole PNG. */
+export function readPNG(buffer) {
   if (!Buffer.isBuffer(buffer) || buffer.length > MAX_BYTES) return null;
   if (!buffer.subarray(0, SIGNATURE.length).equals(SIGNATURE)) return null;
 
-  const image = { cgbi: false, ihdr: null, colour: [], idat: [], transparency: false };
+  const image = { cgbi: false, ihdr: null, colour: [], idat: [], palette: null, transparency: null };
   let previous = null;
   for (let at = SIGNATURE.length; at + 12 <= buffer.length; ) {
     const length = buffer.readUInt32BE(at);
@@ -55,8 +55,10 @@ function readPNG(buffer) {
       return length === 0 && image.idat.length && end === buffer.length ? image : null;
     } else if (type[0] <= 'Z' && type !== 'PLTE') {
       return null; // A critical chunk no decoder would know.
+    } else if (type === 'PLTE') {
+      image.palette = data;
     } else if (type === 'tRNS') {
-      image.transparency = true;
+      image.transparency = data;
     } else if (COLOUR_CHUNKS.has(type) && !image.idat.length) {
       image.colour.push(buffer.subarray(at, end));
     }
@@ -112,7 +114,7 @@ function convert({ ihdr, colour, idat, transparency }) {
  * Works in place: sign 1 undoes the rows' PNG filters (first byte to last), sign -1 applies them
  * again (last byte to first), so that the neighbours a prediction reads are always unfiltered.
  */
-function applyFilters(data, stride, bpp, sign) {
+export function applyFilters(data, stride, bpp, sign) {
   const rowLength = stride + 1;
   const height = data.length / rowLength;
   for (let i = 0; i < height; i += 1) {
