@@ -9,7 +9,7 @@ import { publishIcons } from './icons.js';
 import { refreshAvatars, AVATARS_DIR } from './avatars.js';
 import { loadTrust } from './trust.js';
 import { loadSources, classifyEntries, orderedSources } from './sources.js';
-import { openArchive, readArchive, ENTRY_ARCHIVE_DIR } from './entry-archive.js';
+import { openArchive, readArchive, unlistedEntries, ENTRY_ARCHIVE_DIR } from './entry-archive.js';
 import { openFactsStore, markAndPrune, restoreArchived, factsVersionOf, STATUS, FACTS_VERSION, FACTS_DIR, ARCHIVE_DIR } from './facts-store.js';
 import { createIpaReader } from './ipa-reader.js';
 import { inspect, realClock, hostKey } from './inspector.js';
@@ -193,7 +193,9 @@ export async function runSeed({ config, stateDir, aggregateFile, fetch = globalT
   if (saveAggregate) saveRawAggregate(saveAggregate, collected.results);
   const store = openFactsStore(join(stateDir, FACTS_DIR), { log });
   const readIpa = createIpaReader({ fetch, userAgent: config.ipaReads.userAgent, timeoutMs: config.ipaReads.timeoutMs, signal: hardSignal });
-  const urls = ipaURLs(includedEntries(collected.entries, config.excludedOrigins));
+  // Every Entry the Entry archive holds is inspected too, as in runBuild. The seed only reads the archive.
+  const unlisted = unlistedEntries(readArchive(join(stateDir, ENTRY_ARCHIVE_DIR)), collected.entries);
+  const urls = ipaURLs(includedEntries([...collected.entries, ...unlisted], config.excludedOrigins));
   restoreArchived(store, openFactsStore(join(stateDir, ARCHIVE_DIR), { log }), urls);
   const progress = part ? (p) => onProgress({ ...p, part }) : onProgress;
   // The whole list goes in even for a part: the passes find their keys in the facts of every IPA.
@@ -367,7 +369,7 @@ export function factTotals(facts, urls, { factsVersion = FACTS_VERSION } = {}) {
   return totals;
 }
 
-/** URLs in the Aggregate Repo that the facts store has never attempted. */
+/** IPA URLs of `entries` that the facts store has never attempted. */
 export function neverAttempted(entries, facts) {
   return ipaURLs(entries).filter((url) => !facts.has(url));
 }

@@ -9,6 +9,7 @@ import { STATE_FILES, MERGE_RULES } from './state-files.js';
 import { readFacts, migrateFacts, legacyFileOf, FACTS_DIR } from './facts-store.js';
 import { neverAttempted, REGISTRY_FILE } from './pipeline.js';
 import { includedEntries } from './aggregate.js';
+import { readArchive, unlistedEntries, ENTRY_ARCHIVE_DIR } from './entry-archive.js';
 import { inPart, partName, partFlag } from './seed-part.js';
 
 export class SeedUploadError extends Error {}
@@ -130,7 +131,9 @@ export function seedUpload({ backend, backendDir, stateDir, aggregateFile, exclu
   const seedFacts = readFacts(store);
   if (seedFacts.size === 0) throw new SeedUploadError(`Nothing to upload: ${store} is empty or missing. Run "npm run seed" first.`);
   if (!existsSync(aggregateFile)) throw new SeedUploadError(`${aggregateFile} is missing. Run "npm run seed" first.`);
-  const entries = includedEntries(JSON.parse(readFileSync(aggregateFile, 'utf8')).apps ?? [], excludedOrigins);
+  // What the seed inspects: repo.json's Entries and the ones only the Entry archive has.
+  const listed = JSON.parse(readFileSync(aggregateFile, 'utf8')).apps ?? [];
+  const entries = includedEntries([...listed, ...unlistedEntries(readArchive(join(stateDir, ENTRY_ARCHIVE_DIR)), listed)], excludedOrigins);
   const missing = neverAttempted(entries, seedFacts).filter((url) => inPart(url, part)).length;
   if (missing > 0 && !force) {
     throw new SeedUploadError(part
