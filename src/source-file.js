@@ -103,7 +103,7 @@ const text = (value) => (typeof value === 'string' ? value.trim() : typeof value
 /**
  * The app's Store category (spec "Source File format"): from the genre of the newest build of the Variant that has
  * one, else of the same App (`genres`, by real bundle ID), else from the newest Entry's own `category`. Returns
- * { category, unknown }: at most one is set, `unknown` being an Entry value that maps to nothing.
+ * { category, unknown }: `unknown` is an Entry value that maps to nothing, published as `other`.
  */
 function categoryFor(variant, entry, genres) {
   const own = variant.builds.map((build) => categoryOfGenre(build.facts?.appStore)).find(Boolean);
@@ -112,7 +112,9 @@ function categoryFor(variant, entry, genres) {
   if (shared) return { category: shared };
   const category = categoryOfText(entry.category);
   if (category) return { category };
-  return { unknown: text(entry.category).toLowerCase().slice(0, 64) || undefined };
+  // An Entry that names a category outside the list did categorise the app: `other`, and the report says what it wrote.
+  const unknown = text(entry.category).toLowerCase().slice(0, 64);
+  return unknown ? { category: 'other', unknown } : {};
 }
 
 /** Library names as shown to people: basename without `.dylib`, generic helpers left out. */

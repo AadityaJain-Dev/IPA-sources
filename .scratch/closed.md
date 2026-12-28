@@ -102,7 +102,7 @@ Tickets deleted once merged; the behaviour is in [docs/design.md](../docs/design
 
 - **collect-step 04**: inputs are merged by **Facts key**, a feed's copy winning; a feed in `feeds.json` names a **Source**, and `sourceSlug` is set only when the archive first adds an **Entry**. With no feeds yet, only the order of **Sources** in `index.json` changes.
 - **entry-archive 03** (the last of the spec): `seed` inspects archive-only **Entries** too; the archive was already carried to and from the **Backend**. `seed:upload` can refuse, without `--force`, until a seed has tried them.
-- **source-categories 01**: `category` is one of the eight Store values, from the App Store genre or the **Entry**'s own, else absent (`src/category.js`). Unknown **Entry** values are dropped and counted in the run report.
+- **source-categories 01**: `category` is one of the eight Store values, from the App Store genre or the **Entry**'s own, else absent (`src/category.js`). Unknown **Entry** values become `other` and are counted in the run report; an app nothing categorises has none.
 - **app-store-lookup 02** (the last of the spec): an app without screenshots gets the App Store's iPhone ones. An app the store stopped returning keeps them. Estimated 7 to 13 MB more in the publish folder, not measured.
 
 ## Moved out (2026-12-28)

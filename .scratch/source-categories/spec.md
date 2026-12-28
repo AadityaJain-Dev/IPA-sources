@@ -58,7 +58,7 @@ The table lives in one place in the code, with a test per row. It is accepted as
 
 ### An Entry's own `category`
 
-- Trim and lowercase it. Then it must equal one of the eight values, or one of these aliases: `game` → `games`; `photo & video`, `photo and video`, `photo` and `video` → `photo-video`; `utility` and `tools` → `utilities`; `social networking` → `social`; `developer tools` → `developer`. Anything else, such as "Tweaked" or "Emulators", is dropped and counted in the run report as an unknown category.
+- Trim and lowercase it. Then it must equal one of the eight values, or one of these aliases: `game` → `games`; `photo & video`, `photo and video`, `photo` and `video` → `photo-video`; `utility` and `tools` → `utilities`; `social networking` → `social`; `developer tools` → `developer`. Anything else, such as "Tweaked" or "Emulators", becomes `other` (maintainer, 2026-12-28) and is counted in the run report as an unknown category.
 - It is used only when no build of the **App** has a genre.
 
 ### The facts store

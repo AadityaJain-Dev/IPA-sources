@@ -64,7 +64,7 @@ test('the seed report shows where every IPA stands, per host', () => {
   assert.match(report, /failed \(try 1, next 2026-12-23\): Not a zip/);
 });
 
-test('the run report lists the Entry categories that were left out, escaped', () => {
+test('the run report lists the unknown Entry categories, escaped', () => {
   const report = renderReport({ generatedAt: 'x', sources: [], unknownCategories: [['tweaked', 2], ['<b>', 1]] });
-  assert.match(report, /## Unknown Entry categories \(left out\)\n\n- tweaked: 2\n- \\<b\\>: 1\n/);
+  assert.match(report, /## Unknown Entry categories \(published as other\)\n\n- tweaked: 2\n- \\<b\\>: 1\n/);
 });

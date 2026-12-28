@@ -524,7 +524,7 @@ Each app (**Variant**):
 - `category`: always one of AltStore's eight lowercase values (`developer`, `entertainment`, `games`, `lifestyle`, `photo-video`, `social`, `utilities`, `other`), or absent (decided 2026-12-27). Never a free-form genre: AltStore, SideStore and BariStore would file the app under Other. The first of these that gives one (`src/category.js`, which holds the genre table):
   1. the App Store genre in `iTunesMetadata.plist` of the newest build of the **Variant** that has one
   2. the genre of the same **App** (real bundle ID) across all **Sources**: the newest build's with a plist genre, else the primary genre of its *App Store lookup* record (a `missing` record has none; an app the store stopped returning keeps its last one). An unverified **Variant** has no real bundle ID, so it skips this
-  3. the newest **Entry**'s own `category`, trimmed and lowercased, when it is one of the eight or an alias: `game`; `photo & video`, `photo and video`, `photo`, `video`; `utility`, `tools`; `social networking`; `developer tools`. Anything else is dropped and counted in the run report
+  3. the newest **Entry**'s own `category`, trimmed and lowercased, when it is one of the eight or an alias: `game`; `photo & video`, `photo and video`, `photo`, `video`; `utility`, `tools`; `social networking`; `developer tools`. Any other non-empty value becomes `other`, and the run report counts what was written
 
   A genre is mapped by its number, else (with no number) by its English name; an unknown number is `other`, game subgenres 7001 to 7019 are `games`, and an unknown name with no number is no genre
 - `tintColor`: six hex digits without `#`, on every app. It is the newest **Entry**'s, unless that is missing, unusable or `000000` (which the **Aggregate Repo** writes for every app). Three digits are widened (`f80` → `ff8800`); eight are left out, because AltStore reads them as ARGB and Feather as RGBA. Else it is the `tint` of the stored icon (see *App icons pass*) of the **Variant**'s newest verified build, also when the app shows the **Source**'s own icon. Else `000000`
@@ -645,7 +645,7 @@ wrangler.jsonc             the Worker config, copied from deploy/
   - hosts skipped this run, by the IPA reads or a pass, with the reason: one row per host, with what was left on it (IPAs, or a pass's keys) when it was first skipped
   - values corrected by the IPA (min iOS, size, bundle ID, version)
   - unknown libraries
-  - **Entry** `category` values that were left out because they map to none of the eight, with how many published apps had each
+  - **Entry** `category` values that map to none of the eight and are published as `other`, with how many published apps had each
   - new **Variants** and **Variant IDs**
   - apps dropped by validation
   - apps published with our icon, when there are any

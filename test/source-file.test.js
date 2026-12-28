@@ -379,7 +379,7 @@ test('category: the Variant\'s own genre, else the App\'s, else the Entry\'s, el
     { name: 'unknown', category: 'Tweaked' },
     { name: 'again', category: ' tweaked ' },
   ], { genres });
-  assert.deepEqual(categories, { own: 'photo-video', app: 'social', entry: 'games', v1: undefined, unknown: undefined, again: undefined });
+  assert.deepEqual(categories, { own: 'photo-video', app: 'social', entry: 'games', v1: undefined, unknown: 'other', again: 'other' });
   assert.ok(!('category' in file.apps.find((app) => app.name === 'v1')));
   assert.deepEqual(unknownCategories, ['tweaked', 'tweaked']);
 });
