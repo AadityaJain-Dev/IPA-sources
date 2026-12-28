@@ -1,4 +1,5 @@
-// Fetching, checking and cleaning the Aggregate Repo (spec: "Pipeline" steps 1-3).
+// The Aggregate Repo: its Collector, and fetching, checking and cleaning it (spec "Pipeline").
+import { readFileSync } from 'node:fs';
 import { downloadOrigin } from './sources.js';
 
 export class AggregateError extends Error {}
@@ -46,6 +47,30 @@ export function checkSanity(data, { previousEntryCount = null, minEntryRatio }) 
     );
   }
   return { entryCount };
+}
+
+/** Reads the Aggregate Repo from a local file or downloads it. Returns { data, text }. */
+async function loadAggregate({ config, aggregateFile, fetch }) {
+  if (aggregateFile) {
+    const text = readFileSync(aggregateFile, 'utf8');
+    return { data: JSON.parse(text), text };
+  }
+  return fetchAggregate(config.aggregateURL, { fetch, userAgent: config.ipaReads.userAgent });
+}
+
+/**
+ * The Aggregate Repo as a Collector (src/collect.js). `previousEntryCount` is what the sanity check compares with; a
+ * repo that fails it throws, which stops the run.
+ */
+export function aggregateCollector({ previousEntryCount = null } = {}) {
+  return {
+    id: 'aggregate',
+    async collect({ config, aggregateFile, fetch }) {
+      const { data, text } = await loadAggregate({ config, aggregateFile, fetch });
+      checkSanity(data, { previousEntryCount, minEntryRatio: config.minEntryRatio });
+      return [{ input: 'aggregate', entries: data.apps, text }];
+    },
+  };
 }
 
 function stripText(text, patterns) {
