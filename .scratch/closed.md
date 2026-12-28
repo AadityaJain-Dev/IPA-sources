@@ -89,6 +89,13 @@ Tickets deleted once merged; the behaviour is in [docs/design.md](../docs/design
 - **contributing 02**: `npm run source:check` checks one feed against public data only, and `test.yml` runs it for each added or changed public line in `feeds.json`. A slug unlike the feed's name only warns. The CI step is checked on GitHub only.
 - **leave-aggregate-repo 03**: the 14 Telegram **Sources** are on `wanted/telegram.json`, with the handle taken from each **Source**'s `website` (some differ from the `match` value).
 
+## Built in wave 7, batch 3 (2026-12-28)
+
+Tickets deleted once merged; the behaviour is in [docs/design.md](../docs/design.md).
+
+- **collect-step 03**: `src/collect.js` runs the **Collectors**, with the **Aggregate Repo** as the only one; `build` and `seed` both use it, and output is unchanged (`test/slow/collect-snapshot.test.js`; `UPDATE_SNAPSHOT=1` rewrites it). Not run against the real **Aggregate Repo** or **Backend**.
+- **store-fields 02** (the last of the spec): every **Source File** has a generated `description`, and a `tintColor` unless its icon is a JPEG or a `sources.json` `iconURL`. Tried on fixtures only, not in a **Store**.
+
 ## Moved out (2026-12-28)
 
 - **BariStore fixes** (merged app fields, source icons, older versions). The specs and GitHub issue texts moved to the maintainer's BariStore fork, in `.scratch/ipa-sources-fixes/` (ignored by git there), because the work happens in that repository. The Store comparison stays in [docs/store-compatibility.md](../docs/store-compatibility.md).

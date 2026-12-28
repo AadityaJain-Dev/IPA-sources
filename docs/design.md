@@ -498,7 +498,7 @@ Top level:
 - `name`: the **Source** name
 - `identifier`: `<identifierPrefix>.<slug>`. It must be unique per file: Feather and BariStore treat a repeated `identifier` as the same source.
 - `subtitle`: the kind of **Source**, for example "Telegram channel"
-- `description`: written by the build, never by hand: "Apps from <name>, <kind>: <n> apps, each build checked from its IPA. Updated daily by <host of baseURL> from Alan’s Gigantic Repo and feeds." `<n>` counts the file's published apps; `<kind>` is "a Telegram channel", "a repository", "a website", "a developer’s own releases" or "mixed Sources" (**Unclassified**)
+- `description`: written by the build, never by hand: "Apps from <name>, <kind>: <n> apps, builds checked from their IPAs and unchecked ones marked. Updated daily by <host of baseURL> from Alan’s Gigantic Repo and feeds." `<n>` counts the file's published apps; `<kind>` is "a Telegram channel", "a repository", "a website", "a developer’s own releases" or "mixed Sources" (**Unclassified**)
 - `tintColor`: six hex digits from the published **Source Icon**: a PNG's colour, worked out as for app icons (`src/tint.js`), or a generated tile's own background. Left out for a JPEG (it is not decoded), for a PNG that cannot be read, and when `sources.json` sets its own `iconURL`
 - `sourceURL`: `<baseURL>/sources/<slug>.json`
 - `iconURL`: `sources.json`'s `iconURL` if set, otherwise the **Source**'s published icon (see *Source icons*)

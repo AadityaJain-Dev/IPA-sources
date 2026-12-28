@@ -371,7 +371,7 @@ function defaultWebsite(source) {
 
 function sourceDescription(source, count, host) {
   const apps = `${count.toLocaleString('en-US')} ${count === 1 ? 'app' : 'apps'}`;
-  return `Apps from ${source.name}, ${KIND_PHRASES[source.kind] ?? 'a Source'}: ${apps}, each build checked from its IPA. Updated daily by ${host} from Alan’s Gigantic Repo and feeds.`;
+  return `Apps from ${source.name}, ${KIND_PHRASES[source.kind] ?? 'a Source'}: ${apps}, builds checked from their IPAs and unchecked ones marked. Updated daily by ${host} from Alan’s Gigantic Repo and feeds.`;
 }
 
 /** Checks the fields a Source File has about its Source. Returns a list of problems (empty when valid). */

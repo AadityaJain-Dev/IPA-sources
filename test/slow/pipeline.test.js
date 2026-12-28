@@ -168,7 +168,7 @@ test('every Source File gets its own icon: a saved picture, or else a generated 
   // Every Source File has a description, and a tint unless its icon is a JPEG.
   for (const name of readdirSync(join(out, 'site', 'sources'))) {
     const file = read(name.replace('.json', ''));
-    assert.match(file.description, /^Apps from .+ apps?, each build checked from its IPA\./, name);
+    assert.match(file.description, /^Apps from .+ apps?, builds checked from their IPAs and unchecked ones marked\./, name);
     if (name === 'ipavault.json') assert.equal(file.tintColor, undefined);
     else assert.match(file.tintColor, /^[0-9a-f]{6}$/, name);
   }

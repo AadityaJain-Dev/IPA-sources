@@ -322,7 +322,7 @@ test('an app takes the Entry\'s tint unless it is black, else the icon\'s, else 
 // ---- The Source's description and tint ---------------------------------------
 
 const emptySource = (source, options = {}) => buildSourceFile({ slug: 'x', match: [], ...source }, { apps: [] }, { config, facts: new Map(), ...options }).file;
-const ENDING = 'each build checked from its IPA. Updated daily by example.github.io from Alan’s Gigantic Repo and feeds.';
+const ENDING = 'builds checked from their IPAs and unchecked ones marked. Updated daily by example.github.io from Alan’s Gigantic Repo and feeds.';
 
 test('the description says what a Telegram Source is, how many apps it has and where they come from', () => {
   const { file, stats } = build('ipavault');
