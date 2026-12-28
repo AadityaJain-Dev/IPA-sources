@@ -57,9 +57,15 @@ Working for a contributor (a fork and a pull request)? Follow [CONTRIBUTING-AGEN
 
 - **Never open a pull request.** Do not run `gh pr create`, bind a PR, or enable auto-merge. The maintainer opens the PR.
 - **Commit and push** your work to your own branch when a task is done. Never push to `main` or the `publish` branch.
-- When a task is done, write the PR title and description to **`PR.md`** in the repo root (first line `# <title>`, then the description) and tell the maintainer. `PR.md` is gitignored: never commit it and never include it in the PR.
-- **Say what breaks for users.** `PR.md` always has a line `Breaking for users: none` or names what changes for people already using the site (see *Breaking changes* above).
-- **Keep `PR.md` short:** one line on what the change does, then a few bullets on why, what changes and what comes next. It is for the maintainer to recall later why a change was made; detail belongs in the spec or `docs/`.
+- When a task is done, write the PR title and description to **`PR.md`** in the repo root and tell the maintainer. `PR.md` is gitignored: never commit it and never include it in the PR.
+- **`PR.md` follows the [pull request template](.github/pull_request_template.md)**, so the maintainer can paste it as it is. The first line is `# <title>`; then the template's parts, in its order, without its HTML comment:
+  - *What this changes*: one line on what the change does, then a few bullets on why, what changes and what comes next.
+  - *Kind*: tick the box that applies.
+  - *Checks*: tick each check that holds. One that doesn't gets a few words on why (a new package, say, and what it saves).
+  - The feed lines only for a feed; otherwise leave that block out.
+  - `Breaking for users:` `none`, or what changes for people already using the site (see *Breaking changes* above).
+  - `Written by an agent: yes`.
+- **Keep `PR.md` short.** It is for the maintainer to recall later why a change was made; detail belongs in the spec or `docs/`.
 - **Several agents work at once.** Before starting a ticket, check the *Shared files* table in [.scratch/roadmap.md](.scratch/roadmap.md), and expect a small merge when another ticket touches the same file.
 
 ## Commands
