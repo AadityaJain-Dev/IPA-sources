@@ -4,12 +4,12 @@ import assert from 'node:assert/strict';
 import { mkdtempSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
-import { validateConfig } from '../src/config.js';
-import { runBuild } from '../src/pipeline.js';
-import { ENTRY_ARCHIVE_DIR } from '../src/entry-archive.js';
-import { factsKey, openFactsStore, FACTS_DIR } from '../src/facts-store.js';
-import { fakeFetch, fakeClock, makeIpa } from './helpers/fake-host.js';
-import { storeLines } from './helpers/facts.js';
+import { validateConfig } from '../../src/config.js';
+import { runBuild } from '../../src/pipeline.js';
+import { ENTRY_ARCHIVE_DIR } from '../../src/entry-archive.js';
+import { factsKey, openFactsStore, FACTS_DIR } from '../../src/facts-store.js';
+import { fakeFetch, fakeClock, makeIpa } from '../helpers/fake-host.js';
+import { storeLines } from '../helpers/facts.js';
 
 const DAY = 86_400_000;
 const NOW = Date.parse('2026-12-22T03:00:00Z');
@@ -60,8 +60,8 @@ const FIRST_TWO = { [url(1)]: ipa(1), [url(2)]: ipa(2) };
 
 // ---- The output before and after ---------------------------------------------
 
-const fixture = read(new URL('./fixtures/repo.json', import.meta.url));
-const SNAPSHOT = new URL('./fixtures/published.snapshot.json', import.meta.url);
+const fixture = read(new URL('../fixtures/repo.json', import.meta.url));
+const SNAPSHOT = new URL('../fixtures/published.snapshot.json', import.meta.url);
 
 function fixtureFiles() {
   const files = {};
@@ -94,7 +94,7 @@ function snapshotOf(out) {
 test('with an empty Entry archive the fixture build publishes what it did before the archive', async () => {
   const out = temp();
   await build(out, 0, fixture.apps, fixtureFiles());
-  // Written by the code before the archive. Regenerate only for an intended change: UPDATE_SNAPSHOT=1 npm test.
+  // Written by the code before the archive. Regenerate only for an intended change: UPDATE_SNAPSHOT=1 npm run test:slow.
   if (process.env.UPDATE_SNAPSHOT) writeFileSync(SNAPSHOT, `${JSON.stringify(snapshotOf(out), null, 2)}\n`);
   assert.deepEqual(JSON.parse(JSON.stringify(snapshotOf(out))), read(SNAPSHOT));
 });

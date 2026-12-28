@@ -4,12 +4,12 @@ import assert from 'node:assert/strict';
 import { mkdtempSync, readdirSync, readFileSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
-import { openFactsStore, markAndPrune, restoreArchived, readFacts, ARCHIVE_DIR, FACTS_DIR, SHARD_FILES } from '../src/facts-store.js';
-import { runBuild, runSeed } from '../src/pipeline.js';
-import { ENTRY_ARCHIVE_DIR } from '../src/entry-archive.js';
-import { validateConfig } from '../src/config.js';
-import { fakeFetch, fakeClock, makeIpa } from './helpers/fake-host.js';
-import { storeLines } from './helpers/facts.js';
+import { openFactsStore, markAndPrune, restoreArchived, readFacts, ARCHIVE_DIR, FACTS_DIR, SHARD_FILES } from '../../src/facts-store.js';
+import { runBuild, runSeed } from '../../src/pipeline.js';
+import { ENTRY_ARCHIVE_DIR } from '../../src/entry-archive.js';
+import { validateConfig } from '../../src/config.js';
+import { fakeFetch, fakeClock, makeIpa } from '../helpers/fake-host.js';
+import { storeLines } from '../helpers/facts.js';
 
 const DAY = 86_400_000;
 const NOW = Date.parse('2026-12-26T03:00:00Z');
@@ -136,7 +136,7 @@ const config = validateConfig({
   identifierPrefix: 'io.github.example.ipa-sources',
   ipaReads: { maxPerRun: 1000, concurrency: { default: 2 }, delayMs: 0, timeoutMs: 5000, maxTries: 5, pruneAfterDays: 30 },
 });
-const sourcesFile = JSON.parse(readFileSync(new URL('../sources.json', import.meta.url), 'utf8'));
+const sourcesFile = JSON.parse(readFileSync(new URL('../../sources.json', import.meta.url), 'utf8'));
 const ipa = (n) => tg('token', `${n}-App.ipa`);
 const entry = (n) => ({ name: `App ${n}`, bundleIdentifier: `com.example.app${n}`, version: '1.0', versionDate: '2026-12-01', downloadURL: ipa(n), size: 100 });
 /** The Aggregate Repo listing the first `count` apps. */

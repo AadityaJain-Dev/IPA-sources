@@ -43,7 +43,7 @@ jobs:
         run: npm ci
 
       - name: Test
-        run: npm test
+        run: npm run test:all
 
       - name: Check out the publish branch into ./publish
         run: |

@@ -88,7 +88,7 @@ The vocabulary is in [GLOSSARY.md](GLOSSARY.md). The reasons behind the big deci
 | `feeds.json` | AltStore feeds added by pull request: Source slug → feed URL, or `"private"`. Not read by the build yet ([rules](docs/design.md#feeds)) |
 | `wanted/` | Wanted Lists: GitHub repositories, Telegram channels and websites that have no feed yet. Never fetched ([format](docs/design.md#wanted-lists)) |
 | `icons/` | Saved Source pictures, `<slug>.png` or `.jpg`. The build downloads Developer Sources' GitHub avatars itself; a Source without a picture gets a generated tile. Each saved file's origin is in `sources.json` (`iconFrom`) |
-| `src/`, `test/` | Code and tests (`npm test`). The index page is in `src/page/` |
+| `src/`, `test/` | Code and tests (`npm test`; the slow ones are in `test/slow/`, `npm run test:all` runs everything). The index page is in `src/page/` |
 | `.github/workflows/publish.yml` | Daily build and publish |
 | `.github/workflows/test.yml` | Tests every pull request, read-only, without secrets |
 | `CONTRIBUTING.md`, `CONTRIBUTING-AGENTS.md`, `.github/ISSUE_TEMPLATE/` | The guides for contributors and their agents, and the issue forms |
@@ -104,7 +104,8 @@ Requires **Node.js 22 or newer** (see `.nvmrc`). The only packages are developme
 
 ```sh
 npm ci                 # install the packages from package-lock.json
-npm test               # run the tests
+npm test               # run the fast tests (about 10 seconds)
+npm run test:all       # run every test, the slow git and build tests too (about 4 minutes)
 npm run icons:check    # compare each saved Source Icon with the Source's current picture (report only)
 npm run build          # one full run: fetch, inspect up to the per-run limit, write output
 npm run seed           # read every IPA with no per-run limit (several hours); resumable, and can be split

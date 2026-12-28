@@ -4,15 +4,15 @@ import { mkdtempSync, readFileSync, readdirSync, writeFileSync, existsSync, mkdi
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { execFileSync } from 'node:child_process';
-import { validateConfig } from '../src/config.js';
-import { runBuild, runSeed, neverAttempted, ipaURLs } from '../src/pipeline.js';
-import { seedUpload, seedDownload } from '../src/seed-upload.js';
-import { readFacts } from '../src/facts-store.js';
-import { storeLines } from './helpers/facts.js';
-import { tilePNG } from '../src/icons.js';
-import { fakeFetch, fakeClock, makeIpa } from './helpers/fake-host.js';
+import { validateConfig } from '../../src/config.js';
+import { runBuild, runSeed, neverAttempted, ipaURLs } from '../../src/pipeline.js';
+import { seedUpload, seedDownload } from '../../src/seed-upload.js';
+import { readFacts } from '../../src/facts-store.js';
+import { storeLines } from '../helpers/facts.js';
+import { tilePNG } from '../../src/icons.js';
+import { fakeFetch, fakeClock, makeIpa } from '../helpers/fake-host.js';
 
-const fixtureText = readFileSync(new URL('./fixtures/repo.json', import.meta.url), 'utf8');
+const fixtureText = readFileSync(new URL('../fixtures/repo.json', import.meta.url), 'utf8');
 const fixture = JSON.parse(fixtureText);
 const config = validateConfig({
   aggregateURL: 'https://fastsign.dev/repo.json',
@@ -23,7 +23,7 @@ const config = validateConfig({
   ignoredLibraries: ['libsubstrate'],
   makers: ['ipavault'],
 });
-const sourcesFile = JSON.parse(readFileSync(new URL('../sources.json', import.meta.url), 'utf8'));
+const sourcesFile = JSON.parse(readFileSync(new URL('../../sources.json', import.meta.url), 'utf8'));
 const temp = (prefix) => mkdtempSync(join(tmpdir(), prefix));
 
 /** Serves the fixture and an IPA for every Entry, except one that 404s. */
@@ -126,7 +126,7 @@ test('the hosting config in deploy/ is copied to the publish root, next to site/
 });
 
 test('the real deploy/wrangler.jsonc serves only site/ under the Worker name ipa-sources', () => {
-  const text = readFileSync(new URL('../deploy/wrangler.jsonc', import.meta.url), 'utf8').replace(/^\s*\/\/.*$/gm, '');
+  const text = readFileSync(new URL('../../deploy/wrangler.jsonc', import.meta.url), 'utf8').replace(/^\s*\/\/.*$/gm, '');
   const wrangler = JSON.parse(text);
   assert.equal(wrangler.name, 'ipa-sources');
   assert.equal(wrangler.assets.directory, './site');

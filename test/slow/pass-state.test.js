@@ -6,10 +6,10 @@ import { existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 
 import { execFileSync } from 'node:child_process';
 import { dirname, join } from 'node:path';
 import { tmpdir } from 'node:os';
-import { STATE_FILES, MERGE_RULES, passStoreRows } from '../src/state-files.js';
-import { pullState, pushState } from '../src/backend.js';
-import { readPassStore } from '../src/pass-store.js';
-import { PASSES } from '../src/pipeline.js';
+import { STATE_FILES, MERGE_RULES, passStoreRows } from '../../src/state-files.js';
+import { pullState, pushState } from '../../src/backend.js';
+import { readPassStore } from '../../src/pass-store.js';
+import { PASSES } from '../../src/pipeline.js';
 
 const temp = () => mkdtempSync(join(tmpdir(), 'pass-state-'));
 const write = (path, text) => {

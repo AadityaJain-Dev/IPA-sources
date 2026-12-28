@@ -4,10 +4,10 @@ import assert from 'node:assert/strict';
 import { mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
-import { main } from '../src/cli.js';
-import { validateConfig } from '../src/config.js';
-import { runBuild } from '../src/pipeline.js';
-import { fakeFetch, fakeClock, makeIpa } from './helpers/fake-host.js';
+import { main } from '../../src/cli.js';
+import { validateConfig } from '../../src/config.js';
+import { runBuild } from '../../src/pipeline.js';
+import { fakeFetch, fakeClock, makeIpa } from '../helpers/fake-host.js';
 
 // `aggregateURL` is also the URL in the real config.json, which the CLI reads.
 const config = validateConfig({

@@ -3,17 +3,17 @@ import assert from 'node:assert/strict';
 import { mkdtempSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
-import { validateConfig } from '../src/config.js';
-import { runBuild } from '../src/pipeline.js';
-import { tilePNG } from '../src/icons.js';
-import { fakeFetch, fakeClock } from './helpers/fake-host.js';
+import { validateConfig } from '../../src/config.js';
+import { runBuild } from '../../src/pipeline.js';
+import { tilePNG } from '../../src/icons.js';
+import { fakeFetch, fakeClock } from '../helpers/fake-host.js';
 
 const config = validateConfig({
   aggregateURL: 'https://fastsign.dev/repo.json',
   baseURL: 'https://example.github.io/ipa-sources',
   identifierPrefix: 'io.github.example.ipa-sources',
 });
-const sourcesFile = JSON.parse(readFileSync(new URL('../sources.json', import.meta.url), 'utf8'));
+const sourcesFile = JSON.parse(readFileSync(new URL('../../sources.json', import.meta.url), 'utf8'));
 const avatarURL = (owner) => `https://github.com/${owner}.png?size=256`;
 // Any valid PNG will do as an avatar; different seeds give different bytes.
 const picture = (letter) => tilePNG(letter, letter);

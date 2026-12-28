@@ -26,7 +26,7 @@ test('test.yml can only read, and uses no secrets', () => {
 test('test.yml installs from the lock file and runs the tests on the .nvmrc version', () => {
   assert.match(workflow, /node-version-file: \.nvmrc\n/);
   assert.match(workflow, /run: npm ci\n/);
-  assert.match(workflow, /run: npm test\n/);
+  assert.match(workflow, /run: npm run test:all\n/);
 });
 
 const FOLDER = '.github/ISSUE_TEMPLATE';
