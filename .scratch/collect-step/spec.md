@@ -117,7 +117,7 @@ One file at the root of `main` (decisions 2 and 3):
 | 02 | feeds.json and the slug rules | nothing | done 2026-12-27 ([closed](../closed.md)) |
 | 03 | The Aggregate Repo as the first Collector | entry-archive/02 | done 2026-12-28 |
 | 04 | Merge by Facts key, sourceSlug, and Sources named by feeds | 02, 03 | done 2026-12-28 |
-| 05 | [Per-input failures and upstreams.json](issues/05-per-upstream-failures.md) | 04, private-state/03 | ready-for-agent |
+| 05 | Per-input failures and upstreams.json | 04, private-state/03 | done 2026-12-28 |
 | 06 | A polite fetcher shared with IPA inspection | nothing | done 2026-12-27 ([closed](../closed.md)) |
 
 ## Comments

@@ -23,6 +23,10 @@ It must work in every common **Store**: AltStore, SideStore, Feather, Ksign, Bar
 
    **Merge**: two **Entries** that two inputs list with one **Facts key** are one, never compared by raw URL. A feed's copy wins over the **Aggregate Repo**'s, and between two feeds the slug that sorts first. The URL kept is the **Aggregate Repo**'s where it lists the file: URLs with one **Facts key** differ only in a fastsign token, and its own is the newest. One input's own **Entries** are never merged, so without feeds the merge changes nothing.
 
+   **Sanity check per input**: a feed is failed for the run when its **Collector** throws, returns an error or no list, or gives fewer than `minEntryRatio` of its `count` in `upstreams.json`. A failed feed never stops the run: its **Entries** are not refreshed, so they stay published from the **Entry** archive, where they keep it in their `from`, and its record stays as it was. Its **Source** keeps the name and website published before. An answer of `notModified` (HTTP 304) is a good read that keeps the previous `count`. Only the **Aggregate Repo**'s failure stops publishing.
+
+   **Contract**: `collect(ctx)` returns one result per input, `{ input, entries, meta?, notModified?, http?, text? }` or `{ input, error }`. A feed **Collector**'s `id` is its input (`feed:<slug>`), one per feed: `ctx.state.http` is then that feed's saved `etag` and `lastModified`, and a throw fails only that feed. A `200` returns the new `http` (none forgets the old one); `notModified` lists its **Entries** from `ctx.archive` and may leave `http` out.
+
    The **Aggregate Repo**'s sanity check: stop without publishing if any of these hold:
    - the download fails
    - the JSON is invalid
@@ -633,6 +637,7 @@ wrangler.jsonc             the Worker config, copied from deploy/
   - slugs in `trust.json` that match no **Source**
   - unknown **Download Origins**
   - the **Unclassified** count
+  - inputs that failed, with the error (addresses taken out) and the last good read; a feed by its slug only
   - feeds with no **Entries** for their own **Source**, by slug
   - **Entries** of feeds no longer in `feeds.json`, per slug (now **Unclassified**)
   - **Entries** published only from the archive (listed by no input today), per **Source**, counted as the versions they add to the **Source Files**
@@ -670,6 +675,7 @@ The **Backend** is a private repository, on its `main` branch ([ADR-0005](adr/00
 - `hosts.json`: hosts unreachable from GitHub Actions, with the date of their next check
 - `avatars/`: cached **Developer Source** avatars and `avatars.json`, their download dates
 - `bridges.json`: **Source** slug → URL of a feed shared privately, edited by hand (the build does not read it yet)
+- `upstreams.json`: per input, `aggregate` or `feed:<slug>`, its last good read: `{ "lastGoodRead": "YYYY-MM-DD", "count": <Entries>, "http": { "etag"?, "lastModified"? } }`, sorted by input. Only the daily build reads and writes it
 - one store per pass, and for some a folder of files (see *Pass stores*):
   - `tweak-files.jsonl`: one record per distinct tweak `.dylib` (see *Tweak files pass*)
   - `settings-bundles.jsonl`: the setting names of each distinct **Settings Bundle** (see *Settings bundles pass*)
@@ -830,6 +836,7 @@ Two settings are kept out of it, in the environment or `.env`: `BACKEND_REPO`, w
   | `hosts.json` | `ours`: the pushing writer's copy | neither |
   | `avatars/` | `ours`, file by file | neither |
   | `bridges.json` | `theirs`: edited by hand on the remote, never committed by a push | download only |
+  | `upstreams.json` | `upstreams`: per input, the newer `lastGoodRead`; on the same day the pushing writer's | neither |
   | a pass's store | `newer`: union by key; for one both writers changed, an `ok` record wins over a failure, otherwise the newer `checkedAt` | download and upload |
   | `app-store.jsonl` | `newer`, as a pass's store: a found app (`ok`) wins over a `missing` record | download and upload |
   | a pass's folder | `follows`, file by file: with two differing copies, the one whose record in the index (naming it in `file`) `newer` would keep | download and upload |

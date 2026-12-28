@@ -9,8 +9,8 @@ const config = { aggregateURL: 'https://fastsign.dev/repo.json', minEntryRatio: 
 const context = (body, status = 200) => ({ config, fetch: async () => new Response(body, { status }) });
 
 test('collect runs each Collector and passes their Entries through in order', async () => {
-  const ctx = {};
-  const fake = (input, entries) => ({ id: input, collect: async (given) => (assert.equal(given, ctx), [{ input, entries }]) });
+  const ctx = { config };
+  const fake = (input, entries) => ({ id: input, collect: async (given) => (assert.equal(given.config, config), [{ input, entries }]) });
   const collected = await collect([fake('aggregate', [{ name: 'b' }, { name: 'a' }]), fake('feed:x', [{ name: 'c' }])], ctx);
   assert.deepEqual(collected.results.map((r) => r.input), ['aggregate', 'feed:x']);
   assert.deepEqual(collected.entries.map((e) => e.name), ['b', 'a', 'c']);
@@ -47,7 +47,7 @@ test('Entries with one Facts key are one: a feed wins over the Aggregate Repo, t
     input('feed:zeta', item('zeta copy', shared), item('zeta only', 'https://example.com/z.ipa')),
     input('aggregate', item('first', 'https://example.com/first.ipa'), item('aggregate copy', shared)),
     input('feed:alpha', item('alpha copy', shared)),
-  ], {});
+  ], { config });
   // Aggregate first, then the feeds in slug order, each in its own order.
   assert.deepEqual(entries.map((e) => e.name), ['first', 'alpha copy', 'zeta only']);
   assert.deepEqual(listings.get(shared), { from: { aggregate: 1, 'feed:alpha': 0, 'feed:zeta': 0 }, sourceSlug: 'alpha' });
@@ -56,13 +56,13 @@ test('Entries with one Facts key are one: a feed wins over the Aggregate Repo, t
 
 test('a merged Entry keeps the newest real URL, the one the Aggregate Repo gives', async () => {
   const feed = item('feed copy', token('old'));
-  const { entries } = await collect([input('aggregate', item('aggregate copy', token('new'))), input('feed:x', feed)], {});
+  const { entries } = await collect([input('aggregate', item('aggregate copy', token('new'))), input('feed:x', feed)], { config });
   assert.deepEqual(entries, [item('feed copy', token('new'))]);
   assert.equal(feed.downloadURL, token('old'), 'the input is not changed');
 });
 
 test('one input\'s own Entries are never merged, and those without a URL all stay', async () => {
   const url = 'https://example.com/a.ipa';
-  const { entries } = await collect([input('aggregate', item('a', url), item('b', url), { name: 'no url' }, { name: 'no url 2' })], {});
+  const { entries } = await collect([input('aggregate', item('a', url), item('b', url), { name: 'no url' }, { name: 'no url 2' })], { config });
   assert.deepEqual(entries.map((e) => e.name), ['a', 'b', 'no url', 'no url 2']);
 });

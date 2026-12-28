@@ -4,7 +4,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync, readdirSync, statSy
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { aggregateCollector, cleanAggregate, includedEntries } from './aggregate.js';
-import { collect } from './collect.js';
+import { collect, readUpstreams, writeUpstreams, UPSTREAMS_FILE } from './collect.js';
 import { publishIcons } from './icons.js';
 import { refreshAvatars, AVATARS_DIR } from './avatars.js';
 import { loadTrust } from './trust.js';
@@ -225,7 +225,8 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
   const previousIndex = existsSync(previousIndexPath) ? JSON.parse(readFileSync(previousIndexPath, 'utf8')) : null;
   const previousEntryCount = previousIndex?.aggregate?.entries ?? null;
   const hosts = openHostState(stateDir, recheckHosts);
-  const collected = await collect(collectors ?? [aggregateCollector({ previousEntryCount })], collectContext({ stateDir, config, fetch, hostState: hosts.hostState, clock, log, aggregateFile }));
+  const upstreamsPath = join(stateDir, UPSTREAMS_FILE);
+  const collected = await collect(collectors ?? [aggregateCollector({ previousEntryCount })], collectContext({ stateDir, config, fetch, hostState: hosts.hostState, clock, log, aggregateFile }), { saved: readUpstreams(upstreamsPath), date: now().toISOString().slice(0, 10) });
   // index.json and the report count what repo.json itself holds.
   const entryCount = collected.results.find((result) => result.input === 'aggregate')?.entries.length ?? 0;
   if (saveAggregate) saveRawAggregate(saveAggregate, collected.results);
@@ -240,7 +241,9 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
   // 3. The Entry archive: every Entry ever listed is kept, and today's ones join it as they came. Today's go on in
   // repo.json's order and the ones no input lists any more after them, so ties between builds resolve as before.
   const entryArchive = openArchive(join(stateDir, ENTRY_ARCHIVE_DIR));
-  const unlisted = entryArchive.recordListing(collected.entries, { date: now(), listings: collected.listings });
+  const unlisted = entryArchive.recordListing(collected.entries, { date: now(), listings: collected.listings, unread: collected.failed.map((f) => f.input) });
+  // Saved with the archive, so that a good read is never recorded without its Entries.
+  writeUpstreams(upstreamsPath, collected.upstreams);
   // Both are cleaned with today's rules, and lose the excluded origins.
   const listed = cleanAggregate({ apps: collected.entries }, config).apps;
   const archiveOnly = cleanAggregate({ apps: unlisted }, config).apps;
@@ -278,7 +281,11 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
   const sourceSlugOf = (entry) => entryArchive.lines.get(factsKey(entry.downloadURL ?? entry.versions?.[0]?.downloadURL))?.sourceSlug;
   const { bySlug, unknownOrigins, unknownFeeds, developers } = classifyEntries([...listed, ...kept], sources, { knownDevelopers, sourceSlugOf, feedSlugs: new Set(feeds.map((feed) => feed.slug)) });
   const publishedNames = new Map((previousIndex?.sources ?? []).map((s) => [s.slug, s.name]));
-  const fed = feedSources(feeds, sources, { results: collected.results, previousNames: publishedNames });
+  // A feed that failed, or answered 304, gives no `meta`: its Source keeps the website published before.
+  const previousWebsites = new Map(feeds.map(({ slug }) => [slug, join(site, 'sources', `${slug}.json`)])
+    .filter(([slug, path]) => publishedNames.has(slug) && existsSync(path))
+    .map(([slug, path]) => [slug, JSON.parse(readFileSync(path, 'utf8')).website]));
+  const fed = feedSources(feeds, sources, { results: collected.results, previousNames: publishedNames, previousWebsites });
 
   // 5. Variants and Source Files. The site lives in `site/`; copies left at the root by older builds go.
   for (const name of LEGACY_SITE_FILES) rmSync(join(out, name), { recursive: true, force: true });
@@ -342,6 +349,7 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
     unclassified: bySlug.get('unclassified')?.length ?? 0,
     fromArchive,
     emptyFeeds,
+    failedInputs: collected.failed,
     unknownFeeds: [...unknownFeeds],
     developerSources: {
       total: developers.size,

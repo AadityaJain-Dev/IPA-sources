@@ -92,8 +92,13 @@ export function openArchive(path) {
   endLastLines(path);
   const lines = readArchive(path);
   /** Puts one listing of an Entry into `lines`; returns its Facts key. */
-  const note = (entry, { input, position, date, sourceSlug, from = { [input]: position } }) => {
+  const note = (entry, { input, position, date, sourceSlug, from = { [input]: position } }, unread = []) => {
     const key = factsKey(urlOf(entry));
+    // An input that failed today says nothing about what it lists, so it stays in `from`.
+    for (const name of unread) {
+      const kept = lines.get(key)?.from[name];
+      if (kept !== undefined) from = { [name]: kept, ...from };
+    }
     const day = new Date(date).toISOString().slice(0, 10);
     // Set only when the line is new: an Entry never moves to a feed's Source later.
     addLine(lines, { key, entry, firstSeen: day, lastSeen: day, from, ...(sourceSlug !== undefined && !lines.has(key) && { sourceSlug }) });
@@ -119,13 +124,14 @@ export function openArchive(path) {
      * that of two Entries with one download URL the archive keeps the one that wins a tie today. Writes each file once,
      * compacted, and returns the Entries of the lines this listing does not hold, in Facts key order. For a list merged
      * from several inputs, `listings` (src/collect.js) gives each key's `from` and `sourceSlug` instead of `input`.
+     * `unread` names the inputs that failed: a line that another input lists keeps them in its `from`.
      */
-    recordListing(entries, { input, date, listings }) {
+    recordListing(entries, { input, date, listings, unread }) {
       const listed = new Set();
       entries.forEach((entry, position) => {
         if (!hasURL(entry)) return;
         const key = factsKey(urlOf(entry));
-        if (!listed.has(key)) listed.add(note(entry, { input, position, date, ...listings?.get(key) }));
+        if (!listed.has(key)) listed.add(note(entry, { input, position, date, ...listings?.get(key) }, unread));
       });
       compact();
       return unlistedEntries(lines, entries);
