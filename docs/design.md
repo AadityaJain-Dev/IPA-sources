@@ -103,6 +103,8 @@ Contributors add an AltStore-format feed with one line in **`feeds.json`** on `m
 }
 ```
 
+The feeds listed, all added 2026-12-28: `apptesters-ipa-repo` (AppTesters), `cypwn-ipa-library` (CyPwn), `itorrent-source` (iTorrent, whose builds all land in the `github-xitrix` **Source**) and `neoncat-og-trollstore-ipas` (Neoncat-OG).
+
 - An object of **Source** slug → value, sorted by slug in plain character order (`-` before digits, digits before letters). It starts as `{}`.
 - A value is an HTTPS feed URL, or `"private"` when the URL is kept in `bridges.json` in the **Backend**, under the same slug (see *The state, in the Backend*). A private URL never appears in this repository, the report, logs or `index.json`.
 - A slug that `sources.json` already has means "this feed is read for that **Source**". A **Source** the **Aggregate Repo** already carries keeps its existing slug.

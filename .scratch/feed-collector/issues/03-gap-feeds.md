@@ -1,6 +1,6 @@
 # 03: Measure, then add the four feeds with gaps
 
-Status: ready-for-agent
+Status: done
 Blocked by: 02
 
 Spec: [../spec.md](../spec.md), *Which feeds*
@@ -37,3 +37,9 @@ Spec: [../spec.md](../spec.md), *Which feeds*
 ### 2026-12-28: `%40` fixed in `parseFeed`; dates still differ
 
 `parseFeed` now turns `%40` into `@` in GitHub release links. Measured before the fix: 10,824 of AppTesters' 11,100 URLs match `repo.json` that way, 276 are only in the feed. The feed's copy wins, so adding it changes the date (by a day or more) on 478 paired builds and the name on 11. Check those in this step's trial build.
+
+### 2026-12-28: four feeds added
+
+AppTesters, CyPwn, Neoncat-OG and iTorrent are in `feeds.json`. `--budget 0` trial builds from one state: 338 new IPA URLs (328 on github.com, 10 on ipa.cypwn.xyz), under the 1,000 limit. 150 builds are added and no **Facts key** moves to another **Source**. One Neoncat-OG build is replaced by the feed (ApolloPatcher 1.15.11: the 0.0.6 file gives way to 0.0.9, same version and build number). Dates change on 742 builds and names on 110; the maintainer accepted this.
+
+driftywinds is left out: `source:check` refuses a new slug because 3 of its 4 Entries are in the `ramramzz` **Source**, and under that slug its one new app (Elgato Stream Deck Mobile) would be published there for good. The maintainer decides in step 05.

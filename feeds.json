@@ -1,1 +1,6 @@
-{}
+{
+  "apptesters-ipa-repo": "https://repository.apptesters.org/",
+  "cypwn-ipa-library": "https://ipa.cypwn.xyz/cypwn.json",
+  "itorrent-source": "https://xitrix.github.io/iTorrent/AltStore.json",
+  "neoncat-og-trollstore-ipas": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/apps_altstore.json"
+}
