@@ -77,6 +77,12 @@ export function readArchive(path) {
   return lines;
 }
 
+/** The Entries of the lines in `lines` whose Facts key none of `entries` has, in Facts key order. */
+export function unlistedEntries(lines, entries) {
+  const listed = new Set(entries.filter(hasURL).map((entry) => factsKey(urlOf(entry))));
+  return [...lines.keys()].filter((key) => !listed.has(key)).sort().map((key) => lines.get(key).entry);
+}
+
 /**
  * Opens the archive folder `path`: `lines` is a Map by Facts key, `add` records that an input listed an Entry on a
  * day and appends the line immediately, `compact` rewrites the files whose lines changed, sorted by Facts key.
@@ -122,7 +128,7 @@ export function openArchive(path) {
         if (!listed.has(key)) listed.add(note(entry, { input, position, date, ...listings?.get(key) }));
       });
       compact();
-      return [...lines.keys()].filter((key) => !listed.has(key)).sort().map((key) => lines.get(key).entry);
+      return unlistedEntries(lines, entries);
     },
     compact,
   };

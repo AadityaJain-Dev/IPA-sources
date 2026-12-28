@@ -5,8 +5,8 @@ import { mkdtempSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { validateConfig } from '../../src/config.js';
-import { runBuild } from '../../src/pipeline.js';
-import { ENTRY_ARCHIVE_DIR } from '../../src/entry-archive.js';
+import { runBuild, runSeed } from '../../src/pipeline.js';
+import { openArchive, ENTRY_ARCHIVE_DIR } from '../../src/entry-archive.js';
 import { factsKey, openFactsStore, FACTS_DIR } from '../../src/facts-store.js';
 import { fakeFetch, fakeClock, makeIpa } from '../helpers/fake-host.js';
 import { storeLines } from '../helpers/facts.js';
@@ -241,4 +241,23 @@ test('the values the IPA corrected are counted over the archived Entries', async
   const later = await build(out, 1, [entry(2)], FIRST_TWO);
   assert.equal(later.run.corrections.size, first.run.corrections.size);
   assert.equal(later.run.corrections.size, 2);
+});
+
+// ---- The seed ------------------------------------------------------------------
+
+test('seed: inspects an archive-only Entry today\'s inputs no longer list, but none of an excluded origin', async () => {
+  const stateDir = temp();
+  const excluded = 'https://excluded.example/app9.ipa';
+  const archive = openArchive(join(stateDir, ENTRY_ARCHIVE_DIR));
+  archive.add(entry(2), { input: 'aggregate', position: 0, date: NOW - DAY });
+  archive.add(entry(9, { downloadURL: excluded }), { input: 'aggregate', position: 1, date: NOW - DAY });
+  const before = storeLines(join(stateDir, ENTRY_ARCHIVE_DIR)).sort();
+  const fetch = fakeFetch({ [config.aggregateURL]: () => new Response(JSON.stringify({ name: 'Test', apps: [entry(1)] }), { status: 200 }), ...FIRST_TWO });
+  const summary = await runSeed({ config: { ...config, excludedOrigins: ['host:excluded.example'] }, stateDir, fetch, clock: fakeClock(NOW) });
+  assert.equal(summary.ok, 2);
+  assert.equal(summary.totals.urls, 2);
+  const read = new Map(storeLines(join(stateDir, FACTS_DIR)).map((line) => JSON.parse(line)).map((r) => [r.url, r.bundleID]));
+  assert.deepEqual([...read.keys()].sort(), [url(1), url(2)]);
+  assert.equal(read.get(url(2)), 'com.example.app2');
+  assert.deepEqual(storeLines(join(stateDir, ENTRY_ARCHIVE_DIR)).sort(), before, 'the seed only reads the archive');
 });
