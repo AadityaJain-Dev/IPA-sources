@@ -26,16 +26,24 @@ It must work in every common **Store**: AltStore, SideStore, Feather, Ksign, Bar
    - `apps` is missing
    - the **Entry** count is below `minEntryRatio` (0.5) of the previous run's count, taken from the published `index.json`
 
-   Yesterday's published files then stay live.
-3. **Clean** each **Entry**:
+   Yesterday's published files then stay live. The check is on what `repo.json` itself holds, not on the **Entry** archive, and `index.json`'s **Aggregate Repo** count stays that of `repo.json`.
+3. **Keep** every listed **Entry** in the **Entry** archive (`entry-archive/` in the state folder; format under *Code and tests*), as it came, with `from: { "aggregate": <its position in repo.json> }`. Of two **Entries** with one **Facts key** (a few share a download URL), the first is kept. An **Entry** the **Aggregate Repo** no longer lists therefore stays known (see *What is published* below).
+4. **Clean** each **Entry**, today's and the ones only the archive has alike, so a changed rule applies to old lines too:
    - Drop the aggregator's appended promo line (`stripDescriptionPatterns` in `config.json`). Today that is the "Get pinged … discord.gg/mnJjP5qJRC" trailer, on 16,117 of 16,118 **Entries**. Each **Source**'s own text stays.
    - Drop the top-level `news` (a cert-seller ad).
    - Drop **Entries** whose **Download Origin** is in `excludedOrigins` (see *Sources*).
-4. **Classify** each **Entry** into a **Source** by its **Download Origin** (see *Sources*).
-5. **Inspect IPAs** that have no saved facts yet, within this run's budget, then run the **passes** over what they hold (see *IPA inspection*).
-6. **Group** each **Source**'s **Entries** into **Apps** (by real bundle ID), then into **Variants** (by **Fingerprint**), and give each **Variant** its **Variant ID** (see *Variants*).
-7. **Build** each **Source File** (see *Source File format*), plus `index.json`, `index.html` and the run report.
-8. **Save** the state to the **Backend**, then **publish** to the `publish` branch: commit only if something changed, keeping history.
+5. **Inspect IPAs** that have no saved facts yet, within this run's budget, then run the **passes** over what they hold (see *IPA inspection*). This covers every **Entry** the build knows: today's, and every archived one not from an excluded origin, `unreadable` ones included.
+6. **Classify** each published **Entry** into a **Source** by its **Download Origin** (see *Sources*). The classification is not stored, so a new rule can move an archived **Entry** too.
+7. **Group** each **Source**'s **Entries** into **Apps** (by real bundle ID), then into **Variants** (by **Fingerprint**), and give each **Variant** its **Variant ID** (see *Variants*).
+8. **Build** each **Source File** (see *Source File format*), plus `index.json`, `index.html` and the run report.
+9. **Save** the state to the **Backend**, then **publish** to the `publish` branch: commit only if something changed, keeping history.
+
+**What is published**, none of it from an excluded origin:
+
+- every **Entry** `repo.json` lists today, whatever its IPA's state (an `unreadable` one carries a warning, see *Facts Summary*)
+- every archived **Entry** that is no longer listed, while its IPA is not `unreadable` in the facts store. A build therefore stays in its **Source File** for as long as its IPA can still be downloaded, even when the **Aggregate Repo** drops it or disappears. A good weekly recheck brings an `unreadable` one back.
+
+The listed **Entries** go to cleaning, classification and grouping first, in `repo.json`'s order, then the archive-only ones in **Facts key** order, so ties between builds resolve as they would without the archive.
 
 ## Sources
 
@@ -191,7 +199,7 @@ Every record carries `factsVersion`, the **Facts version** it was written with; 
 
 The store is a folder, `ipa-facts/` in the state folder, of 16 files, `0.jsonl` … `f.jsonl`, one JSON record per line, so that no file nears GitHub's 100 MiB limit as the records grow. A record goes to the file named by the first hex digit of the SHA-1 of its **Facts key**, so the files stay even whatever the URLs look like. Every file is read; compacting rewrites only the files whose content changes, so one changed record rewrites one file.
 
-**The facts archive.** A record no published **Entry** points to is moved, not deleted (see *Failure handling*): what took hours to read stays, with the day it went missing, for a returning IPA and for later statistics. The archive is a second folder of the same shape, `ipa-facts-archive/`, written by the same code. It is split because it only ever grows: at about 1.7 kB a record, one file would reach GitHub's 100 MiB limit at about 60,000 records, and one large **Source** changing its URLs could archive 10,000 at once.
+**The facts archive.** A record no known **Entry** points to is moved, not deleted (see *Failure handling*): what took hours to read stays, with the day it went missing, for a returning IPA and for later statistics. The archive is a second folder of the same shape, `ipa-facts-archive/`, written by the same code. It is split because it only ever grows: at about 1.7 kB a record, one file would reach GitHub's 100 MiB limit at about 60,000 records, and one large **Source** changing its URLs could archive 10,000 at once.
 
 A move writes the copy before it removes the original (archiving: archive, then store; coming back: store, then archive), so a run stopped half way leaves the record in one of them or in both. A record in both becomes one again, the better of the two (an `ok` record wins, then the higher **Facts version**, then the newer attempt).
 
@@ -326,8 +334,8 @@ The pass `extensionTypes` (`extension-pass.js`, store `extension-types.json`) re
 | One file is broken (404, not a zip, no Info.plist) | Record `failed` with the reason and the try count. Retry after 1, then 2 days. After `ipaReads.maxTries` (3) mark it `unreadable` and recheck it every `ipaReads.recheckAfterDays` (7) days, forever; a failed recheck stays `unreadable`, a good one makes it `ok`. That **Entry** stays unverified meanwhile and is listed in the report. |
 | An upgrade fails (the URL already has an `ok` record below the current **Facts version**) | A failure never replaces facts that exist: the old record stays as it is, with no try count, and the next `seed` tries again. A read that succeeds but no longer gets the bundle ID the old record has (a damaged or unchecked IPA) counts as failed too. The seed report lists these with their reasons. A host in trouble is handled as above. |
 | Ctrl+C or sleep | First Ctrl+C: finish in-flight reads, save, exit. Second Ctrl+C: exit at once. |
-| No published **Entry** points to a record's IPA any more | The record is kept, with `missingSince` set to the day the build first found it missing; if the IPA comes back the field is removed. After `ipaReads.pruneAfterDays` (30) days missing, the build moves the record to the facts archive (see *Facts store files*). Published means every **Entry** the build publishes, whatever it came from: today the **Aggregate Repo**'s. Only the daily build marks and archives, after the sanity check passed (never `seed`), and only records that change are rewritten. A short outage of one upstream feed therefore costs nothing. |
-| An archived IPA is published again | `build` and `seed` move its record back to the facts store before they choose what to read, so it is not downloaded again. |
+| No known **Entry** points to a record's IPA any more | The record is kept, with `missingSince` set to the day the build first found it missing; if the IPA comes back the field is removed. After `ipaReads.pruneAfterDays` (30) days missing, the build moves the record to the facts archive (see *Facts store files*). Known means every **Entry** listed today or kept in the **Entry** archive, except those from an excluded origin. `unreadable` ones count too, so their records are never pruned and then read again as new. Since a listed **Entry** stays in the **Entry** archive, records go missing only when an origin is excluded, or for **Entries** that left before the archive kept them. Only the daily build marks and archives, after the sanity check passed (never `seed`), and only records that change are rewritten. A short outage of one upstream feed therefore costs nothing. |
+| An IPA with an archived record is known again | `build` and `seed` move its record back to the facts store before they choose what to read, so it is not downloaded again. |
 | Crash mid-write | During a run the facts store is append-only: one JSON line per result, written right away to its file. An unparseable last line is ignored on the next start. At the end of each run (and in `seed:upload`) it is compacted: the latest record per URL is kept and each file's lines are sorted by URL, so git stores only small daily differences. |
 
 Re-running the same command resumes: URLs already `ok`, and `unreadable` ones not yet due for their weekly recheck, are skipped. The one exception is that `seed` reads `ok` records below the current **Facts version** again. Work order: never-tried URLs, then due retries, then upgrades (`seed` only), then due rechecks. A live progress line shows: done / total · failed · paused hosts · estimated time left, under "IPA reads" or the pass's name, followed by the part in a split seed (`IPA reads (part 1 of 2)`).
@@ -411,7 +419,7 @@ A **Fingerprint** is written as the sorted library names joined by `+` (or `none
 
 ### Versions inside a Variant
 
-- Sorted newest first by `versionDate`; ties keep the **Aggregate Repo**'s order. Every **Store** treats the first version as the latest.
+- Sorted newest first by `versionDate`; ties keep the order of *What is published*: `repo.json`'s, and an **Entry** only the archive has loses to a listed one. Every **Store** treats the first version as the latest.
 - When a version repeats (same `version` and `buildVersion`), only the first after sorting is kept. AltStore rejects a source with duplicate versions inside one app.
 
 ## Source File format
@@ -548,11 +556,12 @@ wrangler.jsonc             the Worker config, copied from deploy/
   - slugs in `trust.json` that match no **Source**
   - unknown **Download Origins**
   - the **Unclassified** count
+  - **Entries** published only from the archive (listed by no input today), per **Source**, counted as the versions they add to the **Source Files**
   - the number of **Developer Sources**, and the ones new this run
   - IPAs failed or unreadable, retries and weekly rechecks due or waiting
   - one line per pass, counts only: read, ok, failed, unreadable, left for later runs, waiting for a retry, held back, not read
   - IPAs never tried before this run, by host, with a warning when they are more than 3% of all IPA URLs (a host that changes its URLs, like the fastsign token, shows up here first)
-  - facts records newly missing from the **Aggregate Repo**, back (and how many of those came from the archive), and archived after 30 days
+  - facts records newly without a known **Entry**, back (and how many of those came from the facts archive), and archived after 30 days
   - unreachable hosts and their next check
   - values corrected by the IPA (min iOS, size, bundle ID, version)
   - unknown libraries
@@ -574,9 +583,9 @@ wrangler.jsonc             the Worker config, copied from deploy/
 The **Backend** is a private repository, on its `main` branch ([ADR-0005](adr/0005-private-state-public-code.md)). Its `owner/name` is the repository secret `BACKEND_REPO` and is never written into code, config or docs. Its root is the state folder. It holds the files of the state-file list (see *Code and tests*):
 
 - `ipa-facts/`: the facts store, 16 files of one line per download URL (see *Facts store files*)
-- `ipa-facts-archive/`: the facts archive, records no published **Entry** points to, in the same 16 files
+- `ipa-facts-archive/`: the facts archive, records no known **Entry** points to, in the same 16 files
 - `variants.json`: the **Variant** registry
-- `entry-archive/`: the **Entry** archive, every **Entry** ever collected, in 16 files (not the facts archive above; see *Code and tests*). Nothing writes it yet
+- `entry-archive/`: the **Entry** archive, every **Entry** ever collected, in 16 files (not the facts archive above; its line format is under *Code and tests*). The daily build writes it and publishes from it; the seed commands do not use it yet
 - `hosts.json`: hosts unreachable from GitHub Actions, with the date of their next check
 - `avatars/`: cached **Developer Source** avatars and `avatars.json`, their download dates
 - `bridges.json`: **Source** slug → URL of a feed shared privately, edited by hand (the build does not read it yet)
@@ -693,10 +702,11 @@ Two settings are kept out of it, in the environment or `.env`: `BACKEND_REPO`, w
     - `skipped`: `[{ reason, count }]`, for versions without an HTTPS `downloadURL`, apps or versions that are not objects, and versions over the limit. A reason never quotes the feed
     - a document that is not a feed (not JSON, no `apps` list, over 40 MB) throws `FeedError`, whose message never quotes it, so a private feed's URL cannot reach a log
     - a feed is untrusted data: only the AltStore fields used to build a **Source File** are copied, each with its type checked (`appPermissions`, `marketplaceID` and ESign's own fields are not), links must be http(s), at most 50,000 **Entries** and 50 screenshots a list are kept, names and subtitles are cut at 512 characters and descriptions at 20,000, and an over-long bundle ID, version, date or URL is left out
-  - **Entry** archive (`entry-archive.js`, not yet used by the pipeline): keeps every **Entry** ever collected, so a build can stay published after its **Entry** disappears upstream. It is not the facts archive, which keeps IPA facts records.
+  - **Entry** archive (`entry-archive.js`): keeps every **Entry** ever collected, so a build can stay published after its **Entry** disappears upstream (see *Pipeline*). It is not the facts archive, which keeps IPA facts records.
     - It is the folder `entry-archive/` in the state folder: one JSON line per **Facts key**, in 16 files named as the facts store's are (see *Facts store files*). One file would be about 24 MB for the 16,149 download URLs of 2026-12-22 and grow with every new build, past GitHub's 50 MiB warning in about two years.
     - A line is `{ key, entry, firstSeen, lastSeen, from, sourceSlug? }`: the raw **Entry** as collected, with the newest real download URL; the days it was first and last listed; each input that listed it on `lastSeen` (`aggregate`, `feed:<slug>`) with its position in that input's list; and `sourceSlug`, kept from the first line that has one. An **Entry** without a download URL has no **Facts key** and is not kept.
     - `add` appends the line at once, so a crash loses at most one line, and an unparseable last line is ignored. `compact` keeps one line per key, sorted by key, and rewrites only the files that changed. Nothing is ever removed.
+    - `recordListing`, which the build uses, takes a whole input's list at once, keeps the first **Entry** of each key, writes each file once (compacted) and returns the **Entries** the list does not hold, in **Facts key** order.
     - `mergeArchives` is the union of two copies. Per key the newer `lastSeen` wins with its `entry` and `from`; on the same day `from` holds the inputs of both and the second copy's `entry` wins. `firstSeen` is the earlier one, and `sourceSlug` comes from the earlier line (the first copy's on the same day).
   - **Fingerprint**
   - **Variant** grouping and **Variant ID** registry
@@ -748,8 +758,9 @@ Two settings are kept out of it, in the environment or `.env`: `BACKEND_REPO`, w
   - the settings bundles pass: which builds and bundles count (the SDK bundle included), the keys, child panes and their caps, and a changed or broken file
   - resume after a partial facts store
   - the facts store's 16 files, and the move from the old single file
-  - archiving records no published **Entry** points to, and taking them back
+  - archiving records no known **Entry** points to, and taking them back
   - the **Entry** archive: one line per **Facts key**, damaged lines, and merging two copies
+  - a build publishing, reading and pruning from the **Entry** archive, with a snapshot of the fixture build's **Source Files** (`test/fixtures/published.snapshot.json`, without the **Facts Summary**)
   - host backoff and the offline stop
   - the passes: which keys and from which IPA, budgets, retries, resume, a `.json` journal, and merging two copies of a store and its folder
   - the polite fetcher: redirects, size and HTTPS limits, a pause shared with IPA inspection, and a `label` keeping the URL out of logs and errors

@@ -38,7 +38,8 @@ function network() {
 
 const build = (options) => runBuild({ config, sourcesFile, fetch: network(), clock: fakeClock(), ...options });
 
-const STATE_FILES = ['app-icons.json', 'avatars/avatars.json', 'avatars/github-utmapp.png', 'extension-types.json', 'hosts.json', ...[...'0123456789abcdef'].map((digit) => `ipa-facts/${digit}.jsonl`), 'settings-bundles.jsonl', 'tweak-files.jsonl', 'variants.json'];
+const sharded = (folder) => [...'0123456789abcdef'].map((digit) => `${folder}/${digit}.jsonl`);
+const STATE_FILES = ['app-icons.json', 'avatars/avatars.json', 'avatars/github-utmapp.png', ...sharded('entry-archive'), 'extension-types.json', 'hosts.json', ...sharded('ipa-facts'), 'settings-bundles.jsonl', 'tweak-files.jsonl', 'variants.json'];
 
 /** Every file under `dir`, as sorted paths relative to it. */
 const files = (dir) => readdirSync(dir, { recursive: true, withFileTypes: true })

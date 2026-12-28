@@ -1,4 +1,5 @@
-// The whole run, used by the CLI: fetch → clean → classify → inspect IPAs → Variants → Source Files → index and report.
+// The whole run, used by the CLI: fetch → keep in the Entry archive → clean → inspect IPAs → classify → Variants → Source Files →
+// index and report.
 import { existsSync, mkdirSync, readFileSync, writeFileSync, readdirSync, statSync, rmSync, copyFileSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -7,6 +8,7 @@ import { publishIcons } from './icons.js';
 import { refreshAvatars, AVATARS_DIR } from './avatars.js';
 import { loadTrust } from './trust.js';
 import { loadSources, classifyEntries, orderedSources } from './sources.js';
+import { openArchive, ENTRY_ARCHIVE_DIR } from './entry-archive.js';
 import { openFactsStore, markAndPrune, restoreArchived, factsVersionOf, STATUS, FACTS_VERSION, FACTS_DIR, ARCHIVE_DIR } from './facts-store.js';
 import { createIpaReader } from './ipa-reader.js';
 import { inspect, realClock, hostKey } from './inspector.js';
@@ -19,7 +21,7 @@ import { appIconsPass, openAppIcons } from './icon-pass.js';
 import { readPassStore } from './pass-store.js';
 import { loadHostState, saveHostState, internetCheck, HOSTS_FILE } from './host-state.js';
 import { loadRegistry, saveRegistry, groupVariants, validateOverrides, resolveEntry } from './variants.js';
-import { buildSourceFile } from './source-file.js';
+import { buildSourceFile, cleanURL } from './source-file.js';
 import { buildIndex, renderReport } from './site.js';
 import { writePage } from './page/write.js';
 import { inPart, partName } from './seed-part.js';
@@ -202,7 +204,6 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
     mkdirSync(dirname(resolve(saveAggregate)), { recursive: true });
     writeFileSync(saveAggregate, text);
   }
-  const aggregate = cleanAggregate(data, config);
 
   // 2. Sources.
   const sources = loadSources(sourcesFile);
@@ -210,26 +211,39 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
   const overrides = validateOverrides(sources.variantOverrides);
   // Developer Sources published before are kept, so their Source Files never vanish.
   const knownDevelopers = (previousIndex?.sources ?? []).filter((s) => s.kind === 'developer');
-  const { bySlug, unknownOrigins, developers } = classifyEntries(aggregate.apps, sources, { knownDevelopers });
 
-  // 3. IPA facts, within the per-run budget.
+  // 3. The Entry archive: every Entry ever listed is kept, and today's ones join it as they came. Today's go on in
+  // repo.json's order and the ones no input lists any more after them, so ties between builds resolve as before.
+  const entryArchive = openArchive(join(stateDir, ENTRY_ARCHIVE_DIR));
+  const unlisted = entryArchive.recordListing(data.apps, { input: 'aggregate', date: now() });
+  // Both are cleaned with today's rules, and lose the excluded origins.
+  const listed = cleanAggregate(data, config).apps;
+  const archiveOnly = cleanAggregate({ apps: unlisted }, config).apps;
+  const known = [...listed, ...archiveOnly];
+
+  // 4. IPA facts, within the per-run budget.
   const store = openFactsStore(join(stateDir, FACTS_DIR), { log });
-  const archive = openFactsStore(join(stateDir, ARCHIVE_DIR), { log });
-  // The download URL of every Entry this build publishes: a new input of Entries is added here.
-  const publishedURLs = ipaURLs(aggregate.apps);
+  const factsArchive = openFactsStore(join(stateDir, ARCHIVE_DIR), { log });
+  // The download URL of every Entry the build knows, unreadable ones included: their records are read and kept.
+  const knownURLs = ipaURLs(known);
   // Before the reads, so that an IPA listed again is not downloaded again.
-  const restored = restoreArchived(store, archive, publishedURLs);
+  const restored = restoreArchived(store, factsArchive, knownURLs);
   const readIpa = createIpaReader({ fetch, userAgent: config.ipaReads.userAgent, timeoutMs: config.ipaReads.timeoutMs, signal: hardSignal });
-  const inspection = await inspectAndRunPasses(publishedURLs, { stateDir, config, fetch, recheckHosts, store, readIpa, passes, budget, factsVersion, stopSignal, clock, log, onProgress });
+  const inspection = await inspectAndRunPasses(knownURLs, { stateDir, config, fetch, recheckHosts, store, readIpa, passes, budget, factsVersion, stopSignal, clock, log, onProgress });
   if (inspection.stoppedReason === 'interrupted') {
     return { interrupted: true, inspection };
   }
-  // Records no published Entry points to are marked, then archived after config.ipaReads.pruneAfterDays.
+  // Records no known Entry points to are marked, then archived after config.ipaReads.pruneAfterDays.
   const { pruneAfterDays } = config.ipaReads;
-  const pruned = { ...markAndPrune(store.facts, publishedURLs, { now: now().getTime(), pruneAfterDays, archive }), restored, pruneAfterDays };
+  const pruned = { ...markAndPrune(store.facts, knownURLs, { now: now().getTime(), pruneAfterDays, archive: factsArchive }), restored, pruneAfterDays };
   store.compact();
 
-  // 4. Variants and Source Files. The site lives in `site/`; copies left at the root by older builds go.
+  // What is published: every listed Entry, and each one only the archive has while its IPA is not unreadable.
+  const kept = archiveOnly.filter((entry) => resolveEntry(entry, store.facts).status !== STATUS.UNREADABLE);
+  const keptURLs = new Set(kept.map((entry) => cleanURL(entry.downloadURL ?? entry.versions?.[0]?.downloadURL)));
+  const { bySlug, unknownOrigins, developers } = classifyEntries([...listed, ...kept], sources, { knownDevelopers });
+
+  // 5. Variants and Source Files. The site lives in `site/`; copies left at the root by older builds go.
   for (const name of LEGACY_SITE_FILES) rmSync(join(out, name), { recursive: true, force: true });
   // Rebuilt from nothing, so a Source removed from sources.json stops being published.
   rmSync(join(site, 'sources'), { recursive: true, force: true });
@@ -246,6 +260,7 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
   const unknownLibraries = new Set();
   const dropped = [];
   const publishedApps = [];
+  const fromArchive = [];
   for (const source of orderedSources(sources, developers)) {
     const { slug } = source;
     const entries = bySlug.get(slug) ?? [];
@@ -255,6 +270,8 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
     const { file, stats, dropped: left, ownIcons, published } = buildSourceFile(source, grouped, { config, facts: store.facts, iconURL: icons.get(slug)?.url, appIcon: appIcons.urlFor, passStores });
     appIcons.publish(ownIcons);
     ownIconApps += ownIcons.length;
+    const archived = file.apps.flatMap((app) => app.versions).filter((version) => keptURLs.has(version.downloadURL)).length;
+    if (archived > 0) fromArchive.push({ slug, count: archived });
     publishedApps.push(...published.map((app) => ({ ...app, source: slug })));
     dropped.push(...left.map((d) => ({ ...d, source: slug })));
     writeJSON(join(site, 'sources', `${slug}.json`), file);
@@ -262,7 +279,7 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
   }
   saveRegistry(registryPath, registry);
 
-  // 5. index.json, index.html and the report.
+  // 6. index.json, index.html and the report.
   const generatedAt = now().toISOString();
   const index = buildIndex({ generatedAt, entryCount, sources: records });
   writeJSON(join(site, 'index.json'), index);
@@ -277,13 +294,14 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
     ownIcons: ownIconApps,
     sharedBundleIDs: countSharedBundleIDs(publishedApps),
     unclassified: bySlug.get('unclassified')?.length ?? 0,
+    fromArchive,
     developerSources: {
       total: developers.size,
       added: [...developers.values()].filter((d) => !knownDevelopers.some((k) => k.slug === d.slug)).map((d) => d.name).sort((a, b) => a.localeCompare(b)),
     },
     inspection,
     pruned,
-    corrections: countCorrections(aggregate.apps, store.facts),
+    corrections: countCorrections(known, store.facts),
     unknownOrigins: [...unknownOrigins.entries()].sort((a, b) => b[1] - a[1]),
     unknownLibraries: [...unknownLibraries].sort(),
     newVariants,
