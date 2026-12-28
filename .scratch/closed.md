@@ -128,6 +128,7 @@ Removed when every spec was triaged; the decisions are in the [roadmap](roadmap.
 
 Decisions made while building, with details in [docs/design.md](../docs/design.md):
 
+- **Rewriting the `publish` history without `_state`** (private-state 08), 2026-12-28. The state files of 2026-12-22 to 27 stay readable in that branch's history. They come from public files, and rewriting would lose the day-by-day history of the published files.
 - **Reading LZMA-packed zip entries** (zip method 14), 2026-12-28. Node has no LZMA decoder, so this needs a new package or our own decoder. After the re-read, 44 of 16,588 IPAs have an LZMA-packed `Info.plist` (published as unchecked, with a note), and about 60 tweak-file keys, mostly TrollStore and TrollFools builds, fail for the same reason. Accepted as a known limit for now.
 
 - **Filtering by age, iOS version or device.** Builds are labelled, not dropped.

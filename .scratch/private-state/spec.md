@@ -84,7 +84,7 @@ The code stays public, so people can see what the site does and trust it. The in
 | 05 | Seed commands use the Backend | ipa-reread/21 | done 2026-12-27 ([closed](../closed.md)) |
 | 06 | Fill the Backend from `publish`, then merge 04 | 04 approved, not merged | done 2026-12-27 ([closed](../closed.md)) |
 | 07 | Archive old facts records instead of deleting them | 04, ipa-reread/21 | done 2026-12-27 ([closed](../closed.md)) |
-| 08 | [Decide: rewrite `publish` history without `_state`](issues/08-rewrite-publish-history.md) | 04 | ready-for-human |
+| 08 | Decide: rewrite `publish` history without `_state` | 04 | wontfix 2026-12-28 ([closed](../closed.md)) |
 
 **Parallel work:**
 - 01, 02 and 03 can start at once (02 and 03 both touch `src/cli.js`; see the roadmap's shared-files table).

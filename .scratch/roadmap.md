@@ -96,7 +96,7 @@ Everything below has no open blocker. Each item is one agent; check the shared-f
 
 **You (the maintainer):**
 - Nothing now. telegram-bridge 01 is on hold (2026-12-28).
-- Later: private-state 08 (rewrite `publish` history), leave-aggregate-repo 04 (switch), moving the three Bridge specs to their own repositories, and the website redesign.
+- Later: leave-aggregate-repo 04 (switch), moving the three Bridge specs to their own repositories, and the website redesign.
 
 ## Shared files (coordinate parallel agents)
 

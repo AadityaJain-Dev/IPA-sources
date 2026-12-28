@@ -28,5 +28,5 @@ A run pushes the **Backend** first, and publishes `site/` only after that push s
 
 - An expired `BACKEND_TOKEN` stops the daily run. The run must fail with a clear message.
 - A build refuses to run when its state folder has no `variants.json` but the output already has a `site/index.json`. An empty or wrong **Backend** therefore can't re-choose every **Variant ID**.
-- The old `_state` in `publish`'s history and in existing clones can't be recalled. Rewriting `publish` without it is a [separate decision](../../.scratch/private-state/issues/08-rewrite-publish-history.md).
+- The old `_state` in `publish`'s history and in existing clones can't be recalled. `publish` is not rewritten to remove it (decided 2026-12-28, [closed](../../.scratch/closed.md)).
 - The IPA re-read runs only after the switch, so the richer data is never public.
