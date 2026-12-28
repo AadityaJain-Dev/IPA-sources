@@ -1,7 +1,7 @@
 // Filtering, sorting and the URL hash of the index page. Pure: the build and the browser both load this file.
 
 export const KIND_LABELS = { telegram: 'Telegram', repository: 'Repository', website: 'Website', developer: 'Developer', mixed: 'Mixed' };
-/** The Trust Levels, best first. One with a label gets a badge. Standard is what an unlisted Source gets. */
+/** The Trust Levels, best first. One with a label gets a badge. Standard is what an unlisted Source gets, Verified an unlisted Developer Source. */
 export const TRUST_LEVELS = {
   verified: { label: 'Verified', icon: 'badge-check' },
   trusted: { label: 'Trusted', icon: 'shield-check' },

@@ -252,7 +252,7 @@ test('seed: a host that never answers is saved as unreachable, skipped next time
   assert.deepEqual(JSON.parse(readFileSync(join(stateDir, 'hosts.json'), 'utf8')).unreachable, {});
 });
 
-test('index.json gives every Source its Trust Level and published icon; unused trust entries are reported', async () => {
+test('index.json gives every Source its Trust Level and published icon; unused trust entries and unrated Sources are reported', async () => {
   const out = temp('publish-');
   const iconsDir = temp('icons-');
   writeFileSync(join(iconsDir, 'ipavault.jpg'), 'saved picture');
@@ -267,9 +267,12 @@ test('index.json gives every Source its Trust Level and published icon; unused t
   assert.deepEqual(fields('ipavault'), { trust: 'verified', trustReason: 'Official', cautionReason: null, icon: 'icons/ipavault.jpg' });
   assert.deepEqual(fields('tubevault'), { trust: 'caution', trustReason: 'Bundles ads', cautionReason: 'Bundles ads', icon: 'icons/tubevault.png' });
   assert.equal(fields('unclassified').trust, 'standard');
-  assert.equal(fields('github-utmapp').trust, 'standard');
+  assert.deepEqual(fields('github-utmapp'), { ...fields('github-utmapp'), trust: 'verified', trustReason: "The developer's own GitHub releases.", cautionReason: null });
   assert.ok(existsSync(join(out, 'site', fields('unclassified').icon)));
   assert.match(report, /- gone-source/);
+  const unrated = report.split('## Sources with no Trust Level')[1]?.split('\n## ')[0] ?? '';
+  assert.match(unrated, /- unclassified/);
+  assert.doesNotMatch(unrated, /ipavault|tubevault|github-/);
 });
 
 test('a bad trust.json stops the build before anything is written', async () => {

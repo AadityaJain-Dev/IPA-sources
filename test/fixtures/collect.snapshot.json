@@ -69,8 +69,8 @@
         "apps": 1,
         "entries": 1,
         "unverified": 1,
-        "trust": "standard",
-        "trustReason": null,
+        "trust": "verified",
+        "trustReason": "The developer's own GitHub releases.",
         "cautionReason": null,
         "icon": "icons/github-utmapp.png",
         "lastRead": "2026-12-22"

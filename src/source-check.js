@@ -14,6 +14,7 @@ import { realClock } from './polite-fetch.js';
 import { escapeMarkdown } from './site.js';
 import { buildSourceFile, cleanURL } from './source-file.js';
 import { classifyEntries, DEVELOPER_PREFIX, loadSources, UNCLASSIFIED } from './sources.js';
+import { loadTrust } from './trust.js';
 import { emptyRegistry, groupVariants } from './variants.js';
 
 const ROOT = new URL('../', import.meta.url);
@@ -321,7 +322,7 @@ function createReport(url) {
  * read once. Returns the report.
  */
 async function checkFeed(url, slug, shared) {
-  const { get, config, sources, feeds } = shared;
+  const { get, config, sources, feeds, trust } = shared;
   const report = createReport(url);
   try {
     if (!isHttps(url)) {
@@ -443,6 +444,8 @@ async function checkFeed(url, slug, shared) {
       report.line(`| ${name} | ${row.stay} | ${row.new} |`);
     }
     if (excluded) report.line(`\n${excluded} Entries are from excluded origins and are not published.`);
+    const newSource = chosen ?? 'the new Source';
+    if (lands.has(newSource) && !(chosen && trust.rated(chosen))) report.warn(`${chosen ? `\`${chosen}\`` : 'The new Source'} has no Trust Level in trust.json, so it shows as Standard: add a line for it.`);
 
     report.section('Unread IPAs');
     report.line(`- Unread IPAs: ${unread} (download URLs in no published Source File)`);
@@ -478,6 +481,7 @@ export async function main(argv, {
   write = (text) => process.stdout.write(text),
   feedsPath = fileURLToPath(new URL('feeds.json', ROOT)),
   sourcesPath = fileURLToPath(new URL('sources.json', ROOT)),
+  trustPath = fileURLToPath(new URL('trust.json', ROOT)),
   configOverrides = {},
 } = {}) {
   try {
@@ -497,7 +501,8 @@ export async function main(argv, {
       if (!asked.length) write('No feed line was added or changed.\n');
     }
 
-    const shared = { get: createGet({ fetch, clock, config }), config, sources, feeds };
+    const trust = loadTrust(JSON.parse(await readFile(trustPath, 'utf8')));
+    const shared = { get: createGet({ fetch, clock, config }), config, sources, feeds, trust };
     let failed = false;
     for (const { url, slug, private: hidden } of asked) {
       if (hidden) {

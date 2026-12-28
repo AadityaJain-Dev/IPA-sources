@@ -112,7 +112,7 @@ A `feeds.json` line with the same slug and URL is the one being added, not a dup
 - more than half the **Entries** are of another named **Source**: that one keeps its slug
 - none of the first 3 download URLs (`bytes=0-3`) starts like a zip
 
-Without `--slug` it suggests one, or names the existing slug when most **Entries** are of one **Source**. It warns about a slug unlike the name and about apps the build's validation would drop. It counts where **Entries** would land (published ones stay; a new one goes where the **Aggregate Repo**'s copy goes, else by origin, else to the feed's slug). Over 1,000 unread download URLs means the feed needs a seed.
+Without `--slug` it suggests one, or names the existing slug when most **Entries** are of one **Source**. It warns about a slug unlike the name and about apps the build's validation would drop. It counts where **Entries** would land (published ones stay; a new one goes where the **Aggregate Repo**'s copy goes, else by origin, else to the feed's slug), and warns when **Entries** land in the feed's slug and `trust.json` does not rate it. Over 1,000 unread download URLs means the feed needs a seed.
 
 `--changed <file>` takes `feeds.json` as it was before and checks each added or changed public line (private ones are skipped with a note); `test.yml` uses it.
 
@@ -120,8 +120,8 @@ Without `--slug` it suggests one, or names the existing slug when most **Entries
 
 - `trust.json`, maintained by the maintainer: keyed by slug, `{ "level": "trusted", "reason": "…" }`.
 - `level`, best first: `verified` (the developer's own host), `trusted`, `standard`, `unverified` (little reviewed), `caution` (known problems). Any level may give a one-line `reason`; `caution` must.
-- A **Source** not listed is `standard`. Levels are never computed from data. Reviewed **Sources** are listed explicitly, even at `standard`.
-- A missing or unknown level, a `caution` without a reason, or a reason that is not one non-blank line stops the build before the site is written. A listed slug matching no **Source** is named in the report.
+- A **Developer Source** not listed is `verified`, with the reason "The developer's own GitHub releases."; a listed one (a re-host, say) takes its listed level. Any other **Source** not listed is `standard`. Levels are never computed from what a **Source** publishes. Reviewed **Sources** are listed explicitly, even at `standard`; **Unclassified** is listed too.
+- A missing or unknown level, a `caution` without a reason, or a reason that is not one non-blank line stops the build before the site is written. A listed slug matching no **Source** is named in the report, and so is each **Source** other than a **Developer Source** that `trust.json` does not rate.
 
 ## Source icons
 

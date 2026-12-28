@@ -75,11 +75,12 @@ function site(files = { kamohacks: [KAMO], 'github-utmapp': [UTM] }) {
   return served;
 }
 
-async function check(t, { args = [FEED], doc = feed([app(OWN(1))]), feeds = '{}', files = {}, base } = {}) {
+async function check(t, { args = [FEED], doc = feed([app(OWN(1))]), feeds = '{}', files = {}, base, trust = {} } = {}) {
   const dir = mkdtempSync(join(tmpdir(), 'source-check-'));
   t.after(() => rmSync(dir, { recursive: true, force: true }));
   writeFileSync(join(dir, 'feeds.json'), feeds);
   writeFileSync(join(dir, 'sources.json'), JSON.stringify(SOURCES));
+  writeFileSync(join(dir, 'trust.json'), JSON.stringify(trust));
   if (base !== undefined) writeFileSync(join(dir, 'base.json'), base);
   const ipas = Object.fromEntries((doc.apps ?? []).flatMap((a) => (a.versions ?? []).map((v) => [v.downloadURL, IPA])));
   const fetch = fakeFetch({
@@ -97,6 +98,7 @@ async function check(t, { args = [FEED], doc = feed([app(OWN(1))]), feeds = '{}'
     write: (text) => { report += text; },
     feedsPath: join(dir, 'feeds.json'),
     sourcesPath: join(dir, 'sources.json'),
+    trustPath: join(dir, 'trust.json'),
     configOverrides: { baseURL: BASE, aggregateURL: AGGREGATE },
   });
   assert.deepEqual(cacheWrites(), [], 'wrote under .cache/');
@@ -120,6 +122,19 @@ test('Entries already published in a Developer Source stay there, and the check 
   assert.match(report, /\| github-utmapp \| 1 \| 0 \|/);
   assert.match(report, /stay/i);
   assert.match(report, /\| cool-apps \| 0 \| 1 \|/);
+});
+
+test('a new Source with no Trust Level is a warning, and one with a level is not', async (t) => {
+  const unrated = await check(t);
+  assert.equal(unrated.code, 0, unrated.report);
+  assert.match(unrated.report, /`cool-apps` has no Trust Level in trust\.json/);
+  const rated = await check(t, { args: [FEED, '--slug', 'cool-apps'], trust: { 'cool-apps': { level: 'standard' } } });
+  assert.doesNotMatch(rated.report, /no Trust Level/);
+});
+
+test('no Trust Level warning when every Entry lands in another Source', async (t) => {
+  const { report } = await check(t, { doc: feed([app(UTM)]) });
+  assert.doesNotMatch(report, /no Trust Level/);
 });
 
 test('an Entry the Aggregate Repo has and nothing names goes to Unclassified', async (t) => {

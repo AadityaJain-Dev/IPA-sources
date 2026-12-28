@@ -349,7 +349,7 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
     publishedApps.push(...published.map((app) => ({ ...app, source: slug })));
     dropped.push(...left.map((d) => ({ ...d, source: slug })));
     writeJSON(join(site, 'sources', `${slug}.json`), file);
-    records.push({ slug, name: source.name, kind: source.kind, url: file.sourceURL, ...stats, ...trust.of(slug), icon: icons.get(slug)?.path ?? null, lastRead: newestRead(entries, { lines: entryArchive.lines, upstreams: collected.upstreams, feedSlugs }) });
+    records.push({ slug, name: source.name, kind: source.kind, url: file.sourceURL, ...stats, ...trust.of(slug, source.kind), icon: icons.get(slug)?.path ?? null, lastRead: newestRead(entries, { lines: entryArchive.lines, upstreams: collected.upstreams, feedSlugs }) });
   }
   saveRegistry(registryPath, registry);
 
@@ -387,6 +387,7 @@ export async function runBuild({ config, out, stateDir = join(out, STATE_DIR), s
     dropped,
     unknownCategories: [...unknownCategories].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])),
     unknownTrustSlugs: trust.unknownSlugs(records.map((r) => r.slug)),
+    unratedSlugs: records.filter((r) => r.kind !== 'developer' && !trust.rated(r.slug)).map((r) => r.slug).sort(),
     repoSizeBytes: folderSize(out),
   };
   return { index, report: renderReport(run), run };

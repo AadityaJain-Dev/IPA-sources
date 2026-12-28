@@ -138,6 +138,7 @@ export function renderReport(run) {
   lines.push('## Values corrected by the IPA', '');
   lines.push(`- Minimum iOS: ${c.minOSVersion} · size: ${c.size} · bundle ID: ${c.bundleID} · version: ${c.version}`, '');
   if (run.unknownTrustSlugs?.length) lines.push('## Slugs in trust.json that match no Source', '', list(run.unknownTrustSlugs, escapeMarkdown));
+  if (run.unratedSlugs?.length) lines.push('## Sources with no Trust Level in trust.json (shown as Standard)', '', list(run.unratedSlugs, escapeMarkdown));
   if (run.sharedBundleIDs) {
     const { count, apps, mixed, top } = run.sharedBundleIDs;
     lines.push('## Shared Bundle IDs', '', `- Shared Bundle IDs: ${count}, covering ${apps} apps; ${mixed} carry two or more Fingerprints`);
