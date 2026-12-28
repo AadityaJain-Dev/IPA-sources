@@ -151,16 +151,14 @@ export async function runByHost(jobs, { urlOf = (job) => job, read, done, failed
       } catch (error) {
         if (error instanceof HostTroubleError) {
           host.queue.unshift(job);
+          const onGiveUp = () => skippedHosts.push({ host: host.key, reason: error.message, notRead: host.queue.length });
           if (error.status !== null) rules.answered(state);
           else {
             const onUnreachable = (record) => unreachableHosts.push({ host: host.key, notRead: 0, ...record, markedThisRun: true });
-            if (await rules.unreachable(state, error, requestStartedAt, { onUnreachable })) continue;
+            if (await rules.unreachable(state, error, requestStartedAt, { onUnreachable, onGiveUp })) continue;
             rules.noAnswer(state, activeHostCount());
           }
-          rules.backOff(state, error, requestStartedAt, {
-            onOffline: () => stop('offline'),
-            onGiveUp: () => skippedHosts.push({ host: host.key, reason: error.message, notRead: host.queue.length }),
-          });
+          rules.backOff(state, error, requestStartedAt, { onOffline: () => stop('offline'), onGiveUp });
         } else if (stopSignal?.aborted && error?.name === 'AbortError') {
           host.queue.unshift(job);
         } else {

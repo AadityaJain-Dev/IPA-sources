@@ -110,7 +110,7 @@ export function renderReport(run) {
   lines.push('');
   if (i.passes?.length) lines.push('### Passes', '', ...passLines(i.passes), '');
   if (i.unreachableHosts?.length) lines.push('### Unreachable hosts (checked again a week later)', '', list(i.unreachableHosts, (h) => `${escapeMarkdown(h.host)}: ${h.notRead} not read, next check ${String(h.nextCheckAt).slice(0, 10)}${h.markedThisRun ? ' (new this run)' : ''} (${escapeMarkdown(h.reason)})`));
-  if (i.skippedHosts?.length) lines.push('### Hosts skipped', '', list(i.skippedHosts, (h) => `${escapeMarkdown(h.host)}: ${h.notRead} not read (${escapeMarkdown(h.reason)})`));
+  if (i.skippedHosts?.length) lines.push('### Hosts skipped this run', '', list(i.skippedHosts, (h) => `${escapeMarkdown(h.host)}: ${h.notRead} not read (${escapeMarkdown(h.reason)})`));
   lines.push('### Failed or unreadable IPAs', '', list(i.failures ?? [], (f) => `${f.status} (try ${f.tries}): ${escapeMarkdown(f.reason)} · ${escapeMarkdown(f.url)}`));
   const c = run.corrections ?? { minOSVersion: 0, size: 0, bundleID: 0, version: 0 };
   lines.push('## Values corrected by the IPA', '');

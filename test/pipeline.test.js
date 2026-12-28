@@ -264,3 +264,26 @@ test('a bad trust.json stops the build before anything is written', async () => 
   await assert.rejects(runBuild({ config, out, sourcesFile, trustFile: { ipavault: { level: 'great' } }, fetch: network(), clock: fakeClock() }), /great/);
   assert.equal(existsSync(join(out, 'site', 'sources')), false);
 });
+
+test('the run report lists a host that stopped answering during a pass under "Hosts skipped this run"', async () => {
+  const out = temp('publish-');
+  const files = network();
+  let down = false; // from the first pass on, github.com no longer answers
+  const fetch = async (url, init) => (down && new URL(url).hostname === 'github.com' ? Promise.reject(new TypeError('fetch failed', { cause: { code: 'UND_ERR_CONNECT_TIMEOUT' } })) : files(url, init));
+  const pass = (name, store) => ({
+    name,
+    store,
+    keys: (builds) => {
+      down = true;
+      return builds.map(({ url }) => ({ key: url, url }));
+    },
+    read: async () => ({}),
+  });
+  const passes = [pass('tweakFiles', 'first.jsonl'), pass('settingsBundles', 'second.jsonl')];
+  const { run, report } = await runBuild({ config, out, sourcesFile, fetch, clock: fakeClock(), passes });
+  assert.deepEqual(run.inspection.skippedHosts.map((h) => h.host), ['github.com'], 'one row, though both passes met it');
+  assert.ok(run.inspection.skippedHosts[0].notRead > 0);
+  assert.match(report, /### Hosts skipped this run\n\n- github\.com: \d+ not read \(.*UND\\?_ERR/);
+  assert.deepEqual(run.inspection.unreachableHosts, []);
+  assert.deepEqual(JSON.parse(readFileSync(join(out, '_state', 'hosts.json'), 'utf8')).unreachable, {});
+});
