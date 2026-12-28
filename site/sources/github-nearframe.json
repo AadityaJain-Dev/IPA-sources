@@ -17,10 +17,10 @@
       "bundleID": "com.aigch.OpenParsec",
       "developerName": "hugeBlack",
       "subtitle": "OpenParsec is an open-source client for Parsec, the game streaming service, letting you connect to a remote PC from your iPhone or iPad. It supports…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOpenParsec is an open-source client for Parsec, the game streaming service, letting you connect to a remote PC from your iPhone or iPad. It supports mouse, keyboard, and touch-screen input for controlling the host machine.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.aigch.OpenParsec\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOpenParsec is an open-source client for Parsec, the game streaming service, letting you connect to a remote PC from your iPhone or iPad. It supports mouse, keyboard, and touch-screen input for controlling the host machine.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenParsec/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenParsec/icon.webp",
-      "tintColor": "000000",
+      "tintColor": "50008a",
       "versions": [
         {
           "version": "2.1.0",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/2.1.0/OpenParsec.ipa",
           "size": 2015703,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOpenParsec is an open-source client for Parsec, the game streaming service, letting you connect to a remote PC from your iPhone or iPad. It supports…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.aigch.OpenParsec\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOpenParsec is an open-source client for Parsec, the game streaming service, letting you connect to a remote PC from your iPhone or iPad. It supports…"
         }
       ],
       "version": "2.1.0",
       "versionDate": "2026-12-26",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOpenParsec is an open-source client for Parsec, the game streaming service, letting you connect to a remote PC from your iPhone or iPad. It supports…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.aigch.OpenParsec\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOpenParsec is an open-source client for Parsec, the game streaming service, letting you connect to a remote PC from your iPhone or iPad. It supports…",
       "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/2.1.0/OpenParsec.ipa",
       "size": 2015703,
       "minOSVersion": "15.0",

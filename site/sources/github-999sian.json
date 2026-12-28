@@ -17,7 +17,7 @@
       "bundleID": "dev.melee.melee-pc.KMT3995P5V",
       "developerName": "999sian",
       "subtitle": "A native port of Super Smash Bros. Melee built from the decompilation project, adding modern rendering and quality-of-life options. You must supply…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA native port of Super Smash Bros. Melee built from the decompilation project, adding modern rendering and quality-of-life options. You must supply your own dump of the original game disc to play, as no game data is included.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: dev.melee.melee-pc.KMT3995P5V\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA native port of Super Smash Bros. Melee built from the decompilation project, adding modern rendering and quality-of-life options. You must supply your own dump of the original game disc to play, as no game data is included.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Melee-PC/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Melee-PC/icon.webp",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/999sian/melee-pc/releases/download/v0.5.0/Melee-iOS-arm64.ipa",
           "size": 10361784,
           "minOSVersion": "14.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA native port of Super Smash Bros. Melee built from the decompilation project, adding modern rendering and quality-of-life options. You must supply…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: dev.melee.melee-pc.KMT3995P5V\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA native port of Super Smash Bros. Melee built from the decompilation project, adding modern rendering and quality-of-life options. You must supply…"
         }
       ],
       "version": "0.5.0",
       "versionDate": "2026-12-21",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA native port of Super Smash Bros. Melee built from the decompilation project, adding modern rendering and quality-of-life options. You must supply…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: dev.melee.melee-pc.KMT3995P5V\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA native port of Super Smash Bros. Melee built from the decompilation project, adding modern rendering and quality-of-life options. You must supply…",
       "downloadURL": "https://github.com/999sian/melee-pc/releases/download/v0.5.0/Melee-iOS-arm64.ipa",
       "size": 10361784,
       "minOSVersion": "14.0",

@@ -17,28 +17,28 @@
       "bundleID": "io.github.aiostreams-ios.app",
       "developerName": "aiostreams-ios",
       "subtitle": "AIOStreams is an unofficial iPhone and iPad port that runs the AIOStreams web app through AetherEngine, adding HDR10, HDR10+, Dolby Vision and Atmos…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 17.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAIOStreams is an unofficial iPhone and iPad port that runs the AIOStreams web app through AetherEngine, adding HDR10, HDR10+, Dolby Vision and Atmos support, trailers, Picture in Picture and downloads. It is not affiliated with AIOStreams or AetherEngine.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: io.github.aiostreams-ios.app\n• iOS 17.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAIOStreams is an unofficial iPhone and iPad port that runs the AIOStreams web app through AetherEngine, adding HDR10, HDR10+, Dolby Vision and Atmos support, trailers, Picture in Picture and downloads. It is not affiliated with AIOStreams or AetherEngine.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/wizaarddlabs/aiostreams-applebuilds/main/AIOStreams/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "icon": "https://raw.githubusercontent.com/wizaarddlabs/aiostreams-applebuilds/main/AIOStreams/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
-      "tintColor": "000000",
+      "tintColor": "0e0e0e",
       "versions": [
         {
-          "version": "2.0.0",
-          "buildVersion": "1205",
-          "date": "2026-12-26",
-          "downloadURL": "https://github.com/wizaarddlabs/aiostreams-applebuilds/releases/download/v2.0.0/AIOStreams.ipa",
-          "size": 32375578,
+          "version": "2.0.1",
+          "buildVersion": "1227",
+          "date": "2026-12-27",
+          "downloadURL": "https://github.com/wizaarddlabs/aiostreams-applebuilds/releases/download/v2.0.1/AIOStreams.ipa",
+          "size": 32385532,
           "minOSVersion": "17.4",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 17.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAIOStreams is an unofficial iPhone and iPad port that runs the AIOStreams web app through AetherEngine, adding HDR10, HDR10+, Dolby Vision and Atmos…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: io.github.aiostreams-ios.app\n• iOS 17.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAIOStreams is an unofficial iPhone and iPad port that runs the AIOStreams web app through AetherEngine, adding HDR10, HDR10+, Dolby Vision and Atmos…"
         }
       ],
-      "version": "2.0.0",
-      "versionDate": "2026-12-26",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 17.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAIOStreams is an unofficial iPhone and iPad port that runs the AIOStreams web app through AetherEngine, adding HDR10, HDR10+, Dolby Vision and Atmos…",
-      "downloadURL": "https://github.com/wizaarddlabs/aiostreams-applebuilds/releases/download/v2.0.0/AIOStreams.ipa",
-      "size": 32375578,
+      "version": "2.0.1",
+      "versionDate": "2026-12-27",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: io.github.aiostreams-ios.app\n• iOS 17.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAIOStreams is an unofficial iPhone and iPad port that runs the AIOStreams web app through AetherEngine, adding HDR10, HDR10+, Dolby Vision and Atmos…",
+      "downloadURL": "https://github.com/wizaarddlabs/aiostreams-applebuilds/releases/download/v2.0.1/AIOStreams.ipa",
+      "size": 32385532,
       "minOSVersion": "17.4",
-      "fullDate": "20261226000000",
+      "fullDate": "20261227000000",
       "type": 1
     }
   ]

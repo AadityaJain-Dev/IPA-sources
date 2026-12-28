@@ -17,7 +17,7 @@
       "bundleID": "com.barnabas.absorb",
       "developerName": "pounat",
       "subtitle": "Absorb is an audiobook and e-book player that connects to your own Audiobookshelf and BookOrbit servers, letting you stream or download your library…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAbsorb is an audiobook and e-book player that connects to your own Audiobookshelf and BookOrbit servers, letting you stream or download your library and pick up where you left off.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.barnabas.absorb\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAbsorb is an audiobook and e-book player that connects to your own Audiobookshelf and BookOrbit servers, letting you stream or download your library and pick up where you left off.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/pounat/absorb/a23daaf197a1408bf68e18d98326ff0e22080f2f/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "icon": "https://raw.githubusercontent.com/pounat/absorb/a23daaf197a1408bf68e18d98326ff0e22080f2f/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.16.0/absorb-1.16.0-322.ipa",
           "size": 50857326,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAbsorb is an audiobook and e-book player that connects to your own Audiobookshelf and BookOrbit servers, letting you stream or download your library…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.barnabas.absorb\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAbsorb is an audiobook and e-book player that connects to your own Audiobookshelf and BookOrbit servers, letting you stream or download your library…"
         }
       ],
       "version": "1.16.0",
       "versionDate": "2026-12-23",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAbsorb is an audiobook and e-book player that connects to your own Audiobookshelf and BookOrbit servers, letting you stream or download your library…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.barnabas.absorb\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAbsorb is an audiobook and e-book player that connects to your own Audiobookshelf and BookOrbit servers, letting you stream or download your library…",
       "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.16.0/absorb-1.16.0-322.ipa",
       "size": 50857326,
       "minOSVersion": "15.0",

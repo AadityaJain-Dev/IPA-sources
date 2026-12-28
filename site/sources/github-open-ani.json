@@ -17,7 +17,7 @@
       "bundleID": "org.animeko.animeko",
       "developerName": "open-ani",
       "subtitle": "Animeko is an all-in-one anime app for finding, tracking, and watching shows, with Bangumi watch history sync, multiple video sources including…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAnimeko is an all-in-one anime app for finding, tracking, and watching shows, with Bangumi watch history sync, multiple video sources including BitTorrent, Jellyfin, and Emby, offline caching, and cloud-filtered danmaku.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.animeko.animeko\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAnimeko is an all-in-one anime app for finding, tracking, and watching shows, with Bangumi watch history sync, multiple video sources including BitTorrent, Jellyfin, and Emby, offline caching, and cloud-filtered danmaku.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Animeko/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Animeko/icon.webp",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.4.1/ani-6.4.1.ipa",
           "size": 48615556,
           "minOSVersion": "16.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAnimeko is an all-in-one anime app for finding, tracking, and watching shows, with Bangumi watch history sync, multiple video sources including…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.animeko.animeko\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAnimeko is an all-in-one anime app for finding, tracking, and watching shows, with Bangumi watch history sync, multiple video sources including…"
         }
       ],
       "version": "6.4.1",
       "versionDate": "2026-11-18",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAnimeko is an all-in-one anime app for finding, tracking, and watching shows, with Bangumi watch history sync, multiple video sources including…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.animeko.animeko\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAnimeko is an all-in-one anime app for finding, tracking, and watching shows, with Bangumi watch history sync, multiple video sources including…",
       "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.4.1/ani-6.4.1.ipa",
       "size": 48615556,
       "minOSVersion": "16.0",

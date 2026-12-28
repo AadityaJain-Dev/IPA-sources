@@ -17,7 +17,7 @@
       "bundleID": "com.opennutritracker.ont.opennutritracker",
       "developerName": "simonoppowa",
       "subtitle": "OpenNutriTracker is an open-source calorie and nutrient tracker that keeps your food diary on your phone, with a minimal interface for logging meals…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 15.5 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOpenNutriTracker is an open-source calorie and nutrient tracker that keeps your food diary on your phone, with a minimal interface for logging meals and reviewing your daily nutrition.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.opennutritracker.ont.opennutritracker\n• iOS 15.5 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOpenNutriTracker is an open-source calorie and nutrient tracker that keeps your food diary on your phone, with a minimal interface for logging meals and reviewing your daily nutrition.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/simonoppowa/OpenNutriTracker/5048a9b57f4ab08b17699af556c280f7f058e07c/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/simonoppowa/OpenNutriTracker/5048a9b57f4ab08b17699af556c280f7f058e07c/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/simonoppowa/OpenNutriTracker/releases/download/v2.7.0/opennutritracker.ipa",
           "size": 33314067,
           "minOSVersion": "15.5",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 15.5 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOpenNutriTracker is an open-source calorie and nutrient tracker that keeps your food diary on your phone, with a minimal interface for logging meals…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.opennutritracker.ont.opennutritracker\n• iOS 15.5 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOpenNutriTracker is an open-source calorie and nutrient tracker that keeps your food diary on your phone, with a minimal interface for logging meals…"
         }
       ],
       "version": "2.7.0",
       "versionDate": "2026-11-09",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 15.5 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOpenNutriTracker is an open-source calorie and nutrient tracker that keeps your food diary on your phone, with a minimal interface for logging meals…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.opennutritracker.ont.opennutritracker\n• iOS 15.5 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOpenNutriTracker is an open-source calorie and nutrient tracker that keeps your food diary on your phone, with a minimal interface for logging meals…",
       "downloadURL": "https://github.com/simonoppowa/OpenNutriTracker/releases/download/v2.7.0/opennutritracker.ipa",
       "size": 33314067,
       "minOSVersion": "15.5",

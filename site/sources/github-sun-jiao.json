@@ -17,7 +17,7 @@
       "bundleID": "net.sunjiao.renamer",
       "developerName": "sun-jiao",
       "subtitle": "Flut Renamer is a utility for renaming files and folders in bulk, using inserted text, find and replace, file details, and photo metadata to build…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFlut Renamer is a utility for renaming files and folders in bulk, using inserted text, find and replace, file details, and photo metadata to build new names.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: net.sunjiao.renamer\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFlut Renamer is a utility for renaming files and folders in bulk, using inserted text, find and replace, file details, and photo metadata to build new names.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/sun-jiao/flut-renamer/22c18a72cd45e4ce99e30446fc487c896432c6fc/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/sun-jiao/flut-renamer/22c18a72cd45e4ce99e30446fc487c896432c6fc/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/sun-jiao/flut-renamer/releases/download/v1.6.3/flut-renamer-ios-unsigned.ipa",
           "size": 10028306,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFlut Renamer is a utility for renaming files and folders in bulk, using inserted text, find and replace, file details, and photo metadata to build…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: net.sunjiao.renamer\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFlut Renamer is a utility for renaming files and folders in bulk, using inserted text, find and replace, file details, and photo metadata to build…"
         }
       ],
       "version": "1.6.3",
       "versionDate": "2026-09-19",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFlut Renamer is a utility for renaming files and folders in bulk, using inserted text, find and replace, file details, and photo metadata to build…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: net.sunjiao.renamer\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFlut Renamer is a utility for renaming files and folders in bulk, using inserted text, find and replace, file details, and photo metadata to build…",
       "downloadURL": "https://github.com/sun-jiao/flut-renamer/releases/download/v1.6.3/flut-renamer-ios-unsigned.ipa",
       "size": 10028306,
       "minOSVersion": "15.0",

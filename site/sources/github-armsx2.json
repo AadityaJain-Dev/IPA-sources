@@ -17,7 +17,7 @@
       "bundleID": "com.armsx2.ios.nightly",
       "developerName": "ARMSX2",
       "subtitle": "ARMSX2 is a free, open-source PlayStation 2 emulator built on PCSX2, using native ARM64 JIT recompilers to run PS2 games on your phone, PC, or…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 17.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nARMSX2 is a free, open-source PlayStation 2 emulator built on PCSX2, using native ARM64 JIT recompilers to run PS2 games on your phone, PC, or gaming handheld.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.armsx2.ios.nightly\n• iOS 17.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nARMSX2 is a free, open-source PlayStation 2 emulator built on PCSX2, using native ARM64 JIT recompilers to run PS2 games on your phone, PC, or gaming handheld.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/icon.webp",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261220/ARMSX2-nightly-20261220-30f990c113-iOS-arm64.ipa",
           "size": 43185569,
           "minOSVersion": "17.4",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 17.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nARMSX2 is a free, open-source PlayStation 2 emulator built on PCSX2, using native ARM64 JIT recompilers to run PS2 games on your phone, PC, or…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.armsx2.ios.nightly\n• iOS 17.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nARMSX2 is a free, open-source PlayStation 2 emulator built on PCSX2, using native ARM64 JIT recompilers to run PS2 games on your phone, PC, or…"
         }
       ],
       "version": "2.7.0-nightly.20261220.1041",
       "versionDate": "2026-12-20",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 17.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nARMSX2 is a free, open-source PlayStation 2 emulator built on PCSX2, using native ARM64 JIT recompilers to run PS2 games on your phone, PC, or…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.armsx2.ios.nightly\n• iOS 17.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nARMSX2 is a free, open-source PlayStation 2 emulator built on PCSX2, using native ARM64 JIT recompilers to run PS2 games on your phone, PC, or…",
       "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261220/ARMSX2-nightly-20261220-30f990c113-iOS-arm64.ipa",
       "size": 43185569,
       "minOSVersion": "17.4",

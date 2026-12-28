@@ -17,7 +17,7 @@
       "bundleID": "org.speedynote.speedynote",
       "developerName": "alpha-liu-01",
       "subtitle": "SpeedyNote is a note-taking app built for stylus users, with fast PDF annotation as its focus.",
-      "localizedDescription": "⚠ Not made for iPhone\n• Tweaks: none (unmodified app)\n• iOS 16.0 or later · iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpeedyNote is a note-taking app built for stylus users, with fast PDF annotation as its focus.",
+      "localizedDescription": "⚠ Not made for iPhone\n• Tweaks: none (unmodified app)\n• Bundle ID: org.speedynote.speedynote\n• iOS 16.0 or later · iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpeedyNote is a note-taking app built for stylus users, with fast PDF annotation as its focus.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/alpha-liu-01/SpeedyNote/f2e287e5f3c4b020b4b68603950ca757cc4f6d1d/android/app-resources/res/mipmap-xxxhdpi/ic_launcher.png",
       "icon": "https://raw.githubusercontent.com/alpha-liu-01/SpeedyNote/f2e287e5f3c4b020b4b68603950ca757cc4f6d1d/android/app-resources/res/mipmap-xxxhdpi/ic_launcher.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/alpha-liu-01/SpeedyNote/releases/download/v2.0.0-alpha1/SpeedyNote_2.0.0-alpha1.ipa",
           "size": 46103150,
           "minOSVersion": "16.0",
-          "localizedDescription": "⚠ Not made for iPhone\n• Tweaks: none (unmodified app)\n• iOS 16.0 or later · iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpeedyNote is a note-taking app built for stylus users, with fast PDF annotation as its focus."
+          "localizedDescription": "⚠ Not made for iPhone\n• Tweaks: none (unmodified app)\n• Bundle ID: org.speedynote.speedynote\n• iOS 16.0 or later · iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpeedyNote is a note-taking app built for stylus users, with fast PDF annotation as its focus."
         }
       ],
       "version": "2.0.0",
       "versionDate": "2026-12-24",
-      "versionDescription": "⚠ Not made for iPhone\n• Tweaks: none (unmodified app)\n• iOS 16.0 or later · iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpeedyNote is a note-taking app built for stylus users, with fast PDF annotation as its focus.",
+      "versionDescription": "⚠ Not made for iPhone\n• Tweaks: none (unmodified app)\n• Bundle ID: org.speedynote.speedynote\n• iOS 16.0 or later · iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpeedyNote is a note-taking app built for stylus users, with fast PDF annotation as its focus.",
       "downloadURL": "https://github.com/alpha-liu-01/SpeedyNote/releases/download/v2.0.0-alpha1/SpeedyNote_2.0.0-alpha1.ipa",
       "size": 46103150,
       "minOSVersion": "16.0",

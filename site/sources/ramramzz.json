@@ -17,10 +17,10 @@
       "bundleID": "com.burbn.instagram",
       "developerName": "Ryuk",
       "subtitle": "Tweaks: RyukGram",
-      "localizedDescription": "• Tweaks: NoPluginsPatch, RyukGram\n• Features: RyukGram Settings Info, Help translate, System default, Restart to apply everywhere, Available, Search settings, Show on its page, RyukGram Settings… and 292 more\n• iOS 15.0 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRyukGram enhances Instagram with HD downloads for posts, reels and stories, ad and suggested content blocking, feed filters, a grid feed, anonymous live viewing, and a private media library.",
+      "localizedDescription": "• Tweaks: NoPluginsPatch, RyukGram\n• Bundle ID: com.burbn.instagram\n• iOS 15.0 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRyukGram enhances Instagram with HD downloads for posts, reels and stories, ad and suggested content blocking, feed filters, a grid feed, anonymous live viewing, and a private media library.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/refs/heads/master/AltStore/assets/Instagram_logo_2022.svg.png",
       "icon": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/refs/heads/master/AltStore/assets/Instagram_logo_2022.svg.png",
-      "tintColor": "000000",
+      "tintColor": "f102af",
       "versions": [
         {
           "version": "460.0.0",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.41/bce4ba7f-9b48-424c-bfe9-a9d137dbd60R.ipa",
           "size": 340460049,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: NoPluginsPatch, RyukGram\n• Features: RyukGram Settings Info, Help translate, System default, Restart to apply everywhere, Available, Search settings, Show on its page, RyukGram Settings… and 292 more\n• iOS 15.0 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRyukGram enhances Instagram with HD downloads for posts, reels and stories, ad and suggested content blocking, feed filters, a grid feed, anonymous…"
+          "localizedDescription": "• Tweaks: NoPluginsPatch, RyukGram\n• Bundle ID: com.burbn.instagram\n• iOS 15.0 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRyukGram enhances Instagram with HD downloads for posts, reels and stories, ad and suggested content blocking, feed filters, a grid feed, anonymous…"
         }
       ],
       "version": "460.0.0",
       "versionDate": "2026-12-24",
-      "versionDescription": "• Tweaks: NoPluginsPatch, RyukGram\n• Features: RyukGram Settings Info, Help translate, System default, Restart to apply everywhere, Available, Search settings, Show on its page, RyukGram Settings… and 292 more\n• iOS 15.0 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRyukGram enhances Instagram with HD downloads for posts, reels and stories, ad and suggested content blocking, feed filters, a grid feed, anonymous…",
+      "versionDescription": "• Tweaks: NoPluginsPatch, RyukGram\n• Bundle ID: com.burbn.instagram\n• iOS 15.0 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRyukGram enhances Instagram with HD downloads for posts, reels and stories, ad and suggested content blocking, feed filters, a grid feed, anonymous…",
       "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.41/bce4ba7f-9b48-424c-bfe9-a9d137dbd60R.ipa",
       "size": 340460049,
       "minOSVersion": "15.0",
@@ -47,7 +47,7 @@
       "bundleID": "com.google.ios.youtube.ytkace-driftywinds-builds",
       "developerName": "Ace",
       "subtitle": "Tweaks: YTKACE, Alderis, DontEatMyContent +5",
-      "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: DontEatMyContent, VolumeBoostYT, YTABConfig, YTKACE, YTweaks, YouGroupSettings, YouSlider, libcolorpicker\n• Features: Zoom to almost fill (experimental), Advanced, Report an issue, Disable ambient mode in landscape, DontEatMyContent, Relaunch YouTube to apply changes, This device is not supported, View source code… and 318 more\n• Extensions: Safari extension · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modded YouTube build with YTKACE at its core, adding ad blocking, downloads, background audio, Picture in Picture, SponsorBlock and Return YouTube Dislike. It also bundles notch fixes, volume boost, custom slider colours, A/B test toggles and extra fullscreen options.",
+      "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: DontEatMyContent, VolumeBoostYT, YTABConfig, YTKACE, YTweaks, YouGroupSettings, YouSlider, libcolorpicker\n• Bundle ID: com.google.ios.youtube\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modded YouTube build with YTKACE at its core, adding ad blocking, downloads, background audio, Picture in Picture, SponsorBlock and Return YouTube Dislike. It also bundles notch fixes, volume boost, custom slider colours, A/B test toggles and extra fullscreen options.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/YTLitePlus/YTLitePlus-Altstore/main/Youtube_logo-512.png",
       "icon": "https://raw.githubusercontent.com/YTLitePlus/YTLitePlus-Altstore/main/Youtube_logo-512.png",
       "tintColor": "000000",
@@ -59,12 +59,12 @@
           "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.41/b69b2cfd-8c9e-4f14-83d9-27678463c84Y.ipa",
           "size": 141503968,
           "minOSVersion": "17.0",
-          "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: DontEatMyContent, VolumeBoostYT, YTABConfig, YTKACE, YTweaks, YouGroupSettings, YouSlider, libcolorpicker\n• Features: Zoom to almost fill (experimental), Advanced, Report an issue, Disable ambient mode in landscape, DontEatMyContent, Relaunch YouTube to apply changes, This device is not supported, View source code… and 318 more\n• Extensions: Safari extension · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modded YouTube build with YTKACE at its core, adding ad blocking, downloads, background audio, Picture in Picture, SponsorBlock and Return YouTube…"
+          "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: DontEatMyContent, VolumeBoostYT, YTABConfig, YTKACE, YTweaks, YouGroupSettings, YouSlider, libcolorpicker\n• Bundle ID: com.google.ios.youtube\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modded YouTube build with YTKACE at its core, adding ad blocking, downloads, background audio, Picture in Picture, SponsorBlock and Return YouTube…"
         }
       ],
       "version": "21.51.1",
       "versionDate": "2026-12-23",
-      "versionDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: DontEatMyContent, VolumeBoostYT, YTABConfig, YTKACE, YTweaks, YouGroupSettings, YouSlider, libcolorpicker\n• Features: Zoom to almost fill (experimental), Advanced, Report an issue, Disable ambient mode in landscape, DontEatMyContent, Relaunch YouTube to apply changes, This device is not supported, View source code… and 318 more\n• Extensions: Safari extension · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modded YouTube build with YTKACE at its core, adding ad blocking, downloads, background audio, Picture in Picture, SponsorBlock and Return YouTube…",
+      "versionDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: DontEatMyContent, VolumeBoostYT, YTABConfig, YTKACE, YTweaks, YouGroupSettings, YouSlider, libcolorpicker\n• Bundle ID: com.google.ios.youtube\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modded YouTube build with YTKACE at its core, adding ad blocking, downloads, background audio, Picture in Picture, SponsorBlock and Return YouTube…",
       "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.41/b69b2cfd-8c9e-4f14-83d9-27678463c84Y.ipa",
       "size": 141503968,
       "minOSVersion": "17.0",
@@ -77,7 +77,7 @@
       "bundleID": "com.google.ios.youtubemusic",
       "developerName": "Ginsu / dayanch96",
       "subtitle": "Tweaks: YTMusicUltimate",
-      "localizedDescription": "• Tweaks: YTMusicUltimate\n• Features: Skips warnings about potentially harmful content, OLED Dark Keyboard, Download cover image, Select Action, Audio, Source code, Background playback, Saved to Photos… and 69 more\n• Extensions: 2 widgets, Notifications, Siri · uses 5 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified YouTube Music build with YTMusicUltimate, which unlocks background playback, audio and cover art downloads, ad removal, and SponsorBlock skipping.",
+      "localizedDescription": "• Tweaks: YTMusicUltimate\n• Bundle ID: com.google.ios.youtubemusic\n• iOS 16.0 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified YouTube Music build with YTMusicUltimate, which unlocks background playback, audio and cover art downloads, ad removal, and SponsorBlock skipping.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Youtube_Music_icon.svg/2048px-Youtube_Music_icon.svg.png",
       "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Youtube_Music_icon.svg/2048px-Youtube_Music_icon.svg.png",
       "tintColor": "000000",
@@ -89,12 +89,12 @@
           "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.20/15473241-184d-498c-b486-f317f81558TM.ipa",
           "size": 101201973,
           "minOSVersion": "16.0",
-          "localizedDescription": "• Tweaks: YTMusicUltimate\n• Features: Skips warnings about potentially harmful content, OLED Dark Keyboard, Download cover image, Select Action, Audio, Source code, Background playback, Saved to Photos… and 69 more\n• Extensions: 2 widgets, Notifications, Siri · uses 5 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified YouTube Music build with YTMusicUltimate, which unlocks background playback, audio and cover art downloads, ad removal, and SponsorBlock…"
+          "localizedDescription": "• Tweaks: YTMusicUltimate\n• Bundle ID: com.google.ios.youtubemusic\n• iOS 16.0 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified YouTube Music build with YTMusicUltimate, which unlocks background playback, audio and cover art downloads, ad removal, and SponsorBlock…"
         }
       ],
       "version": "9.22.2",
       "versionDate": "2026-06-02",
-      "versionDescription": "• Tweaks: YTMusicUltimate\n• Features: Skips warnings about potentially harmful content, OLED Dark Keyboard, Download cover image, Select Action, Audio, Source code, Background playback, Saved to Photos… and 69 more\n• Extensions: 2 widgets, Notifications, Siri · uses 5 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified YouTube Music build with YTMusicUltimate, which unlocks background playback, audio and cover art downloads, ad removal, and SponsorBlock…",
+      "versionDescription": "• Tweaks: YTMusicUltimate\n• Bundle ID: com.google.ios.youtubemusic\n• iOS 16.0 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified YouTube Music build with YTMusicUltimate, which unlocks background playback, audio and cover art downloads, ad removal, and SponsorBlock…",
       "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.20/15473241-184d-498c-b486-f317f81558TM.ipa",
       "size": 101201973,
       "minOSVersion": "16.0",
@@ -107,7 +107,7 @@
       "bundleID": "com.burbn.instagram.nyx",
       "developerName": "Moe",
       "subtitle": "Tweaks: Nyx",
-      "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: MadeByMohkg, Nyx, sideloadFixerLol\n• Extensions: 3 widgets, Share, Notifications, Safari extension, Screen broadcast, Lock Screen camera · uses 10 App IDs\n• iOS 16.3 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInstagramNyx adds a Nyx tweak to Instagram with photo and video downloads in any quality, private browsing with adaptive activity status, hidden suggested posts, and a profile tracker with growth stats. Open the Nyx menu by shaking your device or holding the Home Button.",
+      "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: MadeByMohkg, Nyx, sideloadFixerLol\n• Bundle ID: com.burbn.instagram\n• iOS 16.3 or later · iPad, iPhone · uses 10 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInstagramNyx adds a Nyx tweak to Instagram with photo and video downloads in any quality, private browsing with adaptive activity status, hidden suggested posts, and a profile tracker with growth stats. Open the Nyx menu by shaking your device or holding the Home Button.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/qnblackcat/AltStore/main/ScreenShot/800px-Instagram_logo_2016.svg.png",
       "icon": "https://raw.githubusercontent.com/qnblackcat/AltStore/main/ScreenShot/800px-Instagram_logo_2016.svg.png",
       "tintColor": "000000",
@@ -119,12 +119,12 @@
           "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.10/c9f0ce63-f581-4faf-b580-af98574f2f5N.ipa",
           "size": 294791176,
           "minOSVersion": "16.3",
-          "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: MadeByMohkg, Nyx, sideloadFixerLol\n• Extensions: 3 widgets, Share, Notifications, Safari extension, Screen broadcast, Lock Screen camera · uses 10 App IDs\n• iOS 16.3 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInstagramNyx adds a Nyx tweak to Instagram with photo and video downloads in any quality, private browsing with adaptive activity status, hidden…"
+          "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: MadeByMohkg, Nyx, sideloadFixerLol\n• Bundle ID: com.burbn.instagram\n• iOS 16.3 or later · iPad, iPhone · uses 10 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInstagramNyx adds a Nyx tweak to Instagram with photo and video downloads in any quality, private browsing with adaptive activity status, hidden…"
         }
       ],
       "version": "420.0.0",
       "versionDate": "2026-03-14",
-      "versionDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: MadeByMohkg, Nyx, sideloadFixerLol\n• Extensions: 3 widgets, Share, Notifications, Safari extension, Screen broadcast, Lock Screen camera · uses 10 App IDs\n• iOS 16.3 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInstagramNyx adds a Nyx tweak to Instagram with photo and video downloads in any quality, private browsing with adaptive activity status, hidden…",
+      "versionDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: MadeByMohkg, Nyx, sideloadFixerLol\n• Bundle ID: com.burbn.instagram\n• iOS 16.3 or later · iPad, iPhone · uses 10 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInstagramNyx adds a Nyx tweak to Instagram with photo and video downloads in any quality, private browsing with adaptive activity status, hidden…",
       "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.10/c9f0ce63-f581-4faf-b580-af98574f2f5N.ipa",
       "size": 294791176,
       "minOSVersion": "16.3",
@@ -137,7 +137,7 @@
       "bundleID": "com.burbn.instagram.theta",
       "developerName": "Moe",
       "subtitle": "Tweaks: Theta, ffmpeg",
-      "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: MadeByMohkg, Theta, sideloadFixerLol\n• Extensions: 3 widgets, Share, Notifications, Safari extension, Screen broadcast, Lock Screen camera · uses 10 App IDs\n• iOS 16.3 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInstagram with Theta adds media downloads for posts, reels, profile pictures and audio, plus ad hiding, privacy controls for stories and messages, and confirmation prompts. To open the tweak's settings, restart the app and then hold down the home button.",
+      "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: MadeByMohkg, Theta, sideloadFixerLol\n• Bundle ID: com.burbn.instagram\n• iOS 16.3 or later · iPad, iPhone · uses 10 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInstagram with Theta adds media downloads for posts, reels, profile pictures and audio, plus ad hiding, privacy controls for stories and messages, and confirmation prompts. To open the tweak's settings, restart the app and then hold down the home button.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/qnblackcat/AltStore/main/ScreenShot/800px-Instagram_logo_2016.svg.png",
       "icon": "https://raw.githubusercontent.com/qnblackcat/AltStore/main/ScreenShot/800px-Instagram_logo_2016.svg.png",
       "tintColor": "000000",
@@ -149,12 +149,12 @@
           "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.10/670ef2c4-4a08-47fa-9203-cfb132b0644T.ipa",
           "size": 299927006,
           "minOSVersion": "16.3",
-          "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: MadeByMohkg, Theta, sideloadFixerLol\n• Extensions: 3 widgets, Share, Notifications, Safari extension, Screen broadcast, Lock Screen camera · uses 10 App IDs\n• iOS 16.3 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInstagram with Theta adds media downloads for posts, reels, profile pictures and audio, plus ad hiding, privacy controls for stories and messages…"
+          "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: MadeByMohkg, Theta, sideloadFixerLol\n• Bundle ID: com.burbn.instagram\n• iOS 16.3 or later · iPad, iPhone · uses 10 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInstagram with Theta adds media downloads for posts, reels, profile pictures and audio, plus ad hiding, privacy controls for stories and messages…"
         }
       ],
       "version": "420.0.0",
       "versionDate": "2026-03-14",
-      "versionDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: MadeByMohkg, Theta, sideloadFixerLol\n• Extensions: 3 widgets, Share, Notifications, Safari extension, Screen broadcast, Lock Screen camera · uses 10 App IDs\n• iOS 16.3 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInstagram with Theta adds media downloads for posts, reels, profile pictures and audio, plus ad hiding, privacy controls for stories and messages…",
+      "versionDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: MadeByMohkg, Theta, sideloadFixerLol\n• Bundle ID: com.burbn.instagram\n• iOS 16.3 or later · iPad, iPhone · uses 10 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInstagram with Theta adds media downloads for posts, reels, profile pictures and audio, plus ad hiding, privacy controls for stories and messages…",
       "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.10/670ef2c4-4a08-47fa-9203-cfb132b0644T.ipa",
       "size": 299927006,
       "minOSVersion": "16.3",

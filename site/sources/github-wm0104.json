@@ -17,7 +17,7 @@
       "bundleID": "com.wm0104.RepoPocket",
       "developerName": "wm0104",
       "subtitle": "RepoPocket is a lightweight GitHub client for iOS that lets you browse repositories and code, edit and commit files, manage releases and Actions…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Share · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRepoPocket is a lightweight GitHub client for iOS that lets you browse repositories and code, edit and commit files, manage releases and Actions, and run local Git operations. It was built with help from Codex.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.wm0104.RepoPocket\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRepoPocket is a lightweight GitHub client for iOS that lets you browse repositories and code, edit and commit files, manage releases and Actions, and run local Git operations. It was built with help from Codex.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RepoPocket/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RepoPocket/icon.webp",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/wm0104/RepoPocket/releases/download/v1.2.9/RepoPocket.ipa",
           "size": 13588573,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Share · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRepoPocket is a lightweight GitHub client for iOS that lets you browse repositories and code, edit and commit files, manage releases and Actions…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.wm0104.RepoPocket\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRepoPocket is a lightweight GitHub client for iOS that lets you browse repositories and code, edit and commit files, manage releases and Actions…"
         }
       ],
       "version": "1.2.9",
       "versionDate": "2026-12-01",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Share · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRepoPocket is a lightweight GitHub client for iOS that lets you browse repositories and code, edit and commit files, manage releases and Actions…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.wm0104.RepoPocket\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRepoPocket is a lightweight GitHub client for iOS that lets you browse repositories and code, edit and commit files, manage releases and Actions…",
       "downloadURL": "https://github.com/wm0104/RepoPocket/releases/download/v1.2.9/RepoPocket.ipa",
       "size": 13588573,
       "minOSVersion": "15.0",

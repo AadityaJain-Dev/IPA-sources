@@ -17,7 +17,7 @@
       "bundleID": "app.seanime.tenji",
       "developerName": "5rahim",
       "subtitle": "Seanime Tenji is a client for your own Seanime server, letting you stream anime and read manga with offline support for downloaded content.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 16.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSeanime Tenji is a client for your own Seanime server, letting you stream anime and read manga with offline support for downloaded content.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: app.seanime.tenji\n• iOS 16.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSeanime Tenji is a client for your own Seanime server, letting you stream anime and read manga with offline support for downloaded content.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/5rahim/seanime-tenji/cc29022fcc986e7ab8a3810b6922da4ec7e626c7/src/assets/images/icon.png",
       "icon": "https://raw.githubusercontent.com/5rahim/seanime-tenji/cc29022fcc986e7ab8a3810b6922da4ec7e626c7/src/assets/images/icon.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/5rahim/seanime-tenji/releases/download/v0.4.0-24.24-20261031-cc29022/seanime-tenji-v0.4.0-24-20261031-cc29022.ipa",
           "size": 33505178,
           "minOSVersion": "16.4",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 16.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSeanime Tenji is a client for your own Seanime server, letting you stream anime and read manga with offline support for downloaded content."
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: app.seanime.tenji\n• iOS 16.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSeanime Tenji is a client for your own Seanime server, letting you stream anime and read manga with offline support for downloaded content."
         }
       ],
       "version": "0.4.0",
       "versionDate": "2026-10-31",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 16.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSeanime Tenji is a client for your own Seanime server, letting you stream anime and read manga with offline support for downloaded content.",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: app.seanime.tenji\n• iOS 16.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSeanime Tenji is a client for your own Seanime server, letting you stream anime and read manga with offline support for downloaded content.",
       "downloadURL": "https://github.com/5rahim/seanime-tenji/releases/download/v0.4.0-24.24-20261031-cc29022/seanime-tenji-v0.4.0-24-20261031-cc29022.ipa",
       "size": 33505178,
       "minOSVersion": "16.4",

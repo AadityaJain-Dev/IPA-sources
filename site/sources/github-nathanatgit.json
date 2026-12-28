@@ -17,7 +17,7 @@
       "bundleID": "com.nathanhanapps.styleport",
       "developerName": "nathanatgit",
       "subtitle": "Palettify brings newer Photographic Styles controls to HEIC photos shot on older iPhones, letting you adjust the look of images your device could…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Share · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPalettify brings newer Photographic Styles controls to HEIC photos shot on older iPhones, letting you adjust the look of images your device could not style itself. It works on existing HEIC files rather than adding a camera feature.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.nathanhanapps.styleport\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPalettify brings newer Photographic Styles controls to HEIC photos shot on older iPhones, letting you adjust the look of images your device could not style itself. It works on existing HEIC files rather than adding a camera feature.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/nathanatgit/Shalielie/657e4ea421034b121dca09b83bd98298f69026c0/swiftPort/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "icon": "https://raw.githubusercontent.com/nathanatgit/Shalielie/657e4ea421034b121dca09b83bd98298f69026c0/swiftPort/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/nathanatgit/Shalielie/releases/download/v0.7.5/Palettify-unsigned.ipa",
           "size": 47189085,
           "minOSVersion": "17.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Share · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPalettify brings newer Photographic Styles controls to HEIC photos shot on older iPhones, letting you adjust the look of images your device could…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.nathanhanapps.styleport\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPalettify brings newer Photographic Styles controls to HEIC photos shot on older iPhones, letting you adjust the look of images your device could…"
         }
       ],
       "version": "0.7.5",
       "versionDate": "2026-11-04",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Share · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPalettify brings newer Photographic Styles controls to HEIC photos shot on older iPhones, letting you adjust the look of images your device could…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.nathanhanapps.styleport\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPalettify brings newer Photographic Styles controls to HEIC photos shot on older iPhones, letting you adjust the look of images your device could…",
       "downloadURL": "https://github.com/nathanatgit/Shalielie/releases/download/v0.7.5/Palettify-unsigned.ipa",
       "size": 47189085,
       "minOSVersion": "17.0",

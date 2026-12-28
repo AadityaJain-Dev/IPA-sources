@@ -1,26 +1,56 @@
 {
-  "name": "owngoal-dev",
+  "name": "OwnGoal Studio",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-owngoal-dev",
   "subtitle": "Developer’s own releases",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-owngoal-dev.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-owngoal-dev.png",
   "website": "https://github.com/owngoal-dev",
   "META": {
-    "repoName": "owngoal-dev",
+    "repoName": "OwnGoal Studio",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-owngoal-dev.png"
   },
   "news": [],
   "apps": [
+    {
+      "name": "Ghost Remote",
+      "bundleIdentifier": "wiki.qaq.GhostRemote",
+      "bundleID": "wiki.qaq.GhostRemote",
+      "developerName": "OwnGoal Studio",
+      "subtitle": "Ghost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that…",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: wiki.qaq.GhostRemote\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGhost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that device, then tap + and pair with the six-digit code it shows.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp",
+      "tintColor": "3795ff",
+      "versions": [
+        {
+          "version": "1.7.5",
+          "buildVersion": "476",
+          "date": "2026-12-28",
+          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.5-476/GhostRemote-1.7.5-476.ipa",
+          "size": 7140320,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: wiki.qaq.GhostRemote\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGhost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that…"
+        }
+      ],
+      "version": "1.7.5",
+      "versionDate": "2026-12-28",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: wiki.qaq.GhostRemote\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGhost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that…",
+      "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.5-476/GhostRemote-1.7.5-476.ipa",
+      "size": 7140320,
+      "minOSVersion": "15.0",
+      "fullDate": "20261228000000",
+      "type": 1
+    },
     {
       "name": "Fila",
       "bundleIdentifier": "wiki.qaq.fila",
       "bundleID": "wiki.qaq.fila",
       "developerName": "owngoal-dev",
       "subtitle": "Fila is a file manager for browsing your own files, archives and SMB network shares in one place.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Action · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFila is a file manager for browsing your own files, archives and SMB network shares in one place.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: wiki.qaq.fila\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFila is a file manager for browsing your own files, archives and SMB network shares in one place.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/owngoal-dev/Fila/45a99e2b383613c0f34982b773e535fdcf638086/Documentation/Site/icon.png",
       "icon": "https://raw.githubusercontent.com/owngoal-dev/Fila/45a99e2b383613c0f34982b773e535fdcf638086/Documentation/Site/icon.png",
-      "tintColor": "000000",
+      "tintColor": "579dbd",
       "versions": [
         {
           "version": "0.8.15",
@@ -29,46 +59,16 @@
           "downloadURL": "https://github.com/owngoal-dev/Fila/releases/download/v0.8.15/Fila_0.8.15.ipa",
           "size": 21178948,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Action · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFila is a file manager for browsing your own files, archives and SMB network shares in one place."
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: wiki.qaq.fila\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFila is a file manager for browsing your own files, archives and SMB network shares in one place."
         }
       ],
       "version": "0.8.15",
       "versionDate": "2026-12-26",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Action · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFila is a file manager for browsing your own files, archives and SMB network shares in one place.",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: wiki.qaq.fila\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFila is a file manager for browsing your own files, archives and SMB network shares in one place.",
       "downloadURL": "https://github.com/owngoal-dev/Fila/releases/download/v0.8.15/Fila_0.8.15.ipa",
       "size": 21178948,
       "minOSVersion": "15.0",
       "fullDate": "20261226000000",
-      "type": 1
-    },
-    {
-      "name": "Ghost Remote",
-      "bundleIdentifier": "wiki.qaq.GhostRemote",
-      "bundleID": "wiki.qaq.GhostRemote",
-      "developerName": "OwnGoal Studio",
-      "subtitle": "Ghost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGhost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that device, then tap + and pair with the six-digit code it shows.",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp",
-      "tintColor": "000000",
-      "versions": [
-        {
-          "version": "1.7.5",
-          "buildVersion": "475",
-          "date": "2026-12-25",
-          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.5-475/GhostRemote-1.7.5-475.ipa",
-          "size": 7140067,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGhost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that…"
-        }
-      ],
-      "version": "1.7.5",
-      "versionDate": "2026-12-25",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGhost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that…",
-      "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.5-475/GhostRemote-1.7.5-475.ipa",
-      "size": 7140067,
-      "minOSVersion": "15.0",
-      "fullDate": "20261225000000",
       "type": 1
     }
   ]

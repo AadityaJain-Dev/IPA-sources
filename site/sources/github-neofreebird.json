@@ -17,7 +17,7 @@
       "bundleID": "com.atebits.Tweetie2",
       "developerName": "NeoFreeBird",
       "subtitle": "Tweaks: bhFLEX, BHTwitter, CallessKit",
-      "localizedDescription": "• Tweaks: BHTwitter, CallessKit, libbhFLEX\n• Tweak updated\n• Features: Lock Twitter, No ads, No Twitter Blue prompts, Keep the navigation bar visible, Use left-to-right layout, No focus lost, Always show the scroll bar, Enable iPad split view… and 191 more\n• Extensions: Widget, Share, Notifications, Safari extension · uses 6 App IDs\n• iOS 15.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified X (Twitter) build that restores classic Twitter branding and adds BHTwitter extras like video downloads, ad removal, premium features, themes and custom tab bar options. To open the NeoFreeBird settings, hold the Twitter/X icon at the top of the main feed.",
+      "localizedDescription": "• Tweaks: BHTwitter, CallessKit, libbhFLEX\n• Bundle ID: com.atebits.Tweetie2\n• iOS 15.4 or later · iPhone, iPad · uses 6 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified X (Twitter) build that restores classic Twitter branding and adds BHTwitter extras like video downloads, ad removal, premium features, themes and custom tab bar options. To open the NeoFreeBird settings, hold the Twitter/X icon at the top of the main feed.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NeoFreeBird/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NeoFreeBird/icon.webp",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.12.0/NeoFreeBird-sideloaded-Twitter_6.12.0_12.53.ipa",
           "size": 307178053,
           "minOSVersion": "15.4",
-          "localizedDescription": "• Tweaks: BHTwitter, CallessKit, libbhFLEX\n• Tweak updated\n• Features: Lock Twitter, No ads, No Twitter Blue prompts, Keep the navigation bar visible, Use left-to-right layout, No focus lost, Always show the scroll bar, Enable iPad split view… and 191 more\n• Extensions: Widget, Share, Notifications, Safari extension · uses 6 App IDs\n• iOS 15.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified X (Twitter) build that restores classic Twitter branding and adds BHTwitter extras like video downloads, ad removal, premium features…"
+          "localizedDescription": "• Tweaks: BHTwitter, CallessKit, libbhFLEX\n• Bundle ID: com.atebits.Tweetie2\n• iOS 15.4 or later · iPhone, iPad · uses 6 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified X (Twitter) build that restores classic Twitter branding and adds BHTwitter extras like video downloads, ad removal, premium features…"
         }
       ],
       "version": "12.53",
       "versionDate": "2026-12-17",
-      "versionDescription": "• Tweaks: BHTwitter, CallessKit, libbhFLEX\n• Tweak updated\n• Features: Lock Twitter, No ads, No Twitter Blue prompts, Keep the navigation bar visible, Use left-to-right layout, No focus lost, Always show the scroll bar, Enable iPad split view… and 191 more\n• Extensions: Widget, Share, Notifications, Safari extension · uses 6 App IDs\n• iOS 15.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified X (Twitter) build that restores classic Twitter branding and adds BHTwitter extras like video downloads, ad removal, premium features…",
+      "versionDescription": "• Tweaks: BHTwitter, CallessKit, libbhFLEX\n• Bundle ID: com.atebits.Tweetie2\n• iOS 15.4 or later · iPhone, iPad · uses 6 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified X (Twitter) build that restores classic Twitter branding and adds BHTwitter extras like video downloads, ad removal, premium features…",
       "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.12.0/NeoFreeBird-sideloaded-Twitter_6.12.0_12.53.ipa",
       "size": 307178053,
       "minOSVersion": "15.4",

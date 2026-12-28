@@ -17,10 +17,10 @@
       "bundleID": "com.vsvirskyi.phoneshare",
       "developerName": "viktor-svirsky",
       "subtitle": "Tether shares your iPhone's mobile data with other devices over WireGuard, so their traffic routes through the phone's connection. It's useful for…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 26.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTether shares your iPhone's mobile data with other devices over WireGuard, so their traffic routes through the phone's connection. It's useful for getting a laptop or tablet online through your phone's data plan.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.vsvirskyi.phoneshare\n• iOS 26.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTether shares your iPhone's mobile data with other devices over WireGuard, so their traffic routes through the phone's connection. It's useful for getting a laptop or tablet online through your phone's data plan.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/viktor-svirsky/tether/cbb65bd900e7010f35d6ead734f3193dbc1b117f/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "icon": "https://raw.githubusercontent.com/viktor-svirsky/tether/cbb65bd900e7010f35d6ead734f3193dbc1b117f/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
-      "tintColor": "000000",
+      "tintColor": "e54430",
       "versions": [
         {
           "version": "1.18.0",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.18.0/Tether.ipa",
           "size": 7166044,
           "minOSVersion": "26.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 26.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTether shares your iPhone's mobile data with other devices over WireGuard, so their traffic routes through the phone's connection. It's useful for…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.vsvirskyi.phoneshare\n• iOS 26.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTether shares your iPhone's mobile data with other devices over WireGuard, so their traffic routes through the phone's connection. It's useful for…"
         }
       ],
       "version": "1.18.0",
       "versionDate": "2026-12-27",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 26.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTether shares your iPhone's mobile data with other devices over WireGuard, so their traffic routes through the phone's connection. It's useful for…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.vsvirskyi.phoneshare\n• iOS 26.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTether shares your iPhone's mobile data with other devices over WireGuard, so their traffic routes through the phone's connection. It's useful for…",
       "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.18.0/Tether.ipa",
       "size": 7166044,
       "minOSVersion": "26.0",

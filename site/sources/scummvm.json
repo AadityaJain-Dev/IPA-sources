@@ -17,7 +17,7 @@
       "bundleID": "org.scummvm.scummvm",
       "developerName": "ScummVM Team",
       "subtitle": "ScummVM lets you run classic point-and-click adventure and role-playing games on iOS, provided you supply your own game data files. It supports over…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 9.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nScummVM lets you run classic point-and-click adventure and role-playing games on iOS, provided you supply your own game data files. It supports over 250 titles from studios like LucasArts, Sierra and Revolution, including Monkey Island, Broken Sword and Myst.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.scummvm.scummvm\n• iOS 9.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nScummVM lets you run classic point-and-click adventure and role-playing games on iOS, provided you supply your own game data files. It supports over 250 titles from studios like LucasArts, Sierra and Revolution, including Monkey Island, Broken Sword and Myst.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://i.imgur.com/sSQhbwJ.png",
       "icon": "https://i.imgur.com/sSQhbwJ.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://downloads.scummvm.org/frs/scummvm/2.6.0/scummvm-2.6.0-ios.ipa",
           "size": 92033520,
           "minOSVersion": "9.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 9.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nScummVM lets you run classic point-and-click adventure and role-playing games on iOS, provided you supply your own game data files. It supports over…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.scummvm.scummvm\n• iOS 9.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nScummVM lets you run classic point-and-click adventure and role-playing games on iOS, provided you supply your own game data files. It supports over…"
         }
       ],
       "version": "2.6.0",
       "versionDate": "2022-07-25",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 9.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nScummVM lets you run classic point-and-click adventure and role-playing games on iOS, provided you supply your own game data files. It supports over…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.scummvm.scummvm\n• iOS 9.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nScummVM lets you run classic point-and-click adventure and role-playing games on iOS, provided you supply your own game data files. It supports over…",
       "downloadURL": "https://downloads.scummvm.org/frs/scummvm/2.6.0/scummvm-2.6.0-ios.ipa",
       "size": 92033520,
       "minOSVersion": "9.0",

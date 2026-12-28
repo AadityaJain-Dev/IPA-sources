@@ -17,7 +17,7 @@
       "bundleID": "ani.aayush262.dartotsu",
       "developerName": "aayush2622",
       "subtitle": "Dartotsu is a Flutter rewrite of Dantotsu for tracking and managing your anime, manga and novel lists across AniList, MyAnimeList, Simkl, Kitsu…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDartotsu is a Flutter rewrite of Dantotsu for tracking and managing your anime, manga and novel lists across AniList, MyAnimeList, Simkl, Kitsu, MangaBaka and MangaUpdates. It runs on Android, iOS, Windows, Linux and macOS.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: ani.aayush262.dartotsu\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDartotsu is a Flutter rewrite of Dantotsu for tracking and managing your anime, manga and novel lists across AniList, MyAnimeList, Simkl, Kitsu, MangaBaka and MangaUpdates. It runs on Android, iOS, Windows, Linux and macOS.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dartotsu/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dartotsu/icon.webp",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/aayush2622/Dartotsu/releases/download/v1.2.2/Dartotsu-iOS-v1.2.2.ipa",
           "size": 88947089,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDartotsu is a Flutter rewrite of Dantotsu for tracking and managing your anime, manga and novel lists across AniList, MyAnimeList, Simkl, Kitsu…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: ani.aayush262.dartotsu\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDartotsu is a Flutter rewrite of Dantotsu for tracking and managing your anime, manga and novel lists across AniList, MyAnimeList, Simkl, Kitsu…"
         }
       ],
       "version": "1.2.2",
       "versionDate": "2026-11-24",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDartotsu is a Flutter rewrite of Dantotsu for tracking and managing your anime, manga and novel lists across AniList, MyAnimeList, Simkl, Kitsu…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: ani.aayush262.dartotsu\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDartotsu is a Flutter rewrite of Dantotsu for tracking and managing your anime, manga and novel lists across AniList, MyAnimeList, Simkl, Kitsu…",
       "downloadURL": "https://github.com/aayush2622/Dartotsu/releases/download/v1.2.2/Dartotsu-iOS-v1.2.2.ipa",
       "size": 88947089,
       "minOSVersion": "15.0",

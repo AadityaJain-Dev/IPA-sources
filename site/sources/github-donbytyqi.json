@@ -17,7 +17,7 @@
       "bundleID": "app.scenebox.SceneBox",
       "developerName": "donbytyqi",
       "subtitle": "SceneBox is a media player that also works as a BitTorrent and HTTP client, pulling streams and files from third-party services and peers you…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSceneBox is a media player that also works as a BitTorrent and HTTP client, pulling streams and files from third-party services and peers you configure yourself. It hosts no content, so you are responsible for what you access and for staying within your local laws.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: app.scenebox.SceneBox\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSceneBox is a media player that also works as a BitTorrent and HTTP client, pulling streams and files from third-party services and peers you configure yourself. It hosts no content, so you are responsible for what you access and for staying within your local laws.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SceneBox/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SceneBox/icon.webp",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/donbytyqi/scenebox/releases/download/v1.0.4/SceneBox-1.0.4.ipa",
           "size": 30593765,
           "minOSVersion": "18.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSceneBox is a media player that also works as a BitTorrent and HTTP client, pulling streams and files from third-party services and peers you…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: app.scenebox.SceneBox\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSceneBox is a media player that also works as a BitTorrent and HTTP client, pulling streams and files from third-party services and peers you…"
         }
       ],
       "version": "1.0.4",
       "versionDate": "2026-09-23",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSceneBox is a media player that also works as a BitTorrent and HTTP client, pulling streams and files from third-party services and peers you…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: app.scenebox.SceneBox\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSceneBox is a media player that also works as a BitTorrent and HTTP client, pulling streams and files from third-party services and peers you…",
       "downloadURL": "https://github.com/donbytyqi/scenebox/releases/download/v1.0.4/SceneBox-1.0.4.ipa",
       "size": 30593765,
       "minOSVersion": "18.0",

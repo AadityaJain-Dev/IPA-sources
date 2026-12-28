@@ -17,10 +17,10 @@
       "bundleID": "ren.onekb.openuu",
       "developerName": "onekb",
       "subtitle": "OpenUU is a remote desktop tool that can display a single app from another computer as its own window on your iPhone or iPad.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOpenUU is a remote desktop tool that can display a single app from another computer as its own window on your iPhone or iPad.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: ren.onekb.openuu\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOpenUU is a remote desktop tool that can display a single app from another computer as its own window on your iPhone or iPad.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/onekb/OpenUU/5ac2f5870c4c13fdc0ce875ff92eb3889014fb3b/apps/ios/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "icon": "https://raw.githubusercontent.com/onekb/OpenUU/5ac2f5870c4c13fdc0ce875ff92eb3889014fb3b/apps/ios/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "tintColor": "000000",
+      "tintColor": "3aa4a0",
       "versions": [
         {
           "version": "0.13.0",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/onekb/OpenUU/releases/download/v0.13.0/OpenUU-v0.13.0-iOS-unsigned.ipa",
           "size": 13211631,
           "minOSVersion": "17.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOpenUU is a remote desktop tool that can display a single app from another computer as its own window on your iPhone or iPad."
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: ren.onekb.openuu\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOpenUU is a remote desktop tool that can display a single app from another computer as its own window on your iPhone or iPad."
         }
       ],
       "version": "0.13.0",
       "versionDate": "2026-12-25",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOpenUU is a remote desktop tool that can display a single app from another computer as its own window on your iPhone or iPad.",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: ren.onekb.openuu\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOpenUU is a remote desktop tool that can display a single app from another computer as its own window on your iPhone or iPad.",
       "downloadURL": "https://github.com/onekb/OpenUU/releases/download/v0.13.0/OpenUU-v0.13.0-iOS-unsigned.ipa",
       "size": 13211631,
       "minOSVersion": "17.0",

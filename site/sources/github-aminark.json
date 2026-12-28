@@ -17,28 +17,28 @@
       "bundleID": "com.epiboly.legado",
       "developerName": "Aminark",
       "subtitle": "An open source iOS reader built to work with Legado book sources, with bookshelves, search, reading layout options, local TXT files, text to speech…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAn open source iOS reader built to work with Legado book sources, with bookshelves, search, reading layout options, local TXT files, text to speech and RSS. It ships with no sources or online library, so you need to import your own book sources.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.epiboly.legado\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAn open source iOS reader built to work with Legado book sources, with bookshelves, search, reading layout options, local TXT files, text to speech and RSS. It ships with no sources or online library, so you need to import your own book sources.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/icon.webp",
-      "tintColor": "000000",
+      "tintColor": "b18e66",
       "versions": [
         {
-          "version": "0.1.29",
-          "buildVersion": "44",
-          "date": "2026-12-25",
-          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.29/legado-ios-v0.1.29-build44-unsigned.ipa",
-          "size": 33499879,
+          "version": "0.1.30",
+          "buildVersion": "45",
+          "date": "2026-12-28",
+          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.30/legado-ios-v0.1.30-build45-unsigned.ipa",
+          "size": 33691930,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAn open source iOS reader built to work with Legado book sources, with bookshelves, search, reading layout options, local TXT files, text to speech…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.epiboly.legado\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAn open source iOS reader built to work with Legado book sources, with bookshelves, search, reading layout options, local TXT files, text to speech…"
         }
       ],
-      "version": "0.1.29",
-      "versionDate": "2026-12-25",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAn open source iOS reader built to work with Legado book sources, with bookshelves, search, reading layout options, local TXT files, text to speech…",
-      "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.29/legado-ios-v0.1.29-build44-unsigned.ipa",
-      "size": 33499879,
+      "version": "0.1.30",
+      "versionDate": "2026-12-28",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.epiboly.legado\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAn open source iOS reader built to work with Legado book sources, with bookshelves, search, reading layout options, local TXT files, text to speech…",
+      "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.30/legado-ios-v0.1.30-build45-unsigned.ipa",
+      "size": 33691930,
       "minOSVersion": "15.0",
-      "fullDate": "20261225000000",
+      "fullDate": "20261228000000",
       "type": 1
     }
   ]

@@ -17,10 +17,10 @@
       "bundleID": "com.beatboss.beatboss",
       "developerName": "TheVolecitor",
       "subtitle": "BeatBoss is a music player with playlists and lyrics, plus add-ons for searching and streaming from extra sources.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBeatBoss is a music player with playlists and lyrics, plus add-ons for searching and streaming from extra sources.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.beatboss.beatboss\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBeatBoss is a music player with playlists and lyrics, plus add-ons for searching and streaming from extra sources.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/TheVolecitor/BeatBoss/9e22f88de8ab286c044977f3f9057a77eaca9a73/assets/icon.png",
       "icon": "https://raw.githubusercontent.com/TheVolecitor/BeatBoss/9e22f88de8ab286c044977f3f9057a77eaca9a73/assets/icon.png",
-      "tintColor": "000000",
+      "tintColor": "6ea41f",
       "versions": [
         {
           "version": "2.1.0",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/TheVolecitor/BeatBoss/releases/download/2.1.0/BeatBoss-iOS-Unsigned-2.1.0.ipa",
           "size": 26655824,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBeatBoss is a music player with playlists and lyrics, plus add-ons for searching and streaming from extra sources."
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.beatboss.beatboss\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBeatBoss is a music player with playlists and lyrics, plus add-ons for searching and streaming from extra sources."
         }
       ],
       "version": "2.1.0",
       "versionDate": "2026-12-26",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBeatBoss is a music player with playlists and lyrics, plus add-ons for searching and streaming from extra sources.",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.beatboss.beatboss\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBeatBoss is a music player with playlists and lyrics, plus add-ons for searching and streaming from extra sources.",
       "downloadURL": "https://github.com/TheVolecitor/BeatBoss/releases/download/2.1.0/BeatBoss-iOS-Unsigned-2.1.0.ipa",
       "size": 26655824,
       "minOSVersion": "15.0",

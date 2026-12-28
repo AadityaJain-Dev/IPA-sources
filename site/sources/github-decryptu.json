@@ -17,28 +17,28 @@
       "bundleID": "io.github.decryptu.pokerecomp",
       "developerName": "Decryptu",
       "subtitle": "A native remake of the Game Boy era Pokémon games, rebuilt for modern devices. It does not include any game data, so you need to supply your own…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA native remake of the Game Boy era Pokémon games, rebuilt for modern devices. It does not include any game data, so you need to supply your own cartridge dump to play.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: io.github.decryptu.pokerecomp\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA native remake of the Game Boy era Pokémon games, rebuilt for modern devices. It does not include any game data, so you need to supply your own cartridge dump to play.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Decryptu/pokerecomp/330597df90725b2f5ee688e417a1824d7a1fd9e8/app_icon.png",
       "icon": "https://raw.githubusercontent.com/Decryptu/pokerecomp/330597df90725b2f5ee688e417a1824d7a1fd9e8/app_icon.png",
-      "tintColor": "000000",
+      "tintColor": "c08a37",
       "versions": [
         {
-          "version": "0.1.95",
-          "buildVersion": "0.1.95",
-          "date": "2026-12-27",
-          "downloadURL": "https://github.com/Decryptu/pokerecomp/releases/download/v0.1.95/pokerecomp-0.1.95-ios.ipa",
-          "size": 36554073,
+          "version": "0.1.98",
+          "buildVersion": "0.1.98",
+          "date": "2026-12-28",
+          "downloadURL": "https://github.com/Decryptu/pokerecomp/releases/download/v0.1.98/pokerecomp-0.1.98-ios.ipa",
+          "size": 39580992,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA native remake of the Game Boy era Pokémon games, rebuilt for modern devices. It does not include any game data, so you need to supply your own…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: io.github.decryptu.pokerecomp\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA native remake of the Game Boy era Pokémon games, rebuilt for modern devices. It does not include any game data, so you need to supply your own…"
         }
       ],
-      "version": "0.1.95",
-      "versionDate": "2026-12-27",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA native remake of the Game Boy era Pokémon games, rebuilt for modern devices. It does not include any game data, so you need to supply your own…",
-      "downloadURL": "https://github.com/Decryptu/pokerecomp/releases/download/v0.1.95/pokerecomp-0.1.95-ios.ipa",
-      "size": 36554073,
+      "version": "0.1.98",
+      "versionDate": "2026-12-28",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: io.github.decryptu.pokerecomp\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA native remake of the Game Boy era Pokémon games, rebuilt for modern devices. It does not include any game data, so you need to supply your own…",
+      "downloadURL": "https://github.com/Decryptu/pokerecomp/releases/download/v0.1.98/pokerecomp-0.1.98-ios.ipa",
+      "size": 39580992,
       "minOSVersion": "15.0",
-      "fullDate": "20261227000000",
+      "fullDate": "20261228000000",
       "type": 1
     }
   ]

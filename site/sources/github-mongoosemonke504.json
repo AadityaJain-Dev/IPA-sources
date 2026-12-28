@@ -17,7 +17,7 @@
       "bundleID": "tv.onside.app",
       "developerName": "mongoosemonke504",
       "subtitle": "Onside TV shows live sports scores and includes a TV player that finds the match on channels from your own provider.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 26 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOnside TV shows live sports scores and includes a TV player that finds the match on channels from your own provider.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: tv.onside.app\n• iOS 26 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOnside TV shows live sports scores and includes a TV player that finds the match on channels from your own provider.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/mongoosemonke504/OnsideTV/6066e1dd99235861e34e2c56619b258e0553e5fe/OnsideTV/Assets.xcassets/AppIcon-GK3.appiconset/icon.png",
       "icon": "https://raw.githubusercontent.com/mongoosemonke504/OnsideTV/6066e1dd99235861e34e2c56619b258e0553e5fe/OnsideTV/Assets.xcassets/AppIcon-GK3.appiconset/icon.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/mongoosemonke504/OnsideTV/releases/download/V3.3.0/OnsideTV_V3.3.0.ipa",
           "size": 54684638,
           "minOSVersion": "26",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 26 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOnside TV shows live sports scores and includes a TV player that finds the match on channels from your own provider."
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: tv.onside.app\n• iOS 26 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOnside TV shows live sports scores and includes a TV player that finds the match on channels from your own provider."
         }
       ],
       "version": "3.3.0",
       "versionDate": "2026-12-18",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 26 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOnside TV shows live sports scores and includes a TV player that finds the match on channels from your own provider.",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: tv.onside.app\n• iOS 26 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOnside TV shows live sports scores and includes a TV player that finds the match on channels from your own provider.",
       "downloadURL": "https://github.com/mongoosemonke504/OnsideTV/releases/download/V3.3.0/OnsideTV_V3.3.0.ipa",
       "size": 54684638,
       "minOSVersion": "26",

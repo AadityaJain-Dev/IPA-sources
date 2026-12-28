@@ -17,7 +17,7 @@
       "bundleID": "com.reddit.Reddit",
       "developerName": "level3tjg",
       "subtitle": "RedditFilter lets you hide unwanted posts and content from your Reddit feed, with filters you configure right in the app's settings. It's a…",
-      "localizedDescription": "• Tweaks: RedditFilter, RedditSideloadFix\n• Extensions: Widget, Notifications, Siri, iMessage · uses 5 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRedditFilter lets you hide unwanted posts and content from your Reddit feed, with filters you configure right in the app's settings. It's a lightweight tweak for anyone who wants a cleaner, more focused feed.",
+      "localizedDescription": "• Tweaks: RedditFilter, RedditSideloadFix\n• Bundle ID: com.reddit.Reddit\n• iOS 10.0 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRedditFilter lets you hide unwanted posts and content from your Reddit feed, with filters you configure right in the app's settings. It's a lightweight tweak for anyone who wants a cleaner, more focused feed.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/qnblackcat/AltStore/main/ScreenShot/free-reddit-logo-icon-2436-thumb.png",
       "icon": "https://raw.githubusercontent.com/qnblackcat/AltStore/main/ScreenShot/free-reddit-logo-icon-2436-thumb.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/qnblackcat/RedditFilter_Sideloaded/releases/download/v2023.50.1-1.1.1/RedditFilter_2023.50.1_1.1.1.ipa",
           "size": 126103163,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: RedditFilter, RedditSideloadFix\n• Extensions: Widget, Notifications, Siri, iMessage · uses 5 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRedditFilter lets you hide unwanted posts and content from your Reddit feed, with filters you configure right in the app's settings. It's a…"
+          "localizedDescription": "• Tweaks: RedditFilter, RedditSideloadFix\n• Bundle ID: com.reddit.Reddit\n• iOS 10.0 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRedditFilter lets you hide unwanted posts and content from your Reddit feed, with filters you configure right in the app's settings. It's a…"
         }
       ],
       "version": "2023.50.1",
       "versionDate": "2024-01-05",
-      "versionDescription": "• Tweaks: RedditFilter, RedditSideloadFix\n• Extensions: Widget, Notifications, Siri, iMessage · uses 5 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRedditFilter lets you hide unwanted posts and content from your Reddit feed, with filters you configure right in the app's settings. It's a…",
+      "versionDescription": "• Tweaks: RedditFilter, RedditSideloadFix\n• Bundle ID: com.reddit.Reddit\n• iOS 10.0 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRedditFilter lets you hide unwanted posts and content from your Reddit feed, with filters you configure right in the app's settings. It's a…",
       "downloadURL": "https://github.com/qnblackcat/RedditFilter_Sideloaded/releases/download/v2023.50.1-1.1.1/RedditFilter_2023.50.1_1.1.1.ipa",
       "size": 126103163,
       "minOSVersion": "10.0",
@@ -47,7 +47,7 @@
       "bundleID": "com.atebits.Tweetie2",
       "developerName": "BandarHL",
       "subtitle": "Tweaks: BHTwitter",
-      "localizedDescription": "• Tweaks: BHTwitter, BHTwitterPlus\n• Extensions: Share, Notifications, Siri · uses 5 App IDs\n• iOS 13.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBHTwitter is a modified build of X (Twitter) that adds video downloads (including from private accounts), ad removal, Twitter Blue features, custom tab bar and themes, and saving posts as images. Note that the Skip Analytics URL option can break embedded pictures.",
+      "localizedDescription": "• Tweaks: BHTwitter, BHTwitterPlus\n• Bundle ID: com.atebits.Tweetie2\n• iOS 13.4 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBHTwitter is a modified build of X (Twitter) that adds video downloads (including from private accounts), ad removal, Twitter Blue features, custom tab bar and themes, and saving posts as images. Note that the Skip Analytics URL option can break embedded pictures.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/qnblackcat/My-AltStore-repo/main/ScreenShot/553d345e375ad6042571f427_twitter.png",
       "icon": "https://raw.githubusercontent.com/qnblackcat/My-AltStore-repo/main/ScreenShot/553d345e375ad6042571f427_twitter.png",
       "tintColor": "000000",
@@ -59,12 +59,12 @@
           "downloadURL": "https://github.com/qnblackcat/BHTwitter-Plus_Sideloaded/releases/download/v9.2-2.9.2/BHTwitterPlus_9.2-2.9.2.ipa",
           "size": 134972714,
           "minOSVersion": "13.4",
-          "localizedDescription": "• Tweaks: BHTwitter, BHTwitterPlus\n• Extensions: Share, Notifications, Siri · uses 5 App IDs\n• iOS 13.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBHTwitter is a modified build of X (Twitter) that adds video downloads (including from private accounts), ad removal, Twitter Blue features, custom…"
+          "localizedDescription": "• Tweaks: BHTwitter, BHTwitterPlus\n• Bundle ID: com.atebits.Tweetie2\n• iOS 13.4 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBHTwitter is a modified build of X (Twitter) that adds video downloads (including from private accounts), ad removal, Twitter Blue features, custom…"
         }
       ],
       "version": "9.2",
       "versionDate": "2022-03-07",
-      "versionDescription": "• Tweaks: BHTwitter, BHTwitterPlus\n• Extensions: Share, Notifications, Siri · uses 5 App IDs\n• iOS 13.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBHTwitter is a modified build of X (Twitter) that adds video downloads (including from private accounts), ad removal, Twitter Blue features, custom…",
+      "versionDescription": "• Tweaks: BHTwitter, BHTwitterPlus\n• Bundle ID: com.atebits.Tweetie2\n• iOS 13.4 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBHTwitter is a modified build of X (Twitter) that adds video downloads (including from private accounts), ad removal, Twitter Blue features, custom…",
       "downloadURL": "https://github.com/qnblackcat/BHTwitter-Plus_Sideloaded/releases/download/v9.2-2.9.2/BHTwitterPlus_9.2-2.9.2.ipa",
       "size": 134972714,
       "minOSVersion": "13.4",

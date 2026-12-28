@@ -17,10 +17,10 @@
       "bundleID": "me.rrmm.hongguo",
       "developerName": "81199000",
       "subtitle": "GuoDuo is an open source, unofficial client for Hongguo short dramas, built in native SwiftUI and adapted for iPhone Duo foldables, iPad, and…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 18.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGuoDuo is an open source, unofficial client for Hongguo short dramas, built in native SwiftUI and adapted for iPhone Duo foldables, iPad, and regular iPhones. The IPA is unsigned, so you need to sign it with your own certificate.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: me.rrmm.hongguo\n• iOS 18.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGuoDuo is an open source, unofficial client for Hongguo short dramas, built in native SwiftUI and adapted for iPhone Duo foldables, iPad, and regular iPhones. The IPA is unsigned, so you need to sign it with your own certificate.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/icon.webp",
-      "tintColor": "000000",
+      "tintColor": "f46b01",
       "versions": [
         {
           "version": "2.3",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.3/GuoDuo-2.3-unsigned.ipa",
           "size": 16661124,
           "minOSVersion": "18.4",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 18.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGuoDuo is an open source, unofficial client for Hongguo short dramas, built in native SwiftUI and adapted for iPhone Duo foldables, iPad, and…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: me.rrmm.hongguo\n• iOS 18.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGuoDuo is an open source, unofficial client for Hongguo short dramas, built in native SwiftUI and adapted for iPhone Duo foldables, iPad, and…"
         }
       ],
       "version": "2.3",
       "versionDate": "2026-12-27",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 18.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGuoDuo is an open source, unofficial client for Hongguo short dramas, built in native SwiftUI and adapted for iPhone Duo foldables, iPad, and…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: me.rrmm.hongguo\n• iOS 18.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGuoDuo is an open source, unofficial client for Hongguo short dramas, built in native SwiftUI and adapted for iPhone Duo foldables, iPad, and…",
       "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.3/GuoDuo-2.3-unsigned.ipa",
       "size": 16661124,
       "minOSVersion": "18.4",
@@ -47,10 +47,10 @@
       "bundleID": "me.rrmm.douduo",
       "developerName": "81199000",
       "subtitle": "DouDuo is an open source, unofficial third party Douyin client built in native SwiftUI, with layouts adapted for iPhone Duo foldables, iPad, and…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDouDuo is an open source, unofficial third party Douyin client built in native SwiftUI, with layouts adapted for iPhone Duo foldables, iPad, and standard iPhones. The IPA is unsigned, so you need to sign it with your own certificate before installing.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: me.rrmm.douduo\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDouDuo is an open source, unofficial third party Douyin client built in native SwiftUI, with layouts adapted for iPhone Duo foldables, iPad, and standard iPhones. The IPA is unsigned, so you need to sign it with your own certificate before installing.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
-      "tintColor": "000000",
+      "tintColor": "01a6a2",
       "versions": [
         {
           "version": "3.3.0",
@@ -59,12 +59,12 @@
           "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.3.0/DouDuo-3.3.0-unsigned.ipa",
           "size": 25364557,
           "minOSVersion": "26.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDouDuo is an open source, unofficial third party Douyin client built in native SwiftUI, with layouts adapted for iPhone Duo foldables, iPad, and…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: me.rrmm.douduo\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDouDuo is an open source, unofficial third party Douyin client built in native SwiftUI, with layouts adapted for iPhone Duo foldables, iPad, and…"
         }
       ],
       "version": "3.3.0",
       "versionDate": "2026-12-25",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDouDuo is an open source, unofficial third party Douyin client built in native SwiftUI, with layouts adapted for iPhone Duo foldables, iPad, and…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: me.rrmm.douduo\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDouDuo is an open source, unofficial third party Douyin client built in native SwiftUI, with layouts adapted for iPhone Duo foldables, iPad, and…",
       "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.3.0/DouDuo-3.3.0-unsigned.ipa",
       "size": 25364557,
       "minOSVersion": "26.0",

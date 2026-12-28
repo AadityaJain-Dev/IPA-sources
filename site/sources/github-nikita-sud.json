@@ -17,10 +17,10 @@
       "bundleID": "io.github.nikitasud.latentjam.kmp",
       "developerName": "Nikita-sud",
       "subtitle": "LatentJam is an offline player for your own music that analyses how each track sounds, then uses that to shuffle and help you rediscover your library.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.1 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLatentJam is an offline player for your own music that analyses how each track sounds, then uses that to shuffle and help you rediscover your library.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: io.github.nikitasud.latentjam.kmp\n• iOS 15.1 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLatentJam is an offline player for your own music that analyses how each track sounds, then uses that to shuffle and help you rediscover your library.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Nikita-sud/latentjam/0aca6a55b96092d76f3a61b1a432d343579ba6a9/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "icon": "https://raw.githubusercontent.com/Nikita-sud/latentjam/0aca6a55b96092d76f3a61b1a432d343579ba6a9/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-      "tintColor": "000000",
+      "tintColor": "3379b6",
       "versions": [
         {
           "version": "0.9.10",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.10/LatentJam-v0.9.10-unsigned.ipa",
           "size": 46789413,
           "minOSVersion": "15.1",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.1 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLatentJam is an offline player for your own music that analyses how each track sounds, then uses that to shuffle and help you rediscover your library."
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: io.github.nikitasud.latentjam.kmp\n• iOS 15.1 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLatentJam is an offline player for your own music that analyses how each track sounds, then uses that to shuffle and help you rediscover your library."
         }
       ],
       "version": "0.9.10",
       "versionDate": "2026-12-27",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 15.1 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLatentJam is an offline player for your own music that analyses how each track sounds, then uses that to shuffle and help you rediscover your library.",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: io.github.nikitasud.latentjam.kmp\n• iOS 15.1 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLatentJam is an offline player for your own music that analyses how each track sounds, then uses that to shuffle and help you rediscover your library.",
       "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.10/LatentJam-v0.9.10-unsigned.ipa",
       "size": 46789413,
       "minOSVersion": "15.1",

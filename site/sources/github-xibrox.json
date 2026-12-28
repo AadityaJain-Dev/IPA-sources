@@ -17,7 +17,7 @@
       "bundleID": "com.shirox.app",
       "developerName": "xibrox",
       "subtitle": "Shirox is a free, source-available library manager for iPhone, iPad and Mac that tracks what you watch and read, syncs with AniList and MyAnimeList…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nShirox is a free, source-available library manager for iPhone, iPad and Mac that tracks what you watch and read, syncs with AniList and MyAnimeList, and plays media from the sources you connect.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.shirox.app\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nShirox is a free, source-available library manager for iPhone, iPad and Mac that tracks what you watch and read, syncs with AniList and MyAnimeList, and plays media from the sources you connect.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Shirox/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Shirox/icon.webp",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
           "size": 28285144,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nShirox is a free, source-available library manager for iPhone, iPad and Mac that tracks what you watch and read, syncs with AniList and MyAnimeList…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.shirox.app\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nShirox is a free, source-available library manager for iPhone, iPad and Mac that tracks what you watch and read, syncs with AniList and MyAnimeList…"
         }
       ],
       "version": "1.0.6",
       "versionDate": "2026-10-08",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nShirox is a free, source-available library manager for iPhone, iPad and Mac that tracks what you watch and read, syncs with AniList and MyAnimeList…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.shirox.app\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nShirox is a free, source-available library manager for iPhone, iPad and Mac that tracks what you watch and read, syncs with AniList and MyAnimeList…",
       "downloadURL": "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
       "size": 28285144,
       "minOSVersion": "15.0",

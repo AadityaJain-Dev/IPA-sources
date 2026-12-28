@@ -17,10 +17,10 @@
       "bundleID": "com.baimoqilin.aether",
       "developerName": "Zhou-Shilin",
       "subtitle": "Aether is a general-purpose AI agent that runs on your phone, with tool use and extensions.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Files · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAether is a general-purpose AI agent that runs on your phone, with tool use and extensions.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.baimoqilin.aether\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAether is a general-purpose AI agent that runs on your phone, with tool use and extensions.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Zhou-Shilin/Aether/734b4e8b3ce5e8bd40cfa8e548046270ea5832d9/iosApp/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "icon": "https://raw.githubusercontent.com/Zhou-Shilin/Aether/734b4e8b3ce5e8bd40cfa8e548046270ea5832d9/iosApp/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-      "tintColor": "000000",
+      "tintColor": "d377a9",
       "versions": [
         {
           "version": "2.1.8",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/Zhou-Shilin/Aether/releases/download/2.1.8/Aether-2.1.8.ipa",
           "size": 69413426,
           "minOSVersion": "17.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Files · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAether is a general-purpose AI agent that runs on your phone, with tool use and extensions."
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.baimoqilin.aether\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAether is a general-purpose AI agent that runs on your phone, with tool use and extensions."
         }
       ],
       "version": "2.1.8",
       "versionDate": "2026-12-25",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Files · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAether is a general-purpose AI agent that runs on your phone, with tool use and extensions.",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.baimoqilin.aether\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAether is a general-purpose AI agent that runs on your phone, with tool use and extensions.",
       "downloadURL": "https://github.com/Zhou-Shilin/Aether/releases/download/2.1.8/Aether-2.1.8.ipa",
       "size": 69413426,
       "minOSVersion": "17.0",

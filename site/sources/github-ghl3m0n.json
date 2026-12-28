@@ -17,7 +17,7 @@
       "bundleID": "com.atebits.Tweetie2",
       "developerName": "ghl3m0n",
       "subtitle": "Tweaks: BHTwitter, OledKeyboard, TwitDate +2",
-      "localizedDescription": "• Tweaks: AlertCM, BHTwitter, OledKeyboard, TwitDate, TwitterNoAds, keychainfix, libbhFLEX\n• Features: BHTwitter preferences, Select your custom font, Downloading, Fetching media information, Custom fonts, Choose Font, Theme, Custom Tab Bar… and 76 more\n• Extensions: Widget, Share, Notifications, Safari extension · uses 6 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified Twitter build that strips the X branding while keeping the newer like and retweet icons. BHTwitter adds video downloads, ad removal, Twitter Blue features, themes and custom tab bar options, plus TwitDate shows when accounts were created.",
+      "localizedDescription": "• Tweaks: AlertCM, BHTwitter, OledKeyboard, TwitDate, TwitterNoAds, keychainfix, libbhFLEX\n• Bundle ID: com.atebits.Tweetie2\n• iOS 10.0 or later · iPhone, iPad · uses 6 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified Twitter build that strips the X branding while keeping the newer like and retweet icons. BHTwitter adds video downloads, ad removal, Twitter Blue features, themes and custom tab bar options, plus TwitDate shows when accounts were created.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://github.com/notrifty1/riftysrepo/blob/main/images.png?raw=true",
       "icon": "https://github.com/notrifty1/riftysrepo/blob/main/images.png?raw=true",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/ghl3m0n/FuckElon/releases/download/v1.1/X.10.68.1.FuckElon.@ghl3m0n.ipa",
           "size": 325533664,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: AlertCM, BHTwitter, OledKeyboard, TwitDate, TwitterNoAds, keychainfix, libbhFLEX\n• Features: BHTwitter preferences, Select your custom font, Downloading, Fetching media information, Custom fonts, Choose Font, Theme, Custom Tab Bar… and 76 more\n• Extensions: Widget, Share, Notifications, Safari extension · uses 6 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified Twitter build that strips the X branding while keeping the newer like and retweet icons. BHTwitter adds video downloads, ad removal…"
+          "localizedDescription": "• Tweaks: AlertCM, BHTwitter, OledKeyboard, TwitDate, TwitterNoAds, keychainfix, libbhFLEX\n• Bundle ID: com.atebits.Tweetie2\n• iOS 10.0 or later · iPhone, iPad · uses 6 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified Twitter build that strips the X branding while keeping the newer like and retweet icons. BHTwitter adds video downloads, ad removal…"
         }
       ],
       "version": "10.68.1",
       "versionDate": "2024-11-24",
-      "versionDescription": "• Tweaks: AlertCM, BHTwitter, OledKeyboard, TwitDate, TwitterNoAds, keychainfix, libbhFLEX\n• Features: BHTwitter preferences, Select your custom font, Downloading, Fetching media information, Custom fonts, Choose Font, Theme, Custom Tab Bar… and 76 more\n• Extensions: Widget, Share, Notifications, Safari extension · uses 6 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified Twitter build that strips the X branding while keeping the newer like and retweet icons. BHTwitter adds video downloads, ad removal…",
+      "versionDescription": "• Tweaks: AlertCM, BHTwitter, OledKeyboard, TwitDate, TwitterNoAds, keychainfix, libbhFLEX\n• Bundle ID: com.atebits.Tweetie2\n• iOS 10.0 or later · iPhone, iPad · uses 6 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified Twitter build that strips the X branding while keeping the newer like and retweet icons. BHTwitter adds video downloads, ad removal…",
       "downloadURL": "https://github.com/ghl3m0n/FuckElon/releases/download/v1.1/X.10.68.1.FuckElon.@ghl3m0n.ipa",
       "size": 325533664,
       "minOSVersion": "10.0",

@@ -17,7 +17,7 @@
       "bundleID": "org.coolstar.taurine",
       "developerName": "Odyssey Team",
       "subtitle": "Taurine is a jailbreak tool for iOS 14.0 through 14.8.1, built on the Procursus bootstrap and Libhooker injection system. It lets you install tweaks…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTaurine is a jailbreak tool for iOS 14.0 through 14.8.1, built on the Procursus bootstrap and Libhooker injection system. It lets you install tweaks and run unsandboxed code on supported devices.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.coolstar.taurine\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTaurine is a jailbreak tool for iOS 14.0 through 14.8.1, built on the Procursus bootstrap and Libhooker injection system. It lets you install tweaks and run unsandboxed code on supported devices.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://taurine.app/assets/images/icon.png",
       "icon": "https://taurine.app/assets/images/icon.png",
       "tintColor": "000000",
@@ -29,7 +29,7 @@
           "downloadURL": "https://github.com/Odyssey-Team/Taurine/releases/download/1.1.7-3/Taurine.1.1.7-3.ipa",
           "size": 32244737,
           "minOSVersion": "14.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTaurine is a jailbreak tool for iOS 14.0 through 14.8.1, built on the Procursus bootstrap and Libhooker injection system. It lets you install tweaks…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.coolstar.taurine\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTaurine is a jailbreak tool for iOS 14.0 through 14.8.1, built on the Procursus bootstrap and Libhooker injection system. It lets you install tweaks…"
         },
         {
           "version": "1.1.7b1",
@@ -38,7 +38,7 @@
           "downloadURL": "https://github.com/Odyssey-Team/Taurine/releases/download/1.1.7b1/Taurine_1.1.7b1.ipa",
           "size": 32214714,
           "minOSVersion": "14.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTaurine is a jailbreak tool for iOS 14.0 through 14.8.1, built on Procursus and Libhooker. It lets you install tweaks and run a package manager on…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.coolstar.taurine\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTaurine is a jailbreak tool for iOS 14.0 through 14.8.1, built on Procursus and Libhooker. It lets you install tweaks and run a package manager on…"
         },
         {
           "version": "1.1.6",
@@ -47,12 +47,12 @@
           "downloadURL": "https://github.com/Odyssey-Team/Taurine/releases/download/1.1.6/Taurine-1.1.6.ipa",
           "size": 31938370,
           "minOSVersion": "14.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTaurine is a jailbreak tool for iOS 14.0 through 14.8.1, built on Procursus and Libhooker. It lets you install tweaks and run a package manager on…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.coolstar.taurine\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTaurine is a jailbreak tool for iOS 14.0 through 14.8.1, built on Procursus and Libhooker. It lets you install tweaks and run a package manager on…"
         }
       ],
       "version": "1.1.7-3",
       "versionDate": "2023-09-23",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTaurine is a jailbreak tool for iOS 14.0 through 14.8.1, built on the Procursus bootstrap and Libhooker injection system. It lets you install tweaks…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.coolstar.taurine\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTaurine is a jailbreak tool for iOS 14.0 through 14.8.1, built on the Procursus bootstrap and Libhooker injection system. It lets you install tweaks…",
       "downloadURL": "https://github.com/Odyssey-Team/Taurine/releases/download/1.1.7-3/Taurine.1.1.7-3.ipa",
       "size": 32244737,
       "minOSVersion": "14.0",

@@ -17,7 +17,7 @@
       "bundleID": "com.miketigas.OnionBrowser",
       "developerName": "OnionBrowser",
       "subtitle": "Onion Browser is a privacy-focused web browser that routes your traffic through the Tor network via Orbot, helping mask your IP address and bypass…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOnion Browser is a privacy-focused web browser that routes your traffic through the Tor network via Orbot, helping mask your IP address and bypass censorship. This build is unmodified.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.miketigas.OnionBrowser\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOnion Browser is a privacy-focused web browser that routes your traffic through the Tor network via Orbot, helping mask your IP address and bypass censorship. This build is unmodified.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/OnionBrowser/OnionBrowser/5d00b3f9ab8fb9f7f49ffb796b418dbb901a8315/misc/appicon.png",
       "icon": "https://raw.githubusercontent.com/OnionBrowser/OnionBrowser/5d00b3f9ab8fb9f7f49ffb796b418dbb901a8315/misc/appicon.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/OnionBrowser/OnionBrowser/releases/download/v3.5.0/OnionBrowser.ipa",
           "size": 36397930,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOnion Browser is a privacy-focused web browser that routes your traffic through the Tor network via Orbot, helping mask your IP address and bypass…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.miketigas.OnionBrowser\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOnion Browser is a privacy-focused web browser that routes your traffic through the Tor network via Orbot, helping mask your IP address and bypass…"
         }
       ],
       "version": "3.5.0",
       "versionDate": "2026-12-04",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOnion Browser is a privacy-focused web browser that routes your traffic through the Tor network via Orbot, helping mask your IP address and bypass…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.miketigas.OnionBrowser\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOnion Browser is a privacy-focused web browser that routes your traffic through the Tor network via Orbot, helping mask your IP address and bypass…",
       "downloadURL": "https://github.com/OnionBrowser/OnionBrowser/releases/download/v3.5.0/OnionBrowser.ipa",
       "size": 36397930,
       "minOSVersion": "15.0",

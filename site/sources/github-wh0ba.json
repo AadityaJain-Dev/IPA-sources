@@ -17,7 +17,7 @@
       "bundleID": "com.wh0ba.xpatcher",
       "developerName": "Wh0ba",
       "subtitle": "XPatcher is a graphical front end for the flips, libppf, xdelta, and libRUP patching libraries, letting you apply patches to files directly on your…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 9.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nXPatcher is a graphical front end for the flips, libppf, xdelta, and libRUP patching libraries, letting you apply patches to files directly on your iOS device. It is mainly used to apply ROM hacks to video game ROMs through a simple, user-friendly interface.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.wh0ba.xpatcher\n• iOS 9.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nXPatcher is a graphical front end for the flips, libppf, xdelta, and libRUP patching libraries, letting you apply patches to files directly on your iOS device. It is mainly used to apply ROM hacks to video game ROMs through a simple, user-friendly interface.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://i.imgur.com/cgrsWgC.png",
       "icon": "https://i.imgur.com/cgrsWgC.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/Wh0ba/XPatcher/releases/download/v2.2/XPatcher_2.2.ipa",
           "size": 357189,
           "minOSVersion": "9.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 9.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nXPatcher is a graphical front end for the flips, libppf, xdelta, and libRUP patching libraries, letting you apply patches to files directly on your…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.wh0ba.xpatcher\n• iOS 9.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nXPatcher is a graphical front end for the flips, libppf, xdelta, and libRUP patching libraries, letting you apply patches to files directly on your…"
         }
       ],
       "version": "2.2",
       "versionDate": "2022-01-07",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 9.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nXPatcher is a graphical front end for the flips, libppf, xdelta, and libRUP patching libraries, letting you apply patches to files directly on your…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.wh0ba.xpatcher\n• iOS 9.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nXPatcher is a graphical front end for the flips, libppf, xdelta, and libRUP patching libraries, letting you apply patches to files directly on your…",
       "downloadURL": "https://github.com/Wh0ba/XPatcher/releases/download/v2.2/XPatcher_2.2.ipa",
       "size": 357189,
       "minOSVersion": "9.0",

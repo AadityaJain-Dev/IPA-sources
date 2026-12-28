@@ -13,32 +13,31 @@
   "apps": [
     {
       "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "bundleID": "com.pxx917144686.App",
+      "bundleIdentifier": "com.pxx917144686.App.variant",
+      "bundleID": "com.pxx917144686.App.variant",
       "developerName": "pxx917144686",
       "subtitle": "A tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates.",
-      "localizedDescription": "• Tweaks: InAppPurchase\n• Extensions: Widget · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates.",
+      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• iOS 17.0 or later\n──────────\nA tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
       "tintColor": "000000",
       "versions": [
         {
-          "version": "3.3.4",
-          "buildVersion": "1",
-          "date": "2026-12-26",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.4/APP_3.3.4.ipa",
-          "size": 70370411,
+          "version": "3.3.5",
+          "date": "2026-12-28",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.4.5.ipa",
+          "size": 69128217,
           "minOSVersion": "17.0",
-          "localizedDescription": "• Tweaks: InAppPurchase\n• Extensions: Widget · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates."
+          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• iOS 17.0 or later\n──────────\nA tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates."
         }
       ],
-      "version": "3.3.4",
-      "versionDate": "2026-12-26",
-      "versionDescription": "• Tweaks: InAppPurchase\n• Extensions: Widget · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates.",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.4/APP_3.3.4.ipa",
-      "size": 70370411,
+      "version": "3.3.5",
+      "versionDate": "2026-12-28",
+      "versionDescription": "⚠ Not yet verified; details below are the Source's\n⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• iOS 17.0 or later\n──────────\nA tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates.",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.4.5.ipa",
+      "size": 69128217,
       "minOSVersion": "17.0",
-      "fullDate": "20261226000000",
+      "fullDate": "20261228000000",
       "type": 1
     }
   ]

@@ -17,10 +17,10 @@
       "bundleID": "com.publikhq.noscroll",
       "developerName": "Blueturboguy07",
       "subtitle": "NoScroll strips short video feeds and suggested content from Instagram, YouTube and other social sites, so you can browse without the endless…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNoScroll strips short video feeds and suggested content from Instagram, YouTube and other social sites, so you can browse without the endless scroll. It works across multiple apps at once rather than patching each one separately.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.publikhq.noscroll\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNoScroll strips short video feeds and suggested content from Instagram, YouTube and other social sites, so you can browse without the endless scroll. It works across multiple apps at once rather than patching each one separately.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Blueturboguy07/noscroll/9699193acf52bf71acd39057e98651ab41fa5309/ios/NoScroll/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "icon": "https://raw.githubusercontent.com/Blueturboguy07/noscroll/9699193acf52bf71acd39057e98651ab41fa5309/ios/NoScroll/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
-      "tintColor": "000000",
+      "tintColor": "262237",
       "versions": [
         {
           "version": "0.1.11",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/Blueturboguy07/noscroll/releases/download/v0.1.11/NoScroll-0.1.11.ipa",
           "size": 607924,
           "minOSVersion": "17.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNoScroll strips short video feeds and suggested content from Instagram, YouTube and other social sites, so you can browse without the endless…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.publikhq.noscroll\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNoScroll strips short video feeds and suggested content from Instagram, YouTube and other social sites, so you can browse without the endless…"
         }
       ],
       "version": "0.1.11",
       "versionDate": "2026-12-27",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNoScroll strips short video feeds and suggested content from Instagram, YouTube and other social sites, so you can browse without the endless…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.publikhq.noscroll\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNoScroll strips short video feeds and suggested content from Instagram, YouTube and other social sites, so you can browse without the endless…",
       "downloadURL": "https://github.com/Blueturboguy07/noscroll/releases/download/v0.1.11/NoScroll-0.1.11.ipa",
       "size": 607924,
       "minOSVersion": "17.0",

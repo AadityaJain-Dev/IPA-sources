@@ -17,7 +17,7 @@
       "bundleID": "com.rudrashah.Stable-Action",
       "developerName": "scienceLabwork",
       "subtitle": "Stable Action is a camera app that keeps your video level and steady while you tilt or shake your iPhone.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 26.2 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nStable Action is a camera app that keeps your video level and steady while you tilt or shake your iPhone.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.rudrashah.Stable-Action\n• iOS 26.2 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nStable Action is a camera app that keeps your video level and steady while you tilt or shake your iPhone.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/scienceLabwork/Stable-Action/d4667bc43b11fa1f94c6918c8d77f764ca767e0e/Stable%20Action/Assets.xcassets/AppIcon.appiconset/Frame%205.png",
       "icon": "https://raw.githubusercontent.com/scienceLabwork/Stable-Action/d4667bc43b11fa1f94c6918c8d77f764ca767e0e/Stable%20Action/Assets.xcassets/AppIcon.appiconset/Frame%205.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/scienceLabwork/Stable-Action/releases/download/V1.0.1/StableActionV1.0.1.ipa",
           "size": 2669757,
           "minOSVersion": "26.2",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 26.2 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nStable Action is a camera app that keeps your video level and steady while you tilt or shake your iPhone."
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.rudrashah.Stable-Action\n• iOS 26.2 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nStable Action is a camera app that keeps your video level and steady while you tilt or shake your iPhone."
         }
       ],
       "version": "1.0",
       "versionDate": "2026-03-01",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 26.2 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nStable Action is a camera app that keeps your video level and steady while you tilt or shake your iPhone.",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.rudrashah.Stable-Action\n• iOS 26.2 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nStable Action is a camera app that keeps your video level and steady while you tilt or shake your iPhone.",
       "downloadURL": "https://github.com/scienceLabwork/Stable-Action/releases/download/V1.0.1/StableActionV1.0.1.ipa",
       "size": 2669757,
       "minOSVersion": "26.2",

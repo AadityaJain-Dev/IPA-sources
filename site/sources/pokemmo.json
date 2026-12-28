@@ -17,10 +17,10 @@
       "bundleID": "eu.pokemmo.client",
       "developerName": "PokeMMO",
       "subtitle": "PokeMMO is a free-to-play MMORPG where you level up and discover new monsters alongside a growing online community, playable across PC, Android…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPokeMMO is a free-to-play MMORPG where you level up and discover new monsters alongside a growing online community, playable across PC, Android, iOS, Mac, and Linux.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: eu.pokemmo.client\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPokeMMO is a free-to-play MMORPG where you level up and discover new monsters alongside a growing online community, playable across PC, Android, iOS, Mac, and Linux.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://pokemmo.com/build/images/altstore.f5930b35.png",
       "icon": "https://pokemmo.com/build/images/altstore.f5930b35.png",
-      "tintColor": "000000",
+      "tintColor": "949494",
       "versions": [
         {
           "version": "36321",
@@ -29,12 +29,12 @@
           "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=36321",
           "size": 138245026,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPokeMMO is a free-to-play MMORPG where you level up and discover new monsters alongside a growing online community, playable across PC, Android…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: eu.pokemmo.client\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPokeMMO is a free-to-play MMORPG where you level up and discover new monsters alongside a growing online community, playable across PC, Android…"
         }
       ],
       "version": "36321",
       "versionDate": "2026-12-25",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPokeMMO is a free-to-play MMORPG where you level up and discover new monsters alongside a growing online community, playable across PC, Android…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: eu.pokemmo.client\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPokeMMO is a free-to-play MMORPG where you level up and discover new monsters alongside a growing online community, playable across PC, Android…",
       "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=36321",
       "size": 138245026,
       "minOSVersion": "15.0",

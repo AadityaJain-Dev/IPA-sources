@@ -17,7 +17,7 @@
       "bundleID": "wow.caicai.coda",
       "developerName": "Wow-CaiCai",
       "subtitle": "Coda is a native music player that brings several streaming platforms together in one app, with synced lyrics, downloads and a cloud library.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCoda is a native music player that brings several streaming platforms together in one app, with synced lyrics, downloads and a cloud library.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: wow.caicai.coda\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCoda is a native music player that brings several streaming platforms together in one app, with synced lyrics, downloads and a cloud library.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Wow-CaiCai/Coda/1e8deb626ff2b2d270bd967a2a9e1c8f674b8c4c/ios/CodaIOS/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "icon": "https://raw.githubusercontent.com/Wow-CaiCai/Coda/1e8deb626ff2b2d270bd967a2a9e1c8f674b8c4c/ios/CodaIOS/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa",
           "size": 11253583,
           "minOSVersion": "16.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCoda is a native music player that brings several streaming platforms together in one app, with synced lyrics, downloads and a cloud library."
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: wow.caicai.coda\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCoda is a native music player that brings several streaming platforms together in one app, with synced lyrics, downloads and a cloud library."
         }
       ],
       "version": "0.1.7",
       "versionDate": "2026-12-14",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCoda is a native music player that brings several streaming platforms together in one app, with synced lyrics, downloads and a cloud library.",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: wow.caicai.coda\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCoda is a native music player that brings several streaming platforms together in one app, with synced lyrics, downloads and a cloud library.",
       "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa",
       "size": 11253583,
       "minOSVersion": "16.0",

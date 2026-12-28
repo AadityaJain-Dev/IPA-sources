@@ -17,7 +17,7 @@
       "bundleID": "com.llayerlinux.LSX4RuntimeProbe",
       "developerName": "lpfoj",
       "subtitle": "LSX4 is an open-source PlayStation 4 and PlayStation 5 emulator for Android and iOS. This iOS build runs PS4 games and requires iOS 26 or later with…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: AR viewer · uses 2 App IDs\n• iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLSX4 is an open-source PlayStation 4 and PlayStation 5 emulator for Android and iOS. This iOS build runs PS4 games and requires iOS 26 or later with JIT enabled.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.llayerlinux.LSX4RuntimeProbe\n• iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLSX4 is an open-source PlayStation 4 and PlayStation 5 emulator for Android and iOS. This iOS build runs PS4 games and requires iOS 26 or later with JIT enabled.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LSX4/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LSX4/icon.webp",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/lpfoj/lsx4/releases/download/ios-jit-128.9955/LSX4-JIT-128.9955.ipa",
           "size": 77587720,
           "minOSVersion": "14.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: AR viewer · uses 2 App IDs\n• iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLSX4 is an open-source PlayStation 4 and PlayStation 5 emulator for Android and iOS. This iOS build runs PS4 games and requires iOS 26 or later with…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.llayerlinux.LSX4RuntimeProbe\n• iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLSX4 is an open-source PlayStation 4 and PlayStation 5 emulator for Android and iOS. This iOS build runs PS4 games and requires iOS 26 or later with…"
         }
       ],
       "version": "128.9955",
       "versionDate": "2026-12-10",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: AR viewer · uses 2 App IDs\n• iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLSX4 is an open-source PlayStation 4 and PlayStation 5 emulator for Android and iOS. This iOS build runs PS4 games and requires iOS 26 or later with…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.llayerlinux.LSX4RuntimeProbe\n• iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLSX4 is an open-source PlayStation 4 and PlayStation 5 emulator for Android and iOS. This iOS build runs PS4 games and requires iOS 26 or later with…",
       "downloadURL": "https://github.com/lpfoj/lsx4/releases/download/ios-jit-128.9955/LSX4-JIT-128.9955.ipa",
       "size": 77587720,
       "minOSVersion": "14.0",

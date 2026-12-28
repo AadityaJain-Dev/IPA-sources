@@ -17,10 +17,10 @@
       "bundleID": "com.metrolist.MetrolistApp",
       "developerName": "MetrolistGroup",
       "subtitle": "Metrolist is a YouTube Music client built around a Material Design interface, giving you a clean way to browse and play music from YouTube's catalog.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMetrolist is a YouTube Music client built around a Material Design interface, giving you a clean way to browse and play music from YouTube's catalog.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.metrolist.MetrolistApp\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMetrolist is a YouTube Music client built around a Material Design interface, giving you a clean way to browse and play music from YouTube's catalog.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/MetrolistGroup/Metrolist/b897871889fdbc6ba1b8e1949120a9f0d88861fa/iosApp/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "icon": "https://raw.githubusercontent.com/MetrolistGroup/Metrolist/b897871889fdbc6ba1b8e1949120a9f0d88861fa/iosApp/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "tintColor": "000000",
+      "tintColor": "646466",
       "versions": [
         {
           "version": "14.2.1",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/MetrolistGroup/Metrolist/releases/download/v14.2.1/Metrolist.ipa",
           "size": 44597400,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMetrolist is a YouTube Music client built around a Material Design interface, giving you a clean way to browse and play music from YouTube's catalog."
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.metrolist.MetrolistApp\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMetrolist is a YouTube Music client built around a Material Design interface, giving you a clean way to browse and play music from YouTube's catalog."
         }
       ],
       "version": "14.2.1",
       "versionDate": "2026-12-26",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMetrolist is a YouTube Music client built around a Material Design interface, giving you a clean way to browse and play music from YouTube's catalog.",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.metrolist.MetrolistApp\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMetrolist is a YouTube Music client built around a Material Design interface, giving you a clean way to browse and play music from YouTube's catalog.",
       "downloadURL": "https://github.com/MetrolistGroup/Metrolist/releases/download/v14.2.1/Metrolist.ipa",
       "size": 44597400,
       "minOSVersion": "15.0",

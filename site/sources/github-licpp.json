@@ -17,10 +17,10 @@
       "bundleID": "app.bilimusic.ios",
       "developerName": "licpp",
       "subtitle": "BiliMusic is a Chinese-language music player that turns Bilibili audio into your own personal library, with optional cloud sync to keep it across…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBiliMusic is a Chinese-language music player that turns Bilibili audio into your own personal library, with optional cloud sync to keep it across devices.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: app.bilimusic.ios\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBiliMusic is a Chinese-language music player that turns Bilibili audio into your own personal library, with optional cloud sync to keep it across devices.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/licpp/BiliMusic-Desktop/048de4aea1493846f37600ab9c45e5dee88dccd2/public/app-icon.png",
       "icon": "https://raw.githubusercontent.com/licpp/BiliMusic-Desktop/048de4aea1493846f37600ab9c45e5dee88dccd2/public/app-icon.png",
-      "tintColor": "000000",
+      "tintColor": "142935",
       "versions": [
         {
           "version": "0.6.5",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/licpp/BiliMusic-Desktop/releases/download/v0.6.5/BiliMusic_0.6.5_build1-all_iOS_arm64-unsigned.ipa",
           "size": 14428481,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBiliMusic is a Chinese-language music player that turns Bilibili audio into your own personal library, with optional cloud sync to keep it across…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: app.bilimusic.ios\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBiliMusic is a Chinese-language music player that turns Bilibili audio into your own personal library, with optional cloud sync to keep it across…"
         }
       ],
       "version": "0.6.5",
       "versionDate": "2026-12-27",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBiliMusic is a Chinese-language music player that turns Bilibili audio into your own personal library, with optional cloud sync to keep it across…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: app.bilimusic.ios\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBiliMusic is a Chinese-language music player that turns Bilibili audio into your own personal library, with optional cloud sync to keep it across…",
       "downloadURL": "https://github.com/licpp/BiliMusic-Desktop/releases/download/v0.6.5/BiliMusic_0.6.5_build1-all_iOS_arm64-unsigned.ipa",
       "size": 14428481,
       "minOSVersion": "15.0",

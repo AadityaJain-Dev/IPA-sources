@@ -17,7 +17,7 @@
       "bundleID": "com.hammerandchisel.discord",
       "developerName": "Emnity Team",
       "subtitle": "A modified Discord client built on Vencord that adds a plugin system for customizing the app, with many Enmity plugins also available. Enmity themes…",
-      "localizedDescription": "• Tweaks: Enmity\n• Extensions: Widget, Share, Notifications, Screen broadcast · uses 5 App IDs\n• iOS 15.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified Discord client built on Vencord that adds a plugin system for customizing the app, with many Enmity plugins also available. Enmity themes can be imported, though expect some interface glitches when doing so.",
+      "localizedDescription": "• Tweaks: Enmity\n• Bundle ID: com.hammerandchisel.discord\n• iOS 15.1 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified Discord client built on Vencord that adds a plugin system for customizing the app, with many Enmity plugins also available. Enmity themes can be imported, though expect some interface glitches when doing so.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://files.enmity.app/icon-altstore.png",
       "icon": "https://files.enmity.app/icon-altstore.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/enmity-mod/tweak/releases/download/v2.2.6/Enmity.ipa",
           "size": 101315549,
           "minOSVersion": "15.1",
-          "localizedDescription": "• Tweaks: Enmity\n• Extensions: Widget, Share, Notifications, Screen broadcast · uses 5 App IDs\n• iOS 15.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified Discord client built on Vencord that adds a plugin system for customizing the app, with many Enmity plugins also available. Enmity themes…"
+          "localizedDescription": "• Tweaks: Enmity\n• Bundle ID: com.hammerandchisel.discord\n• iOS 15.1 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified Discord client built on Vencord that adds a plugin system for customizing the app, with many Enmity plugins also available. Enmity themes…"
         }
       ],
       "version": "261.0",
       "versionDate": "2023-05-13",
-      "versionDescription": "• Tweaks: Enmity\n• Extensions: Widget, Share, Notifications, Screen broadcast · uses 5 App IDs\n• iOS 15.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified Discord client built on Vencord that adds a plugin system for customizing the app, with many Enmity plugins also available. Enmity themes…",
+      "versionDescription": "• Tweaks: Enmity\n• Bundle ID: com.hammerandchisel.discord\n• iOS 15.1 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified Discord client built on Vencord that adds a plugin system for customizing the app, with many Enmity plugins also available. Enmity themes…",
       "downloadURL": "https://github.com/enmity-mod/tweak/releases/download/v2.2.6/Enmity.ipa",
       "size": 101315549,
       "minOSVersion": "15.1",

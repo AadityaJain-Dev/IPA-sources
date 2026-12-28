@@ -17,7 +17,7 @@
       "bundleID": "blog.blurt.blurt",
       "developerName": "sagarkothari88",
       "subtitle": "Blurt is a social blogging app where you can write posts, follow other writers and read their work. This build is the version that was submitted to…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 11.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBlurt is a social blogging app where you can write posts, follow other writers and read their work. This build is the version that was submitted to Apple for App Store review.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: blog.blurt.blurt\n• iOS 11.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBlurt is a social blogging app where you can write posts, follow other writers and read their work. This build is the version that was submitted to Apple for App Store review.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://gitlab.com/blurt/openblurt/blurt-mobile-app/-/raw/main/appstore-screenshots/512x512.png",
       "icon": "https://gitlab.com/blurt/openblurt/blurt-mobile-app/-/raw/main/appstore-screenshots/512x512.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/sag333ar/blurt-releases/releases/download/1.0.7%2836%29/Runner.ipa",
           "size": 89872503,
           "minOSVersion": "11.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 11.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBlurt is a social blogging app where you can write posts, follow other writers and read their work. This build is the version that was submitted to…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: blog.blurt.blurt\n• iOS 11.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBlurt is a social blogging app where you can write posts, follow other writers and read their work. This build is the version that was submitted to…"
         }
       ],
       "version": "1.0.7",
       "versionDate": "2023-01-01",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 11.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBlurt is a social blogging app where you can write posts, follow other writers and read their work. This build is the version that was submitted to…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: blog.blurt.blurt\n• iOS 11.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBlurt is a social blogging app where you can write posts, follow other writers and read their work. This build is the version that was submitted to…",
       "downloadURL": "https://github.com/sag333ar/blurt-releases/releases/download/1.0.7%2836%29/Runner.ipa",
       "size": 89872503,
       "minOSVersion": "11.0",

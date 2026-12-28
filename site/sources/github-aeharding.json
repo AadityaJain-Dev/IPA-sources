@@ -17,7 +17,7 @@
       "bundleID": "app.vger.voyager",
       "developerName": "aeharding",
       "subtitle": "Voyager is a free, open source client for browsing Lemmy and PieFed communities, with no trackers and no ads.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Action · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nVoyager is a free, open source client for browsing Lemmy and PieFed communities, with no trackers and no ads.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: app.vger.voyager\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nVoyager is a free, open source client for browsing Lemmy and PieFed communities, with no trackers and no ads.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/aeharding/voyager/197921d7172047f89b6e3d3e872f149ed2feb44b/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-1024@4x.png",
       "icon": "https://raw.githubusercontent.com/aeharding/voyager/197921d7172047f89b6e3d3e872f149ed2feb44b/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-1024@4x.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/aeharding/voyager/releases/download/2.49.1/Voyager-iOS-2.49.1.ipa",
           "size": 8232319,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Action · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nVoyager is a free, open source client for browsing Lemmy and PieFed communities, with no trackers and no ads."
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: app.vger.voyager\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nVoyager is a free, open source client for browsing Lemmy and PieFed communities, with no trackers and no ads."
         }
       ],
       "version": "2.49.1",
       "versionDate": "2026-09-13",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Action · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nVoyager is a free, open source client for browsing Lemmy and PieFed communities, with no trackers and no ads.",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: app.vger.voyager\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nVoyager is a free, open source client for browsing Lemmy and PieFed communities, with no trackers and no ads.",
       "downloadURL": "https://github.com/aeharding/voyager/releases/download/2.49.1/Voyager-iOS-2.49.1.ipa",
       "size": 8232319,
       "minOSVersion": "15.0",

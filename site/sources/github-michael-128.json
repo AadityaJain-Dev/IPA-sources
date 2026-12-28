@@ -17,7 +17,7 @@
       "bundleID": "MikeMichael225.qBitControl",
       "developerName": "Michael-128",
       "subtitle": "qBitControl is a remote client for managing qBittorrent downloads from your iPhone, letting you add torrents, browse files, monitor progress, and…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nqBitControl is a remote client for managing qBittorrent downloads from your iPhone, letting you add torrents, browse files, monitor progress, and view real-time statistics in a native iOS interface.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: MikeMichael225.qBitControl\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nqBitControl is a remote client for managing qBittorrent downloads from your iPhone, letting you add torrents, browse files, monitor progress, and view real-time statistics in a native iOS interface.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/qBitControl/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/qBitControl/icon.webp",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/Michael-128/qBitControl/releases/download/release-1.4.1/qBitControl.ipa",
           "size": 4777720,
           "minOSVersion": "16.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nqBitControl is a remote client for managing qBittorrent downloads from your iPhone, letting you add torrents, browse files, monitor progress, and…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: MikeMichael225.qBitControl\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nqBitControl is a remote client for managing qBittorrent downloads from your iPhone, letting you add torrents, browse files, monitor progress, and…"
         }
       ],
       "version": "1.4.1",
       "versionDate": "2026-07-23",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nqBitControl is a remote client for managing qBittorrent downloads from your iPhone, letting you add torrents, browse files, monitor progress, and…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: MikeMichael225.qBitControl\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nqBitControl is a remote client for managing qBittorrent downloads from your iPhone, letting you add torrents, browse files, monitor progress, and…",
       "downloadURL": "https://github.com/Michael-128/qBitControl/releases/download/release-1.4.1/qBitControl.ipa",
       "size": 4777720,
       "minOSVersion": "16.0",

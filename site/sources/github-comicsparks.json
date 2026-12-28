@@ -17,7 +17,7 @@
       "bundleID": "opensource.pikapika",
       "developerName": "ComicSparks",
       "subtitle": "An easy-to-use, ad-free client for browsing Bika comics, with downloads, offline reading, and the ability to transfer downloads between devices.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAn easy-to-use, ad-free client for browsing Bika comics, with downloads, offline reading, and the ability to transfer downloads between devices.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: opensource.pikapika\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAn easy-to-use, ad-free client for browsing Bika comics, with downloads, offline reading, and the ability to transfer downloads between devices.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/icon.webp",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.32/pikapika-v1.8.32-ios_nosign-flutter_3.38.4.ipa",
           "size": 22241531,
           "minOSVersion": "13.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAn easy-to-use, ad-free client for browsing Bika comics, with downloads, offline reading, and the ability to transfer downloads between devices."
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: opensource.pikapika\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAn easy-to-use, ad-free client for browsing Bika comics, with downloads, offline reading, and the ability to transfer downloads between devices."
         }
       ],
       "version": "1.8.32",
       "versionDate": "2026-12-19",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAn easy-to-use, ad-free client for browsing Bika comics, with downloads, offline reading, and the ability to transfer downloads between devices.",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: opensource.pikapika\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAn easy-to-use, ad-free client for browsing Bika comics, with downloads, offline reading, and the ability to transfer downloads between devices.",
       "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.32/pikapika-v1.8.32-ios_nosign-flutter_3.38.4.ipa",
       "size": 22241531,
       "minOSVersion": "13.0",

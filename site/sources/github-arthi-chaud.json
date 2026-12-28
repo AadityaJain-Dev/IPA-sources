@@ -17,7 +17,7 @@
       "bundleID": "com.arthichaud.meelo",
       "developerName": "Arthi-chaud",
       "subtitle": "Meelo is a music player for your own self-hosted Meelo server, built for people who collect and manage their own music libraries. It streams your…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 16.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMeelo is a music player for your own self-hosted Meelo server, built for people who collect and manage their own music libraries. It streams your collection from your server rather than from a commercial catalog.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.arthichaud.meelo\n• iOS 16.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMeelo is a music player for your own self-hosted Meelo server, built for people who collect and manage their own music libraries. It streams your collection from your server rather than from a commercial catalog.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Arthi-chaud/Meelo/5af49b128cb09e5cc6d9f45fc1504666cff2cf35/front/assets/icon-black.png",
       "icon": "https://raw.githubusercontent.com/Arthi-chaud/Meelo/5af49b128cb09e5cc6d9f45fc1504666cff2cf35/front/assets/icon-black.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/Arthi-chaud/Meelo/releases/download/v3.13.2/Meelo.ipa",
           "size": 39369116,
           "minOSVersion": "16.4",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 16.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMeelo is a music player for your own self-hosted Meelo server, built for people who collect and manage their own music libraries. It streams your…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.arthichaud.meelo\n• iOS 16.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMeelo is a music player for your own self-hosted Meelo server, built for people who collect and manage their own music libraries. It streams your…"
         }
       ],
       "version": "3.13.2",
       "versionDate": "2026-11-06",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 16.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMeelo is a music player for your own self-hosted Meelo server, built for people who collect and manage their own music libraries. It streams your…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.arthichaud.meelo\n• iOS 16.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMeelo is a music player for your own self-hosted Meelo server, built for people who collect and manage their own music libraries. It streams your…",
       "downloadURL": "https://github.com/Arthi-chaud/Meelo/releases/download/v3.13.2/Meelo.ipa",
       "size": 39369116,
       "minOSVersion": "16.4",

@@ -17,7 +17,7 @@
       "bundleID": "com.mikevillarroel.layers",
       "developerName": "MikeBuilds",
       "subtitle": "Layers is a home screen customization tool that bakes icon borders, dock tint and depth shadows into your wallpaper at the exact icon-grid…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLayers is a home screen customization tool that bakes icon borders, dock tint and depth shadows into your wallpaper at the exact icon-grid positions, no jailbreak needed. It ships as an unsigned IPA, so sign it with your preferred sideloading tool before installing.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.mikevillarroel.layers\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLayers is a home screen customization tool that bakes icon borders, dock tint and depth shadows into your wallpaper at the exact icon-grid positions, no jailbreak needed. It ships as an unsigned IPA, so sign it with your preferred sideloading tool before installing.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://mikevillarroel.github.io/mikebuilds-source/icons/layers.png",
       "icon": "https://mikevillarroel.github.io/mikebuilds-source/icons/layers.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/mikevillarroel/layers/releases/download/v1.0.7/Layers-1.0.7.ipa",
           "size": 4141702,
           "minOSVersion": "17.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLayers is a home screen customization tool that bakes icon borders, dock tint and depth shadows into your wallpaper at the exact icon-grid…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.mikevillarroel.layers\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLayers is a home screen customization tool that bakes icon borders, dock tint and depth shadows into your wallpaper at the exact icon-grid…"
         }
       ],
       "version": "1.0.7",
       "versionDate": "2026-11-28",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLayers is a home screen customization tool that bakes icon borders, dock tint and depth shadows into your wallpaper at the exact icon-grid…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.mikevillarroel.layers\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLayers is a home screen customization tool that bakes icon borders, dock tint and depth shadows into your wallpaper at the exact icon-grid…",
       "downloadURL": "https://github.com/mikevillarroel/layers/releases/download/v1.0.7/Layers-1.0.7.ipa",
       "size": 4141702,
       "minOSVersion": "17.0",
@@ -47,7 +47,7 @@
       "bundleID": "com.tendiemaker.app",
       "developerName": "MikeBuilds",
       "subtitle": "TendieMaker converts your videos into .tendie live wallpapers directly on your iPhone, and it includes a built-in gallery of community tendies. It…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: VPN · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTendieMaker converts your videos into .tendie live wallpapers directly on your iPhone, and it includes a built-in gallery of community tendies. It ships as an unsigned IPA, so you will need to sign it with a sideloading tool before installing.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.tendiemaker.app\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTendieMaker converts your videos into .tendie live wallpapers directly on your iPhone, and it includes a built-in gallery of community tendies. It ships as an unsigned IPA, so you will need to sign it with a sideloading tool before installing.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://mikevillarroel.github.io/mikebuilds-source/icons/tendiemaker.png",
       "icon": "https://mikevillarroel.github.io/mikebuilds-source/icons/tendiemaker.png",
       "tintColor": "000000",
@@ -59,12 +59,12 @@
           "downloadURL": "https://github.com/mikevillarroel/tendiemaker/releases/download/v1.1.1/TendieMaker-1.1.1.ipa",
           "size": 108153656,
           "minOSVersion": "17.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: VPN · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTendieMaker converts your videos into .tendie live wallpapers directly on your iPhone, and it includes a built-in gallery of community tendies. It…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.tendiemaker.app\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTendieMaker converts your videos into .tendie live wallpapers directly on your iPhone, and it includes a built-in gallery of community tendies. It…"
         }
       ],
       "version": "1.1.1",
       "versionDate": "2026-11-28",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: VPN · uses 2 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTendieMaker converts your videos into .tendie live wallpapers directly on your iPhone, and it includes a built-in gallery of community tendies. It…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.tendiemaker.app\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTendieMaker converts your videos into .tendie live wallpapers directly on your iPhone, and it includes a built-in gallery of community tendies. It…",
       "downloadURL": "https://github.com/mikevillarroel/tendiemaker/releases/download/v1.1.1/TendieMaker-1.1.1.ipa",
       "size": 108153656,
       "minOSVersion": "17.0",

@@ -17,7 +17,7 @@
       "bundleID": "com.example.acela",
       "developerName": "sagarkothari88",
       "subtitle": "3Speak.tv is a video platform built on the Hive blockchain, where creators publish and earn from their content. This build was submitted to Apple…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\n3Speak.tv is a video platform built on the Hive blockchain, where creators publish and earn from their content. This build was submitted to Apple for TestFlight review.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.example.acela\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\n3Speak.tv is a video platform built on the Hive blockchain, where creators publish and earn from their content. This build was submitted to Apple for TestFlight review.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://github.com/spknetwork/Android-App/releases/download/v1.0.3_48/AppIcon-512.png",
       "icon": "https://github.com/spknetwork/Android-App/releases/download/v1.0.3_48/AppIcon-512.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/spknetwork/Android-App/releases/download/v1.0.3_48/Runner.ipa",
           "size": 23266581,
           "minOSVersion": "13.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\n3Speak.tv is a video platform built on the Hive blockchain, where creators publish and earn from their content. This build was submitted to Apple…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.example.acela\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\n3Speak.tv is a video platform built on the Hive blockchain, where creators publish and earn from their content. This build was submitted to Apple…"
         }
       ],
       "version": "1.0.3",
       "versionDate": "2022-12-08",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\n3Speak.tv is a video platform built on the Hive blockchain, where creators publish and earn from their content. This build was submitted to Apple…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.example.acela\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\n3Speak.tv is a video platform built on the Hive blockchain, where creators publish and earn from their content. This build was submitted to Apple…",
       "downloadURL": "https://github.com/spknetwork/Android-App/releases/download/v1.0.3_48/Runner.ipa",
       "size": 23266581,
       "minOSVersion": "13.0",

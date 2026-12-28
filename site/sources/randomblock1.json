@@ -17,7 +17,7 @@
       "bundleID": "com.libretro.dist.ios.RetroArch",
       "developerName": "libRetro",
       "subtitle": "RetroArch is a frontend that lets you run classic games from many computers and consoles through one unified interface, with settings configured…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 11.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRetroArch is a frontend that lets you run classic games from many computers and consoles through one unified interface, with settings configured once. It adds shaders, netplay, rewinding, runahead, and accessibility features.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.libretro.dist.ios.RetroArch\n• iOS 11.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRetroArch is a frontend that lets you run classic games from many computers and consoles through one unified interface, with settings configured once. It adds shaders, netplay, rewinding, runahead, and accessibility features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://www.libretro.com/wp-content/uploads/2016/01/ic_launcher.png",
       "icon": "https://www.libretro.com/wp-content/uploads/2016/01/ic_launcher.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/Randomblock1/randomsource/releases/download/assets/RetroArch_v1.10.1.ipa",
           "size": 421153286,
           "minOSVersion": "11.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 11.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRetroArch is a frontend that lets you run classic games from many computers and consoles through one unified interface, with settings configured…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.libretro.dist.ios.RetroArch\n• iOS 11.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRetroArch is a frontend that lets you run classic games from many computers and consoles through one unified interface, with settings configured…"
         }
       ],
       "version": "1.10.2",
       "versionDate": "2022-03-06",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 11.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRetroArch is a frontend that lets you run classic games from many computers and consoles through one unified interface, with settings configured…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.libretro.dist.ios.RetroArch\n• iOS 11.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRetroArch is a frontend that lets you run classic games from many computers and consoles through one unified interface, with settings configured…",
       "downloadURL": "https://github.com/Randomblock1/randomsource/releases/download/assets/RetroArch_v1.10.1.ipa",
       "size": 421153286,
       "minOSVersion": "11.0",
@@ -47,7 +47,7 @@
       "bundleID": "org.xbmc.kodi-ios",
       "developerName": "Kodi Team",
       "subtitle": "Kodi is a free, open source media center that plays your videos, music, podcasts, and other media from local storage, network shares, and the…",
-      "localizedDescription": "• Tweaks: libass.9, libshairplay.0\n• iOS 11.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKodi is a free, open source media center that plays your videos, music, podcasts, and other media from local storage, network shares, and the internet, with a TV-friendly interface built for remote controls.",
+      "localizedDescription": "• Tweaks: libass.9, libshairplay.0\n• Bundle ID: org.xbmc.kodi-ios\n• iOS 11.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKodi is a free, open source media center that plays your videos, music, podcasts, and other media from local storage, network shares, and the internet, with a TV-friendly interface built for remote controls.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Randomblock1/randomsource/master/assets/kodi.jpg",
       "icon": "https://raw.githubusercontent.com/Randomblock1/randomsource/master/assets/kodi.jpg",
       "tintColor": "000000",
@@ -59,12 +59,12 @@
           "downloadURL": "https://github.com/Randomblock1/randomsource/releases/download/assets/Kodi_v19.4.ipa",
           "size": 131097200,
           "minOSVersion": "11.0",
-          "localizedDescription": "• Tweaks: libass.9, libshairplay.0\n• iOS 11.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKodi is a free, open source media center that plays your videos, music, podcasts, and other media from local storage, network shares, and the…"
+          "localizedDescription": "• Tweaks: libass.9, libshairplay.0\n• Bundle ID: org.xbmc.kodi-ios\n• iOS 11.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKodi is a free, open source media center that plays your videos, music, podcasts, and other media from local storage, network shares, and the…"
         }
       ],
       "version": "19.4",
       "versionDate": "2022-03-05",
-      "versionDescription": "• Tweaks: libass.9, libshairplay.0\n• iOS 11.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKodi is a free, open source media center that plays your videos, music, podcasts, and other media from local storage, network shares, and the…",
+      "versionDescription": "• Tweaks: libass.9, libshairplay.0\n• Bundle ID: org.xbmc.kodi-ios\n• iOS 11.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKodi is a free, open source media center that plays your videos, music, podcasts, and other media from local storage, network shares, and the…",
       "downloadURL": "https://github.com/Randomblock1/randomsource/releases/download/assets/Kodi_v19.4.ipa",
       "size": 131097200,
       "minOSVersion": "11.0",
@@ -77,7 +77,7 @@
       "bundleID": "com.louisanslow.record",
       "developerName": "Louis Anslow",
       "subtitle": "Rewound turns your iPhone into an early 2000s style MP3 player, letting you browse and play your entire Apple Music library with a click wheel. It…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 10.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRewound turns your iPhone into an early 2000s style MP3 player, letting you browse and play your entire Apple Music library with a click wheel. It is a nostalgic interface for your existing music rather than a separate player.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.louisanslow.record\n• iOS 10.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRewound turns your iPhone into an early 2000s style MP3 player, letting you browse and play your entire Apple Music library with a click wheel. It is a nostalgic interface for your existing music rather than a separate player.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://pbs.twimg.com/profile_images/1185480705205325825/2pSbjkEz_400x400.jpg",
       "icon": "https://pbs.twimg.com/profile_images/1185480705205325825/2pSbjkEz_400x400.jpg",
       "tintColor": "000000",
@@ -89,12 +89,12 @@
           "downloadURL": "https://github.com/Randomblock1/randomsource/releases/download/assets/Rewound.ipa",
           "size": 11133277,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 10.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRewound turns your iPhone into an early 2000s style MP3 player, letting you browse and play your entire Apple Music library with a click wheel. It…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.louisanslow.record\n• iOS 10.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRewound turns your iPhone into an early 2000s style MP3 player, letting you browse and play your entire Apple Music library with a click wheel. It…"
         }
       ],
       "version": "2019.8",
       "versionDate": "2020-03-24",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 10.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRewound turns your iPhone into an early 2000s style MP3 player, letting you browse and play your entire Apple Music library with a click wheel. It…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.louisanslow.record\n• iOS 10.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRewound turns your iPhone into an early 2000s style MP3 player, letting you browse and play your entire Apple Music library with a click wheel. It…",
       "downloadURL": "https://github.com/Randomblock1/randomsource/releases/download/assets/Rewound.ipa",
       "size": 11133277,
       "minOSVersion": "10.0",

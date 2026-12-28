@@ -17,7 +17,7 @@
       "bundleID": "com.ooiua.hongguo.ios",
       "developerName": "OOIUa",
       "subtitle": "A native iOS short-drama client built with SwiftUI and AVFoundation. Request signing, media decryption, caching, and playback all happen on-device…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 16.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA native iOS short-drama client built with SwiftUI and AVFoundation. Request signing, media decryption, caching, and playback all happen on-device, so no server deployment or API key setup is needed.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.ooiua.hongguo.ios\n• iOS 16.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA native iOS short-drama client built with SwiftUI and AVFoundation. Request signing, media decryption, caching, and playback all happen on-device, so no server deployment or API key setup is needed.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/icon.webp",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.2/Hongguo-iOS-0.2.2-unsigned.ipa",
           "size": 4545893,
           "minOSVersion": "16.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 16.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA native iOS short-drama client built with SwiftUI and AVFoundation. Request signing, media decryption, caching, and playback all happen on-device…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.ooiua.hongguo.ios\n• iOS 16.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA native iOS short-drama client built with SwiftUI and AVFoundation. Request signing, media decryption, caching, and playback all happen on-device…"
         }
       ],
       "version": "0.2.2",
       "versionDate": "2026-12-16",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 16.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA native iOS short-drama client built with SwiftUI and AVFoundation. Request signing, media decryption, caching, and playback all happen on-device…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.ooiua.hongguo.ios\n• iOS 16.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA native iOS short-drama client built with SwiftUI and AVFoundation. Request signing, media decryption, caching, and playback all happen on-device…",
       "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.2/Hongguo-iOS-0.2.2-unsigned.ipa",
       "size": 4545893,
       "minOSVersion": "16.0",

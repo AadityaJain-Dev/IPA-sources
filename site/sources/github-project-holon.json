@@ -17,7 +17,7 @@
       "bundleID": "org.projectholon.eidos",
       "developerName": "Project-Holon",
       "subtitle": "A native iOS port of Pokémon Black and White that runs on your device. You need to supply your own game ROM to play.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA native iOS port of Pokémon Black and White that runs on your device. You need to supply your own game ROM to play.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.projectholon.eidos\n• iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA native iOS port of Pokémon Black and White that runs on your device. You need to supply your own game ROM to play.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Project-Holon/eidos/5d16528cd97d16894c371f1d7df535431ad4bb20/ios/icons/AppIcon60x60@3x.png",
       "icon": "https://raw.githubusercontent.com/Project-Holon/eidos/5d16528cd97d16894c371f1d7df535431ad4bb20/ios/icons/AppIcon60x60@3x.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/Project-Holon/eidos/releases/download/v0.3.0/eidos-ios.ipa",
           "size": 13580980,
           "minOSVersion": "14.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA native iOS port of Pokémon Black and White that runs on your device. You need to supply your own game ROM to play."
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.projectholon.eidos\n• iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA native iOS port of Pokémon Black and White that runs on your device. You need to supply your own game ROM to play."
         }
       ],
       "version": "0.3.0",
       "versionDate": "2026-12-23",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA native iOS port of Pokémon Black and White that runs on your device. You need to supply your own game ROM to play.",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.projectholon.eidos\n• iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA native iOS port of Pokémon Black and White that runs on your device. You need to supply your own game ROM to play.",
       "downloadURL": "https://github.com/Project-Holon/eidos/releases/download/v0.3.0/eidos-ios.ipa",
       "size": 13580980,
       "minOSVersion": "14.0",

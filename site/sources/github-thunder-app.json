@@ -17,10 +17,10 @@
       "bundleID": "com.hjiangsu.thunder",
       "developerName": "thunder-app",
       "subtitle": "Thunder is an open source client for browsing and posting on Lemmy and PieFed communities across the fediverse, with no ads or trackers.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Safari extension · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nThunder is an open source client for browsing and posting on Lemmy and PieFed communities across the fediverse, with no ads or trackers.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.hjiangsu.thunder\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nThunder is an open source client for browsing and posting on Lemmy and PieFed communities across the fediverse, with no ads or trackers.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/thunder-app/thunder/5de6adb5c333f8787d47e9c6e936e8bcbeda5a43/fastlane/metadata/android/en-US/images/icon.png",
       "icon": "https://raw.githubusercontent.com/thunder-app/thunder/5de6adb5c333f8787d47e9c6e936e8bcbeda5a43/fastlane/metadata/android/en-US/images/icon.png",
-      "tintColor": "000000",
+      "tintColor": "7e9e6a",
       "versions": [
         {
           "version": "0.9.1",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/thunder-app/thunder/releases/download/0.9.1/thunder-v0.9.1.ipa",
           "size": 36427852,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Safari extension · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nThunder is an open source client for browsing and posting on Lemmy and PieFed communities across the fediverse, with no ads or trackers."
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.hjiangsu.thunder\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nThunder is an open source client for browsing and posting on Lemmy and PieFed communities across the fediverse, with no ads or trackers."
         }
       ],
       "version": "0.9.1",
       "versionDate": "2026-12-25",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Safari extension · uses 2 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nThunder is an open source client for browsing and posting on Lemmy and PieFed communities across the fediverse, with no ads or trackers.",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.hjiangsu.thunder\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nThunder is an open source client for browsing and posting on Lemmy and PieFed communities across the fediverse, with no ads or trackers.",
       "downloadURL": "https://github.com/thunder-app/thunder/releases/download/0.9.1/thunder-v0.9.1.ipa",
       "size": 36427852,
       "minOSVersion": "15.0",

@@ -17,28 +17,28 @@
       "bundleID": "com.joemattiello.iCube",
       "developerName": "Provenance Emu",
       "subtitle": "iCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget, Quick Look · uses 4 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation, and Xbox controllers, save states, high-resolution rendering, fast-forward, and custom controls.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.joemattiello.iCube\n• iOS 17.0 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation, and Xbox controllers, save states, high-resolution rendering, fast-forward, and custom controls.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://icube-emu.com/icon-1024.png",
       "icon": "https://icube-emu.com/icon-1024.png",
-      "tintColor": "000000",
+      "tintColor": "5109ff",
       "versions": [
         {
           "version": "1.0.0",
-          "buildVersion": "1693",
-          "date": "2026-12-26",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1693.ipa",
-          "size": 145911994,
+          "buildVersion": "1714",
+          "date": "2026-12-28",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1714.ipa",
+          "size": 145901269,
           "minOSVersion": "17.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget, Quick Look · uses 4 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.joemattiello.iCube\n• iOS 17.0 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation…"
         }
       ],
       "version": "1.0.0",
-      "versionDate": "2026-12-26",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget, Quick Look · uses 4 App IDs\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation…",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1693.ipa",
-      "size": 145911994,
+      "versionDate": "2026-12-28",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.joemattiello.iCube\n• iOS 17.0 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation…",
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1714.ipa",
+      "size": 145901269,
       "minOSVersion": "17.0",
-      "fullDate": "20261226000000",
+      "fullDate": "20261228000000",
       "type": 1
     },
     {
@@ -47,7 +47,7 @@
       "bundleID": "org.provenance-emu.provenance.alpha",
       "developerName": "Provenance-EMU",
       "subtitle": "Provenance is a retro game emulator supporting 60+ systems, from NES and SNES to N64, PlayStation, and GBA. This alpha build from the develop branch…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nProvenance is a retro game emulator supporting 60+ systems, from NES and SNES to N64, PlayStation, and GBA. This alpha build from the develop branch adds the latest features and fixes, but may contain bugs, so install it alongside the stable version to test safely.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.provenance-emu.provenance.alpha\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nProvenance is a retro game emulator supporting 60+ systems, from NES and SNES to N64, PlayStation, and GBA. This alpha build from the develop branch adds the latest features and fixes, but may contain bugs, so install it alongside the stable version to test safely.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork@2x.png",
       "icon": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork@2x.png",
       "tintColor": "000000",
@@ -59,12 +59,12 @@
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
           "size": 827751653,
           "minOSVersion": "17.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nProvenance is a retro game emulator supporting 60+ systems, from NES and SNES to N64, PlayStation, and GBA. This alpha build from the develop branch…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.provenance-emu.provenance.alpha\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nProvenance is a retro game emulator supporting 60+ systems, from NES and SNES to N64, PlayStation, and GBA. This alpha build from the develop branch…"
         }
       ],
       "version": "3.4.0",
       "versionDate": "2026-11-21",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nProvenance is a retro game emulator supporting 60+ systems, from NES and SNES to N64, PlayStation, and GBA. This alpha build from the develop branch…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.provenance-emu.provenance.alpha\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nProvenance is a retro game emulator supporting 60+ systems, from NES and SNES to N64, PlayStation, and GBA. This alpha build from the develop branch…",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
       "size": 827751653,
       "minOSVersion": "17.0",
@@ -77,7 +77,7 @@
       "bundleID": "org.provenance-emu.provenance",
       "developerName": "Provenance-EMU",
       "subtitle": "Provenance is a multi-console emulator that plays retro games from more than 60 systems, including NES, SNES, N64, Genesis, PlayStation, and GBA. It…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: iMessage, Spotlight, Other · uses 4 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nProvenance is a multi-console emulator that plays retro games from more than 60 systems, including NES, SNES, N64, Genesis, PlayStation, and GBA. It offers iCloud sync, controller skins, RetroAchievements support, and a native interface.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.provenance-emu.provenance\n• iOS 16.0 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nProvenance is a multi-console emulator that plays retro games from more than 60 systems, including NES, SNES, N64, Genesis, PlayStation, and GBA. It offers iCloud sync, controller skins, RetroAchievements support, and a native interface.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork@2x.png",
       "icon": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork@2x.png",
       "tintColor": "000000",
@@ -89,7 +89,7 @@
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/3.3.0/Provenance-3.3.0-iOS.ipa",
           "size": 1076407494,
           "minOSVersion": "16.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: iMessage, Spotlight, Other · uses 4 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nProvenance is a multi-console emulator that plays retro games from more than 60 systems, including NES, SNES, N64, Genesis, PlayStation, and GBA. It…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.provenance-emu.provenance\n• iOS 16.0 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nProvenance is a multi-console emulator that plays retro games from more than 60 systems, including NES, SNES, N64, Genesis, PlayStation, and GBA. It…"
         },
         {
           "version": "2.2.0",
@@ -98,12 +98,12 @@
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/2.2.0/Provenance.ipa",
           "size": 33978209,
           "minOSVersion": "13.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Spotlight · uses 2 App IDs\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nProvenance is a multi-console emulator that plays retro games from more than 60 systems, including NES, SNES, N64, Genesis, PlayStation, and GBA. It…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.provenance-emu.provenance\n• iOS 13.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nProvenance is a multi-console emulator that plays retro games from more than 60 systems, including NES, SNES, N64, Genesis, PlayStation, and GBA. It…"
         }
       ],
       "version": "3.3.0",
       "versionDate": "2026-03-14",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: iMessage, Spotlight, Other · uses 4 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nProvenance is a multi-console emulator that plays retro games from more than 60 systems, including NES, SNES, N64, Genesis, PlayStation, and GBA. It…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.provenance-emu.provenance\n• iOS 16.0 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nProvenance is a multi-console emulator that plays retro games from more than 60 systems, including NES, SNES, N64, Genesis, PlayStation, and GBA. It…",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/3.3.0/Provenance-3.3.0-iOS.ipa",
       "size": 1076407494,
       "minOSVersion": "16.0",
@@ -116,7 +116,7 @@
       "bundleID": "com.provenance-emu.provenance",
       "developerName": "Provenance Team",
       "subtitle": "Provenance is a multi-system retro emulator that bundles classic console emulation into one app for iPhone and iPad, with support for Apple game…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 8.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nProvenance is a multi-system retro emulator that bundles classic console emulation into one app for iPhone and iPad, with support for Apple game controllers. It covers a wide range of vintage systems in a single frontend.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.provenance-emu.provenance\n• iOS 8.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nProvenance is a multi-system retro emulator that bundles classic console emulation into one app for iPhone and iPad, with support for Apple game controllers. It covers a wide range of vintage systems in a single frontend.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://pbs.twimg.com/profile_images/980683701628497920/Iv0DTyQA_400x400.jpg",
       "icon": "https://pbs.twimg.com/profile_images/980683701628497920/Iv0DTyQA_400x400.jpg",
       "tintColor": "000000",
@@ -128,12 +128,12 @@
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/1.4/Provenance-Release-1.4.ipa",
           "size": 23184304,
           "minOSVersion": "8.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 8.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nProvenance is a multi-system retro emulator that bundles classic console emulation into one app for iPhone and iPad, with support for Apple game…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.provenance-emu.provenance\n• iOS 8.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nProvenance is a multi-system retro emulator that bundles classic console emulation into one app for iPhone and iPad, with support for Apple game…"
         }
       ],
       "version": "1.4",
       "versionDate": "2018-03-13",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 8.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nProvenance is a multi-system retro emulator that bundles classic console emulation into one app for iPhone and iPad, with support for Apple game…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.provenance-emu.provenance\n• iOS 8.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nProvenance is a multi-system retro emulator that bundles classic console emulation into one app for iPhone and iPad, with support for Apple game…",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/1.4/Provenance-Release-1.4.ipa",
       "size": 23184304,
       "minOSVersion": "8.0",

@@ -17,28 +17,28 @@
       "bundleID": "com.willfaust.madeora",
       "developerName": "Will Faust",
       "subtitle": "Madeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: VPN, AR viewer · uses 4 App IDs\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMadeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam sign-in, controller and touch controls. It needs iOS 26 or later and JIT enabled through StikDebug.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.willfaust.madeora\n• iOS 18.0 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMadeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam sign-in, controller and touch controls. It needs iOS 26 or later and JIT enabled through StikDebug.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/icon.webp",
-      "tintColor": "000000",
+      "tintColor": "191736",
       "versions": [
         {
-          "version": "0.3.23",
-          "buildVersion": "323",
-          "date": "2026-12-27",
-          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.23/Madeira-0.3.23.ipa",
-          "size": 446446934,
+          "version": "0.3.30",
+          "buildVersion": "330",
+          "date": "2026-12-28",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.30/Madeira-0.3.30.ipa",
+          "size": 447767867,
           "minOSVersion": "18.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: VPN, AR viewer · uses 4 App IDs\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMadeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.willfaust.madeora\n• iOS 18.0 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMadeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam…"
         }
       ],
-      "version": "0.3.23",
-      "versionDate": "2026-12-27",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: VPN, AR viewer · uses 4 App IDs\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMadeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam…",
-      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.23/Madeira-0.3.23.ipa",
-      "size": 446446934,
+      "version": "0.3.30",
+      "versionDate": "2026-12-28",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.willfaust.madeora\n• iOS 18.0 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMadeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam…",
+      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.30/Madeira-0.3.30.ipa",
+      "size": 447767867,
       "minOSVersion": "18.0",
-      "fullDate": "20261227000000",
+      "fullDate": "20261228000000",
       "type": 1
     }
   ]

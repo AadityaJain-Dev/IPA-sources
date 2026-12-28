@@ -17,10 +17,10 @@
       "bundleID": "github.naivg.bilimusic",
       "developerName": "NaivG",
       "subtitle": "A Chinese-language music player for Bilibili with search, playlists, and sync between devices.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA Chinese-language music player for Bilibili with search, playlists, and sync between devices.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: github.naivg.bilimusic\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA Chinese-language music player for Bilibili with search, playlists, and sync between devices.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/NaivG/bilimusic/7ae4aea5a1590a9ee66b7f2733225d070ee147bc/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/NaivG/bilimusic/7ae4aea5a1590a9ee66b7f2733225d070ee147bc/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
-      "tintColor": "000000",
+      "tintColor": "1b6deb",
       "versions": [
         {
           "version": "1.12.3",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/NaivG/bilimusic/releases/download/1.12.3+442/bilimusic_ios-nosign-arm64-1.12.3.442.ipa",
           "size": 26189122,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA Chinese-language music player for Bilibili with search, playlists, and sync between devices."
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: github.naivg.bilimusic\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA Chinese-language music player for Bilibili with search, playlists, and sync between devices."
         }
       ],
       "version": "1.12.3",
       "versionDate": "2026-12-27",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA Chinese-language music player for Bilibili with search, playlists, and sync between devices.",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: github.naivg.bilimusic\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA Chinese-language music player for Bilibili with search, playlists, and sync between devices.",
       "downloadURL": "https://github.com/NaivG/bilimusic/releases/download/1.12.3+442/bilimusic_ios-nosign-arm64-1.12.3.442.ipa",
       "size": 26189122,
       "minOSVersion": "15.0",

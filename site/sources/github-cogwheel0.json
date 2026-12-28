@@ -17,28 +17,28 @@
       "bundleID": "app.cogwheel.conduit",
       "developerName": "cogwheel0",
       "subtitle": "A client for connecting to your own AI chat servers, including Open WebUI, LibreChat, and Ollama. It lets you chat with self-hosted models through…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget, Share, Notifications · uses 4 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA client for connecting to your own AI chat servers, including Open WebUI, LibreChat, and Ollama. It lets you chat with self-hosted models through the server you point it at.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: app.cogwheel.conduit\n• iOS 16.0 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA client for connecting to your own AI chat servers, including Open WebUI, LibreChat, and Ollama. It lets you chat with self-hosted models through the server you point it at.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/cogwheel0/conduit/213376a386d994d561f856c859eeea4070e62e9d/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
       "icon": "https://raw.githubusercontent.com/cogwheel0/conduit/213376a386d994d561f856c859eeea4070e62e9d/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
-      "tintColor": "000000",
+      "tintColor": "1447e6",
       "versions": [
         {
-          "version": "4.3.5",
-          "buildVersion": "160",
-          "date": "2026-12-21",
-          "downloadURL": "https://github.com/cogwheel0/conduit/releases/download/v4.3.5/conduit.ipa",
-          "size": 59348952,
+          "version": "4.4.0",
+          "buildVersion": "161",
+          "date": "2026-12-28",
+          "downloadURL": "https://github.com/cogwheel0/conduit/releases/download/v4.4.0/conduit.ipa",
+          "size": 62341999,
           "minOSVersion": "16.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget, Share, Notifications · uses 4 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA client for connecting to your own AI chat servers, including Open WebUI, LibreChat, and Ollama. It lets you chat with self-hosted models through…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: app.cogwheel.conduit\n• iOS 16.0 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA client for connecting to your own AI chat servers, including Open WebUI, LibreChat, and Ollama. It lets you chat with self-hosted models through…"
         }
       ],
-      "version": "4.3.5",
-      "versionDate": "2026-12-21",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget, Share, Notifications · uses 4 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA client for connecting to your own AI chat servers, including Open WebUI, LibreChat, and Ollama. It lets you chat with self-hosted models through…",
-      "downloadURL": "https://github.com/cogwheel0/conduit/releases/download/v4.3.5/conduit.ipa",
-      "size": 59348952,
+      "version": "4.4.0",
+      "versionDate": "2026-12-28",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: app.cogwheel.conduit\n• iOS 16.0 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA client for connecting to your own AI chat servers, including Open WebUI, LibreChat, and Ollama. It lets you chat with self-hosted models through…",
+      "downloadURL": "https://github.com/cogwheel0/conduit/releases/download/v4.4.0/conduit.ipa",
+      "size": 62341999,
       "minOSVersion": "16.0",
-      "fullDate": "20261221000000",
+      "fullDate": "20261228000000",
       "type": 1
     }
   ]

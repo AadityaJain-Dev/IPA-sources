@@ -17,7 +17,7 @@
       "bundleID": "com.verback.YTLite",
       "developerName": "verback2308",
       "subtitle": "A lightweight YouTube client with SponsorBlock, Return YouTube Dislike, and playback up to 1080p. It strips ads and tracking, and runs with no…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Share · uses 2 App IDs\n• iOS 12.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA lightweight YouTube client with SponsorBlock, Return YouTube Dislike, and playback up to 1080p. It strips ads and tracking, and runs with no dependencies.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.verback.YTLite\n• iOS 12.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA lightweight YouTube client with SponsorBlock, Return YouTube Dislike, and playback up to 1080p. It strips ads and tracking, and runs with no dependencies.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Opaline/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Opaline/icon.webp",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.13.0/Opaline_1.13.0.ipa",
           "size": 6760457,
           "minOSVersion": "12.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Share · uses 2 App IDs\n• iOS 12.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA lightweight YouTube client with SponsorBlock, Return YouTube Dislike, and playback up to 1080p. It strips ads and tracking, and runs with no…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.verback.YTLite\n• iOS 12.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA lightweight YouTube client with SponsorBlock, Return YouTube Dislike, and playback up to 1080p. It strips ads and tracking, and runs with no…"
         }
       ],
       "version": "1.13.0",
       "versionDate": "2026-12-17",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Share · uses 2 App IDs\n• iOS 12.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA lightweight YouTube client with SponsorBlock, Return YouTube Dislike, and playback up to 1080p. It strips ads and tracking, and runs with no…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.verback.YTLite\n• iOS 12.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA lightweight YouTube client with SponsorBlock, Return YouTube Dislike, and playback up to 1080p. It strips ads and tracking, and runs with no…",
       "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.13.0/Opaline_1.13.0.ipa",
       "size": 6760457,
       "minOSVersion": "12.0",

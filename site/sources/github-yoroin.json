@@ -17,7 +17,7 @@
       "bundleID": "com.yoroin.globalrefresh",
       "developerName": "Yoroin",
       "subtitle": "GlobalRefresh is a floating window tool built on iOS Picture in Picture that can help unlock ProMotion 120Hz smoothness. It lets you resize the…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGlobalRefresh is a floating window tool built on iOS Picture in Picture that can help unlock ProMotion 120Hz smoothness. It lets you resize the floating window, hide it completely, keep it alive in the background, and run several floating windows at once.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.yoroin.globalrefresh\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGlobalRefresh is a floating window tool built on iOS Picture in Picture that can help unlock ProMotion 120Hz smoothness. It lets you resize the floating window, hide it completely, keep it alive in the background, and run several floating windows at once.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GlobalRefresh/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GlobalRefresh/icon.webp",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.2/GlobalRefresh_1.1.2_2026112101_unsigned.ipa",
           "size": 7878284,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGlobalRefresh is a floating window tool built on iOS Picture in Picture that can help unlock ProMotion 120Hz smoothness. It lets you resize the…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.yoroin.globalrefresh\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGlobalRefresh is a floating window tool built on iOS Picture in Picture that can help unlock ProMotion 120Hz smoothness. It lets you resize the…"
         }
       ],
       "version": "1.1.2",
       "versionDate": "2026-11-20",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGlobalRefresh is a floating window tool built on iOS Picture in Picture that can help unlock ProMotion 120Hz smoothness. It lets you resize the…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.yoroin.globalrefresh\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGlobalRefresh is a floating window tool built on iOS Picture in Picture that can help unlock ProMotion 120Hz smoothness. It lets you resize the…",
       "downloadURL": "https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.2/GlobalRefresh_1.1.2_2026112101_unsigned.ipa",
       "size": 7878284,
       "minOSVersion": "15.0",

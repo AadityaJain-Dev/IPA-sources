@@ -17,10 +17,10 @@
       "bundleID": "com.modu.reader",
       "developerName": "sobranie2406",
       "subtitle": "Modu Reader is an ebook and PDF reader with OCR, annotation, translation and read-aloud tools for working through documents and books on your phone.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nModu Reader is an ebook and PDF reader with OCR, annotation, translation and read-aloud tools for working through documents and books on your phone.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.modu.reader\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nModu Reader is an ebook and PDF reader with OCR, annotation, translation and read-aloud tools for working through documents and books on your phone.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/sobranie2406/modureader/256d4d12f2475bce47134c96aabc78e679eb8406/ios/Runner/Assets.xcassets/AppIcon.appiconset/Modu-AppIcon.png",
       "icon": "https://raw.githubusercontent.com/sobranie2406/modureader/256d4d12f2475bce47134c96aabc78e679eb8406/ios/Runner/Assets.xcassets/AppIcon.appiconset/Modu-AppIcon.png",
-      "tintColor": "000000",
+      "tintColor": "16736c",
       "versions": [
         {
           "version": "1.3.18",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/sobranie2406/modureader/releases/download/v1.3.18/Modu-1.3.18-ios-arm64.ipa",
           "size": 59613110,
           "minOSVersion": "16.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nModu Reader is an ebook and PDF reader with OCR, annotation, translation and read-aloud tools for working through documents and books on your phone."
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.modu.reader\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nModu Reader is an ebook and PDF reader with OCR, annotation, translation and read-aloud tools for working through documents and books on your phone."
         }
       ],
       "version": "1.3.18",
       "versionDate": "2026-12-26",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nModu Reader is an ebook and PDF reader with OCR, annotation, translation and read-aloud tools for working through documents and books on your phone.",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.modu.reader\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nModu Reader is an ebook and PDF reader with OCR, annotation, translation and read-aloud tools for working through documents and books on your phone.",
       "downloadURL": "https://github.com/sobranie2406/modureader/releases/download/v1.3.18/Modu-1.3.18-ios-arm64.ipa",
       "size": 59613110,
       "minOSVersion": "16.0",

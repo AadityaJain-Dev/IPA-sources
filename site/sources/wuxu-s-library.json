@@ -17,7 +17,7 @@
       "bundleID": "com.google.ios.youtubemusic",
       "developerName": "WuXu's Library++",
       "subtitle": "Tweaks: PathRedirect, YTMACE",
-      "localizedDescription": "• Tweaks: PathRedirect, YTMACE\n• Features: ACTION BAR, ACTION BUTTONS, ALWAYS VISIBLE, APP, APPEARANCE, AUTOPLAY & DATA, Activation Area, Appearance, privacy, and compatibility… and 292 more\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA tweaked YouTube Music build that adds song, album and playlist downloads, ad and Premium prompt blocking, background play with Picture in Picture, plus SponsorBlock and Return YouTube Dislike. To save a download, play a song, scroll the toolbar to the download icon, then find it under Downloads.",
+      "localizedDescription": "• Tweaks: PathRedirect, YTMACE\n• Bundle ID: com.google.ios.youtubemusic\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA tweaked YouTube Music build that adds song, album and playlist downloads, ad and Premium prompt blocking, background play with Picture in Picture, plus SponsorBlock and Return YouTube Dislike. To save a download, play a song, scroll the toolbar to the download icon, then find it under Downloads.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c7/64/d3/c764d335-d622-11f4-da72-2838f643f1c9/logo_youtube_music_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c7/64/d3/c764d335-d622-11f4-da72-2838f643f1c9/logo_youtube_music_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.Music.v9.51.1.+.YTMACE.0.2.0.No.Plugins.ipa",
           "size": 113539982,
           "minOSVersion": "17.0",
-          "localizedDescription": "• Tweaks: PathRedirect, YTMACE\n• Features: ACTION BAR, ACTION BUTTONS, ALWAYS VISIBLE, APP, APPEARANCE, AUTOPLAY & DATA, Activation Area, Appearance, privacy, and compatibility… and 292 more\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA tweaked YouTube Music build that adds song, album and playlist downloads, ad and Premium prompt blocking, background play with Picture in Picture…"
+          "localizedDescription": "• Tweaks: PathRedirect, YTMACE\n• Bundle ID: com.google.ios.youtubemusic\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA tweaked YouTube Music build that adds song, album and playlist downloads, ad and Premium prompt blocking, background play with Picture in Picture…"
         }
       ],
       "version": "9.51.1",
       "versionDate": "2026-12-19",
-      "versionDescription": "• Tweaks: PathRedirect, YTMACE\n• Features: ACTION BAR, ACTION BUTTONS, ALWAYS VISIBLE, APP, APPEARANCE, AUTOPLAY & DATA, Activation Area, Appearance, privacy, and compatibility… and 292 more\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA tweaked YouTube Music build that adds song, album and playlist downloads, ad and Premium prompt blocking, background play with Picture in Picture…",
+      "versionDescription": "• Tweaks: PathRedirect, YTMACE\n• Bundle ID: com.google.ios.youtubemusic\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA tweaked YouTube Music build that adds song, album and playlist downloads, ad and Premium prompt blocking, background play with Picture in Picture…",
       "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.Music.v9.51.1.+.YTMACE.0.2.0.No.Plugins.ipa",
       "size": 113539982,
       "minOSVersion": "17.0",
@@ -47,7 +47,7 @@
       "bundleID": "tv.twitch",
       "developerName": "zeroxdeadbeef",
       "subtitle": "Tweaks: PathRedirect, TwitchAdBlock",
-      "localizedDescription": "• Tweaks: PathRedirect, TwitchAdBlock\n• Features: Ad Block, Ad Block Proxy, Custom Proxy\n• Extensions: Widget, Share, Notifications, Safari extension, Screen broadcast, iMessage · uses 7 App IDs\n• iOS 16.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTwitch++ blocks video ads by routing streams through an ad-free proxy, and adds 7TV, BetterTTV and FrankerFaceZ emotes plus deleted chat messages. This build is listed as coming soon.",
+      "localizedDescription": "• Tweaks: PathRedirect, TwitchAdBlock\n• Bundle ID: tv.twitch\n• iOS 16.4 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTwitch++ blocks video ads by routing streams through an ad-free proxy, and adds 7TV, BetterTTV and FrankerFaceZ emotes plus deleted chat messages. This build is listed as coming soon.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/9e/c0/649ec0ba-0f46-b437-401a-6633a175b235/TwitchAppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-0-85-220.png/512x512bb.jpg",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/9e/c0/649ec0ba-0f46-b437-401a-6633a175b235/TwitchAppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-0-85-220.png/512x512bb.jpg",
       "tintColor": "000000",
@@ -59,12 +59,12 @@
           "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Twitch.v32.5.+.TwitchAdBlock.v0.1.35.ipa",
           "size": 199795441,
           "minOSVersion": "16.4",
-          "localizedDescription": "• Tweaks: PathRedirect, TwitchAdBlock\n• Features: Ad Block, Ad Block Proxy, Custom Proxy\n• Extensions: Widget, Share, Notifications, Safari extension, Screen broadcast, iMessage · uses 7 App IDs\n• iOS 16.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTwitch++ blocks video ads by routing streams through an ad-free proxy, and adds 7TV, BetterTTV and FrankerFaceZ emotes plus deleted chat messages…"
+          "localizedDescription": "• Tweaks: PathRedirect, TwitchAdBlock\n• Bundle ID: tv.twitch\n• iOS 16.4 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTwitch++ blocks video ads by routing streams through an ad-free proxy, and adds 7TV, BetterTTV and FrankerFaceZ emotes plus deleted chat messages…"
         }
       ],
       "version": "32.5",
       "versionDate": "2026-12-16",
-      "versionDescription": "• Tweaks: PathRedirect, TwitchAdBlock\n• Features: Ad Block, Ad Block Proxy, Custom Proxy\n• Extensions: Widget, Share, Notifications, Safari extension, Screen broadcast, iMessage · uses 7 App IDs\n• iOS 16.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTwitch++ blocks video ads by routing streams through an ad-free proxy, and adds 7TV, BetterTTV and FrankerFaceZ emotes plus deleted chat messages…",
+      "versionDescription": "• Tweaks: PathRedirect, TwitchAdBlock\n• Bundle ID: tv.twitch\n• iOS 16.4 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTwitch++ blocks video ads by routing streams through an ad-free proxy, and adds 7TV, BetterTTV and FrankerFaceZ emotes plus deleted chat messages…",
       "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Twitch.v32.5.+.TwitchAdBlock.v0.1.35.ipa",
       "size": 199795441,
       "minOSVersion": "16.4",
@@ -77,7 +77,7 @@
       "bundleID": "com.reddit.Reddit",
       "developerName": "Moe",
       "subtitle": "Tweaks: MoesReddit",
-      "localizedDescription": "• Tweaks: MoesReddit, RedditSideloadFix\n• Extensions: Widget, Share, Notifications, Safari extension, Siri, iMessage · uses 7 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRedditFilter adds feed filters to Reddit, letting you hide promoted and recommended posts, NSFW content, spoilers, and AI boxes, plus block keywords and subreddits. Open its settings by pressing and holding anywhere with three fingers for a couple of seconds.",
+      "localizedDescription": "• Tweaks: MoesReddit, RedditSideloadFix\n• Bundle ID: com.reddit.Reddit\n• iOS 16.0 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRedditFilter adds feed filters to Reddit, letting you hide promoted and recommended posts, NSFW content, spoilers, and AI boxes, plus block keywords and subreddits. Open its settings by pressing and holding anywhere with three fingers for a couple of seconds.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/74/9d/a1749d85-1061-a0ac-0731-6ea329d668cf/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/74/9d/a1749d85-1061-a0ac-0731-6ea329d668cf/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "tintColor": "000000",
@@ -89,12 +89,12 @@
           "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.50.0.+.RedditFilter.ipa",
           "size": 150392824,
           "minOSVersion": "16.0",
-          "localizedDescription": "• Tweaks: MoesReddit, RedditSideloadFix\n• Extensions: Widget, Share, Notifications, Safari extension, Siri, iMessage · uses 7 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRedditFilter adds feed filters to Reddit, letting you hide promoted and recommended posts, NSFW content, spoilers, and AI boxes, plus block keywords…"
+          "localizedDescription": "• Tweaks: MoesReddit, RedditSideloadFix\n• Bundle ID: com.reddit.Reddit\n• iOS 16.0 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRedditFilter adds feed filters to Reddit, letting you hide promoted and recommended posts, NSFW content, spoilers, and AI boxes, plus block keywords…"
         }
       ],
       "version": "2026.50.0",
       "versionDate": "2026-12-15",
-      "versionDescription": "• Tweaks: MoesReddit, RedditSideloadFix\n• Extensions: Widget, Share, Notifications, Safari extension, Siri, iMessage · uses 7 App IDs\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRedditFilter adds feed filters to Reddit, letting you hide promoted and recommended posts, NSFW content, spoilers, and AI boxes, plus block keywords…",
+      "versionDescription": "• Tweaks: MoesReddit, RedditSideloadFix\n• Bundle ID: com.reddit.Reddit\n• iOS 16.0 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRedditFilter adds feed filters to Reddit, letting you hide promoted and recommended posts, NSFW content, spoilers, and AI boxes, plus block keywords…",
       "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.50.0.+.RedditFilter.ipa",
       "size": 150392824,
       "minOSVersion": "16.0",
@@ -107,7 +107,7 @@
       "bundleID": "com.zhiliaoapp.musically",
       "developerName": "aJBbo",
       "subtitle": "Tweaks: RXTikTok",
-      "localizedDescription": "• Tweaks: ___RXTikTok\n• Extensions: 2 widgets, Share, Notifications, Safari extension, Siri, Screen broadcast, iMessage, 2 others · uses 11 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTikTok++ is a modified build of TikTok that adds an ad-free experience, video and music downloads, and a hideable UI button. It also brings copy options for video descriptions, links, and music, plus auto play next, a progress bar, and confirmation prompts for likes, comments, and follows.",
+      "localizedDescription": "• Tweaks: ___RXTikTok\n• Bundle ID: com.zhiliaoapp.musically\n• iOS 15.0 or later · iPhone, iPad · uses 11 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTikTok++ is a modified build of TikTok that adds an ad-free experience, video and music downloads, and a hideable UI button. It also brings copy options for video descriptions, links, and music, plus auto play next, a progress bar, and confirmation prompts for likes, comments, and follows.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/70/42/50704260-89c4-2aa4-7740-4a6a621af5db/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/70/42/50704260-89c4-2aa4-7740-4a6a621af5db/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "tintColor": "000000",
@@ -119,12 +119,12 @@
           "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/TikTok.v47.7.0.+.RXTikTok.v2.0.4.ipa",
           "size": 541193819,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: ___RXTikTok\n• Extensions: 2 widgets, Share, Notifications, Safari extension, Siri, Screen broadcast, iMessage, 2 others · uses 11 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTikTok++ is a modified build of TikTok that adds an ad-free experience, video and music downloads, and a hideable UI button. It also brings copy…"
+          "localizedDescription": "• Tweaks: ___RXTikTok\n• Bundle ID: com.zhiliaoapp.musically\n• iOS 15.0 or later · iPhone, iPad · uses 11 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTikTok++ is a modified build of TikTok that adds an ad-free experience, video and music downloads, and a hideable UI button. It also brings copy…"
         }
       ],
       "version": "47.7.0",
       "versionDate": "2026-11-10",
-      "versionDescription": "• Tweaks: ___RXTikTok\n• Extensions: 2 widgets, Share, Notifications, Safari extension, Siri, Screen broadcast, iMessage, 2 others · uses 11 App IDs\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTikTok++ is a modified build of TikTok that adds an ad-free experience, video and music downloads, and a hideable UI button. It also brings copy…",
+      "versionDescription": "• Tweaks: ___RXTikTok\n• Bundle ID: com.zhiliaoapp.musically\n• iOS 15.0 or later · iPhone, iPad · uses 11 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTikTok++ is a modified build of TikTok that adds an ad-free experience, video and music downloads, and a hideable UI button. It also brings copy…",
       "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/TikTok.v47.7.0.+.RXTikTok.v2.0.4.ipa",
       "size": 541193819,
       "minOSVersion": "15.0",
@@ -137,7 +137,7 @@
       "bundleID": "com.lemon.lvoverseas",
       "developerName": "BYTEDANCE PTE. LTD.",
       "subtitle": "Tweaks: SatellaJailed, ZiSpop-up, lidersunframe",
-      "localizedDescription": "• Tweaks: SatellaJailed, flutersult, iOSGods, liberdade, libps, lidersunframe, patcher\n• Extensions: Share, Notifications · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA community-modified build of CapCut 12.0 that aims to unlock most premium features through Satella Jailed, which attempts to bypass in-app purchases without a jailbreak. Many CapCut features are server-based, so some unlocks may not work and the app can crash on launch.",
+      "localizedDescription": "• Tweaks: SatellaJailed, flutersult, iOSGods, liberdade, libps, lidersunframe, patcher\n• Bundle ID: com.lemon.lvoverseas\n• iOS 10.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA community-modified build of CapCut 12.0 that aims to unlock most premium features through Satella Jailed, which attempts to bypass in-app purchases without a jailbreak. Many CapCut features are server-based, so some unlocks may not work and the app can crash on launch.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/d8/5b/31d85b5d-7785-5789-df84-1b052afd2e43/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/d8/5b/31d85b5d-7785-5789-df84-1b052afd2e43/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "tintColor": "000000",
@@ -149,12 +149,12 @@
           "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/CapCut.v12.6.0.ipa",
           "size": 146689221,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: SatellaJailed, flutersult, iOSGods, liberdade, libps, lidersunframe, patcher\n• Extensions: Share, Notifications · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA community-modified build of CapCut 12.0 that aims to unlock most premium features through Satella Jailed, which attempts to bypass in-app…"
+          "localizedDescription": "• Tweaks: SatellaJailed, flutersult, iOSGods, liberdade, libps, lidersunframe, patcher\n• Bundle ID: com.lemon.lvoverseas\n• iOS 10.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA community-modified build of CapCut 12.0 that aims to unlock most premium features through Satella Jailed, which attempts to bypass in-app…"
         }
       ],
       "version": "12.6.0",
       "versionDate": "2026-11-02",
-      "versionDescription": "• Tweaks: SatellaJailed, flutersult, iOSGods, liberdade, libps, lidersunframe, patcher\n• Extensions: Share, Notifications · uses 3 App IDs\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA community-modified build of CapCut 12.0 that aims to unlock most premium features through Satella Jailed, which attempts to bypass in-app…",
+      "versionDescription": "• Tweaks: SatellaJailed, flutersult, iOSGods, liberdade, libps, lidersunframe, patcher\n• Bundle ID: com.lemon.lvoverseas\n• iOS 10.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA community-modified build of CapCut 12.0 that aims to unlock most premium features through Satella Jailed, which attempts to bypass in-app…",
       "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/CapCut.v12.6.0.ipa",
       "size": 146689221,
       "minOSVersion": "10.0",
@@ -167,7 +167,7 @@
       "bundleID": "science.xnu.undecimus",
       "developerName": "Pwn20wnd",
       "subtitle": "unc0ver is a jailbreaking tool that unlocks root access on iOS, letting you customize the system, install tweaks, and reach hidden features. It…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 11.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nunc0ver is a jailbreaking tool that unlocks root access on iOS, letting you customize the system, install tweaks, and reach hidden features. It supports iOS 11.0 through 14.3, excluding 13.5.1 and 13.3.1.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: science.xnu.undecimus\n• iOS 11.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nunc0ver is a jailbreaking tool that unlocks root access on iOS, letting you customize the system, install tweaks, and reach hidden features. It supports iOS 11.0 through 14.3, excluding 13.5.1 and 13.3.1.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://external-content.duckduckgo.com/iu/?u=https://external-content.duckduckgo.com/iu/?u=https://i.imgur.com/5aehDxj.png",
       "icon": "https://external-content.duckduckgo.com/iu/?u=https://external-content.duckduckgo.com/iu/?u=https://i.imgur.com/5aehDxj.png",
       "tintColor": "000000",
@@ -179,12 +179,12 @@
           "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Unc0ver.Jailbreak.v8.1.0.ipa",
           "size": 54475719,
           "minOSVersion": "11.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 11.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nunc0ver is a jailbreaking tool that unlocks root access on iOS, letting you customize the system, install tweaks, and reach hidden features. It…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: science.xnu.undecimus\n• iOS 11.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nunc0ver is a jailbreaking tool that unlocks root access on iOS, letting you customize the system, install tweaks, and reach hidden features. It…"
         }
       ],
       "version": "8.1.0",
       "versionDate": "2026-10-20",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 11.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nunc0ver is a jailbreaking tool that unlocks root access on iOS, letting you customize the system, install tweaks, and reach hidden features. It…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: science.xnu.undecimus\n• iOS 11.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nunc0ver is a jailbreaking tool that unlocks root access on iOS, letting you customize the system, install tweaks, and reach hidden features. It…",
       "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Unc0ver.Jailbreak.v8.1.0.ipa",
       "size": 54475719,
       "minOSVersion": "11.0",
@@ -197,7 +197,7 @@
       "bundleID": "com.facebook.Messenger",
       "developerName": "Michael Lema",
       "subtitle": "Tweaks: Flow",
-      "localizedDescription": "• Tweaks: Flow\n• Features: اعدادات الدردشات, ازالة الاعلانات, الغاء, المطورين, مشاهدة القصة بشكل مخفي, تعطيل مؤشر الكتابة, ارسال اشعار فتح الدردشة, تم الحفظ… and 27 more\n• Extensions: 2 widgets, Share, Notifications, Siri, Screen broadcast · uses 8 App IDs\n• iOS 15.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMessenger++ strips ads and the stories banner from Messenger, hides People You May Know, and lets you read messages and watch stories anonymously. Tweak settings live in Messenger's own settings page, and if nothing loads after first sign-in, just relaunch the app.",
+      "localizedDescription": "• Tweaks: Flow\n• Bundle ID: com.facebook.Messenger\n• iOS 15.1 or later · iPhone, iPad · uses 8 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMessenger++ strips ads and the stories banner from Messenger, hides People You May Know, and lets you read messages and watch stories anonymously. Tweak settings live in Messenger's own settings page, and if nothing loads after first sign-in, just relaunch the app.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/90/0d/05900d52-cace-057b-aa3a-3c08aa064c4c/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/90/0d/05900d52-cace-057b-aa3a-3c08aa064c4c/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
       "tintColor": "000000",
@@ -209,12 +209,12 @@
           "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Messenger.v584.0.0.+.Flow.ipa",
           "size": 125027873,
           "minOSVersion": "15.1",
-          "localizedDescription": "• Tweaks: Flow\n• Features: اعدادات الدردشات, ازالة الاعلانات, الغاء, المطورين, مشاهدة القصة بشكل مخفي, تعطيل مؤشر الكتابة, ارسال اشعار فتح الدردشة, تم الحفظ… and 27 more\n• Extensions: 2 widgets, Share, Notifications, Siri, Screen broadcast · uses 8 App IDs\n• iOS 15.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMessenger++ strips ads and the stories banner from Messenger, hides People You May Know, and lets you read messages and watch stories anonymously…"
+          "localizedDescription": "• Tweaks: Flow\n• Bundle ID: com.facebook.Messenger\n• iOS 15.1 or later · iPhone, iPad · uses 8 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMessenger++ strips ads and the stories banner from Messenger, hides People You May Know, and lets you read messages and watch stories anonymously…"
         }
       ],
       "version": "584.0.0",
       "versionDate": "2026-10-17",
-      "versionDescription": "• Tweaks: Flow\n• Features: اعدادات الدردشات, ازالة الاعلانات, الغاء, المطورين, مشاهدة القصة بشكل مخفي, تعطيل مؤشر الكتابة, ارسال اشعار فتح الدردشة, تم الحفظ… and 27 more\n• Extensions: 2 widgets, Share, Notifications, Siri, Screen broadcast · uses 8 App IDs\n• iOS 15.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMessenger++ strips ads and the stories banner from Messenger, hides People You May Know, and lets you read messages and watch stories anonymously…",
+      "versionDescription": "• Tweaks: Flow\n• Bundle ID: com.facebook.Messenger\n• iOS 15.1 or later · iPhone, iPad · uses 8 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMessenger++ strips ads and the stories banner from Messenger, hides People You May Know, and lets you read messages and watch stories anonymously…",
       "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Messenger.v584.0.0.+.Flow.ipa",
       "size": 125027873,
       "minOSVersion": "15.1",
@@ -227,7 +227,7 @@
       "bundleID": "com.burbn.instagram",
       "developerName": "Fouad Raheb",
       "subtitle": "Tweaks: Regram",
-      "localizedDescription": "• Tweaks: Regram, RegramExtension, RegramWebGate\n• Features: Feed, Grid Feed, Stories, Profile, Messages, Instants, Reels, Interface… and 292 more\n• Extensions: 3 widgets, Share, Notifications, Safari extension, Screen broadcast · uses 9 App IDs\n• iOS 16.3 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInstagram++ is a modified build of Instagram that adds Regram's toolkit: save posts, stories, reels and audio, view stories and messages anonymously, see who unfollowed you, and switch to a grid feed. It also disables read receipts and screenshot detection, with local-only stat spoofing.",
+      "localizedDescription": "• Tweaks: Regram, RegramExtension, RegramWebGate\n• Bundle ID: com.burbn.instagram\n• iOS 16.3 or later · iPad, iPhone · uses 9 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInstagram++ is a modified build of Instagram that adds Regram's toolkit: save posts, stories, reels and audio, view stories and messages anonymously, see who unfollowed you, and switch to a grid feed. It also disables read receipts and screenshot detection, with local-only stat spoofing.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/be/de/4cbedeca-02d7-e15c-9e14-b0ac165eeb5a/Prod-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/be/de/4cbedeca-02d7-e15c-9e14-b0ac165eeb5a/Prod-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
       "tintColor": "000000",
@@ -239,12 +239,12 @@
           "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Instagram.v448.0.0.+.regram.6.3.sl.patched.fixed.ipa",
           "size": 290791743,
           "minOSVersion": "16.3",
-          "localizedDescription": "• Tweaks: Regram, RegramExtension, RegramWebGate\n• Features: Feed, Grid Feed, Stories, Profile, Messages, Instants, Reels, Interface… and 292 more\n• Extensions: 3 widgets, Share, Notifications, Safari extension, Screen broadcast · uses 9 App IDs\n• iOS 16.3 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInstagram++ is a modified build of Instagram that adds Regram's toolkit: save posts, stories, reels and audio, view stories and messages…"
+          "localizedDescription": "• Tweaks: Regram, RegramExtension, RegramWebGate\n• Bundle ID: com.burbn.instagram\n• iOS 16.3 or later · iPad, iPhone · uses 9 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInstagram++ is a modified build of Instagram that adds Regram's toolkit: save posts, stories, reels and audio, view stories and messages…"
         }
       ],
       "version": "448.0.0",
       "versionDate": "2026-10-01",
-      "versionDescription": "• Tweaks: Regram, RegramExtension, RegramWebGate\n• Features: Feed, Grid Feed, Stories, Profile, Messages, Instants, Reels, Interface… and 292 more\n• Extensions: 3 widgets, Share, Notifications, Safari extension, Screen broadcast · uses 9 App IDs\n• iOS 16.3 or later · iPad, iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInstagram++ is a modified build of Instagram that adds Regram's toolkit: save posts, stories, reels and audio, view stories and messages…",
+      "versionDescription": "• Tweaks: Regram, RegramExtension, RegramWebGate\n• Bundle ID: com.burbn.instagram\n• iOS 16.3 or later · iPad, iPhone · uses 9 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInstagram++ is a modified build of Instagram that adds Regram's toolkit: save posts, stories, reels and audio, view stories and messages…",
       "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Instagram.v448.0.0.+.regram.6.3.sl.patched.fixed.ipa",
       "size": 290791743,
       "minOSVersion": "16.3",
@@ -257,7 +257,7 @@
       "bundleID": "com.duolingo.DuolingoMobile",
       "developerName": "Laxus",
       "subtitle": "Duolingo teaches 40+ languages through short, game-like lessons that build speaking, reading, listening and writing skills, with a science-based…",
-      "localizedDescription": "• Tweaks: Duolingo, blatantsPatch\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDuolingo teaches 40+ languages through short, game-like lessons that build speaking, reading, listening and writing skills, with a science-based method designed for long-term retention.",
+      "localizedDescription": "• Tweaks: Duolingo, blatantsPatch\n• Bundle ID: com.duolingo.DuolingoMobile\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDuolingo teaches 40+ languages through short, game-like lessons that build speaking, reading, listening and writing skills, with a science-based method designed for long-term retention.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d6/b2/08/d6b20859-b86e-5b7c-4ebc-8258c0f9b754/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d6/b2/08/d6b20859-b86e-5b7c-4ebc-8258c0f9b754/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "tintColor": "000000",
@@ -269,12 +269,12 @@
           "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Duolingo.v7.134.0.fixed.ipa",
           "size": 190008743,
           "minOSVersion": "17.0",
-          "localizedDescription": "• Tweaks: Duolingo, blatantsPatch\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDuolingo teaches 40+ languages through short, game-like lessons that build speaking, reading, listening and writing skills, with a science-based…"
+          "localizedDescription": "• Tweaks: Duolingo, blatantsPatch\n• Bundle ID: com.duolingo.DuolingoMobile\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDuolingo teaches 40+ languages through short, game-like lessons that build speaking, reading, listening and writing skills, with a science-based…"
         }
       ],
       "version": "7.134.0",
       "versionDate": "2026-08-03",
-      "versionDescription": "• Tweaks: Duolingo, blatantsPatch\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDuolingo teaches 40+ languages through short, game-like lessons that build speaking, reading, listening and writing skills, with a science-based…",
+      "versionDescription": "• Tweaks: Duolingo, blatantsPatch\n• Bundle ID: com.duolingo.DuolingoMobile\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDuolingo teaches 40+ languages through short, game-like lessons that build speaking, reading, listening and writing skills, with a science-based…",
       "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Duolingo.v7.134.0.fixed.ipa",
       "size": 190008743,
       "minOSVersion": "17.0",
@@ -287,7 +287,7 @@
       "bundleID": "com.myfitnesspal.mfp",
       "developerName": "Strejda603",
       "subtitle": "MyFitnessPal is a calorie counter and nutrition tracker that logs food, water, exercise, and weight to help you hit your health goals. This build…",
-      "localizedDescription": "• Tweaks: MyFitnessPal, blatantsPatch\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMyFitnessPal is a calorie counter and nutrition tracker that logs food, water, exercise, and weight to help you hit your health goals. This build unlocks the premium features, so you get the full tracking and coaching experience without a subscription.",
+      "localizedDescription": "• Tweaks: MyFitnessPal, blatantsPatch\n• Bundle ID: com.myfitnesspal.mfp\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMyFitnessPal is a calorie counter and nutrition tracker that logs food, water, exercise, and weight to help you hit your health goals. This build unlocks the premium features, so you get the full tracking and coaching experience without a subscription.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/87/17/fa/8717fa12-83f0-1184-f3d1-9ff90f157708/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/87/17/fa/8717fa12-83f0-1184-f3d1-9ff90f157708/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "tintColor": "000000",
@@ -299,12 +299,12 @@
           "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/MyFitnessPal.v26.30.0.fixed.ipa",
           "size": 144735242,
           "minOSVersion": "17.0",
-          "localizedDescription": "• Tweaks: MyFitnessPal, blatantsPatch\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMyFitnessPal is a calorie counter and nutrition tracker that logs food, water, exercise, and weight to help you hit your health goals. This build…"
+          "localizedDescription": "• Tweaks: MyFitnessPal, blatantsPatch\n• Bundle ID: com.myfitnesspal.mfp\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMyFitnessPal is a calorie counter and nutrition tracker that logs food, water, exercise, and weight to help you hit your health goals. This build…"
         }
       ],
       "version": "26.30.0",
       "versionDate": "2026-07-28",
-      "versionDescription": "• Tweaks: MyFitnessPal, blatantsPatch\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMyFitnessPal is a calorie counter and nutrition tracker that logs food, water, exercise, and weight to help you hit your health goals. This build…",
+      "versionDescription": "• Tweaks: MyFitnessPal, blatantsPatch\n• Bundle ID: com.myfitnesspal.mfp\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMyFitnessPal is a calorie counter and nutrition tracker that logs food, water, exercise, and weight to help you hit your health goals. This build…",
       "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/MyFitnessPal.v26.30.0.fixed.ipa",
       "size": 144735242,
       "minOSVersion": "17.0",
@@ -317,7 +317,7 @@
       "bundleID": "com.spotify.client",
       "developerName": "Eevee",
       "subtitle": "Tweaks: EeveeSpotify",
-      "localizedDescription": "• Tweaks: EeveeSpotify\n• Features: Overwrite Configuration, Unknown Error, Share to LiveContainer, Hide on Error, Customization, Restricted, Request Anonymous Token, Patching… and 34 more\n• iOS 16.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpotify with EeveeSpotify, which makes the app act as if you have Premium for free listening, plus lyrics from Genius, LRCLIB, Musixmatch or PetitLyrics. Very High audio quality and song or playlist downloads are not available, though podcast downloads work.",
+      "localizedDescription": "• Tweaks: EeveeSpotify\n• Bundle ID: com.spotify.client\n• iOS 16.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpotify with EeveeSpotify, which makes the app act as if you have Premium for free listening, plus lyrics from Genius, LRCLIB, Musixmatch or PetitLyrics. Very High audio quality and song or playlist downloads are not available, though podcast downloads work.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/b4/f5/01b4f500-a216-ede2-81dd-e6b4668e53cf/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/b4/f5/01b4f500-a216-ede2-81dd-e6b4668e53cf/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
       "tintColor": "000000",
@@ -329,12 +329,12 @@
           "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Spotify.v9.0.84.fixed.ipa",
           "size": 85004252,
           "minOSVersion": "16.1",
-          "localizedDescription": "• Tweaks: EeveeSpotify\n• Features: Overwrite Configuration, Unknown Error, Share to LiveContainer, Hide on Error, Customization, Restricted, Request Anonymous Token, Patching… and 34 more\n• iOS 16.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpotify with EeveeSpotify, which makes the app act as if you have Premium for free listening, plus lyrics from Genius, LRCLIB, Musixmatch or…"
+          "localizedDescription": "• Tweaks: EeveeSpotify\n• Bundle ID: com.spotify.client\n• iOS 16.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpotify with EeveeSpotify, which makes the app act as if you have Premium for free listening, plus lyrics from Genius, LRCLIB, Musixmatch or…"
         }
       ],
       "version": "9.0.84",
       "versionDate": "2025-10-05",
-      "versionDescription": "• Tweaks: EeveeSpotify\n• Features: Overwrite Configuration, Unknown Error, Share to LiveContainer, Hide on Error, Customization, Restricted, Request Anonymous Token, Patching… and 34 more\n• iOS 16.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpotify with EeveeSpotify, which makes the app act as if you have Premium for free listening, plus lyrics from Genius, LRCLIB, Musixmatch or…",
+      "versionDescription": "• Tweaks: EeveeSpotify\n• Bundle ID: com.spotify.client\n• iOS 16.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSpotify with EeveeSpotify, which makes the app act as if you have Premium for free listening, plus lyrics from Genius, LRCLIB, Musixmatch or…",
       "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Spotify.v9.0.84.fixed.ipa",
       "size": 85004252,
       "minOSVersion": "16.1",
@@ -347,7 +347,7 @@
       "bundleID": "AlexisBarreyat.BeReal",
       "developerName": "Yandevelop",
       "subtitle": "Tweaks: Bea",
-      "localizedDescription": "• Tweaks: Bea\n• Extensions: Widget, Notifications, iMessage · uses 6 App IDs\n• iOS 15.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBeReal++ lets you view friends' BeReals without posting your own, download them, and upload from your camera roll with a custom location, retake count, and song. Tap the \"BeReal+\" text at the top of the screen to open the upload options.",
+      "localizedDescription": "• Tweaks: Bea\n• Bundle ID: AlexisBarreyat.BeReal\n• iOS 15.0 or later · iPhone · uses 6 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBeReal++ lets you view friends' BeReals without posting your own, download them, and upload from your camera roll with a custom location, retake count, and song. Tap the \"BeReal+\" text at the top of the screen to open the upload options.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1f/38/c2/1f38c266-41ed-98be-c4a2-13412d9dd587/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1f/38/c2/1f38c266-41ed-98be-c4a2-13412d9dd587/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
       "tintColor": "000000",
@@ -359,12 +359,12 @@
           "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/BeReal.v2.14.2.+.Bea.v1.3.8.ipa",
           "size": 66866176,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Bea\n• Extensions: Widget, Notifications, iMessage · uses 6 App IDs\n• iOS 15.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBeReal++ lets you view friends' BeReals without posting your own, download them, and upload from your camera roll with a custom location, retake…"
+          "localizedDescription": "• Tweaks: Bea\n• Bundle ID: AlexisBarreyat.BeReal\n• iOS 15.0 or later · iPhone · uses 6 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBeReal++ lets you view friends' BeReals without posting your own, download them, and upload from your camera roll with a custom location, retake…"
         }
       ],
       "version": "2.14.2",
       "versionDate": "2024-10-09",
-      "versionDescription": "• Tweaks: Bea\n• Extensions: Widget, Notifications, iMessage · uses 6 App IDs\n• iOS 15.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBeReal++ lets you view friends' BeReals without posting your own, download them, and upload from your camera roll with a custom location, retake…",
+      "versionDescription": "• Tweaks: Bea\n• Bundle ID: AlexisBarreyat.BeReal\n• iOS 15.0 or later · iPhone · uses 6 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBeReal++ lets you view friends' BeReals without posting your own, download them, and upload from your camera roll with a custom location, retake…",
       "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/BeReal.v2.14.2.+.Bea.v1.3.8.ipa",
       "size": 66866176,
       "minOSVersion": "15.0",
@@ -377,7 +377,7 @@
       "bundleID": "nt.nr.ios",
       "developerName": "Null",
       "subtitle": "Null's Royale is Clash Royale on a private server, separate from the official game and its accounts.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 11.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNull's Royale is Clash Royale on a private server, separate from the official game and its accounts.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: nt.nr.ios\n• iOS 11.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNull's Royale is Clash Royale on a private server, separate from the official game and its accounts.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://external-content.duckduckgo.com/iu/?u=https://external-content.duckduckgo.com/iu/?u=https://i.imgur.com/ZDQVF7n.jpeg",
       "icon": "https://external-content.duckduckgo.com/iu/?u=https://external-content.duckduckgo.com/iu/?u=https://i.imgur.com/ZDQVF7n.jpeg",
       "tintColor": "000000",
@@ -389,12 +389,12 @@
           "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Clash.Royale.v4.88.4.Nulls.ipa",
           "size": 345169728,
           "minOSVersion": "11.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 11.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNull's Royale is Clash Royale on a private server, separate from the official game and its accounts."
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: nt.nr.ios\n• iOS 11.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNull's Royale is Clash Royale on a private server, separate from the official game and its accounts."
         }
       ],
       "version": "4.88.4",
       "versionDate": "2024-05-10",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 11.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNull's Royale is Clash Royale on a private server, separate from the official game and its accounts.",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: nt.nr.ios\n• iOS 11.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNull's Royale is Clash Royale on a private server, separate from the official game and its accounts.",
       "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Clash.Royale.v4.88.4.Nulls.ipa",
       "size": 345169728,
       "minOSVersion": "11.0",
@@ -407,7 +407,7 @@
       "bundleID": "com.deezer.Deezer",
       "developerName": "iJulioVerne",
       "subtitle": "Tweaks: Deezelife",
-      "localizedDescription": "• Tweaks: Deezelife 0.5\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDeezer++ is a modified build of the Deezer music streaming app that unlocks Premium features, removes ads, enables music downloads, and allows high quality streaming.",
+      "localizedDescription": "• Tweaks: Deezelife 0.5\n• Bundle ID: com.deezer.Deezer\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDeezer++ is a modified build of the Deezer music streaming app that unlocks Premium features, removes ads, enables music downloads, and allows high quality streaming.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/80/83/6f/80836fd9-2475-3392-d354-4ee3552ed0e9/AppIcon-0-0-1x_U007epad-0-11-0-0-85-220.png/512x512bb.jpg",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/80/83/6f/80836fd9-2475-3392-d354-4ee3552ed0e9/AppIcon-0-0-1x_U007epad-0-11-0-0-85-220.png/512x512bb.jpg",
       "tintColor": "000000",
@@ -419,12 +419,12 @@
           "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Deezer.v7.15.0.+.Deezelife.v0.5.ipa",
           "size": 32099259,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: Deezelife 0.5\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDeezer++ is a modified build of the Deezer music streaming app that unlocks Premium features, removes ads, enables music downloads, and allows high…"
+          "localizedDescription": "• Tweaks: Deezelife 0.5\n• Bundle ID: com.deezer.Deezer\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDeezer++ is a modified build of the Deezer music streaming app that unlocks Premium features, removes ads, enables music downloads, and allows high…"
         }
       ],
       "version": "7.15.0",
       "versionDate": "2023-10-22",
-      "versionDescription": "• Tweaks: Deezelife 0.5\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDeezer++ is a modified build of the Deezer music streaming app that unlocks Premium features, removes ads, enables music downloads, and allows high…",
+      "versionDescription": "• Tweaks: Deezelife 0.5\n• Bundle ID: com.deezer.Deezer\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDeezer++ is a modified build of the Deezer music streaming app that unlocks Premium features, removes ads, enables music downloads, and allows high…",
       "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Deezer.v7.15.0.+.Deezelife.v0.5.ipa",
       "size": 32099259,
       "minOSVersion": "10.0",
@@ -437,7 +437,7 @@
       "bundleID": "com.simplycode.PostBox",
       "developerName": "PostBox Team",
       "subtitle": "PostBox is a jailbreak companion app that pools feeds from sources like r/jailbreak and iDownloadBlog, and centralizes over 200 repositories with a…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPostBox is a jailbreak companion app that pools feeds from sources like r/jailbreak and iDownloadBlog, and centralizes over 200 repositories with a built-in repo finder. It also lets you review any package regardless of which repository it comes from.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.simplycode.PostBox\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPostBox is a jailbreak companion app that pools feeds from sources like r/jailbreak and iDownloadBlog, and centralizes over 200 repositories with a built-in repo finder. It also lets you review any package regardless of which repository it comes from.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://static.appdb.to/images/cydia-102005202-icon-1661962646.png",
       "icon": "https://static.appdb.to/images/cydia-102005202-icon-1661962646.png",
       "tintColor": "000000",
@@ -449,12 +449,12 @@
           "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/PostBox.v0.8.1.ipa",
           "size": 8474074,
           "minOSVersion": "10.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPostBox is a jailbreak companion app that pools feeds from sources like r/jailbreak and iDownloadBlog, and centralizes over 200 repositories with a…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.simplycode.PostBox\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPostBox is a jailbreak companion app that pools feeds from sources like r/jailbreak and iDownloadBlog, and centralizes over 200 repositories with a…"
         }
       ],
       "version": "0.8.1",
       "versionDate": "2023-05-14",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPostBox is a jailbreak companion app that pools feeds from sources like r/jailbreak and iDownloadBlog, and centralizes over 200 repositories with a…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.simplycode.PostBox\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPostBox is a jailbreak companion app that pools feeds from sources like r/jailbreak and iDownloadBlog, and centralizes over 200 repositories with a…",
       "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/PostBox.v0.8.1.ipa",
       "size": 8474074,
       "minOSVersion": "10.0",
@@ -467,7 +467,7 @@
       "bundleID": "com.antique.emuThreeDS",
       "developerName": "Antique",
       "subtitle": "emuThreeDS is a Nintendo 3DS emulator for Apple devices, built on the Citra codebase. It lets you run 3DS games on your iPhone or iPad.",
-      "localizedDescription": "• Tweaks: libMoltenVK\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nemuThreeDS is a Nintendo 3DS emulator for Apple devices, built on the Citra codebase. It lets you run 3DS games on your iPhone or iPad.",
+      "localizedDescription": "• Tweaks: libMoltenVK\n• Bundle ID: com.antique.emuThreeDS\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nemuThreeDS is a Nintendo 3DS emulator for Apple devices, built on the Citra codebase. It lets you run 3DS games on your iPhone or iPad.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://external-content.duckduckgo.com/iu/?u=https://external-content.duckduckgo.com/iu/?u=https://i.imgur.com/5wBkakf.png",
       "icon": "https://external-content.duckduckgo.com/iu/?u=https://external-content.duckduckgo.com/iu/?u=https://i.imgur.com/5wBkakf.png",
       "tintColor": "000000",
@@ -479,12 +479,12 @@
           "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/emuThreeDS.v1.0.5.2.ipa",
           "size": 31732972,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: libMoltenVK\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nemuThreeDS is a Nintendo 3DS emulator for Apple devices, built on the Citra codebase. It lets you run 3DS games on your iPhone or iPad."
+          "localizedDescription": "• Tweaks: libMoltenVK\n• Bundle ID: com.antique.emuThreeDS\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nemuThreeDS is a Nintendo 3DS emulator for Apple devices, built on the Citra codebase. It lets you run 3DS games on your iPhone or iPad."
         }
       ],
       "version": "1.0.5.2",
       "versionDate": "2023-05-13",
-      "versionDescription": "• Tweaks: libMoltenVK\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nemuThreeDS is a Nintendo 3DS emulator for Apple devices, built on the Citra codebase. It lets you run 3DS games on your iPhone or iPad.",
+      "versionDescription": "• Tweaks: libMoltenVK\n• Bundle ID: com.antique.emuThreeDS\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nemuThreeDS is a Nintendo 3DS emulator for Apple devices, built on the Citra codebase. It lets you run 3DS games on your iPhone or iPad.",
       "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/emuThreeDS.v1.0.5.2.ipa",
       "size": 31732972,
       "minOSVersion": "15.0",
@@ -497,7 +497,7 @@
       "bundleID": "com.DebianArch.ScarletPersonalXYZZZ",
       "developerName": "DebianArch",
       "subtitle": "Scarlet is a sideloading app store that lets developers distribute paid apps while protecting users from certificate revokes. The developer keeps…",
-      "localizedDescription": "• Tweaks: BackupDylib, libloader 0.1\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nScarlet is a sideloading app store that lets developers distribute paid apps while protecting users from certificate revokes. The developer keeps the version number fixed, so if the app stops working or you see new features mentioned online, uninstall and reinstall to get the latest build.",
+      "localizedDescription": "• Tweaks: BackupDylib, libloader 0.1\n• Bundle ID: com.DebianArch.ScarletPersonalXYZZZ\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nScarlet is a sideloading app store that lets developers distribute paid apps while protecting users from certificate revokes. The developer keeps the version number fixed, so if the app stops working or you see new features mentioned online, uninstall and reinstall to get the latest build.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://pbs.twimg.com/profile_images/1367920028813787144/cwvAQV9f_400x400.jpg",
       "icon": "https://pbs.twimg.com/profile_images/1367920028813787144/cwvAQV9f_400x400.jpg",
       "tintColor": "000000",
@@ -509,12 +509,12 @@
           "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/ScarletAlpha.ipa",
           "size": 15515487,
           "minOSVersion": "13.0",
-          "localizedDescription": "• Tweaks: BackupDylib, libloader 0.1\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nScarlet is a sideloading app store that lets developers distribute paid apps while protecting users from certificate revokes. The developer keeps…"
+          "localizedDescription": "• Tweaks: BackupDylib, libloader 0.1\n• Bundle ID: com.DebianArch.ScarletPersonalXYZZZ\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nScarlet is a sideloading app store that lets developers distribute paid apps while protecting users from certificate revokes. The developer keeps…"
         }
       ],
       "version": "1.0",
       "versionDate": "2023-04-24",
-      "versionDescription": "• Tweaks: BackupDylib, libloader 0.1\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nScarlet is a sideloading app store that lets developers distribute paid apps while protecting users from certificate revokes. The developer keeps…",
+      "versionDescription": "• Tweaks: BackupDylib, libloader 0.1\n• Bundle ID: com.DebianArch.ScarletPersonalXYZZZ\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nScarlet is a sideloading app store that lets developers distribute paid apps while protecting users from certificate revokes. The developer keeps…",
       "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/ScarletAlpha.ipa",
       "size": 15515487,
       "minOSVersion": "13.0",
@@ -527,7 +527,7 @@
       "bundleID": "org.coolstar.odyssey",
       "developerName": "Odyssey Team",
       "subtitle": "Odyssey is a jailbreak tool for iOS 13.0 through 13.7, written almost entirely in Swift and fully open source. It installs the Procursus bootstrap…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOdyssey is a jailbreak tool for iOS 13.0 through 13.7, written almost entirely in Swift and fully open source. It installs the Procursus bootstrap and uses libhooker for tweak injection, with a focus on compatibility and openness.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.coolstar.odyssey\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOdyssey is a jailbreak tool for iOS 13.0 through 13.7, written almost entirely in Swift and fully open source. It installs the Procursus bootstrap and uses libhooker for tweak injection, with a focus on compatibility and openness.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://theodyssey.dev/assets/images/icon.png",
       "icon": "https://theodyssey.dev/assets/images/icon.png",
       "tintColor": "000000",
@@ -539,12 +539,12 @@
           "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Odyssey.Jailbreak.v1.4.3.ipa",
           "size": 27204395,
           "minOSVersion": "13.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOdyssey is a jailbreak tool for iOS 13.0 through 13.7, written almost entirely in Swift and fully open source. It installs the Procursus bootstrap…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.coolstar.odyssey\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOdyssey is a jailbreak tool for iOS 13.0 through 13.7, written almost entirely in Swift and fully open source. It installs the Procursus bootstrap…"
         }
       ],
       "version": "1.4.3",
       "versionDate": "2023-04-03",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOdyssey is a jailbreak tool for iOS 13.0 through 13.7, written almost entirely in Swift and fully open source. It installs the Procursus bootstrap…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.coolstar.odyssey\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOdyssey is a jailbreak tool for iOS 13.0 through 13.7, written almost entirely in Swift and fully open source. It installs the Procursus bootstrap…",
       "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Odyssey.Jailbreak.v1.4.3.ipa",
       "size": 27204395,
       "minOSVersion": "13.0",

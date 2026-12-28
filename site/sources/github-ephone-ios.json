@@ -17,10 +17,10 @@
       "bundleID": "com.ephone.app",
       "developerName": "ePhone",
       "subtitle": "ePhone runs virtual phones on your iPhone or iPad, letting you boot 16 different systems, from iPhone OS 3.1.3 on a virtual iPhone 3G to Android…",
-      "localizedDescription": "• Tweaks: libqemu-system-aarch64-copy2, libqemu-system-aarch64-copy3, libqemu-system-aarch64-jit-copy2, libqemu-system-aarch64-jit-copy3, libqemu-system-aarch64-jit, libqemu-system-aarch64, libqemu-system-x86_64-copy2, libqemu-system-x86_64-jit-copy2, libqemu-system-x86_64-jit, libqemu-system-x86_64\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nePhone runs virtual phones on your iPhone or iPad, letting you boot 16 different systems, from iPhone OS 3.1.3 on a virtual iPhone 3G to Android, Linux and Windows Phone.",
+      "localizedDescription": "• Tweaks: libqemu-system-aarch64-copy2, libqemu-system-aarch64-copy3, libqemu-system-aarch64-jit-copy2, libqemu-system-aarch64-jit-copy3, libqemu-system-aarch64-jit, libqemu-system-aarch64, libqemu-system-x86_64-copy2, libqemu-system-x86_64-jit-copy2, libqemu-system-x86_64-jit, libqemu-system-x86_64\n• Bundle ID: com.ephone.app\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nePhone runs virtual phones on your iPhone or iPad, letting you boot 16 different systems, from iPhone OS 3.1.3 on a virtual iPhone 3G to Android, Linux and Windows Phone.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ePhone/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ePhone/icon.webp",
-      "tintColor": "000000",
+      "tintColor": "313b48",
       "versions": [
         {
           "version": "2.2.6",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.6-build.73/ePhone-2.2.6-adhoc.ipa",
           "size": 63177941,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: libqemu-system-aarch64-copy2, libqemu-system-aarch64-copy3, libqemu-system-aarch64-jit-copy2, libqemu-system-aarch64-jit-copy3, libqemu-system-aarch64-jit, libqemu-system-aarch64, libqemu-system-x86_64-copy2, libqemu-system-x86_64-jit-copy2, libqemu-system-x86_64-jit, libqemu-system-x86_64\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nePhone runs virtual phones on your iPhone or iPad, letting you boot 16 different systems, from iPhone OS 3.1.3 on a virtual iPhone 3G to Android…"
+          "localizedDescription": "• Tweaks: libqemu-system-aarch64-copy2, libqemu-system-aarch64-copy3, libqemu-system-aarch64-jit-copy2, libqemu-system-aarch64-jit-copy3, libqemu-system-aarch64-jit, libqemu-system-aarch64, libqemu-system-x86_64-copy2, libqemu-system-x86_64-jit-copy2, libqemu-system-x86_64-jit, libqemu-system-x86_64\n• Bundle ID: com.ephone.app\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nePhone runs virtual phones on your iPhone or iPad, letting you boot 16 different systems, from iPhone OS 3.1.3 on a virtual iPhone 3G to Android…"
         }
       ],
       "version": "2.2.6",
       "versionDate": "2026-12-26",
-      "versionDescription": "• Tweaks: libqemu-system-aarch64-copy2, libqemu-system-aarch64-copy3, libqemu-system-aarch64-jit-copy2, libqemu-system-aarch64-jit-copy3, libqemu-system-aarch64-jit, libqemu-system-aarch64, libqemu-system-x86_64-copy2, libqemu-system-x86_64-jit-copy2, libqemu-system-x86_64-jit, libqemu-system-x86_64\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nePhone runs virtual phones on your iPhone or iPad, letting you boot 16 different systems, from iPhone OS 3.1.3 on a virtual iPhone 3G to Android…",
+      "versionDescription": "• Tweaks: libqemu-system-aarch64-copy2, libqemu-system-aarch64-copy3, libqemu-system-aarch64-jit-copy2, libqemu-system-aarch64-jit-copy3, libqemu-system-aarch64-jit, libqemu-system-aarch64, libqemu-system-x86_64-copy2, libqemu-system-x86_64-jit-copy2, libqemu-system-x86_64-jit, libqemu-system-x86_64\n• Bundle ID: com.ephone.app\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nePhone runs virtual phones on your iPhone or iPad, letting you boot 16 different systems, from iPhone OS 3.1.3 on a virtual iPhone 3G to Android…",
       "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.6-build.73/ePhone-2.2.6-adhoc.ipa",
       "size": 63177941,
       "minOSVersion": "15.0",

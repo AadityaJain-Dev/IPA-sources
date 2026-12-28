@@ -17,7 +17,7 @@
       "bundleID": "com.linroid.ketch.app",
       "developerName": "linroid",
       "subtitle": "Ketch is a download manager that handles web, FTP, WebDAV and torrent links, and lets you manage downloads running on your other devices from one…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKetch is a download manager that handles web, FTP, WebDAV and torrent links, and lets you manage downloads running on your other devices from one place.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.linroid.ketch.app\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKetch is a download manager that handles web, FTP, WebDAV and torrent links, and lets you manage downloads running on your other devices from one place.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/linroid/Ketch/ca3b6601a137dc35b4e1b2a8c52354042273dc75/app/ios/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "icon": "https://raw.githubusercontent.com/linroid/Ketch/ca3b6601a137dc35b4e1b2a8c52354042273dc75/app/ios/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/linroid/Ketch/releases/download/v0.10.5/ketch-ios-0.10.5.ipa",
           "size": 29921372,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKetch is a download manager that handles web, FTP, WebDAV and torrent links, and lets you manage downloads running on your other devices from one…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.linroid.ketch.app\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKetch is a download manager that handles web, FTP, WebDAV and torrent links, and lets you manage downloads running on your other devices from one…"
         }
       ],
       "version": "0.10.5",
       "versionDate": "2026-11-14",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKetch is a download manager that handles web, FTP, WebDAV and torrent links, and lets you manage downloads running on your other devices from one…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.linroid.ketch.app\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKetch is a download manager that handles web, FTP, WebDAV and torrent links, and lets you manage downloads running on your other devices from one…",
       "downloadURL": "https://github.com/linroid/Ketch/releases/download/v0.10.5/ketch-ios-0.10.5.ipa",
       "size": 29921372,
       "minOSVersion": "15.0",

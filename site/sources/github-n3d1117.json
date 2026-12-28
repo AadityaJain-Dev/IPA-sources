@@ -17,7 +17,7 @@
       "bundleID": "it.ned.appdb-ios",
       "developerName": "n3d1117",
       "subtitle": "appdb is a web-based service for installing apps and tweaked builds onto your device, the successor to the older appaddict site. It was rebuilt by…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 9.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nappdb is a web-based service for installing apps and tweaked builds onto your device, the successor to the older appaddict site. It was rebuilt by former staff with a focus on simplicity, offering a straightforward interface that installs apps without needing a dedicated app.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: it.ned.appdb-ios\n• iOS 9.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nappdb is a web-based service for installing apps and tweaked builds onto your device, the successor to the older appaddict site. It was rebuilt by former staff with a focus on simplicity, offering a straightforward interface that installs apps without needing a dedicated app.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://static.appdb.to/images/cydia-1900000538-icon.png",
       "icon": "https://static.appdb.to/images/cydia-1900000538-icon.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/n3d1117/appdb/releases/download/v1.0.4/appdb_1.0.4.ipa",
           "size": 23554600,
           "minOSVersion": "9.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 9.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nappdb is a web-based service for installing apps and tweaked builds onto your device, the successor to the older appaddict site. It was rebuilt by…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: it.ned.appdb-ios\n• iOS 9.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nappdb is a web-based service for installing apps and tweaked builds onto your device, the successor to the older appaddict site. It was rebuilt by…"
         }
       ],
       "version": "1.0.4",
       "versionDate": "2019-12-07",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 9.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nappdb is a web-based service for installing apps and tweaked builds onto your device, the successor to the older appaddict site. It was rebuilt by…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: it.ned.appdb-ios\n• iOS 9.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nappdb is a web-based service for installing apps and tweaked builds onto your device, the successor to the older appaddict site. It was rebuilt by…",
       "downloadURL": "https://github.com/n3d1117/appdb/releases/download/v1.0.4/appdb_1.0.4.ipa",
       "size": 23554600,
       "minOSVersion": "9.0",

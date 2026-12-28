@@ -17,7 +17,7 @@
       "bundleID": "com.litchie.idosgames",
       "developerName": "litchie",
       "subtitle": "iDOS is a DOS emulator that turns your iPhone or iPad into a PC for classic DOS games, plus word processing and casual programming. It includes a…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Quick Look · uses 2 App IDs\n• iOS 9.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niDOS is a DOS emulator that turns your iPhone or iPad into a PC for classic DOS games, plus word processing and casual programming. It includes a PC-compatible on-screen keyboard and a virtual gamepad with configurable key bindings.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.litchie.idosgames\n• iOS 9.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niDOS is a DOS emulator that turns your iPhone or iPad into a PC for classic DOS games, plus word processing and casual programming. It includes a PC-compatible on-screen keyboard and a virtual gamepad with configurable key bindings.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://i.imgur.com/Yah6zFk.png",
       "icon": "https://i.imgur.com/Yah6zFk.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/litchie/dospad/releases/download/2.1/iDOS.ipa",
           "size": 5704322,
           "minOSVersion": "9.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Quick Look · uses 2 App IDs\n• iOS 9.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niDOS is a DOS emulator that turns your iPhone or iPad into a PC for classic DOS games, plus word processing and casual programming. It includes a…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.litchie.idosgames\n• iOS 9.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niDOS is a DOS emulator that turns your iPhone or iPad into a PC for classic DOS games, plus word processing and casual programming. It includes a…"
         }
       ],
       "version": "2.1",
       "versionDate": "2020-10-20",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Quick Look · uses 2 App IDs\n• iOS 9.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niDOS is a DOS emulator that turns your iPhone or iPad into a PC for classic DOS games, plus word processing and casual programming. It includes a…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.litchie.idosgames\n• iOS 9.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niDOS is a DOS emulator that turns your iPhone or iPad into a PC for classic DOS games, plus word processing and casual programming. It includes a…",
       "downloadURL": "https://github.com/litchie/dospad/releases/download/2.1/iDOS.ipa",
       "size": 5704322,
       "minOSVersion": "9.0",

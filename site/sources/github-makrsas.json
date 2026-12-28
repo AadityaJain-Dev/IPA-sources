@@ -17,7 +17,7 @@
       "bundleID": "com.makr.orchard",
       "developerName": "MakrSas",
       "subtitle": "Orchard runs a real arm64 macOS Ventura virtual machine on your iPhone using Apple's own boot chain, with graphics drawn through Metal. It needs…",
-      "localizedDescription": "• Tweaks: libqemu-aarch64-softmmu\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOrchard runs a real arm64 macOS Ventura virtual machine on your iPhone using Apple's own boot chain, with graphics drawn through Metal. It needs JIT, a signing tool that adds the increased memory limit, and a macOS VM you create yourself. Expect it to be slow, with light scenes reaching 30 to 40 fps at best.",
+      "localizedDescription": "• Tweaks: libqemu-aarch64-softmmu\n• Bundle ID: com.makr.orchard\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOrchard runs a real arm64 macOS Ventura virtual machine on your iPhone using Apple's own boot chain, with graphics drawn through Metal. It needs JIT, a signing tool that adds the increased memory limit, and a macOS VM you create yourself. Expect it to be slow, with light scenes reaching 30 to 40 fps at best.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orchard/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orchard/icon.webp",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/MakrSas/orchard-ios/releases/download/v0.2/Orchard.ipa",
           "size": 18477287,
           "minOSVersion": "16.0",
-          "localizedDescription": "• Tweaks: libqemu-aarch64-softmmu\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOrchard runs a real arm64 macOS Ventura virtual machine on your iPhone using Apple's own boot chain, with graphics drawn through Metal. It needs…"
+          "localizedDescription": "• Tweaks: libqemu-aarch64-softmmu\n• Bundle ID: com.makr.orchard\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOrchard runs a real arm64 macOS Ventura virtual machine on your iPhone using Apple's own boot chain, with graphics drawn through Metal. It needs…"
         }
       ],
       "version": "0.2",
       "versionDate": "2026-09-25",
-      "versionDescription": "• Tweaks: libqemu-aarch64-softmmu\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOrchard runs a real arm64 macOS Ventura virtual machine on your iPhone using Apple's own boot chain, with graphics drawn through Metal. It needs…",
+      "versionDescription": "• Tweaks: libqemu-aarch64-softmmu\n• Bundle ID: com.makr.orchard\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOrchard runs a real arm64 macOS Ventura virtual machine on your iPhone using Apple's own boot chain, with graphics drawn through Metal. It needs…",
       "downloadURL": "https://github.com/MakrSas/orchard-ios/releases/download/v0.2/Orchard.ipa",
       "size": 18477287,
       "minOSVersion": "16.0",

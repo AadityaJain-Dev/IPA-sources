@@ -17,7 +17,7 @@
       "bundleID": "org.d2rmobile.app",
       "developerName": "d2r-mobile",
       "subtitle": "D2R Mobile lets you play Diablo II: Resurrected offline on iPhone and iPad using touch controls or a controller. You must supply your own Nintendo…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nD2R Mobile lets you play Diablo II: Resurrected offline on iPhone and iPad using touch controls or a controller. You must supply your own Nintendo Switch game files, as no game content is included.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.d2rmobile.app\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nD2R Mobile lets you play Diablo II: Resurrected offline on iPhone and iPad using touch controls or a controller. You must supply your own Nintendo Switch game files, as no game content is included.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/D2RMobile/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/D2RMobile/icon.webp",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/d2r-mobile/d2r-mobile/releases/download/v1.0.1/D2RMobile-shell.ipa",
           "size": 4435542,
           "minOSVersion": "26.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nD2R Mobile lets you play Diablo II: Resurrected offline on iPhone and iPad using touch controls or a controller. You must supply your own Nintendo…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.d2rmobile.app\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nD2R Mobile lets you play Diablo II: Resurrected offline on iPhone and iPad using touch controls or a controller. You must supply your own Nintendo…"
         }
       ],
       "version": "1.0",
       "versionDate": "2026-10-13",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nD2R Mobile lets you play Diablo II: Resurrected offline on iPhone and iPad using touch controls or a controller. You must supply your own Nintendo…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.d2rmobile.app\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nD2R Mobile lets you play Diablo II: Resurrected offline on iPhone and iPad using touch controls or a controller. You must supply your own Nintendo…",
       "downloadURL": "https://github.com/d2r-mobile/d2r-mobile/releases/download/v1.0.1/D2RMobile-shell.ipa",
       "size": 4435542,
       "minOSVersion": "26.0",

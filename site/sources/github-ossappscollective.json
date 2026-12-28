@@ -17,10 +17,10 @@
       "bundleID": "com.akylas.weather",
       "developerName": "ossappscollective",
       "subtitle": "OSS Weather is a weather app offering detailed hourly and daily forecasts pulled from several providers. This build is a clean, unmodified release…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOSS Weather is a weather app offering detailed hourly and daily forecasts pulled from several providers. This build is a clean, unmodified release with no tweaks or changes.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.akylas.weather\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOSS Weather is a weather app offering detailed hourly and daily forecasts pulled from several providers. This build is a clean, unmodified release with no tweaks or changes.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/ossappscollective/oss-weather/a8927f0ca2c7760731101838c62fcd2213242da5/App_Resources/iOS/Assets.xcassets/AppIcon.appiconset/iTunesArtwork@2x.png",
       "icon": "https://raw.githubusercontent.com/ossappscollective/oss-weather/a8927f0ca2c7760731101838c62fcd2213242da5/App_Resources/iOS/Assets.xcassets/AppIcon.appiconset/iTunesArtwork@2x.png",
-      "tintColor": "000000",
+      "tintColor": "ca8721",
       "versions": [
         {
           "version": "3.03.3",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/ossappscollective/oss-weather/releases/download/ios/alpha/3.03.3/174/ossweather.ipa",
           "size": 27430793,
           "minOSVersion": "17.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOSS Weather is a weather app offering detailed hourly and daily forecasts pulled from several providers. This build is a clean, unmodified release…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.akylas.weather\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOSS Weather is a weather app offering detailed hourly and daily forecasts pulled from several providers. This build is a clean, unmodified release…"
         }
       ],
       "version": "3.03.3",
       "versionDate": "2026-12-26",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOSS Weather is a weather app offering detailed hourly and daily forecasts pulled from several providers. This build is a clean, unmodified release…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.akylas.weather\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOSS Weather is a weather app offering detailed hourly and daily forecasts pulled from several providers. This build is a clean, unmodified release…",
       "downloadURL": "https://github.com/ossappscollective/oss-weather/releases/download/ios/alpha/3.03.3/174/ossweather.ipa",
       "size": 27430793,
       "minOSVersion": "17.0",

@@ -17,7 +17,7 @@
       "bundleID": "com.yuroyami.syncplay.iosApp",
       "developerName": "yuroyami",
       "subtitle": "Synkplay is an unofficial Syncplay client for iOS that keeps video playback in step with friends watching the same file. It connects to Syncplay…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSynkplay is an unofficial Syncplay client for iOS that keeps video playback in step with friends watching the same file. It connects to Syncplay servers so everyone's player stays synchronized.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.yuroyami.syncplay.iosApp\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSynkplay is an unofficial Syncplay client for iOS that keeps video playback in step with friends watching the same file. It connects to Syncplay servers so everyone's player stays synchronized.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/yuroyami/syncplay-mobile/f0aa0dfd7fc08759e48958abb5a5c348eaf5d23b/iosApp/src/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "icon": "https://raw.githubusercontent.com/yuroyami/syncplay-mobile/f0aa0dfd7fc08759e48958abb5a5c348eaf5d23b/iosApp/src/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/yuroyami/syncplay-mobile/releases/download/v0.28.0/synkplay-0.28.0-ios.ipa",
           "size": 93165725,
           "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSynkplay is an unofficial Syncplay client for iOS that keeps video playback in step with friends watching the same file. It connects to Syncplay…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.yuroyami.syncplay.iosApp\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSynkplay is an unofficial Syncplay client for iOS that keeps video playback in step with friends watching the same file. It connects to Syncplay…"
         }
       ],
       "version": "0.28.0",
       "versionDate": "2026-12-17",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSynkplay is an unofficial Syncplay client for iOS that keeps video playback in step with friends watching the same file. It connects to Syncplay…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.yuroyami.syncplay.iosApp\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSynkplay is an unofficial Syncplay client for iOS that keeps video playback in step with friends watching the same file. It connects to Syncplay…",
       "downloadURL": "https://github.com/yuroyami/syncplay-mobile/releases/download/v0.28.0/synkplay-0.28.0-ios.ipa",
       "size": 93165725,
       "minOSVersion": "15.0",

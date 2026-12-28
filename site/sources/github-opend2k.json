@@ -17,10 +17,10 @@
       "bundleID": "com.opend2k.app",
       "developerName": "OpenD2K",
       "subtitle": "OpenD2K is a rebuild of the 1998 real-time strategy game Dune 2000, adapted for touch controls on iOS. You need to supply your own copy of the…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOpenD2K is a rebuild of the 1998 real-time strategy game Dune 2000, adapted for touch controls on iOS. You need to supply your own copy of the original game files to play.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.opend2k.app\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOpenD2K is a rebuild of the 1998 real-time strategy game Dune 2000, adapted for touch controls on iOS. You need to supply your own copy of the original game files to play.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/OpenD2K/opend2k/abfeca74cee3a70d7a42b7d7687619dccb7aa3c6/cmake/ios/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "icon": "https://raw.githubusercontent.com/OpenD2K/opend2k/abfeca74cee3a70d7a42b7d7687619dccb7aa3c6/cmake/ios/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
-      "tintColor": "000000",
+      "tintColor": "3a1915",
       "versions": [
         {
           "version": "0.0.8",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-0.0.8-ios-unsigned.ipa",
           "size": 90668761,
           "minOSVersion": "17.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOpenD2K is a rebuild of the 1998 real-time strategy game Dune 2000, adapted for touch controls on iOS. You need to supply your own copy of the…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.opend2k.app\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOpenD2K is a rebuild of the 1998 real-time strategy game Dune 2000, adapted for touch controls on iOS. You need to supply your own copy of the…"
         }
       ],
       "version": "0.0.8",
       "versionDate": "2026-12-27",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOpenD2K is a rebuild of the 1998 real-time strategy game Dune 2000, adapted for touch controls on iOS. You need to supply your own copy of the…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.opend2k.app\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOpenD2K is a rebuild of the 1998 real-time strategy game Dune 2000, adapted for touch controls on iOS. You need to supply your own copy of the…",
       "downloadURL": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-0.0.8-ios-unsigned.ipa",
       "size": 90668761,
       "minOSVersion": "17.0",

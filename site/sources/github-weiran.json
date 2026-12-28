@@ -17,10 +17,10 @@
       "bundleID": "com.weiranzhang.Hackers",
       "developerName": "Weiran Zhang",
       "subtitle": "Hackers is a native Hacker News reader for iPhone and iPad built with SwiftUI, focused on fast feed browsing and readable comment threads. It adds…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget, Action · uses 3 App IDs\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHackers is a native Hacker News reader for iPhone and iPad built with SwiftUI, focused on fast feed browsing and readable comment threads. It adds voting, bookmarks, and search, and tapping a quoted line jumps straight to that spot in the article.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.weiranzhang.Hackers\n• iOS 26.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHackers is a native Hacker News reader for iPhone and iPad built with SwiftUI, focused on fast feed browsing and readable comment threads. It adds voting, bookmarks, and search, and tapping a quoted line jumps straight to that spot in the article.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hackers/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hackers/icon.webp",
-      "tintColor": "000000",
+      "tintColor": "ae4b71",
       "versions": [
         {
           "version": "5.7.0",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/weiran/Hackers/releases/download/v5.7.0+181/Hackers.ipa",
           "size": 12372931,
           "minOSVersion": "26.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget, Action · uses 3 App IDs\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHackers is a native Hacker News reader for iPhone and iPad built with SwiftUI, focused on fast feed browsing and readable comment threads. It adds…"
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.weiranzhang.Hackers\n• iOS 26.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHackers is a native Hacker News reader for iPhone and iPad built with SwiftUI, focused on fast feed browsing and readable comment threads. It adds…"
         }
       ],
       "version": "5.7.0",
       "versionDate": "2026-12-26",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Extensions: Widget, Action · uses 3 App IDs\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHackers is a native Hacker News reader for iPhone and iPad built with SwiftUI, focused on fast feed browsing and readable comment threads. It adds…",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.weiranzhang.Hackers\n• iOS 26.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHackers is a native Hacker News reader for iPhone and iPad built with SwiftUI, focused on fast feed browsing and readable comment threads. It adds…",
       "downloadURL": "https://github.com/weiran/Hackers/releases/download/v5.7.0+181/Hackers.ipa",
       "size": 12372931,
       "minOSVersion": "26.0",

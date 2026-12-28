@@ -17,7 +17,7 @@
       "bundleID": "com.timi2506.haptics",
       "developerName": "timi2506",
       "subtitle": "Haptics is a small developer tool for testing the haptic feedback options offered by the HapticEase Swift package. It lets you try each haptic, copy…",
-      "localizedDescription": "• Tweaks: __preview, haptics.debug\n• iOS 16 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHaptics is a small developer tool for testing the haptic feedback options offered by the HapticEase Swift package. It lets you try each haptic, copy the matching code, and follow a short guide for adding the package to your own project.",
+      "localizedDescription": "• Tweaks: __preview, haptics.debug\n• Bundle ID: com.timi2506.haptics\n• iOS 16 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHaptics is a small developer tool for testing the haptic feedback options offered by the HapticEase Swift package. It lets you try each haptic, copy the matching code, and follow a short guide for adding the package to your own project.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://github.com/WhySooooFurious/Ultimate-Sideloading-Guide/blob/main/raw-files/App%20Icons/Haptics.png?raw=true",
       "icon": "https://github.com/WhySooooFurious/Ultimate-Sideloading-Guide/blob/main/raw-files/App%20Icons/Haptics.png?raw=true",
       "tintColor": "000000",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/timi2506/swiftui-haptics-helper/releases/download/1.0.0/haptics-1.0.0.ipa",
           "size": 3957713,
           "minOSVersion": "16",
-          "localizedDescription": "• Tweaks: __preview, haptics.debug\n• iOS 16 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHaptics is a small developer tool for testing the haptic feedback options offered by the HapticEase Swift package. It lets you try each haptic, copy…"
+          "localizedDescription": "• Tweaks: __preview, haptics.debug\n• Bundle ID: com.timi2506.haptics\n• iOS 16 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHaptics is a small developer tool for testing the haptic feedback options offered by the HapticEase Swift package. It lets you try each haptic, copy…"
         }
       ],
       "version": "1.0",
       "versionDate": "2026-07-09",
-      "versionDescription": "• Tweaks: __preview, haptics.debug\n• iOS 16 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHaptics is a small developer tool for testing the haptic feedback options offered by the HapticEase Swift package. It lets you try each haptic, copy…",
+      "versionDescription": "• Tweaks: __preview, haptics.debug\n• Bundle ID: com.timi2506.haptics\n• iOS 16 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHaptics is a small developer tool for testing the haptic feedback options offered by the HapticEase Swift package. It lets you try each haptic, copy…",
       "downloadURL": "https://github.com/timi2506/swiftui-haptics-helper/releases/download/1.0.0/haptics-1.0.0.ipa",
       "size": 3957713,
       "minOSVersion": "16",
@@ -47,7 +47,7 @@
       "bundleID": "com.timi2506.macOS-Icons",
       "developerName": "timi2506",
       "subtitle": "A SwiftUI app for quickly searching, browsing, and sharing or downloading macOS icons from macOSicons.com. It runs on iOS 16 and later, and also…",
-      "localizedDescription": "• Tweaks: __preview, macOS-Icons.debug\n• iOS 16 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA SwiftUI app for quickly searching, browsing, and sharing or downloading macOS icons from macOSicons.com. It runs on iOS 16 and later, and also requires macOS 13 or higher.",
+      "localizedDescription": "• Tweaks: __preview, macOS-Icons.debug\n• Bundle ID: com.timi2506.macOS-Icons\n• iOS 16 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA SwiftUI app for quickly searching, browsing, and sharing or downloading macOS icons from macOSicons.com. It runs on iOS 16 and later, and also requires macOS 13 or higher.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://github.com/WhySooooFurious/Ultimate-Sideloading-Guide/blob/main/raw-files/App%20Icons/macOS-Icons.png?raw=true",
       "icon": "https://github.com/WhySooooFurious/Ultimate-Sideloading-Guide/blob/main/raw-files/App%20Icons/macOS-Icons.png?raw=true",
       "tintColor": "000000",
@@ -59,12 +59,12 @@
           "downloadURL": "https://github.com/timi2506/macOS-Icons-SwiftUI/releases/download/1.0/macOS-Icons-iOS-1.0.ipa",
           "size": 1751164,
           "minOSVersion": "16",
-          "localizedDescription": "• Tweaks: __preview, macOS-Icons.debug\n• iOS 16 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA SwiftUI app for quickly searching, browsing, and sharing or downloading macOS icons from macOSicons.com. It runs on iOS 16 and later, and also…"
+          "localizedDescription": "• Tweaks: __preview, macOS-Icons.debug\n• Bundle ID: com.timi2506.macOS-Icons\n• iOS 16 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA SwiftUI app for quickly searching, browsing, and sharing or downloading macOS icons from macOSicons.com. It runs on iOS 16 and later, and also…"
         }
       ],
       "version": "1.0",
       "versionDate": "2026-07-09",
-      "versionDescription": "• Tweaks: __preview, macOS-Icons.debug\n• iOS 16 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA SwiftUI app for quickly searching, browsing, and sharing or downloading macOS icons from macOSicons.com. It runs on iOS 16 and later, and also…",
+      "versionDescription": "• Tweaks: __preview, macOS-Icons.debug\n• Bundle ID: com.timi2506.macOS-Icons\n• iOS 16 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA SwiftUI app for quickly searching, browsing, and sharing or downloading macOS icons from macOSicons.com. It runs on iOS 16 and later, and also…",
       "downloadURL": "https://github.com/timi2506/macOS-Icons-SwiftUI/releases/download/1.0/macOS-Icons-iOS-1.0.ipa",
       "size": 1751164,
       "minOSVersion": "16",
@@ -77,7 +77,7 @@
       "bundleID": "com.timi2506.YT-TV",
       "developerName": "timi2506",
       "subtitle": "YT-TV brings the YouTube TV interface to iOS by loading it in a WebView with a custom user agent. It is a lightweight wrapper rather than a native…",
-      "localizedDescription": "• Tweaks: YT-TV.debug, __preview\n• iOS 15 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nYT-TV brings the YouTube TV interface to iOS by loading it in a WebView with a custom user agent. It is a lightweight wrapper rather than a native app, so expect the TV layout's quirks on a touchscreen.",
+      "localizedDescription": "• Tweaks: YT-TV.debug, __preview\n• Bundle ID: com.timi2506.YT-TV\n• iOS 15 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nYT-TV brings the YouTube TV interface to iOS by loading it in a WebView with a custom user agent. It is a lightweight wrapper rather than a native app, so expect the TV layout's quirks on a touchscreen.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://github.com/WhySooooFurious/Ultimate-Sideloading-Guide/blob/main/raw-files/App%20Icons/YT-TV.png?raw=true",
       "icon": "https://github.com/WhySooooFurious/Ultimate-Sideloading-Guide/blob/main/raw-files/App%20Icons/YT-TV.png?raw=true",
       "tintColor": "000000",
@@ -89,12 +89,12 @@
           "downloadURL": "https://github.com/timi2506/YT-TV-SwiftUI/releases/download/1.0/YT-TV-iOS.ipa",
           "size": 173031,
           "minOSVersion": "15",
-          "localizedDescription": "• Tweaks: YT-TV.debug, __preview\n• iOS 15 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nYT-TV brings the YouTube TV interface to iOS by loading it in a WebView with a custom user agent. It is a lightweight wrapper rather than a native…"
+          "localizedDescription": "• Tweaks: YT-TV.debug, __preview\n• Bundle ID: com.timi2506.YT-TV\n• iOS 15 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nYT-TV brings the YouTube TV interface to iOS by loading it in a WebView with a custom user agent. It is a lightweight wrapper rather than a native…"
         }
       ],
       "version": "1.0",
       "versionDate": "2026-07-09",
-      "versionDescription": "• Tweaks: YT-TV.debug, __preview\n• iOS 15 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nYT-TV brings the YouTube TV interface to iOS by loading it in a WebView with a custom user agent. It is a lightweight wrapper rather than a native…",
+      "versionDescription": "• Tweaks: YT-TV.debug, __preview\n• Bundle ID: com.timi2506.YT-TV\n• iOS 15 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nYT-TV brings the YouTube TV interface to iOS by loading it in a WebView with a custom user agent. It is a lightweight wrapper rather than a native…",
       "downloadURL": "https://github.com/timi2506/YT-TV-SwiftUI/releases/download/1.0/YT-TV-iOS.ipa",
       "size": 173031,
       "minOSVersion": "15",
@@ -107,7 +107,7 @@
       "bundleID": "com.timi2506.VisionOSBrowser",
       "developerName": "timi2506",
       "subtitle": "A lightweight web browser built with SwiftUI and WebView, styled after the visionOS look. It offers a simple, clean browsing experience with a…",
-      "localizedDescription": "• Tweaks: Browser.debug, __preview\n• iOS 15 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA lightweight web browser built with SwiftUI and WebView, styled after the visionOS look. It offers a simple, clean browsing experience with a spatial-inspired interface.",
+      "localizedDescription": "• Tweaks: Browser.debug, __preview\n• Bundle ID: com.timi2506.VisionOSBrowser\n• iOS 15 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA lightweight web browser built with SwiftUI and WebView, styled after the visionOS look. It offers a simple, clean browsing experience with a spatial-inspired interface.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://github.com/WhySooooFurious/Ultimate-Sideloading-Guide/blob/main/raw-files/App%20Icons/Browser.png?raw=true",
       "icon": "https://github.com/WhySooooFurious/Ultimate-Sideloading-Guide/blob/main/raw-files/App%20Icons/Browser.png?raw=true",
       "tintColor": "000000",
@@ -119,12 +119,12 @@
           "downloadURL": "https://github.com/timi2506/Browser/releases/download/0.5/Browser-0.5-beta-iOS.ipa",
           "size": 3008565,
           "minOSVersion": "15",
-          "localizedDescription": "• Tweaks: Browser.debug, __preview\n• iOS 15 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA lightweight web browser built with SwiftUI and WebView, styled after the visionOS look. It offers a simple, clean browsing experience with a…"
+          "localizedDescription": "• Tweaks: Browser.debug, __preview\n• Bundle ID: com.timi2506.VisionOSBrowser\n• iOS 15 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA lightweight web browser built with SwiftUI and WebView, styled after the visionOS look. It offers a simple, clean browsing experience with a…"
         }
       ],
       "version": "0.5",
       "versionDate": "2024-12-10",
-      "versionDescription": "• Tweaks: Browser.debug, __preview\n• iOS 15 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA lightweight web browser built with SwiftUI and WebView, styled after the visionOS look. It offers a simple, clean browsing experience with a…",
+      "versionDescription": "• Tweaks: Browser.debug, __preview\n• Bundle ID: com.timi2506.VisionOSBrowser\n• iOS 15 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA lightweight web browser built with SwiftUI and WebView, styled after the visionOS look. It offers a simple, clean browsing experience with a…",
       "downloadURL": "https://github.com/timi2506/Browser/releases/download/0.5/Browser-0.5-beta-iOS.ipa",
       "size": 3008565,
       "minOSVersion": "15",

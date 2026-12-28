@@ -17,10 +17,10 @@
       "bundleID": "com.karelian.aventura",
       "developerName": "AventurasTeam",
       "subtitle": "Aventuras is a text adventure and collaborative fiction app where you pick the AI model and it keeps track of the story and world as you go.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAventuras is a text adventure and collaborative fiction app where you pick the AI model and it keeps track of the story and world as you go.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.karelian.aventura\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAventuras is a text adventure and collaborative fiction app where you pick the AI model and it keeps track of the story and world as you go.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/AventurasTeam/Aventuras/7ca49a037ec62b66855c119b28e04763530e3bc5/src-tauri/icons/ios/AppIcon-512@2x.png",
       "icon": "https://raw.githubusercontent.com/AventurasTeam/Aventuras/7ca49a037ec62b66855c119b28e04763530e3bc5/src-tauri/icons/ios/AppIcon-512@2x.png",
-      "tintColor": "000000",
+      "tintColor": "112b4a",
       "versions": [
         {
           "version": "0.7.14",
@@ -29,12 +29,12 @@
           "downloadURL": "https://github.com/AventurasTeam/Aventuras/releases/download/v0.7.14/Aventuras_v0.7.14_ios-arm64-unsigned.ipa",
           "size": 17834362,
           "minOSVersion": "26.0",
-          "localizedDescription": "• Tweaks: none (unmodified app)\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAventuras is a text adventure and collaborative fiction app where you pick the AI model and it keeps track of the story and world as you go."
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.karelian.aventura\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAventuras is a text adventure and collaborative fiction app where you pick the AI model and it keeps track of the story and world as you go."
         }
       ],
       "version": "0.7.14",
       "versionDate": "2026-12-25",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAventuras is a text adventure and collaborative fiction app where you pick the AI model and it keeps track of the story and world as you go.",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.karelian.aventura\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAventuras is a text adventure and collaborative fiction app where you pick the AI model and it keeps track of the story and world as you go.",
       "downloadURL": "https://github.com/AventurasTeam/Aventuras/releases/download/v0.7.14/Aventuras_v0.7.14_ios-arm64-unsigned.ipa",
       "size": 17834362,
       "minOSVersion": "26.0",
