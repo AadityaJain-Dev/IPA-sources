@@ -2,9 +2,11 @@
   "name": "CyPwn IPA Library",
   "identifier": "io.github.aadityajain-dev.ipa-sources.cypwn-ipa-library",
   "subtitle": "Repository",
+  "description": "Apps from CyPwn IPA Library, a repository: 277 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/cypwn-ipa-library.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/cypwn-ipa-library.png",
   "website": "https://ipa.cypwn.xyz",
+  "tintColor": "c88711",
   "META": {
     "repoName": "CyPwn IPA Library",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/cypwn-ipa-library.png"

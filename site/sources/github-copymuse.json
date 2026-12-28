@@ -2,6 +2,7 @@
   "name": "copymuse",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-copymuse",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from copymuse, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-copymuse.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-copymuse.jpg",
   "website": "https://github.com/copymuse",

@@ -2,9 +2,11 @@
   "name": "Vito0912",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-vito0912",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from Vito0912, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-vito0912.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-vito0912.png",
   "website": "https://github.com/Vito0912",
+  "tintColor": "4d70da",
   "META": {
     "repoName": "Vito0912",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-vito0912.png"

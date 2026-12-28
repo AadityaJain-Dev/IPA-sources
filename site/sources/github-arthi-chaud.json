@@ -2,9 +2,11 @@
   "name": "Arthi-chaud",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-arthi-chaud",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from Arthi-chaud, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-arthi-chaud.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-arthi-chaud.png",
   "website": "https://github.com/Arthi-chaud",
+  "tintColor": "ac930d",
   "META": {
     "repoName": "Arthi-chaud",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-arthi-chaud.png"

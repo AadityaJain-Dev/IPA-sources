@@ -2,9 +2,11 @@
   "name": "snowman (notrifty1)",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-notrifty1",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from snowman (notrifty1), a developer’s own releases: 2 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-notrifty1.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-notrifty1.png",
   "website": "https://github.com/notrifty1",
+  "tintColor": "79a054",
   "META": {
     "repoName": "snowman (notrifty1)",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-notrifty1.png"

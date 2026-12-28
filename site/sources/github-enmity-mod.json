@@ -2,9 +2,11 @@
   "name": "Emnity Team (enmity-mod)",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-enmity-mod",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from Emnity Team (enmity-mod), a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-enmity-mod.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-enmity-mod.png",
   "website": "https://github.com/enmity-mod",
+  "tintColor": "4d48b8",
   "META": {
     "repoName": "Emnity Team (enmity-mod)",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-enmity-mod.png"

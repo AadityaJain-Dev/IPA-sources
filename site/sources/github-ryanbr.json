@@ -2,9 +2,11 @@
   "name": "ryanbr",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-ryanbr",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from ryanbr, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-ryanbr.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-ryanbr.png",
   "website": "https://github.com/ryanbr",
+  "tintColor": "719f78",
   "META": {
     "repoName": "ryanbr",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-ryanbr.png"

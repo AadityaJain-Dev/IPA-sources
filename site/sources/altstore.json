@@ -2,9 +2,11 @@
   "name": "AltStore",
   "identifier": "io.github.aadityajain-dev.ipa-sources.altstore",
   "subtitle": "Repository",
+  "description": "Apps from AltStore, a repository: 8 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/altstore.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/altstore.png",
   "website": "https://altstore.io",
+  "tintColor": "5ba198",
   "META": {
     "repoName": "AltStore",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/altstore.png"

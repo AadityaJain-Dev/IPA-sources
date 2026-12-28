@@ -2,6 +2,7 @@
   "name": "shplash",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-shplash",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from shplash, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-shplash.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-shplash.jpg",
   "website": "https://github.com/shplash",

@@ -2,9 +2,11 @@
   "name": "thebaselab",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-thebaselab",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from thebaselab, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-thebaselab.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-thebaselab.png",
   "website": "https://github.com/thebaselab",
+  "tintColor": "0a0b0b",
   "META": {
     "repoName": "thebaselab",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-thebaselab.png"

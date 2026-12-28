@@ -2,9 +2,11 @@
   "name": "OpenD2K",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-opend2k",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from OpenD2K, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-opend2k.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-opend2k.png",
   "website": "https://github.com/OpenD2K",
+  "tintColor": "3b1a16",
   "META": {
     "repoName": "OpenD2K",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-opend2k.png"

@@ -2,9 +2,11 @@
   "name": "GopeedLab",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-gopeedlab",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from GopeedLab, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-gopeedlab.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-gopeedlab.png",
   "website": "https://github.com/GopeedLab",
+  "tintColor": "4ea65a",
   "META": {
     "repoName": "GopeedLab",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-gopeedlab.png"

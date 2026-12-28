@@ -2,9 +2,11 @@
   "name": "OwO Source",
   "identifier": "io.github.aadityajain-dev.ipa-sources.owo-source",
   "subtitle": "Repository",
+  "description": "Apps from OwO Source, a repository: 57 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/owo-source.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/owo-source.png",
   "website": "https://github.com/OwO-Network/Repo",
+  "tintColor": "3571de",
   "META": {
     "repoName": "OwO Source",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/owo-source.png"

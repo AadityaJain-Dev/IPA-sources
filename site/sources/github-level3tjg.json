@@ -2,9 +2,11 @@
   "name": "Reddit Development Team (level3tjg)",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-level3tjg",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from Reddit Development Team (level3tjg), a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-level3tjg.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-level3tjg.png",
   "website": "https://github.com/level3tjg",
+  "tintColor": "c876cd",
   "META": {
     "repoName": "Reddit Development Team (level3tjg)",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-level3tjg.png"

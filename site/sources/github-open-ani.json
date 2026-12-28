@@ -2,9 +2,11 @@
   "name": "open-ani",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-open-ani",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from open-ani, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-open-ani.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-open-ani.png",
   "website": "https://github.com/open-ani",
+  "tintColor": "2e3943",
   "META": {
     "repoName": "open-ani",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-open-ani.png"

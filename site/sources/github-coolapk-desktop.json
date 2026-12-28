@@ -2,9 +2,11 @@
   "name": "coolapk-desktop",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-coolapk-desktop",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from coolapk-desktop, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-coolapk-desktop.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-coolapk-desktop.png",
   "website": "https://github.com/coolapk-desktop",
+  "tintColor": "11aa60",
   "META": {
     "repoName": "coolapk-desktop",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-coolapk-desktop.png"

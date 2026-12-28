@@ -2,9 +2,11 @@
   "name": "mona-hrt",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-mona-hrt",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from mona-hrt, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-mona-hrt.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-mona-hrt.png",
   "website": "https://github.com/mona-hrt",
+  "tintColor": "720784",
   "META": {
     "repoName": "mona-hrt",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-mona-hrt.png"

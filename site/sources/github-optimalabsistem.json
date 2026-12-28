@@ -2,9 +2,11 @@
   "name": "optimalabsistem",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-optimalabsistem",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from optimalabsistem, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-optimalabsistem.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-optimalabsistem.png",
   "website": "https://github.com/optimalabsistem",
+  "tintColor": "c35a71",
   "META": {
     "repoName": "optimalabsistem",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-optimalabsistem.png"

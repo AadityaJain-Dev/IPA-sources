@@ -2,9 +2,11 @@
   "name": "mirarr-app",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-mirarr-app",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from mirarr-app, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-mirarr-app.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-mirarr-app.png",
   "website": "https://github.com/mirarr-app",
+  "tintColor": "b98f01",
   "META": {
     "repoName": "mirarr-app",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-mirarr-app.png"

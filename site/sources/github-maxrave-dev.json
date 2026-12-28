@@ -2,6 +2,7 @@
   "name": "maxrave-dev",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-maxrave-dev",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from maxrave-dev, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-maxrave-dev.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-maxrave-dev.jpg",
   "website": "https://github.com/maxrave-dev",
@@ -20,7 +21,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.maxrave.simpmusic\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSimpMusic is a music player for YouTube Music with lyrics, SponsorBlock and offline playback.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/maxrave-dev/SimpMusic/f94e80a4f607c1513c760d37bf555d70cc59f5df/iosApp/SimpMusic/Assets.xcassets/AppIconOldSchool.appiconset/AppIcon.png",
       "icon": "https://raw.githubusercontent.com/maxrave-dev/SimpMusic/f94e80a4f607c1513c760d37bf555d70cc59f5df/iosApp/SimpMusic/Assets.xcassets/AppIconOldSchool.appiconset/AppIcon.png",
-      "tintColor": "000000",
+      "tintColor": "a89173",
       "versions": [
         {
           "version": "2.9.0",

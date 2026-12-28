@@ -2,9 +2,11 @@
   "name": "inokoru",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-inokoru",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from inokoru, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-inokoru.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-inokoru.png",
   "website": "https://github.com/inokoru",
+  "tintColor": "7998b0",
   "META": {
     "repoName": "inokoru",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-inokoru.png"

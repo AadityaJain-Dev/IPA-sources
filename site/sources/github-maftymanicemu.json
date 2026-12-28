@@ -2,9 +2,11 @@
   "name": "Manic EMU Development Team (MaftyManicEMU)",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-maftymanicemu",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from Manic EMU Development Team (MaftyManicEMU), a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-maftymanicemu.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-maftymanicemu.png",
   "website": "https://github.com/MaftyManicEMU",
+  "tintColor": "f91639",
   "META": {
     "repoName": "Manic EMU Development Team (MaftyManicEMU)",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-maftymanicemu.png"

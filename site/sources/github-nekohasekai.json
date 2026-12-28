@@ -2,6 +2,7 @@
   "name": "nekohasekai",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-nekohasekai",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from nekohasekai, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-nekohasekai.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-nekohasekai.jpg",
   "website": "https://github.com/nekohasekai",

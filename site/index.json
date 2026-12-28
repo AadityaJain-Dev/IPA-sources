@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T10:00:58.253Z",
+  "generatedAt": "2026-12-28T10:30:55.668Z",
   "aggregate": {
     "entries": 16606
   },
@@ -1232,7 +1232,7 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-chevey339.json",
       "apps": 1,
-      "entries": 1,
+      "entries": 2,
       "unverified": 0,
       "trust": "standard",
       "trustReason": null,
@@ -4300,7 +4300,7 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-joematt.json",
       "apps": 1,
-      "entries": 1,
+      "entries": 2,
       "unverified": 0,
       "trust": "standard",
       "trustReason": null,

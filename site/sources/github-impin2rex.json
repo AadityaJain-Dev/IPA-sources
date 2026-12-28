@@ -2,9 +2,11 @@
   "name": "impin2rex",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-impin2rex",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from impin2rex, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-impin2rex.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-impin2rex.png",
   "website": "https://github.com/impin2rex",
+  "tintColor": "7c43b6",
   "META": {
     "repoName": "impin2rex",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-impin2rex.png"
@@ -20,7 +22,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.music.laya\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLaya is a music player that streams lossless audio from several services.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/impin2rex/Laya/484b1a97049e5ade05c6c372396e6e482fb1ff4b/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "icon": "https://raw.githubusercontent.com/impin2rex/Laya/484b1a97049e5ade05c6c372396e6e482fb1ff4b/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "tintColor": "000000",
+      "tintColor": "cd68e5",
       "versions": [
         {
           "version": "1.10.1",

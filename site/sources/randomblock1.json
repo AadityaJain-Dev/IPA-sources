@@ -2,6 +2,7 @@
   "name": "Randomblock1",
   "identifier": "io.github.aadityajain-dev.ipa-sources.randomblock1",
   "subtitle": "Repository",
+  "description": "Apps from Randomblock1, a repository: 3 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/randomblock1.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/randomblock1.jpg",
   "website": "https://github.com/Randomblock1/randomsource",

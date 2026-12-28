@@ -2,9 +2,11 @@
   "name": "Nyasami",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-nyasami",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from Nyasami, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-nyasami.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-nyasami.png",
   "website": "https://github.com/Nyasami",
+  "tintColor": "c4838d",
   "META": {
     "repoName": "Nyasami",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-nyasami.png"

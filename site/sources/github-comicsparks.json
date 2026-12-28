@@ -2,6 +2,7 @@
   "name": "ComicSparks",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-comicsparks",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from ComicSparks, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-comicsparks.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-comicsparks.jpg",
   "website": "https://github.com/ComicSparks",
@@ -20,7 +21,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: opensource.pikapika\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAn easy-to-use, ad-free client for browsing Bika comics, with downloads, offline reading, and the ability to transfer downloads between devices.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/icon.webp",
-      "tintColor": "000000",
+      "tintColor": "eb6a90",
       "versions": [
         {
           "version": "1.8.32",

@@ -2,9 +2,11 @@
   "name": "project-robius",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-project-robius",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from project-robius, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-project-robius.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-project-robius.png",
   "website": "https://github.com/project-robius",
+  "tintColor": "f06f18",
   "META": {
     "repoName": "project-robius",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-project-robius.png"
@@ -20,7 +22,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: rs.robius.robrix\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRobrix is a Matrix chat client with tabs for keeping several rooms open at once.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/project-robius/robrix/a14c51850c8904fa62db09f6768fb3a88d929709/packaging/ios/icons/Assets.xcassets/AppIcon.appiconset/AppIcon1024x1024.png",
       "icon": "https://raw.githubusercontent.com/project-robius/robrix/a14c51850c8904fa62db09f6768fb3a88d929709/packaging/ios/icons/Assets.xcassets/AppIcon.appiconset/AppIcon1024x1024.png",
-      "tintColor": "000000",
+      "tintColor": "6b48d6",
       "versions": [
         {
           "version": "1.0.0",

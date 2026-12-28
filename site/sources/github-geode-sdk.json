@@ -2,9 +2,11 @@
   "name": "geode-sdk",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-geode-sdk",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from geode-sdk, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-geode-sdk.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-geode-sdk.png",
   "website": "https://github.com/geode-sdk",
+  "tintColor": "a84a7e",
   "META": {
     "repoName": "geode-sdk",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-geode-sdk.png"

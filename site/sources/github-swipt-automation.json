@@ -2,9 +2,11 @@
   "name": "swipt-automation",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-swipt-automation",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from swipt-automation, a developer’s own releases: 2 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-swipt-automation.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-swipt-automation.png",
   "website": "https://github.com/swipt-automation",
+  "tintColor": "455a64",
   "META": {
     "repoName": "swipt-automation",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-swipt-automation.png"

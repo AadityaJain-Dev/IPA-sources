@@ -2,9 +2,11 @@
   "name": "lcmovie",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-lcmovie",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from lcmovie, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-lcmovie.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-lcmovie.png",
   "website": "https://github.com/lcmovie",
+  "tintColor": "949596",
   "META": {
     "repoName": "lcmovie",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-lcmovie.png"

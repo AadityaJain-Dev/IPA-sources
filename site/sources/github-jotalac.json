@@ -2,9 +2,11 @@
   "name": "jotalac",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-jotalac",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from jotalac, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-jotalac.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-jotalac.png",
   "website": "https://github.com/jotalac",
+  "tintColor": "212d32",
   "META": {
     "repoName": "jotalac",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-jotalac.png"
@@ -20,7 +22,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: dev.jotalac.git-writer\n• iOS 18.2 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGit Writer is a Markdown notes app that syncs and version-controls your notes through a Git repository, keeping your writing backed up and tracked across devices.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/jotalac/git-writer/29f26493ca49a2ca85722188d7cb83f9681e4763/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/git-writer-apple-icon-iOS-Default-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/jotalac/git-writer/29f26493ca49a2ca85722188d7cb83f9681e4763/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/git-writer-apple-icon-iOS-Default-1024x1024@1x.png",
-      "tintColor": "000000",
+      "tintColor": "b73d0f",
       "versions": [
         {
           "version": "1.2.6",

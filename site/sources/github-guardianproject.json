@@ -2,9 +2,11 @@
   "name": "guardianproject",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-guardianproject",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from guardianproject, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-guardianproject.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-guardianproject.png",
   "website": "https://github.com/guardianproject",
+  "tintColor": "089648",
   "META": {
     "repoName": "guardianproject",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-guardianproject.png"

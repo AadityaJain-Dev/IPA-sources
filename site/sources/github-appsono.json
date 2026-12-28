@@ -2,9 +2,11 @@
   "name": "appsono",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-appsono",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from appsono, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-appsono.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-appsono.png",
   "website": "https://github.com/appsono",
+  "tintColor": "ff5299",
   "META": {
     "repoName": "appsono",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-appsono.png"
@@ -20,7 +22,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: wtf.sono\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSono is a local music player for your own audio files, letting you browse and play music stored on your device without a streaming subscription.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/appsono/sono-new/b408b69fa82998eb776ce3bab7dc56a520ca9388/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/appsono/sono-new/b408b69fa82998eb776ce3bab7dc56a520ca9388/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
-      "tintColor": "000000",
+      "tintColor": "ff5299",
       "versions": [
         {
           "version": "0.13.3",

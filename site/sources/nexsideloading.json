@@ -2,9 +2,11 @@
   "name": "NexSideloading",
   "identifier": "io.github.aadityajain-dev.ipa-sources.nexsideloading",
   "subtitle": "Repository",
+  "description": "Apps from NexSideloading, a repository: 7 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/nexsideloading.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/nexsideloading.png",
   "website": "https://github.com/NexSideloading/app-source",
+  "tintColor": "309ddc",
   "META": {
     "repoName": "NexSideloading",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/nexsideloading.png"
@@ -80,7 +82,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: novadev.iram-plus\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niRAM+ lets you add the Increased Memory Limit and Extended Virtual Addressing entitlements to sideloaded apps on device. Sign in with the Apple Account that signed the app, pick it, add the entitlement, then reinstall. It only works with Apple Account signed apps, not enterprise certificates.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iRAM-Plus/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iRAM-Plus/icon.webp",
-      "tintColor": "000000",
+      "tintColor": "56a46d",
       "versions": [
         {
           "version": "1.3.2",

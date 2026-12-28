@@ -2,6 +2,7 @@
   "name": "@ipavault",
   "identifier": "io.github.aadityajain-dev.ipa-sources.ipavault",
   "subtitle": "Telegram channel",
+  "description": "Apps from @ipavault, a Telegram channel: 66 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/ipavault.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/ipavault.jpg",
   "website": "https://t.me/ipavault",
@@ -2417,7 +2418,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: ReturnYouTubeMusicDislikes, VolumeBoostYT, YTMABConfig, YTMusicUltimate\n• Bundle ID: com.google.ios.youtubemusic\n• iOS 17.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified YouTube Music build that adds background playback, audio and cover art downloads, ad removal, SponsorBlock skipping, dislike counts, and volume boosting up to 2000% via an edge swipe. Hidden A/B test flags can also be toggled on or off.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/1988.png",
       "icon": "https://fastsign.dev/tg-icon/ipavault/1988.png",
-      "tintColor": "000000",
+      "tintColor": "ff0033",
       "versions": [
         {
           "version": "9.50.2",
@@ -2447,7 +2448,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: ReturnYouTubeMusicDislikes, VolumeBoostYT, YTMABConfig, YTMusicUltimate, YouMusicPiP\n• Bundle ID: com.google.ios.youtubemusic\n• iOS 17.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA patched YouTube Music build that adds background playback, audio and cover art downloads, ad removal, SponsorBlock skipping, dislike counts, native Picture in Picture, and a swipe gesture volume boost up to 2000%. It also lets you toggle YouTube Music's hidden A/B test flags.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/1987.png",
       "icon": "https://fastsign.dev/tg-icon/ipavault/1987.png",
-      "tintColor": "000000",
+      "tintColor": "ff0033",
       "versions": [
         {
           "version": "9.50.2",
@@ -2477,7 +2478,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: Lead, SwiftgramPro\n• Bundle ID: app.swiftgram.ios\n• iOS 18.0 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSwiftgram is a privacy-focused Telegram client with no ads or limits. This build adds Lead, which brings ghost mode with per-chat exceptions, kept deleted messages, edit history, and a fake location. To enable it, open Telegram Settings and press and hold Ask a Question.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/1980.png",
       "icon": "https://fastsign.dev/tg-icon/ipavault/1980.png",
-      "tintColor": "000000",
+      "tintColor": "f36c2f",
       "versions": [
         {
           "version": "13.5.1",
@@ -2516,7 +2517,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: none (unmodified app)\n• Bundle ID: com.goldenshq.goldennuggetmobile\n• iOS 26.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUses hotd0g, an iOS exploit that can read and change other apps' files.\n\nGoldenNugget is a device customization tool that lets you set animated wallpapers and disable background daemons. On Windows or Linux, install the required dependencies first before using it.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/1978.png",
       "icon": "https://fastsign.dev/tg-icon/ipavault/1978.png",
-      "tintColor": "000000",
+      "tintColor": "ae931a",
       "versions": [
         {
           "version": "10.0",
@@ -2546,7 +2547,7 @@
       "localizedDescription": "• Tweaks: PathRedirect, TwitchAdBlock\n• Bundle ID: tv.twitch\n• iOS 16.4 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA patched Twitch build that blocks video ads by routing streams through an ad-free proxy, plus 7TV, BetterTTV and FrankerFaceZ emotes and deleted chat messages kept in view. To reach the ad-block settings, open Twitch Settings and tap TwitchMods.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/1974.png",
       "icon": "https://fastsign.dev/tg-icon/ipavault/1974.png",
-      "tintColor": "000000",
+      "tintColor": "9246ff",
       "versions": [
         {
           "version": "32.5",
@@ -2585,7 +2586,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: BHTwitter, CallessKit, TWIGalaxy, Twitter DL v1.3, libbhFLEX\n• Bundle ID: com.atebits.Tweetie2\n• iOS 15.4 or later · iPhone, iPad · uses 6 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nThis X build bundles BHTwitter and TWIGalaxy for video and image downloads, ad removal, Twitter Blue features, themes, and confirmation prompts before likes, follows, and retweets. Hold the app icon at the top to open the mod settings, including Labs for native replies and Liquid Glass.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/1956.png",
       "icon": "https://fastsign.dev/tg-icon/ipavault/1956.png",
-      "tintColor": "000000",
+      "tintColor": "1c1c1c",
       "versions": [
         {
           "version": "12.53",
@@ -2624,7 +2625,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: Nexus, iQFace\n• Bundle ID: com.facebook.Facebook\n• iOS 15.1 or later · iPhone, iPad · uses 11 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified Facebook build that bundles the iQFace and Nexus tweaks, adding ad blocking, feed filters, story viewing without notifying friends, video and photo saving, app icon choices, and automatic cache clearing. To reach the iQFace settings, tap the Facebook logo at the top left or the iQ logo.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/1950.png",
       "icon": "https://fastsign.dev/tg-icon/ipavault/1950.png",
-      "tintColor": "000000",
+      "tintColor": "0866ff",
       "versions": [
         {
           "version": "591.0.0",
@@ -2663,7 +2664,7 @@
       "localizedDescription": "• Tweaks: FiltruFix-odr, chocorc\n• Bundle ID: com.przemyslawbobak.filtru\n• iOS 18.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFiltru is a coffee brewing guide that helps you dial in recipes and learn as you go. This build has the Pro features unlocked.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/1949.png",
       "icon": "https://fastsign.dev/tg-icon/ipavault/1949.png",
-      "tintColor": "000000",
+      "tintColor": "cd8504",
       "versions": [
         {
           "version": "5.0.6",
@@ -2852,7 +2853,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.mxfia19.TwitchUnblock\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTwitchUnblock is an open-source Twitch client for watching live streams and VODs at full quality without a subscription. This build adds a Liquid Glass look, which you enable by tapping your profile picture, then General, and toggling Liquid Glass on.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/1843.png",
       "icon": "https://fastsign.dev/tg-icon/ipavault/1843.png",
-      "tintColor": "000000",
+      "tintColor": "a882e1",
       "versions": [
         {
           "version": "1.7.4",

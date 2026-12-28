@@ -2,9 +2,11 @@
   "name": "vcmi",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-vcmi",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from vcmi, a developer’s own releases: 2 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-vcmi.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-vcmi.png",
   "website": "https://github.com/vcmi",
+  "tintColor": "6d360a",
   "META": {
     "repoName": "vcmi",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-vcmi.png"

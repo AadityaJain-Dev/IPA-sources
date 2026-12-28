@@ -2,6 +2,7 @@
   "name": "Chevey339",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-chevey339",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from Chevey339, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-chevey339.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-chevey339.jpg",
   "website": "https://github.com/Chevey339",
@@ -23,6 +24,15 @@
       "tintColor": "000000",
       "versions": [
         {
+          "version": "1.3.11",
+          "buildVersion": "96",
+          "date": "2026-12-28",
+          "downloadURL": "https://github.com/Chevey339/kelivo/releases/download/v1.3.11/Kelivo_ios_1.3.11+96.ipa",
+          "size": 56257328,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: psyche.kelivo\n• iOS 15.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKelivo is a chat app that connects to many AI models using your own API keys or supported subscriptions, with web search, MCP tools and workspaces…"
+        },
+        {
           "version": "1.3.10",
           "buildVersion": "95",
           "date": "2026-12-14",
@@ -32,13 +42,13 @@
           "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: psyche.kelivo\n• iOS 15.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKelivo is a chat app that connects to many AI models using your own API keys or supported subscriptions, with web search, MCP tools and workspaces…"
         }
       ],
-      "version": "1.3.10",
-      "versionDate": "2026-12-14",
+      "version": "1.3.11",
+      "versionDate": "2026-12-28",
       "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: psyche.kelivo\n• iOS 15.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKelivo is a chat app that connects to many AI models using your own API keys or supported subscriptions, with web search, MCP tools and workspaces…",
-      "downloadURL": "https://github.com/Chevey339/kelivo/releases/download/v1.3.10/Kelivo_ios_1.3.10+95.ipa",
-      "size": 55740946,
+      "downloadURL": "https://github.com/Chevey339/kelivo/releases/download/v1.3.11/Kelivo_ios_1.3.11+96.ipa",
+      "size": 56257328,
       "minOSVersion": "15.0",
-      "fullDate": "20261214000000",
+      "fullDate": "20261228000000",
       "type": 1
     }
   ]

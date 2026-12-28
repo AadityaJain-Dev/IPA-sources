@@ -2,9 +2,11 @@
   "name": "Fouad Raheb",
   "identifier": "io.github.aadityajain-dev.ipa-sources.fouad-raheb",
   "subtitle": "Repository",
+  "description": "Apps from Fouad Raheb, a repository: 6 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/fouad-raheb.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/fouad-raheb.png",
   "website": "https://fouadraheb.com",
+  "tintColor": "3d3a3b",
   "META": {
     "repoName": "Fouad Raheb",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/fouad-raheb.png"

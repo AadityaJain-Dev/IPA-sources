@@ -2,6 +2,7 @@
   "name": "Yoroin",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-yoroin",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from Yoroin, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-yoroin.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-yoroin.jpg",
   "website": "https://github.com/Yoroin",

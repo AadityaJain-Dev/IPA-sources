@@ -2,9 +2,11 @@
   "name": "seanhowarthdev",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-seanhowarthdev",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from seanhowarthdev, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-seanhowarthdev.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-seanhowarthdev.png",
   "website": "https://github.com/seanhowarthdev",
+  "tintColor": "c77ea0",
   "META": {
     "repoName": "seanhowarthdev",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-seanhowarthdev.png"

@@ -2,9 +2,11 @@
   "name": "crystall1ne.dev",
   "identifier": "io.github.aadityajain-dev.ipa-sources.crystall1ne",
   "subtitle": "Website",
+  "description": "Apps from crystall1ne.dev, a website: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/crystall1ne.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/crystall1ne.png",
   "website": "https://alt.crystall1ne.dev",
+  "tintColor": "8f8f8f",
   "META": {
     "repoName": "crystall1ne.dev",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/crystall1ne.png"

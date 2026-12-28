@@ -2,9 +2,11 @@
   "name": "MicYou-Dev",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-micyou-dev",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from MicYou-Dev, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-micyou-dev.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-micyou-dev.png",
   "website": "https://github.com/MicYou-Dev",
+  "tintColor": "071934",
   "META": {
     "repoName": "MicYou-Dev",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-micyou-dev.png"

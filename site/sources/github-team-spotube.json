@@ -2,9 +2,11 @@
   "name": "team-spotube",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-team-spotube",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from team-spotube, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-team-spotube.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-team-spotube.png",
   "website": "https://github.com/team-spotube",
+  "tintColor": "001350",
   "META": {
     "repoName": "team-spotube",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-team-spotube.png"

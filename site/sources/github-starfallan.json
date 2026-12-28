@@ -2,9 +2,11 @@
   "name": "Starfallan",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-starfallan",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from Starfallan, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-starfallan.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-starfallan.png",
   "website": "https://github.com/Starfallan",
+  "tintColor": "bb8785",
   "META": {
     "repoName": "Starfallan",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-starfallan.png"

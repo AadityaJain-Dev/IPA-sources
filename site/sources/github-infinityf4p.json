@@ -2,9 +2,11 @@
   "name": "infinityf4p",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-infinityf4p",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from infinityf4p, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-infinityf4p.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-infinityf4p.png",
   "website": "https://github.com/infinityf4p",
+  "tintColor": "848fda",
   "META": {
     "repoName": "infinityf4p",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-infinityf4p.png"

@@ -2,9 +2,11 @@
   "name": "DonutWare",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-donutware",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from DonutWare, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-donutware.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-donutware.png",
   "website": "https://github.com/DonutWare",
+  "tintColor": "4b1400",
   "META": {
     "repoName": "DonutWare",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-donutware.png"

@@ -2,9 +2,11 @@
   "name": "Faizan Durrani (Paperback-iOS)",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-paperback-ios",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from Faizan Durrani (Paperback-iOS), a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-paperback-ios.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-paperback-ios.png",
   "website": "https://github.com/Paperback-iOS",
+  "tintColor": "2c3243",
   "META": {
     "repoName": "Faizan Durrani (Paperback-iOS)",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-paperback-ios.png"

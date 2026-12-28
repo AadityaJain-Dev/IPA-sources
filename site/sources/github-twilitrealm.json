@@ -2,9 +2,11 @@
   "name": "Twilit Realm",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-twilitrealm",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from Twilit Realm, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-twilitrealm.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-twilitrealm.png",
   "website": "https://github.com/TwilitRealm",
+  "tintColor": "949494",
   "META": {
     "repoName": "Twilit Realm",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-twilitrealm.png"

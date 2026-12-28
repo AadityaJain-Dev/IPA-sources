@@ -2,9 +2,11 @@
   "name": "Duell10111",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-duell10111",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from Duell10111, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-duell10111.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-duell10111.png",
   "website": "https://github.com/Duell10111",
+  "tintColor": "5c9bc7",
   "META": {
     "repoName": "Duell10111",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-duell10111.png"

@@ -2,9 +2,11 @@
   "name": "driftywinds",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-driftywinds",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from driftywinds, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-driftywinds.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-driftywinds.png",
   "website": "https://github.com/driftywinds",
+  "tintColor": "ff0066",
   "META": {
     "repoName": "driftywinds",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-driftywinds.png"

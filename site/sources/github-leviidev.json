@@ -2,6 +2,7 @@
   "name": "Leviidev",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-leviidev",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from Leviidev, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-leviidev.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-leviidev.jpg",
   "website": "https://github.com/Leviidev",

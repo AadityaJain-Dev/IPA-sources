@@ -2,9 +2,11 @@
   "name": "alibusut (mrdrvt99)",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-mrdrvt99",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from alibusut (mrdrvt99), a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-mrdrvt99.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-mrdrvt99.png",
   "website": "https://github.com/mrdrvt99",
+  "tintColor": "c68471",
   "META": {
     "repoName": "alibusut (mrdrvt99)",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-mrdrvt99.png"

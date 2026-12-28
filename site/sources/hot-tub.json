@@ -2,9 +2,11 @@
   "name": "Hot Tub",
   "identifier": "io.github.aadityajain-dev.ipa-sources.hot-tub",
   "subtitle": "Website",
+  "description": "Apps from Hot Tub, a website: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/hot-tub.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/hot-tub.png",
   "website": "https://hottubapp.io",
+  "tintColor": "4a4a4b",
   "META": {
     "repoName": "Hot Tub",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/hot-tub.png"

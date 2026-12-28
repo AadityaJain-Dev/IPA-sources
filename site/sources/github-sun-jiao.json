@@ -2,9 +2,11 @@
   "name": "sun-jiao",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-sun-jiao",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from sun-jiao, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-sun-jiao.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-sun-jiao.png",
   "website": "https://github.com/sun-jiao",
+  "tintColor": "51363b",
   "META": {
     "repoName": "sun-jiao",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-sun-jiao.png"

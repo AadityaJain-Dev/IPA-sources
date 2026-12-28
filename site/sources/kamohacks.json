@@ -2,6 +2,7 @@
   "name": "@kamohacks",
   "identifier": "io.github.aadityajain-dev.ipa-sources.kamohacks",
   "subtitle": "Telegram channel",
+  "description": "Apps from @kamohacks, a Telegram channel: 390 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/kamohacks.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/kamohacks.jpg",
   "website": "https://t.me/kamohacks",
@@ -1070,7 +1071,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.mojang.minecraftpe\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMinecraft is the open world sandbox where you mine, craft, build and survive with friends. This build is a paid App Store release offered for free, and signing in only works when installed through TrollStore.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17159.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17159.png",
-      "tintColor": "000000",
+      "tintColor": "66422c",
       "versions": [
         {
           "version": "1.26.71",
@@ -1109,7 +1110,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: nt.nc.ios\n• iOS 15.5 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNull's Clash is Clash of Clans on a private server, separate from the official game and its accounts.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17158.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17158.png",
-      "tintColor": "000000",
+      "tintColor": "712f06",
       "versions": [
         {
           "version": "19.32.21",
@@ -1139,7 +1140,7 @@
       "localizedDescription": "• Tweaks: libhillclimbracing3\n• Bundle ID: com.fingersoft.hillclimbracing3\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHill Climb Racing 3 is a physics-based racing game where you drive over hills and try to beat rival racers. This build adds cheat options for always finishing first, freezing fuel and bots, unlimited boost, and a bot speed multiplier, plus an iGameGod overlay for memory editing and speed control.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17157.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17157.png",
-      "tintColor": "000000",
+      "tintColor": "729d93",
       "versions": [
         {
           "version": "0.33.3",
@@ -1169,7 +1170,7 @@
       "localizedDescription": "• Tweaks: libCSR2\n• Bundle ID: com.naturalmotion.customstreetracer2\n• iOS 10.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCSR Racing 2 is a drag racing game where you build and tune supercars and race live players worldwide. This build comes with boosted cash, gold and keys, plus the iGameGod overlay for memory editing and speed control. Avoid using it on your main account, as the ban risk is high.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17156.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17156.png",
-      "tintColor": "000000",
+      "tintColor": "a89171",
       "versions": [
         {
           "version": "6.9.2",
@@ -1199,7 +1200,7 @@
       "localizedDescription": "• Tweaks: libGardenScapes\n• Bundle ID: com.playrix.gardenscapes-m3-ios\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGardenscapes is a match-3 puzzle game where you restore and decorate a garden by completing levels. This build adds infinite moves, boosters, and lives, so you can play without running out of turns or retrying limits.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17152.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17152.png",
-      "tintColor": "000000",
+      "tintColor": "124d03",
       "versions": [
         {
           "version": "10.1.5",
@@ -1229,7 +1230,7 @@
       "localizedDescription": "• Tweaks: libviastamp\n• Bundle ID: com.sipidikou.carryon\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nViastamp is a cozy travel game where you pack suitcases, queue through the airport and collect passport stamps from over 160 countries. This build adds free in-app purchases plus an iGameGod overlay for memory editing, speed control and touch recording.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17153.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17153.png",
-      "tintColor": "000000",
+      "tintColor": "508dc5",
       "versions": [
         {
           "version": "2.0.3",
@@ -1259,7 +1260,7 @@
       "localizedDescription": "• Tweaks: libmadfut27\n• Bundle ID: com.trivela.madfut\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMADFUT is a football card game where you build squads and collect players. This build adds an iGameGod overlay for memory editing, speed control and touch recording, plus unlimited coins and LTM points and unlocked trading.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17150.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17150.png",
-      "tintColor": "000000",
+      "tintColor": "32156f",
       "versions": [
         {
           "version": "27.2",
@@ -1289,7 +1290,7 @@
       "localizedDescription": "• Tweaks: libLastDayonEarthiOSGodsCom\n• Bundle ID: zombie.survival.craft.z\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLast Day on Earth: Survival is a zombie apocalypse action game built around base building, crafting and combat in the Wastelands. This build adds the iGameGod overlay, giving you memory editing, value locking, game speed control and touch recording.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17155.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17155.png",
-      "tintColor": "000000",
+      "tintColor": "4d3229",
       "versions": [
         {
           "version": "1.55.2",
@@ -1328,7 +1329,7 @@
       "localizedDescription": "• Tweaks: libBladeIdle\n• Bundle ID: com.mobirix.mbbi\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBlade Idle is an idle RPG where a herb collector finds a legendary sword and grows into a hero. This build adds a damage multiplier, never die, no skill cooldown, instant win and game speed control. Equip a skill after the tutorial first.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17144.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17144.png",
-      "tintColor": "000000",
+      "tintColor": "4da0ad",
       "versions": [
         {
           "version": "1.84.1",
@@ -1358,7 +1359,7 @@
       "localizedDescription": "• Tweaks: libzombieassaultresurgence\n• Bundle ID: com.ninjakiwi.zombieassault\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nZombie Assault is a sci-fi shooter set a century after the New Dawn Protocol. This build adds an iGameGod overlay with damage, defence, speed and fire rate multipliers, god mode, unlimited ammo and deployables, and no skill cooldowns.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17149.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17149.png",
-      "tintColor": "000000",
+      "tintColor": "2c2f4b",
       "versions": [
         {
           "version": "1.6",
@@ -1388,7 +1389,7 @@
       "localizedDescription": "• Tweaks: libnovacolonyfrontier\n• Bundle ID: com.novacolony.game\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNova Colony is a cozy sci-fi colony builder where you gather resources, build shelter and grow a camp into a Titanium super-colony. This build adds an iGameGod overlay for memory editing, speed control and touch recording, plus instant resources, premium currency, research points and VIP unlocked.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17146.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17146.png",
-      "tintColor": "000000",
+      "tintColor": "c48850",
       "versions": [
         {
           "version": "2.0.1",
@@ -1418,7 +1419,7 @@
       "localizedDescription": "• Tweaks: libmansiontale\n• Bundle ID: com.tapclap.merge.mansiontale\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMansion Tale is a casual merge puzzle game where you combine items to restore and renovate a mansion. This build adds a free store with no in-app purchases needed, auto merge that combines items for you, and all premium features unlocked.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17145.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17145.png",
-      "tintColor": "000000",
+      "tintColor": "b98987",
       "versions": [
         {
           "version": "1.169.3",
@@ -1448,7 +1449,7 @@
       "localizedDescription": "• Tweaks: libaceacademytennismanager26\n• Bundle ID: com.xagustudios.aceacademy\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAce Academy is a tennis management game where you scout young players, hire coaches and grow your academy into a Grand Slam factory. This build adds iGameGod, an overlay toolkit for editing memory, locking values, changing game speed and recording touches, with money and coin boosts noted.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17147.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17147.png",
-      "tintColor": "000000",
+      "tintColor": "0787f7",
       "versions": [
         {
           "version": "1.3.4",
@@ -1487,7 +1488,7 @@
       "localizedDescription": "• Tweaks: libSoccerSuperstar\n• Bundle ID: soccer.score.star\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSoccer Star is a fast-paced arcade football game where you swipe to shoot and score. This build adds unlimited rewinds, bigger goals and free in-app purchases, plus an iGameGod overlay for memory editing, speed control and touch recording.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17143.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17143.png",
-      "tintColor": "000000",
+      "tintColor": "819f2b",
       "versions": [
         {
           "version": "0.4.2",
@@ -1517,7 +1518,7 @@
       "localizedDescription": "• Tweaks: libgloop\n• Bundle ID: com.gloop.deltamobile\n• iOS 10.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified build of Roblox that adds performance upgrades and bug fixes, with the uploader claiming it remains undetected. No specific tweaks are listed, so the exact changes are unclear.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17141.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17141.png",
-      "tintColor": "000000",
+      "tintColor": "335fff",
       "versions": [
         {
           "version": "2.750.2040",
@@ -1547,7 +1548,7 @@
       "localizedDescription": "• Tweaks: lib8ballbypokerist\n• Bundle ID: com.iphonesoft3g.billiard\n• iOS 10.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\n8 Ball by Pokerist is a pool game where you sink balls against opponents. This build adds an aim guide length slider and aim assist to help line up shots, plus the iGameGod overlay for memory editing, speed control and touch recording.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17137.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17137.png",
-      "tintColor": "000000",
+      "tintColor": "048ef0",
       "versions": [
         {
           "version": "76.21.0",
@@ -1577,7 +1578,7 @@
       "localizedDescription": "• Tweaks: libwballstarmayhem\n• Bundle ID: com.kabam.wb.allstar.mayhem\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWB Mayhem is a superhero action game where you battle enemies with a team of DC heroes. This build adds an iGameGod overlay for memory editing, speed control and touch recording, plus damage, defense and attack speed multipliers, instant kill and no ads.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17140.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17140.png",
-      "tintColor": "000000",
+      "tintColor": "283350",
       "versions": [
         {
           "version": "0.11.1",
@@ -1607,7 +1608,7 @@
       "localizedDescription": "• Tweaks: libughwaragainidlearmy\n• Bundle ID: com.minilegion.game\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA strategy idle game where you build squads of tiny soldiers, expand territory and fight endless automatic battles. This build adds damage and defense multipliers, unlocks all heroes, speeds up the game and removes ads, with iGameGod available as an overlay.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17138.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17138.png",
-      "tintColor": "000000",
+      "tintColor": "be8a55",
       "versions": [
         {
           "version": "1.4.1",
@@ -1637,7 +1638,7 @@
       "localizedDescription": "• Tweaks: libinfinity8ball\n• Bundle ID: com.orcas.eightball.poolgames.free\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInfinity 8-Ball is a pool game offering 8-ball, 9-ball and snooker modes. This build adds a longer aim line for easier targeting, plus the iGameGod overlay for memory editing, speed control and touch recording.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17136.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17136.png",
-      "tintColor": "000000",
+      "tintColor": "0277d7",
       "versions": [
         {
           "version": "2.79.0",
@@ -1667,7 +1668,7 @@
       "localizedDescription": "• Tweaks: libNarinSecretsofDwarvenia\n• Bundle ID: com.OsOs.Narin\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNarin is a 2.5D action RPG where you play a dwarf warrior fighting goblins and trolls to free Dwarvenia. This build adds an iGameGod overlay for memory editing, speed control and touch recording, with unlimited gems, gold and inventory items.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17132.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17132.png",
-      "tintColor": "000000",
+      "tintColor": "4e3629",
       "versions": [
         {
           "version": "1.0.385",
@@ -1697,7 +1698,7 @@
       "localizedDescription": "• Tweaks: lib8ballbilliardsonline\n• Bundle ID: com.soontothemoon.billiard.8ball.pool.9ball.snooker\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA 3D pool game with realistic physics and online matches. This build adds cheats for extra currency, active VIP perks, skipped ads, and opponent controls that stop rivals from shooting or reveal their aim, plus an iGameGod overlay for memory editing and speed control.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17135.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17135.png",
-      "tintColor": "000000",
+      "tintColor": "2c9ed5",
       "versions": [
         {
           "version": "5.0.5",
@@ -1727,7 +1728,7 @@
       "localizedDescription": "• Tweaks: libZooIslandWildFamilyPark\n• Bundle ID: com.sparklingsociety.zoolife2animaltycoonparkbuildingsimulationgame\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA zoo simulation game where you design, build, and manage your own animal park. This build adds an iGameGod cheat overlay with memory editing, speed control, and touch recording, plus unlimited funds, free resources, and instant leveling.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17133.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17133.png",
-      "tintColor": "000000",
+      "tintColor": "533427",
       "versions": [
         {
           "version": "2.8.0",
@@ -1757,7 +1758,7 @@
       "localizedDescription": "• Tweaks: libSubwaySurfersCity\n• Bundle ID: com.sybogames.subway.surfers.game\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSubway City is an endless runner where you dash, jump and surf through city tracks collecting coins and unlocking characters. This build adds unlimited coins, keys, revives and tokens plus all boards and surfers unlocked, with an iGameGod overlay for memory editing and speed control.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17131.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17131.png",
-      "tintColor": "000000",
+      "tintColor": "342536",
       "versions": [
         {
           "version": "2.8.1",
@@ -1787,7 +1788,7 @@
       "localizedDescription": "• Tweaks: libinvokerstitanlegacy\n• Bundle ID: hitzone.anima.spirit.guardians\n• iOS 10.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInvokers is a hack and slash action game where you battle waves of skeletons, goblins and ogres before facing dragons, giants and demons. This build adds cheat options like damage and defence multipliers, god mode, one-hit kills, no cooldowns and enemy freeze.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17139.png",
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17139.png",
-      "tintColor": "000000",
+      "tintColor": "c7872b",
       "versions": [
         {
           "version": "0.63.2169",

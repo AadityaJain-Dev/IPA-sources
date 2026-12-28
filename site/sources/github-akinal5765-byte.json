@@ -2,9 +2,11 @@
   "name": "akinal5765-byte",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-akinal5765-byte",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from akinal5765-byte, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-akinal5765-byte.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-akinal5765-byte.png",
   "website": "https://github.com/akinal5765-byte",
+  "tintColor": "d86a7c",
   "META": {
     "repoName": "akinal5765-byte",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-akinal5765-byte.png"

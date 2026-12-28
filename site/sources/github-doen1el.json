@@ -2,9 +2,11 @@
   "name": "doen1el",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-doen1el",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from doen1el, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-doen1el.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-doen1el.png",
   "website": "https://github.com/doen1el",
+  "tintColor": "00a3b7",
   "META": {
     "repoName": "doen1el",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-doen1el.png"

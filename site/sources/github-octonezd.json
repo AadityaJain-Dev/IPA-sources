@@ -2,9 +2,11 @@
   "name": "OctoNezd",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-octonezd",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from OctoNezd, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-octonezd.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-octonezd.png",
   "website": "https://github.com/OctoNezd",
+  "tintColor": "7999b0",
   "META": {
     "repoName": "OctoNezd",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-octonezd.png"

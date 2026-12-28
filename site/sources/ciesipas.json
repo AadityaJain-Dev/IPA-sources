@@ -2,6 +2,7 @@
   "name": "@ciesIPAs",
   "identifier": "io.github.aadityajain-dev.ipa-sources.ciesipas",
   "subtitle": "Telegram channel",
+  "description": "Apps from @ciesIPAs, a Telegram channel: 7 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/ciesipas.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/ciesipas.jpg",
   "website": "https://t.me/ciesIPAs",

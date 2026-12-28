@@ -2,9 +2,11 @@
   "name": "DjangoCustard225",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-djangocustard225",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from DjangoCustard225, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-djangocustard225.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-djangocustard225.png",
   "website": "https://github.com/DjangoCustard225",
+  "tintColor": "a39273",
   "META": {
     "repoName": "DjangoCustard225",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-djangocustard225.png"

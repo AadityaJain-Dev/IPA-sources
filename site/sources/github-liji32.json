@@ -2,9 +2,11 @@
   "name": "LIJI32",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-liji32",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from LIJI32, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-liji32.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-liji32.png",
   "website": "https://github.com/LIJI32",
+  "tintColor": "949494",
   "META": {
     "repoName": "LIJI32",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-liji32.png"

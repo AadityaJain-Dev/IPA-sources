@@ -2,9 +2,11 @@
   "name": "off-grid-ai",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-off-grid-ai",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from off-grid-ai, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-off-grid-ai.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-off-grid-ai.png",
   "website": "https://github.com/off-grid-ai",
+  "tintColor": "016a3a",
   "META": {
     "repoName": "off-grid-ai",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-off-grid-ai.png"

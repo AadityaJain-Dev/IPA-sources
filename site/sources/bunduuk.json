@@ -2,9 +2,11 @@
   "name": "bunduuk",
   "identifier": "io.github.aadityajain-dev.ipa-sources.bunduuk",
   "subtitle": "Repository",
+  "description": "Apps from bunduuk, a repository: 11 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/bunduuk.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/bunduuk.png",
   "website": "https://bunduuk.github.io",
+  "tintColor": "2f6fde",
   "META": {
     "repoName": "bunduuk",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/bunduuk.png"

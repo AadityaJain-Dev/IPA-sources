@@ -2,9 +2,11 @@
   "name": "winters27",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-winters27",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from winters27, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-winters27.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-winters27.png",
   "website": "https://github.com/winters27",
+  "tintColor": "ff0100",
   "META": {
     "repoName": "winters27",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-winters27.png"
@@ -20,7 +22,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: app.winters.octo\n• iOS 26.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOcto is a music player for your own Octo server, letting you search, stream, and keep songs as files on that server.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/winters27/octo/76cee2d99be06902e4d90c1bd0e3fe240b9acb40/Assets/octo_logo.png",
       "icon": "https://raw.githubusercontent.com/winters27/octo/76cee2d99be06902e4d90c1bd0e3fe240b9acb40/Assets/octo_logo.png",
-      "tintColor": "000000",
+      "tintColor": "968ec0",
       "versions": [
         {
           "version": "1.18.0",

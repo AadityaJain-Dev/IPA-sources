@@ -2,9 +2,11 @@
   "name": "Neoncat-OG TrollStore IPAs",
   "identifier": "io.github.aadityajain-dev.ipa-sources.neoncat-og-trollstore-ipas",
   "subtitle": "Repository",
+  "description": "Apps from Neoncat-OG TrollStore IPAs, a repository: 571 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/neoncat-og-trollstore-ipas.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/neoncat-og-trollstore-ipas.png",
   "website": "https://github.com/Neoncat-OG/TrollStore-IPAs",
+  "tintColor": "bd6b94",
   "META": {
     "repoName": "Neoncat-OG TrollStore IPAs",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/neoncat-og-trollstore-ipas.png"

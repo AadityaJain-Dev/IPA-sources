@@ -2,9 +2,11 @@
   "name": "Tech Guy",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-techguy541",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from Tech Guy, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-techguy541.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-techguy541.png",
   "website": "https://github.com/TechGuy541",
+  "tintColor": "90100a",
   "META": {
     "repoName": "Tech Guy",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-techguy541.png"

@@ -2,9 +2,11 @@
   "name": "frs0n",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-frs0n",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from frs0n, a developer’s own releases: 2 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-frs0n.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-frs0n.png",
   "website": "https://github.com/frs0n",
+  "tintColor": "9a9a00",
   "META": {
     "repoName": "frs0n",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-frs0n.png"

@@ -2,9 +2,11 @@
   "name": "boierito",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-boierito",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from boierito, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-boierito.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-boierito.png",
   "website": "https://github.com/boierito",
+  "tintColor": "af84c8",
   "META": {
     "repoName": "boierito",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-boierito.png"

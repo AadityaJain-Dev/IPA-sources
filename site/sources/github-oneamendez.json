@@ -2,9 +2,11 @@
   "name": "oneamendez",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-oneamendez",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from oneamendez, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-oneamendez.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-oneamendez.png",
   "website": "https://github.com/oneamendez",
+  "tintColor": "b375d8",
   "META": {
     "repoName": "oneamendez",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-oneamendez.png"

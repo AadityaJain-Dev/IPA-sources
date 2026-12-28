@@ -2,9 +2,11 @@
   "name": "RyukSign",
   "identifier": "io.github.aadityajain-dev.ipa-sources.ryuksign",
   "subtitle": "Repository",
+  "description": "Apps from RyukSign, a repository: 6 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/ryuksign.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/ryuksign.png",
   "website": "https://source.ryuksign.com",
+  "tintColor": "282f37",
   "META": {
     "repoName": "RyukSign",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/ryuksign.png"

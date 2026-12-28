@@ -2,9 +2,11 @@
   "name": "lnbits",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-lnbits",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from lnbits, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-lnbits.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-lnbits.png",
   "website": "https://github.com/lnbits",
+  "tintColor": "192030",
   "META": {
     "repoName": "lnbits",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-lnbits.png"

@@ -2,9 +2,11 @@
   "name": "kuroyukihime0",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-kuroyukihime0",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from kuroyukihime0, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-kuroyukihime0.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-kuroyukihime0.png",
   "website": "https://github.com/kuroyukihime0",
+  "tintColor": "bb8788",
   "META": {
     "repoName": "kuroyukihime0",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-kuroyukihime0.png"

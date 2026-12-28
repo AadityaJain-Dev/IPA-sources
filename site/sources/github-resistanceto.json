@@ -2,9 +2,11 @@
   "name": "ResistanceTo",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-resistanceto",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from ResistanceTo, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-resistanceto.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-resistanceto.png",
   "website": "https://github.com/ResistanceTo",
+  "tintColor": "719ca0",
   "META": {
     "repoName": "ResistanceTo",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-resistanceto.png"

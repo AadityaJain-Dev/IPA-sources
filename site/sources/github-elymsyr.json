@@ -2,6 +2,7 @@
   "name": "elymsyr",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-elymsyr",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from elymsyr, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-elymsyr.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-elymsyr.jpg",
   "website": "https://github.com/elymsyr",
@@ -20,7 +21,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.elymsyr.dungeonMasterTool\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDungeon Master Tool is a companion app for tabletop game masters, letting you build worlds, run sessions and display battle maps for your players.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/elymsyr/dungeon-master-tool/28a715a5669eb9f5c9bf98cc0e9241ca86b45e8c/flutter_app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/elymsyr/dungeon-master-tool/28a715a5669eb9f5c9bf98cc0e9241ca86b45e8c/flutter_app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
-      "tintColor": "000000",
+      "tintColor": "1c1731",
       "versions": [
         {
           "version": "20.0.1",

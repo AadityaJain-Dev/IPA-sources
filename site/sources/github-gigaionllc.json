@@ -2,9 +2,11 @@
   "name": "GigaionLLC",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-gigaionllc",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from GigaionLLC, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-gigaionllc.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-gigaionllc.png",
   "website": "https://github.com/GigaionLLC",
+  "tintColor": "819d70",
   "META": {
     "repoName": "GigaionLLC",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-gigaionllc.png"

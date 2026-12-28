@@ -2,9 +2,11 @@
   "name": "yoshisuga",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-yoshisuga",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from yoshisuga, a developer’s own releases: 2 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-yoshisuga.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-yoshisuga.png",
   "website": "https://github.com/yoshisuga",
+  "tintColor": "47a900",
   "META": {
     "repoName": "yoshisuga",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-yoshisuga.png"

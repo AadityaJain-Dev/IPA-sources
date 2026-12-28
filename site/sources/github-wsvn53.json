@@ -2,9 +2,11 @@
   "name": "wsvn53",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-wsvn53",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from wsvn53, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-wsvn53.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-wsvn53.png",
   "website": "https://github.com/wsvn53",
+  "tintColor": "f05e7b",
   "META": {
     "repoName": "wsvn53",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-wsvn53.png"

@@ -2,9 +2,11 @@
   "name": "songloft-org",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-songloft-org",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from songloft-org, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-songloft-org.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-songloft-org.png",
   "website": "https://github.com/songloft-org",
+  "tintColor": "0aa2c2",
   "META": {
     "repoName": "songloft-org",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-songloft-org.png"

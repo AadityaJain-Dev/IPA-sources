@@ -2,9 +2,11 @@
   "name": "Knikt",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-knikt",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from Knikt, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-knikt.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-knikt.png",
   "website": "https://github.com/Knikt",
+  "tintColor": "2f0336",
   "META": {
     "repoName": "Knikt",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-knikt.png"

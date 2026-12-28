@@ -2,6 +2,7 @@
   "name": "@binnichtaktivsipas",
   "identifier": "io.github.aadityajain-dev.ipa-sources.binnichtaktivsipas",
   "subtitle": "Telegram channel",
+  "description": "Apps from @binnichtaktivsipas, a Telegram channel: 6 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/binnichtaktivsipas.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/binnichtaktivsipas.jpg",
   "website": "https://t.me/binnichtaktivsipas",

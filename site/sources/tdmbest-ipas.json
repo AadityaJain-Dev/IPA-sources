@@ -2,6 +2,7 @@
   "name": "@tdmbest_ipas",
   "identifier": "io.github.aadityajain-dev.ipa-sources.tdmbest-ipas",
   "subtitle": "Telegram channel",
+  "description": "Apps from @tdmbest_ipas, a Telegram channel: 34 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/tdmbest-ipas.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/tdmbest-ipas.jpg",
   "website": "https://t.me/tdmbest_ipas",

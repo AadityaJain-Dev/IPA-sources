@@ -2,9 +2,11 @@
   "name": "ePhone",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-ephone-ios",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from ePhone, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-ephone-ios.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-ephone-ios.png",
   "website": "https://github.com/ePhone-ios",
+  "tintColor": "313b48",
   "META": {
     "repoName": "ePhone",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-ephone-ios.png"

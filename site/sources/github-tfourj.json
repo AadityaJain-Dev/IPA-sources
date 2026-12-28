@@ -2,9 +2,11 @@
   "name": "tfourj",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-tfourj",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from tfourj, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-tfourj.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-tfourj.png",
   "website": "https://github.com/tfourj",
+  "tintColor": "153035",
   "META": {
     "repoName": "tfourj",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-tfourj.png"

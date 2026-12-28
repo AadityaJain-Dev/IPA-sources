@@ -2,9 +2,11 @@
   "name": "PokeMMO",
   "identifier": "io.github.aadityajain-dev.ipa-sources.pokemmo",
   "subtitle": "Website",
+  "description": "Apps from PokeMMO, a website: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/pokemmo.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/pokemmo.png",
   "website": "https://pokemmo.com",
+  "tintColor": "949494",
   "META": {
     "repoName": "PokeMMO",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/pokemmo.png"

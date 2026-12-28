@@ -2,9 +2,11 @@
   "name": "Electra Team (coolstar)",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-coolstar",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from Electra Team (coolstar), a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-coolstar.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-coolstar.png",
   "website": "https://github.com/coolstar",
+  "tintColor": "916a67",
   "META": {
     "repoName": "Electra Team (coolstar)",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-coolstar.png"

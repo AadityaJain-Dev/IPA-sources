@@ -2,9 +2,11 @@
   "name": "daijro",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-daijro",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from daijro, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-daijro.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-daijro.png",
   "website": "https://github.com/daijro",
+  "tintColor": "374a5a",
   "META": {
     "repoName": "daijro",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-daijro.png"

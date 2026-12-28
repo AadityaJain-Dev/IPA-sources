@@ -2,9 +2,11 @@
   "name": "silentprovider423",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-silentprovider423",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from silentprovider423, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-silentprovider423.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-silentprovider423.png",
   "website": "https://github.com/silentprovider423",
+  "tintColor": "c28393",
   "META": {
     "repoName": "silentprovider423",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-silentprovider423.png"

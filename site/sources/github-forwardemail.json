@@ -2,9 +2,11 @@
   "name": "forwardemail",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-forwardemail",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from forwardemail, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-forwardemail.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-forwardemail.png",
   "website": "https://github.com/forwardemail",
+  "tintColor": "002b6d",
   "META": {
     "repoName": "forwardemail",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-forwardemail.png"

@@ -2,9 +2,11 @@
   "name": "ScummVM",
   "identifier": "io.github.aadityajain-dev.ipa-sources.scummvm",
   "subtitle": "Website",
+  "description": "Apps from ScummVM, a website: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/scummvm.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/scummvm.png",
   "website": "https://www.scummvm.org",
+  "tintColor": "cc6600",
   "META": {
     "repoName": "ScummVM",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/scummvm.png"

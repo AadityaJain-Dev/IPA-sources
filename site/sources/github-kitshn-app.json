@@ -2,9 +2,11 @@
   "name": "kitshn-app",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-kitshn-app",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from kitshn-app, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-kitshn-app.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-kitshn-app.png",
   "website": "https://github.com/kitshn-app",
+  "tintColor": "b78f11",
   "META": {
     "repoName": "kitshn-app",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-kitshn-app.png"

@@ -2,9 +2,11 @@
   "name": "Theodore Dubois and contributors (ish-app)",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-ish-app",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from Theodore Dubois and contributors (ish-app), a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-ish-app.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-ish-app.png",
   "website": "https://github.com/ish-app",
+  "tintColor": "262626",
   "META": {
     "repoName": "Theodore Dubois and contributors (ish-app)",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-ish-app.png"

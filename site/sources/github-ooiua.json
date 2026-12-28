@@ -2,6 +2,7 @@
   "name": "OOIUa",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-ooiua",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from OOIUa, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-ooiua.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-ooiua.jpg",
   "website": "https://github.com/OOIUa",
@@ -20,7 +21,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.ooiua.hongguo.ios\n• iOS 16.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA native iOS short-drama client built with SwiftUI and AVFoundation. Request signing, media decryption, caching, and playback all happen on-device, so no server deployment or API key setup is needed.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/icon.webp",
-      "tintColor": "000000",
+      "tintColor": "e8463f",
       "versions": [
         {
           "version": "0.2.2",

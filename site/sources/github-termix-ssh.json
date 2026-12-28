@@ -2,9 +2,11 @@
   "name": "Termix-SSH",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-termix-ssh",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from Termix-SSH, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-termix-ssh.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-termix-ssh.png",
   "website": "https://github.com/Termix-SSH",
+  "tintColor": "d67f3d",
   "META": {
     "repoName": "Termix-SSH",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-termix-ssh.png"

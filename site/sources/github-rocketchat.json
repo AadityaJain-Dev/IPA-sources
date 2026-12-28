@@ -2,9 +2,11 @@
   "name": "RocketChat",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-rocketchat",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from RocketChat, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-rocketchat.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-rocketchat.png",
   "website": "https://github.com/RocketChat",
+  "tintColor": "f5455c",
   "META": {
     "repoName": "RocketChat",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-rocketchat.png"

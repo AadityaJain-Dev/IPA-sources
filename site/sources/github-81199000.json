@@ -2,9 +2,11 @@
   "name": "81199000",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-81199000",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from 81199000, a developer’s own releases: 2 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-81199000.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-81199000.png",
   "website": "https://github.com/81199000",
+  "tintColor": "be8784",
   "META": {
     "repoName": "81199000",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-81199000.png"

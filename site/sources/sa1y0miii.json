@@ -2,6 +2,7 @@
   "name": "@Sa1y0miii",
   "identifier": "io.github.aadityajain-dev.ipa-sources.sa1y0miii",
   "subtitle": "Telegram channel",
+  "description": "Apps from @Sa1y0miii, a Telegram channel: 333 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/sa1y0miii.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/sa1y0miii.jpg",
   "website": "https://t.me/Sa1y0miii",
@@ -1325,7 +1326,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: app.quanto.quanto\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nQuanto is an expense tracker that lets you log spending by scanning receipts, importing PDF bank statements, or speaking entries, without connecting to your bank. This build skips the purchase page, unlocking the app's paid features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17789.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17789.png",
-      "tintColor": "000000",
+      "tintColor": "252f36",
       "versions": [
         {
           "version": "2.0.1",
@@ -1373,7 +1374,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.adoxner.SunExposure\n• iOS 18.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSun Exposure helps you track time outdoors, estimate Vitamin D production, monitor burn time, and time your morning light for safer sun habits. This build unlocks the subscription features at no cost.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17792.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17792.png",
-      "tintColor": "000000",
+      "tintColor": "9a9a01",
       "versions": [
         {
           "version": "2.7.5",
@@ -1403,7 +1404,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.andydev.alpenglow\n• iOS 18.6 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAlpenglow predicts not just when the sun rises and sets but how good the light will be, helping photographers and anyone else decide if it's worth heading outside. This build unlocks the subscription, so just close the subscription page to use the premium features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17765.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17765.png",
-      "tintColor": "000000",
+      "tintColor": "9a9667",
       "versions": [
         {
           "version": "12.2",
@@ -1433,7 +1434,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.borysk.dreamy\n• iOS 26.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDreamy is an AI dream interpreter that gives you a personalized reading of your dream by analyzing its symbols, emotions, and subconscious patterns. This build unlocks the subscription, so you get the full interpretations without paying.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17807.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17807.png",
-      "tintColor": "000000",
+      "tintColor": "ca854f",
       "versions": [
         {
           "version": "2.0.1",
@@ -1463,7 +1464,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.bytenpixels.irispro\n• iOS 17.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nIris is a manual camera app that gives you direct control over exposure and colour instead of letting automatic processing polish every shot. This build unlocks the subscription, so the full manual toolkit is available without paying.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17777.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17777.png",
-      "tintColor": "000000",
+      "tintColor": "f03801",
       "versions": [
         {
           "version": "1.5.1",
@@ -1502,7 +1503,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.demind.lifestack-calendar\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLifestack is an AI daily planner that turns your to-dos into a smart calendar aligned with your energy levels, helping you plan routines and avoid burnout. This build unlocks the subscription.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17780.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17780.png",
-      "tintColor": "000000",
+      "tintColor": "6a15dc",
       "versions": [
         {
           "version": "3.1.8",
@@ -1559,7 +1560,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.finch.finch\n• iOS 15.6 or later · iPhone, iPad · uses 6 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFinch is a self-care app where you raise a virtual pet by completing daily wellness exercises and goals. This build unlocks the subscription, and you should restart the app if you run into any errors.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17798.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17798.png",
-      "tintColor": "000000",
+      "tintColor": "d37e71",
       "versions": [
         {
           "version": "3.73.250",
@@ -1616,7 +1617,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.flowind.shae\n• iOS 18.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nShae is a music player that pairs a card-based interface with vinyl-style visuals for a more tactile listening experience. This build unlocks the subscription, so premium features are available without paying.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17774.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17774.png",
-      "tintColor": "000000",
+      "tintColor": "fc2a50",
       "versions": [
         {
           "version": "4.0.1",
@@ -1646,7 +1647,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.habitgenius.mobile\n• iOS 16.1 or later · iPhone, iPad · uses 19 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHabitGenius is an all-in-one life organizer that combines a habit tracker, mood journal, expense tracker, focus timer, and diary in a single app. This build unlocks the premium subscription features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17801.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17801.png",
-      "tintColor": "000000",
+      "tintColor": "5544e6",
       "versions": [
         {
           "version": "4.2.0",
@@ -1676,7 +1677,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.maartenrietdijk.raceday\n• iOS 17.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRaceDay is a motorsport calendar app that tracks every session across the major racing series so you never miss a race. This build unlocks the premium subscription, giving you full access to the calendar features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17768.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17768.png",
-      "tintColor": "000000",
+      "tintColor": "4e0404",
       "versions": [
         {
           "version": "1.7.2",
@@ -1706,7 +1707,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.samvermette.Transit\n• iOS 16.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTransit is a public transit app that shows live departure times and real-time vehicle tracking for buses and trains in over 1,000 cities. This build unlocks the subscription features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17810.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17810.png",
-      "tintColor": "000000",
+      "tintColor": "00ab54",
       "versions": [
         {
           "version": "6.4.1",
@@ -1736,7 +1737,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.saturdaytechnologies.Pause-Camera\n• iOS 17.6 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPause Cam is a camera app that lets you record a take, pause, and pick up again, joining your clips automatically when you stop. This build unlocks the subscription features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17795.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17795.png",
-      "tintColor": "000000",
+      "tintColor": "4e94fc",
       "versions": [
         {
           "version": "6.0",
@@ -1766,7 +1767,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.simonpersson.repsapp\n• iOS 18.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRepCount is a strength training log for tracking workouts, routines and exercises. This build unlocks the premium subscription, giving you charts, personal records, supersets, drop sets and export.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17804.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17804.png",
-      "tintColor": "000000",
+      "tintColor": "10a4b0",
       "versions": [
         {
           "version": "10.17.0",
@@ -1805,7 +1806,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.vanilla.picoboom\n• iOS 16.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPicoboom is a party game where one player gets a secret word and everyone else has to hunt down the imposter before they fool the room. This build comes with the subscription unlocked.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17783.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17783.png",
-      "tintColor": "000000",
+      "tintColor": "fd0145",
       "versions": [
         {
           "version": "1.0.60",
@@ -1835,7 +1836,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.whiostudios.UnpromptedWriting\n• iOS 17.6 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUnprompted is a creative writing app that offers hundreds of prompts to help you beat writer's block and build a regular writing habit. This build unlocks the subscription, giving you full access to the prompt library.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17759.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17759.png",
-      "tintColor": "000000",
+      "tintColor": "fe017d",
       "versions": [
         {
           "version": "1.34",
@@ -1865,7 +1866,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: app.derwebdesigner.locationscout.net\n• iOS 15.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLocationscout is a travel app that combines a bucket list, trip planner, and photo spot finder for discovering and tracking places worldwide. This build unlocks the subscription features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17753.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17753.png",
-      "tintColor": "000000",
+      "tintColor": "d87e2c",
       "versions": [
         {
           "version": "4.1.0",
@@ -1895,7 +1896,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.ADPTVLTD.push\n• iOS 16.4 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPUSH is a gym workout tracker that builds muscle-building plans around an algorithm drawn from published research, with tappable study references throughout. This build unlocks the subscription features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17717.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17717.png",
-      "tintColor": "000000",
+      "tintColor": "191919",
       "versions": [
         {
           "version": "4.4.1",
@@ -1934,7 +1935,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.gp.rumi\n• iOS 15.6 or later · iPhone · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRumi Cam turns your iPhone into a set of retro cameras, including a digital camera, film camera, disposable camera, old phone camera, and VHS camcorder. This build unlocks the premium features, and if the subscription page appears, just tap Restore or close it to continue.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17732.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17732.png",
-      "tintColor": "000000",
+      "tintColor": "171a4b",
       "versions": [
         {
           "version": "1.11.4",
@@ -1973,7 +1974,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.ironotes.Ironotes\n• iOS 16.6 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nIronotes is a straightforward workout log focused on progressive overload, a few proven lifts, and consistency rather than fitness trends. This build unlocks the subscription features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17738.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17738.png",
-      "tintColor": "000000",
+      "tintColor": "13504d",
       "versions": [
         {
           "version": "1.265",
@@ -2039,7 +2040,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.lucentix.WhiteNoise\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSoftly is a white noise and sleep sounds app that lets you play sounds like rain, a fan or white noise all night, layering up to three at once. This build unlocks the subscription.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17744.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17744.png",
-      "tintColor": "000000",
+      "tintColor": "18154d",
       "versions": [
         {
           "version": "1.8.1",
@@ -2078,7 +2079,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.rethinkingstudio.CoupleIsland\n• iOS 18.0 or later · iPhone · uses 6 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCouple Island lets two people share a small window on the Dynamic Island and Lock Screen, sending quick \"miss you\" taps, doodles, weather, or countdowns to each other's phones. This build unlocks the premium features, so just close the subscription page when it appears.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17720.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17720.png",
-      "tintColor": "000000",
+      "tintColor": "fc2b8f",
       "versions": [
         {
           "version": "1.9.4",
@@ -2126,7 +2127,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.retryapps.game.maps.irl\n• iOS 15.1 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGame Maps IRL reimagines your real-world location in the visual styles of classic video game maps. This build unlocks the subscription, though extra credits are not included.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17756.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17756.png",
-      "tintColor": "000000",
+      "tintColor": "262626",
       "versions": [
         {
           "version": "3.0",
@@ -2165,7 +2166,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.robnorback.LiveTranscribe\n• iOS 15.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLive Transcribe turns speech into accurate live captions for d/Deaf and hard of hearing users, holding up in noisy rooms and group conversations. This build unlocks the professional subscription.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17723.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17723.png",
-      "tintColor": "000000",
+      "tintColor": "0c6ce8",
       "versions": [
         {
           "version": "2.106",
@@ -2213,7 +2214,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.shervinkoushan.anytracker\n• iOS 16.0 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAnyTracker monitors web pages for changes to text, numbers, and prices, alerting you when something updates. This build unlocks the Platinum subscription, so premium tracking features are available without paying.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17747.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17747.png",
-      "tintColor": "000000",
+      "tintColor": "0e52ce",
       "versions": [
         {
           "version": "5.2.12",
@@ -2270,7 +2271,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.widget-kid\n• iOS 17.0 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTapeKit is a widget and GIF customization app for your home screen. This build unlocks the premium subscription features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17714.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17714.png",
-      "tintColor": "000000",
+      "tintColor": "825cf2",
       "versions": [
         {
           "version": "3.10.0",
@@ -2300,7 +2301,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: jayraavi.SoloMatch\n• iOS 15.5 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNomadtable is a solo travel app that helps you find and connect with other travelers. This build unlocks the subscription features at no cost.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17735.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17735.png",
-      "tintColor": "000000",
+      "tintColor": "fe536e",
       "versions": [
         {
           "version": "16.2.101",
@@ -2339,7 +2340,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: matekovacs.Teleprompter\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTeleprompter.com turns your iPhone or iPad into a scrolling script display for recording videos and presentations. This build unlocks the subscription features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17726.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17726.png",
-      "tintColor": "000000",
+      "tintColor": "a69277",
       "versions": [
         {
           "version": "13.4.2",
@@ -2378,7 +2379,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: app.cranberry.splash\n• iOS 16.6 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSplash is a party and group games app that replaces rule lookups and pen-and-paper setups with ready-made games for game night. This build unlocks the subscription.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17708.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17708.png",
-      "tintColor": "000000",
+      "tintColor": "ff0137",
       "versions": [
         {
           "version": "3.0.6",
@@ -2417,7 +2418,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: app.labbet.labbet\n• iOS 17.6 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLabbet is a photo and video editor that applies film-style filters, grain, light leaks, and textures to give images an analog look. This build unlocks the subscription, so the premium editing features are available without paying.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17654.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17654.png",
-      "tintColor": "000000",
+      "tintColor": "949494",
       "versions": [
         {
           "version": "2.71",
@@ -2447,7 +2448,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: bbauman.app.PlayMaker\n• iOS 26.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPlaylistAI builds music playlists from your prompts and connects to Spotify, Apple Music, Deezer, or Amazon Music to discover new tracks. This build unlocks the subscription features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17711.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17711.png",
-      "tintColor": "000000",
+      "tintColor": "2e2c25",
       "versions": [
         {
           "version": "2.40",
@@ -2477,7 +2478,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.alexnsbmr.fontify\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFontify is a keyboard that lets you type in fancy fonts across Messages, Instagram, TikTok, WhatsApp and other apps, plus kaomoji, symbols and coquette designs. This build unlocks the subscription.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17693.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17693.png",
-      "tintColor": "000000",
+      "tintColor": "729f7a",
       "versions": [
         {
           "version": "1.2.1",
@@ -2507,7 +2508,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.AndresCanella.Wakeouts\n• iOS 17.2 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWakeout turns short movement breaks into AR games, daily one-minute challenges, and thousands of stretches and dances for your desk, kitchen, or living room. This build unlocks the subscription, so the premium content is available without paying.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17684.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17684.png",
-      "tintColor": "000000",
+      "tintColor": "8a9e02",
       "versions": [
         {
           "version": "110.0.30",
@@ -2537,7 +2538,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.dro1d.droid-weather\n• iOS 26.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCat Weather is a customizable weather app that lets you upload your cat to the home screen, widgets, and app backgrounds, paired with live forecasts, interactive radar, and glassmorphic visuals. This build unlocks the premium subscription, so just close the paywall when it appears.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17642.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17642.png",
-      "tintColor": "000000",
+      "tintColor": "de7b27",
       "versions": [
         {
           "version": "5.5.4",
@@ -2567,7 +2568,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.duuro.moneyCoach\n• iOS 18.6 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMoneyCoach is a budget planner and money tracker that helps you build healthier spending habits and manage your finances. This build unlocks the premium subscription features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17687.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17687.png",
-      "tintColor": "000000",
+      "tintColor": "f01564",
       "versions": [
         {
           "version": "14.1.2",
@@ -2627,7 +2628,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.leica-camera.camera\n• iOS 26.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLeica LUX is Leica's own camera app, bringing the brand's signature color, style, and feel to iPhone photography with manual pro controls. This build unlocks the subscription, giving you access to the full range of Leica Looks and features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17699.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17699.png",
-      "tintColor": "000000",
+      "tintColor": "fc2a0e",
       "versions": [
         {
           "version": "2.3.0",
@@ -2666,7 +2667,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.mmt.bookvo\n• iOS 15.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBookvo is an English learning app that turns books, stories, news and videos into lessons, letting you tap any word for an instant definition and save it for later practice. If the subscription isn't unlocked, tap \"Maybe later\" on the purchase page to continue.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17651.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17651.png",
-      "tintColor": "000000",
+      "tintColor": "be8b3d",
       "versions": [
         {
           "version": "8.1.0",
@@ -2696,7 +2697,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: fr.blaukke\n• iOS 16.4 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBlaukke is a gym and fitness app for tracking workouts and progress. This build unlocks the subscription features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17657.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17657.png",
-      "tintColor": "000000",
+      "tintColor": "2c2c2c",
       "versions": [
         {
           "version": "2.4.8",
@@ -2735,7 +2736,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: io.factorium.factorium\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFactorium delivers a short daily story from history, covering art, science, inventions, cultural milestones, political turning points and famous birthdays. This build unlocks the subscription, so the full archive of daily history stories is available.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17675.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17675.png",
-      "tintColor": "000000",
+      "tintColor": "e5510e",
       "versions": [
         {
           "version": "2.0.37",
@@ -2774,7 +2775,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: io.mindist.well\n• iOS 15.1 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNumo is an ADHD planner and brain dump app with a built-in community for adults who want support without judgment. This build unlocks the subscription features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17702.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17702.png",
-      "tintColor": "000000",
+      "tintColor": "f74f71",
       "versions": [
         {
           "version": "12.10.4",
@@ -2804,7 +2805,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: io.rodneyapps.LPN012-MultiCam\n• iOS 17 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDuoShot records video, takes photos and streams live using your front and back cameras at once, with layouts, live captions, filters and sound effects. This build unlocks the subscription, so the premium features are available without paying.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17705.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17705.png",
-      "tintColor": "000000",
+      "tintColor": "1e2633",
       "versions": [
         {
           "version": "2.0.1",
@@ -2834,7 +2835,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: one4studio.wallpaper.one4wall\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOne4Wall is a wallpaper and theme app for iPhone, offering HD and 4K wallpapers plus widgets to personalize your home screen. This build lets you close the subscription page, so you can browse and use the app without paying.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17669.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17669.png",
-      "tintColor": "000000",
+      "tintColor": "9e956f",
       "versions": [
         {
           "version": "5.2.1",
@@ -2873,7 +2874,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: rest.gotcha.flipo\n• iOS 17.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFlipo is a minimalist Pomodoro timer that starts a focus session when you set your iPhone face down and pauses it the moment you pick it up. This build unlocks the subscription.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17663.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17663.png",
-      "tintColor": "000000",
+      "tintColor": "444445",
       "versions": [
         {
           "version": "2.6.7",
@@ -2903,7 +2904,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: app.budgetbestie.budgetbestie\n• iOS 16.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBudget Bestie is a personal budgeting app that adapts to weekly, biweekly, twice-monthly, or monthly pay schedules. This build unlocks the subscription, giving you the full set of budgeting features without paying.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17570.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17570.png",
-      "tintColor": "000000",
+      "tintColor": "e0678d",
       "versions": [
         {
           "version": "1.8.1",
@@ -2933,7 +2934,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: app.runcut\n• iOS 15.6 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRunCut is a video maker for turning your runs and rides into shareable clips. This build unlocks the subscription, giving you access to the premium features without paying.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17615.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17615.png",
-      "tintColor": "000000",
+      "tintColor": "79a200",
       "versions": [
         {
           "version": "2.6.4",
@@ -2963,7 +2964,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: app.vinylreleases.studio\n• iOS 17.4 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nVinylStudio lets you design and customize your own vinyl records, turning music and ideas into realistic mockups and visual concepts on your device. This build unlocks the subscription, giving you full access to its design tools.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17564.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17564.png",
-      "tintColor": "000000",
+      "tintColor": "1794b3",
       "versions": [
         {
           "version": "1.13.12",
@@ -3002,7 +3003,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: co.zestapp.mobile\n• iOS 17.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nZest is a meal planning and cooking education app that teaches foundational cooking concepts in short lessons, each paired with a dish to practice them. This build unlocks the premium features, so tap \"Try for Free\" and then close the purchase page to activate them.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17579.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17579.png",
-      "tintColor": "000000",
+      "tintColor": "0caa69",
       "versions": [
         {
           "version": "9.19.0",
@@ -3032,7 +3033,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.adambinsz.Steps\n• iOS 16.1 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSteps is an iPhone pedometer that counts your steps automatically and compares today with your usual day, with Apple Health adding distance, flights climbed, and active calories. This build unlocks the subscription features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17558.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17558.png",
-      "tintColor": "000000",
+      "tintColor": "0190ff",
       "versions": [
         {
           "version": "8.0.4",
@@ -3062,7 +3063,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.AJNSNewMedia.KitchenStories\n• iOS 15.6 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKitchen Stories is a recipe app with thousands of chef-tested dishes, step-by-step technique videos, and a meal planner. This build lets you save favorites, scale ingredient amounts, and cook distraction-free with no ads.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17603.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17603.png",
-      "tintColor": "000000",
+      "tintColor": "ad9231",
       "versions": [
         {
           "version": "27.6.1",
@@ -3092,7 +3093,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.ashutoshbilla.procam\n• iOS 18.0 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nModus is a manual camera app that gives you DSLR-style control over shutter speed, ISO, focus and white balance, with RAW, ProRAW and 48 MP capture options. This build unlocks the subscription features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17540.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17540.png",
-      "tintColor": "000000",
+      "tintColor": "252525",
       "versions": [
         {
           "version": "6.6",
@@ -3122,7 +3123,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.ClassDojo\n• iOS 26.0 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nClassDojo is a classroom app where teachers share updates, points, and messages with parents. This build unlocks the subscription features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17567.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17567.png",
-      "tintColor": "000000",
+      "tintColor": "6fa30c",
       "versions": [
         {
           "version": "26.0.0",
@@ -3170,7 +3171,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.dtd.playlist\n• iOS 18.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDtd Playlist is a music discovery app that serves curated playlists for different moods and scenarios, helping you find songs that fit how you feel. This build unlocks the subscription, so the premium playlist features are available without paying.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17555.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17555.png",
-      "tintColor": "000000",
+      "tintColor": "a58e9e",
       "versions": [
         {
           "version": "2.9.3",
@@ -3209,7 +3210,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.emrecanacer.AILanguage\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFluently is a language learning app built around speaking practice, with short lessons, AI tutors that get you talking out loud, and review of your mistakes. This build unlocks the subscription, giving you the full course in 9 languages and conversation practice in 29.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17633.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17633.png",
-      "tintColor": "000000",
+      "tintColor": "a57242",
       "versions": [
         {
           "version": "1.4.1",
@@ -3269,7 +3270,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.incredum.wrd\n• iOS 17.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWRD is a vocabulary app that builds reading, listening, speaking, and writing skills through short, quick exercises. This build unlocks the subscription, giving you the full learning experience without paying.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17537.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17537.png",
-      "tintColor": "000000",
+      "tintColor": "9045ff",
       "versions": [
         {
           "version": "3.2.0",
@@ -3299,7 +3300,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.karteto.application\n• iOS 14.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKarteto is a vocabulary builder that uses picture flashcards and spaced repetition to help you learn words in over 100 languages, including Spanish, English, French, German, Italian, Japanese and Korean. This build unlocks the subscription.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17597.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17597.png",
-      "tintColor": "000000",
+      "tintColor": "2c55e5",
       "versions": [
         {
           "version": "0.11.11",
@@ -3329,7 +3330,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.mad.FlipClock\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nZen Flip Clock is a minimalist flip clock, desk clock, and focus timer that keeps time clear and simple. This build unlocks the premium features, so just close the subscription page when it appears.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17621.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17621.png",
-      "tintColor": "000000",
+      "tintColor": "949495",
       "versions": [
         {
           "version": "4.17.1",
@@ -3368,7 +3369,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.manev.mikhail.NoPressure\n• iOS 18.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPressure Pal is a migraine and headache tracker that charts your symptoms alongside barometric pressure, so you can spot which pressure drops trigger them. This build unlocks the premium subscription, and you may need to tap Restore if it doesn't activate right away.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17591.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17591.png",
-      "tintColor": "000000",
+      "tintColor": "6f92ec",
       "versions": [
         {
           "version": "3.9.7",
@@ -3398,7 +3399,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.Pattrn\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPattrn is a self improvement app built around AI guidance for personal growth. This build skips the subscription page, so you can get straight into the app without hitting the paywall.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17576.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17576.png",
-      "tintColor": "000000",
+      "tintColor": "343434",
       "versions": [
         {
           "version": "3.3.1",
@@ -3446,7 +3447,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.retrocam.mvp\n• iOS 17.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLumra is an iPhone photography app that applies vintage camera looks and film-style effects to your photos. This build unlocks the subscription, giving you access to the full set of presets and editing features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17600.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17600.png",
-      "tintColor": "000000",
+      "tintColor": "44a764",
       "versions": [
         {
           "version": "1.3.22",
@@ -3476,7 +3477,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.superfan.app\n• iOS 16.4 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSuperfan is a social music app for sharing songs and discovering artists with friends. This build unlocks the subscription features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17630.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17630.png",
-      "tintColor": "000000",
+      "tintColor": "ee563d",
       "versions": [
         {
           "version": "1.28.58",
@@ -3515,7 +3516,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.Teaching.com.Reading\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nReading.com is a parent-and-child reading program for ages 3 to 8, built around short co-play lessons that teach phonics and early reading skills. This build unlocks the subscription, so the full lesson library is available without paying.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17609.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17609.png",
-      "tintColor": "000000",
+      "tintColor": "cf5cfe",
       "versions": [
         {
           "version": "5.13.61",
@@ -3545,7 +3546,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.funnmedia.HealthMinder\n• iOS 16.0 or later · iPhone · uses 6 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHealthView turns your Apple Health data into a clean dashboard, with home-screen widgets and Apple Watch complications for steps, sleep, heart rate, weight and more. This build unlocks the premium subscription features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17531.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17531.png",
-      "tintColor": "000000",
+      "tintColor": "e33615",
       "versions": [
         {
           "version": "4.4.1",
@@ -3584,7 +3585,7 @@
       "localizedDescription": "• Tweaks: Tg_Sa1y0miii26\n• Bundle ID: com.magneticzero.pennies\n• iOS 15.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPennies is a budgeting app for iPhone, iPad and Watch that tracks spending, bills and savings goals. This build unlocks the premium subscription features at no cost.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/17516.png",
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17516.png",
-      "tintColor": "000000",
+      "tintColor": "54a475",
       "versions": [
         {
           "version": "6.8.0",

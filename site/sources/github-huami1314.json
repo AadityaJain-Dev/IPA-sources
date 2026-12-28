@@ -2,6 +2,7 @@
   "name": "huami1314",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-huami1314",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from huami1314, a developer’s own releases: 5 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-huami1314.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-huami1314.jpg",
   "website": "https://github.com/huami1314",
@@ -110,7 +111,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.huami.battlab\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUses hotd0g, an iOS exploit that can read and change other apps' files.\n\nBattLab reads your iPhone's analytics logs to show battery capacity, cycle count, and health history over time.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/huami1314/BattLab/26190666ad33ef88f46a30e749cd8063100eaf55/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "icon": "https://raw.githubusercontent.com/huami1314/BattLab/26190666ad33ef88f46a30e749cd8063100eaf55/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
-      "tintColor": "000000",
+      "tintColor": "29aa4c",
       "versions": [
         {
           "version": "0.1.2",
@@ -140,7 +141,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: none (unmodified app)\n• Bundle ID: com.huami.wclab\n• iOS 16.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUses hotd0g and worse_query, iOS exploits that can read and change other apps' files.\n\nWCLab lets you toggle WeChat's hidden experiment flags directly on your iPhone by editing WeChat's local experiment cache, with no injection, re-signing, or jailbreak required. Quit WeChat and back up your data first, as changing the cache can cause WeChat features to misbehave.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WCLab/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WCLab/icon.webp",
-      "tintColor": "000000",
+      "tintColor": "06ab55",
       "versions": [
         {
           "version": "2.0.5",

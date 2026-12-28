@@ -2,6 +2,7 @@
   "name": "Quantum Source",
   "identifier": "io.github.aadityajain-dev.ipa-sources.quantum-source",
   "subtitle": "Repository",
+  "description": "Apps from Quantum Source, a repository: 15 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/quantum-source.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/quantum-source.png",
   "website": "https://github.com/QuarkSources/quarksources.github.io",

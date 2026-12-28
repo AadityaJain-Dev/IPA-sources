@@ -2,6 +2,7 @@
   "name": "Mak5er",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-mak5er",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from Mak5er, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-mak5er.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-mak5er.jpg",
   "website": "https://github.com/Mak5er",

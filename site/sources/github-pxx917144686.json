@@ -2,9 +2,11 @@
   "name": "pxx917144686",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-pxx917144686",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from pxx917144686, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-pxx917144686.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-pxx917144686.png",
   "website": "https://github.com/pxx917144686",
+  "tintColor": "52a56f",
   "META": {
     "repoName": "pxx917144686",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-pxx917144686.png"

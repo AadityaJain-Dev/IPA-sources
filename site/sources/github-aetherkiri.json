@@ -2,9 +2,11 @@
   "name": "AetherKiri",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-aetherkiri",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from AetherKiri, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-aetherkiri.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-aetherkiri.png",
   "website": "https://github.com/AetherKiri",
+  "tintColor": "949495",
   "META": {
     "repoName": "AetherKiri",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-aetherkiri.png"

@@ -2,9 +2,11 @@
   "name": "Christian Selig (& Apollo-Reborn contributors)",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-apollo-reborn",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from Christian Selig (& Apollo-Reborn contributors), a developer’s own releases: 0 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-apollo-reborn.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-apollo-reborn.png",
   "website": "https://github.com/apollo-reborn",
+  "tintColor": "2d2b63",
   "META": {
     "repoName": "Christian Selig (& Apollo-Reborn contributors)",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-apollo-reborn.png"

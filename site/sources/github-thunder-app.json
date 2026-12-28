@@ -2,9 +2,11 @@
   "name": "thunder-app",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-thunder-app",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from thunder-app, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-thunder-app.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-thunder-app.png",
   "website": "https://github.com/thunder-app",
+  "tintColor": "353532",
   "META": {
     "repoName": "thunder-app",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-thunder-app.png"

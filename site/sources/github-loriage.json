@@ -2,6 +2,7 @@
   "name": "Loriage",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-loriage",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from Loriage, a developer’s own releases: 2 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-loriage.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-loriage.jpg",
   "website": "https://github.com/Loriage",

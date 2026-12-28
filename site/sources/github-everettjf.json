@@ -2,9 +2,11 @@
   "name": "everettjf",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-everettjf",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from everettjf, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-everettjf.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-everettjf.png",
   "website": "https://github.com/everettjf",
+  "tintColor": "7f9e5c",
   "META": {
     "repoName": "everettjf",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-everettjf.png"

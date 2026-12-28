@@ -2,9 +2,11 @@
   "name": "Bartuzen",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-bartuzen",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from Bartuzen, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-bartuzen.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-bartuzen.png",
   "website": "https://github.com/Bartuzen",
+  "tintColor": "4f0e33",
   "META": {
     "repoName": "Bartuzen",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-bartuzen.png"

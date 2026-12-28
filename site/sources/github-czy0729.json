@@ -2,9 +2,11 @@
   "name": "czy0729",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-czy0729",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from czy0729, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-czy0729.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-czy0729.png",
   "website": "https://github.com/czy0729",
+  "tintColor": "9f9477",
   "META": {
     "repoName": "czy0729",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-czy0729.png"

@@ -2,9 +2,11 @@
   "name": "ARMSX2",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-armsx2",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from ARMSX2, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-armsx2.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-armsx2.png",
   "website": "https://github.com/ARMSX2",
+  "tintColor": "0b1136",
   "META": {
     "repoName": "ARMSX2",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-armsx2.png"
@@ -20,7 +22,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.armsx2.ios.nightly\n• iOS 17.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nARMSX2 is a free, open-source PlayStation 2 emulator built on PCSX2, using native ARM64 JIT recompilers to run PS2 games on your phone, PC, or gaming handheld.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/icon.webp",
-      "tintColor": "000000",
+      "tintColor": "010f37",
       "versions": [
         {
           "version": "2.7.0-nightly.20261220.1041",

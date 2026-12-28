@@ -2,9 +2,11 @@
   "name": "Ferrite-iOS",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-ferrite-ios",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from Ferrite-iOS, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-ferrite-ios.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-ferrite-ios.png",
   "website": "https://github.com/Ferrite-iOS",
+  "tintColor": "d56e50",
   "META": {
     "repoName": "Ferrite-iOS",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-ferrite-ios.png"

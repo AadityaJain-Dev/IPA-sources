@@ -2,6 +2,7 @@
   "name": "lovegaoshi",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-lovegaoshi",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from lovegaoshi, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-lovegaoshi.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-lovegaoshi.jpg",
   "website": "https://github.com/lovegaoshi",

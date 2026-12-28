@@ -2,9 +2,11 @@
   "name": "Google (TheNightmanCodeth)",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-thenightmancodeth",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from Google (TheNightmanCodeth), a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-thenightmancodeth.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-thenightmancodeth.png",
   "website": "https://github.com/TheNightmanCodeth",
+  "tintColor": "0b153a",
   "META": {
     "repoName": "Google (TheNightmanCodeth)",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-thenightmancodeth.png"

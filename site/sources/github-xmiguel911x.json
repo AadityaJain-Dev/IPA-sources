@@ -2,9 +2,11 @@
   "name": "xmiguel911x",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-xmiguel911x",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from xmiguel911x, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-xmiguel911x.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-xmiguel911x.png",
   "website": "https://github.com/xmiguel911x",
+  "tintColor": "46a395",
   "META": {
     "repoName": "xmiguel911x",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-xmiguel911x.png"

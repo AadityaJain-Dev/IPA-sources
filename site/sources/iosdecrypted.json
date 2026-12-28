@@ -2,6 +2,7 @@
   "name": "iOSDecrypted",
   "identifier": "io.github.aadityajain-dev.ipa-sources.iosdecrypted",
   "subtitle": "Telegram channel",
+  "description": "Apps from iOSDecrypted, a Telegram channel: 598 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/iosdecrypted.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/iosdecrypted.jpg",
   "website": "https://t.me/iosdecrypted",

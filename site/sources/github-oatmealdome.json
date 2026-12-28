@@ -2,9 +2,11 @@
   "name": "OatmealDome",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-oatmealdome",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from OatmealDome, a developer’s own releases: 2 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-oatmealdome.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-oatmealdome.png",
   "website": "https://github.com/OatmealDome",
+  "tintColor": "4b2817",
   "META": {
     "repoName": "OatmealDome",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-oatmealdome.png"

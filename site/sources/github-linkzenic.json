@@ -2,6 +2,7 @@
   "name": "linkzenic",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-linkzenic",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from linkzenic, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-linkzenic.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-linkzenic.jpg",
   "website": "https://github.com/linkzenic",

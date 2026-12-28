@@ -2,9 +2,11 @@
   "name": "jonzey231",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-jonzey231",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from jonzey231, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-jonzey231.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-jonzey231.png",
   "website": "https://github.com/jonzey231",
+  "tintColor": "aa9170",
   "META": {
     "repoName": "jonzey231",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-jonzey231.png"

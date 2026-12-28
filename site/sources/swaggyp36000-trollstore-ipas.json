@@ -2,9 +2,11 @@
   "name": "swaggyP36000 TrollStore IPAs",
   "identifier": "io.github.aadityajain-dev.ipa-sources.swaggyp36000-trollstore-ipas",
   "subtitle": "Repository",
+  "description": "Apps from swaggyP36000 TrollStore IPAs, a repository: 249 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/swaggyp36000-trollstore-ipas.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/swaggyp36000-trollstore-ipas.png",
   "website": "https://github.com/swaggyP36000/TrollStore-IPAs",
+  "tintColor": "a29634",
   "META": {
     "repoName": "swaggyP36000 TrollStore IPAs",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/swaggyp36000-trollstore-ipas.png"

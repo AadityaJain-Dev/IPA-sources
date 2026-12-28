@@ -2,9 +2,11 @@
   "name": "Project-Holon",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-project-holon",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from Project-Holon, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-project-holon.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-project-holon.png",
   "website": "https://github.com/Project-Holon",
+  "tintColor": "6e99bc",
   "META": {
     "repoName": "Project-Holon",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-project-holon.png"

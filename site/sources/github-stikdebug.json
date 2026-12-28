@@ -2,9 +2,11 @@
   "name": "StikDebug Team",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-stikdebug",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from StikDebug Team, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-stikdebug.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-stikdebug.png",
   "website": "https://github.com/StikDebug",
+  "tintColor": "4b9bd9",
   "META": {
     "repoName": "StikDebug Team",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-stikdebug.png"
@@ -20,7 +22,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.stik.stikdebug\n• iOS 17.4 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nStikDebug is an on-device debugger and developer toolbox for iOS 17.4 and later, built on idevice. It requires LocalDevVPN, and it can't be used natively inside LiveContainer to enable JIT for that same LiveContainer.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://github.com/StikDebug/StikDebug/blob/main/assets/StikDebug.png?raw=true",
       "icon": "https://github.com/StikDebug/StikDebug/blob/main/assets/StikDebug.png?raw=true",
-      "tintColor": "000000",
+      "tintColor": "1ea0cb",
       "versions": [
         {
           "version": "3.4.0",

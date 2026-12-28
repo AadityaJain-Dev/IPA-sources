@@ -2,8 +2,10 @@
   "name": "Unclassified",
   "identifier": "io.github.aadityajain-dev.ipa-sources.unclassified",
   "subtitle": "Mixed Sources",
+  "description": "Apps from Unclassified, mixed Sources: 33 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/unclassified.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/unclassified.png",
+  "tintColor": "3f7d20",
   "META": {
     "repoName": "Unclassified",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/unclassified.png"
@@ -277,7 +279,7 @@
       "localizedDescription": "• Tweaks: WGold\n• Bundle ID: net.whatsapp.WhatsApp\n• iOS 15.5 or later · iPhone, iPad · uses 11 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified WhatsApp build with WGold, adding ghost mode with excluded contacts, hidden status views, ghost forwarding without the forwarded label, and custom app icons. Open WGold from the Profile tab to reach its settings.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipastar/158.png",
       "icon": "https://fastsign.dev/tg-icon/ipastar/158.png",
-      "tintColor": "000000",
+      "tintColor": "b29101",
       "versions": [
         {
           "version": "26.49.74",
@@ -307,7 +309,7 @@
       "localizedDescription": "• Tweaks: Beegram, BeegramNSE\n• Bundle ID: com.burbn.instagram\n• iOS 16.0 or later · iPad, iPhone · uses 9 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInstagram with the Beegram mod, adding anonymous story, message and live viewing, silent DM screenshots, saving deleted and disappearing content, call recording and voice changing. Hold the Home icon or tap the Beegram icon on the Home tab to open its settings.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipastar/157.png",
       "icon": "https://fastsign.dev/tg-icon/ipastar/157.png",
-      "tintColor": "000000",
+      "tintColor": "b19204",
       "versions": [
         {
           "version": "458.0.0",
@@ -337,7 +339,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: tikdog\n• Bundle ID: com.zhiliaoapp.musically\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTikTok is the short video platform for watching, creating and sharing clips, going LIVE and shopping.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipastar/156.png",
       "icon": "https://fastsign.dev/tg-icon/ipastar/156.png",
-      "tintColor": "000000",
+      "tintColor": "f82a52",
       "versions": [
         {
           "version": "48.1.0",

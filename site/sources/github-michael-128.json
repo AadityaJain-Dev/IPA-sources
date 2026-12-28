@@ -2,9 +2,11 @@
   "name": "Michael-128",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-michael-128",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from Michael-128, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-michael-128.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-michael-128.png",
   "website": "https://github.com/Michael-128",
+  "tintColor": "007300",
   "META": {
     "repoName": "Michael-128",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-michael-128.png"

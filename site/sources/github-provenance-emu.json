@@ -2,9 +2,11 @@
   "name": "Provenance-EMU",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-provenance-emu",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from Provenance-EMU, a developer’s own releases: 4 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-provenance-emu.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-provenance-emu.png",
   "website": "https://github.com/Provenance-Emu",
+  "tintColor": "1c71f1",
   "META": {
     "repoName": "Provenance-EMU",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-provenance-emu.png"

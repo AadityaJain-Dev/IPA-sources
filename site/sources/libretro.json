@@ -2,9 +2,11 @@
   "name": "Libretro",
   "identifier": "io.github.aadityajain-dev.ipa-sources.libretro",
   "subtitle": "Website",
+  "description": "Apps from Libretro, a website: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/libretro.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/libretro.png",
   "website": "https://www.libretro.com",
+  "tintColor": "474747",
   "META": {
     "repoName": "Libretro",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/libretro.png"

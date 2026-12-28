@@ -2,9 +2,11 @@
   "name": "getlantern",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-getlantern",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from getlantern, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-getlantern.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-getlantern.png",
   "website": "https://github.com/getlantern",
+  "tintColor": "00a3b8",
   "META": {
     "repoName": "getlantern",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-getlantern.png"
@@ -20,7 +22,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.getlantern.lantern\n• iOS 15.6 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLantern is a nonprofit VPN built to get around censorship and keep your connection private, developed over years of work in heavily restricted networks. Pro subscriptions fund access for people who need it most.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/getlantern/lantern/3a90e59bdfb357ce0861c7395856a627d4b843f7/ios/Runner/Assets.xcassets/AppIcon.appiconset/ItunesArtwork@2x.png",
       "icon": "https://raw.githubusercontent.com/getlantern/lantern/3a90e59bdfb357ce0861c7395856a627d4b843f7/ios/Runner/Assets.xcassets/AppIcon.appiconset/ItunesArtwork@2x.png",
-      "tintColor": "000000",
+      "tintColor": "00a3b8",
       "versions": [
         {
           "version": "11.0.1",

@@ -2,6 +2,7 @@
   "name": "@riftysIPAlibrary",
   "identifier": "io.github.aadityajain-dev.ipa-sources.riftysipalibrary",
   "subtitle": "Telegram channel",
+  "description": "Apps from @riftysIPAlibrary, a Telegram channel: 127 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/riftysipalibrary.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/riftysipalibrary.jpg",
   "website": "https://t.me/riftysIPAlibrary",

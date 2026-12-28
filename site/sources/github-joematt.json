@@ -2,6 +2,7 @@
   "name": "Provenance Emu (JoeMatt)",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-joematt",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from Provenance Emu (JoeMatt), a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-joematt.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-joematt.jpg",
   "website": "https://github.com/JoeMatt",
@@ -24,6 +25,15 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "1798449789",
+          "date": "2026-12-28",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0+1798449789/iFly-1.0.0-1798449789.ipa",
+          "size": 111657873,
+          "minOSVersion": "17.4",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.joemattiello.iFly\n• iOS 17.4 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niFly is a Sega Dreamcast emulator for iOS and Apple TV, supporting MFi, PlayStation, and Xbox controllers along with save states, high-resolution…"
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "1798275649",
           "date": "2026-12-26",
           "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0+1798275649/iFly-1.0.0-1798275649.ipa",
@@ -33,12 +43,12 @@
         }
       ],
       "version": "1.0.0",
-      "versionDate": "2026-12-26",
+      "versionDate": "2026-12-28",
       "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.joemattiello.iFly\n• iOS 17.4 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niFly is a Sega Dreamcast emulator for iOS and Apple TV, supporting MFi, PlayStation, and Xbox controllers along with save states, high-resolution…",
-      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0+1798275649/iFly-1.0.0-1798275649.ipa",
-      "size": 111652734,
+      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0+1798449789/iFly-1.0.0-1798449789.ipa",
+      "size": 111657873,
       "minOSVersion": "17.4",
-      "fullDate": "20261226000000",
+      "fullDate": "20261228000000",
       "type": 1
     }
   ]

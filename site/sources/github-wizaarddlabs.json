@@ -2,9 +2,11 @@
   "name": "aiostreams-ios (wizaarddlabs)",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-wizaarddlabs",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from aiostreams-ios (wizaarddlabs), a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-wizaarddlabs.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-wizaarddlabs.png",
   "website": "https://github.com/wizaarddlabs",
+  "tintColor": "130636",
   "META": {
     "repoName": "aiostreams-ios (wizaarddlabs)",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-wizaarddlabs.png"

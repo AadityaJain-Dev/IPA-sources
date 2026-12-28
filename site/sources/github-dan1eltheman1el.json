@@ -2,9 +2,11 @@
   "name": "DanielTheManiel (Dan1elTheMan1el)",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-dan1eltheman1el",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from DanielTheManiel (Dan1elTheMan1el), a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-dan1eltheman1el.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-dan1eltheman1el.png",
   "website": "https://github.com/Dan1elTheMan1el",
+  "tintColor": "cd73cc",
   "META": {
     "repoName": "DanielTheManiel (Dan1elTheMan1el)",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-dan1eltheman1el.png"

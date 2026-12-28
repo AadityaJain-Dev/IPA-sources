@@ -2,6 +2,7 @@
   "name": "@ipa_dark",
   "identifier": "io.github.aadityajain-dev.ipa-sources.ipa-dark",
   "subtitle": "Telegram channel",
+  "description": "Apps from @ipa_dark, a Telegram channel: 164 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/ipa-dark.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/ipa-dark.jpg",
   "website": "https://t.me/ipa_dark",
@@ -149,7 +150,7 @@
       "localizedDescription": "• Tweaks: SatellaJailed, dark, masterSideloadFix\n• Bundle ID: com.mytonallc.cookingdiary\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCooking Diary is a casual restaurant sim where you cook dishes, serve customers, upgrade kitchen gear and grow your venues through story events. This build adds Satella Jailed to unlock in-app purchases, so tap Buy then Cancel when prompted.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipa-dark/1916.png",
       "icon": "https://fastsign.dev/tg-icon/ipa-dark/1916.png",
-      "tintColor": "000000",
+      "tintColor": "bd896e",
       "versions": [
         {
           "version": "2.60.2",
@@ -179,7 +180,7 @@
       "localizedDescription": "• Tweaks: dark, masterSideloadFix\n• Bundle ID: com.jerkgram.ios\n• iOS 15.0 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nJerkgram is a Telegram client with expanded features, including ghost mode, viewing and saving deleted messages, message edit history, and bypassing protected and disappearing media restrictions. Notifications do not work in this build.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipa-dark/1915.png",
       "icon": "https://fastsign.dev/tg-icon/ipa-dark/1915.png",
-      "tintColor": "000000",
+      "tintColor": "01a0d4",
       "versions": [
         {
           "version": "13.5",
@@ -209,7 +210,7 @@
       "localizedDescription": "• Tweaks: dark, masterSideloadFix\n• Bundle ID: dev.voxel.game\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nVoxel is a native Minecraft Java Edition client for iOS built on Rust with Metal graphics, running without JIT or a jailbreak. It supports two game versions, 26.3 and 1.12.2 (Beta), plus skins, shaders and resource packs from Modrinth, touch controls, gamepad and gyro support, and online play with friends.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipa-dark/1914.png",
       "icon": "https://fastsign.dev/tg-icon/ipa-dark/1914.png",
-      "tintColor": "000000",
+      "tintColor": "0c936f",
       "versions": [
         {
           "version": "0.16.0",
@@ -239,7 +240,7 @@
       "localizedDescription": "• Tweaks: dark, masterSideloadFix\n• Bundle ID: ru.teens.app\n• iOS 10.0 or later · iPhone · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMax is a Russian messaging app that was pulled from the App Store, so this build renames it to Teens and swaps in a different icon for convenience. It needs a developer certificate to install.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/ipa-dark/1913.png",
       "icon": "https://fastsign.dev/tg-icon/ipa-dark/1913.png",
-      "tintColor": "000000",
+      "tintColor": "8f2ee7",
       "versions": [
         {
           "version": "1.0.0",

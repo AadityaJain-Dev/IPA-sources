@@ -2,9 +2,11 @@
   "name": "lotusprey",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-lotusprey",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from lotusprey, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-lotusprey.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-lotusprey.png",
   "website": "https://github.com/lotusprey",
+  "tintColor": "6f564c",
   "META": {
     "repoName": "lotusprey",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-lotusprey.png"

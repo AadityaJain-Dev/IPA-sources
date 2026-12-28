@@ -2,9 +2,11 @@
   "name": "999sian",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-999sian",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from 999sian, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-999sian.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-999sian.png",
   "website": "https://github.com/999sian",
+  "tintColor": "6ea07b",
   "META": {
     "repoName": "999sian",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-999sian.png"

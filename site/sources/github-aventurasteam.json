@@ -2,9 +2,11 @@
   "name": "AventurasTeam",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-aventurasteam",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from AventurasTeam, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-aventurasteam.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-aventurasteam.png",
   "website": "https://github.com/AventurasTeam",
+  "tintColor": "112b4a",
   "META": {
     "repoName": "AventurasTeam",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-aventurasteam.png"

@@ -2,9 +2,11 @@
   "name": "Yattee",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-yattee",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from Yattee, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-yattee.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-yattee.png",
   "website": "https://github.com/yattee",
+  "tintColor": "2c68d4",
   "META": {
     "repoName": "Yattee",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-yattee.png"

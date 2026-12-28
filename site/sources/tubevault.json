@@ -2,6 +2,7 @@
   "name": "TubeVault",
   "identifier": "io.github.aadityajain-dev.ipa-sources.tubevault",
   "subtitle": "Repository",
+  "description": "Apps from TubeVault, a repository: 91 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/tubevault.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/tubevault.png",
   "website": "https://repo.ballermc.com",
@@ -887,7 +888,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.mxfia19.TwitchUnblock\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTwitchUnblock is an open-source Twitch client for iPhone and iPad that lets you watch live streams and VODs at full quality without a subscription, with real chat and picture in picture. Just install it, sign in with Twitch if you want, and watch.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://repo.ballermc.com/tubevault/TwitchUnblock-Icon.png",
       "icon": "https://repo.ballermc.com/tubevault/TwitchUnblock-Icon.png",
-      "tintColor": "000000",
+      "tintColor": "a882e1",
       "versions": [
         {
           "version": "1.7.5",
@@ -1088,7 +1089,7 @@
       "localizedDescription": "• Tweaks: ReturnYouTubeMusicDislikes, VolumeBoostYT, YTMABConfig, YTMusicUltimate\n• Bundle ID: com.google.ios.youtubemusic\n• iOS 17.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified YouTube Music build that adds background playback, audio and cover art downloads, ad removal, SponsorBlock skipping, dislike counts, and volume boosting up to 2000% via an edge swipe. Hidden A/B test flags can also be toggled on or off.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://static.vecteezy.com/system/resources/previews/017/395/384/non_2x/youtube-music-icon-free-png.png",
       "icon": "https://static.vecteezy.com/system/resources/previews/017/395/384/non_2x/youtube-music-icon-free-png.png",
-      "tintColor": "000000",
+      "tintColor": "ff0033",
       "versions": [
         {
           "version": "9.50.2",
@@ -1145,7 +1146,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: ReturnYouTubeMusicDislikes, VolumeBoostYT, YTMABConfig, YTMusicUltimate, YouMusicPiP\n• Bundle ID: com.google.ios.youtubemusic\n• iOS 17.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA patched YouTube Music build that adds background playback, audio and cover art downloads, ad removal, SponsorBlock skipping, dislike counts, native Picture in Picture, and a swipe gesture volume boost up to 2000%. It also lets you toggle YouTube Music's hidden A/B test flags.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://static.vecteezy.com/system/resources/previews/017/395/384/non_2x/youtube-music-icon-free-png.png",
       "icon": "https://static.vecteezy.com/system/resources/previews/017/395/384/non_2x/youtube-music-icon-free-png.png",
-      "tintColor": "000000",
+      "tintColor": "ff0033",
       "versions": [
         {
           "version": "9.50.2",
@@ -1814,7 +1815,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.verback.YTLite\n• iOS 12.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOpaline is a lightweight, native YouTube client for iOS 12 and later, built for ad-free viewing with no tracking and no dependencies.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://github.com/verback2308/Opaline/raw/main/source/logo-dark.png",
       "icon": "https://github.com/verback2308/Opaline/raw/main/source/logo-dark.png",
-      "tintColor": "000000",
+      "tintColor": "ba82b8",
       "versions": [
         {
           "version": "1.12.0",

@@ -2,9 +2,11 @@
   "name": "xiaoguan521",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-xiaoguan521",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from xiaoguan521, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-xiaoguan521.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-xiaoguan521.png",
   "website": "https://github.com/xiaoguan521",
+  "tintColor": "232e37",
   "META": {
     "repoName": "xiaoguan521",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-xiaoguan521.png"

@@ -2,9 +2,11 @@
   "name": "unc0ver",
   "identifier": "io.github.aadityajain-dev.ipa-sources.unc0ver",
   "subtitle": "Website",
+  "description": "Apps from unc0ver, a website: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/unc0ver.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/unc0ver.png",
   "website": "https://unc0ver.dev",
+  "tintColor": "949495",
   "META": {
     "repoName": "unc0ver",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/unc0ver.png"

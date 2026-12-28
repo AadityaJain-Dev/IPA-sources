@@ -2,9 +2,11 @@
   "name": "ramramzz",
   "identifier": "io.github.aadityajain-dev.ipa-sources.ramramzz",
   "subtitle": "Repository",
+  "description": "Apps from ramramzz, a repository: 5 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/ramramzz.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/ramramzz.png",
   "website": "https://github.com/ramramzz/descfsr",
+  "tintColor": "3f7d20",
   "META": {
     "repoName": "ramramzz",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/ramramzz.png"

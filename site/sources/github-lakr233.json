@@ -2,9 +2,11 @@
   "name": "Lakr233",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-lakr233",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from Lakr233, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-lakr233.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-lakr233.png",
   "website": "https://github.com/Lakr233",
+  "tintColor": "79494d",
   "META": {
     "repoName": "Lakr233",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-lakr233.png"

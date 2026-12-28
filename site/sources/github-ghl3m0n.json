@@ -2,9 +2,11 @@
   "name": "ghl3m0n",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-ghl3m0n",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from ghl3m0n, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-ghl3m0n.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-ghl3m0n.png",
   "website": "https://github.com/ghl3m0n",
+  "tintColor": "616ad9",
   "META": {
     "repoName": "ghl3m0n",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-ghl3m0n.png"

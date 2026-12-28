@@ -2,9 +2,11 @@
   "name": "SideStore Connect",
   "identifier": "io.github.aadityajain-dev.ipa-sources.sidestore-connect",
   "subtitle": "Website",
+  "description": "Apps from SideStore Connect, a website: 2 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/sidestore-connect.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/sidestore-connect.png",
   "website": "https://connect.sidestore.io",
+  "tintColor": "374ff2",
   "META": {
     "repoName": "SideStore Connect",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/sidestore-connect.png"

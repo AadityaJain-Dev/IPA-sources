@@ -2,9 +2,11 @@
   "name": "sagarkothari88 (spknetwork)",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-spknetwork",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from sagarkothari88 (spknetwork), a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-spknetwork.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-spknetwork.png",
   "website": "https://github.com/spknetwork",
+  "tintColor": "949494",
   "META": {
     "repoName": "sagarkothari88 (spknetwork)",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-spknetwork.png"

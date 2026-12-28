@@ -2,6 +2,7 @@
   "name": "Madari Media",
   "identifier": "io.github.aadityajain-dev.ipa-sources.madari-media",
   "subtitle": "Website",
+  "description": "Apps from Madari Media, a website: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/madari-media.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/madari-media.jpg",
   "website": "https://madari.media",

@@ -2,6 +2,7 @@
   "name": "@compiledipas",
   "identifier": "io.github.aadityajain-dev.ipa-sources.compiledipas",
   "subtitle": "Telegram channel",
+  "description": "Apps from @compiledipas, a Telegram channel: 2 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/compiledipas.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/compiledipas.jpg",
   "website": "https://t.me/compiledipas",

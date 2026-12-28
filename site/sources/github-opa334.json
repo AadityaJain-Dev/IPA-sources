@@ -2,9 +2,11 @@
   "name": "opa334",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-opa334",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from opa334, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-opa334.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-opa334.png",
   "website": "https://github.com/opa334",
+  "tintColor": "c7855c",
   "META": {
     "repoName": "opa334",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-opa334.png"

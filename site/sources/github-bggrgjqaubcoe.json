@@ -2,9 +2,11 @@
   "name": "bggRGjQaUbCoE",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-bggrgjqaubcoe",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from bggRGjQaUbCoE, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-bggrgjqaubcoe.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-bggrgjqaubcoe.png",
   "website": "https://github.com/bggRGjQaUbCoE",
+  "tintColor": "d65edc",
   "META": {
     "repoName": "bggRGjQaUbCoE",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-bggrgjqaubcoe.png"

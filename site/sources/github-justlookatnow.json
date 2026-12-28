@@ -2,9 +2,11 @@
   "name": "JustLookAtNow",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-justlookatnow",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from JustLookAtNow, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-justlookatnow.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-justlookatnow.png",
   "website": "https://github.com/JustLookAtNow",
+  "tintColor": "c86c6e",
   "META": {
     "repoName": "JustLookAtNow",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-justlookatnow.png"

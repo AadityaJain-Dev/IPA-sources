@@ -2,6 +2,7 @@
   "name": "svanichkin",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-svanichkin",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from svanichkin, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-svanichkin.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-svanichkin.jpg",
   "website": "https://github.com/svanichkin",
@@ -20,7 +21,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: ru.at.say\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSay is a peer-to-peer voice and video calling app that connects devices directly, with no account and no central server. Calls are encrypted end to end.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/svanichkin/say/4f59a714a5de9ded6cd82b6488c62f822c9081c3/mobile/ios/Say/Assets.xcassets/AppIcon.appiconset/icon.png",
       "icon": "https://raw.githubusercontent.com/svanichkin/say/4f59a714a5de9ded6cd82b6488c62f822c9081c3/mobile/ios/Say/Assets.xcassets/AppIcon.appiconset/icon.png",
-      "tintColor": "000000",
+      "tintColor": "c98730",
       "versions": [
         {
           "version": "3.0.8",

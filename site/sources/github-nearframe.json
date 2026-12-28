@@ -2,9 +2,11 @@
   "name": "hugeBlack (NearFrame)",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-nearframe",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from hugeBlack (NearFrame), a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-nearframe.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-nearframe.png",
   "website": "https://github.com/NearFrame",
+  "tintColor": "6f5bdb",
   "META": {
     "repoName": "hugeBlack (NearFrame)",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-nearframe.png"

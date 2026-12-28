@@ -2,9 +2,11 @@
   "name": "j0shua-SYSON",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-j0shua-syson",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from j0shua-SYSON, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-j0shua-syson.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-j0shua-syson.png",
   "website": "https://github.com/j0shua-SYSON",
+  "tintColor": "ba81bb",
   "META": {
     "repoName": "j0shua-SYSON",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-j0shua-syson.png"

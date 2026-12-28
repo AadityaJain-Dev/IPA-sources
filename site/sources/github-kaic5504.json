@@ -2,6 +2,7 @@
   "name": "KaiC",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-kaic5504",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from KaiC, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-kaic5504.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-kaic5504.jpg",
   "website": "https://github.com/KaiC5504",
@@ -20,7 +21,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.kaichuan.bilifast\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBiliFast is an unofficial third-party Bilibili client built from scratch, with an interface that mirrors the official app. It includes a built-in BTR download engine that pulls video from multiple CDN nodes at once for faster playback.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliFast/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliFast/icon.webp",
-      "tintColor": "000000",
+      "tintColor": "4391fc",
       "versions": [
         {
           "version": "1.6.2",

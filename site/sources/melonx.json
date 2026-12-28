@@ -2,9 +2,11 @@
   "name": "MeloNX",
   "identifier": "io.github.aadityajain-dev.ipa-sources.melonx",
   "subtitle": "Website",
+  "description": "Apps from MeloNX, a website: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/melonx.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/melonx.png",
   "website": "https://git.ryujinx.app/projects/MeloNX",
+  "tintColor": "8e4193",
   "META": {
     "repoName": "MeloNX",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/melonx.png"

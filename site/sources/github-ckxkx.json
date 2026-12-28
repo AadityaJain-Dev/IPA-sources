@@ -2,9 +2,11 @@
   "name": "Ckxkx",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-ckxkx",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from Ckxkx, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-ckxkx.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-ckxkx.png",
   "website": "https://github.com/Ckxkx",
+  "tintColor": "ba8b65",
   "META": {
     "repoName": "Ckxkx",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-ckxkx.png"
@@ -20,7 +22,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: dev.huichen.atlas\n• iOS 17.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAccount Atlas keeps track of which websites and apps each of your email addresses and phone numbers are registered with or linked to. It offers a card wallet view, a relationship graph, privacy masking, and optional end-to-end encrypted sync, with data stored only on your device by default.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AccountAtlas/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AccountAtlas/icon.webp",
-      "tintColor": "000000",
+      "tintColor": "1c1c1c",
       "versions": [
         {
           "version": "3.0.1",

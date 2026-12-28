@@ -2,9 +2,11 @@
   "name": "squairdev",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-squairdev",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from squairdev, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-squairdev.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-squairdev.png",
   "website": "https://github.com/squairdev",
+  "tintColor": "1c74ee",
   "META": {
     "repoName": "squairdev",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-squairdev.png"
@@ -20,7 +22,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: xyz.squair.Flake\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUses hotd0g, an iOS exploit that can read and change other apps' files.\n\nFlake lets you set custom wallpapers on iOS 17 through 27.3 without a jailbreak.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/squairdev/Flake/4f4ae1932ca8ed95525ba6598f7381629e3adf52/Flake.png",
       "icon": "https://raw.githubusercontent.com/squairdev/Flake/4f4ae1932ca8ed95525ba6598f7381629e3adf52/Flake.png",
-      "tintColor": "000000",
+      "tintColor": "a64ed5",
       "versions": [
         {
           "version": "1.2.5",

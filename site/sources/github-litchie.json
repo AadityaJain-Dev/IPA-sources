@@ -2,9 +2,11 @@
   "name": "litchie",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-litchie",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from litchie, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-litchie.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-litchie.png",
   "website": "https://github.com/litchie",
+  "tintColor": "00134d",
   "META": {
     "repoName": "litchie",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-litchie.png"

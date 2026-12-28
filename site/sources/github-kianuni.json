@@ -2,9 +2,11 @@
   "name": "Kianuni",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-kianuni",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from Kianuni, a developer’s own releases: 3 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-kianuni.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-kianuni.png",
   "website": "https://github.com/Kianuni",
+  "tintColor": "2f4f4c",
   "META": {
     "repoName": "Kianuni",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-kianuni.png"

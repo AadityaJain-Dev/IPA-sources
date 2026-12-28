@@ -2,9 +2,11 @@
   "name": "osy (utmapp)",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-utmapp",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from osy (utmapp), a developer’s own releases: 5 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-utmapp.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-utmapp.png",
   "website": "https://github.com/utmapp",
+  "tintColor": "060eb1",
   "META": {
     "repoName": "osy (utmapp)",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-utmapp.png"

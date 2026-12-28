@@ -2,6 +2,7 @@
   "name": "picguard",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-picguard",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from picguard, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-picguard.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-picguard.jpg",
   "website": "https://github.com/picguard",
@@ -20,7 +21,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.kjxbyz.picguard\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPicGuard adds watermarks and signatures to your pictures, letting you stamp text or a signature onto photos before sharing them. This build keeps things simple with no extra tweaks or modifications.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/picguard/picguard/2a228ac510d83155b16035f19d6d1bdf1db7f653/ios/Runner/Assets.xcassets/AppIcon-pro.appiconset/1024.png",
       "icon": "https://raw.githubusercontent.com/picguard/picguard/2a228ac510d83155b16035f19d6d1bdf1db7f653/ios/Runner/Assets.xcassets/AppIcon-pro.appiconset/1024.png",
-      "tintColor": "000000",
+      "tintColor": "2290d0",
       "versions": [
         {
           "version": "6.0.1",

@@ -2,9 +2,11 @@
   "name": "garfiec",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-garfiec",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from garfiec, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-garfiec.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-garfiec.png",
   "website": "https://github.com/garfiec",
+  "tintColor": "54a389",
   "META": {
     "repoName": "garfiec",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-garfiec.png"

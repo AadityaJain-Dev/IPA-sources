@@ -2,9 +2,11 @@
   "name": "nathanialf",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-nathanialf",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from nathanialf, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-nathanialf.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-nathanialf.png",
   "website": "https://github.com/nathanialf",
+  "tintColor": "00ab57",
   "META": {
     "repoName": "nathanialf",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-nathanialf.png"

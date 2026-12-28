@@ -2,9 +2,11 @@
   "name": "Christian Selig (Balackburn)",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-balackburn",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from Christian Selig (Balackburn), a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-balackburn.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-balackburn.png",
   "website": "https://github.com/Balackburn",
+  "tintColor": "52a747",
   "META": {
     "repoName": "Christian Selig (Balackburn)",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-balackburn.png"

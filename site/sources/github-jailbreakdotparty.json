@@ -2,9 +2,11 @@
   "name": "jailbreakdotparty",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-jailbreakdotparty",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from jailbreakdotparty, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-jailbreakdotparty.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-jailbreakdotparty.png",
   "website": "https://github.com/jailbreakdotparty",
+  "tintColor": "2770e7",
   "META": {
     "repoName": "jailbreakdotparty",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-jailbreakdotparty.png"

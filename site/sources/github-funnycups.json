@@ -2,9 +2,11 @@
   "name": "funnycups",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-funnycups",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from funnycups, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-funnycups.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-funnycups.png",
   "website": "https://github.com/funnycups",
+  "tintColor": "334879",
   "META": {
     "repoName": "funnycups",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-funnycups.png"

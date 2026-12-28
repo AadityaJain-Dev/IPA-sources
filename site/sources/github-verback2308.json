@@ -2,6 +2,7 @@
   "name": "verback2308",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-verback2308",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from verback2308, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-verback2308.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-verback2308.jpg",
   "website": "https://github.com/verback2308",
@@ -20,7 +21,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.verback.YTLite\n• iOS 12.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA lightweight YouTube client with SponsorBlock, Return YouTube Dislike, and playback up to 1080p. It strips ads and tracking, and runs with no dependencies.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Opaline/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Opaline/icon.webp",
-      "tintColor": "000000",
+      "tintColor": "ba82b8",
       "versions": [
         {
           "version": "1.13.0",

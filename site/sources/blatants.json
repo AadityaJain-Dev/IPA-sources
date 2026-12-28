@@ -2,6 +2,7 @@
   "name": "@blatants",
   "identifier": "io.github.aadityajain-dev.ipa-sources.blatants",
   "subtitle": "Telegram channel",
+  "description": "Apps from @blatants, a Telegram channel: 30 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/blatants.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/blatants.jpg",
   "website": "https://t.me/blatants",
@@ -227,7 +228,7 @@
       "localizedDescription": "• Tweaks: MDWidgets, blatantsPatch\n• Bundle ID: tech.miidii.MDBlank\n• iOS 17.0 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMD Widgets lets you design live wallpapers and custom widgets that blend with your home and lock screen. This patched build unlocks the Pro features, so the paid customization options are available without a purchase.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/blatants/14277.png",
       "icon": "https://fastsign.dev/tg-icon/blatants/14277.png",
-      "tintColor": "000000",
+      "tintColor": "5c98dd",
       "versions": [
         {
           "version": "4.4.5",
@@ -257,7 +258,7 @@
       "localizedDescription": "⚠ Not made for iPhone\n• Tweaks: LightroomiPad, blatantsPatch\n• Bundle ID: com.adobe.lrmobile\n• iOS 18.0 or later · iPad · uses 6 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAdobe Lightroom is a photo and video editor for adjusting, retouching, and organizing your shots. This iPad build has the subscription unlocked, so just log in and restart the app to activate premium features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/blatants/14238.png",
       "icon": "https://fastsign.dev/tg-icon/blatants/14238.png",
-      "tintColor": "000000",
+      "tintColor": "001e36",
       "versions": [
         {
           "version": "12.1.2",
@@ -305,7 +306,7 @@
       "localizedDescription": "• Tweaks: WallpapersCentral, blatantsPatch\n• Bundle ID: com.ispazio.Wallpapers-Central\n• iOS 18.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWallpapers Central is a wallpaper and ringtone app offering standard, Live, Depth Effect, and 3D Spatial Scene wallpapers. This build unlocks the premium subscription features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/blatants/14222.png",
       "icon": "https://fastsign.dev/tg-icon/blatants/14222.png",
-      "tintColor": "000000",
+      "tintColor": "d77e4b",
       "versions": [
         {
           "version": "2.8.8",
@@ -353,7 +354,7 @@
       "localizedDescription": "⚠ Source says: TrollStore/Jailbreak only\n• Tweaks: AutoRcSideload, blatantsPatch\n• Bundle ID: com.lake.coloring\n• iOS 18.0 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLake is a coloring book app with hand-drawn illustrations from independent artists, made for relaxing and creative sessions on iPhone and iPad. This build unlocks the subscription, and it requires TrollStore or a jailbreak to install.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/blatants/14225.png",
       "icon": "https://fastsign.dev/tg-icon/blatants/14225.png",
-      "tintColor": "000000",
+      "tintColor": "2947bd",
       "versions": [
         {
           "version": "5.1.1",
@@ -392,7 +393,7 @@
       "localizedDescription": "• Tweaks: LightroomMobile, blatantsPatch\n• Bundle ID: com.adobe.lrmobilephone\n• iOS 18.0 or later · iPhone · uses 6 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAdobe Lightroom is a photo and video editor with AI-powered tools for adjusting color, light, and detail in your shots. This build has the premium subscription unlocked, so just sign in and restart the app to activate it.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/blatants/14178.png",
       "icon": "https://fastsign.dev/tg-icon/blatants/14178.png",
-      "tintColor": "000000",
+      "tintColor": "001e36",
       "versions": [
         {
           "version": "12.1.0",
@@ -512,7 +513,7 @@
       "localizedDescription": "• Tweaks: Facetune, blatantsPatch\n• Bundle ID: com.lightricks.Facetune2\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFacetune is a photo editor for retouching selfies and portraits, with tools for smoothing skin, reshaping features, and applying filters. This patched build unlocks the premium subscription features.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/blatants/14129.png",
       "icon": "https://fastsign.dev/tg-icon/blatants/14129.png",
-      "tintColor": "000000",
+      "tintColor": "14a0ce",
       "versions": [
         {
           "version": "26.42",
@@ -842,7 +843,7 @@
       "localizedDescription": "• Tweaks: WidgySideload, blatantsPatch\n• Bundle ID: com.woodsign.Widgy\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWidgy lets you build custom widgets for your Home Screen, Lock Screen and Apple Watch. This build unlocks the Pro features, but it needs a paid certificate with App Groups configured to work properly.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/blatants/12296.png",
       "icon": "https://fastsign.dev/tg-icon/blatants/12296.png",
-      "tintColor": "000000",
+      "tintColor": "00a979",
       "versions": [
         {
           "version": "27.0.1",

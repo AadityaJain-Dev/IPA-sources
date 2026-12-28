@@ -2,9 +2,11 @@
   "name": "openAnimeFlow",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-openanimeflow",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from openAnimeFlow, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-openanimeflow.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-openanimeflow.png",
   "website": "https://github.com/openAnimeFlow",
+  "tintColor": "5698e1",
   "META": {
     "repoName": "openAnimeFlow",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-openanimeflow.png"

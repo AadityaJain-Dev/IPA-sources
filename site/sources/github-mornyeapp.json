@@ -2,9 +2,11 @@
   "name": "zarzet (mornyeapp)",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-mornyeapp",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from zarzet (mornyeapp), a developer’s own releases: 0 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-mornyeapp.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-mornyeapp.png",
   "website": "https://github.com/mornyeapp",
+  "tintColor": "1e4e4f",
   "META": {
     "repoName": "zarzet (mornyeapp)",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-mornyeapp.png"

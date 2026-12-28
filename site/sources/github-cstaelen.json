@@ -2,9 +2,11 @@
   "name": "cstaelen",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-cstaelen",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from cstaelen, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-cstaelen.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-cstaelen.png",
   "website": "https://github.com/cstaelen",
+  "tintColor": "2c4656",
   "META": {
     "repoName": "cstaelen",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-cstaelen.png"

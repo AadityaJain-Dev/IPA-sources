@@ -2,9 +2,11 @@
   "name": "Riley & Shane (altstoreio)",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-altstoreio",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from Riley & Shane (altstoreio), a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-altstoreio.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-altstoreio.png",
   "website": "https://github.com/altstoreio",
+  "tintColor": "679e9b",
   "META": {
     "repoName": "Riley & Shane (altstoreio)",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-altstoreio.png"

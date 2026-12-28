@@ -2,9 +2,11 @@
   "name": "OwnGoal Studio",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-owngoal-dev",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from OwnGoal Studio, a developer’s own releases: 2 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-owngoal-dev.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-owngoal-dev.png",
   "website": "https://github.com/owngoal-dev",
+  "tintColor": "949494",
   "META": {
     "repoName": "OwnGoal Studio",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-owngoal-dev.png"

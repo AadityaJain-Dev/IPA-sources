@@ -2,6 +2,7 @@
   "name": "scholars lounge",
   "identifier": "io.github.aadityajain-dev.ipa-sources.scholars-lounge",
   "subtitle": "Telegram channel",
+  "description": "Apps from scholars lounge, a Telegram channel: 31 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/scholars-lounge.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/scholars-lounge.jpg",
   "website": "https://t.me/thescholarslounge",
@@ -362,7 +363,7 @@
       "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: DontEatMyContent, LowContrastMode, VolumeBoostYT, YTABConfig, YTHoldForSpeed, YTLite, YTVideoOverlay, YTweaks, YouChooseQuality, YouGetCaption, YouGroupSettings, YouPiP, YouQuality, YouTubeDislikesReturn, YouTubeNativeShare\n• Bundle ID: com.google.ios.youtube\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified YouTube build bundling YTLite with tweaks for Picture in Picture, dislike counts, caption copying, swipe volume boost, automatic quality selection, and a cleaner share sheet. It also keeps videos clear of the notch or Dynamic Island and adds a Safari extension for opening links in YouTube.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/92077.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/92077.png",
-      "tintColor": "000000",
+      "tintColor": "ff0033",
       "versions": [
         {
           "version": "21.50.4",
@@ -401,7 +402,7 @@
       "localizedDescription": "• Tweaks: MoesReddit\n• Bundle ID: com.reddit.Reddit\n• iOS 16.0 or later · iPhone, iPad · uses 8 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRedditFilter adds feed filters to Reddit, letting you hide promoted and recommended posts, NSFW content, spoilers, and AI boxes, plus block keywords and subreddits. Open its settings by pressing and holding anywhere with three fingers for a couple of seconds.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/92003.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/92003.png",
-      "tintColor": "000000",
+      "tintColor": "ff4500",
       "versions": [
         {
           "version": "2026.50.0",
@@ -440,7 +441,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.mxfia19.TwitchUnblock\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTwitchUnblock is an open-source Twitch client for watching live streams and VODs at full quality without a subscription. This build adds a Liquid Glass look, which you enable by tapping your profile picture, then General, and toggling Liquid Glass on.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://fastsign.dev/tg-icon/scholars-lounge/91506.png",
       "icon": "https://fastsign.dev/tg-icon/scholars-lounge/91506.png",
-      "tintColor": "000000",
+      "tintColor": "a882e1",
       "versions": [
         {
           "version": "1.7.4",

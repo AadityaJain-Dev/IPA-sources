@@ -2,6 +2,7 @@
   "name": "Kosthi",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-kosthi",
   "subtitle": "Developer’s own releases",
+  "description": "Apps from Kosthi, a developer’s own releases: 0 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-kosthi.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-kosthi.jpg",
   "website": "https://github.com/kosthi",
