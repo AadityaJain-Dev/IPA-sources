@@ -77,7 +77,7 @@ function parse(text) {
 }
 
 /** The address a request for the URL goes to: the fragment is never sent. */
-function requestURL(value) {
+export function requestURL(value) {
   const url = new URL(value);
   url.hash = '';
   return url.href;

@@ -66,7 +66,7 @@ The listed **Entries** go to cleaning, classification and grouping first, in `re
     - When that name doesn't look like the owner (neither holds the first four letters of the other, ignoring case, accents and punctuation), the owner is added in brackets: "osy (utmapp)". Some `developerName` values name the maker of the original app, not whoever publishes the build ("ByteDance" on a TikTok tweak by `raulsaeed`), and the owner shows who really does.
     - When two **Developer Sources** still end up with the same name, the owner is added to each name that doesn't already hold it.
   - `kind`: `developer`; `website` `https://github.com/<owner>`; the icon is a copy of the owner's GitHub avatar (see *Source icons*)
-  - a rule in `sources.json` always wins, so a hand-written rule can move an owner's repository into a named **Source**
+  - a rule in `sources.json` always wins. **Never move published Entries**: **Entries** already in a published **Source** stay there, so a rule is not added to move them into a named **Source**; a better name for an existing **Source** is a display-name change, never a new slug
   - an owner whose repositories appear in the `github` rules of exactly one **Source** goes to that **Source**, not to a **Developer Source** (`quarksources`' PPSSPP joins Quantum Source). An owner shared by two **Sources** (Randomblock1) gets a **Developer Source**.
   - a **Developer Source** listed in the previous `index.json` is written again even when it has no **Entries** left, so a published **Source File** never vanishes
   - On 2026-12-22 this took 239 of 273 unmatched **Entries**, from 190 owners (163 with a single **Entry**). The text of `developerName` was not used as the key, because one owner's **Entries** spell it several ways (LiveContainer: "LiveContainer Team", "LiveContainer", "khanhduytran0"…).
@@ -107,7 +107,7 @@ Contributors add an AltStore-format feed with one line in **`feeds.json`** on `m
 
 `suggestSlug(name)` makes a slug from a feed's `name`: accents folded, apostrophes dropped, other characters turned into dashes, then cut at a dash to 40 characters ("Blatant's IPA Library" → `blatants-ipa-library`). It gives nothing when no slug passing the rules is left. `duplicateIdentifiers` finds the feeds whose AltStore `identifier` repeats an earlier one in slug order, for when the feeds are read.
 
-The other rules need the feed itself or the published files, so `source:check` will check them ([.scratch/contributing](../.scratch/contributing/spec.md), not built yet): that the slug was made from the feed's `name`; that a slug shared with `sources.json` really is that **Source**; that its `identifier` is not already listed; and that no published slug was renamed.
+The other rules need the feed itself or the published files, so `source:check` checks them (see *source:check* under *Contributing*).
 
 ## Wanted Lists
 
@@ -136,6 +136,28 @@ Anyone may contribute through GitHub issues and pull requests, under the reposit
 Two guides say how: [CONTRIBUTING.md](../CONTRIBUTING.md) for people and [CONTRIBUTING-AGENTS.md](../CONTRIBUTING-AGENTS.md) for AI agents working for a contributor. They describe only what is built, so a change to what a contributor can do updates them.
 
 The issue forms in `.github/ISSUE_TEMPLATE/` (blank issues are off) are **Add a feed**, **Wanted Source**, **Fix a Source**, **Remove my Source**, **Bug report** and **Feature request**. A private feed's URL goes in none of them: its owner emails it to the maintainer. `.github/pull_request_template.md` is the checklist for a pull request.
+
+### source:check
+
+`npm run source:check -- <feed URL> [--slug <slug>]` (`scripts/check-source.js`, `src/source-check.js`) checks one feed before it is added, and prints a Markdown report to paste into the pull request. Exit code 1 on any failure. A network failure is reported as one, never as a pass.
+
+It reads only public data and writes nothing: the **Aggregate Repo**, the feed, `baseURL`'s `index.json` and every **Source File** it lists, the other public feeds in `feeds.json` (for their `identifier`, which only the feed says) and up to 3 IPAs. It never opens `.cache/`, `_state/`, the **Backend** or a token. Requests go one at a time, `ipaReads.delayMs` apart, with a 15 s timeout (120 s for the **Aggregate Repo**), the bot User-Agent and HTTPS only; a host that answers 403, 429 or 503 is not asked again. The feed is untrusted: its text is escaped and cut to one line in the report.
+
+A line in `feeds.json` with the same slug and URL is the one being added, not a duplicate. Fails:
+
+- the URL is not HTTPS, is the **Aggregate Repo**'s, or is listed under another slug
+- the `identifier` is that of another listed public feed (a private one cannot be compared, and one that cannot be read is a warning)
+- the host's `robots.txt` disallows the feed; it is a web page (a bot check, login or landing page); it does not parse (`parseFeed`), or has no version with an HTTPS `downloadURL`
+- the slug breaks a slug rule (`checkSlug`), or belongs to a private feed
+- the slug is in `sources.json`, and no **Entry**'s **Download Origin** matches that **Source**, or more match another one
+- more than half of the **Entries** are of another named **Source** (published there, or by its **Download Origin**): that one keeps its slug
+- none of the IPAs tried (the first 3 URLs, one `bytes=0-3` request each) starts like a zip
+
+Without `--slug` it suggests one from the feed's `name`, or names the existing slug when most **Entries** are of one **Source**. A slug unlike the name is only a warning. Apps the build's own validation would drop before their IPAs are read are listed as warnings.
+
+The report counts where the **Entries** land, per **Source**: those in a published **Source File** stay there; a new one goes where the **Aggregate Repo**'s copy of it goes, else by **Download Origin**, else to the feed's slug. Every download URL in no published **Source File** (compared by **Facts key**) is unread; over 1,000 means the feed needs a seed.
+
+`--changed <file>` takes `feeds.json` as it was before a change and checks each added or changed public line under its own slug; a `"private"` line is skipped with a note. `test.yml` uses it.
 
 ## Trust Levels
 
@@ -657,7 +679,7 @@ A state folder that is a git clone is kept in step with its remote by `backend.j
 
 - Trigger: `pull_request` to `main`, from a fork too. Never `pull_request_target`, which would run a contributor's code with rights to this repository.
 - `permissions: contents: read`, no secrets, and the checkout keeps no token (`persist-credentials: false`).
-- Steps: check out the pull request; set up Node from `.nvmrc`; `npm ci`; `npm run test:all`.
+- Steps: check out the pull request; set up Node from `.nvmrc`; `npm ci`; `npm run test:all`; then `npm run source:check -- --changed` against the base branch's `feeds.json` (the checkout fetches two commits for it), with the report in the step summary. No feed URL or slug goes into a shell command: the script reads them from the files.
 
 ## Workflow (`.github/workflows/token-monitor.yml`)
 
@@ -689,6 +711,7 @@ Watches the `<token>` in `fastsign.dev/d/<token>/<handle>/<file>` links, which c
 - `seed-download`: no options
 - `seed` (without `--no-download`), `seed-upload` and `seed-download` need `BACKEND_REPO`, and take an optional `BACKEND_DIR` (see *Local seed run*)
 - `state-push`: `--state <dir>` (required), a state folder that is a git clone; `--message <text>` (default `Update state`). Commits the changed state files and pushes them (see *State folder sync*). Prints `State pushed.` or `Nothing to push.`; exit 1 when it cannot push.
+- `source:check` (`npm run source:check`, its own script): see *source:check* under *Contributing*
 - `token-check`: `--log-dir <dir>` (required), the folder holding `token-log.jsonl`. Prints one line: `unchanged since <date>`, or `changed: <old> -> <new> after <n> min; old token answered <status>` (`changed: none -> <token>` on the first run; `old token answered no response` when the old-token request failed). Exit 0 for every outcome, including a failed old-token check; exit 1 when the current token cannot be read or `--log-dir` is missing.
 
 ## Config (`config.json` on `main`)

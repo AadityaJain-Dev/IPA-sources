@@ -17,11 +17,8 @@
 - [ ] No new npm package, or why it is needed:
 - [ ] For a behaviour change: `docs/design.md` is updated
 
-For a feed, paste the feed URL and its `name` and `identifier`:
+For a feed, paste the report of `npm run source:check -- <feed URL> --slug <slug>`:
 
-- Feed URL:
-- `name`:
-- `identifier`:
 
 Breaking for users: none
 

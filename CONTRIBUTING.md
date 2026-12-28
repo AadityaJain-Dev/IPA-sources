@@ -35,6 +35,14 @@ Add one line to [`feeds.json`](feeds.json), `"<slug>": "<feed URL>"`, keeping th
 - if the **Source** is already published here, use its existing slug; otherwise one that no **Source** has
 - the maintainer may change it in review
 
+Check the feed first:
+
+```sh
+npm run source:check -- <feed URL> --slug <slug>
+```
+
+Leave out `--slug` to have one suggested. It reads the feed and what is published here, changes nothing, and prints a report: paste it into the pull request. It says where your **Entries** would land, and whether the feed has so many unread IPAs (over 1,000) that the maintainer has to read them first. GitHub runs the same check on the line you add. The full list is under [source:check](docs/design.md#sourcecheck).
+
 `npm test` checks the line. The full rules are under [Feeds](docs/design.md#feeds) in the design record.
 
 **The feed** is refused only for technical or malware reasons: a download that needs a login, a CAPTCHA or a link shortener; plain HTTP; a `robots.txt` that disallows us; a feed that does not parse; confirmed malware reports. Tweaked and decrypted apps are not refused for that alone. The maintainer may refuse anything else, and says why. The same feed is listed only once.
@@ -108,7 +116,7 @@ Read these first: the [glossary](GLOSSARY.md), and use its words; the [design re
 
 ## Pull requests
 
-Work on a fork and a branch. A pull request does one of three things: **adds a feed**, **adds to a Wanted List**, or **changes code** (documentation included). The template lists what to check. GitHub then runs `npm test` on it. The maintainer reviews it, may change a slug, and merges.
+Work on a fork and a branch. A pull request does one of three things: **adds a feed**, **adds to a Wanted List**, or **changes code** (documentation included). The template lists what to check. GitHub then runs the tests on it, and `source:check` on an added or changed feed line. The maintainer reviews it, may change a slug, and merges.
 
 ## License
 
