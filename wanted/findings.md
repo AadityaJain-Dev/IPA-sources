@@ -2,7 +2,7 @@
 
 Notes on the entries in the three Wanted Lists next to this file. The lists hold names only and this repository never fetches them; this file says why each entry is there and what was seen when it was looked at. Nothing here is read by code, and a test checks only that the lists stay well-formed.
 
-Sources of the facts: [docs/other-sources.md](../docs/other-sources.md) (checked 2026-12-22 against `https://fastsign.dev/repo.json`) and the [website-bridge spec](../.scratch/website-bridge/spec.md) (front pages and `robots.txt` fetched once on 2026-12-22). Websites are written with `(dot)`, as in `websites.json`, so nothing here is a working link.
+Sources of the facts: a one-off survey of the FMHY list (checked 2026-12-22 against `https://fastsign.dev/repo.json`) and the [website-bridge spec](../.scratch/website-bridge/spec.md) (front pages and `robots.txt` fetched once on 2026-12-22). Websites are written with `(dot)`, as in `websites.json`, so nothing here is a working link.
 
 Being on a list is not an approval. An entry sits here because it has no feed this repository can read. The out-of-scope websites are listed so that nobody has to find them again, and so a **Bridge** builder can see why each one is hard.
 

@@ -8,7 +8,7 @@ Ideas agreed with the maintainer on 2026-12-27. The page layouts are not designe
 
 ## Goal
 
-Use what the [IPA re-read](../ipa-reread/spec.md) collects, and what we already have, to help people find apps and understand what they install:
+Use what the IPA re-read collects, and what we already have, to help people find apps and understand what they install:
 - a page per app
 - search, including by App Store link
 - a tweak stats page with a page per tweak
@@ -25,7 +25,7 @@ Use what the [IPA re-read](../ipa-reread/spec.md) collects, and what we already 
   - tweak files and feature lists
   - extension types
   - three build dates
-- The data that took effort to collect is private ([private-state](../private-state/spec.md)). Pages show a curated view of it.
+- The data that took effort to collect is private (private-state). Pages show a curated view of it.
 
 ## Decisions (with reasons)
 
@@ -39,7 +39,7 @@ Use what the [IPA re-read](../ipa-reread/spec.md) collects, and what we already 
   - **Source** figures
 
   Pages never read `_state` directly.
-- **App pages** (`/apps/<real bundle ID>/`): every **Source** and **Variant** carrying the app, versions, minimum iOS, tweaks and features. App Store name, developer, genre (the full genre, from [source-categories](../source-categories/spec.md)) and icon where known.
+- **App pages** (`/apps/<real bundle ID>/`): every **Source** and **Variant** carrying the app, versions, minimum iOS, tweaks and features. App Store name, developer, genre (the full genre, from source-categories) and icon where known.
 - **Search:**
   - by name or bundle ID (official or real)
   - by a pasted App Store link (`apps.apple.com/…/id878783582` → `itemId`), or the bare number
@@ -58,19 +58,19 @@ Use what the [IPA re-read](../ipa-reread/spec.md) collects, and what we already 
   - damaged builds
   - how often the JSON was corrected by the IPA
   - age of the newest build: the newest **Entry** date
-- **"What's new" feed:** one site-wide static Atom file, `feed.xml`, of new **Variants** and versions, built from first-seen dates ([entry-archive](../entry-archive/spec.md) and the archived facts records from [private-state](../private-state/spec.md) step 07).
-- **Dates.** The re-read's three dates (`packedAt`, `lastModified`, `versionDate`) feed "newer version in Source X" on app pages, and tweak trends. "Not updated since" ([contributing](../contributing/spec.md) step 06) does not use them: it uses the last day the feed could still be read, the newest across a **Source**'s feeds (roadmap decision 8).
+- **"What's new" feed:** one site-wide static Atom file, `feed.xml`, of new **Variants** and versions, built from first-seen dates (entry-archive and the archived facts records from private-state step 07).
+- **Dates.** The re-read's three dates (`packedAt`, `lastModified`, `versionDate`) feed "newer version in Source X" on app pages, and tweak trends. "Not updated since" (contributing step 06) does not use them: it uses the last day the feed could still be read, the newest across a **Source**'s feeds (roadmap decision 8).
 - **Later:** a filter for GitHub **Sources** on the index page (the maintainer wants it; decision 23).
 
 ## Non-goals
 
 - No accounts, comments or user input.
-- No change to Source Files (categories are [source-categories](../source-categories/spec.md)).
+- No change to Source Files (categories are source-categories).
 
 ## Risks
 
 - **Worker file-count limit:** about 3,400 app pages, plus icons, tweak and developer pages, may pass 10k files. Step 08 checks it on every build.
-- **Thin data before the re-read:** pages built earlier show what the facts store has today. The steps are built on fixtures and filled in after [ipa-reread](../ipa-reread/spec.md) step 17.
+- **Thin data before the re-read:** pages built earlier show what the facts store has today. The steps are built on fixtures and filled in after ipa-reread step 17.
 - **Scraping:** whatever a page shows can be collected. Accepted: the private store is what's protected.
 
 ## Steps

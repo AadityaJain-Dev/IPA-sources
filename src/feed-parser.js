@@ -1,4 +1,4 @@
-// Turning the text of one AltStore-format feed into Entries (.scratch/feed-collector/spec.md "Reading a feed").
+// Turning the text of one AltStore-format feed into Entries (docs/design.md "Code and tests").
 // A feed is third-party, untrusted data: only known fields are copied, with checked types and capped sizes, so nothing
 // later in the build meets an unexpected value.
 

@@ -2,7 +2,7 @@
 
 Status: ready-for-agent
 
-Written 2026-12-22 (from own-collection part 4). Rewritten after triage on 2026-12-27. Part of the [roadmap](../roadmap.md); its *Triage decisions* win over this spec. Vocabulary: [GLOSSARY.md](../../GLOSSARY.md), plus **Upstream**, **Collector**, **Bridge**, **Wanted List** and **Backend** as the roadmap defines them.
+Written 2026-12-22 (from own-collection part 4). Rewritten after triage on 2026-12-27. Part of the [roadmap](../roadmap.md); its *Decisions* win over this spec. Vocabulary: [GLOSSARY.md](../../GLOSSARY.md), plus **Upstream**, **Collector**, **Bridge**, **Wanted List** and **Backend** as the roadmap defines them.
 
 ## Goal
 
@@ -17,7 +17,7 @@ If the **Aggregate Repo** disappears, changes format or blocks us, every **Sourc
 ## What is true today
 
 - The only input is the **Aggregate Repo**. Its failure stops publishing. `config.json` has no `input` key, and `validateConfig` would ignore one.
-- The [entry-archive](../entry-archive/spec.md) keeps every **Entry** published until its IPA is `unreadable`, so a lost input loses no published build.
+- The entry-archive keeps every **Entry** published until its IPA is `unreadable`, so a lost input loses no published build.
 
 ## Design
 

@@ -3,7 +3,7 @@
 Status: needs-triage
 Blocked by: 01, the website redesign (website-framework and website-features, on hold)
 
-Spec: [../spec.md](../spec.md)
+Spec: ../spec.md
 
 On hold (2026-12-27): the website stays as it is until the IPA re-read and the move to the **Backend** are done; then it is redesigned. See roadmap decision 23. This step will target whatever page the redesign produces. Do not build it out until then.
 

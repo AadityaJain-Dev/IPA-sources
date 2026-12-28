@@ -2,7 +2,7 @@
 
 Status: ready-for-agent
 
-Written 2026-12-22 (from direct-sources part 2 and own-collection part 2, which designed the same **Collector** twice, and from the Bridge decisions). Rewritten after triage on 2026-12-27. Part of the [roadmap](../roadmap.md); its *Triage decisions* win over this spec. Vocabulary: [GLOSSARY.md](../../GLOSSARY.md), plus **Upstream**, **Collector**, **Bridge**, **Wanted List** and **Backend** as the roadmap defines them. Facts: [docs/other-sources.md](../../docs/other-sources.md) and [docs/aggregate-repo.md](../../docs/aggregate-repo.md).
+Written 2026-12-22 (from direct-sources part 2 and own-collection part 2, which designed the same **Collector** twice, and from the Bridge decisions). Rewritten after triage on 2026-12-27. Part of the [roadmap](../roadmap.md); its *Decisions* win over this spec. Vocabulary: [GLOSSARY.md](../../GLOSSARY.md). Facts: [docs/aggregate-repo.md](../../docs/aggregate-repo.md).
 
 ## Goal
 
@@ -67,7 +67,7 @@ Private feeds are read from `bridges.json` in the **Backend**.
 
   Each goes under its existing `sources.json` slug, or a new slug that follows the slug rules.
 - **The rest of the homepage list** follows in batches (step 05), each URL final (redirects resolved once).
-- **Contributed feeds** arrive through pull requests to `feeds.json` ([contributing](../contributing/spec.md)).
+- **Contributed feeds** arrive through pull requests to `feeds.json` (contributing).
 - If a batch brings more than 1,000 IPA URLs the facts store has never read, its first read is the maintainer's local seed run (`npm run seed`), not Actions (contributing's decision 15).
 
 ## Non-goals
@@ -89,7 +89,7 @@ Private feeds are read from `bridges.json` in the **Backend**.
 | --- | --- | --- | --- |
 | 01 | Parse both feed shapes into Entries | nothing | done 2026-12-27 ([closed](../closed.md)) |
 | 02 | The Feed Collector | 01, collect-step/05, collect-step/06 | done 2026-12-28 |
-| 03 | [Measure, then add the four feeds with gaps](issues/03-gap-feeds.md) | 02 | ready-for-agent |
+| 03 | Measure, then add the four feeds with gaps | 02 | ready-for-agent |
 | 04 | [Private feeds from the Backend's bridges.json](issues/04-private-feeds.md) | 02, private-state/04 | ready-for-agent |
 | 05 | [Add the rest of the Aggregate Repo's feeds](issues/05-all-aggregate-feeds.md) | 03 | ready-for-agent |
 

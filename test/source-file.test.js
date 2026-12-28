@@ -358,7 +358,7 @@ test('a Source File’s description and tint are validated', () => {
   assert.deepEqual(validateSourceFile({ description: 'd', tintColor: 'ff0f8a7e' }), ['bad tintColor']);
 });
 
-// ---- category (.scratch/source-categories) ----------------------------------
+// ---- category ----------------------------------
 
 const categoryApps = (builds, { genres } = {}) => {
   const source = sources.bySlug.get('ipavault');

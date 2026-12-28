@@ -1,4 +1,4 @@
-// The Entry archive: one line for every Entry ever seen, by Facts key (.scratch/entry-archive/spec.md). Not the facts
+// The Entry archive: one line for every Entry ever seen, by Facts key (docs/design.md "Code and tests"). Not the facts
 // archive (`ipa-facts-archive/`, test/slow/facts-archive.test.js), which keeps IPA facts records.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
