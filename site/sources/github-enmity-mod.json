@@ -23,6 +23,25 @@
       "iconURL": "https://files.enmity.app/icon-altstore.png",
       "icon": "https://files.enmity.app/icon-altstore.png",
       "tintColor": "000000",
+      "category": "social",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/6b/df/176bdf6b-a84a-97e9-2234-8e1a1294870b/1242x2208_-_1_GroupChat.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/aa/f8/b0/aaf8b04d-aeaf-0c0a-400c-ccfb4814bd8e/1242x2208_-_2_Stream.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/ff/6b/7eff6b74-cd45-783d-6916-c5e5d78b9344/1242x2208_-_3_SeeWhos.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ac/f4/5d/acf45d38-0458-fe1a-fad2-ac27eda22f5b/1242x2208_-_4_HopIn.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/10/e4/8a/10e48a77-0e5b-94b8-35d5-2227676b48dc/1242x2208_-_5_ToDos.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/99/e3/2599e35c-0cc8-a489-83b5-d03377f135b5/1242x2208_-_6_GameHere.png/392x696bb.png"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/6b/df/176bdf6b-a84a-97e9-2234-8e1a1294870b/1242x2208_-_1_GroupChat.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/aa/f8/b0/aaf8b04d-aeaf-0c0a-400c-ccfb4814bd8e/1242x2208_-_2_Stream.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/ff/6b/7eff6b74-cd45-783d-6916-c5e5d78b9344/1242x2208_-_3_SeeWhos.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ac/f4/5d/acf45d38-0458-fe1a-fad2-ac27eda22f5b/1242x2208_-_4_HopIn.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/10/e4/8a/10e48a77-0e5b-94b8-35d5-2227676b48dc/1242x2208_-_5_ToDos.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/99/e3/2599e35c-0cc8-a489-83b5-d03377f135b5/1242x2208_-_6_GameHere.png/392x696bb.png"
+      ],
       "versions": [
         {
           "version": "261.0",

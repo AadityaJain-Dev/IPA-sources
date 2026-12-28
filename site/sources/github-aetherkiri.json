@@ -23,6 +23,23 @@
       "iconURL": "https://raw.githubusercontent.com/AetherKiri/Aether/1263e7b3cb1bdfbc078869cc2fecb73e7fdf8f75/apps/flutter_app/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "icon": "https://raw.githubusercontent.com/AetherKiri/Aether/1263e7b3cb1bdfbc078869cc2fecb73e7fdf8f75/apps/flutter_app/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "939498",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b8/bb/60/b8bb6066-4230-8350-75fa-eb7f94c87e85/01-controls-english.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a5/98/ad/a598ad5e-a9a6-cf24-8b48-12784b1833fd/02-compatibility-english.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c3/05/62/c30562ae-e1e2-5c74-1abd-d7074e468d06/03-library-english.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/83/62/c9/8362c9f1-1e6a-e0ce-8984-7c782b58a7ea/04-import-english.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/35/a6/25/35a625b2-ce28-3a6e-1d54-30696a9f5254/05-performance-english.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b8/bb/60/b8bb6066-4230-8350-75fa-eb7f94c87e85/01-controls-english.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a5/98/ad/a598ad5e-a9a6-cf24-8b48-12784b1833fd/02-compatibility-english.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c3/05/62/c30562ae-e1e2-5c74-1abd-d7074e468d06/03-library-english.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/83/62/c9/8362c9f1-1e6a-e0ce-8984-7c782b58a7ea/04-import-english.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/35/a6/25/35a625b2-ce28-3a6e-1d54-30696a9f5254/05-performance-english.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "1.2.7",

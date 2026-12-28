@@ -22,6 +22,23 @@
       "iconURL": "https://raw.githubusercontent.com/madeye/gterm/c17c46acf79e0c30affa4b60540a9b9c39a562c5/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "icon": "https://raw.githubusercontent.com/madeye/gterm/c17c46acf79e0c30affa4b60540a9b9c39a562c5/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "tintColor": "000000",
+      "category": "developer",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c1/26/22/c1262220-d9a8-abbc-c215-188cf35c43df/01_APP_IPHONE_67_terminal.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/6f/ce/fb6fce21-f8e1-0861-e4ca-edefb099fb96/02_APP_IPHONE_67_hosts.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7f/2c/4c/7f2c4c99-d682-ded2-d003-8287ba7d0a4c/03_APP_IPHONE_67_keys.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/73/fe/aa/73feaaa6-14b2-364a-6ade-e4e2bd943654/04_APP_IPHONE_67_aicommands.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ab/92/e6/ab92e6d1-3e48-9bdc-35f4-d5164c900f19/05_APP_IPHONE_67_ai.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c1/26/22/c1262220-d9a8-abbc-c215-188cf35c43df/01_APP_IPHONE_67_terminal.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/6f/ce/fb6fce21-f8e1-0861-e4ca-edefb099fb96/02_APP_IPHONE_67_hosts.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7f/2c/4c/7f2c4c99-d682-ded2-d003-8287ba7d0a4c/03_APP_IPHONE_67_keys.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/73/fe/aa/73feaaa6-14b2-364a-6ade-e4e2bd943654/04_APP_IPHONE_67_aicommands.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ab/92/e6/ab92e6d1-3e48-9bdc-35f4-d5164c900f19/05_APP_IPHONE_67_ai.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "1.1",

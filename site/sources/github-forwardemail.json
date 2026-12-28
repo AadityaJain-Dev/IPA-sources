@@ -23,6 +23,29 @@
       "iconURL": "https://raw.githubusercontent.com/forwardemail/mail.forwardemail.net/e69b5ab57147f39181705c17b4cfc445cd5b91f5/public/icons/icon-512.png",
       "icon": "https://raw.githubusercontent.com/forwardemail/mail.forwardemail.net/e69b5ab57147f39181705c17b4cfc445cd5b91f5/public/icons/icon-512.png",
       "tintColor": "0090f2",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bd/3e/fe/bd3efec4-fe81-e146-1d6a-b4fa0e15668a/01-private-email-on-your-own-domain.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fe/25/55/fe2555c0-32ca-594d-0bf6-01c5d14958ec/02-know-the-moment-mail-arrives.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/fa/25/25fa25c8-db32-9e64-f152-db673da8bdd0/03-no-ads-no-tracking-open-source.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2e/0a/d1/2e0ad1bb-3908-19d6-3958-2d9f52cc6294/04-lock-it-with-a-pin.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/71/6a/97/716a9728-6d2e-dfeb-39c7-1a398f0b0a1f/05-your-calendar-built-in.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d0/a5/bc/d0a5bcf3-b68d-bbdb-4c71-c225612c8631/06-contacts-that-sync-everywhere.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/77/92/30779224-3198-52c8-97b1-47d545210649/07-write-now-send-later.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/32/70/a0/3270a0a5-0c55-d56b-927a-6bd3dc16b280/08-search-that-works-offline.png/392x696bb.png"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bd/3e/fe/bd3efec4-fe81-e146-1d6a-b4fa0e15668a/01-private-email-on-your-own-domain.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fe/25/55/fe2555c0-32ca-594d-0bf6-01c5d14958ec/02-know-the-moment-mail-arrives.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/fa/25/25fa25c8-db32-9e64-f152-db673da8bdd0/03-no-ads-no-tracking-open-source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2e/0a/d1/2e0ad1bb-3908-19d6-3958-2d9f52cc6294/04-lock-it-with-a-pin.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/71/6a/97/716a9728-6d2e-dfeb-39c7-1a398f0b0a1f/05-your-calendar-built-in.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d0/a5/bc/d0a5bcf3-b68d-bbdb-4c71-c225612c8631/06-contacts-that-sync-everywhere.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/77/92/30779224-3198-52c8-97b1-47d545210649/07-write-now-send-later.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/32/70/a0/3270a0a5-0c55-d56b-927a-6bd3dc16b280/08-search-that-works-offline.png/392x696bb.png"
+      ],
       "versions": [
         {
           "version": "1.2.7",

@@ -23,6 +23,27 @@
       "iconURL": "https://raw.githubusercontent.com/kitshn-app/kitshn/7a0136cc42e6abd0d51ca1586c79b5bf09362690/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/1024.png",
       "icon": "https://raw.githubusercontent.com/kitshn-app/kitshn/7a0136cc42e6abd0d51ca1586c79b5bf09362690/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/1024.png",
       "tintColor": "b5900b",
+      "category": "lifestyle",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/bd/b7/3ebdb7bf-8bca-350f-173a-d6a88d9a8a35/Simulator_Screenshot_-_iPhone_17_Pro_-_2025-12-19_at_23.57.39.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3b/76/06/3b760696-22d6-0673-23f0-d4a00bdf3ebf/Simulator_Screenshot_-_iPhone_17_Pro_-_2025-12-19_at_23.58.04.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b7/27/ee/b727ee21-2286-ff72-4a81-e1eb5ae14e24/Simulator_Screenshot_-_iPhone_17_Pro_-_2025-12-19_at_23.58.21.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/8a/34/458a3469-3c18-8fbf-7682-068219b99bae/Simulator_Screenshot_-_iPhone_17_Pro_-_2025-12-19_at_23.58.43.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a9/64/3a/a9643a3e-4579-f62a-75a8-bb344e3b4d28/Simulator_Screenshot_-_iPhone_17_Pro_-_2025-12-19_at_23.59.05.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c3/25/10/c325100d-d062-7107-504a-d680e684a42c/Simulator_Screenshot_-_iPhone_17_Pro_-_2025-12-19_at_23.59.10.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/af/46/4d/af464d9b-3756-284c-b07a-007a7165e6fd/Simulator_Screenshot_-_iPhone_17_Pro_-_2025-12-19_at_23.59.25.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/bd/b7/3ebdb7bf-8bca-350f-173a-d6a88d9a8a35/Simulator_Screenshot_-_iPhone_17_Pro_-_2025-12-19_at_23.57.39.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3b/76/06/3b760696-22d6-0673-23f0-d4a00bdf3ebf/Simulator_Screenshot_-_iPhone_17_Pro_-_2025-12-19_at_23.58.04.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b7/27/ee/b727ee21-2286-ff72-4a81-e1eb5ae14e24/Simulator_Screenshot_-_iPhone_17_Pro_-_2025-12-19_at_23.58.21.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/8a/34/458a3469-3c18-8fbf-7682-068219b99bae/Simulator_Screenshot_-_iPhone_17_Pro_-_2025-12-19_at_23.58.43.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a9/64/3a/a9643a3e-4579-f62a-75a8-bb344e3b4d28/Simulator_Screenshot_-_iPhone_17_Pro_-_2025-12-19_at_23.59.05.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c3/25/10/c325100d-d062-7107-504a-d680e684a42c/Simulator_Screenshot_-_iPhone_17_Pro_-_2025-12-19_at_23.59.10.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/af/46/4d/af464d9b-3756-284c-b07a-007a7165e6fd/Simulator_Screenshot_-_iPhone_17_Pro_-_2025-12-19_at_23.59.25.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "2.2.0",

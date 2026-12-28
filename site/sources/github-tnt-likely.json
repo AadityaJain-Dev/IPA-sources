@@ -22,6 +22,31 @@
       "iconURL": "https://raw.githubusercontent.com/TNT-Likely/BeeCount/716998cd1b1def77ae1d8d5c7437c2939c6a6564/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/TNT-Likely/BeeCount/716998cd1b1def77ae1d8d5c7437c2939c6a6564/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "bb8e05",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e2/34/f0/e234f0b6-8242-56a1-6539-34d18b3f4699/01-privacy.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/99/a5/e4/99a5e459-3b83-e1aa-55f5-188c54b7fa5b/05-add.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/60/f8/52/60f852f3-b9f9-115e-9b5f-8878f42b89fa/09-budgets.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/60/11/63/60116337-a466-cbad-3e4a-8ad9c148425c/08-accounts.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/ae/63/27ae630c-2b8d-91cd-dad4-68dd84f98e73/02-cloud.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4b/3e/70/4b3e7054-cfd5-8eaf-b714-8dd519b0513f/07-tags.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cc/c9/38/ccc93869-d94a-55c8-f5dd-1ad609d9ecbb/06-ledgers.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/53/35/67/5335670e-046d-60ef-e599-792b08846b3f/04-ai.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8e/95/9c/8e959c67-28e9-8a71-f222-11c9e4d2e731/03-analytics.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e2/34/f0/e234f0b6-8242-56a1-6539-34d18b3f4699/01-privacy.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/99/a5/e4/99a5e459-3b83-e1aa-55f5-188c54b7fa5b/05-add.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/60/f8/52/60f852f3-b9f9-115e-9b5f-8878f42b89fa/09-budgets.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/60/11/63/60116337-a466-cbad-3e4a-8ad9c148425c/08-accounts.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/ae/63/27ae630c-2b8d-91cd-dad4-68dd84f98e73/02-cloud.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4b/3e/70/4b3e7054-cfd5-8eaf-b714-8dd519b0513f/07-tags.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cc/c9/38/ccc93869-d94a-55c8-f5dd-1ad609d9ecbb/06-ledgers.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/53/35/67/5335670e-046d-60ef-e599-792b08846b3f/04-ai.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8e/95/9c/8e959c67-28e9-8a71-f222-11c9e4d2e731/03-analytics.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "4.3.1",
@@ -51,7 +76,24 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.tntlikely.xplayer\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nXPlayer is an IPTV and M3U player for browsing channel groups, searching channels, viewing a programme guide and saving favourites, with Chinese and English interface support.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/TNT-Likely/xplayer/d366a649064d250b0a82329a4c4eae3bb0198c43/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/TNT-Likely/xplayer/d366a649064d250b0a82329a4c4eae3bb0198c43/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
-      "tintColor": "000000",
+      "tintColor": "26945d",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/88/3a/3c/883a3c24-e22c-2836-dd1b-31a82e5862c3/6.5-en-01.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/40/1a/05/401a05d6-22df-b7fd-26a9-1a95da8c9784/6.5-en-02.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cf/42/ee/cf42eec8-20f1-5af3-929b-4c440500c6f1/6.5-en-03.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/85/a6/18/85a61868-a213-f88d-7e91-104f0ce6f350/6.5-en-04.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/31/93/7f319362-34a0-a492-cfd5-357e899e48fa/6.5-en-05.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/88/3a/3c/883a3c24-e22c-2836-dd1b-31a82e5862c3/6.5-en-01.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/40/1a/05/401a05d6-22df-b7fd-26a9-1a95da8c9784/6.5-en-02.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cf/42/ee/cf42eec8-20f1-5af3-929b-4c440500c6f1/6.5-en-03.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/85/a6/18/85a61868-a213-f88d-7e91-104f0ce6f350/6.5-en-04.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/31/93/7f319362-34a0-a492-cfd5-357e899e48fa/6.5-en-05.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "2.7.0",

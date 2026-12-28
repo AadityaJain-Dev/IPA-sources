@@ -23,6 +23,29 @@
       "iconURL": "https://raw.githubusercontent.com/Moonfin-Client/Moonfin-Core/2658d1c86e355dc82a84acf6a4f7fdf4389410d2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/Moonfin-Client/Moonfin-Core/2658d1c86e355dc82a84acf6a4f7fdf4389410d2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "009fd6",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3c/fd/e6/3cfde65a-6460-f4c9-830e-0148e9f3e6be/1-home.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ea/81/e3/ea81e374-d9cf-1ef4-c303-bc5b6dd2f343/2-playback.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ab/4c/e9/ab4ce948-59fd-80ff-5c8b-5226896273b8/3-details.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fa/af/b5/faafb57e-ad6f-94a8-bea6-db25db7f2a64/4-mediabars.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d6/da/b4/d6dab47b-d8f7-5b4b-45e6-a5f9f6e35cec/5-livetv.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/69/ac/66/69ac6669-844e-8f20-9398-6315f964955b/6-books-games.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/b2/40/5cb24066-5721-fc4e-d4d8-e25acd540a1c/7-navigation.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/da/97/7dda9722-2164-a191-0e3a-734fed0057a7/8-music.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3c/fd/e6/3cfde65a-6460-f4c9-830e-0148e9f3e6be/1-home.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ea/81/e3/ea81e374-d9cf-1ef4-c303-bc5b6dd2f343/2-playback.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ab/4c/e9/ab4ce948-59fd-80ff-5c8b-5226896273b8/3-details.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fa/af/b5/faafb57e-ad6f-94a8-bea6-db25db7f2a64/4-mediabars.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d6/da/b4/d6dab47b-d8f7-5b4b-45e6-a5f9f6e35cec/5-livetv.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/69/ac/66/69ac6669-844e-8f20-9398-6315f964955b/6-books-games.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/b2/40/5cb24066-5721-fc4e-d4d8-e25acd540a1c/7-navigation.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/da/97/7dda9722-2164-a191-0e3a-734fed0057a7/8-music.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "3.2.0",

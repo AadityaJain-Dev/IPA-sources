@@ -23,6 +23,23 @@
       "iconURL": "https://raw.githubusercontent.com/thunder-app/thunder/5de6adb5c333f8787d47e9c6e936e8bcbeda5a43/fastlane/metadata/android/en-US/images/icon.png",
       "icon": "https://raw.githubusercontent.com/thunder-app/thunder/5de6adb5c333f8787d47e9c6e936e8bcbeda5a43/fastlane/metadata/android/en-US/images/icon.png",
       "tintColor": "7e9e6a",
+      "category": "social",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/df/dd/22/dfdd22a7-681f-5b18-c6a8-bf8ef24598f4/3d38f4ca-f161-4ea4-bfa9-7f86c9b5d438_simulator_screenshot_2CCBBAB3-3478-4AE2-9217-589695CD9423.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/4a/01/2c/4a012c37-7f51-7c9d-fb46-a151b578eed2/8747e3f0-0629-4d5a-8fe9-186bb8ee5123_simulator_screenshot_EE6DC5EB-E7DC-4300-BA54-FC5709AD08E4.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/22/59/20/225920f9-d1f4-8982-2152-91ec46d9fa55/592a9663-b338-43e6-bb82-cbfaa9227b11_simulator_screenshot_FD23C68D-F8AF-48C6-85F2-9CD25A9D7A36.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/2d/6b/d3/2d6bd359-cab7-20c3-d71c-8e8fedd7c58b/ac9f75ba-7923-430a-9e22-3c102dec288c_simulator_screenshot_AD56B325-146F-4E6E-934E-160CE19153AF.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/1f/17/57/1f175731-f665-0552-7387-c106d3f02da1/1729caf1-163d-4901-8d96-82dd7984a690_simulator_screenshot_E84A114F-BFD3-459A-9952-725A374DD5F8.png/392x696bb.png"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/df/dd/22/dfdd22a7-681f-5b18-c6a8-bf8ef24598f4/3d38f4ca-f161-4ea4-bfa9-7f86c9b5d438_simulator_screenshot_2CCBBAB3-3478-4AE2-9217-589695CD9423.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/4a/01/2c/4a012c37-7f51-7c9d-fb46-a151b578eed2/8747e3f0-0629-4d5a-8fe9-186bb8ee5123_simulator_screenshot_EE6DC5EB-E7DC-4300-BA54-FC5709AD08E4.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/22/59/20/225920f9-d1f4-8982-2152-91ec46d9fa55/592a9663-b338-43e6-bb82-cbfaa9227b11_simulator_screenshot_FD23C68D-F8AF-48C6-85F2-9CD25A9D7A36.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/2d/6b/d3/2d6bd359-cab7-20c3-d71c-8e8fedd7c58b/ac9f75ba-7923-430a-9e22-3c102dec288c_simulator_screenshot_AD56B325-146F-4E6E-934E-160CE19153AF.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/1f/17/57/1f175731-f665-0552-7387-c106d3f02da1/1729caf1-163d-4901-8d96-82dd7984a690_simulator_screenshot_E84A114F-BFD3-459A-9952-725A374DD5F8.png/392x696bb.png"
+      ],
       "versions": [
         {
           "version": "0.9.1",

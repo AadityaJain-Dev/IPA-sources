@@ -23,6 +23,23 @@
       "iconURL": "https://i.imgur.com/q8HqXb6.png",
       "icon": "https://i.imgur.com/q8HqXb6.png",
       "tintColor": "000000",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/27/ec/fb27ecb4-92c1-e356-1076-0db3965a6534/434c80d1-c4da-4e08-a14a-889c0d589f52_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2022-06-03_at_00.13.55.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/95/ba/f7/95baf735-f973-7324-5e57-3598a054313a/886c416a-8dec-4414-b63c-dfac60e917cb_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2022-06-03_at_00.13.58.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/78/e3/6478e397-448a-ff65-3e93-e0dcf5fefe1a/6f2d34a6-25e2-43de-a85e-7d68cbab9062_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2022-06-03_at_00.14.05.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/a6/5e/a3a65ea0-8940-48da-db37-3cb2bf282fc2/78113e32-6e2b-48c3-91e9-41c2aabadc61_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2022-06-03_at_00.14.09.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/47/eb/5d47eb0c-a781-95e7-39e9-220afde9e884/9515f632-0447-4b1b-80e6-38ef804022e4_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2022-06-03_at_00.14.12.png/392x696bb.png"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/27/ec/fb27ecb4-92c1-e356-1076-0db3965a6534/434c80d1-c4da-4e08-a14a-889c0d589f52_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2022-06-03_at_00.13.55.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/95/ba/f7/95baf735-f973-7324-5e57-3598a054313a/886c416a-8dec-4414-b63c-dfac60e917cb_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2022-06-03_at_00.13.58.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/78/e3/6478e397-448a-ff65-3e93-e0dcf5fefe1a/6f2d34a6-25e2-43de-a85e-7d68cbab9062_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2022-06-03_at_00.14.05.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/a6/5e/a3a65ea0-8940-48da-db37-3cb2bf282fc2/78113e32-6e2b-48c3-91e9-41c2aabadc61_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2022-06-03_at_00.14.09.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/47/eb/5d47eb0c-a781-95e7-39e9-220afde9e884/9515f632-0447-4b1b-80e6-38ef804022e4_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2022-06-03_at_00.14.12.png/392x696bb.png"
+      ],
       "versions": [
         {
           "version": "0.8.11",

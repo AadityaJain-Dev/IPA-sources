@@ -22,7 +22,24 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.exaltedpixels.LensLinkCamera\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLensLink Camera turns your iPhone or iPad into a wireless or USB camera source for OBS Studio. It requires the LensLink OBS plugin to connect.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/MyNamesEMurray/LensLink/cc30f8244c167b81a1372ed199f98fbbff893e96/ios-app/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "icon": "https://raw.githubusercontent.com/MyNamesEMurray/LensLink/cc30f8244c167b81a1372ed199f98fbbff893e96/ios-app/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
-      "tintColor": "000000",
+      "tintColor": "4f88fe",
+      "category": "photo-video",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f8/b0/4a/f8b04ad5-7b06-02f9-137b-6f9c1f4a0c8d/home-iphone-6.9.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6e/cf/d4/6ecfd43d-779b-878e-cb33-32e133bcbb80/live-glance-iphone-6.9.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a7/15/e0/a715e01a-4829-a4c5-133b-9090ded5de3c/live-tray-iphone-6.9.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/61/94/b1/6194b19b-1cd2-fce7-a804-c814f021e9ce/format-iphone-6.9.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/35/02/78350249-6c09-a781-0b3d-1979b20701f0/options-iphone-6.9.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f8/b0/4a/f8b04ad5-7b06-02f9-137b-6f9c1f4a0c8d/home-iphone-6.9.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6e/cf/d4/6ecfd43d-779b-878e-cb33-32e133bcbb80/live-glance-iphone-6.9.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a7/15/e0/a715e01a-4829-a4c5-133b-9090ded5de3c/live-tray-iphone-6.9.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/61/94/b1/6194b19b-1cd2-fce7-a804-c814f021e9ce/format-iphone-6.9.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/35/02/78350249-6c09-a781-0b3d-1979b20701f0/options-iphone-6.9.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "1.18.0",

@@ -23,6 +23,23 @@
       "iconURL": "https://raw.githubusercontent.com/Jellify-Music/App/5432505cb73463410e763c4f4eaa529c26846daf/android/fastlane/metadata/android/en-US/images/icon.png",
       "icon": "https://raw.githubusercontent.com/Jellify-Music/App/5432505cb73463410e763c4f4eaa529c26846daf/android/fastlane/metadata/android/en-US/images/icon.png",
       "tintColor": "6d9ab3",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/a6/c9/38a6c93e-32d1-13c6-cbdd-df6f5724d49a/IMG_4206.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7e/bc/91/7ebc91c4-2292-aa3e-466b-9635d6d314d7/IMG_4203.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/49/c4/2d/49c42d11-71bc-54b1-f868-f240a0c069f5/IMG_4207.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/52/d5/cf/52d5cfac-37c4-85a8-b34f-8104da98fec8/IMG_4204.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/39/e9/d5/39e9d529-fe93-183e-a87e-7283c16216dd/IMG_4205.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/a6/c9/38a6c93e-32d1-13c6-cbdd-df6f5724d49a/IMG_4206.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7e/bc/91/7ebc91c4-2292-aa3e-466b-9635d6d314d7/IMG_4203.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/49/c4/2d/49c42d11-71bc-54b1-f868-f240a0c069f5/IMG_4207.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/52/d5/cf/52d5cfac-37c4-85a8-b34f-8104da98fec8/IMG_4204.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/39/e9/d5/39e9d529-fe93-183e-a87e-7283c16216dd/IMG_4205.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "2.0.0",

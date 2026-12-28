@@ -23,6 +23,23 @@
       "iconURL": "https://raw.githubusercontent.com/ossappscollective/oss-weather/a8927f0ca2c7760731101838c62fcd2213242da5/App_Resources/iOS/Assets.xcassets/AppIcon.appiconset/iTunesArtwork@2x.png",
       "icon": "https://raw.githubusercontent.com/ossappscollective/oss-weather/a8927f0ca2c7760731101838c62fcd2213242da5/App_Resources/iOS/Assets.xcassets/AppIcon.appiconset/iTunesArtwork@2x.png",
       "tintColor": "ca8721",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/23/bf/65/23bf6539-6ac6-20a8-9855-60836a8352fa/1_APP_IPHONE_69_1.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bb/4c/78/bb4c78ff-aa20-f262-8250-9dd7e20638ff/2_APP_IPHONE_69_2.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e5/4c/73/e54c7384-2cbc-f4d0-444c-37379905c89d/3_APP_IPHONE_69_3.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6a/99/c0/6a99c08d-ce07-9dd0-dd79-609e531d9ab3/4_APP_IPHONE_69_4.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0c/a1/6a/0ca16ae7-746c-138a-615b-120149fc4d21/5_APP_IPHONE_69_5.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/23/bf/65/23bf6539-6ac6-20a8-9855-60836a8352fa/1_APP_IPHONE_69_1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bb/4c/78/bb4c78ff-aa20-f262-8250-9dd7e20638ff/2_APP_IPHONE_69_2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e5/4c/73/e54c7384-2cbc-f4d0-444c-37379905c89d/3_APP_IPHONE_69_3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6a/99/c0/6a99c08d-ce07-9dd0-dd79-609e531d9ab3/4_APP_IPHONE_69_4.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0c/a1/6a/0ca16ae7-746c-138a-615b-120149fc4d21/5_APP_IPHONE_69_5.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "3.03.3",

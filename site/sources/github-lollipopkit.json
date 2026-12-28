@@ -22,6 +22,33 @@
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/icon.webp",
       "tintColor": "3a4c67",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ba/8a/56/ba8a561b-8f4a-50cc-d726-481fc62295cf/home.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/11/dd/fe/11ddfe7d-d86e-6f52-7eb4-f8ec8eaef480/server-details.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/af/cd/49/afcd49b8-5ca0-7264-15e8-ea86edddfef1/terminal.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a8/68/b5/a868b5cd-c4fa-9f08-253f-71047b01145d/files.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/68/64/82/6864821b-c909-48e3-0366-d42d01d2da55/themes.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dc/da/2b/dcda2b4e-9e07-ad6c-088c-5f275646e10b/workspace.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0b/42/78/0b427874-61dd-6302-70a4-c170e4112903/container.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2f/f9/4c/2ff94cb2-bb7e-3902-41df-6617d4946c66/bench.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fc/f3/d1/fcf3d1c8-5fc5-bcdc-fbce-3296f8ed6efa/process.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3f/89/c9/3f89c950-73f4-7ce4-96b5-fde8d80d30f8/services.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ba/8a/56/ba8a561b-8f4a-50cc-d726-481fc62295cf/home.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/11/dd/fe/11ddfe7d-d86e-6f52-7eb4-f8ec8eaef480/server-details.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/af/cd/49/afcd49b8-5ca0-7264-15e8-ea86edddfef1/terminal.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a8/68/b5/a868b5cd-c4fa-9f08-253f-71047b01145d/files.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/68/64/82/6864821b-c909-48e3-0366-d42d01d2da55/themes.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dc/da/2b/dcda2b4e-9e07-ad6c-088c-5f275646e10b/workspace.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0b/42/78/0b427874-61dd-6302-70a4-c170e4112903/container.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2f/f9/4c/2ff94cb2-bb7e-3902-41df-6617d4946c66/bench.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fc/f3/d1/fcf3d1c8-5fc5-bcdc-fbce-3296f8ed6efa/process.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3f/89/c9/3f89c950-73f4-7ce4-96b5-fde8d80d30f8/services.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "1.0.2209",

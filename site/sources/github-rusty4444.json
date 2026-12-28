@@ -22,6 +22,27 @@
       "iconURL": "https://raw.githubusercontent.com/rusty4444/ares/da07a56eebef321921fa071b48ceaa00506d52c5/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/rusty4444/ares/da07a56eebef321921fa071b48ceaa00506d52c5/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "949494",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/36/bf/3b/36bf3b3e-75b0-95da-0a8e-957fc9beb84a/00-home.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e7/6c/89/e76c89fd-7cef-d7ff-d3b9-5c3e1066bb0f/01-nextgen-chat.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6f/3d/3e/6f3d3efd-a9ab-20c7-b504-5f1a2fd33739/02-model-wheel.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/14/17/72/1417720d-adb6-1884-5f02-e4be3740f49f/03-parallel-workspaces.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/91/23/eb/9123eb81-cf31-53c7-d40a-9dc765c89116/04-kanban-board.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/91/21/78/91217831-1f59-25de-532c-aaa54b04f52d/06-settings-nextgen.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/7e/89/947e89c4-67fe-0681-d43c-3daac62881fd/08-kanban-dock.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/36/bf/3b/36bf3b3e-75b0-95da-0a8e-957fc9beb84a/00-home.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e7/6c/89/e76c89fd-7cef-d7ff-d3b9-5c3e1066bb0f/01-nextgen-chat.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6f/3d/3e/6f3d3efd-a9ab-20c7-b504-5f1a2fd33739/02-model-wheel.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/14/17/72/1417720d-adb6-1884-5f02-e4be3740f49f/03-parallel-workspaces.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/91/23/eb/9123eb81-cf31-53c7-d40a-9dc765c89116/04-kanban-board.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/91/21/78/91217831-1f59-25de-532c-aaa54b04f52d/06-settings-nextgen.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/7e/89/947e89c4-67fe-0681-d43c-3daac62881fd/08-kanban-dock.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "5.5.7",

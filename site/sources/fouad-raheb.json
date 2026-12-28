@@ -83,6 +83,23 @@
       "iconURL": "https://raw.githubusercontent.com/FouadRaheb/Watusi-for-WhatsApp/master/altstore/watusi/wa.png",
       "icon": "https://raw.githubusercontent.com/FouadRaheb/Watusi-for-WhatsApp/master/altstore/watusi/wa.png",
       "tintColor": "00ab4d",
+      "category": "social",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/68/07/59680746-33d1-542e-5c43-1845813e74e2/6.9__Display_1-en_US.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/02/fb/1902fbb6-44b3-937d-f4f2-279af6a7f68c/6.9__Display_2-en_US.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a5/70/66/a57066d2-6b29-1805-524f-1d2133ab2398/6.9__Display_3-en_US.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/44/7c/5c447c79-c33d-18dc-824d-bc2dd5b4c26b/6.9__Display_4-en_US.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/8a/c5/7d8ac551-f6d6-99e0-afe0-87021c8ea23a/6.9__Display_5-en_US.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/68/07/59680746-33d1-542e-5c43-1845813e74e2/6.9__Display_1-en_US.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/02/fb/1902fbb6-44b3-937d-f4f2-279af6a7f68c/6.9__Display_2-en_US.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a5/70/66/a57066d2-6b29-1805-524f-1d2133ab2398/6.9__Display_3-en_US.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/44/7c/5c447c79-c33d-18dc-824d-bc2dd5b4c26b/6.9__Display_4-en_US.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/8a/c5/7d8ac551-f6d6-99e0-afe0-87021c8ea23a/6.9__Display_5-en_US.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "26.49.75",
@@ -113,6 +130,19 @@
       "iconURL": "https://raw.githubusercontent.com/FouadRaheb/Watusi-for-WhatsApp/master/altstore/watusi/business.png",
       "icon": "https://raw.githubusercontent.com/FouadRaheb/Watusi-for-WhatsApp/master/altstore/watusi/business.png",
       "tintColor": "00ab4e",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/dd/08/1d/dd081de1-5ec9-f0f8-9dc8-f16c3f97af09/mzl.qaatdysb.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/e2/56/f7/e256f74e-ebda-9fc6-def1-6dd1dac06ed9/mzl.hhvxrriw.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/4c/c1/9f/4cc19f87-5bec-4638-044c-617c7f1a60b3/mzl.nkvojpqj.png/392x696bb.png"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/dd/08/1d/dd081de1-5ec9-f0f8-9dc8-f16c3f97af09/mzl.qaatdysb.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/e2/56/f7/e256f74e-ebda-9fc6-def1-6dd1dac06ed9/mzl.hhvxrriw.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/4c/c1/9f/4cc19f87-5bec-4638-044c-617c7f1a60b3/mzl.nkvojpqj.png/392x696bb.png"
+      ],
       "versions": [
         {
           "version": "26.49.75",
@@ -143,6 +173,29 @@
       "iconURL": "https://raw.githubusercontent.com/FouadRaheb/Watusi-for-WhatsApp/master/altstore/regram/ig.png",
       "icon": "https://raw.githubusercontent.com/FouadRaheb/Watusi-for-WhatsApp/master/altstore/regram/ig.png",
       "tintColor": "f102af",
+      "category": "photo-video",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/d2/ed/40d2ed5a-6217-60a0-22bb-ca38d63689b4/1_iOS_5.5.jpg/392x696bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ef/2a/8b/ef2a8b44-fa9c-83b5-ec6a-b548a3c6b803/1_iOS_5.5.jpg/392x696bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/04/ec/4604ec65-497b-85a4-fe51-c96719f9aa86/2_iOS_5.5.jpg/392x696bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/21/96/f8/2196f89d-dba9-c58f-1014-69be7cdc1527/3_iOS_5.5.jpg/392x696bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f6/7a/53/f67a5367-e0f6-368a-9da7-0a5db8502ce0/4_iOS_5.5.jpg/392x696bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/76/44/b3/7644b346-96a2-fdbe-e9e6-84fd4ccf3f30/5_iOS_5.5.jpg/392x696bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e9/56/a6/e956a619-edaf-30a5-0567-3be57feb4157/6_iOS_5.5.jpg/392x696bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ea/11/a3/ea11a31c-9144-cd4f-3924-87249d18734b/7_iOS_5.5.jpg/392x696bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/d2/ed/40d2ed5a-6217-60a0-22bb-ca38d63689b4/1_iOS_5.5.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ef/2a/8b/ef2a8b44-fa9c-83b5-ec6a-b548a3c6b803/1_iOS_5.5.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/04/ec/4604ec65-497b-85a4-fe51-c96719f9aa86/2_iOS_5.5.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/21/96/f8/2196f89d-dba9-c58f-1014-69be7cdc1527/3_iOS_5.5.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f6/7a/53/f67a5367-e0f6-368a-9da7-0a5db8502ce0/4_iOS_5.5.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/76/44/b3/7644b346-96a2-fdbe-e9e6-84fd4ccf3f30/5_iOS_5.5.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e9/56/a6/e956a619-edaf-30a5-0567-3be57feb4157/6_iOS_5.5.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ea/11/a3/ea11a31c-9144-cd4f-3924-87249d18734b/7_iOS_5.5.jpg/392x696bb.jpg"
+      ],
       "versions": [
         {
           "version": "458.0.0",

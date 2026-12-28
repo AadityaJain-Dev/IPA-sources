@@ -22,6 +22,21 @@
       "iconURL": "https://raw.githubusercontent.com/simonoppowa/OpenNutriTracker/5048a9b57f4ab08b17699af556c280f7f058e07c/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/simonoppowa/OpenNutriTracker/5048a9b57f4ab08b17699af556c280f7f058e07c/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "000000",
+      "category": "lifestyle",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/db/63/78/db637837-c2ea-3ad4-51f1-1e4557340c12/1-01-home.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4f/c0/7f/4fc07fee-5b90-31a2-0f3e-485c07308ec1/2-02-diary-meals.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cb/b5/85/cbb58564-37db-f79c-ba98-defafc9cbc7f/4-06-profile.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c2/e2/e7/c2e2e723-aa6f-6f0a-d8c1-e3ae642375c8/3-05-diary-calendar.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/db/63/78/db637837-c2ea-3ad4-51f1-1e4557340c12/1-01-home.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4f/c0/7f/4fc07fee-5b90-31a2-0f3e-485c07308ec1/2-02-diary-meals.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cb/b5/85/cbb58564-37db-f79c-ba98-defafc9cbc7f/4-06-profile.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c2/e2/e7/c2e2e723-aa6f-6f0a-d8c1-e3ae642375c8/3-05-diary-calendar.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "2.7.0",

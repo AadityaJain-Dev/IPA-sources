@@ -25,6 +25,15 @@
       "tintColor": "be8d01",
       "versions": [
         {
+          "version": "3.1.0",
+          "buildVersion": "201",
+          "date": "2026-12-28",
+          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v3.1.0/pt_mate-3.1.0-unsigned.ipa",
+          "size": 15738859,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.github.justlookatnow.ptmate\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPT Mate lets you browse and search private torrent tracker sites and send downloads straight to qBittorrent or Transmission."
+        },
+        {
           "version": "3.0.1",
           "buildVersion": "200",
           "date": "2026-12-22",
@@ -34,13 +43,13 @@
           "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.github.justlookatnow.ptmate\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPT Mate lets you browse and search private torrent tracker sites and send downloads straight to qBittorrent or Transmission."
         }
       ],
-      "version": "3.0.1",
-      "versionDate": "2026-12-22",
+      "version": "3.1.0",
+      "versionDate": "2026-12-28",
       "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.github.justlookatnow.ptmate\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPT Mate lets you browse and search private torrent tracker sites and send downloads straight to qBittorrent or Transmission.",
-      "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v3.0.1/pt_mate-3.0.1-unsigned.ipa",
-      "size": 15711420,
+      "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v3.1.0/pt_mate-3.1.0-unsigned.ipa",
+      "size": 15738859,
       "minOSVersion": "15.0",
-      "fullDate": "20261222000000",
+      "fullDate": "20261228000000",
       "type": 1
     }
   ]

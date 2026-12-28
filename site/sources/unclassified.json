@@ -22,6 +22,29 @@
       "iconURL": "https://fastsign.dev/tg-icon/_own/df32f71feeff-e9f71971.png",
       "icon": "https://fastsign.dev/tg-icon/_own/df32f71feeff-e9f71971.png",
       "tintColor": "00ac3f",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7a/19/9d/7a199d58-be0e-4ffb-2b02-3925792502ee/IOS_-_6.9_U201d_-__S01_-_EN_U0028US_U0029__U00281_U0029.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/22/cd/77/22cd77c0-749a-bc7e-d368-e4649863cc53/IOS_-_6.9_U201d_-__S02_-_EN_U0028US_U0029.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/31/45/16314539-f1df-97ad-9983-ad30c3f82505/IOS_-_6.9_U201d_-__S03_-_EN_U0028US_U0029.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/2a/f7/d42af7f9-abcf-e5bc-d4c3-c2d5e21fa66c/IOS_-_6.9_U201d_-__S04_-_EN_U0028US_U0029.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fc/a1/e7/fca1e7b6-5030-f47a-9e2f-e56a2c938d8c/IOS_-_6.9_U201d_-__S05_-_EN_U0028US_U0029.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/af/38/12/af381274-b0b1-bab7-f683-6100d537953b/IOS_-_6.9_U201d_-__S06_-_EN_U0028US_U0029.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/c6/9e/2bc69e56-6551-d927-8a83-cddd3146f7e0/IOS_-_6.9_U201d_-__S07_-_EN_U0028US_U0029.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/02/25/fb0225c3-168a-2559-add4-987aff78c7ed/IOS_-_6.9_U201d_-__S08_-_EN_U0028US_U0029.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7a/19/9d/7a199d58-be0e-4ffb-2b02-3925792502ee/IOS_-_6.9_U201d_-__S01_-_EN_U0028US_U0029__U00281_U0029.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/22/cd/77/22cd77c0-749a-bc7e-d368-e4649863cc53/IOS_-_6.9_U201d_-__S02_-_EN_U0028US_U0029.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/31/45/16314539-f1df-97ad-9983-ad30c3f82505/IOS_-_6.9_U201d_-__S03_-_EN_U0028US_U0029.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/2a/f7/d42af7f9-abcf-e5bc-d4c3-c2d5e21fa66c/IOS_-_6.9_U201d_-__S04_-_EN_U0028US_U0029.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fc/a1/e7/fca1e7b6-5030-f47a-9e2f-e56a2c938d8c/IOS_-_6.9_U201d_-__S05_-_EN_U0028US_U0029.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/af/38/12/af381274-b0b1-bab7-f683-6100d537953b/IOS_-_6.9_U201d_-__S06_-_EN_U0028US_U0029.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/c6/9e/2bc69e56-6551-d927-8a83-cddd3146f7e0/IOS_-_6.9_U201d_-__S07_-_EN_U0028US_U0029.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/02/25/fb0225c3-168a-2559-add4-987aff78c7ed/IOS_-_6.9_U201d_-__S08_-_EN_U0028US_U0029.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "9.2.8",
@@ -52,6 +75,25 @@
       "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.hammerandchisel.discord.png",
       "icon": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.hammerandchisel.discord.png",
       "tintColor": "5662f6",
+      "category": "social",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/6b/df/176bdf6b-a84a-97e9-2234-8e1a1294870b/1242x2208_-_1_GroupChat.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/aa/f8/b0/aaf8b04d-aeaf-0c0a-400c-ccfb4814bd8e/1242x2208_-_2_Stream.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/ff/6b/7eff6b74-cd45-783d-6916-c5e5d78b9344/1242x2208_-_3_SeeWhos.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ac/f4/5d/acf45d38-0458-fe1a-fad2-ac27eda22f5b/1242x2208_-_4_HopIn.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/10/e4/8a/10e48a77-0e5b-94b8-35d5-2227676b48dc/1242x2208_-_5_ToDos.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/99/e3/2599e35c-0cc8-a489-83b5-d03377f135b5/1242x2208_-_6_GameHere.png/392x696bb.png"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/6b/df/176bdf6b-a84a-97e9-2234-8e1a1294870b/1242x2208_-_1_GroupChat.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/aa/f8/b0/aaf8b04d-aeaf-0c0a-400c-ccfb4814bd8e/1242x2208_-_2_Stream.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/ff/6b/7eff6b74-cd45-783d-6916-c5e5d78b9344/1242x2208_-_3_SeeWhos.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ac/f4/5d/acf45d38-0458-fe1a-fad2-ac27eda22f5b/1242x2208_-_4_HopIn.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/10/e4/8a/10e48a77-0e5b-94b8-35d5-2227676b48dc/1242x2208_-_5_ToDos.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/99/e3/2599e35c-0cc8-a489-83b5-d03377f135b5/1242x2208_-_6_GameHere.png/392x696bb.png"
+      ],
       "versions": [
         {
           "version": "361.0_0.80.0",
@@ -280,6 +322,23 @@
       "iconURL": "https://fastsign.dev/tg-icon/ipastar/158.png",
       "icon": "https://fastsign.dev/tg-icon/ipastar/158.png",
       "tintColor": "b29101",
+      "category": "social",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/68/07/59680746-33d1-542e-5c43-1845813e74e2/6.9__Display_1-en_US.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/02/fb/1902fbb6-44b3-937d-f4f2-279af6a7f68c/6.9__Display_2-en_US.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a5/70/66/a57066d2-6b29-1805-524f-1d2133ab2398/6.9__Display_3-en_US.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/44/7c/5c447c79-c33d-18dc-824d-bc2dd5b4c26b/6.9__Display_4-en_US.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/8a/c5/7d8ac551-f6d6-99e0-afe0-87021c8ea23a/6.9__Display_5-en_US.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/68/07/59680746-33d1-542e-5c43-1845813e74e2/6.9__Display_1-en_US.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/02/fb/1902fbb6-44b3-937d-f4f2-279af6a7f68c/6.9__Display_2-en_US.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a5/70/66/a57066d2-6b29-1805-524f-1d2133ab2398/6.9__Display_3-en_US.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/44/7c/5c447c79-c33d-18dc-824d-bc2dd5b4c26b/6.9__Display_4-en_US.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/8a/c5/7d8ac551-f6d6-99e0-afe0-87021c8ea23a/6.9__Display_5-en_US.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "26.49.74",
@@ -310,6 +369,29 @@
       "iconURL": "https://fastsign.dev/tg-icon/ipastar/157.png",
       "icon": "https://fastsign.dev/tg-icon/ipastar/157.png",
       "tintColor": "b19204",
+      "category": "photo-video",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/d2/ed/40d2ed5a-6217-60a0-22bb-ca38d63689b4/1_iOS_5.5.jpg/392x696bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ef/2a/8b/ef2a8b44-fa9c-83b5-ec6a-b548a3c6b803/1_iOS_5.5.jpg/392x696bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/04/ec/4604ec65-497b-85a4-fe51-c96719f9aa86/2_iOS_5.5.jpg/392x696bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/21/96/f8/2196f89d-dba9-c58f-1014-69be7cdc1527/3_iOS_5.5.jpg/392x696bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f6/7a/53/f67a5367-e0f6-368a-9da7-0a5db8502ce0/4_iOS_5.5.jpg/392x696bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/76/44/b3/7644b346-96a2-fdbe-e9e6-84fd4ccf3f30/5_iOS_5.5.jpg/392x696bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e9/56/a6/e956a619-edaf-30a5-0567-3be57feb4157/6_iOS_5.5.jpg/392x696bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ea/11/a3/ea11a31c-9144-cd4f-3924-87249d18734b/7_iOS_5.5.jpg/392x696bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/d2/ed/40d2ed5a-6217-60a0-22bb-ca38d63689b4/1_iOS_5.5.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ef/2a/8b/ef2a8b44-fa9c-83b5-ec6a-b548a3c6b803/1_iOS_5.5.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/04/ec/4604ec65-497b-85a4-fe51-c96719f9aa86/2_iOS_5.5.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/21/96/f8/2196f89d-dba9-c58f-1014-69be7cdc1527/3_iOS_5.5.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f6/7a/53/f67a5367-e0f6-368a-9da7-0a5db8502ce0/4_iOS_5.5.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/76/44/b3/7644b346-96a2-fdbe-e9e6-84fd4ccf3f30/5_iOS_5.5.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e9/56/a6/e956a619-edaf-30a5-0567-3be57feb4157/6_iOS_5.5.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ea/11/a3/ea11a31c-9144-cd4f-3924-87249d18734b/7_iOS_5.5.jpg/392x696bb.jpg"
+      ],
       "versions": [
         {
           "version": "458.0.0",
@@ -340,6 +422,27 @@
       "iconURL": "https://fastsign.dev/tg-icon/ipastar/156.png",
       "icon": "https://fastsign.dev/tg-icon/ipastar/156.png",
       "tintColor": "f82a52",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6c/a1/6a/6ca16a58-1937-7122-e65b-2d901f84fdbb/oEEEv6yBAvIC3s9IGZ1A83wu5TAjAsxiAjLig.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/27/ce/2f/27ce2fc4-a338-95ab-3bbe-1b9062cf537d/e6733d76-8afb-4efa-b9a1-9937cdd227f7_STEM_iOS_2208.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b2/b8/d5/b2b8d5ce-7852-5c2c-1bce-4c812c04cb65/329e308a-8a6a-40d8-a1a1-ada1c34e45e8_Mother_iOS_2208.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/25/77/8b/25778baf-1cdf-6732-6fd0-2ec81e1323f0/aebb5dbd-18b1-423e-b417-f6f7864e3404_Recipe_iOS_2208.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/99/2e/c2/992ec242-7589-7262-cfd6-11a6115674d0/426a0b06-acb2-4cec-b9a0-b0e69a124d7e_Winter_AI_iOS_2208.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bc/ea/c0/bceac0a7-89bb-7aac-eeec-4ee64625ce47/4e4d8986-3144-4362-a170-18cb3bab6dd6_Hocky_iOS_2208.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/21/77/bd/2177bd1d-f668-33ec-0c40-dd2d15e1ff1a/1c75c2b6-1845-4523-b90b-01b54f039b78_Pet_iOS_2208.png/392x696bb.png"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6c/a1/6a/6ca16a58-1937-7122-e65b-2d901f84fdbb/oEEEv6yBAvIC3s9IGZ1A83wu5TAjAsxiAjLig.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/27/ce/2f/27ce2fc4-a338-95ab-3bbe-1b9062cf537d/e6733d76-8afb-4efa-b9a1-9937cdd227f7_STEM_iOS_2208.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b2/b8/d5/b2b8d5ce-7852-5c2c-1bce-4c812c04cb65/329e308a-8a6a-40d8-a1a1-ada1c34e45e8_Mother_iOS_2208.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/25/77/8b/25778baf-1cdf-6732-6fd0-2ec81e1323f0/aebb5dbd-18b1-423e-b417-f6f7864e3404_Recipe_iOS_2208.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/99/2e/c2/992ec242-7589-7262-cfd6-11a6115674d0/426a0b06-acb2-4cec-b9a0-b0e69a124d7e_Winter_AI_iOS_2208.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bc/ea/c0/bceac0a7-89bb-7aac-eeec-4ee64625ce47/4e4d8986-3144-4362-a170-18cb3bab6dd6_Hocky_iOS_2208.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/21/77/bd/2177bd1d-f668-33ec-0c40-dd2d15e1ff1a/1c75c2b6-1845-4523-b90b-01b54f039b78_Pet_iOS_2208.png/392x696bb.png"
+      ],
       "versions": [
         {
           "version": "48.1.0",
@@ -370,6 +473,15 @@
       "iconURL": "https://fastsign.dev/tg-icon/ipastar/155.png",
       "icon": "https://fastsign.dev/tg-icon/ipastar/155.png",
       "tintColor": "f16686",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0f/de/16/0fde160d-d4ca-6a68-9cab-d243632d818c/en_04_chat.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0f/de/16/0fde160d-d4ca-6a68-9cab-d243632d818c/en_04_chat.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "1.2",
@@ -490,6 +602,21 @@
       "iconURL": "https://fastsign.dev/tg-icon/ipastar/121.png",
       "icon": "https://fastsign.dev/tg-icon/ipastar/121.png",
       "tintColor": "000000",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/80/a8/26/80a826f5-41d2-5d54-2633-23b3644decbb/en_01_home.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4d/13/ff/4d13ffce-596b-7652-0423-36fa35b46799/en_02_details.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/6f/c4/4a6fc41e-e2a5-50db-1b0c-3e752ce3c386/en_03_series.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/71/d2/0d/71d20dc5-a0cb-1964-d780-0dc4471aba7f/en_04_discover.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/80/a8/26/80a826f5-41d2-5d54-2633-23b3644decbb/en_01_home.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4d/13/ff/4d13ffce-596b-7652-0423-36fa35b46799/en_02_details.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/6f/c4/4a6fc41e-e2a5-50db-1b0c-3e752ce3c386/en_03_series.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/71/d2/0d/71d20dc5-a0cb-1964-d780-0dc4471aba7f/en_04_discover.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "1.1",
@@ -550,6 +677,23 @@
       "iconURL": "https://raw.githubusercontent.com/therealFoxster/AltSource/master/assets/icons/uYou.png",
       "icon": "https://raw.githubusercontent.com/therealFoxster/AltSource/master/assets/icons/uYou.png",
       "tintColor": "000000",
+      "category": "photo-video",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/82/83/4d/82834dd1-c65c-617e-6d9d-4301136c9d01/f8e9777b-ffa7-4739-a350-95f6f0f21327_iOS-5.5-in_1.jpg/392x696bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/cf/6d/73cf6de5-d013-ff24-d69f-e79025e62d44/e232a521-9c49-41e1-b639-49b2e019b4ba_iOS-5.5-in_2.jpg/392x696bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/60/e1/dc60e1a0-9a75-ced0-0f11-19cfaa7e71eb/86a82c25-4511-419d-8c83-8a401ce966b8_iOS-5.5-in_3.jpg/392x696bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/b1/f7/a2b1f71b-9124-6013-8e63-5d8cfe837b0e/f55d6b1f-0579-451d-b2e7-1422c3f26e16_iOS-5.5-in_4.jpg/392x696bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c3/ad/1a/c3ad1a2d-c618-9f75-0f71-7267e981f9fb/cf2a4c2c-6ad7-4dd6-87a6-059e09162309_iOS-5.5-in_5.jpg/392x696bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/82/83/4d/82834dd1-c65c-617e-6d9d-4301136c9d01/f8e9777b-ffa7-4739-a350-95f6f0f21327_iOS-5.5-in_1.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/cf/6d/73cf6de5-d013-ff24-d69f-e79025e62d44/e232a521-9c49-41e1-b639-49b2e019b4ba_iOS-5.5-in_2.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/60/e1/dc60e1a0-9a75-ced0-0f11-19cfaa7e71eb/86a82c25-4511-419d-8c83-8a401ce966b8_iOS-5.5-in_3.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/b1/f7/a2b1f71b-9124-6013-8e63-5d8cfe837b0e/f55d6b1f-0579-451d-b2e7-1422c3f26e16_iOS-5.5-in_4.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c3/ad/1a/c3ad1a2d-c618-9f75-0f71-7267e981f9fb/cf2a4c2c-6ad7-4dd6-87a6-059e09162309_iOS-5.5-in_5.jpg/392x696bb.jpg"
+      ],
       "versions": [
         {
           "version": "21.09.2",
@@ -670,6 +814,23 @@
       "iconURL": "https://raw.githubusercontent.com/YTLitePlus/YTLitePlus-Altstore/main/Youtube_logo-512.png",
       "icon": "https://raw.githubusercontent.com/YTLitePlus/YTLitePlus-Altstore/main/Youtube_logo-512.png",
       "tintColor": "000000",
+      "category": "photo-video",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/82/83/4d/82834dd1-c65c-617e-6d9d-4301136c9d01/f8e9777b-ffa7-4739-a350-95f6f0f21327_iOS-5.5-in_1.jpg/392x696bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/cf/6d/73cf6de5-d013-ff24-d69f-e79025e62d44/e232a521-9c49-41e1-b639-49b2e019b4ba_iOS-5.5-in_2.jpg/392x696bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/60/e1/dc60e1a0-9a75-ced0-0f11-19cfaa7e71eb/86a82c25-4511-419d-8c83-8a401ce966b8_iOS-5.5-in_3.jpg/392x696bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/b1/f7/a2b1f71b-9124-6013-8e63-5d8cfe837b0e/f55d6b1f-0579-451d-b2e7-1422c3f26e16_iOS-5.5-in_4.jpg/392x696bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c3/ad/1a/c3ad1a2d-c618-9f75-0f71-7267e981f9fb/cf2a4c2c-6ad7-4dd6-87a6-059e09162309_iOS-5.5-in_5.jpg/392x696bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/82/83/4d/82834dd1-c65c-617e-6d9d-4301136c9d01/f8e9777b-ffa7-4739-a350-95f6f0f21327_iOS-5.5-in_1.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/cf/6d/73cf6de5-d013-ff24-d69f-e79025e62d44/e232a521-9c49-41e1-b639-49b2e019b4ba_iOS-5.5-in_2.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/60/e1/dc60e1a0-9a75-ced0-0f11-19cfaa7e71eb/86a82c25-4511-419d-8c83-8a401ce966b8_iOS-5.5-in_3.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/b1/f7/a2b1f71b-9124-6013-8e63-5d8cfe837b0e/f55d6b1f-0579-451d-b2e7-1422c3f26e16_iOS-5.5-in_4.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c3/ad/1a/c3ad1a2d-c618-9f75-0f71-7267e981f9fb/cf2a4c2c-6ad7-4dd6-87a6-059e09162309_iOS-5.5-in_5.jpg/392x696bb.jpg"
+      ],
       "versions": [
         {
           "version": "20.31.6",
@@ -700,6 +861,23 @@
       "iconURL": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Youtube_Music_icon.svg/2048px-Youtube_Music_icon.svg.png",
       "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Youtube_Music_icon.svg/2048px-Youtube_Music_icon.svg.png",
       "tintColor": "000000",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/96/a8/ea/96a8eab5-fcd4-efbb-453e-319873918883/APP_IPHONE_55-0.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a1/8c/1a/a18c1a79-ad12-2fd6-2150-eda30cf890bf/APP_IPHONE_55-1.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/32/19/06/32190628-2e46-9a3d-34bf-29a8ab759fae/APP_IPHONE_55-2.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/34/3f/bf/343fbf6b-011e-fe47-8a92-c366bac83a0c/APP_IPHONE_55-3.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/24/5e/d6/245ed6bb-0160-3961-b64d-52ff185712ce/APP_IPHONE_55-4.png/392x696bb.png"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/96/a8/ea/96a8eab5-fcd4-efbb-453e-319873918883/APP_IPHONE_55-0.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a1/8c/1a/a18c1a79-ad12-2fd6-2150-eda30cf890bf/APP_IPHONE_55-1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/32/19/06/32190628-2e46-9a3d-34bf-29a8ab759fae/APP_IPHONE_55-2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/34/3f/bf/343fbf6b-011e-fe47-8a92-c366bac83a0c/APP_IPHONE_55-3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/24/5e/d6/245ed6bb-0160-3961-b64d-52ff185712ce/APP_IPHONE_55-4.png/392x696bb.png"
+      ],
       "versions": [
         {
           "version": "8.26.5",
@@ -817,6 +995,23 @@
       "iconURL": "https://raw.githubusercontent.com/YTLitePlus/YTLitePlus-Altstore/main/Youtube_logo-512.png",
       "icon": "https://raw.githubusercontent.com/YTLitePlus/YTLitePlus-Altstore/main/Youtube_logo-512.png",
       "tintColor": "000000",
+      "category": "photo-video",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/82/83/4d/82834dd1-c65c-617e-6d9d-4301136c9d01/f8e9777b-ffa7-4739-a350-95f6f0f21327_iOS-5.5-in_1.jpg/392x696bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/cf/6d/73cf6de5-d013-ff24-d69f-e79025e62d44/e232a521-9c49-41e1-b639-49b2e019b4ba_iOS-5.5-in_2.jpg/392x696bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/60/e1/dc60e1a0-9a75-ced0-0f11-19cfaa7e71eb/86a82c25-4511-419d-8c83-8a401ce966b8_iOS-5.5-in_3.jpg/392x696bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/b1/f7/a2b1f71b-9124-6013-8e63-5d8cfe837b0e/f55d6b1f-0579-451d-b2e7-1422c3f26e16_iOS-5.5-in_4.jpg/392x696bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c3/ad/1a/c3ad1a2d-c618-9f75-0f71-7267e981f9fb/cf2a4c2c-6ad7-4dd6-87a6-059e09162309_iOS-5.5-in_5.jpg/392x696bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/82/83/4d/82834dd1-c65c-617e-6d9d-4301136c9d01/f8e9777b-ffa7-4739-a350-95f6f0f21327_iOS-5.5-in_1.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/cf/6d/73cf6de5-d013-ff24-d69f-e79025e62d44/e232a521-9c49-41e1-b639-49b2e019b4ba_iOS-5.5-in_2.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/60/e1/dc60e1a0-9a75-ced0-0f11-19cfaa7e71eb/86a82c25-4511-419d-8c83-8a401ce966b8_iOS-5.5-in_3.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/b1/f7/a2b1f71b-9124-6013-8e63-5d8cfe837b0e/f55d6b1f-0579-451d-b2e7-1422c3f26e16_iOS-5.5-in_4.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c3/ad/1a/c3ad1a2d-c618-9f75-0f71-7267e981f9fb/cf2a4c2c-6ad7-4dd6-87a6-059e09162309_iOS-5.5-in_5.jpg/392x696bb.jpg"
+      ],
       "versions": [
         {
           "version": "19.34.2",
@@ -1081,6 +1276,29 @@
       "iconURL": "https://raw.githubusercontent.com/therealFoxster/AltSource/master/assets/icons/Spotify.png",
       "icon": "https://raw.githubusercontent.com/therealFoxster/AltSource/master/assets/icons/Spotify.png",
       "tintColor": "000000",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7a/19/9d/7a199d58-be0e-4ffb-2b02-3925792502ee/IOS_-_6.9_U201d_-__S01_-_EN_U0028US_U0029__U00281_U0029.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/22/cd/77/22cd77c0-749a-bc7e-d368-e4649863cc53/IOS_-_6.9_U201d_-__S02_-_EN_U0028US_U0029.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/31/45/16314539-f1df-97ad-9983-ad30c3f82505/IOS_-_6.9_U201d_-__S03_-_EN_U0028US_U0029.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/2a/f7/d42af7f9-abcf-e5bc-d4c3-c2d5e21fa66c/IOS_-_6.9_U201d_-__S04_-_EN_U0028US_U0029.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fc/a1/e7/fca1e7b6-5030-f47a-9e2f-e56a2c938d8c/IOS_-_6.9_U201d_-__S05_-_EN_U0028US_U0029.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/af/38/12/af381274-b0b1-bab7-f683-6100d537953b/IOS_-_6.9_U201d_-__S06_-_EN_U0028US_U0029.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/c6/9e/2bc69e56-6551-d927-8a83-cddd3146f7e0/IOS_-_6.9_U201d_-__S07_-_EN_U0028US_U0029.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/02/25/fb0225c3-168a-2559-add4-987aff78c7ed/IOS_-_6.9_U201d_-__S08_-_EN_U0028US_U0029.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7a/19/9d/7a199d58-be0e-4ffb-2b02-3925792502ee/IOS_-_6.9_U201d_-__S01_-_EN_U0028US_U0029__U00281_U0029.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/22/cd/77/22cd77c0-749a-bc7e-d368-e4649863cc53/IOS_-_6.9_U201d_-__S02_-_EN_U0028US_U0029.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/31/45/16314539-f1df-97ad-9983-ad30c3f82505/IOS_-_6.9_U201d_-__S03_-_EN_U0028US_U0029.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/2a/f7/d42af7f9-abcf-e5bc-d4c3-c2d5e21fa66c/IOS_-_6.9_U201d_-__S04_-_EN_U0028US_U0029.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fc/a1/e7/fca1e7b6-5030-f47a-9e2f-e56a2c938d8c/IOS_-_6.9_U201d_-__S05_-_EN_U0028US_U0029.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/af/38/12/af381274-b0b1-bab7-f683-6100d537953b/IOS_-_6.9_U201d_-__S06_-_EN_U0028US_U0029.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/c6/9e/2bc69e56-6551-d927-8a83-cddd3146f7e0/IOS_-_6.9_U201d_-__S07_-_EN_U0028US_U0029.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/02/25/fb0225c3-168a-2559-add4-987aff78c7ed/IOS_-_6.9_U201d_-__S08_-_EN_U0028US_U0029.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "8.6.42",

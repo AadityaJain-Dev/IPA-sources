@@ -23,6 +23,17 @@
       "iconURL": "https://raw.githubusercontent.com/wsvn53/scrcpy-mobile/cdbc6ac7d9d2eca1d1cada5281a8f46d800d5b09/scrcpy-ios/scrcpy-ios/Assets.xcassets/AppIcon.appiconset/1024.png",
       "icon": "https://raw.githubusercontent.com/wsvn53/scrcpy-mobile/cdbc6ac7d9d2eca1d1cada5281a8f46d800d5b09/scrcpy-ios/scrcpy-ios/Assets.xcassets/AppIcon.appiconset/1024.png",
       "tintColor": "000000",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9b/18/c2/9b18c210-517b-2ccb-c391-7a112cfaa6a0/209fe6b8-6efb-4fb2-b0c1-d001a143611f_screen1_copy.jpg/392x696bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c5/9f/7a/c59f7a82-91e1-d930-fc54-8fc2f3250beb/88f1a069-3834-4070-978f-f5cd4acf85cb_screen2_copy.jpg/392x696bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9b/18/c2/9b18c210-517b-2ccb-c391-7a112cfaa6a0/209fe6b8-6efb-4fb2-b0c1-d001a143611f_screen1_copy.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c5/9f/7a/c59f7a82-91e1-d930-fc54-8fc2f3250beb/88f1a069-3834-4070-978f-f5cd4acf85cb_screen2_copy.jpg/392x696bb.jpg"
+      ],
       "versions": [
         {
           "version": "4.6.0",

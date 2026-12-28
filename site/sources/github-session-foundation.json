@@ -23,6 +23,25 @@
       "iconURL": "https://raw.githubusercontent.com/session-foundation/session-ios/6323eef57a436a371e23d9a0b1b96b6a860d3920/Session/Meta/Images.xcassets/AppIcons/AppIcon-Meeting.appiconset/Icon-1024.png",
       "icon": "https://raw.githubusercontent.com/session-foundation/session-ios/6323eef57a436a371e23d9a0b1b96b6a860d3920/Session/Meta/Images.xcassets/AppIcons/AppIcon-Meeting.appiconset/Icon-1024.png",
       "tintColor": "01ab5a",
+      "category": "social",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/36/c0/c8/36c0c81d-f174-46b0-115b-db79a2d27213/e03c2a3f-d155-4d9e-b066-8b8a8e2751ed_1.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d7/c8/9f/d7c89f76-d67e-35c9-9a2a-10e7b3886f47/8f618934-da64-40ea-b588-4ce8ac31a62a_2.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e3/56/95/e356953a-99b0-e4fa-e181-15f8c4964d1f/iPhoneSE.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8c/fc/cf/8cfccfcb-c1e2-855b-30bd-c4c352f195a7/40b77487-87b2-48a1-9b37-56c8dc568e0d_4.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1d/0a/4c/1d0a4ccf-7deb-d8a5-3ac8-901ccc02cf6e/c09aa5b1-0918-4fa6-8551-d84e784a6bf3_5.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/52/8c/56528ccc-77d8-139c-4867-540121bb99b7/fb592d40-8196-4b8c-9a1e-e76f603024fb_6.png/392x696bb.png"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/36/c0/c8/36c0c81d-f174-46b0-115b-db79a2d27213/e03c2a3f-d155-4d9e-b066-8b8a8e2751ed_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d7/c8/9f/d7c89f76-d67e-35c9-9a2a-10e7b3886f47/8f618934-da64-40ea-b588-4ce8ac31a62a_2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e3/56/95/e356953a-99b0-e4fa-e181-15f8c4964d1f/iPhoneSE.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8c/fc/cf/8cfccfcb-c1e2-855b-30bd-c4c352f195a7/40b77487-87b2-48a1-9b37-56c8dc568e0d_4.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1d/0a/4c/1d0a4ccf-7deb-d8a5-3ac8-901ccc02cf6e/c09aa5b1-0918-4fa6-8551-d84e784a6bf3_5.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/52/8c/56528ccc-77d8-139c-4867-540121bb99b7/fb592d40-8196-4b8c-9a1e-e76f603024fb_6.png/392x696bb.png"
+      ],
       "versions": [
         {
           "version": "2.15.10",

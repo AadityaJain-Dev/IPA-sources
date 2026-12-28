@@ -21,7 +21,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.naine.doer\n• iOS 15.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDoer is a native iOS client for the Linux.do community forum, built with UIKit and Swift rather than SwiftUI. It gives you a fast, lightweight way to browse and take part in discussions on the go.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/icon.webp",
-      "tintColor": "000000",
+      "tintColor": "3253ac",
       "versions": [
         {
           "version": "1.8.8.1",

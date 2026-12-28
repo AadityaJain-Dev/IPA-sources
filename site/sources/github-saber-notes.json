@@ -22,7 +22,22 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.adilhanney.saber\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSaber is a handwriting notes app with PDF annotation, dark-mode inversion and syncing across your devices.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/saber-notes/saber/1dd4da6b92f423112669c820e3e1d0395f15722c/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/saber-notes/saber/1dd4da6b92f423112669c820e3e1d0395f15722c/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
-      "tintColor": "000000",
+      "tintColor": "b1911c",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1b/ab/e3/1babe353-df5e-68cc-989d-61475d6aad05/2902f267-7870-4a57-a179-fd59b1d6215e_1_home.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1d/1c/3c/1d1c3c79-c07d-9ba6-bc7c-f77ccc6203dd/6b2beae9-7a48-4836-ae94-0f027a14c76a_2_editor.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/28/63/5a286338-c49e-3535-65b2-303545b9b22d/d6cb9302-0e9c-4242-ac99-52660017a0a2_3_login.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/dd/39/5cdd390a-feff-28f2-be99-cee20fbed566/97924c2a-70f1-44d7-a972-e8a18a7485e5_4_settings.png/392x696bb.png"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1b/ab/e3/1babe353-df5e-68cc-989d-61475d6aad05/2902f267-7870-4a57-a179-fd59b1d6215e_1_home.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1d/1c/3c/1d1c3c79-c07d-9ba6-bc7c-f77ccc6203dd/6b2beae9-7a48-4836-ae94-0f027a14c76a_2_editor.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/28/63/5a286338-c49e-3535-65b2-303545b9b22d/d6cb9302-0e9c-4242-ac99-52660017a0a2_3_login.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/dd/39/5cdd390a-feff-28f2-be99-cee20fbed566/97924c2a-70f1-44d7-a972-e8a18a7485e5_4_settings.png/392x696bb.png"
+      ],
       "versions": [
         {
           "version": "1.38.0",

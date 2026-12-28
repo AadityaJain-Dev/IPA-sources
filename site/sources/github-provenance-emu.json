@@ -1,14 +1,14 @@
 {
-  "name": "Provenance-EMU",
+  "name": "Provenance Emu",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-provenance-emu",
   "subtitle": "Developer’s own releases",
-  "description": "Apps from Provenance-EMU, a developer’s own releases: 4 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
+  "description": "Apps from Provenance Emu, a developer’s own releases: 4 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-provenance-emu.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-provenance-emu.png",
   "website": "https://github.com/Provenance-Emu",
   "tintColor": "1c71f1",
   "META": {
-    "repoName": "Provenance-EMU",
+    "repoName": "Provenance Emu",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-provenance-emu.png"
   },
   "news": [],
@@ -26,6 +26,15 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "1736",
+          "date": "2026-12-28",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1736.ipa",
+          "size": 145922715,
+          "minOSVersion": "17.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.joemattiello.iCube\n• iOS 17.0 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation…"
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "1714",
           "date": "2026-12-28",
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1714.ipa",
@@ -37,8 +46,8 @@
       "version": "1.0.0",
       "versionDate": "2026-12-28",
       "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.joemattiello.iCube\n• iOS 17.0 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation…",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1714.ipa",
-      "size": 145901269,
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1736.ipa",
+      "size": 145922715,
       "minOSVersion": "17.0",
       "fullDate": "20261228000000",
       "type": 1
@@ -52,7 +61,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.provenance-emu.provenance.alpha\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nProvenance is a retro game emulator supporting 60+ systems, from NES and SNES to N64, PlayStation, and GBA. This alpha build from the develop branch adds the latest features and fixes, but may contain bugs, so install it alongside the stable version to test safely.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork@2x.png",
       "icon": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork@2x.png",
-      "tintColor": "000000",
+      "tintColor": "1d72f2",
       "versions": [
         {
           "version": "3.4.0",
@@ -83,6 +92,23 @@
       "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork@2x.png",
       "icon": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork@2x.png",
       "tintColor": "000000",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/26/f2/9f26f298-5f77-ee69-745a-7b7bdb0d0fd6/image1.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d8/67/b4/d867b49e-203f-1172-6287-667e16913966/image2.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8e/dd/6a/8edd6aad-2e5a-564c-d8b4-8dc82a86cddd/image3.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ea/03/c7/ea03c780-4aac-d272-d172-22a0d4456a2e/image4.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cb/1a/95/cb1a955b-7fe9-6d0d-7f16-cad22d64e48a/image5.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/26/f2/9f26f298-5f77-ee69-745a-7b7bdb0d0fd6/image1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d8/67/b4/d867b49e-203f-1172-6287-667e16913966/image2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8e/dd/6a/8edd6aad-2e5a-564c-d8b4-8dc82a86cddd/image3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ea/03/c7/ea03c780-4aac-d272-d172-22a0d4456a2e/image4.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cb/1a/95/cb1a955b-7fe9-6d0d-7f16-cad22d64e48a/image5.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "3.3.0",

@@ -23,6 +23,25 @@
       "iconURL": "https://raw.githubusercontent.com/Blueturboguy07/noscroll/9699193acf52bf71acd39057e98651ab41fa5309/ios/NoScroll/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "icon": "https://raw.githubusercontent.com/Blueturboguy07/noscroll/9699193acf52bf71acd39057e98651ab41fa5309/ios/NoScroll/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "tintColor": "262237",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/88/52/96/88529655-acd5-ef84-1798-6081ee2e3768/01-home.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e0/3b/c9/e03bc967-1c33-e142-0643-dcff97dc6c7d/02-youtube-no-shorts-tab.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/49/5c/07/495c075d-2158-7898-dca6-e9d8a0b1cadc/03-youtube-switches.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/52/59/a3525908-c09d-c591-b0ab-3f50d78e2642/04-how-blocking-works.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/61/3d/8d613d4c-c7e9-2980-0623-eb42142ce58c/05-settings.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/ba/94/93ba946a-8a4f-6b85-cf30-cd7b2b1d546e/06-add-widgets.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/88/52/96/88529655-acd5-ef84-1798-6081ee2e3768/01-home.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e0/3b/c9/e03bc967-1c33-e142-0643-dcff97dc6c7d/02-youtube-no-shorts-tab.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/49/5c/07/495c075d-2158-7898-dca6-e9d8a0b1cadc/03-youtube-switches.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/52/59/a3525908-c09d-c591-b0ab-3f50d78e2642/04-how-blocking-works.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/61/3d/8d613d4c-c7e9-2980-0623-eb42142ce58c/05-settings.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/ba/94/93ba946a-8a4f-6b85-cf30-cd7b2b1d546e/06-add-widgets.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "0.1.11",

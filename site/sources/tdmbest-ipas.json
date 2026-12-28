@@ -52,6 +52,21 @@
       "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/150.png",
       "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/150.png",
       "tintColor": "000000",
+      "category": "developer",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/e4/d9/8ee4d91d-13c4-29d6-e76a-d5c64d629e1b/iphone-1-terminal-commands.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7e/3f/dd/7e3fdde1-1633-4891-eb94-cc784ac74cd6/iphone-2-workspace.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/05/f3/9e/05f39ee1-de1c-ea1d-38ee-b0f5a2b45e06/iphone-3-files-app.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/23/99/ec/2399eccb-2ec6-aba8-79f1-663d9b0109e8/iphone-4-llm-chat.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/e4/d9/8ee4d91d-13c4-29d6-e76a-d5c64d629e1b/iphone-1-terminal-commands.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7e/3f/dd/7e3fdde1-1633-4891-eb94-cc784ac74cd6/iphone-2-workspace.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/05/f3/9e/05f39ee1-de1c-ea1d-38ee-b0f5a2b45e06/iphone-3-files-app.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/23/99/ec/2399eccb-2ec6-aba8-79f1-663d9b0109e8/iphone-4-llm-chat.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "1.3",
@@ -502,6 +517,23 @@
       "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/142.png",
       "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/142.png",
       "tintColor": "000000",
+      "category": "games",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple71/v4/b9/65/77/b96577f8-051e-383a-2d09-c8dae92d84a2/pr_source.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple62/v4/ee/17/fe/ee17fea0-6022-4379-e0eb-36192ae52843/pr_source.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple71/v4/ad/ac/39/adac3940-4fe0-56f7-5bc9-3dd4f46aeb3c/pr_source.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple42/v4/f3/87/08/f38708a5-860d-c69e-e25d-9e410b34e1e2/pr_source.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple42/v4/44/ef/1c/44ef1ca6-ca52-98ce-e4ef-5a16535380c6/pr_source.png/406x228bb.png"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple71/v4/b9/65/77/b96577f8-051e-383a-2d09-c8dae92d84a2/pr_source.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple62/v4/ee/17/fe/ee17fea0-6022-4379-e0eb-36192ae52843/pr_source.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple71/v4/ad/ac/39/adac3940-4fe0-56f7-5bc9-3dd4f46aeb3c/pr_source.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple42/v4/f3/87/08/f38708a5-860d-c69e-e25d-9e410b34e1e2/pr_source.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple42/v4/44/ef/1c/44ef1ca6-ca52-98ce-e4ef-5a16535380c6/pr_source.png/406x228bb.png"
+      ],
       "versions": [
         {
           "version": "1.04",
@@ -532,6 +564,33 @@
       "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/143.png",
       "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/143.png",
       "tintColor": "000000",
+      "category": "games",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/13/4a/fc/134afc5d-4190-2dec-6c41-a11104a4b058/pr_source.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/7d/ba/ff/7dbaff44-3d5c-e763-91fb-56037309e03a/pr_source.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/b1/5d/c2/b15dc29f-cace-44c2-16ce-5c6276dfe9db/pr_source.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/00/2b/c2/002bc231-6ea2-4a2d-6b67-2b3ef4b2593d/pr_source.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/d6/db/60/d6db60ec-478f-9fa8-5df5-73813272a38b/pr_source.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/d7/ee/bb/d7eebbaa-a993-c5ea-861e-40e68ff30a54/pr_source.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/e9/e8/80/e9e88092-2a37-aa14-39ce-8e48ff2f7f6d/pr_source.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/a9/c0/69/a9c06918-65ef-455e-9bde-65a605a013db/pr_source.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/e2/22/2f/e2222f54-c727-d82f-9e97-bebb8913ccc3/pr_source.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/70/de/32/70de325d-f08d-94df-72ee-3fcee116da13/pr_source.png/406x228bb.png"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/13/4a/fc/134afc5d-4190-2dec-6c41-a11104a4b058/pr_source.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/7d/ba/ff/7dbaff44-3d5c-e763-91fb-56037309e03a/pr_source.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/b1/5d/c2/b15dc29f-cace-44c2-16ce-5c6276dfe9db/pr_source.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/00/2b/c2/002bc231-6ea2-4a2d-6b67-2b3ef4b2593d/pr_source.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/d6/db/60/d6db60ec-478f-9fa8-5df5-73813272a38b/pr_source.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/d7/ee/bb/d7eebbaa-a993-c5ea-861e-40e68ff30a54/pr_source.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/e9/e8/80/e9e88092-2a37-aa14-39ce-8e48ff2f7f6d/pr_source.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/a9/c0/69/a9c06918-65ef-455e-9bde-65a605a013db/pr_source.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/e2/22/2f/e2222f54-c727-d82f-9e97-bebb8913ccc3/pr_source.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/70/de/32/70de325d-f08d-94df-72ee-3fcee116da13/pr_source.png/406x228bb.png"
+      ],
       "versions": [
         {
           "version": "1.0.2",
@@ -562,6 +621,33 @@
       "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/123.png",
       "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/123.png",
       "tintColor": "000000",
+      "category": "games",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/bc/91/ae/bc91aee6-5d79-d11c-82b6-fc508370bb9b/2024d625-b329-4a12-872d-a83b01c70824_2208x1242_en-5.jpg/406x228bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/29/fb/f4/29fbf41d-de2a-3f3c-3c35-f9656d6e9fc5/52e93e9f-96e2-443e-9604-20fdcb839740_2208x1242_en-3.jpg/406x228bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/cc/3c/86/cc3c865f-b011-9b8f-4034-591dde9b6abd/8d0436f2-319b-44cf-9c9d-1c08ff997dac_2208x1242_en-2.jpg/406x228bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/78/b8/86/78b886ea-3cce-5b50-33f9-80da5434fe11/3e23041c-5074-4ee2-9540-c5475c5eca98_1242x2208_kr-1.jpg/406x228bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/77/fd/39/77fd39a6-bb02-0db5-dbfe-567a26488075/b6308a2d-d7cc-4d66-afd1-80622c205178_1242x2208_kr-2.jpg/406x228bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/ab/0d/f2/ab0df235-0478-7129-4174-4d37e8cfc13c/d359a77d-db8c-4017-9cde-600dd50d7ed3_1242x2208_kr-3.jpg/406x228bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/31/88/23/318823ba-2426-4a85-bbdc-a9f9bdaa80c1/705d5436-1fa0-4b73-b154-8cd62b9db72f_1242x2208_kr-4.jpg/406x228bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/2b/c9/45/2bc9459c-ef92-e811-1bf6-26522f8494b5/50965960-c5db-40af-bbbb-d287a4336203_1242x2208_kr-5.jpg/406x228bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/fc/72/22/fc722241-f29a-02d5-a05c-7d8501f32522/53690623-540a-4c9f-8d22-1878b6ac21e4_2208x1242_en-1.jpg/406x228bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/0c/7d/25/0c7d25a1-d6e5-87a6-fb8f-23afb4e8371b/3b459660-ed70-4dea-9fd4-fb1bad0fcec7_2208x1242_en-4.jpg/406x228bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/bc/91/ae/bc91aee6-5d79-d11c-82b6-fc508370bb9b/2024d625-b329-4a12-872d-a83b01c70824_2208x1242_en-5.jpg/406x228bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/29/fb/f4/29fbf41d-de2a-3f3c-3c35-f9656d6e9fc5/52e93e9f-96e2-443e-9604-20fdcb839740_2208x1242_en-3.jpg/406x228bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/cc/3c/86/cc3c865f-b011-9b8f-4034-591dde9b6abd/8d0436f2-319b-44cf-9c9d-1c08ff997dac_2208x1242_en-2.jpg/406x228bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/78/b8/86/78b886ea-3cce-5b50-33f9-80da5434fe11/3e23041c-5074-4ee2-9540-c5475c5eca98_1242x2208_kr-1.jpg/406x228bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/77/fd/39/77fd39a6-bb02-0db5-dbfe-567a26488075/b6308a2d-d7cc-4d66-afd1-80622c205178_1242x2208_kr-2.jpg/406x228bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/ab/0d/f2/ab0df235-0478-7129-4174-4d37e8cfc13c/d359a77d-db8c-4017-9cde-600dd50d7ed3_1242x2208_kr-3.jpg/406x228bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/31/88/23/318823ba-2426-4a85-bbdc-a9f9bdaa80c1/705d5436-1fa0-4b73-b154-8cd62b9db72f_1242x2208_kr-4.jpg/406x228bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/2b/c9/45/2bc9459c-ef92-e811-1bf6-26522f8494b5/50965960-c5db-40af-bbbb-d287a4336203_1242x2208_kr-5.jpg/406x228bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/fc/72/22/fc722241-f29a-02d5-a05c-7d8501f32522/53690623-540a-4c9f-8d22-1878b6ac21e4_2208x1242_en-1.jpg/406x228bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/0c/7d/25/0c7d25a1-d6e5-87a6-fb8f-23afb4e8371b/3b459660-ed70-4dea-9fd4-fb1bad0fcec7_2208x1242_en-4.jpg/406x228bb.jpg"
+      ],
       "versions": [
         {
           "version": "6.5.0",
@@ -682,6 +768,17 @@
       "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/72.png",
       "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/72.png",
       "tintColor": "000000",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8c/d0/7c/8cd07c4e-1d34-bb5a-8961-ea175633f521/42dcc264-0a32-47ed-bae8-87b33595034d_Screenshot_2024-06-17_at_10.04.28_U202fAM.jpeg/406x228bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a4/ea/b1/a4eab1f4-588d-acf8-6f39-0bc107350c23/caf49b08-3dec-4ba8-9055-09cfa854f7d4_Screenshot_2024-06-17_at_10.05.13_U202fAM.jpeg/406x228bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8c/d0/7c/8cd07c4e-1d34-bb5a-8961-ea175633f521/42dcc264-0a32-47ed-bae8-87b33595034d_Screenshot_2024-06-17_at_10.04.28_U202fAM.jpeg/406x228bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a4/ea/b1/a4eab1f4-588d-acf8-6f39-0bc107350c23/caf49b08-3dec-4ba8-9055-09cfa854f7d4_Screenshot_2024-06-17_at_10.05.13_U202fAM.jpeg/406x228bb.jpg"
+      ],
       "versions": [
         {
           "version": "2024.8.11",
@@ -742,6 +839,21 @@
       "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/55.png",
       "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/55.png",
       "tintColor": "000000",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/39/51/4b/39514baa-98fa-50d4-2ced-125dbf21bef3/426ff81c-703d-4b0e-bc63-73e7b380176c_pwscreenshot1.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/b0/a3/0d/b0a30db3-7ee4-0ecc-a5f8-9974baa27cb7/8ab85663-63f5-400d-acee-564d720ca04f_pwscreenshot2.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/9a/21/f8/9a21f8fe-e0cc-d8c0-c403-5cad8b5ff6b5/2e6580c1-c82f-4510-a271-e19a9643fec2_pwscreenshot3.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/c2/72/d4/c272d47d-766a-fa5b-60ce-4c240b0b1982/8ea5e553-2dbe-4337-8f14-c772869bda8e_pwscreenshot4.png/392x696bb.png"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/39/51/4b/39514baa-98fa-50d4-2ced-125dbf21bef3/426ff81c-703d-4b0e-bc63-73e7b380176c_pwscreenshot1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/b0/a3/0d/b0a30db3-7ee4-0ecc-a5f8-9974baa27cb7/8ab85663-63f5-400d-acee-564d720ca04f_pwscreenshot2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/9a/21/f8/9a21f8fe-e0cc-d8c0-c403-5cad8b5ff6b5/2e6580c1-c82f-4510-a271-e19a9643fec2_pwscreenshot3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/c2/72/d4/c272d47d-766a-fa5b-60ce-4c240b0b1982/8ea5e553-2dbe-4337-8f14-c772869bda8e_pwscreenshot4.png/392x696bb.png"
+      ],
       "versions": [
         {
           "version": "840",
@@ -772,6 +884,25 @@
       "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/48.png",
       "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/48.png",
       "tintColor": "000000",
+      "category": "games",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/c5/33/50c53367-f550-6a56-0d79-f046410e8554/aadec592-6ff4-4357-881f-4f05b854f011_1242x2208_5.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/6a/e2/e26ae2fd-210d-5acf-8eb0-05da090ffb30/10582932-d39e-47bd-9e46-092fdfef6e85_1242x2208_2.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/18/73/f1/1873f105-469f-52e0-6d41-b376919700fb/40d01499-34b6-4016-8518-3a1153385d0e_1242x2208_1.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/4b/ad/9c4bad18-16a9-c883-dc53-976351899a5c/e08fe51b-805a-4fe2-8a90-155064df6e6b_1242x2208_all-cars.jpg/392x696bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bb/e6/cd/bbe6cd08-9bc9-63f1-a06b-b608130ebb42/b5704fc9-22b8-4cf1-aaf2-4d2189d9b7c3_1242x2208_all-stages.jpg/392x696bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2a/a2/06/2aa2060f-9dfd-0df9-0c16-c6e991b88a54/0192f411-f503-4bc5-a879-8c736114d7ec_1242x2208_3.png/392x696bb.png"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/c5/33/50c53367-f550-6a56-0d79-f046410e8554/aadec592-6ff4-4357-881f-4f05b854f011_1242x2208_5.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/6a/e2/e26ae2fd-210d-5acf-8eb0-05da090ffb30/10582932-d39e-47bd-9e46-092fdfef6e85_1242x2208_2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/18/73/f1/1873f105-469f-52e0-6d41-b376919700fb/40d01499-34b6-4016-8518-3a1153385d0e_1242x2208_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/4b/ad/9c4bad18-16a9-c883-dc53-976351899a5c/e08fe51b-805a-4fe2-8a90-155064df6e6b_1242x2208_all-cars.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bb/e6/cd/bbe6cd08-9bc9-63f1-a06b-b608130ebb42/b5704fc9-22b8-4cf1-aaf2-4d2189d9b7c3_1242x2208_all-stages.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2a/a2/06/2aa2060f-9dfd-0df9-0c16-c6e991b88a54/0192f411-f503-4bc5-a879-8c736114d7ec_1242x2208_3.png/392x696bb.png"
+      ],
       "versions": [
         {
           "version": "4.19.5",
@@ -802,6 +933,23 @@
       "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/43.png",
       "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/43.png",
       "tintColor": "000000",
+      "category": "games",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/f2/56/0bf256b7-9199-1f05-4dc1-54b8d3067ff4/pr_source.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c0/2b/f9/c02bf930-c845-ae07-fb3c-9a10a32bb611/pr_source.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/9d/30/179d309c-1a18-455c-09fe-97048ec6d0e9/pr_source.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/5d/14/ed5d1445-60b7-0914-9b52-a3c97cd88025/pr_source.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/3b/d6/0e3bd648-7e99-a13c-6946-388fe0c86cf4/pr_source.png/406x228bb.png"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/f2/56/0bf256b7-9199-1f05-4dc1-54b8d3067ff4/pr_source.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c0/2b/f9/c02bf930-c845-ae07-fb3c-9a10a32bb611/pr_source.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/9d/30/179d309c-1a18-455c-09fe-97048ec6d0e9/pr_source.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/5d/14/ed5d1445-60b7-0914-9b52-a3c97cd88025/pr_source.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/3b/d6/0e3bd648-7e99-a13c-6946-388fe0c86cf4/pr_source.png/406x228bb.png"
+      ],
       "versions": [
         {
           "version": "1.9.15",
@@ -862,6 +1010,31 @@
       "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/36.png",
       "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/36.png",
       "tintColor": "000000",
+      "category": "games",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/79/e8/29/79e8293f-0fc9-37b0-7207-33703399e46b/1ee4e1bf-10c1-4a8a-bb6e-98945dbab06e_MFP_RFR_phone_2208x1242_1.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/97/ec/34/97ec3430-a72d-b406-1241-8b4c1d4f3620/d52b9a4e-360d-4f76-a307-bdebd38f5f23_MFP_RFR_phone_2208x1242_2.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/83/9b/7f/839b7f84-82c9-316d-73e1-b760b45e4611/67dda030-3208-4693-a9fe-f4fb27409fc5_MFP_RFR_phone_2208x1242_3.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/30/68/e5/3068e519-f469-cd21-2636-f9e8bb8cca6b/009bd47b-507e-4a0b-9c3c-969ad5ade74b_MFP_RFR_phone_2208x1242_4.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/02/45/af/0245afbd-17c7-a383-febb-83e7c5f9f74c/f543f005-cd97-4446-b3f6-e89880d94755_MFP_RFR_phone_2208x1242_5.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/b3/d8/99/b3d899b1-a002-0b19-ff3f-354477dbf20f/a8ac1182-5cab-4a5c-a839-fb83147bdb64_MFP_RFR_phone_2208x1242_6.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/fd/40/95/fd4095ea-d0bc-11b4-0c0c-0c6d3cb71655/89feef77-c1fb-49e1-82ac-8a6400c87ab1_MFP_RFR_phone_2208x1242_7.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/e1/cc/73/e1cc73a9-21c3-0662-3824-94525fa2b044/1c2f09a8-b04b-4b2d-9ae5-9af9da59029b_MFP_RFR_phone_2208x1242_8.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/85/c8/c2/85c8c2ff-8b4a-4bfb-147c-296db0afdab0/1d889f0a-9b3a-4156-952d-5bea2883041c_MFP_RFR_phone_2208x1242_9.png/406x228bb.png"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/79/e8/29/79e8293f-0fc9-37b0-7207-33703399e46b/1ee4e1bf-10c1-4a8a-bb6e-98945dbab06e_MFP_RFR_phone_2208x1242_1.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/97/ec/34/97ec3430-a72d-b406-1241-8b4c1d4f3620/d52b9a4e-360d-4f76-a307-bdebd38f5f23_MFP_RFR_phone_2208x1242_2.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/83/9b/7f/839b7f84-82c9-316d-73e1-b760b45e4611/67dda030-3208-4693-a9fe-f4fb27409fc5_MFP_RFR_phone_2208x1242_3.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/30/68/e5/3068e519-f469-cd21-2636-f9e8bb8cca6b/009bd47b-507e-4a0b-9c3c-969ad5ade74b_MFP_RFR_phone_2208x1242_4.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/02/45/af/0245afbd-17c7-a383-febb-83e7c5f9f74c/f543f005-cd97-4446-b3f6-e89880d94755_MFP_RFR_phone_2208x1242_5.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/b3/d8/99/b3d899b1-a002-0b19-ff3f-354477dbf20f/a8ac1182-5cab-4a5c-a839-fb83147bdb64_MFP_RFR_phone_2208x1242_6.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/fd/40/95/fd4095ea-d0bc-11b4-0c0c-0c6d3cb71655/89feef77-c1fb-49e1-82ac-8a6400c87ab1_MFP_RFR_phone_2208x1242_7.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/e1/cc/73/e1cc73a9-21c3-0662-3824-94525fa2b044/1c2f09a8-b04b-4b2d-9ae5-9af9da59029b_MFP_RFR_phone_2208x1242_8.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/85/c8/c2/85c8c2ff-8b4a-4bfb-147c-296db0afdab0/1d889f0a-9b3a-4156-952d-5bea2883041c_MFP_RFR_phone_2208x1242_9.png/406x228bb.png"
+      ],
       "versions": [
         {
           "version": "1.12",
@@ -892,6 +1065,33 @@
       "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/35.png",
       "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/35.png",
       "tintColor": "000000",
+      "category": "lifestyle",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0f/2c/e6/0f2ce629-36d2-dfd0-88ee-113792e4f941/01-get-stronger-every-session.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/55/b7/0a/55b70ad2-8ece-723d-039e-40ce29ff86aa/02-hero-continued.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e0/c1/8a/e0c18adf-4ac4-e42d-bcdd-7f30c8090627/03-progressive-overload-automated.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/96/73/7f/96737fe9-528a-fa46-8251-248fe1ec1334/04-perfect-your-form-guided-exercises.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8c/2e/d2/8c2ed2f1-7dee-7ad0-bc56-8e8c71c513da/07-progress-you-can-actually-see.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/33/ca/1f/33ca1f94-e7d5-d9a8-a170-889b63623024/06-machine-taken-swap-it.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/81/df/2b81dfbd-0b4d-22fd-5ca1-b604363bef39/05-train-from-your-wrist.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/96/44/79964469-b128-2ea3-a2a1-72995ad2c185/08-recover-as-hard-as-you-train.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/32/00/cc/3200cc0f-be00-cec2-0ecb-6097fe965026/10-real-coaches-in-your-pocket.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cc/51/43/cc514398-6987-0381-e3dc-9db9b6b7b1da/09-train-with-your-friends.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0f/2c/e6/0f2ce629-36d2-dfd0-88ee-113792e4f941/01-get-stronger-every-session.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/55/b7/0a/55b70ad2-8ece-723d-039e-40ce29ff86aa/02-hero-continued.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e0/c1/8a/e0c18adf-4ac4-e42d-bcdd-7f30c8090627/03-progressive-overload-automated.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/96/73/7f/96737fe9-528a-fa46-8251-248fe1ec1334/04-perfect-your-form-guided-exercises.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8c/2e/d2/8c2ed2f1-7dee-7ad0-bc56-8e8c71c513da/07-progress-you-can-actually-see.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/33/ca/1f/33ca1f94-e7d5-d9a8-a170-889b63623024/06-machine-taken-swap-it.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/81/df/2b81dfbd-0b4d-22fd-5ca1-b604363bef39/05-train-from-your-wrist.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/96/44/79964469-b128-2ea3-a2a1-72995ad2c185/08-recover-as-hard-as-you-train.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/32/00/cc/3200cc0f-be00-cec2-0ecb-6097fe965026/10-real-coaches-in-your-pocket.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cc/51/43/cc514398-6987-0381-e3dc-9db9b6b7b1da/09-train-with-your-friends.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "1.12.5",
@@ -922,6 +1122,15 @@
       "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/22.png",
       "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/22.png",
       "tintColor": "000000",
+      "category": "lifestyle",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/b2/63/5f/b2635f10-dc87-e4ff-838b-931aa5a96d8a/mzl.alvqgvta.png/392x696bb.png"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/b2/63/5f/b2635f10-dc87-e4ff-838b-931aa5a96d8a/mzl.alvqgvta.png/392x696bb.png"
+      ],
       "versions": [
         {
           "version": "2.3.2",
@@ -952,6 +1161,29 @@
       "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/14.png",
       "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/14.png",
       "tintColor": "000000",
+      "category": "games",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6f/52/e3/6f52e328-4a70-7446-6ffd-e68ed7afeb6d/1900bfbd-7850-4c6a-9217-6b12dd3dc577_Screen_2_Iphone_7_ENG.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/da/8c/51da8cf6-66b6-d0e7-3eb1-b36a705458ec/38f9ff90-62d9-481b-a00f-53023ef689ce_Screen_7_Iphone_7_ENG.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/63/d4/47/63d44768-0adb-c233-a3d2-6ccc9c574919/eda801b6-f369-4c1b-8568-5dcd577f33f3_Screen_3_Iphone_7_ENG.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/47/78/6c/47786c57-a153-6410-c563-7a35d9ce84e6/038f7f7e-99f3-469d-bd10-d1db739c9707_Screen_8_Iphone_7_ENG.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/68/aa/c7/68aac782-0732-23f7-78f9-8d630cc9b7e3/7a836411-15d2-49ca-a8d5-ab66efd696e2_Screen_5_Iphone_7_ENG.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7b/04/b4/7b04b463-9240-d282-f6c2-cb2ad369625c/01970f07-630a-496f-97a1-ff9ae307d820_Screen_6_Iphone_7_ENG.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/74/7c/e6747c96-35ad-93f3-6bfc-16d39bf63b4b/9633f775-1433-47d8-87be-0dbff7e1d6f7_Screen_4_Iphone_7_ENG.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/21/c6/8d21c628-b65b-dd7b-6a4e-19f75687c3a0/1d1e440e-794a-4463-a900-4a6f92abc73c_Screen_1_Iphone_7_ENG.png/406x228bb.png"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6f/52/e3/6f52e328-4a70-7446-6ffd-e68ed7afeb6d/1900bfbd-7850-4c6a-9217-6b12dd3dc577_Screen_2_Iphone_7_ENG.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/da/8c/51da8cf6-66b6-d0e7-3eb1-b36a705458ec/38f9ff90-62d9-481b-a00f-53023ef689ce_Screen_7_Iphone_7_ENG.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/63/d4/47/63d44768-0adb-c233-a3d2-6ccc9c574919/eda801b6-f369-4c1b-8568-5dcd577f33f3_Screen_3_Iphone_7_ENG.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/47/78/6c/47786c57-a153-6410-c563-7a35d9ce84e6/038f7f7e-99f3-469d-bd10-d1db739c9707_Screen_8_Iphone_7_ENG.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/68/aa/c7/68aac782-0732-23f7-78f9-8d630cc9b7e3/7a836411-15d2-49ca-a8d5-ab66efd696e2_Screen_5_Iphone_7_ENG.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7b/04/b4/7b04b463-9240-d282-f6c2-cb2ad369625c/01970f07-630a-496f-97a1-ff9ae307d820_Screen_6_Iphone_7_ENG.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/74/7c/e6747c96-35ad-93f3-6bfc-16d39bf63b4b/9633f775-1433-47d8-87be-0dbff7e1d6f7_Screen_4_Iphone_7_ENG.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/21/c6/8d21c628-b65b-dd7b-6a4e-19f75687c3a0/1d1e440e-794a-4463-a900-4a6f92abc73c_Screen_1_Iphone_7_ENG.png/406x228bb.png"
+      ],
       "versions": [
         {
           "version": "1.10",
@@ -982,6 +1214,29 @@
       "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/28.png",
       "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/28.png",
       "tintColor": "000000",
+      "category": "games",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/2c/96/502c96cf-69ba-950a-acae-57464eaf150d/LevelUpV1SSiPhone14ProMax_AlienInvasion_storescreenshot_AE0_1290x2796_.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/aa/ec/2b/aaec2bbc-0117-006a-bfc6-ba2d3a0ea558/DevourHumansSSiPhone14ProMax_AlienInvasion_storescreenshot_AC2_1290x2796_.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/75/c9/4a75c9e8-764c-27fa-4560-6cb2c3c862ad/DefeatBossesSSiPhone14ProMax_AlienInvasion_storescreenshot_AC2_1290x2796_.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/0a/f0/7e0af06c-8b53-3da9-c3d0-a127c4ad3cea/UnlockGatesSSiPhone14ProMax_AlienInvasion_storescreenshot_AC2_1290x2796_.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c5/d3/d4/c5d3d4f9-a77f-2b81-141d-614bc86bacec/CatchDemonsSSiPhone14ProMax_AlienInvasion_storescreenshot_AC2_1290x2796_.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3d/4e/13/3d4e1354-ff50-ab0f-d567-371cd7bb4714/GrindResourcesSSiPhone14ProMax_AlienInvasion_storescreenshot_AC2_1290x2796_.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1e/a4/c2/1ea4c20e-0b0b-24f8-5698-983925471410/UpgradeSkillsSSiPhone14ProMax_AlienInvasion_storescreenshot_AC2_1290x2796_.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/82/ae/da/82aeda5f-5c04-e45d-177c-d1670956b93c/UpgradeAlienSSiPhone14ProMax_AlienInvasion_storescreenshot_AC2_1290x2796_.jpg/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/2c/96/502c96cf-69ba-950a-acae-57464eaf150d/LevelUpV1SSiPhone14ProMax_AlienInvasion_storescreenshot_AE0_1290x2796_.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/aa/ec/2b/aaec2bbc-0117-006a-bfc6-ba2d3a0ea558/DevourHumansSSiPhone14ProMax_AlienInvasion_storescreenshot_AC2_1290x2796_.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/75/c9/4a75c9e8-764c-27fa-4560-6cb2c3c862ad/DefeatBossesSSiPhone14ProMax_AlienInvasion_storescreenshot_AC2_1290x2796_.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/0a/f0/7e0af06c-8b53-3da9-c3d0-a127c4ad3cea/UnlockGatesSSiPhone14ProMax_AlienInvasion_storescreenshot_AC2_1290x2796_.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c5/d3/d4/c5d3d4f9-a77f-2b81-141d-614bc86bacec/CatchDemonsSSiPhone14ProMax_AlienInvasion_storescreenshot_AC2_1290x2796_.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3d/4e/13/3d4e1354-ff50-ab0f-d567-371cd7bb4714/GrindResourcesSSiPhone14ProMax_AlienInvasion_storescreenshot_AC2_1290x2796_.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1e/a4/c2/1ea4c20e-0b0b-24f8-5698-983925471410/UpgradeSkillsSSiPhone14ProMax_AlienInvasion_storescreenshot_AC2_1290x2796_.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/82/ae/da/82aeda5f-5c04-e45d-177c-d1670956b93c/UpgradeAlienSSiPhone14ProMax_AlienInvasion_storescreenshot_AC2_1290x2796_.jpg/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "3.2.0",
@@ -1012,6 +1267,21 @@
       "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/24.png",
       "icon": "https://fastsign.dev/tg-icon/tdmbest-ipas/24.png",
       "tintColor": "000000",
+      "category": "lifestyle",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1b/99/c5/1b99c5f3-ebe5-cf56-4b88-684b497902e5/mzl.pthcstas.jpg/392x696bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/05/fe/8a05fe80-22b1-0d14-b450-f527f5481748/mzl.joqfwqva.jpg/392x696bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a6/be/60/a6be6033-f821-b636-1055-3863461621fb/mzl.iirzesut.jpg/392x696bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2d/38/21/2d3821d1-9c21-8ac4-a508-03ccb0001642/mzl.qrkvmiuu.jpg/392x696bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1b/99/c5/1b99c5f3-ebe5-cf56-4b88-684b497902e5/mzl.pthcstas.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/05/fe/8a05fe80-22b1-0d14-b450-f527f5481748/mzl.joqfwqva.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a6/be/60/a6be6033-f821-b636-1055-3863461621fb/mzl.iirzesut.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2d/38/21/2d3821d1-9c21-8ac4-a508-03ccb0001642/mzl.qrkvmiuu.jpg/392x696bb.jpg"
+      ],
       "versions": [
         {
           "version": "7.0.1",

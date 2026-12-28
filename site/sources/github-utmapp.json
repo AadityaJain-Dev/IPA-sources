@@ -22,7 +22,26 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.utmapp.UTM\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUTM is a virtual machine host for iPhone and iPad that runs Windows, Linux, Android and more, with support for over 30 processors via QEMU. This build requires AltJIT, so install UTM SE instead if you need slower emulation without JIT.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://alt.getutm.app/icon.png",
       "icon": "https://alt.getutm.app/icon.png",
-      "tintColor": "000000",
+      "tintColor": "050aae",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/66/54/90/66549010-0eca-62ba-902e-dacff638bab5/Screenshot_2026-10-16_at_4.47.43_U202fPM.png/800x500bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2e/1c/ce/2e1cce99-6bb5-b98b-8544-4d97c22fc430/Screenshot_2026-10-16_at_4.32.59_U202fPM.png/800x500bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/7e/1f/6b7e1fd0-dd68-dfe5-ea11-e4f6489f420f/Screenshot_2026-10-16_at_4.54.50_U202fPM.png/800x500bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7a/ee/8c/7aee8c0f-e865-47ca-e28f-05cea2017ea3/Screenshot_2026-10-16_at_4.58.50_U202fPM.png/800x500bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f3/a2/66/f3a266e3-be7f-9e49-c026-f1f5ffefe847/Screenshot_2026-10-16_at_5.01.57_U202fPM.png/800x500bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/7c/d0/467cd064-d286-5c55-42d1-0e7e3822e5f8/Screenshot_2026-10-16_at_4.28.08_U202fPM.png/800x500bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/66/54/90/66549010-0eca-62ba-902e-dacff638bab5/Screenshot_2026-10-16_at_4.47.43_U202fPM.png/800x500bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2e/1c/ce/2e1cce99-6bb5-b98b-8544-4d97c22fc430/Screenshot_2026-10-16_at_4.32.59_U202fPM.png/800x500bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/7e/1f/6b7e1fd0-dd68-dfe5-ea11-e4f6489f420f/Screenshot_2026-10-16_at_4.54.50_U202fPM.png/800x500bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7a/ee/8c/7aee8c0f-e865-47ca-e28f-05cea2017ea3/Screenshot_2026-10-16_at_4.58.50_U202fPM.png/800x500bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f3/a2/66/f3a266e3-be7f-9e49-c026-f1f5ffefe847/Screenshot_2026-10-16_at_5.01.57_U202fPM.png/800x500bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/7c/d0/467cd064-d286-5c55-42d1-0e7e3822e5f8/Screenshot_2026-10-16_at_4.28.08_U202fPM.png/800x500bb.jpg"
+      ],
       "versions": [
         {
           "version": "5.0.9",
@@ -52,7 +71,26 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.utmapp.UTM-SE\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUTM SE is a virtual machine host that lets you run Windows, Linux, and other operating systems on your iPhone or iPad. This build works on all iOS 14+ devices without a jailbreak, but it lacks JIT support and runs slower than regular UTM.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://alt.getutm.app/icon.png",
       "icon": "https://alt.getutm.app/icon.png",
-      "tintColor": "000000",
+      "tintColor": "050aae",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4f/51/37/4f513709-9633-664f-1d9d-9405255d8b11/1_home.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/cb/18/40cb1852-3fe6-6ee4-3766-a02abf4b9c37/2_doom.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b0/14/8e/b0148e9a-bc65-8187-ef09-79f2863a8145/3_oregon_trail.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/09/ca/0e09ca4d-f9ac-7b8d-3b0f-ca399103dbcb/4_windows_xp.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/05/5a/99/055a9951-b326-8227-130d-c9940901b40a/5_debian.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b7/4a/34/b74a3462-2747-ef42-5ded-ee7ac85d5e03/6_archlinux.png/392x696bb.png"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4f/51/37/4f513709-9633-664f-1d9d-9405255d8b11/1_home.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/cb/18/40cb1852-3fe6-6ee4-3766-a02abf4b9c37/2_doom.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b0/14/8e/b0148e9a-bc65-8187-ef09-79f2863a8145/3_oregon_trail.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/09/ca/0e09ca4d-f9ac-7b8d-3b0f-ca399103dbcb/4_windows_xp.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/05/5a/99/055a9951-b326-8227-130d-c9940901b40a/5_debian.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b7/4a/34/b74a3462-2747-ef42-5ded-ee7ac85d5e03/6_archlinux.png/392x696bb.png"
+      ],
       "versions": [
         {
           "version": "5.0.9",
@@ -83,6 +121,25 @@
       "iconURL": "https://connect.sidestore.io/public/apps/com.utmapp.UTM/icon.png",
       "icon": "https://connect.sidestore.io/public/apps/com.utmapp.UTM/icon.png",
       "tintColor": "000000",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/66/54/90/66549010-0eca-62ba-902e-dacff638bab5/Screenshot_2026-10-16_at_4.47.43_U202fPM.png/800x500bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2e/1c/ce/2e1cce99-6bb5-b98b-8544-4d97c22fc430/Screenshot_2026-10-16_at_4.32.59_U202fPM.png/800x500bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/7e/1f/6b7e1fd0-dd68-dfe5-ea11-e4f6489f420f/Screenshot_2026-10-16_at_4.54.50_U202fPM.png/800x500bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7a/ee/8c/7aee8c0f-e865-47ca-e28f-05cea2017ea3/Screenshot_2026-10-16_at_4.58.50_U202fPM.png/800x500bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f3/a2/66/f3a266e3-be7f-9e49-c026-f1f5ffefe847/Screenshot_2026-10-16_at_5.01.57_U202fPM.png/800x500bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/7c/d0/467cd064-d286-5c55-42d1-0e7e3822e5f8/Screenshot_2026-10-16_at_4.28.08_U202fPM.png/800x500bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/66/54/90/66549010-0eca-62ba-902e-dacff638bab5/Screenshot_2026-10-16_at_4.47.43_U202fPM.png/800x500bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2e/1c/ce/2e1cce99-6bb5-b98b-8544-4d97c22fc430/Screenshot_2026-10-16_at_4.32.59_U202fPM.png/800x500bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/7e/1f/6b7e1fd0-dd68-dfe5-ea11-e4f6489f420f/Screenshot_2026-10-16_at_4.54.50_U202fPM.png/800x500bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7a/ee/8c/7aee8c0f-e865-47ca-e28f-05cea2017ea3/Screenshot_2026-10-16_at_4.58.50_U202fPM.png/800x500bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f3/a2/66/f3a266e3-be7f-9e49-c026-f1f5ffefe847/Screenshot_2026-10-16_at_5.01.57_U202fPM.png/800x500bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/7c/d0/467cd064-d286-5c55-42d1-0e7e3822e5f8/Screenshot_2026-10-16_at_4.28.08_U202fPM.png/800x500bb.jpg"
+      ],
       "versions": [
         {
           "version": "4.5.4",

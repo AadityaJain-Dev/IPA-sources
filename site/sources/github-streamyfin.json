@@ -23,6 +23,31 @@
       "iconURL": "https://raw.githubusercontent.com/streamyfin/streamyfin/d0aa8cd589e22943d47a810ce434102427189790/assets/images/icon.png",
       "icon": "https://raw.githubusercontent.com/streamyfin/streamyfin/d0aa8cd589e22943d47a810ce434102427189790/assets/images/icon.png",
       "tintColor": "000000",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d1/65/9c/d1659cc8-a011-468d-f1ee-debbc3b8fe20/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-08-13_at_17.25.56.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/da/d6/d9/dad6d973-39a9-893c-2b60-444fe4b291ec/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-08-13_at_17.26.27.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/03/f2/a4/03f2a46b-f3fd-80fe-317b-f6ac54e1de38/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-08-13_at_17.34.07.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/79/5e/f4/795ef422-f3af-90a4-c889-5b2f5418b95d/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-08-13_at_17.29.45.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3d/78/36/3d783623-e81e-eea9-3cec-adbb3c7ee1d8/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-08-13_at_17.29.26.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/35/1e/f5/351ef57c-8651-3737-5226-36df84ff7fcc/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-08-13_at_17.27.37.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f6/90/72/f69072df-594b-5f7d-ecac-51893706d2f9/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-08-13_at_17.29.49.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b9/c9/b5/b9c9b5b8-fc42-3aa4-54c9-141aa1f62d23/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-08-13_at_17.30.35.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/88/46/9b/88469b08-87e5-57ed-1f58-c2ba1aa69aca/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-08-13_at_17.30.40.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d1/65/9c/d1659cc8-a011-468d-f1ee-debbc3b8fe20/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-08-13_at_17.25.56.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/da/d6/d9/dad6d973-39a9-893c-2b60-444fe4b291ec/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-08-13_at_17.26.27.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/03/f2/a4/03f2a46b-f3fd-80fe-317b-f6ac54e1de38/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-08-13_at_17.34.07.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/79/5e/f4/795ef422-f3af-90a4-c889-5b2f5418b95d/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-08-13_at_17.29.45.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3d/78/36/3d783623-e81e-eea9-3cec-adbb3c7ee1d8/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-08-13_at_17.29.26.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/35/1e/f5/351ef57c-8651-3737-5226-36df84ff7fcc/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-08-13_at_17.27.37.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f6/90/72/f69072df-594b-5f7d-ecac-51893706d2f9/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-08-13_at_17.29.49.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b9/c9/b5/b9c9b5b8-fc42-3aa4-54c9-141aa1f62d23/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-08-13_at_17.30.35.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/88/46/9b/88469b08-87e5-57ed-1f58-c2ba1aa69aca/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-08-13_at_17.30.40.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "0.55.2",

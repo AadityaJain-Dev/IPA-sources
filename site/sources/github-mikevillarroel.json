@@ -21,7 +21,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.mikevillarroel.layers\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLayers is a home screen customization tool that bakes icon borders, dock tint and depth shadows into your wallpaper at the exact icon-grid positions, no jailbreak needed. It ships as an unsigned IPA, so sign it with your preferred sideloading tool before installing.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://mikevillarroel.github.io/mikebuilds-source/icons/layers.png",
       "icon": "https://mikevillarroel.github.io/mikebuilds-source/icons/layers.png",
-      "tintColor": "000000",
+      "tintColor": "0a84ff",
       "versions": [
         {
           "version": "1.0.7",
@@ -51,7 +51,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.tendiemaker.app\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTendieMaker converts your videos into .tendie live wallpapers directly on your iPhone, and it includes a built-in gallery of community tendies. It ships as an unsigned IPA, so you will need to sign it with a sideloading tool before installing.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://mikevillarroel.github.io/mikebuilds-source/icons/tendiemaker.png",
       "icon": "https://mikevillarroel.github.io/mikebuilds-source/icons/tendiemaker.png",
-      "tintColor": "000000",
+      "tintColor": "d36e0f",
       "versions": [
         {
           "version": "1.1.1",

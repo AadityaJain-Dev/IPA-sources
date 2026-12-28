@@ -21,7 +21,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: app.local.iPadn\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niPadn lets you search, download, and install apps you already own on iPhone and iPad, including older versions and apps pulled from the store, with region price comparison and native installation. It covers iPhone, iPad, Apple TV, and Mac apps in 11 languages.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iPadn/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iPadn/icon.webp",
-      "tintColor": "000000",
+      "tintColor": "2d2d2e",
       "versions": [
         {
           "version": "2.3.5",

@@ -21,7 +21,26 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.nohitdev.minidisc\n• iOS 26.1 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMinidisc is a music player for your local files and Subsonic servers, with Lidarr support for pulling in your library. This build is unmodified, so you get the app as its developer shipped it.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Loriage/Minidisc/b5bc7773a9e8703db2d1e9fde97ff49f6649bdc5/assets/app-icon.png",
       "icon": "https://raw.githubusercontent.com/Loriage/Minidisc/b5bc7773a9e8703db2d1e9fde97ff49f6649bdc5/assets/app-icon.png",
-      "tintColor": "000000",
+      "tintColor": "e94411",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cb/da/f9/cbdaf998-3bbc-a67d-8817-4c7affb981c7/home.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a9/68/d8/a968d8f3-5040-d96f-6b44-006c4131385d/discover.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2f/63/32/2f6332c7-e0b8-99bb-d4a0-59a4a69d2c7f/album.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dc/7f/b3/dc7fb3dc-266f-0f3f-9496-8d1d32452673/player.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f0/dd/03/f0dd03ee-3018-275b-01cd-83a64d0e6a04/settings.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c7/7c/58/c77c58ab-dada-06cc-9eb4-86d604dbc6be/playback.jpg/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cb/da/f9/cbdaf998-3bbc-a67d-8817-4c7affb981c7/home.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a9/68/d8/a968d8f3-5040-d96f-6b44-006c4131385d/discover.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2f/63/32/2f6332c7-e0b8-99bb-d4a0-59a4a69d2c7f/album.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dc/7f/b3/dc7fb3dc-266f-0f3f-9496-8d1d32452673/player.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f0/dd/03/f0dd03ee-3018-275b-01cd-83a64d0e6a04/settings.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c7/7c/58/c77c58ab-dada-06cc-9eb4-86d604dbc6be/playback.jpg/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "26.11.2",
@@ -52,6 +71,29 @@
       "iconURL": "https://fastsign.dev/icon.png",
       "icon": "https://fastsign.dev/icon.png",
       "tintColor": "000000",
+      "category": "developer",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/19/4a/bc/194abc1d-e954-f197-c6dc-3c45046b6c2b/homeEmpty.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/33/e1/9d/33e19de4-33b6-8885-f779-a2ed809ed376/home.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/41/4b/ef/414bef53-b689-d72d-ed68-96f58de3db7c/system.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f0/4f/4f/f04f4fb2-e681-4e41-c7fc-36e6557b4b22/containers.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f0/8e/01/f08e0191-85cb-4558-9410-eb21494088f0/containersDetails.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8c/33/83/8c338371-c458-4a71-f8a4-b57014c2cc5f/details.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/70/a2/bf/70a2bfce-aa1a-88c2-0dda-d6b142cf9fe4/settings.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/11/42/1a/11421aed-e2ea-3098-56aa-81ceaa30cb7a/widgets.jpg/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/19/4a/bc/194abc1d-e954-f197-c6dc-3c45046b6c2b/homeEmpty.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/33/e1/9d/33e19de4-33b6-8885-f779-a2ed809ed376/home.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/41/4b/ef/414bef53-b689-d72d-ed68-96f58de3db7c/system.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f0/4f/4f/f04f4fb2-e681-4e41-c7fc-36e6557b4b22/containers.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f0/8e/01/f08e0191-85cb-4558-9410-eb21494088f0/containersDetails.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8c/33/83/8c338371-c458-4a71-f8a4-b57014c2cc5f/details.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/70/a2/bf/70a2bfce-aa1a-88c2-0dda-d6b142cf9fe4/settings.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/11/42/1a/11421aed-e2ea-3098-56aa-81ceaa30cb7a/widgets.jpg/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "26.9.4",

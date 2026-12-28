@@ -203,6 +203,23 @@
       "iconURL": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/Blockheads.png",
       "icon": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/Blockheads.png",
       "tintColor": "000000",
+      "category": "games",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/88/73/54/887354e3-835a-6e66-6f0f-3a7372c7ec78/mzl.ouyjuxtw.jpg/406x228bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/be/9d/e0/be9de06e-6a48-fb2f-0bff-fd00af5d961c/mzl.bpvtxqjo.jpg/406x228bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/b1/18/9c/b1189c3a-75f5-d05e-f295-6360028a6254/mzl.dnlwthsc.jpg/406x228bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/c2/35/a8/c235a86e-ecb0-0c1a-367a-431d26bd7f80/mzl.mkssesgh.jpg/406x228bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/ba/b5/3e/bab53efb-766e-f6b6-a301-88d249565604/mzl.oincaewr.jpg/406x228bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/88/73/54/887354e3-835a-6e66-6f0f-3a7372c7ec78/mzl.ouyjuxtw.jpg/406x228bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/be/9d/e0/be9de06e-6a48-fb2f-0bff-fd00af5d961c/mzl.bpvtxqjo.jpg/406x228bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/b1/18/9c/b1189c3a-75f5-d05e-f295-6360028a6254/mzl.dnlwthsc.jpg/406x228bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/c2/35/a8/c235a86e-ecb0-0c1a-367a-431d26bd7f80/mzl.mkssesgh.jpg/406x228bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/ba/b5/3e/bab53efb-766e-f6b6-a301-88d249565604/mzl.oincaewr.jpg/406x228bb.jpg"
+      ],
       "versions": [
         {
           "version": "1.7.4",

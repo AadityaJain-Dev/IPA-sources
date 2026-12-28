@@ -21,7 +21,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: app.ehpanda\n• iOS 27.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nEhPanda is a third-party browser for E-Hentai galleries, styled like the App Store, with series details, comments, replies, and reactions. It adds downloads through your own Hath client, in-app torrenting, customizable filters, and optional settings.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EhPanda/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EhPanda/icon.webp",
-      "tintColor": "000000",
+      "tintColor": "549988",
       "versions": [
         {
           "version": "3.1.0",

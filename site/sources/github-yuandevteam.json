@@ -23,6 +23,23 @@
       "iconURL": "https://raw.githubusercontent.com/YuanDevTeam/OneXray/febf6ddca8b6f5e2566386d6822b76bdf7437930/assets/logo.png",
       "icon": "https://raw.githubusercontent.com/YuanDevTeam/OneXray/febf6ddca8b6f5e2566386d6822b76bdf7437930/assets/logo.png",
       "tintColor": "0179ff",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ea/f2/22/eaf222d9-97ac-588e-b1b4-e762594b9423/phone-1.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/4b/86/384b8691-b06f-dd07-3d2d-d7075e14dbf0/phone-2.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fe/1b/8d/fe1b8d25-5627-b929-7551-531751389795/phone-3.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/24/d4/b7/24d4b71f-3d91-87c0-a4f3-83193ae5d835/phone-4.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9c/81/45/9c814514-387c-c8e0-deff-b591403c2bd5/phone-5.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ea/f2/22/eaf222d9-97ac-588e-b1b4-e762594b9423/phone-1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/4b/86/384b8691-b06f-dd07-3d2d-d7075e14dbf0/phone-2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fe/1b/8d/fe1b8d25-5627-b929-7551-531751389795/phone-3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/24/d4/b7/24d4b71f-3d91-87c0-a4f3-83193ae5d835/phone-4.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9c/81/45/9c814514-387c-c8e0-deff-b591403c2bd5/phone-5.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "26.12.5",

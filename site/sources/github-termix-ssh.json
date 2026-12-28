@@ -22,7 +22,30 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.karmaa.termix\n• iOS 16.4 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTermix is a fast SSH client for iPhone and iPad that works on its own with no server required. You can also link it to Termix servers to sync your sessions and use their plugins.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Termix-SSH/Mobile/c6f6c1e0a4230b2d8b27b18c9b93c775b5629491/assets/images/icon.png",
       "icon": "https://raw.githubusercontent.com/Termix-SSH/Mobile/c6f6c1e0a4230b2d8b27b18c9b93c775b5629491/assets/images/icon.png",
-      "tintColor": "000000",
+      "tintColor": "d77f3d",
+      "category": "developer",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ae/cc/f8/aeccf891-9219-be73-0f0b-b6704fc0b360/01-hosts.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/85/1c/f2/851cf225-cfc9-059e-22e7-bd4a583675f5/02-terminal.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/7e/1f/ac7e1f8c-49c9-5701-0b4a-fa4fc9ad83b9/03-files.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e1/59/99/e1599970-5bd5-326c-d7b9-3cd14b7bde37/04-metrics.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/79/92/1f/79921f76-fd24-f303-0e09-fcfccce5c995/05-docker.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/01/3d/90/013d902b-5db4-8ea8-86bb-1542f6aa4c4a/06-themes.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/69/d7/e569d765-5bdb-b25b-934c-eff45de73209/07-snippets.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/43/6a/8a/436a8af6-6051-8c2b-239f-eea55cdad10a/08-home.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ae/cc/f8/aeccf891-9219-be73-0f0b-b6704fc0b360/01-hosts.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/85/1c/f2/851cf225-cfc9-059e-22e7-bd4a583675f5/02-terminal.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/7e/1f/ac7e1f8c-49c9-5701-0b4a-fa4fc9ad83b9/03-files.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e1/59/99/e1599970-5bd5-326c-d7b9-3cd14b7bde37/04-metrics.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/79/92/1f/79921f76-fd24-f303-0e09-fcfccce5c995/05-docker.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/01/3d/90/013d902b-5db4-8ea8-86bb-1542f6aa4c4a/06-themes.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/69/d7/e569d765-5bdb-b25b-934c-eff45de73209/07-snippets.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/43/6a/8a/436a8af6-6051-8c2b-239f-eea55cdad10a/08-home.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "2.1.0",

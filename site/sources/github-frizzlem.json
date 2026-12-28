@@ -24,6 +24,15 @@
       "tintColor": "09328e",
       "versions": [
         {
+          "version": "2.7.3",
+          "buildVersion": "1",
+          "date": "2026-12-28",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.3/SideInstaller.ipa",
+          "size": 14065473,
+          "minOSVersion": "17.4",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.frizzlem.sideinstaller\n• iOS 17.4 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSideInstaller sets up SideStore and LiveContainer on your iPhone without needing a computer. It handles the initial installation for you, so you can…"
+        },
+        {
           "version": "2.7.2",
           "buildVersion": "1",
           "date": "2026-12-27",
@@ -33,13 +42,13 @@
           "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.frizzlem.sideinstaller\n• iOS 17.4 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSideInstaller sets up SideStore and LiveContainer on your iPhone without needing a computer. It handles the initial installation for you, so you can…"
         }
       ],
-      "version": "2.7.2",
-      "versionDate": "2026-12-27",
+      "version": "2.7.3",
+      "versionDate": "2026-12-28",
       "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.frizzlem.sideinstaller\n• iOS 17.4 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSideInstaller sets up SideStore and LiveContainer on your iPhone without needing a computer. It handles the initial installation for you, so you can…",
-      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.2/SideInstaller.ipa",
-      "size": 14057392,
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.3/SideInstaller.ipa",
+      "size": 14065473,
       "minOSVersion": "17.4",
-      "fullDate": "20261227000000",
+      "fullDate": "20261228000000",
       "type": 1
     }
   ]

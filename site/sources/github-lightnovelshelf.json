@@ -22,7 +22,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: app.lightnovel.shelf\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLightNovelShelf is a Flutter-based reading app for iOS, iPadOS and Android that manages your bookshelf, reads novels online, and offers page-turn animations, two-page reading and automatic updates.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LightNovelShelf/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LightNovelShelf/icon.webp",
-      "tintColor": "000000",
+      "tintColor": "4e4592",
       "versions": [
         {
           "version": "1.13.3",

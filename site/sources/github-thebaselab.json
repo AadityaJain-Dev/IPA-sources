@@ -22,7 +22,18 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: thebaselab.VS-Code\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCode App is a desktop-class code editor for iOS with an integrated terminal, Git support, and built-in runtimes for Python, Node.js and C++.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/thebaselab.VS-Code.png",
       "icon": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/thebaselab.VS-Code.png",
-      "tintColor": "000000",
+      "tintColor": "2a9ce2",
+      "category": "developer",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/18/c2/61/18c261ef-d8d9-a2a8-4e3e-7bc8858414c3/b90dc4fd-5b72-447a-b752-3fe30a2e8b7e_custom__U2013_3.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/8c/7c/fd/8c7cfd28-5051-0d6b-cb2b-e8b1af802661/bac93495-d4d4-444e-badc-25f1f2dfffb8_custom__U2013_4.png/392x696bb.png"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/18/c2/61/18c261ef-d8d9-a2a8-4e3e-7bc8858414c3/b90dc4fd-5b72-447a-b752-3fe30a2e8b7e_custom__U2013_3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/8c/7c/fd/8c7cfd28-5051-0d6b-cb2b-e8b1af802661/bac93495-d4d4-444e-badc-25f1f2dfffb8_custom__U2013_4.png/392x696bb.png"
+      ],
       "versions": [
         {
           "version": "1.12.4",

@@ -22,7 +22,28 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: app.molinete.aerio\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAerioTV is a native IPTV player for iPhone, iPad, Apple TV and Mac that connects to a Dispatcharr server, an Xtream Codes account or an M3U playlist with an XMLTV guide. It brings live TV, movies and shows together in one app built for each screen.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/jonzey231/AerioTV/05cca50c936a9414f99f89c56b73dec2539a3ae6/SupportingFiles/Assets.xcassets/AppIcon.appiconset/Icon-1024.png",
       "icon": "https://raw.githubusercontent.com/jonzey231/AerioTV/05cca50c936a9414f99f89c56b73dec2539a3ae6/SupportingFiles/Assets.xcassets/AppIcon.appiconset/Icon-1024.png",
-      "tintColor": "000000",
+      "tintColor": "0d1d31",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e9/8d/22/e98d22cc-97e8-cdf8-fcf7-bbd6da82068f/IMG_1075.PNG/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/ba/da/86badaa4-7455-c648-48ae-8f59040d099c/IMG_1076.PNG/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/3b/20/533b2077-197f-0e08-7f8c-bd731e1651f2/IMG_1077.PNG/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/81/d0/98/81d09818-40c4-a66c-f003-818119f915e1/IMG_1081.PNG/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/23/78/b7/2378b73a-b1d9-d573-07f5-e4ed2ba51fdf/IMG_1078.PNG/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/aa/9b/71/aa9b71d7-01bd-947e-18a2-665928d88c71/IMG_1079.PNG/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fc/2c/f7/fc2cf70d-6986-3f41-985d-0d071cc35ec2/IMG_1080.PNG/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e9/8d/22/e98d22cc-97e8-cdf8-fcf7-bbd6da82068f/IMG_1075.PNG/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/ba/da/86badaa4-7455-c648-48ae-8f59040d099c/IMG_1076.PNG/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/3b/20/533b2077-197f-0e08-7f8c-bd731e1651f2/IMG_1077.PNG/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/81/d0/98/81d09818-40c4-a66c-f003-818119f915e1/IMG_1081.PNG/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/23/78/b7/2378b73a-b1d9-d573-07f5-e4ed2ba51fdf/IMG_1078.PNG/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/aa/9b/71/aa9b71d7-01bd-947e-18a2-665928d88c71/IMG_1079.PNG/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fc/2c/f7/fc2cf70d-6986-3f41-985d-0d071cc35ec2/IMG_1080.PNG/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "1.8.45",

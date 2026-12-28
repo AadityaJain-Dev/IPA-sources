@@ -23,6 +23,21 @@
       "iconURL": "https://raw.githubusercontent.com/getlantern/lantern/3a90e59bdfb357ce0861c7395856a627d4b843f7/ios/Runner/Assets.xcassets/AppIcon.appiconset/ItunesArtwork@2x.png",
       "icon": "https://raw.githubusercontent.com/getlantern/lantern/3a90e59bdfb357ce0861c7395856a627d4b843f7/ios/Runner/Assets.xcassets/AppIcon.appiconset/ItunesArtwork@2x.png",
       "tintColor": "00a3b8",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/01/e1/87/01e18775-9817-c704-ccbe-d914153d2eaf/Iphone_6.9_A.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/46/a4/ac46a462-6f4e-4bfa-4006-e70379dae689/Iphone_6.9_B.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/72/9d/eb/729debb0-3451-1b62-921b-d4b627768dc3/Iphone_6.9_C.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a6/64/e3/a664e303-0aa3-d7c3-6b10-bd124a0c8820/Iphone_6.9_D.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/01/e1/87/01e18775-9817-c704-ccbe-d914153d2eaf/Iphone_6.9_A.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/46/a4/ac46a462-6f4e-4bfa-4006-e70379dae689/Iphone_6.9_B.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/72/9d/eb/729debb0-3451-1b62-921b-d4b627768dc3/Iphone_6.9_C.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a6/64/e3/a664e303-0aa3-d7c3-6b10-bd124a0c8820/Iphone_6.9_D.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "11.0.1",

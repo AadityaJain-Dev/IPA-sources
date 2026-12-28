@@ -23,6 +23,21 @@
       "iconURL": "https://raw.githubusercontent.com/m3ue/m3u-tv/bd592de439153aa93da35ca06e6c88396dd9087c/flutter_client/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/m3ue/m3u-tv/bd592de439153aa93da35ca06e6c88396dd9087c/flutter_client/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "fe2251",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/15/ce/88/15ce88d7-93e2-2712-80e1-11297e37319f/mobile1.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a1/69/a5/a169a5fd-3e3c-c05c-7e59-8ecfed1cca15/mobile4.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0a/10/c2/0a10c2b8-6c13-0461-21bd-d5419ebf5027/mobile3.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8b/d7/c5/8bd7c562-f836-3d16-35c8-006b28945752/mobile2.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/15/ce/88/15ce88d7-93e2-2712-80e1-11297e37319f/mobile1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a1/69/a5/a169a5fd-3e3c-c05c-7e59-8ecfed1cca15/mobile4.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0a/10/c2/0a10c2b8-6c13-0461-21bd-d5419ebf5027/mobile3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8b/d7/c5/8bd7c562-f836-3d16-35c8-006b28945752/mobile2.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "1.5.0",

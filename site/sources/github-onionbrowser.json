@@ -23,6 +23,25 @@
       "iconURL": "https://raw.githubusercontent.com/OnionBrowser/OnionBrowser/5d00b3f9ab8fb9f7f49ffb796b418dbb901a8315/misc/appicon.png",
       "icon": "https://raw.githubusercontent.com/OnionBrowser/OnionBrowser/5d00b3f9ab8fb9f7f49ffb796b418dbb901a8315/misc/appicon.png",
       "tintColor": "32223f",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/b6/3a/b7/b63ab710-6340-e311-fc70-0faeee13462b/f1feee99-64fe-4dc1-827f-501ef4573faf_1_iphone6Plus_1.1.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/70/68/09/70680911-a4a1-5a71-0cb2-047f67a282c7/6f274caf-2093-40a7-98b5-91eef1d92fa1_2_iphone6Plus_2.2.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/b9/71/c2/b971c2d3-3d4a-44bb-10cd-7881182b1bc4/7e160df2-e3d9-4619-8954-2207f7d3159b_3_iphone6Plus_3.3.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/9a/15/0d/9a150df8-699f-1d9a-2734-c6a31cb784d0/8c033973-458e-42fd-a86e-78634ed5e57c_4_iphone6Plus_4.4.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/d3/3e/c8/d33ec8d0-5cbf-dd27-e1ec-a7cfd343589e/b4eae3e4-5710-4930-875b-0cdc0225a4c0_5_iphone6Plus_5.5.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/13/80/35/138035c6-5a38-eb7d-ba00-94a114e42d81/db287b73-e08f-402f-bc98-a27382a9b392_6_iphone6Plus_6.6.png/392x696bb.png"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/b6/3a/b7/b63ab710-6340-e311-fc70-0faeee13462b/f1feee99-64fe-4dc1-827f-501ef4573faf_1_iphone6Plus_1.1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/70/68/09/70680911-a4a1-5a71-0cb2-047f67a282c7/6f274caf-2093-40a7-98b5-91eef1d92fa1_2_iphone6Plus_2.2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/b9/71/c2/b971c2d3-3d4a-44bb-10cd-7881182b1bc4/7e160df2-e3d9-4619-8954-2207f7d3159b_3_iphone6Plus_3.3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/9a/15/0d/9a150df8-699f-1d9a-2734-c6a31cb784d0/8c033973-458e-42fd-a86e-78634ed5e57c_4_iphone6Plus_4.4.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/d3/3e/c8/d33ec8d0-5cbf-dd27-e1ec-a7cfd343589e/b4eae3e4-5710-4930-875b-0cdc0225a4c0_5_iphone6Plus_5.5.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/13/80/35/138035c6-5a38-eb7d-ba00-94a114e42d81/db287b73-e08f-402f-bc98-a27382a9b392_6_iphone6Plus_6.6.png/392x696bb.png"
+      ],
       "versions": [
         {
           "version": "3.5.0",

@@ -23,6 +23,21 @@
       "iconURL": "https://raw.githubusercontent.com/LIJI32/SameBoy/ea667ad79aa28409f034b1fd6da7304e1844750d/iOS/AppIcon76x76@2x.png",
       "icon": "https://raw.githubusercontent.com/LIJI32/SameBoy/ea667ad79aa28409f034b1fd6da7304e1844750d/iOS/AppIcon76x76@2x.png",
       "tintColor": "000000",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/49/69/6a49693f-470a-8ec7-0ab2-fdb1f2f11904/0327c5d3-d75a-452a-b5ab-57003a004e14_iPhoneT1.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a9/7f/7d/a97f7d4a-492a-2c2c-7d93-c43e32e18367/b7f9c9d6-ac72-48f2-ac0f-0cae5146db74_iPhoneT2.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/61/1b/f0/611bf028-d1f7-4854-e175-4f4f8fd30f40/iPhoneT3.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/72/3f/93/723f935b-9fab-4211-74bb-b4a513c791e0/ed7cc4ad-d9e1-4623-b675-c47efbe576a8_iPhoneT4.png/392x696bb.png"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/49/69/6a49693f-470a-8ec7-0ab2-fdb1f2f11904/0327c5d3-d75a-452a-b5ab-57003a004e14_iPhoneT1.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a9/7f/7d/a97f7d4a-492a-2c2c-7d93-c43e32e18367/b7f9c9d6-ac72-48f2-ac0f-0cae5146db74_iPhoneT2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/61/1b/f0/611bf028-d1f7-4854-e175-4f4f8fd30f40/iPhoneT3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/72/3f/93/723f935b-9fab-4211-74bb-b4a513c791e0/ed7cc4ad-d9e1-4623-b675-c47efbe576a8_iPhoneT4.png/392x696bb.png"
+      ],
       "versions": [
         {
           "version": "1.0.5",

@@ -22,6 +22,29 @@
       "iconURL": "https://raw.githubusercontent.com/lyskouski/app-finance/c8fd931a2fd0c8507f0c1287ffb2e723285a4391/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/lyskouski/app-finance/c8fd931a2fd0c8507f0c1287ffb2e723285a4391/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "912391",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0b/1d/04/0b1d0459-a3e5-b8e9-a5b4-c24bcf97e7fe/1_home.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3b/e8/d0/3be8d074-67f3-c58c-fb4e-cbcad5053e19/2_bills.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f8/70/9a/f8709a6a-c9c9-d798-9dea-b307a0f9cdd4/6_m_bills.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1e/c7/1a/1ec71a6b-33f9-6c9b-61dc-6490c7fbbf83/3_accounts.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/37/c9/c9/37c9c980-ddcc-ae3e-cd42-56eefd31787d/5_m_accounts.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/51/df/3a51df26-b87e-5456-a74e-d073a480f403/7_automation.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/22/03/fa/2203fa26-5668-deaa-f601-fb0361d98cb6/4_m_budgets.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/69/bd/87/69bd87d4-ad3a-d1cb-9761-26ae3b80c3a0/8_goals.png/392x696bb.png"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0b/1d/04/0b1d0459-a3e5-b8e9-a5b4-c24bcf97e7fe/1_home.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3b/e8/d0/3be8d074-67f3-c58c-fb4e-cbcad5053e19/2_bills.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f8/70/9a/f8709a6a-c9c9-d798-9dea-b307a0f9cdd4/6_m_bills.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1e/c7/1a/1ec71a6b-33f9-6c9b-61dc-6490c7fbbf83/3_accounts.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/37/c9/c9/37c9c980-ddcc-ae3e-cd42-56eefd31787d/5_m_accounts.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/51/df/3a51df26-b87e-5456-a74e-d073a480f403/7_automation.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/22/03/fa/2203fa26-5668-deaa-f601-fb0361d98cb6/4_m_budgets.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/69/bd/87/69bd87d4-ad3a-d1cb-9761-26ae3b80c3a0/8_goals.png/392x696bb.png"
+      ],
       "versions": [
         {
           "version": "8.8.1",

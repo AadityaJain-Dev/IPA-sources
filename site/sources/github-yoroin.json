@@ -21,7 +21,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.yoroin.globalrefresh\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nGlobalRefresh is a floating window tool built on iOS Picture in Picture that can help unlock ProMotion 120Hz smoothness. It lets you resize the floating window, hide it completely, keep it alive in the background, and run several floating windows at once.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GlobalRefresh/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GlobalRefresh/icon.webp",
-      "tintColor": "000000",
+      "tintColor": "349aed",
       "versions": [
         {
           "version": "1.1.2",

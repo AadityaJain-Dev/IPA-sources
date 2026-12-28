@@ -23,6 +23,29 @@
       "iconURL": "https://raw.githubusercontent.com/moezakura/mux-pod/87a3d1c74a9bb92de35760d9c8932ffdc1ea2227/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/moezakura/mux-pod/87a3d1c74a9bb92de35760d9c8932ffdc1ea2227/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "000000",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3d/6f/dc/3d6fdcb1-7051-a92f-afa6-9f3da898020c/01-terminal.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a7/a1/6e/a7a16e24-b211-fcfe-c772-f0750b2ce407/02-dashboard.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/55/99/ec559950-4031-08e8-de7c-b89838494edb/03-sessions.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5d/3f/4d/5d3f4dd9-8fa1-2794-8dda-78b46913879f/04-windows.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bf/1e/03/bf1e03c2-7dae-7149-8df9-c56ed0f2f03e/05-servers.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d2/d1/6d/d2d16d31-abba-1cef-7117-3f522dc719e3/06-connection-form.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/f9/23/06f923d5-c99c-5d3e-5e6c-157dad55a3c4/07-keys.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/22/ac/d1/22acd1d3-1818-6e64-179f-c5883a418211/08-settings.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3d/6f/dc/3d6fdcb1-7051-a92f-afa6-9f3da898020c/01-terminal.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a7/a1/6e/a7a16e24-b211-fcfe-c772-f0750b2ce407/02-dashboard.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/55/99/ec559950-4031-08e8-de7c-b89838494edb/03-sessions.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5d/3f/4d/5d3f4dd9-8fa1-2794-8dda-78b46913879f/04-windows.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bf/1e/03/bf1e03c2-7dae-7149-8df9-c56ed0f2f03e/05-servers.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d2/d1/6d/d2d16d31-abba-1cef-7117-3f522dc719e3/06-connection-form.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/f9/23/06f923d5-c99c-5d3e-5e6c-157dad55a3c4/07-keys.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/22/ac/d1/22acd1d3-1818-6e64-179f-c5883a418211/08-settings.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "0.8.0",

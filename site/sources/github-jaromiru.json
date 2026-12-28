@@ -22,6 +22,25 @@
       "iconURL": "https://raw.githubusercontent.com/jaromiru/diktafon/a841a866f18a463ed4ec2b7a478e3902a2fdf562/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/jaromiru/diktafon/a841a866f18a463ed4ec2b7a478e3902a2fdf562/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "000000",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/09/d2/f1/09d2f1d1-c099-dbbf-8f8f-b91572ae426d/01-home.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e5/04/50/e50450ab-d87d-3746-49db-dbe3e367e784/03-cassette.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/af/78/f4/af78f4ca-a441-3c12-1603-20eb6cb1e8fe/04-settings.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0d/f2/51/0df251e5-e092-f648-cb02-78102eae5278/06-home-dark.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9c/59/b3/9c59b3a4-5781-132d-3f56-193685536427/08-cassette-dark.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4e/54/8a/4e548a7a-2edb-5866-df41-bd293b61dbe1/09-settings-dark.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/09/d2/f1/09d2f1d1-c099-dbbf-8f8f-b91572ae426d/01-home.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e5/04/50/e50450ab-d87d-3746-49db-dbe3e367e784/03-cassette.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/af/78/f4/af78f4ca-a441-3c12-1603-20eb6cb1e8fe/04-settings.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0d/f2/51/0df251e5-e092-f648-cb02-78102eae5278/06-home-dark.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9c/59/b3/9c59b3a4-5781-132d-3f56-193685536427/08-cassette-dark.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4e/54/8a/4e548a7a-2edb-5866-df41-bd293b61dbe1/09-settings-dark.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "1.0.9",

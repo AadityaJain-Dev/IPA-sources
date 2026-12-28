@@ -21,7 +21,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.wm0104.RepoPocket\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRepoPocket is a lightweight GitHub client for iOS that lets you browse repositories and code, edit and commit files, manage releases and Actions, and run local Git operations. It was built with help from Codex.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RepoPocket/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RepoPocket/icon.webp",
-      "tintColor": "000000",
+      "tintColor": "1a73e8",
       "versions": [
         {
           "version": "1.2.9",

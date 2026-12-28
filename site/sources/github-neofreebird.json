@@ -22,6 +22,31 @@
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NeoFreeBird/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NeoFreeBird/icon.webp",
       "tintColor": "1c1c1c",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/e9/09/16e909f1-08a8-2c5d-e2ad-473c4faac937/X_SS1__U0028App_Store_U0029.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/94/27/98942781-7ecd-7c65-c99c-dff29688cfe0/X_SS2__U0028App_Store_U0029.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/35/13/ff/3513ff35-8b71-169a-6a60-a5a95d12a1a0/X_SS3__U0028App_Store_U0029.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e2/34/bf/e234bf6f-c740-4645-c896-a4e3a6e38d13/X_SS4__U0028App_Store_U0029.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ff/46/7e/ff467ed1-94d6-38d6-1aef-2a014ababa85/X_SS5__U0028App_Store_U0029.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/b6/66/6bb66691-5935-5ba6-3819-15a10b21134c/X_SS6__U0028App_Store_U0029.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a8/5a/70/a85a7079-447a-f90d-2ae8-ce37d9752701/X_SS7__U0028App_Store_U0029.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/50/1e/53501e23-a005-e23d-1f0a-8277e0e90ea2/X_SS8__U0028App_Store_U0029.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/57/c9/cb/57c9cb33-5f3a-007d-f482-c7688dc6b4ae/X_SS9__U0028App_Store_U0029.jpg/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/e9/09/16e909f1-08a8-2c5d-e2ad-473c4faac937/X_SS1__U0028App_Store_U0029.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/94/27/98942781-7ecd-7c65-c99c-dff29688cfe0/X_SS2__U0028App_Store_U0029.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/35/13/ff/3513ff35-8b71-169a-6a60-a5a95d12a1a0/X_SS3__U0028App_Store_U0029.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e2/34/bf/e234bf6f-c740-4645-c896-a4e3a6e38d13/X_SS4__U0028App_Store_U0029.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ff/46/7e/ff467ed1-94d6-38d6-1aef-2a014ababa85/X_SS5__U0028App_Store_U0029.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/b6/66/6bb66691-5935-5ba6-3819-15a10b21134c/X_SS6__U0028App_Store_U0029.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a8/5a/70/a85a7079-447a-f90d-2ae8-ce37d9752701/X_SS7__U0028App_Store_U0029.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/50/1e/53501e23-a005-e23d-1f0a-8277e0e90ea2/X_SS8__U0028App_Store_U0029.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/57/c9/cb/57c9cb33-5f3a-007d-f482-c7688dc6b4ae/X_SS9__U0028App_Store_U0029.jpg/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "12.53",

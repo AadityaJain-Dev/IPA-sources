@@ -23,6 +23,23 @@
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp",
       "tintColor": "3795ff",
+      "category": "developer",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7b/11/27/7b112792-5e4d-201b-ed47-902e87e79d08/1-build-test.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c4/8d/63/c48d6312-c5f0-c45b-4b05-67f1bd505e50/2-dev-server.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/87/f8/ba/87f8bab3-86d6-37b8-c230-830a101406ce/3-git-graph.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ad/8f/88/ad8f8810-3ce4-9510-7d8d-25bda2615b42/4-tests-training.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5d/04/bf/5d04bfd9-ef46-b443-21f9-59be3135ddf6/5-tab-switcher.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7b/11/27/7b112792-5e4d-201b-ed47-902e87e79d08/1-build-test.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c4/8d/63/c48d6312-c5f0-c45b-4b05-67f1bd505e50/2-dev-server.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/87/f8/ba/87f8bab3-86d6-37b8-c230-830a101406ce/3-git-graph.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ad/8f/88/ad8f8810-3ce4-9510-7d8d-25bda2615b42/4-tests-training.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5d/04/bf/5d04bfd9-ef46-b443-21f9-59be3135ddf6/5-tab-switcher.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "1.7.5",

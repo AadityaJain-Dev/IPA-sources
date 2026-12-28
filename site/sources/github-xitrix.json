@@ -21,7 +21,7 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.xitrix.iTorrent2\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niTorrent is a torrent client for iOS with Files app support, background downloads, magnet link and Share menu adding, and Live Activity progress in the Dynamic Island. It also offers sequential downloads for streaming in VLC, RSS feeds, and a built-in WebDAV server.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/icon.png",
       "icon": "https://raw.githubusercontent.com/XITRIX/xitrix.github.io/master/icon.png",
-      "tintColor": "000000",
+      "tintColor": "c98458",
       "versions": [
         {
           "version": "2.3.0",

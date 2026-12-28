@@ -22,6 +22,23 @@
       "iconURL": "https://raw.githubusercontent.com/pounat/absorb/a23daaf197a1408bf68e18d98326ff0e22080f2f/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "icon": "https://raw.githubusercontent.com/pounat/absorb/a23daaf197a1408bf68e18d98326ff0e22080f2f/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "48a39b",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/54/b3/27/54b32798-14fb-14bc-2a64-d20955a682b6/screenshot-1.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/8b/92/cf8b92dc-fd17-1c88-0564-cda48198d1f6/screenshot-2.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c9/8e/c4/c98ec4f8-44f6-2f47-9d40-18e8644c36d4/screenshot-3.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/cc/f9/53ccf9cf-5e03-f1e8-9146-1d511a4afa5c/screenshot-4.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/10/ec/b3/10ecb3fa-72f8-cd2b-48fb-53dd76f0bc49/screenshot-5.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/54/b3/27/54b32798-14fb-14bc-2a64-d20955a682b6/screenshot-1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/8b/92/cf8b92dc-fd17-1c88-0564-cda48198d1f6/screenshot-2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c9/8e/c4/c98ec4f8-44f6-2f47-9d40-18e8644c36d4/screenshot-3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/cc/f9/53ccf9cf-5e03-f1e8-9146-1d511a4afa5c/screenshot-4.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/10/ec/b3/10ecb3fa-72f8-cd2b-48fb-53dd76f0bc49/screenshot-5.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "1.16.0",

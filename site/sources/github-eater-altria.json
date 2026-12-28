@@ -23,6 +23,21 @@
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
       "tintColor": "41a0be",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6b/d8/d1/6bd8d135-85e6-343c-d8fa-f1d86dba87d0/Jellume157-iPhoneMax-01.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/65/00/936500d7-1616-c69b-b343-6d8384fc80b8/Jellume157-iPhoneMax-02.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d4/8f/2f/d48f2fd0-d96a-3451-e914-37a58a664c5f/Jellume157-iPhoneMax-03.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5f/11/ae/5f11ae55-20f9-3f50-2b19-257ba846f6f1/Jellume157-iPhoneMax-04.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6b/d8/d1/6bd8d135-85e6-343c-d8fa-f1d86dba87d0/Jellume157-iPhoneMax-01.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/65/00/936500d7-1616-c69b-b343-6d8384fc80b8/Jellume157-iPhoneMax-02.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d4/8f/2f/d48f2fd0-d96a-3451-e914-37a58a664c5f/Jellume157-iPhoneMax-03.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5f/11/ae/5f11ae55-20f9-3f50-2b19-257ba846f6f1/Jellume157-iPhoneMax-04.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "1.30.4",

@@ -23,6 +23,21 @@
       "iconURL": "https://raw.githubusercontent.com/guardianproject/orbot-apple/e8477de9444c8abc0082577a6e56ccd0748f8ab3/Shared/Assets.xcassets/App%20Icons/AppIcon.appiconset/orbot-ios-1024.png",
       "icon": "https://raw.githubusercontent.com/guardianproject/orbot-apple/e8477de9444c8abc0082577a6e56ccd0748f8ab3/Shared/Assets.xcassets/App%20Icons/AppIcon.appiconset/orbot-ios-1024.png",
       "tintColor": "b085c4",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/85/9c/72/859c7261-204b-3dc5-6048-385f0e0c01e6/bbe437b1-3a2d-43ce-ae98-bded272b3551_iPhone_8_U002b_@_iOS_15.5-0-Main.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/34/a9/99/34a99923-c4c6-a256-3c22-17f97c92f91d/ab1cdb0c-5fc3-459a-b8d8-da2e29a936bf_iPhone_8_U002b_@_iOS_15.5-1-Log.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/3f/53/c6/3f53c63d-694a-8352-6f9a-c85183819d81/41afa3b7-495b-443f-a0d5-7c8473368c29_iPhone_8_U002b_@_iOS_15.5-2-Settings.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/62/7a/6a/627a6add-ea9b-09dd-49d4-0f191b928f50/ade4622d-ff5d-4252-81ef-28f1f06fa39d_iPhone_8_U002b_@_iOS_15.5-3-Auth-Cookies.png/392x696bb.png"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/85/9c/72/859c7261-204b-3dc5-6048-385f0e0c01e6/bbe437b1-3a2d-43ce-ae98-bded272b3551_iPhone_8_U002b_@_iOS_15.5-0-Main.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/34/a9/99/34a99923-c4c6-a256-3c22-17f97c92f91d/ab1cdb0c-5fc3-459a-b8d8-da2e29a936bf_iPhone_8_U002b_@_iOS_15.5-1-Log.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/3f/53/c6/3f53c63d-694a-8352-6f9a-c85183819d81/41afa3b7-495b-443f-a0d5-7c8473368c29_iPhone_8_U002b_@_iOS_15.5-2-Settings.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/62/7a/6a/627a6add-ea9b-09dd-49d4-0f191b928f50/ade4622d-ff5d-4252-81ef-28f1f06fa39d_iPhone_8_U002b_@_iOS_15.5-3-Auth-Cookies.png/392x696bb.png"
+      ],
       "versions": [
         {
           "version": "1.14.3",

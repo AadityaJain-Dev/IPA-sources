@@ -23,6 +23,25 @@
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Silverphase/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Silverphase/icon.webp",
       "tintColor": "000000",
+      "category": "photo-video",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/8a/e7/4e8ae7d4-475a-78df-5488-ddf73bb2f056/01-canvas.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1c/e4/10/1ce410ac-9a0a-1c92-1946-41ec14508241/02-camera.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f9/22/92/f9229276-2191-31e9-07eb-304d993ceada/03-film.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dd/86/e8/dd86e8fd-ae79-4391-32c5-3884a384f583/04-development.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ad/0a/5a/ad0a5ac4-d3f7-b04c-b0bb-2d45a7ceda07/05-print.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2a/c0/d3/2ac0d39d-364f-f0c9-e4f3-b822662d89f5/06-export.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/8a/e7/4e8ae7d4-475a-78df-5488-ddf73bb2f056/01-canvas.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1c/e4/10/1ce410ac-9a0a-1c92-1946-41ec14508241/02-camera.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f9/22/92/f9229276-2191-31e9-07eb-304d993ceada/03-film.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dd/86/e8/dd86e8fd-ae79-4391-32c5-3884a384f583/04-development.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ad/0a/5a/ad0a5ac4-d3f7-b04c-b0bb-2d45a7ceda07/05-print.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2a/c0/d3/2ac0d39d-364f-f0c9-e4f3-b822662d89f5/06-export.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "1.1.1",

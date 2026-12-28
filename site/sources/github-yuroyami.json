@@ -22,6 +22,17 @@
       "iconURL": "https://raw.githubusercontent.com/yuroyami/syncplay-mobile/f0aa0dfd7fc08759e48958abb5a5c348eaf5d23b/iosApp/src/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "icon": "https://raw.githubusercontent.com/yuroyami/syncplay-mobile/f0aa0dfd7fc08759e48958abb5a5c348eaf5d23b/iosApp/src/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "tintColor": "cb4fcf",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/66/56/f0/6656f041-b101-2735-ee8e-733de899c59c/Simulator_Screenshot_-_iPhone_14_Plus_-_2026-03-18_at_10.12.45.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/40/64/50/406450f9-fede-101d-9623-59259668492c/Simulator_Screenshot_-_iPhone_14_Plus_-_2026-03-18_at_10.12.58.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/66/56/f0/6656f041-b101-2735-ee8e-733de899c59c/Simulator_Screenshot_-_iPhone_14_Plus_-_2026-03-18_at_10.12.45.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/40/64/50/406450f9-fede-101d-9623-59259668492c/Simulator_Screenshot_-_iPhone_14_Plus_-_2026-03-18_at_10.12.58.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "0.28.0",

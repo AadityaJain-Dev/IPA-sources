@@ -22,6 +22,23 @@
       "iconURL": "https://raw.githubusercontent.com/KolbyML/Manatan/22f7acb224cbc6653bb5499ae92f0b41e21c0e51/docs/assets/screenshots/readme/logo.png",
       "icon": "https://raw.githubusercontent.com/KolbyML/Manatan/22f7acb224cbc6653bb5499ae92f0b41e21c0e51/docs/assets/screenshots/readme/logo.png",
       "tintColor": "099cea",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/21/09/36/210936f7-ae11-9143-9ac2-15b09df99c45/01-lookup.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/ee/64/cfee6419-3936-3978-ca3d-6e8ae1c52bda/02-podcasts.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f9/9c/f0/f99cf01a-d0f0-6735-ad97-f2e15a0666a4/03-video.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c7/67/09/c7670906-0da1-b139-5eb6-a5a694acca38/04-manga.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/80/0c/d2/800cd263-40b2-8dc2-859e-9d11ce909556/05-books.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/21/09/36/210936f7-ae11-9143-9ac2-15b09df99c45/01-lookup.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/ee/64/cfee6419-3936-3978-ca3d-6e8ae1c52bda/02-podcasts.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f9/9c/f0/f99cf01a-d0f0-6735-ad97-f2e15a0666a4/03-video.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c7/67/09/c7670906-0da1-b139-5eb6-a5a694acca38/04-manga.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/80/0c/d2/800cd263-40b2-8dc2-859e-9d11ce909556/05-books.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "6.4.22",

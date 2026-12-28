@@ -22,7 +22,22 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.everettjf.scriptwidget\n• iOS 16.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nScriptWidget lets you build custom Home Screen widgets using JavaScript and JSX, giving you full control over their layout and data. It is aimed at anyone comfortable writing a little code who wants widgets beyond what standard apps offer.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/everettjf/scriptwidget/f5f91bb233f5f9cea42655900cb61468deabfb7e/iOS/ScriptWidget/Assets/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "icon": "https://raw.githubusercontent.com/everettjf/scriptwidget/f5f91bb233f5f9cea42655900cb61468deabfb7e/iOS/ScriptWidget/Assets/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
-      "tintColor": "000000",
+      "tintColor": "c68909",
+      "category": "developer",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/76/46/b0/7646b080-29ad-6b80-43a8-e43839e9b422/01-hero.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/07/cf/2a07cffe-8ed3-dffc-20b6-318f5e70c998/02-device-bottom.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b4/ad/c0/b4adc0ad-af30-23b8-9494-dc689eb70bbe/03-hero.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fa/fc/20/fafc20e3-3f41-2055-abb1-62273c609430/04-device-bottom.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/76/46/b0/7646b080-29ad-6b80-43a8-e43839e9b422/01-hero.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/07/cf/2a07cffe-8ed3-dffc-20b6-318f5e70c998/02-device-bottom.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b4/ad/c0/b4adc0ad-af30-23b8-9494-dc689eb70bbe/03-hero.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fa/fc/20/fafc20e3-3f41-2055-abb1-62273c609430/04-device-bottom.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "27.2.7",

@@ -23,6 +23,23 @@
       "iconURL": "https://raw.githubusercontent.com/Doraemoe/LANreader/419a4a1f514ff6de5929b0f03425f7d5869941d6/LANreader/Assets.xcassets/AppIcon.appiconset/icon.png",
       "icon": "https://raw.githubusercontent.com/Doraemoe/LANreader/419a4a1f514ff6de5929b0f03425f7d5869941d6/LANreader/Assets.xcassets/AppIcon.appiconset/icon.png",
       "tintColor": "04a2c6",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b5/1e/e9/b51ee92b-a994-4046-206e-8dd2c80bbd19/01-library.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/51/82/5d5182f1-3dfc-e085-672c-3645ffebc4cc/02-reader.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bd/83/0a/bd830aab-47e4-48de-868f-2574e942af45/03-details.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c7/4f/eb/c74feb4e-0e99-2d54-f4dd-694751600d90/04-categories.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4f/6c/88/4f6c88d4-30a4-dfe1-2641-93196bb6da9d/05-search.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b5/1e/e9/b51ee92b-a994-4046-206e-8dd2c80bbd19/01-library.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/51/82/5d5182f1-3dfc-e085-672c-3645ffebc4cc/02-reader.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bd/83/0a/bd830aab-47e4-48de-868f-2574e942af45/03-details.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c7/4f/eb/c74feb4e-0e99-2d54-f4dd-694751600d90/04-categories.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4f/6c/88/4f6c88d4-30a4-dfe1-2641-93196bb6da9d/05-search.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "3.11.10",

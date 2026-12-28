@@ -22,6 +22,27 @@
       "iconURL": "https://fastsign.dev/tg-icon/compiledipas/1744.png",
       "icon": "https://fastsign.dev/tg-icon/compiledipas/1744.png",
       "tintColor": "ff5500",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ea/f8/cb/eaf8cba0-3272-27b0-7204-f03a216c6ef4/Soundcloud_iPhone_en-US_Creator-Activation_01.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b5/78/25/b5782528-d1cf-215f-6131-6d2d0ab2cde0/Soundcloud_iPhone_en-US_Creator-Activation_02.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/df/63/16/df63168f-fb92-06d7-36ad-66d5c8a9d360/Soundcloud_iPhone_en-US_Creator-Activation_03.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/0d/19/fb0d1961-4c9c-4b8f-4265-844d25d9ceb5/Soundcloud_iPhone_en-US_Creator-Activation_04.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e3/e9/fd/e3e9fdc5-123a-e440-612e-3b40c0461a2e/Soundcloud_iPhone_en-US_Creator-Activation_05.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ef/af/6f/efaf6f36-947d-dc60-3ace-ffd8d81baee6/Soundcloud_iPhone_en-US_Creator-Activation_06.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0f/7f/dd/0f7fdde6-87b0-f0eb-bc9f-19f9256733df/Soundcloud_iPhone_en-US_Creator-Activation_07.jpg/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ea/f8/cb/eaf8cba0-3272-27b0-7204-f03a216c6ef4/Soundcloud_iPhone_en-US_Creator-Activation_01.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b5/78/25/b5782528-d1cf-215f-6131-6d2d0ab2cde0/Soundcloud_iPhone_en-US_Creator-Activation_02.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/df/63/16/df63168f-fb92-06d7-36ad-66d5c8a9d360/Soundcloud_iPhone_en-US_Creator-Activation_03.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/0d/19/fb0d1961-4c9c-4b8f-4265-844d25d9ceb5/Soundcloud_iPhone_en-US_Creator-Activation_04.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e3/e9/fd/e3e9fdc5-123a-e440-612e-3b40c0461a2e/Soundcloud_iPhone_en-US_Creator-Activation_05.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ef/af/6f/efaf6f36-947d-dc60-3ace-ffd8d81baee6/Soundcloud_iPhone_en-US_Creator-Activation_06.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0f/7f/dd/0f7fdde6-87b0-f0eb-bc9f-19f9256733df/Soundcloud_iPhone_en-US_Creator-Activation_07.jpg/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "9.3.0",

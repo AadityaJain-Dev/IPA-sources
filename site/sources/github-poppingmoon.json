@@ -21,7 +21,30 @@
       "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.poppingmoon.aria\n• iOS 15.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAria is a third-party client for Misskey, the federated social platform, covering timelines, posting notes, clips, lists and antennas. It gives you a native way to browse and post on Misskey servers.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/poppingmoon/aria/9d8865b73b14867c3279e33bdd46cc502d97a8f0/assets/icons/aria.png",
       "icon": "https://raw.githubusercontent.com/poppingmoon/aria/9d8865b73b14867c3279e33bdd46cc502d97a8f0/assets/icons/aria.png",
-      "tintColor": "000000",
+      "tintColor": "5097ec",
+      "category": "social",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/13/da/0a/13da0a44-2f3d-e544-dff6-08da0786b385/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-06-08_at_07.13.26.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b4/d2/58/b4d258e8-3904-6c89-17d2-d645667b5502/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-06-08_at_07.13.32.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c6/a6/72/c6a672bf-ef2b-5f12-d7c6-a82093845e64/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-06-08_at_07.13.36.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ad/60/59/ad6059e1-ad74-ac51-02dd-2844f9bfed3f/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-06-08_at_07.13.42.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7c/f8/4d/7cf84d61-0db8-b1f5-6e70-78803e4e69f7/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-06-08_at_07.13.47.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/be/2f/9c/be2f9cb1-dfb2-d0e6-bcb9-1e918af6a54a/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-06-08_at_07.14.00.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/ba/2c/27ba2c4c-4648-fc54-0cff-3495770bcdcc/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-06-08_at_07.14.22.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/14/06/6a/14066a34-4586-cf82-6b9e-2798f3ccee29/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-06-08_at_07.14.30.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/13/da/0a/13da0a44-2f3d-e544-dff6-08da0786b385/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-06-08_at_07.13.26.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b4/d2/58/b4d258e8-3904-6c89-17d2-d645667b5502/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-06-08_at_07.13.32.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c6/a6/72/c6a672bf-ef2b-5f12-d7c6-a82093845e64/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-06-08_at_07.13.36.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ad/60/59/ad6059e1-ad74-ac51-02dd-2844f9bfed3f/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-06-08_at_07.13.42.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7c/f8/4d/7cf84d61-0db8-b1f5-6e70-78803e4e69f7/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-06-08_at_07.13.47.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/be/2f/9c/be2f9cb1-dfb2-d0e6-bcb9-1e918af6a54a/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-06-08_at_07.14.00.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/ba/2c/27ba2c4c-4648-fc54-0cff-3495770bcdcc/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-06-08_at_07.14.22.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/14/06/6a/14066a34-4586-cf82-6b9e-2798f3ccee29/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-06-08_at_07.14.30.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "1.5.17",

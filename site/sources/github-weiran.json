@@ -22,6 +22,23 @@
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hackers/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hackers/icon.webp",
       "tintColor": "ae4b71",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/75/44/94/7544944b-8784-d81e-22d6-28cbd276bb10/01-front-page-en-GB-1320x2868.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7d/2e/32/7d2e326f-b36b-ca7c-7bd0-a9575cb12790/02-source-en-GB-1320x2868.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/05/0f/3c/050f3c0f-2e7b-0c4e-b188-52ec34d8e3f0/03-story-and-comments-en-GB-1320x2868.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/93/4e/09/934e09db-0ad9-01d5-2898-5be1a9d51f73/04-weekend-en-GB-1320x2868.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c8/17/28/c81728bb-502a-5c83-1aaf-4e0055403acb/05-night-en-GB-1320x2868.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/75/44/94/7544944b-8784-d81e-22d6-28cbd276bb10/01-front-page-en-GB-1320x2868.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7d/2e/32/7d2e326f-b36b-ca7c-7bd0-a9575cb12790/02-source-en-GB-1320x2868.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/05/0f/3c/050f3c0f-2e7b-0c4e-b188-52ec34d8e3f0/03-story-and-comments-en-GB-1320x2868.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/93/4e/09/934e09db-0ad9-01d5-2898-5be1a9d51f73/04-weekend-en-GB-1320x2868.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c8/17/28/c81728bb-502a-5c83-1aaf-4e0055403acb/05-night-en-GB-1320x2868.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "5.7.0",

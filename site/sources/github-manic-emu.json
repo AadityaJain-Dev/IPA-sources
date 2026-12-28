@@ -22,6 +22,33 @@
       "iconURL": "https://apps.manicemu.site/images/manicicon.jpg",
       "icon": "https://apps.manicemu.site/images/manicicon.jpg",
       "tintColor": "ff2442",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5c/46/2d/5c462d22-a9b4-63d8-2429-6f90cad04b1e/a01.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/32/ea/2532ead6-9552-f18a-d726-fad5d6d9e333/a02.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/5e/0d/fb5e0da7-15c5-76d6-90d5-53ba70bdd185/a03.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0e/80/de/0e80de85-5f10-de05-9dec-8434e4dcd627/a04.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/5f/3d/3a5f3d19-6a3b-1fbd-056e-c3c07f0b83af/a05.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/a6/89/30a68927-6a64-7ccf-8f85-f38013873b87/a06.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ef/31/30/ef31303f-13b5-1885-5e54-d241e0828219/a07.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bb/87/52/bb875203-cebb-4ea3-f0f6-e01ca6c9e954/a08.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a1/e4/24/a1e424de-7824-e986-331c-70cae134f3fd/a09.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cb/cc/86/cbcc864a-4c7d-d394-036e-53cd2d1e44ff/a10.jpg/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5c/46/2d/5c462d22-a9b4-63d8-2429-6f90cad04b1e/a01.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/32/ea/2532ead6-9552-f18a-d726-fad5d6d9e333/a02.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/5e/0d/fb5e0da7-15c5-76d6-90d5-53ba70bdd185/a03.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0e/80/de/0e80de85-5f10-de05-9dec-8434e4dcd627/a04.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/5f/3d/3a5f3d19-6a3b-1fbd-056e-c3c07f0b83af/a05.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/a6/89/30a68927-6a64-7ccf-8f85-f38013873b87/a06.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ef/31/30/ef31303f-13b5-1885-5e54-d241e0828219/a07.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bb/87/52/bb875203-cebb-4ea3-f0f6-e01ca6c9e954/a08.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a1/e4/24/a1e424de-7824-e986-331c-70cae134f3fd/a09.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cb/cc/86/cbcc864a-4c7d-d394-036e-53cd2d1e44ff/a10.jpg/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "2.1.0",

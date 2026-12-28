@@ -23,6 +23,19 @@
       "iconURL": "https://raw.githubusercontent.com/tfourj/Palladium/65fc9a9761312687734603933acf861b41090f50/Palladium/Resources/Assets.xcassets/palladium_light.imageset/palladium_light.png",
       "icon": "https://raw.githubusercontent.com/tfourj/Palladium/65fc9a9761312687734603933acf861b41090f50/Palladium/Resources/Assets.xcassets/palladium_light.imageset/palladium_light.png",
       "tintColor": "949495",
+      "category": "photo-video",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/63/98/75/6398758b-1b4f-951a-0913-40fb7296ab03/en-US-1-Home.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/3e/a1/983ea1c8-1e5c-fd66-cdbd-bcbab26d7641/en-US-2-Settings.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d7/57/6c/d7576c9c-f9df-0fbd-ddd1-bc792e25f8f2/en-US-3-Package_Manager.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/63/98/75/6398758b-1b4f-951a-0913-40fb7296ab03/en-US-1-Home.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/3e/a1/983ea1c8-1e5c-fd66-cdbd-bcbab26d7641/en-US-2-Settings.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d7/57/6c/d7576c9c-f9df-0fbd-ddd1-bc792e25f8f2/en-US-3-Package_Manager.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "1.5.2",

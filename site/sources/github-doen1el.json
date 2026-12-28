@@ -23,6 +23,23 @@
       "iconURL": "https://raw.githubusercontent.com/doen1el/calibre-web-companion/d3df59741ddbe197cf3a4517eb8fca77bc3244a3/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
       "icon": "https://raw.githubusercontent.com/doen1el/calibre-web-companion/d3df59741ddbe197cf3a4517eb8fca77bc3244a3/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
       "tintColor": "889d4c",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5e/54/e1/5e54e1b5-f1f4-0f57-4c4a-36179b3a8fa6/ios-6.9-01-library.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fe/0f/09/fe0f097c-7e02-45ee-e76a-22aef6180990/ios-6.9-02-details.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/f0/10/e6f01061-9163-ddf8-53d8-03e0812dc6e6/ios-6.9-03-discover.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f9/b2/d8/f9b2d812-c03d-3d0e-b4b1-d7829c46c55d/ios-6.9-04-me.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ab/eb/ba/abebbacc-2259-408e-f40c-b95b0883f18d/ios-6.9-05-dark.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5e/54/e1/5e54e1b5-f1f4-0f57-4c4a-36179b3a8fa6/ios-6.9-01-library.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fe/0f/09/fe0f097c-7e02-45ee-e76a-22aef6180990/ios-6.9-02-details.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/f0/10/e6f01061-9163-ddf8-53d8-03e0812dc6e6/ios-6.9-03-discover.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f9/b2/d8/f9b2d812-c03d-3d0e-b4b1-d7829c46c55d/ios-6.9-04-me.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ab/eb/ba/abebbacc-2259-408e-f40c-b95b0883f18d/ios-6.9-05-dark.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "2.3.17",

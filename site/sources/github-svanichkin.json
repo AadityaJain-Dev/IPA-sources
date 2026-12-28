@@ -22,6 +22,21 @@
       "iconURL": "https://raw.githubusercontent.com/svanichkin/say/4f59a714a5de9ded6cd82b6488c62f822c9081c3/mobile/ios/Say/Assets.xcassets/AppIcon.appiconset/icon.png",
       "icon": "https://raw.githubusercontent.com/svanichkin/say/4f59a714a5de9ded6cd82b6488c62f822c9081c3/mobile/ios/Say/Assets.xcassets/AppIcon.appiconset/icon.png",
       "tintColor": "c98730",
+      "category": "social",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/af/99/34/af9934f7-ea3e-a3df-77f2-35ad4fc864a1/1-call-neon.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b9/3f/94/b93f9416-e7d8-6b9e-a1bf-d50869a26bef/2-call.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/12/a1/41/12a141cb-a3d3-d783-9e71-db259630dd5e/3-menu-neon.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/49/dc/63/49dc6374-c065-071e-91ab-8455f8fa70b9/4-contacts.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/af/99/34/af9934f7-ea3e-a3df-77f2-35ad4fc864a1/1-call-neon.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b9/3f/94/b93f9416-e7d8-6b9e-a1bf-d50869a26bef/2-call.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/12/a1/41/12a141cb-a3d3-d783-9e71-db259630dd5e/3-menu-neon.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/49/dc/63/49dc6374-c065-071e-91ab-8455f8fa70b9/4-contacts.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "3.0.8",

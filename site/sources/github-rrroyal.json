@@ -22,6 +22,21 @@
       "iconURL": "https://raw.githubusercontent.com/rrroyal/Harbour/e56c10cb376baaa3ada49b29b8396e1ab9293942/Harbour/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "icon": "https://raw.githubusercontent.com/rrroyal/Harbour/e56c10cb376baaa3ada49b29b8396e1ab9293942/Harbour/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "000000",
+      "category": "developer",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/66/05/65/66056579-4252-32c8-d4e7-81f9e7c295af/8f2d3a0c-fe3b-4e48-83bf-12cc6315638c_Containers-Light.resized.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/1c/4c/3e1c4c61-7574-a55f-d1f9-adf7bf297f04/7a7a78b6-fdf0-4bf8-a5b3-d3baed0aab85_ContainerDetails-Light.resized.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/18/97/27/18972750-95b9-d063-9fbc-0c5fdfbe7908/6c2b786d-f97b-4a80-9cb3-194a92a390f4_Stacks-Light.resized.png/392x696bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/d6/cf/30d6cf8c-b5fa-bc37-bb80-d956dbfb57b0/ccc8d724-e55a-48d3-b235-de67aa5c0a2a_StackDetails-Light.resized.png/392x696bb.png"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/66/05/65/66056579-4252-32c8-d4e7-81f9e7c295af/8f2d3a0c-fe3b-4e48-83bf-12cc6315638c_Containers-Light.resized.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/1c/4c/3e1c4c61-7574-a55f-d1f9-adf7bf297f04/7a7a78b6-fdf0-4bf8-a5b3-d3baed0aab85_ContainerDetails-Light.resized.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/18/97/27/18972750-95b9-d063-9fbc-0c5fdfbe7908/6c2b786d-f97b-4a80-9cb3-194a92a390f4_Stacks-Light.resized.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/d6/cf/30d6cf8c-b5fa-bc37-bb80-d956dbfb57b0/ccc8d724-e55a-48d3-b235-de67aa5c0a2a_StackDetails-Light.resized.png/392x696bb.png"
+      ],
       "versions": [
         {
           "version": "4.2.9",

@@ -101,6 +101,25 @@
       "iconURL": "https://cdn.altstore.io/file/altstore/images/delta/Delta4.png",
       "icon": "https://cdn.altstore.io/file/altstore/images/delta/Delta4.png",
       "tintColor": "000000",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/52/59/04/52590474-c7d6-3993-9f35-cd39e89728e1/Delta2.0_DS.PNG/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/24/c4/24/24c4248c-96db-7de3-d8f8-7c9884d07f23/Delta2.0_N64.PNG/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/73/f2/5e/73f25ed8-2be2-45dc-0fea-8344018b7e90/Delta2.0_Pause_Games.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/9d/c5/7d9dc52b-9ecd-a563-62bc-55af0cf8d435/Delta2.0Pause.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/38/11/71/381171b9-d472-6d28-5c15-2a14f3b67a28/Delta2.0_GBA.PNG/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a1/71/c8/a171c85e-1b66-65a6-ec89-0cf15c000bf4/Delta2.0_GBC_Landscape.PNG/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/52/59/04/52590474-c7d6-3993-9f35-cd39e89728e1/Delta2.0_DS.PNG/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/24/c4/24/24c4248c-96db-7de3-d8f8-7c9884d07f23/Delta2.0_N64.PNG/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/73/f2/5e/73f25ed8-2be2-45dc-0fea-8344018b7e90/Delta2.0_Pause_Games.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/9d/c5/7d9dc52b-9ecd-a563-62bc-55af0cf8d435/Delta2.0Pause.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/38/11/71/381171b9-d472-6d28-5c15-2a14f3b67a28/Delta2.0_GBA.PNG/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a1/71/c8/a171c85e-1b66-65a6-ec89-0cf15c000bf4/Delta2.0_GBC_Landscape.PNG/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "2.0.1",

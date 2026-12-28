@@ -22,6 +22,25 @@
       "iconURL": "https://raw.githubusercontent.com/CrispStrobe/CrisperWeaver/b0de1d074844237d85ac0b7c260161e43d60bddf/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/CrispStrobe/CrisperWeaver/b0de1d074844237d85ac0b7c260161e43d60bddf/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "1c325c",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/96/96/49/969649f8-be67-4391-0b45-a86d4ffa3ae9/full_iphone_en_01_transcript.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4f/2d/e8/4f2de874-8766-2eda-9617-9dce198cc8e4/full_iphone_en_02_history.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/b7/2b/3ab72b78-bfe4-cf20-f95d-6480ceec50d6/full_iphone_en_04_synthesize.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/41/96/85/41968564-eeef-ee75-f3bd-469f87eb89ae/full_iphone_en_05_models.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b2/a9/a7/b2a9a7c0-d44b-8154-9f6e-d9c04334c958/full_iphone_en_07_translate.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bb/8e/89/bb8e89cc-ffe4-f7a5-7fd8-4266cc3c352b/full_iphone_en_08_settings.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/96/96/49/969649f8-be67-4391-0b45-a86d4ffa3ae9/full_iphone_en_01_transcript.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4f/2d/e8/4f2de874-8766-2eda-9617-9dce198cc8e4/full_iphone_en_02_history.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/b7/2b/3ab72b78-bfe4-cf20-f95d-6480ceec50d6/full_iphone_en_04_synthesize.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/41/96/85/41968564-eeef-ee75-f3bd-469f87eb89ae/full_iphone_en_05_models.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b2/a9/a7/b2a9a7c0-d44b-8154-9f6e-d9c04334c958/full_iphone_en_07_translate.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bb/8e/89/bb8e89cc-ffe4-f7a5-7fd8-4266cc3c352b/full_iphone_en_08_settings.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "1.1.0",

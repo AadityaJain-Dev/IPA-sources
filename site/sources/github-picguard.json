@@ -22,6 +22,21 @@
       "iconURL": "https://raw.githubusercontent.com/picguard/picguard/2a228ac510d83155b16035f19d6d1bdf1db7f653/ios/Runner/Assets.xcassets/AppIcon-pro.appiconset/1024.png",
       "icon": "https://raw.githubusercontent.com/picguard/picguard/2a228ac510d83155b16035f19d6d1bdf1db7f653/ios/Runner/Assets.xcassets/AppIcon-pro.appiconset/1024.png",
       "tintColor": "2290d0",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/75/00/9475003c-c48f-e713-4ab0-4e0cdff376a6/_U82f1_U65871.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fd/1b/16/fd1b16b7-133b-cc81-c2e8-1f3eb6bef8cc/_U82f1_U65872.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b0/f3/81/b0f381a9-51c9-6e17-8206-163124b8c75b/_U82f1_U65873.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/57/10/59/571059fd-674f-6187-ae82-9becaf995a15/_U82f1_U65874.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/75/00/9475003c-c48f-e713-4ab0-4e0cdff376a6/_U82f1_U65871.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fd/1b/16/fd1b16b7-133b-cc81-c2e8-1f3eb6bef8cc/_U82f1_U65872.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b0/f3/81/b0f381a9-51c9-6e17-8206-163124b8c75b/_U82f1_U65873.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/57/10/59/571059fd-674f-6187-ae82-9becaf995a15/_U82f1_U65874.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "6.0.1",

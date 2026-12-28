@@ -23,6 +23,21 @@
       "iconURL": "https://raw.githubusercontent.com/mona-hrt/mona/e295dce67994db0b6b474ef05860d263f52758d0/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/mona-hrt/mona/e295dce67994db0b6b474ef05860d263f52758d0/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "000000",
+      "category": "lifestyle",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e7/51/42/e75142fe-9d96-159f-7aea-bc8797da3d54/01_home.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fe/4b/e1/fe4be1c5-8c50-0928-9958-dbafd24d358b/03_levels.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e7/9c/5c/e79c5c28-f134-156f-69b7-847464ac3c66/02_intakes.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c5/7e/40/c57e4049-931a-80ed-b117-92056c832734/04_supplies.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e7/51/42/e75142fe-9d96-159f-7aea-bc8797da3d54/01_home.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fe/4b/e1/fe4be1c5-8c50-0928-9958-dbafd24d358b/03_levels.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e7/9c/5c/e79c5c28-f134-156f-69b7-847464ac3c66/02_intakes.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c5/7e/40/c57e4049-931a-80ed-b117-92056c832734/04_supplies.png/320x480bb.jpg"
+      ],
       "versions": [
         {
           "version": "1.28.0",
