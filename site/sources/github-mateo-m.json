@@ -18,7 +18,7 @@
       "bundleID": "sh.mateo.empo",
       "developerName": "mateo-m",
       "subtitle": "Empo runs RPG Maker and PSDK games that you add yourself, so it works as a player for those titles rather than shipping with any games included.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: sh.mateo.empo\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nEmpo runs RPG Maker and PSDK games that you add yourself, so it works as a player for those titles rather than shipping with any games included.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: sh.mateo.empo\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nEmpo runs RPG Maker and PSDK games that you add yourself, so it works as a player for those titles rather than shipping with any games included.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
       "iconURL": "https://raw.githubusercontent.com/mateo-m/empo-app/b1514e21a66bf5d8a7fa69d639d552b810d84258/ios/Empo/Assets.xcassets/AppIcon.appiconset/empo-1024.png",
       "icon": "https://raw.githubusercontent.com/mateo-m/empo-app/b1514e21a66bf5d8a7fa69d639d552b810d84258/ios/Empo/Assets.xcassets/AppIcon.appiconset/empo-1024.png",
       "tintColor": "db7d2c",

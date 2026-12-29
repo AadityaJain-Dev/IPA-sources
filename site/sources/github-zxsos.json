@@ -18,7 +18,7 @@
       "bundleID": "com.hghubx.app",
       "developerName": "zxsos",
       "subtitle": "HGhubX is a cross-platform video client built on Tauri 2 that ships with no video sources of its own. You add content yourself through HGhubX v1…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.hghubx.app\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHGhubX is a cross-platform video client built on Tauri 2 that ships with no video sources of its own. You add content yourself through HGhubX v1 plugins or MacCMS and TVBox site subscriptions.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.hghubx.app\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHGhubX is a cross-platform video client built on Tauri 2 that ships with no video sources of its own. You add content yourself through HGhubX v1 plugins or MacCMS and TVBox site subscriptions.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/icon.webp",
       "tintColor": "033749",

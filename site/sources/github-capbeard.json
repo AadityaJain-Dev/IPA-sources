@@ -18,7 +18,7 @@
       "bundleID": "app.polaris.ios",
       "developerName": "capbeard",
       "subtitle": "Polaris is a sideloading companion that searches curated open-source apps, custom AltSource and TeleStore feeds, and GitHub Releases, then hands off…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: app.polaris.ios\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPolaris is a sideloading companion that searches curated open-source apps, custom AltSource and TeleStore feeds, and GitHub Releases, then hands off to your sideloader of choice. Update tracking stays local, with no account or backend required.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: app.polaris.ios\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPolaris is a sideloading companion that searches curated open-source apps, custom AltSource and TeleStore feeds, and GitHub Releases, then hands off to your sideloader of choice. Update tracking stays local, with no account or backend required.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Polaris/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Polaris/icon.webp",
       "tintColor": "2d3546",

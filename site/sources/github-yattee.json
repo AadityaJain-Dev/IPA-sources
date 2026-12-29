@@ -19,7 +19,7 @@
       "bundleID": "stream.yattee.app",
       "developerName": "Yattee",
       "subtitle": "Yattee is an alternative YouTube frontend for iOS built on Invidious and Piped, with a native SwiftUI interface, SponsorBlock skipping, multiple…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: stream.yattee.app\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nYattee is an alternative YouTube frontend for iOS built on Invidious and Piped, with a native SwiftUI interface, SponsorBlock skipping, multiple instances and accounts, a player queue, and Picture in Picture and AirPlay support.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: stream.yattee.app\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nYattee is an alternative YouTube frontend for iOS built on Invidious and Piped, with a native SwiftUI interface, SponsorBlock skipping, multiple instances and accounts, a player queue, and Picture in Picture and AirPlay support.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
       "iconURL": "https://r.yattee.stream/icons/yattee-300-rectangle.png",
       "icon": "https://r.yattee.stream/icons/yattee-300-rectangle.png",
       "tintColor": "1b335e",

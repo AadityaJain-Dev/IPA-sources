@@ -18,7 +18,7 @@
       "bundleID": "com.crispstrobe.crisperweaver",
       "developerName": "CrispStrobe",
       "subtitle": "CrisperWeaver transcribes audio and reads text aloud entirely on your device using local models, so your recordings and documents stay private. No…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.crispstrobe.crisperweaver\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCrisperWeaver transcribes audio and reads text aloud entirely on your device using local models, so your recordings and documents stay private. No tweaks are bundled with this build.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.crispstrobe.crisperweaver\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCrisperWeaver transcribes audio and reads text aloud entirely on your device using local models, so your recordings and documents stay private. No tweaks are bundled with this build.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
       "iconURL": "https://raw.githubusercontent.com/CrispStrobe/CrisperWeaver/b0de1d074844237d85ac0b7c260161e43d60bddf/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/CrispStrobe/CrisperWeaver/b0de1d074844237d85ac0b7c260161e43d60bddf/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "1c325c",

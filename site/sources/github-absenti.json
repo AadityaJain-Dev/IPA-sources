@@ -18,7 +18,7 @@
       "bundleID": "dev.ibuilder.app",
       "developerName": "Absenti",
       "subtitle": "iBuilder converts a Switch game dump you own into a native iOS build right on your iPhone, handling extraction, shader translation, signing and…",
-      "localizedDescription": "• Tweaks: host-prebuilt\n• Bundle ID: dev.ibuilder.app\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niBuilder converts a Switch game dump you own into a native iOS build right on your iPhone, handling extraction, shader translation, signing and launching. It is experimental, so results vary by game, and you must supply your own games and console keys.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: host-prebuilt\n• Bundle ID: dev.ibuilder.app\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niBuilder converts a Switch game dump you own into a native iOS build right on your iPhone, handling extraction, shader translation, signing and launching. It is experimental, so results vary by game, and you must supply your own games and console keys.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iBuilder/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iBuilder/icon.webp",
       "tintColor": "2b2b31",

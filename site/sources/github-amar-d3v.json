@@ -18,7 +18,7 @@
       "bundleID": "dev.espressu.EspressU",
       "developerName": "Amar-D3V",
       "subtitle": "EspressU is a Wii U emulator for iPhone and iPad that lets you play your own Wii U games on mobile. It requires JIT support to run.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: dev.espressu.EspressU\n• iOS 17.4 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nEspressU is a Wii U emulator for iPhone and iPad that lets you play your own Wii U games on mobile. It requires JIT support to run.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: dev.espressu.EspressU\n• iOS 17.4 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nEspressU is a Wii U emulator for iPhone and iPad that lets you play your own Wii U games on mobile. It requires JIT support to run.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
       "iconURL": "https://raw.githubusercontent.com/Amar-D3V/EspressU-Emu/f488388599fc017306312dfad87f78c29bc21732/src/ios/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "icon": "https://raw.githubusercontent.com/Amar-D3V/EspressU-Emu/f488388599fc017306312dfad87f78c29bc21732/src/ios/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "tintColor": "263248",

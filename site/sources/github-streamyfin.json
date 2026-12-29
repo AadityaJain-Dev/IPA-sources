@@ -19,7 +19,7 @@
       "bundleID": "com.fredrikburmester.streamyfin",
       "developerName": "streamyfin",
       "subtitle": "Streamyfin is a Jellyfin client for streaming films, shows, music and audiobooks from your own server, with offline downloads for when you are away…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.fredrikburmester.streamyfin\n• iOS 16.4 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nStreamyfin is a Jellyfin client for streaming films, shows, music and audiobooks from your own server, with offline downloads for when you are away from it.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.fredrikburmester.streamyfin\n• iOS 16.4 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nStreamyfin is a Jellyfin client for streaming films, shows, music and audiobooks from your own server, with offline downloads for when you are away from it.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
       "iconURL": "https://raw.githubusercontent.com/streamyfin/streamyfin/d0aa8cd589e22943d47a810ce434102427189790/assets/images/icon.png",
       "icon": "https://raw.githubusercontent.com/streamyfin/streamyfin/d0aa8cd589e22943d47a810ce434102427189790/assets/images/icon.png",
       "tintColor": "8f39eb",
@@ -50,6 +50,15 @@
       ],
       "versions": [
         {
+          "version": "0.56.0",
+          "buildVersion": "323",
+          "date": "2026-12-29",
+          "downloadURL": "https://github.com/streamyfin/streamyfin/releases/download/v0.56.0/streamyfin-ios.ipa",
+          "size": 80306963,
+          "minOSVersion": "16.4",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.fredrikburmester.streamyfin\n• iOS 16.4 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nStreamyfin is a Jellyfin client for streaming films, shows, music and audiobooks from your own server, with offline downloads for when you are away…"
+        },
+        {
           "version": "0.55.2",
           "buildVersion": "304",
           "date": "2026-10-16",
@@ -59,13 +68,13 @@
           "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.fredrikburmester.streamyfin\n• iOS 16.4 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nStreamyfin is a Jellyfin client for streaming films, shows, music and audiobooks from your own server, with offline downloads for when you are away…"
         }
       ],
-      "version": "0.55.2",
-      "versionDate": "2026-10-16",
+      "version": "0.56.0",
+      "versionDate": "2026-12-29",
       "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.fredrikburmester.streamyfin\n• iOS 16.4 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nStreamyfin is a Jellyfin client for streaming films, shows, music and audiobooks from your own server, with offline downloads for when you are away…",
-      "downloadURL": "https://github.com/streamyfin/streamyfin/releases/download/v0.55.2/streamyfin-ios.ipa",
-      "size": 73761532,
+      "downloadURL": "https://github.com/streamyfin/streamyfin/releases/download/v0.56.0/streamyfin-ios.ipa",
+      "size": 80306963,
       "minOSVersion": "16.4",
-      "fullDate": "20261016000000",
+      "fullDate": "20261229000000",
       "type": 1
     }
   ]

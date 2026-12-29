@@ -18,11 +18,20 @@
       "bundleID": "sb.moe.tamio",
       "developerName": "zxfccmm4",
       "subtitle": "Tamio is an SSH client with a Ghostty-based terminal, SFTP file browsing, live server charts, and iCloud sync for your connections.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: sb.moe.tamio\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTamio is an SSH client with a Ghostty-based terminal, SFTP file browsing, live server charts, and iCloud sync for your connections.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: sb.moe.tamio\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTamio is an SSH client with a Ghostty-based terminal, SFTP file browsing, live server charts, and iCloud sync for your connections.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
       "iconURL": "https://raw.githubusercontent.com/zxfccmm4/tamio/2fa45f8b07ad60d20f7d85b90f6b7063acaf7861/website/public/icon.png",
       "icon": "https://raw.githubusercontent.com/zxfccmm4/tamio/2fa45f8b07ad60d20f7d85b90f6b7063acaf7861/website/public/icon.png",
       "tintColor": "018fff",
       "versions": [
+        {
+          "version": "1.0.1",
+          "buildVersion": "1.0.1",
+          "date": "2026-12-29",
+          "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v1.0.1/TamioMobile-v1.0.1.ipa",
+          "size": 34308948,
+          "minOSVersion": "17.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: sb.moe.tamio\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTamio is an SSH client with a Ghostty-based terminal, SFTP file browsing, live server charts, and iCloud sync for your connections."
+        },
         {
           "version": "0.11.0",
           "buildVersion": "0.11.0",
@@ -33,13 +42,13 @@
           "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: sb.moe.tamio\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTamio is an SSH client with a Ghostty-based terminal, SFTP file browsing, live server charts, and iCloud sync for your connections."
         }
       ],
-      "version": "0.11.0",
-      "versionDate": "2026-12-27",
+      "version": "1.0.1",
+      "versionDate": "2026-12-29",
       "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: sb.moe.tamio\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTamio is an SSH client with a Ghostty-based terminal, SFTP file browsing, live server charts, and iCloud sync for your connections.",
-      "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v0.11.0/TamioMobile-v0.11.0.ipa",
-      "size": 37185513,
+      "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v1.0.1/TamioMobile-v1.0.1.ipa",
+      "size": 34308948,
       "minOSVersion": "17.0",
-      "fullDate": "20261227000000",
+      "fullDate": "20261229000000",
       "type": 1
     }
   ]

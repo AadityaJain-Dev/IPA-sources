@@ -19,7 +19,7 @@
       "bundleID": "org.homeroll.app",
       "developerName": "silentprovider423",
       "subtitle": "HomeRoll is a photo library app for your own Immich server, styled to look and work like the iPhone Photos app. It gives you a familiar browsing and…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.homeroll.app\n• iOS 26.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHomeRoll is a photo library app for your own Immich server, styled to look and work like the iPhone Photos app. It gives you a familiar browsing and organizing experience while your photos stay on your self-hosted server.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.homeroll.app\n• iOS 26.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHomeRoll is a photo library app for your own Immich server, styled to look and work like the iPhone Photos app. It gives you a familiar browsing and organizing experience while your photos stay on your self-hosted server.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
       "iconURL": "https://raw.githubusercontent.com/silentprovider423/HomeRoll/da6ac6e400e31c725ff01548fe2a67bab16ad30c/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "icon": "https://raw.githubusercontent.com/silentprovider423/HomeRoll/da6ac6e400e31c725ff01548fe2a67bab16ad30c/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "288ced",

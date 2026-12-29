@@ -19,7 +19,7 @@
       "bundleID": "com.obsidianirc.dev",
       "developerName": "obbyworld",
       "subtitle": "Obby is an IRC chat client with avatars, threaded replies, reactions, encrypted direct messages, and searchable message history.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.obsidianirc.dev\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nObby is an IRC chat client with avatars, threaded replies, reactions, encrypted direct messages, and searchable message history.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.obsidianirc.dev\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nObby is an IRC chat client with avatars, threaded replies, reactions, encrypted direct messages, and searchable message history.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
       "iconURL": "https://raw.githubusercontent.com/obbyworld/obby/82b0709d186c28802c5430eef1d7da8baeea3dd7/src-tauri/gen/apple/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
       "icon": "https://raw.githubusercontent.com/obbyworld/obby/82b0709d186c28802c5430eef1d7da8baeea3dd7/src-tauri/gen/apple/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
       "tintColor": "848cec",

@@ -19,7 +19,7 @@
       "bundleID": "me.kingbri.Ferrite",
       "developerName": "Ferrite-iOS",
       "subtitle": "Ferrite is a media search engine that uses plugins and supports debrid services to find and browse media sources.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: me.kingbri.Ferrite\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFerrite is a media search engine that uses plugins and supports debrid services to find and browse media sources.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: me.kingbri.Ferrite\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFerrite is a media search engine that uses plugins and supports debrid services to find and browse media sources.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
       "iconURL": "https://raw.githubusercontent.com/Ferrite-iOS/Ferrite/5cf124fca5650a66496df64f55e8c57055b764fe/Ferrite/Assets.xcassets/AppIcon.appiconset/Ferrite-lg.png",
       "icon": "https://raw.githubusercontent.com/Ferrite-iOS/Ferrite/5cf124fca5650a66496df64f55e8c57055b764fe/Ferrite/Assets.xcassets/AppIcon.appiconset/Ferrite-lg.png",
       "tintColor": "d56e50",

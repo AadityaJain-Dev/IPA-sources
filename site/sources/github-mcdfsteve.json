@@ -18,11 +18,20 @@
       "bundleID": "com.mcdfsteve.enji",
       "developerName": "MCDFsteve",
       "subtitle": "Enji Music is a third-party music player for NetEase Cloud Music that also plays your local audio files. The interface is in Chinese.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.mcdfsteve.enji\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nEnji Music is a third-party music player for NetEase Cloud Music that also plays your local audio files. The interface is in Chinese.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.mcdfsteve.enji\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nEnji Music is a third-party music player for NetEase Cloud Music that also plays your local audio files. The interface is in Chinese.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
       "iconURL": "https://raw.githubusercontent.com/MCDFsteve/Enji/5364db762c14bbf1eaadcea3e76a569dacd1f7b9/assets/icon/enji.png",
       "icon": "https://raw.githubusercontent.com/MCDFsteve/Enji/5364db762c14bbf1eaadcea3e76a569dacd1f7b9/assets/icon/enji.png",
       "tintColor": "000000",
       "versions": [
+        {
+          "version": "0.8.0",
+          "buildVersion": "0.8.0",
+          "date": "2026-12-29",
+          "downloadURL": "https://github.com/MCDFsteve/Enji/releases/download/v0.8.0/Enji-0.8.0-ios.ipa",
+          "size": 17081518,
+          "minOSVersion": "16.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.mcdfsteve.enji\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nEnji Music is a third-party music player for NetEase Cloud Music that also plays your local audio files. The interface is in Chinese."
+        },
         {
           "version": "0.7.7",
           "buildVersion": "0.7.7",
@@ -33,13 +42,13 @@
           "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.mcdfsteve.enji\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nEnji Music is a third-party music player for NetEase Cloud Music that also plays your local audio files. The interface is in Chinese."
         }
       ],
-      "version": "0.7.7",
-      "versionDate": "2026-12-27",
+      "version": "0.8.0",
+      "versionDate": "2026-12-29",
       "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.mcdfsteve.enji\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nEnji Music is a third-party music player for NetEase Cloud Music that also plays your local audio files. The interface is in Chinese.",
-      "downloadURL": "https://github.com/MCDFsteve/Enji/releases/download/v0.7.7/Enji-0.7.7-ios.ipa",
-      "size": 15540202,
+      "downloadURL": "https://github.com/MCDFsteve/Enji/releases/download/v0.8.0/Enji-0.8.0-ios.ipa",
+      "size": 17081518,
       "minOSVersion": "16.0",
-      "fullDate": "20261227000000",
+      "fullDate": "20261229000000",
       "type": 1
     }
   ]
