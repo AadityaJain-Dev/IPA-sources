@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-30T09:11:43.890Z",
+  "generatedAt": "2026-12-30T10:34:07.209Z",
   "aggregate": {
-    "entries": 16594
+    "entries": 16589
   },
   "sources": [
     {
@@ -24,7 +24,7 @@
       "kind": "repository",
       "url": "https://ipa-sources.aadityajain.dev/sources/apptesters-ipa-repo.json",
       "apps": 1117,
-      "entries": 11121,
+      "entries": 11122,
       "unverified": 11,
       "trust": "trusted",
       "trustReason": "Widely used and recommended on r/sideloaded; large, very active tweaked-IPA library that re-hosts builds on its own GitHub releases; listed on FMHY, no known malware reports.",
@@ -962,7 +962,7 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-anyu1014.json",
       "apps": 1,
-      "entries": 2,
+      "entries": 3,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
@@ -4056,7 +4056,7 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-nathanialf.json",
       "apps": 1,
-      "entries": 1,
+      "entries": 2,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
@@ -4658,7 +4658,7 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-provenance-emu.json",
       "apps": 4,
-      "entries": 9,
+      "entries": 10,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
@@ -5190,7 +5190,7 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-spyou.json",
       "apps": 1,
-      "entries": 1,
+      "entries": 2,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",

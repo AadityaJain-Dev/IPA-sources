@@ -106,15 +106,6 @@
           "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: AstralGroups, astral\n• Bundle ID: com.hammerandchisel.discord\n• iOS 18.0 or later · iPhone, iPad · uses 6 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAstral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the…"
         },
         {
-          "version": "360.0_0.44.0",
-          "buildVersion": "128454.20261223092629",
-          "date": "2026-12-23",
-          "downloadURL": "https://fastsign.dev/d/2481bwzr/_github/1467110489/v0.44.0-astral-0.44.0.ipa",
-          "size": 114666405,
-          "minOSVersion": "18.0",
-          "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: AstralGroups, astral\n• Bundle ID: com.hammerandchisel.discord\n• iOS 18.0 or later · iPhone, iPad · uses 6 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAstral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the…"
-        },
-        {
           "version": "360.0_0.38.0",
           "buildVersion": "128220.20261222235727",
           "date": "2026-12-23",
@@ -174,6 +165,15 @@
           "date": "2026-12-23",
           "downloadURL": "https://fastsign.dev/d/92i6kob8/_github/1467110489/v0.43.0-astral-0.43.0-slim.ipa",
           "size": 86209822,
+          "minOSVersion": "18.0",
+          "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: AstralGroups, astral\n• Bundle ID: com.hammerandchisel.discord\n• iOS 18.0 or later · iPhone, iPad · uses 6 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAstral is a native client mod for Discord that adds sandboxed Lua plugins, themes, icon packs and emoji packs rendered with Discord's own…"
+        },
+        {
+          "version": "360.0_0.44.0",
+          "buildVersion": "128454.20261223092629",
+          "date": "2026-12-23",
+          "downloadURL": "https://fastsign.dev/d/2481bwzr/_github/1467110489/v0.44.0-astral-0.44.0-slim.ipa",
+          "size": 86232131,
           "minOSVersion": "18.0",
           "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: AstralGroups, astral\n• Bundle ID: com.hammerandchisel.discord\n• iOS 18.0 or later · iPhone, iPad · uses 6 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAstral is a native client mod for Discord that adds sandboxed Lua plugins, themes, icon packs and emoji packs rendered with Discord's own…"
         }

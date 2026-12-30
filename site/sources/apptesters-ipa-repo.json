@@ -149,6 +149,431 @@
       "type": 1
     },
     {
+      "name": "Cleanup",
+      "bundleIdentifier": "com.codeway.cleanerplus",
+      "bundleID": "com.codeway.cleanerplus",
+      "developerName": "AppTesters IPA Repo",
+      "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.codeway.cleanerplus.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.codeway.cleanerplus.png",
+      "tintColor": "007ffb",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/10/83/28/1083282f-eb1c-2dcd-2a90-c6cc42687613/EN_CL_ST01_ALT15_6_9_SS1.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/db/3d/19/db3d19ee-90ed-cd4b-dfef-f4db2f4198d0/EN_CL_ST01_ALT12_6_9_SS2.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6b/e9/05/6be90588-1e52-b5b1-345f-66e767f8e221/EN_CL_ST01_ALT12_6_9_SS3.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/28/14/7a/28147aad-1edc-4e75-adbe-548bb9029725/EN_CL_ST01_ALT12_6_9_SS4.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/42/57/5f425772-a454-8a07-5025-526fb58cbf58/EN_CL_ST01_ALT12_6_9_SS5.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a4/8b/50/a48b5079-b563-64eb-2eae-ea887da81c02/EN_CL_ST01_ALT15_6_9_SS13.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/05/b9/08/05b9081d-03a7-bf9b-7bd2-40fe91f5f4da/EN_CL_ST01_ALT14_6_9_SS4.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/e4/37/fbe437f8-d825-d0a9-31ed-840eb5729fc7/EN_CL_ST01_ALT12_6_9_SS6.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b8/94/36/b8943636-aa82-8c16-988b-2a540602522f/EN_CL_ST01_ALT12_6_9_SS7.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/17/fc/58/17fc5826-fb9d-706e-a8ce-62924b45716e/EN_CL_ST01_ALT12_6_9_SS10.jpg/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/10/83/28/1083282f-eb1c-2dcd-2a90-c6cc42687613/EN_CL_ST01_ALT15_6_9_SS1.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/db/3d/19/db3d19ee-90ed-cd4b-dfef-f4db2f4198d0/EN_CL_ST01_ALT12_6_9_SS2.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6b/e9/05/6be90588-1e52-b5b1-345f-66e767f8e221/EN_CL_ST01_ALT12_6_9_SS3.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/28/14/7a/28147aad-1edc-4e75-adbe-548bb9029725/EN_CL_ST01_ALT12_6_9_SS4.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/42/57/5f425772-a454-8a07-5025-526fb58cbf58/EN_CL_ST01_ALT12_6_9_SS5.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a4/8b/50/a48b5079-b563-64eb-2eae-ea887da81c02/EN_CL_ST01_ALT15_6_9_SS13.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/05/b9/08/05b9081d-03a7-bf9b-7bd2-40fe91f5f4da/EN_CL_ST01_ALT14_6_9_SS4.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/e4/37/fbe437f8-d825-d0a9-31ed-840eb5729fc7/EN_CL_ST01_ALT12_6_9_SS6.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b8/94/36/b8943636-aa82-8c16-988b-2a540602522f/EN_CL_ST01_ALT12_6_9_SS7.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/17/fc/58/17fc5826-fb9d-706e-a8ce-62924b45716e/EN_CL_ST01_ALT12_6_9_SS10.jpg/320x480bb.jpg"
+      ],
+      "versions": [
+        {
+          "version": "6.32.0",
+          "buildVersion": "1241",
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/Cleanup_6.32.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 78104937,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.31.0",
+          "buildVersion": "1228",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Cleanup_6.31.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 77121648,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.30.0",
+          "buildVersion": "1217",
+          "date": "2026-12-18",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Cleanup_6.30.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 77531491,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.29.0",
+          "buildVersion": "1212",
+          "date": "2026-12-16",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/Cleanup_6.29.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 77384688,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.28.0",
+          "buildVersion": "1173",
+          "date": "2026-11-26",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-11-2026/Cleanup_6.28.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 87429279,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.27.0",
+          "buildVersion": "1156",
+          "date": "2026-11-16",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-11-2026/Cleanup_6.27.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 84123677,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.26.0",
+          "buildVersion": "1145",
+          "date": "2026-11-09",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-11-2026/Cleanup_6.26.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 84032360,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.25.1",
+          "buildVersion": "1138",
+          "date": "2026-10-27",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-10-2026/Cleanup_6.25.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 85004770,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.25.0",
+          "buildVersion": "1134",
+          "date": "2026-10-23",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-10-2026/Cleanup_6.25.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 84998604,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.24.0",
+          "buildVersion": "1121",
+          "date": "2026-10-21",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/Cleanup_6.24.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 84790626,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.23.0",
+          "buildVersion": "1112",
+          "date": "2026-10-05",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-10-2026/Cleanup_6.23.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 84687132,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.22.0",
+          "buildVersion": "1104",
+          "date": "2026-09-22",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-09-2026/Cleanup_6.22.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 89328864,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.21.0",
+          "buildVersion": "1074",
+          "date": "2026-09-07",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-09-2026/Cleanup_6.21.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 83883165,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.20.0",
+          "buildVersion": "1052",
+          "date": "2026-08-12",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-08-2026/Cleanup_6.20.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 117888991,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.19.1",
+          "buildVersion": "1024",
+          "date": "2026-07-27",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-07-2026/Cleanup_6.19.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 112580519,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.19.0",
+          "buildVersion": "1012",
+          "date": "2026-07-20",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-07-2026/Cleanup_6.19.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 112580872,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.18.0",
+          "buildVersion": "983",
+          "date": "2026-07-03",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/03-07-2026/Cleanup_6.18.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 112957760,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.17.0",
+          "buildVersion": "963",
+          "date": "2026-06-23",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-06-2026/Cleanup_6.17.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 122037920,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.16.0",
+          "buildVersion": "937",
+          "date": "2026-05-26",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-05-2026/Cleanup_6.16.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 120894852,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.15.0",
+          "buildVersion": "934",
+          "date": "2026-05-20",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-05-2026/Cleanup_6.15.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 86231613,
+          "minOSVersion": "18.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 18.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.14.1",
+          "buildVersion": "926",
+          "date": "2026-05-13",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-05-2026/Cleanup_6.14.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 116412371,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.14.0",
+          "buildVersion": "916",
+          "date": "2026-04-29",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-04-2026/Cleanup_6.14.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 116325820,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.13.0",
+          "buildVersion": "890",
+          "date": "2026-04-16",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-04-2026/Cleanup_6.13.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 116178552,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.12.0",
+          "buildVersion": "862",
+          "date": "2026-03-26",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-03-2026/Cleanup_6.12.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 127692357,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.11.2",
+          "buildVersion": "851",
+          "date": "2026-03-10",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-03-2026/Cleanup_6.11.2_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 125523299,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.10.0",
+          "buildVersion": "810",
+          "date": "2026-02-10",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-02-2026/Cleanup_6.10.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 86641654,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.9.1",
+          "buildVersion": "798",
+          "date": "2026-01-27",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-01-2026/Cleanup_6.9.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 147151039,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.9.0",
+          "buildVersion": "783",
+          "date": "2026-01-05",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-01-2026/Cleanup_6.9.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 147320356,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.8.0",
+          "buildVersion": "550",
+          "date": "2025-12-17",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2025/Cleanup_6.8.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 148392523,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.7.1",
+          "buildVersion": "542",
+          "date": "2025-12-10",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2025/Cleanup_6.7.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 148360591,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.7.0",
+          "buildVersion": "537",
+          "date": "2025-12-09",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2025/Cleanup_6.7.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 148354736,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.6.0",
+          "buildVersion": "519",
+          "date": "2025-11-18",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-11-2025/Cleanup_6.6.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 147575147,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.5.0",
+          "buildVersion": "499",
+          "date": "2025-11-11",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-11-2025/Cleanup_6.5.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 147519624,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.4.1",
+          "buildVersion": "492",
+          "date": "2025-11-04",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-11-2025/Cleanup_6.4.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 147325916,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.4.0",
+          "buildVersion": "487",
+          "date": "2025-10-30",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-10-2025/Cleanup_6.4.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 147325451,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.3.0",
+          "buildVersion": "466",
+          "date": "2025-10-15",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/15-10-2025/Cleanup_6.3.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 143842371,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.2.0",
+          "buildVersion": "437",
+          "date": "2025-09-29",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-09-2025/Cleanup_6.2.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 127398383,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.1.0",
+          "buildVersion": "433",
+          "date": "2025-09-22",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-09-2025/Cleanup_6.1.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 97404415,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.0.1",
+          "buildVersion": "389",
+          "date": "2025-08-28",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-08-2025/Cleanup_6.0.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 127304374,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "6.0.0",
+          "buildVersion": "378",
+          "date": "2025-08-25",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-08-2025/Cleanup_6.0.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 127303788,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "5.10.0",
+          "buildVersion": "365",
+          "date": "2025-08-15",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/15-08-2025/Cleanup_5.10.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 125675905,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        },
+        {
+          "version": "5.9.0",
+          "buildVersion": "349",
+          "date": "2025-08-04",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-08-2025/Cleanup_5.9.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 129087314,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
+        }
+      ],
+      "version": "6.32.0",
+      "versionDate": "2026-12-30",
+      "versionDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/Cleanup_6.32.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "size": 78104937,
+      "minOSVersion": "15.0",
+      "fullDate": "20261230000000",
+      "type": 1
+    },
+    {
       "name": "ShutEye",
       "bundleIdentifier": "health.sleep.sounds.tracker.alarm.calm",
       "bundleID": "health.sleep.sounds.tracker.alarm.calm",
@@ -23061,422 +23486,6 @@
       "versionDescription": "• Tweaks: AutoRcSideload, blatantsPatch\n• Bundle ID: co.visualsupply.cam\n• iOS 15.0 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked",
       "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/VSCO_464.0.2_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
       "size": 159185415,
-      "minOSVersion": "15.0",
-      "fullDate": "20261222000000",
-      "type": 1
-    },
-    {
-      "name": "Cleanup",
-      "bundleIdentifier": "com.codeway.cleanerplus",
-      "bundleID": "com.codeway.cleanerplus",
-      "developerName": "AppTesters IPA Repo",
-      "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.codeway.cleanerplus.png",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.codeway.cleanerplus.png",
-      "tintColor": "007ffb",
-      "category": "utilities",
-      "screenshots": {
-        "iphone": [
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/10/83/28/1083282f-eb1c-2dcd-2a90-c6cc42687613/EN_CL_ST01_ALT15_6_9_SS1.jpg/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/db/3d/19/db3d19ee-90ed-cd4b-dfef-f4db2f4198d0/EN_CL_ST01_ALT12_6_9_SS2.jpg/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6b/e9/05/6be90588-1e52-b5b1-345f-66e767f8e221/EN_CL_ST01_ALT12_6_9_SS3.jpg/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/28/14/7a/28147aad-1edc-4e75-adbe-548bb9029725/EN_CL_ST01_ALT12_6_9_SS4.jpg/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/42/57/5f425772-a454-8a07-5025-526fb58cbf58/EN_CL_ST01_ALT12_6_9_SS5.jpg/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a4/8b/50/a48b5079-b563-64eb-2eae-ea887da81c02/EN_CL_ST01_ALT15_6_9_SS13.jpg/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/05/b9/08/05b9081d-03a7-bf9b-7bd2-40fe91f5f4da/EN_CL_ST01_ALT14_6_9_SS4.jpg/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/e4/37/fbe437f8-d825-d0a9-31ed-840eb5729fc7/EN_CL_ST01_ALT12_6_9_SS6.jpg/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b8/94/36/b8943636-aa82-8c16-988b-2a540602522f/EN_CL_ST01_ALT12_6_9_SS7.jpg/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/17/fc/58/17fc5826-fb9d-706e-a8ce-62924b45716e/EN_CL_ST01_ALT12_6_9_SS10.jpg/320x480bb.jpg"
-        ]
-      },
-      "screenshotURLs": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/10/83/28/1083282f-eb1c-2dcd-2a90-c6cc42687613/EN_CL_ST01_ALT15_6_9_SS1.jpg/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/db/3d/19/db3d19ee-90ed-cd4b-dfef-f4db2f4198d0/EN_CL_ST01_ALT12_6_9_SS2.jpg/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6b/e9/05/6be90588-1e52-b5b1-345f-66e767f8e221/EN_CL_ST01_ALT12_6_9_SS3.jpg/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/28/14/7a/28147aad-1edc-4e75-adbe-548bb9029725/EN_CL_ST01_ALT12_6_9_SS4.jpg/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/42/57/5f425772-a454-8a07-5025-526fb58cbf58/EN_CL_ST01_ALT12_6_9_SS5.jpg/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a4/8b/50/a48b5079-b563-64eb-2eae-ea887da81c02/EN_CL_ST01_ALT15_6_9_SS13.jpg/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/05/b9/08/05b9081d-03a7-bf9b-7bd2-40fe91f5f4da/EN_CL_ST01_ALT14_6_9_SS4.jpg/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/e4/37/fbe437f8-d825-d0a9-31ed-840eb5729fc7/EN_CL_ST01_ALT12_6_9_SS6.jpg/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b8/94/36/b8943636-aa82-8c16-988b-2a540602522f/EN_CL_ST01_ALT12_6_9_SS7.jpg/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/17/fc/58/17fc5826-fb9d-706e-a8ce-62924b45716e/EN_CL_ST01_ALT12_6_9_SS10.jpg/320x480bb.jpg"
-      ],
-      "versions": [
-        {
-          "version": "6.31.0",
-          "buildVersion": "1228",
-          "date": "2026-12-22",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Cleanup_6.31.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 77121648,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "6.30.0",
-          "buildVersion": "1217",
-          "date": "2026-12-18",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Cleanup_6.30.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 77531491,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "6.29.0",
-          "buildVersion": "1212",
-          "date": "2026-12-16",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/Cleanup_6.29.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 77384688,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "6.28.0",
-          "buildVersion": "1173",
-          "date": "2026-11-26",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-11-2026/Cleanup_6.28.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 87429279,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "6.27.0",
-          "buildVersion": "1156",
-          "date": "2026-11-16",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-11-2026/Cleanup_6.27.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 84123677,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "6.26.0",
-          "buildVersion": "1145",
-          "date": "2026-11-09",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-11-2026/Cleanup_6.26.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 84032360,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "6.25.1",
-          "buildVersion": "1138",
-          "date": "2026-10-27",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-10-2026/Cleanup_6.25.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 85004770,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "6.25.0",
-          "buildVersion": "1134",
-          "date": "2026-10-23",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-10-2026/Cleanup_6.25.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 84998604,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "6.24.0",
-          "buildVersion": "1121",
-          "date": "2026-10-21",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/Cleanup_6.24.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 84790626,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "6.23.0",
-          "buildVersion": "1112",
-          "date": "2026-10-05",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-10-2026/Cleanup_6.23.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 84687132,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "6.22.0",
-          "buildVersion": "1104",
-          "date": "2026-09-22",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-09-2026/Cleanup_6.22.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 89328864,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "6.21.0",
-          "buildVersion": "1074",
-          "date": "2026-09-07",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-09-2026/Cleanup_6.21.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 83883165,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "6.20.0",
-          "buildVersion": "1052",
-          "date": "2026-08-12",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-08-2026/Cleanup_6.20.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 117888991,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "6.19.1",
-          "buildVersion": "1024",
-          "date": "2026-07-27",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-07-2026/Cleanup_6.19.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 112580519,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "6.19.0",
-          "buildVersion": "1012",
-          "date": "2026-07-20",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-07-2026/Cleanup_6.19.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 112580872,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "6.18.0",
-          "buildVersion": "983",
-          "date": "2026-07-03",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/03-07-2026/Cleanup_6.18.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 112957760,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "6.17.0",
-          "buildVersion": "963",
-          "date": "2026-06-23",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-06-2026/Cleanup_6.17.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 122037920,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "6.16.0",
-          "buildVersion": "937",
-          "date": "2026-05-26",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-05-2026/Cleanup_6.16.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 120894852,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "6.15.0",
-          "buildVersion": "934",
-          "date": "2026-05-20",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-05-2026/Cleanup_6.15.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 86231613,
-          "minOSVersion": "18.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 18.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "6.14.1",
-          "buildVersion": "926",
-          "date": "2026-05-13",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-05-2026/Cleanup_6.14.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 116412371,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "6.14.0",
-          "buildVersion": "916",
-          "date": "2026-04-29",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-04-2026/Cleanup_6.14.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 116325820,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "6.13.0",
-          "buildVersion": "890",
-          "date": "2026-04-16",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-04-2026/Cleanup_6.13.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 116178552,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "6.12.0",
-          "buildVersion": "862",
-          "date": "2026-03-26",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-03-2026/Cleanup_6.12.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 127692357,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "6.11.2",
-          "buildVersion": "851",
-          "date": "2026-03-10",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-03-2026/Cleanup_6.11.2_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 125523299,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "6.10.0",
-          "buildVersion": "810",
-          "date": "2026-02-10",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-02-2026/Cleanup_6.10.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 86641654,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "6.9.1",
-          "buildVersion": "798",
-          "date": "2026-01-27",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-01-2026/Cleanup_6.9.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 147151039,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "6.9.0",
-          "buildVersion": "783",
-          "date": "2026-01-05",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-01-2026/Cleanup_6.9.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 147320356,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "6.8.0",
-          "buildVersion": "550",
-          "date": "2025-12-17",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2025/Cleanup_6.8.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 148392523,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "6.7.1",
-          "buildVersion": "542",
-          "date": "2025-12-10",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2025/Cleanup_6.7.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 148360591,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "6.7.0",
-          "buildVersion": "537",
-          "date": "2025-12-09",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2025/Cleanup_6.7.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 148354736,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "6.6.0",
-          "buildVersion": "519",
-          "date": "2025-11-18",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-11-2025/Cleanup_6.6.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 147575147,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "6.5.0",
-          "buildVersion": "499",
-          "date": "2025-11-11",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-11-2025/Cleanup_6.5.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 147519624,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "6.4.1",
-          "buildVersion": "492",
-          "date": "2025-11-04",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-11-2025/Cleanup_6.4.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 147325916,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "6.4.0",
-          "buildVersion": "487",
-          "date": "2025-10-30",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-10-2025/Cleanup_6.4.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 147325451,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "6.3.0",
-          "buildVersion": "466",
-          "date": "2025-10-15",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/15-10-2025/Cleanup_6.3.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 143842371,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "6.2.0",
-          "buildVersion": "437",
-          "date": "2025-09-29",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-09-2025/Cleanup_6.2.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 127398383,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "6.1.0",
-          "buildVersion": "433",
-          "date": "2025-09-22",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-09-2025/Cleanup_6.1.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 97404415,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "6.0.1",
-          "buildVersion": "389",
-          "date": "2025-08-28",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-08-2025/Cleanup_6.0.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 127304374,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "6.0.0",
-          "buildVersion": "378",
-          "date": "2025-08-25",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-08-2025/Cleanup_6.0.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 127303788,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "5.10.0",
-          "buildVersion": "365",
-          "date": "2025-08-15",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/15-08-2025/Cleanup_5.10.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 125675905,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        },
-        {
-          "version": "5.9.0",
-          "buildVersion": "349",
-          "date": "2025-08-04",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-08-2025/Cleanup_5.9.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 129087314,
-          "minOSVersion": "15.0",
-          "localizedDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked"
-        }
-      ],
-      "version": "6.31.0",
-      "versionDate": "2026-12-22",
-      "versionDescription": "• Tweaks: Cleanup, blatantsPatch\n• Bundle ID: com.codeway.cleanerplus\n• iOS 15.0 or later · iPhone · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nInjected with Subscription Unlocked",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Cleanup_6.31.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "size": 77121648,
       "minOSVersion": "15.0",
       "fullDate": "20261222000000",
       "type": 1
