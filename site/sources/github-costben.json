@@ -18,7 +18,7 @@
       "bundleID": "com.cobo.app",
       "developerName": "Costben",
       "subtitle": "Cobo is a third-party client for Weibo, the Chinese microblogging service, with the interface in Chinese.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.cobo.app\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCobo is a third-party client for Weibo, the Chinese microblogging service, with the interface in Chinese.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.cobo.app\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCobo is a third-party client for Weibo, the Chinese microblogging service, with the interface in Chinese.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Costben/COBO/494d6e702c196a6063144350cfeebb2daf2a4711/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "icon": "https://raw.githubusercontent.com/Costben/COBO/494d6e702c196a6063144350cfeebb2daf2a4711/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "ff4828",

@@ -19,7 +19,7 @@
       "bundleID": "com.nostr.anagram",
       "developerName": "lnbits",
       "subtitle": "A private messaging app built on Nostr, supporting direct messages, group chats, and audio or video calls.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.nostr.anagram\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA private messaging app built on Nostr, supporting direct messages, group chats, and audio or video calls.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.nostr.anagram\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA private messaging app built on Nostr, supporting direct messages, group chats, and audio or video calls.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/lnbits/anagram/5ece6cb33d7575685db7989d5ca8b1494b920265/static/pwa/icon-512.png",
       "icon": "https://raw.githubusercontent.com/lnbits/anagram/5ece6cb33d7575685db7989d5ca8b1494b920265/static/pwa/icon-512.png",
       "tintColor": "2877cc",

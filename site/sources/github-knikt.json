@@ -19,11 +19,20 @@
       "bundleID": "com.knikt.apltv",
       "developerName": "Knikt",
       "subtitle": "APL TV is a media player for your own M3U, Xtream, or Stalker playlists, plus Plex, Jellyfin, Emby, and Stremio sources, with a built-in TV guide.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.knikt.apltv\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAPL TV is a media player for your own M3U, Xtream, or Stalker playlists, plus Plex, Jellyfin, Emby, and Stremio sources, with a built-in TV guide.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.knikt.apltv\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAPL TV is a media player for your own M3U, Xtream, or Stalker playlists, plus Plex, Jellyfin, Emby, and Stremio sources, with a built-in TV guide.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Knikt/APL-TV/570b3130c8a43d7156c37e4bddbe43e159144c29/app/icon-square.png",
       "icon": "https://raw.githubusercontent.com/Knikt/APL-TV/570b3130c8a43d7156c37e4bddbe43e159144c29/app/icon-square.png",
       "tintColor": "cd1919",
       "versions": [
+        {
+          "version": "3.8.14",
+          "buildVersion": "30814",
+          "date": "2026-12-29",
+          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.8.14/apl-tv-ios.ipa",
+          "size": 24238259,
+          "minOSVersion": "16.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.knikt.apltv\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAPL TV is a media player for your own M3U, Xtream, or Stalker playlists, plus Plex, Jellyfin, Emby, and Stremio sources, with a built-in TV guide."
+        },
         {
           "version": "3.8.8",
           "buildVersion": "30808",
@@ -70,11 +79,11 @@
           "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.knikt.apltv\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAPL TV is a media player for your own M3U, Xtream, or Stalker playlists, plus Plex, Jellyfin, Emby, and Stremio sources, with a built-in TV guide."
         }
       ],
-      "version": "3.8.8",
+      "version": "3.8.14",
       "versionDate": "2026-12-29",
       "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.knikt.apltv\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAPL TV is a media player for your own M3U, Xtream, or Stalker playlists, plus Plex, Jellyfin, Emby, and Stremio sources, with a built-in TV guide.",
-      "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.8.8/apl-tv-ios.ipa",
-      "size": 24198708,
+      "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.8.14/apl-tv-ios.ipa",
+      "size": 24238259,
       "minOSVersion": "16.0",
       "fullDate": "20261229000000",
       "type": 1

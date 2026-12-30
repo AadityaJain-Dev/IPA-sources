@@ -18,7 +18,7 @@
       "bundleID": "com.hermesagent.ares",
       "developerName": "rusty4444",
       "subtitle": "Ares lets you chat with and control your own Hermes Agent from your phone. It is a companion client for a self-hosted agent rather than a standalone…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.hermesagent.ares\n• iOS 16.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAres lets you chat with and control your own Hermes Agent from your phone. It is a companion client for a self-hosted agent rather than a standalone app.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.hermesagent.ares\n• iOS 16.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAres lets you chat with and control your own Hermes Agent from your phone. It is a companion client for a self-hosted agent rather than a standalone app.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/rusty4444/ares/da07a56eebef321921fa071b48ceaa00506d52c5/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/rusty4444/ares/da07a56eebef321921fa071b48ceaa00506d52c5/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "949494",

@@ -18,7 +18,7 @@
       "bundleID": "app.fathom.emulator",
       "developerName": "Leviidev",
       "subtitle": "Fathom runs x86-64 Linux programs on iOS by translating instructions to ARM64 via FEXCore. Import a statically linked PIE executable and press Run…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: app.fathom.emulator\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFathom runs x86-64 Linux programs on iOS by translating instructions to ARM64 via FEXCore. Import a statically linked PIE executable and press Run. Only static PIE binaries work today, with no dynamic linking, 32-bit x86, or threads, and JIT needs StikDebug attached.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: app.fathom.emulator\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFathom runs x86-64 Linux programs on iOS by translating instructions to ARM64 via FEXCore. Import a statically linked PIE executable and press Run. Only static PIE binaries work today, with no dynamic linking, 32-bit x86, or threads, and JIT needs StikDebug attached.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fathom/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fathom/icon.webp",
       "tintColor": "0d5867",

@@ -19,11 +19,20 @@
       "bundleID": "com.duanju.duanjuApp",
       "developerName": "xiaoguan521",
       "subtitle": "真果鉴 is a Flutter-based short drama app, formerly known as 短剧库 APP, that handles source requests, parsing, downloads and playback entirely on your…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.duanju.duanjuApp\n• iOS 15.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\n真果鉴 is a Flutter-based short drama app, formerly known as 短剧库 APP, that handles source requests, parsing, downloads and playback entirely on your device.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.duanju.duanjuApp\n• iOS 15.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\n真果鉴 is a Flutter-based short drama app, formerly known as 短剧库 APP, that handles source requests, parsing, downloads and playback entirely on your device.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/xiaoguan521/guoapp/7d31dacc206c696cdf279fb32b0950d09b9ef9ba/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/xiaoguan521/guoapp/7d31dacc206c696cdf279fb32b0950d09b9ef9ba/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "ed6e58",
       "versions": [
+        {
+          "version": "0.2.170",
+          "buildVersion": "2183",
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/xiaoguan521/guoapp/releases/download/v0.2.170/hongguojian-0.2.170+2183-ios.ipa",
+          "size": 31853748,
+          "minOSVersion": "15.1",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.duanju.duanjuApp\n• iOS 15.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\n真果鉴 is a Flutter-based short drama app, formerly known as 短剧库 APP, that handles source requests, parsing, downloads and playback entirely on your…"
+        },
         {
           "version": "0.2.169",
           "buildVersion": "2182",
@@ -34,13 +43,13 @@
           "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.duanju.duanjuApp\n• iOS 15.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\n真果鉴 is a Flutter-based short drama app, formerly known as 短剧库 APP, that handles source requests, parsing, downloads and playback entirely on your…"
         }
       ],
-      "version": "0.2.169",
-      "versionDate": "2026-12-12",
+      "version": "0.2.170",
+      "versionDate": "2026-12-30",
       "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.duanju.duanjuApp\n• iOS 15.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\n真果鉴 is a Flutter-based short drama app, formerly known as 短剧库 APP, that handles source requests, parsing, downloads and playback entirely on your…",
-      "downloadURL": "https://github.com/xiaoguan521/guoapp/releases/download/v0.2.169/hongguojian-0.2.169+2182-ios.ipa",
-      "size": 31826454,
+      "downloadURL": "https://github.com/xiaoguan521/guoapp/releases/download/v0.2.170/hongguojian-0.2.170+2183-ios.ipa",
+      "size": 31853748,
       "minOSVersion": "15.1",
-      "fullDate": "20261212000000",
+      "fullDate": "20261230000000",
       "type": 1
     }
   ]

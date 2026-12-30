@@ -2,7 +2,7 @@
   "name": "project-robius",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-project-robius",
   "subtitle": "Developer’s own releases",
-  "description": "Apps from project-robius, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
+  "description": "Apps from project-robius, a developer’s own releases: 2 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-project-robius.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-project-robius.png",
   "website": "https://github.com/project-robius",
@@ -14,7 +14,37 @@
   "news": [],
   "apps": [
     {
-      "name": "Robrix",
+      "name": "Robrix (unmodified)",
+      "bundleIdentifier": "rs.robius.robrix.unmodified",
+      "bundleID": "rs.robius.robrix.unmodified",
+      "developerName": "project-robius",
+      "subtitle": "Robrix is a Matrix chat client with tabs for keeping several rooms open at once.",
+      "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: none (unmodified app)\n• Bundle ID: rs.robius.robrix\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRobrix is a Matrix chat client with tabs for keeping several rooms open at once.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/project-robius/robrix/a14c51850c8904fa62db09f6768fb3a88d929709/packaging/ios/icons/Assets.xcassets/AppIcon.appiconset/AppIcon1024x1024.png",
+      "icon": "https://raw.githubusercontent.com/project-robius/robrix/a14c51850c8904fa62db09f6768fb3a88d929709/packaging/ios/icons/Assets.xcassets/AppIcon.appiconset/AppIcon1024x1024.png",
+      "tintColor": "6b48d6",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "20261229.1900",
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.9/robrix-1.0.0-beta.9-ios-aarch64.ipa",
+          "size": 85308978,
+          "minOSVersion": "15.0",
+          "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: none (unmodified app)\n• Bundle ID: rs.robius.robrix\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRobrix is a Matrix chat client with tabs for keeping several rooms open at once."
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-30",
+      "versionDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: none (unmodified app)\n• Bundle ID: rs.robius.robrix\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRobrix is a Matrix chat client with tabs for keeping several rooms open at once.",
+      "downloadURL": "https://github.com/project-robius/robrix/releases/download/v1.0.0-beta.9/robrix-1.0.0-beta.9-ios-aarch64.ipa",
+      "size": 85308978,
+      "minOSVersion": "15.0",
+      "fullDate": "20261230000000",
+      "type": 1
+    },
+    {
+      "name": "Robrix (No Plugins)",
       "bundleIdentifier": "rs.robius.robrix",
       "bundleID": "rs.robius.robrix",
       "developerName": "project-robius",

@@ -19,11 +19,20 @@
       "bundleID": "com.suwayomi.tachideskSorayomi",
       "developerName": "Suwayomi",
       "subtitle": "Tsumiru is a native manga and manhwa reader that connects to your own Suwayomi-Server instance. It adds offline downloads with an on-device catalog…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.suwayomi.tachideskSorayomi\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTsumiru is a native manga and manhwa reader that connects to your own Suwayomi-Server instance. It adds offline downloads with an on-device catalog, a rebuilt continuous-scroll webtoon reader, incognito mode, and 13 built-in themes.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.suwayomi.tachideskSorayomi\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTsumiru is a native manga and manhwa reader that connects to your own Suwayomi-Server instance. It adds offline downloads with an on-device catalog, a rebuilt continuous-scroll webtoon reader, incognito mode, and 13 built-in themes.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Suwayomi-Tsumiru/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Suwayomi-Tsumiru/icon.webp",
       "tintColor": "4477d2",
       "versions": [
+        {
+          "version": "1.8.1",
+          "buildVersion": "5010",
+          "date": "2026-12-29",
+          "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.8.1/tsumiru-v1.8.1-ios.ipa",
+          "size": 17655346,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.suwayomi.tachideskSorayomi\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTsumiru is a native manga and manhwa reader that connects to your own Suwayomi-Server instance. It adds offline downloads with an on-device catalog…"
+        },
         {
           "version": "1.8.0",
           "buildVersion": "5009",
@@ -34,13 +43,13 @@
           "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.suwayomi.tachideskSorayomi\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTsumiru is a native manga and manhwa reader that connects to your own Suwayomi-Server instance. It adds offline downloads with an on-device catalog…"
         }
       ],
-      "version": "1.8.0",
-      "versionDate": "2026-12-24",
+      "version": "1.8.1",
+      "versionDate": "2026-12-29",
       "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.suwayomi.tachideskSorayomi\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTsumiru is a native manga and manhwa reader that connects to your own Suwayomi-Server instance. It adds offline downloads with an on-device catalog…",
-      "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.8.0/tsumiru-v1.8.0-ios.ipa",
-      "size": 17609340,
+      "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.8.1/tsumiru-v1.8.1-ios.ipa",
+      "size": 17655346,
       "minOSVersion": "15.0",
-      "fullDate": "20261224000000",
+      "fullDate": "20261229000000",
       "type": 1
     }
   ]

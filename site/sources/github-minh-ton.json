@@ -18,7 +18,7 @@
       "bundleID": "com.minh-ton.Reynard",
       "developerName": "minh-ton",
       "subtitle": "Reynard is a browser app for iOS. This build has been patched with sideload fixers so it installs and runs correctly through sideloading.",
-      "localizedDescription": "• Tweaks: libEGL, libfreebl3, libgkcodecs, liblgpllibs, libmozavcodec, libmozavutil, libmozglue, libmozinference, libnss3, libsoftokn3\n• Bundle ID: com.minh-ton.Reynard\n• iOS 13.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nReynard is a browser app for iOS. This build has been patched with sideload fixers so it installs and runs correctly through sideloading.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
+      "localizedDescription": "• Tweaks: libEGL, libfreebl3, libgkcodecs, liblgpllibs, libmozavcodec, libmozavutil, libmozglue, libmozinference, libnss3, libsoftokn3\n• Bundle ID: com.minh-ton.Reynard\n• iOS 13.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nReynard is a browser app for iOS. This build has been patched with sideload fixers so it installs and runs correctly through sideloading.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/minh-ton/reynard-browser/742d8ed4171561c1bce77c068755a58c293adf80/browser/Reynard/Resources/Assets.xcassets/AppIcon.appiconset/icon.png",
       "icon": "https://raw.githubusercontent.com/minh-ton/reynard-browser/742d8ed4171561c1bce77c068755a58c293adf80/browser/Reynard/Resources/Assets.xcassets/AppIcon.appiconset/icon.png",
       "tintColor": "fc3828",

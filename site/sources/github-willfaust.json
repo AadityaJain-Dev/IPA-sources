@@ -19,11 +19,20 @@
       "bundleID": "com.willfaust.madeora",
       "developerName": "Will Faust",
       "subtitle": "Madeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.willfaust.madeora\n• iOS 18.0 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMadeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam sign-in, controller and touch controls. It needs iOS 26 or later and JIT enabled through StikDebug.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.willfaust.madeora\n• iOS 18.0 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMadeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam sign-in, controller and touch controls. It needs iOS 26 or later and JIT enabled through StikDebug.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/icon.webp",
       "tintColor": "191736",
       "versions": [
+        {
+          "version": "0.3.31",
+          "buildVersion": "331",
+          "date": "2026-12-29",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.31/Madeira-0.3.31.ipa",
+          "size": 447796869,
+          "minOSVersion": "18.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.willfaust.madeora\n• iOS 18.0 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMadeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam…"
+        },
         {
           "version": "0.3.30",
           "buildVersion": "330",
@@ -34,13 +43,13 @@
           "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.willfaust.madeora\n• iOS 18.0 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMadeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam…"
         }
       ],
-      "version": "0.3.30",
-      "versionDate": "2026-12-28",
+      "version": "0.3.31",
+      "versionDate": "2026-12-29",
       "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.willfaust.madeora\n• iOS 18.0 or later · iPhone, iPad · uses 4 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMadeira runs Windows PC games on your iPhone, translating x86 code to ARM64 and drawing Direct3D 9 through 12 via Metal, with a game library, Steam…",
-      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.30/Madeira-0.3.30.ipa",
-      "size": 447767867,
+      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.31/Madeira-0.3.31.ipa",
+      "size": 447796869,
       "minOSVersion": "18.0",
-      "fullDate": "20261228000000",
+      "fullDate": "20261229000000",
       "type": 1
     }
   ]

@@ -18,7 +18,7 @@
       "bundleID": "com.vsvirskyi.phoneshare",
       "developerName": "viktor-svirsky",
       "subtitle": "Tether shares your iPhone's mobile data with other devices over WireGuard, so their traffic routes through the phone's connection. It's useful for…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.vsvirskyi.phoneshare\n• iOS 26.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTether shares your iPhone's mobile data with other devices over WireGuard, so their traffic routes through the phone's connection. It's useful for getting a laptop or tablet online through your phone's data plan.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.vsvirskyi.phoneshare\n• iOS 26.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTether shares your iPhone's mobile data with other devices over WireGuard, so their traffic routes through the phone's connection. It's useful for getting a laptop or tablet online through your phone's data plan.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/viktor-svirsky/tether/cbb65bd900e7010f35d6ead734f3193dbc1b117f/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "icon": "https://raw.githubusercontent.com/viktor-svirsky/tether/cbb65bd900e7010f35d6ead734f3193dbc1b117f/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "tintColor": "e54430",

@@ -18,7 +18,7 @@
       "bundleID": "com.rayc.cilicili",
       "developerName": "Rone89",
       "subtitle": "Cilicili is an experimental third-party iOS client built with SwiftUI for browsing BiliBili, with a focus on a lighter feed, video playback, and…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.rayc.cilicili\n• iOS 26.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCilicili is an experimental third-party iOS client built with SwiftUI for browsing BiliBili, with a focus on a lighter feed, video playback, and danmaku. It is a work in progress rather than a finished replacement for the main app.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.rayc.cilicili\n• iOS 26.1 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCilicili is an experimental third-party iOS client built with SwiftUI for browsing BiliBili, with a focus on a lighter feed, video playback, and danmaku. It is a work in progress rather than a finished replacement for the main app.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/cilicili/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/cilicili/icon.webp",
       "tintColor": "d57993",

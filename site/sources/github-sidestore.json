@@ -18,7 +18,7 @@
       "bundleID": "com.SideStore.SideStore",
       "developerName": "SideStore Team",
       "subtitle": "SideStore lets you sideload apps on iOS and iPadOS using just your Apple ID, resigning them with your personal development certificate and…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.SideStore.SideStore\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSideStore lets you sideload apps on iOS and iPadOS using just your Apple ID, resigning them with your personal development certificate and refreshing them in the background so the 7-day limit never expires. It's a community-driven fork of AltStore built for untethered sideloading.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.SideStore.SideStore\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSideStore lets you sideload apps on iOS and iPadOS using just your Apple ID, resigning them with your personal development certificate and refreshing them in the background so the 7-day limit never expires. It's a community-driven fork of AltStore built for untethered sideloading.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SideStore/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SideStore/icon.webp",
       "tintColor": "af0df2",

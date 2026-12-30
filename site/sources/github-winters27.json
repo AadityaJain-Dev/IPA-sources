@@ -19,7 +19,7 @@
       "bundleID": "app.winters.octo",
       "developerName": "winters27",
       "subtitle": "Octo is a music player for your own Octo server, letting you search, stream, and keep songs as files on that server.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: app.winters.octo\n• iOS 26.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOcto is a music player for your own Octo server, letting you search, stream, and keep songs as files on that server.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: app.winters.octo\n• iOS 26.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOcto is a music player for your own Octo server, letting you search, stream, and keep songs as files on that server.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/winters27/octo/76cee2d99be06902e4d90c1bd0e3fe240b9acb40/Assets/octo_logo.png",
       "icon": "https://raw.githubusercontent.com/winters27/octo/76cee2d99be06902e4d90c1bd0e3fe240b9acb40/Assets/octo_logo.png",
       "tintColor": "968ec0",

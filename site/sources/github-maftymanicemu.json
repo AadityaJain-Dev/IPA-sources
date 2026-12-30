@@ -19,7 +19,7 @@
       "bundleID": "com.mafty.dukex",
       "developerName": "Manic EMU Development Team",
       "subtitle": "DukeX is an experimental iOS frontend for xemu, the original Xbox emulator, wrapping the xemu core in a native Swift shell and rendering through…",
-      "localizedDescription": "• Tweaks: libxemu-ios-core\n• Bundle ID: com.mafty.dukex\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDukeX is an experimental iOS frontend for xemu, the original Xbox emulator, wrapping the xemu core in a native Swift shell and rendering through Vulkan via MoltenVK and Metal. It is an early-stage project, so expect rough edges.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
+      "localizedDescription": "• Tweaks: libxemu-ios-core\n• Bundle ID: com.mafty.dukex\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nDukeX is an experimental iOS frontend for xemu, the original Xbox emulator, wrapping the xemu core in a native Swift shell and rendering through Vulkan via MoltenVK and Metal. It is an early-stage project, so expect rough edges.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DukeX/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DukeX/icon.webp",
       "tintColor": "76a214",

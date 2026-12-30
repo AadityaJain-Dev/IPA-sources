@@ -19,7 +19,7 @@
       "bundleID": "com.everettjf.scriptwidget",
       "developerName": "everettjf",
       "subtitle": "ScriptWidget lets you build custom Home Screen widgets using JavaScript and JSX, giving you full control over their layout and data. It is aimed at…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.everettjf.scriptwidget\n• iOS 16.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nScriptWidget lets you build custom Home Screen widgets using JavaScript and JSX, giving you full control over their layout and data. It is aimed at anyone comfortable writing a little code who wants widgets beyond what standard apps offer.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.everettjf.scriptwidget\n• iOS 16.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nScriptWidget lets you build custom Home Screen widgets using JavaScript and JSX, giving you full control over their layout and data. It is aimed at anyone comfortable writing a little code who wants widgets beyond what standard apps offer.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/everettjf/scriptwidget/f5f91bb233f5f9cea42655900cb61468deabfb7e/iOS/ScriptWidget/Assets/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "icon": "https://raw.githubusercontent.com/everettjf/scriptwidget/f5f91bb233f5f9cea42655900cb61468deabfb7e/iOS/ScriptWidget/Assets/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "tintColor": "c68909",

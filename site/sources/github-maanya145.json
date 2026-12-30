@@ -1,0 +1,47 @@
+{
+  "name": "Hero154 (maanya145)",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-maanya145",
+  "subtitle": "Developer’s own releases",
+  "description": "Apps from Hero154 (maanya145), a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-maanya145.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-maanya145.png",
+  "website": "https://github.com/maanya145",
+  "tintColor": "859e45",
+  "META": {
+    "repoName": "Hero154 (maanya145)",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-maanya145.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "BitChord",
+      "bundleIdentifier": "com.music.bitchord",
+      "bundleID": "com.music.bitchord",
+      "developerName": "Hero154",
+      "subtitle": "BitChord is a YouTube music client with an Apple Music style interface, word synced lyrics, lossless and Dolby Atmos playback where available, and…",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.music.bitchord\n• iOS 17.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBitChord is a YouTube music client with an Apple Music style interface, word synced lyrics, lossless and Dolby Atmos playback where available, and offline listening. This patched build adds a Liquid Glass look.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BitChord/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BitChord/icon.webp",
+      "tintColor": "fa556d",
+      "versions": [
+        {
+          "version": "1.3.1",
+          "buildVersion": "11",
+          "date": "2026-12-29",
+          "downloadURL": "https://github.com/maanya145/BitChord-iOS/releases/download/v1.3.1/BitChord-1.3.1-11.ipa",
+          "size": 58272974,
+          "minOSVersion": "17.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.music.bitchord\n• iOS 17.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBitChord is a YouTube music client with an Apple Music style interface, word synced lyrics, lossless and Dolby Atmos playback where available, and…"
+        }
+      ],
+      "version": "1.3.1",
+      "versionDate": "2026-12-29",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.music.bitchord\n• iOS 17.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBitChord is a YouTube music client with an Apple Music style interface, word synced lyrics, lossless and Dolby Atmos playback where available, and…",
+      "downloadURL": "https://github.com/maanya145/BitChord-iOS/releases/download/v1.3.1/BitChord-1.3.1-11.ipa",
+      "size": 58272974,
+      "minOSVersion": "17.0",
+      "fullDate": "20261229000000",
+      "type": 1
+    }
+  ]
+}

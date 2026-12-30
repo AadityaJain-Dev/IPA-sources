@@ -18,7 +18,7 @@
       "bundleID": "io.github.emupc.EmuPC",
       "developerName": "EmuPC",
       "subtitle": "EmuPC runs Windows games from Steam, GOG, Epic, EA, itch.io, and Amazon Games on iPhone and iPad using FEX-Emu, Wine, and Metal. You can play with a…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: io.github.emupc.EmuPC\n• iOS 17.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nEmuPC runs Windows games from Steam, GOG, Epic, EA, itch.io, and Amazon Games on iPhone and iPad using FEX-Emu, Wine, and Metal. You can play with a controller, touch controls, or keyboard and mouse, but JIT is required.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: io.github.emupc.EmuPC\n• iOS 17.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nEmuPC runs Windows games from Steam, GOG, Epic, EA, itch.io, and Amazon Games on iPhone and iPad using FEX-Emu, Wine, and Metal. You can play with a controller, touch controls, or keyboard and mouse, but JIT is required.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EmuPC/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EmuPC/icon.webp",
       "tintColor": "4e506f",

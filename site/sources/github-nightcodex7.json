@@ -19,7 +19,7 @@
       "bundleID": "com.nightcode.luci",
       "developerName": "nightcodex7",
       "subtitle": "Yet Another LuCI App is a mobile client for managing OpenWrt routers, covering Wi-Fi, firewall, VPN and package settings from your phone.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.nightcode.luci\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nYet Another LuCI App is a mobile client for managing OpenWrt routers, covering Wi-Fi, firewall, VPN and package settings from your phone.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.nightcode.luci\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nYet Another LuCI App is a mobile client for managing OpenWrt routers, covering Wi-Fi, firewall, VPN and package settings from your phone.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/nightcodex7/yala/1dba93c880bd4fce1d4bd636f6988324a35e008b/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
       "icon": "https://raw.githubusercontent.com/nightcodex7/yala/1dba93c880bd4fce1d4bd636f6988324a35e008b/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
       "tintColor": "1f1f1f",

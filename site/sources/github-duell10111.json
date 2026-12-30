@@ -19,11 +19,20 @@
       "bundleID": "com.duell10111.reacttube",
       "developerName": "Duell10111",
       "subtitle": "ReactTube is an ad-free YouTube client for phones, tablets and TV, offering a clean way to watch without interruptions.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.duell10111.reacttube\n• iOS 16.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nReactTube is an ad-free YouTube client for phones, tablets and TV, offering a clean way to watch without interruptions.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.duell10111.reacttube\n• iOS 16.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nReactTube is an ad-free YouTube client for phones, tablets and TV, offering a clean way to watch without interruptions.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Duell10111/ReactTube/9658c3b84d83292d2ef600100fe452c633a2ed2d/assets/images/ios_icon.png",
       "icon": "https://raw.githubusercontent.com/Duell10111/ReactTube/9658c3b84d83292d2ef600100fe452c633a2ed2d/assets/images/ios_icon.png",
       "tintColor": "644aee",
       "versions": [
+        {
+          "version": "0.7.0",
+          "buildVersion": "1",
+          "date": "2026-12-29",
+          "downloadURL": "https://github.com/Duell10111/ReactTube/releases/download/v0.7.0/reacttube-ios-no-siri.ipa",
+          "size": 52929075,
+          "minOSVersion": "16.4",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.duell10111.reacttube\n• iOS 16.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nReactTube is an ad-free YouTube client for phones, tablets and TV, offering a clean way to watch without interruptions."
+        },
         {
           "version": "0.6.0",
           "buildVersion": "1",
@@ -34,13 +43,13 @@
           "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.duell10111.reacttube\n• iOS 16.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nReactTube is an ad-free YouTube client for phones, tablets and TV, offering a clean way to watch without interruptions."
         }
       ],
-      "version": "0.6.0",
-      "versionDate": "2026-12-15",
+      "version": "0.7.0",
+      "versionDate": "2026-12-29",
       "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.duell10111.reacttube\n• iOS 16.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nReactTube is an ad-free YouTube client for phones, tablets and TV, offering a clean way to watch without interruptions.",
-      "downloadURL": "https://github.com/Duell10111/ReactTube/releases/download/v0.6.0/reacttube-ios-no-siri.ipa",
-      "size": 52733244,
+      "downloadURL": "https://github.com/Duell10111/ReactTube/releases/download/v0.7.0/reacttube-ios-no-siri.ipa",
+      "size": 52929075,
       "minOSVersion": "16.4",
-      "fullDate": "20261215000000",
+      "fullDate": "20261229000000",
       "type": 1
     }
   ]

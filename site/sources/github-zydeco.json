@@ -18,7 +18,7 @@
       "bundleID": "net.namedfork.minivmac",
       "developerName": "zydeco",
       "subtitle": "Mini vMac emulates an early black and white Macintosh on your iPhone or iPad. It needs a Mac ROM file to run, so you will have to supply your own…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: net.namedfork.minivmac\n• iOS 13.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMini vMac emulates an early black and white Macintosh on your iPhone or iPad. It needs a Mac ROM file to run, so you will have to supply your own before the emulator can start up.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: net.namedfork.minivmac\n• iOS 13.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMini vMac emulates an early black and white Macintosh on your iPhone or iPad. It needs a Mac ROM file to run, so you will have to supply your own before the emulator can start up.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/zydeco/minivmac4ios/8c612173c8f4d1a9e30f8be11fad989351d1abcf/Mini%20vMac/Assets.xcassets/AppIcon.appiconset/Icon-60@3x.png",
       "icon": "https://raw.githubusercontent.com/zydeco/minivmac4ios/8c612173c8f4d1a9e30f8be11fad989351d1abcf/Mini%20vMac/Assets.xcassets/AppIcon.appiconset/Icon-60@3x.png",
       "tintColor": "032bdd",

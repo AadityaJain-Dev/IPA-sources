@@ -18,7 +18,7 @@
       "bundleID": "com.mrl.pixiv.PiPixiv",
       "developerName": "darriousliu",
       "subtitle": "PiPixiv is a third-party client for browsing illustrations, manga and novels on Pixiv, with built-in downloads and novel translation. No tweaks are…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.mrl.pixiv.PiPixiv\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPiPixiv is a third-party client for browsing illustrations, manga and novels on Pixiv, with built-in downloads and novel translation. No tweaks are bundled, so it is simply the app as its developer ships it.\n\nBonus apps you won't find anywhere else, only on FastSign's Telegram:\nhttps://t.me/fastsigndev",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.mrl.pixiv.PiPixiv\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPiPixiv is a third-party client for browsing illustrations, manga and novels on Pixiv, with built-in downloads and novel translation. No tweaks are bundled, so it is simply the app as its developer ships it.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/darriousliu/PiPixiv/173ba25d043a79df6293de8b6a44acca2938de49/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/app-icon-1024.png",
       "icon": "https://raw.githubusercontent.com/darriousliu/PiPixiv/173ba25d043a79df6293de8b6a44acca2938de49/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/app-icon-1024.png",
       "tintColor": "009ee0",
