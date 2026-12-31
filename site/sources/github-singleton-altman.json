@@ -19,7 +19,7 @@
       "bundleID": "com.altman.moviepilot",
       "developerName": "singleton-altman",
       "subtitle": "MoviePilotLite is a Flutter client for MoviePilot v2 that lets you manage your media server from your phone, covering subscriptions, search…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.altman.moviepilot\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMoviePilotLite is a Flutter client for MoviePilot v2 that lets you manage your media server from your phone, covering subscriptions, search, downloads, file organization, and system maintenance.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.altman.moviepilot\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMoviePilotLite is a Flutter client for MoviePilot v2 that lets you manage your media server from your phone, covering subscriptions, search, downloads, file organization, and system maintenance.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilotLite/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilotLite/icon.webp",
       "tintColor": "8b4ef7",

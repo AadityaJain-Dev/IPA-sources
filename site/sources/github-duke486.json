@@ -18,11 +18,20 @@
       "bundleID": "com.duke486.pixez.ipad",
       "developerName": "Duke486",
       "subtitle": "PixAP is a native Pixiv client for Apple devices, letting you browse illustrations, manga, animated works and novels. It adds offline and AI…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.duke486.pixez.ipad\n• iOS 26.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPixAP is a native Pixiv client for Apple devices, letting you browse illustrations, manga, animated works and novels. It adds offline and AI translation, privacy filtering and local reading statistics.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.duke486.pixez.ipad\n• iOS 26.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPixAP is a native Pixiv client for Apple devices, letting you browse illustrations, manga, animated works and novels. It adds offline and AI translation, privacy filtering and local reading statistics.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/icon.webp",
       "tintColor": "1a77e7",
       "versions": [
+        {
+          "version": "3.0.4",
+          "buildVersion": "581",
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.4/PixAP-iOS.ipa",
+          "size": 31854532,
+          "minOSVersion": "26.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.duke486.pixez.ipad\n• iOS 26.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPixAP is a native Pixiv client for Apple devices, letting you browse illustrations, manga, animated works and novels. It adds offline and AI…"
+        },
         {
           "version": "3.0.3",
           "buildVersion": "580",
@@ -33,13 +42,13 @@
           "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.duke486.pixez.ipad\n• iOS 26.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPixAP is a native Pixiv client for Apple devices, letting you browse illustrations, manga, animated works and novels. It adds offline and AI…"
         }
       ],
-      "version": "3.0.3",
-      "versionDate": "2026-12-27",
+      "version": "3.0.4",
+      "versionDate": "2026-12-30",
       "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.duke486.pixez.ipad\n• iOS 26.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPixAP is a native Pixiv client for Apple devices, letting you browse illustrations, manga, animated works and novels. It adds offline and AI…",
-      "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.3/PixAP-iOS.ipa",
-      "size": 31751580,
+      "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.4/PixAP-iOS.ipa",
+      "size": 31854532,
       "minOSVersion": "26.0",
-      "fullDate": "20261227000000",
+      "fullDate": "20261230000000",
       "type": 1
     }
   ]

@@ -18,7 +18,7 @@
       "bundleID": "com.linroid.ketch.app",
       "developerName": "linroid",
       "subtitle": "Ketch is a download manager that handles web, FTP, WebDAV and torrent links, and lets you manage downloads running on your other devices from one…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.linroid.ketch.app\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKetch is a download manager that handles web, FTP, WebDAV and torrent links, and lets you manage downloads running on your other devices from one place.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.linroid.ketch.app\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKetch is a download manager that handles web, FTP, WebDAV and torrent links, and lets you manage downloads running on your other devices from one place.",
       "iconURL": "https://raw.githubusercontent.com/linroid/Ketch/ca3b6601a137dc35b4e1b2a8c52354042273dc75/app/ios/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "icon": "https://raw.githubusercontent.com/linroid/Ketch/ca3b6601a137dc35b4e1b2a8c52354042273dc75/app/ios/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "tintColor": "c28857",

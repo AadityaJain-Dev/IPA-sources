@@ -18,7 +18,7 @@
       "bundleID": "ani.baka",
       "developerName": "AniBakaBaka",
       "subtitle": "AniBaka is a cross-platform anime aggregator and media player built with Flutter, pulling episodes from multiple sources with danmaku, subtitles…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: ani.baka\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAniBaka is a cross-platform anime aggregator and media player built with Flutter, pulling episodes from multiple sources with danmaku, subtitles, offline caching, and a local media library. It also adds real-time super-resolution upscaling for anime video.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: ani.baka\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAniBaka is a cross-platform anime aggregator and media player built with Flutter, pulling episodes from multiple sources with danmaku, subtitles, offline caching, and a local media library. It also adds real-time super-resolution upscaling for anime video.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniBaka/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniBaka/icon.webp",
       "tintColor": "5699d7",

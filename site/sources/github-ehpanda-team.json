@@ -18,7 +18,7 @@
       "bundleID": "app.ehpanda",
       "developerName": "EhPanda-Team",
       "subtitle": "EhPanda is a third-party browser for E-Hentai galleries, styled like the App Store, with series details, comments, replies, and reactions. It adds…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: app.ehpanda\n• iOS 27.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nEhPanda is a third-party browser for E-Hentai galleries, styled like the App Store, with series details, comments, replies, and reactions. It adds downloads through your own Hath client, in-app torrenting, customizable filters, and optional settings.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: app.ehpanda\n• iOS 27.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nEhPanda is a third-party browser for E-Hentai galleries, styled like the App Store, with series details, comments, replies, and reactions. It adds downloads through your own Hath client, in-app torrenting, customizable filters, and optional settings.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EhPanda/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EhPanda/icon.webp",
       "tintColor": "549988",

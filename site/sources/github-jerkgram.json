@@ -1,0 +1,47 @@
+{
+  "name": "Jerkgram",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-jerkgram",
+  "subtitle": "Developer’s own releases",
+  "description": "Apps from Jerkgram, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-jerkgram.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-jerkgram.png",
+  "website": "https://github.com/jerkgram",
+  "tintColor": "4ea29d",
+  "META": {
+    "repoName": "Jerkgram",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-jerkgram.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Jerkgram",
+      "bundleIdentifier": "com.jerkgram.ios",
+      "bundleID": "com.jerkgram.ios",
+      "developerName": "Jerkgram",
+      "subtitle": "Jerkgram is a Telegram client with expanded features, including ghost mode, viewing and saving deleted messages, message edit history, and bypassing…",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.jerkgram.ios\n• iOS 15.0 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nJerkgram is a Telegram client with expanded features, including ghost mode, viewing and saving deleted messages, message edit history, and bypassing protected and disappearing media restrictions. Notifications do not work in this build.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jerkgram/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jerkgram/icon.webp",
+      "tintColor": "01a0d4",
+      "versions": [
+        {
+          "version": "13.5",
+          "buildVersion": "243",
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/jerkgram/Jerkgram-iOS/releases/download/v2.0.0/Jerkgram-2.0.0.ipa",
+          "size": 108805257,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.jerkgram.ios\n• iOS 15.0 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nJerkgram is a Telegram client with expanded features, including ghost mode, viewing and saving deleted messages, message edit history, and bypassing…"
+        }
+      ],
+      "version": "13.5",
+      "versionDate": "2026-12-30",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.jerkgram.ios\n• iOS 15.0 or later · iPhone, iPad · uses 7 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nJerkgram is a Telegram client with expanded features, including ghost mode, viewing and saving deleted messages, message edit history, and bypassing…",
+      "downloadURL": "https://github.com/jerkgram/Jerkgram-iOS/releases/download/v2.0.0/Jerkgram-2.0.0.ipa",
+      "size": 108805257,
+      "minOSVersion": "15.0",
+      "fullDate": "20261230000000",
+      "type": 1
+    }
+  ]
+}

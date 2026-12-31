@@ -18,11 +18,20 @@
       "bundleID": "com.matthwlabs.cupola",
       "developerName": "matthw-labs",
       "subtitle": "Cupola is a dashboard app for managing your own self-hosted media setup, covering Jellyfin, Plex, Radarr, Sonarr and qBittorrent in one place. This…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.matthwlabs.cupola\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCupola is a dashboard app for managing your own self-hosted media setup, covering Jellyfin, Plex, Radarr, Sonarr and qBittorrent in one place. This build is unmodified, so you get the standard feature set with no added tweaks.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.matthwlabs.cupola\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCupola is a dashboard app for managing your own self-hosted media setup, covering Jellyfin, Plex, Radarr, Sonarr and qBittorrent in one place. This build is unmodified, so you get the standard feature set with no added tweaks.",
       "iconURL": "https://raw.githubusercontent.com/matthw-labs/cupola/763f92196dddd12c74237879d347d471f70740b4/web/icons/Icon-512.png",
       "icon": "https://raw.githubusercontent.com/matthw-labs/cupola/763f92196dddd12c74237879d347d471f70740b4/web/icons/Icon-512.png",
       "tintColor": "6e8fcc",
       "versions": [
+        {
+          "version": "1.5.0",
+          "buildVersion": "6",
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/matthw-labs/cupola/releases/download/v1.5.0-beta/cupola-1.5.0-beta.ipa",
+          "size": 28614962,
+          "minOSVersion": "17.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.matthwlabs.cupola\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCupola is a dashboard app for managing your own self-hosted media setup, covering Jellyfin, Plex, Radarr, Sonarr and qBittorrent in one place. This…"
+        },
         {
           "version": "1.4.0",
           "buildVersion": "5",
@@ -33,13 +42,13 @@
           "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.matthwlabs.cupola\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCupola is a dashboard app for managing your own self-hosted media setup, covering Jellyfin, Plex, Radarr, Sonarr and qBittorrent in one place. This…"
         }
       ],
-      "version": "1.4.0",
-      "versionDate": "2026-12-10",
+      "version": "1.5.0",
+      "versionDate": "2026-12-30",
       "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.matthwlabs.cupola\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCupola is a dashboard app for managing your own self-hosted media setup, covering Jellyfin, Plex, Radarr, Sonarr and qBittorrent in one place. This…",
-      "downloadURL": "https://github.com/matthw-labs/cupola/releases/download/v1.4.0-beta/cupola-1.4.0-beta.ipa",
-      "size": 27086366,
+      "downloadURL": "https://github.com/matthw-labs/cupola/releases/download/v1.5.0-beta/cupola-1.5.0-beta.ipa",
+      "size": 28614962,
       "minOSVersion": "17.0",
-      "fullDate": "20261210000000",
+      "fullDate": "20261230000000",
       "type": 1
     }
   ]

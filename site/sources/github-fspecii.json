@@ -18,7 +18,7 @@
       "bundleID": "com.valentinneagu.ish.arm64",
       "developerName": "fspecii",
       "subtitle": "LinPad brings a Linux desktop to iPad, with windowed apps, tiling and workspaces running locally on the device.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.valentinneagu.ish.arm64\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLinPad brings a Linux desktop to iPad, with windowed apps, tiling and workspaces running locally on the device.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.valentinneagu.ish.arm64\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLinPad brings a Linux desktop to iPad, with windowed apps, tiling and workspaces running locally on the device.",
       "iconURL": "https://raw.githubusercontent.com/fspecii/LinPad/8fea7b4f0f12b3109df40525beb572385cc6f813/app/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "icon": "https://raw.githubusercontent.com/fspecii/LinPad/8fea7b4f0f12b3109df40525beb572385cc6f813/app/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "tintColor": "284677",

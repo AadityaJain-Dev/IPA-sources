@@ -18,11 +18,20 @@
       "bundleID": "com.rc.ios",
       "developerName": "Peteroooooooo",
       "subtitle": "Remote Control lets you access your computers from your phone with remote desktop, terminal and file transfer, all without needing an account. The…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.rc.ios\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRemote Control lets you access your computers from your phone with remote desktop, terminal and file transfer, all without needing an account. The interface is in Chinese.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.rc.ios\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRemote Control lets you access your computers from your phone with remote desktop, terminal and file transfer, all without needing an account. The interface is in Chinese.",
       "iconURL": "https://raw.githubusercontent.com/Peteroooooooo/remote-control/926b9ca655ed774fed5b9e18e7e163ee60b28caa/apps/rc-ios/RemoteControl/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "icon": "https://raw.githubusercontent.com/Peteroooooooo/remote-control/926b9ca655ed774fed5b9e18e7e163ee60b28caa/apps/rc-ios/RemoteControl/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "tintColor": "233d63",
       "versions": [
+        {
+          "version": "1.5.7",
+          "buildVersion": "97",
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/Peteroooooooo/remote-control/releases/download/v1.5.7/remote-control-ios-unsigned.ipa",
+          "size": 11345309,
+          "minOSVersion": "16.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.rc.ios\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRemote Control lets you access your computers from your phone with remote desktop, terminal and file transfer, all without needing an account. The…"
+        },
         {
           "version": "1.5.6",
           "buildVersion": "83",
@@ -33,13 +42,13 @@
           "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.rc.ios\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRemote Control lets you access your computers from your phone with remote desktop, terminal and file transfer, all without needing an account. The…"
         }
       ],
-      "version": "1.5.6",
-      "versionDate": "2026-12-27",
+      "version": "1.5.7",
+      "versionDate": "2026-12-30",
       "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.rc.ios\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRemote Control lets you access your computers from your phone with remote desktop, terminal and file transfer, all without needing an account. The…",
-      "downloadURL": "https://github.com/Peteroooooooo/remote-control/releases/download/v1.5.6/remote-control-ios-unsigned.ipa",
-      "size": 9782142,
+      "downloadURL": "https://github.com/Peteroooooooo/remote-control/releases/download/v1.5.7/remote-control-ios-unsigned.ipa",
+      "size": 11345309,
       "minOSVersion": "16.0",
-      "fullDate": "20261227000000",
+      "fullDate": "20261230000000",
       "type": 1
     }
   ]

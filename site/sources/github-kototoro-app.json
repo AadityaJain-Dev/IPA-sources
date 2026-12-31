@@ -19,11 +19,20 @@
       "bundleID": "org.skepsun.kototoro.ios",
       "developerName": "Kototoro-app",
       "subtitle": "Kototoro is a reader for manga and novels that also includes a video player, translation tools, and sync support.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.skepsun.kototoro.ios\n• iOS 26.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKototoro is a reader for manga and novels that also includes a video player, translation tools, and sync support.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.skepsun.kototoro.ios\n• iOS 26.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKototoro is a reader for manga and novels that also includes a video player, translation tools, and sync support.",
       "iconURL": "https://raw.githubusercontent.com/Kototoro-app/Kototoro/eb7b7f2a7cfbc6a855784225aa4465664f2390ae/iosApp/Kototoro/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "icon": "https://raw.githubusercontent.com/Kototoro-app/Kototoro/eb7b7f2a7cfbc6a855784225aa4465664f2390ae/iosApp/Kototoro/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "1083ee",
       "versions": [
+        {
+          "version": "2.8.4",
+          "buildVersion": "9170",
+          "date": "2026-12-31",
+          "downloadURL": "https://github.com/Kototoro-app/Kototoro/releases/download/v2.8.4/Kototoro-2.8.4-ios-release-unsigned.ipa",
+          "size": 134716663,
+          "minOSVersion": "26.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.skepsun.kototoro.ios\n• iOS 26.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKototoro is a reader for manga and novels that also includes a video player, translation tools, and sync support."
+        },
         {
           "version": "2.8.2",
           "buildVersion": "9020",
@@ -34,13 +43,13 @@
           "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.skepsun.kototoro.ios\n• iOS 26.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKototoro is a reader for manga and novels that also includes a video player, translation tools, and sync support."
         }
       ],
-      "version": "2.8.2",
-      "versionDate": "2026-12-28",
+      "version": "2.8.4",
+      "versionDate": "2026-12-31",
       "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.skepsun.kototoro.ios\n• iOS 26.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKototoro is a reader for manga and novels that also includes a video player, translation tools, and sync support.",
-      "downloadURL": "https://github.com/Kototoro-app/Kototoro/releases/download/v2.8.2/Kototoro-2.8.2-ios-release-unsigned.ipa",
-      "size": 150909481,
+      "downloadURL": "https://github.com/Kototoro-app/Kototoro/releases/download/v2.8.4/Kototoro-2.8.4-ios-release-unsigned.ipa",
+      "size": 134716663,
       "minOSVersion": "26.0",
-      "fullDate": "20261228000000",
+      "fullDate": "20261231000000",
       "type": 1
     }
   ]

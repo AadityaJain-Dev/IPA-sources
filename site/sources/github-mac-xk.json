@@ -18,7 +18,7 @@
       "bundleID": "com.macxk.KMusic",
       "developerName": "Mac-XK",
       "subtitle": "KMusic is a SwiftUI music player that pulls songs from multiple Chinese platforms including Kuwo, Kugou, QQ Music, NetEase Cloud and Migu. It offers…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.macxk.KMusic\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKMusic is a SwiftUI music player that pulls songs from multiple Chinese platforms including Kuwo, Kugou, QQ Music, NetEase Cloud and Migu. It offers synced LRC lyrics, global search, background playback, a dark theme, and custom sources via JS scripts.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.macxk.KMusic\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKMusic is a SwiftUI music player that pulls songs from multiple Chinese platforms including Kuwo, Kugou, QQ Music, NetEase Cloud and Migu. It offers synced LRC lyrics, global search, background playback, a dark theme, and custom sources via JS scripts.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/KMusic/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/KMusic/icon.webp",
       "tintColor": "c1848d",

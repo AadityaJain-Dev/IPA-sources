@@ -1,0 +1,46 @@
+{
+  "name": "Ping-2o",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-ping-2o",
+  "subtitle": "Developer’s own releases",
+  "description": "Apps from Ping-2o, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-ping-2o.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-ping-2o.jpg",
+  "website": "https://github.com/Ping-2o",
+  "META": {
+    "repoName": "Ping-2o",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-ping-2o.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "lara-f2",
+      "bundleIdentifier": "com.roooot.lara",
+      "bundleID": "com.roooot.lara",
+      "developerName": "Ping-2o",
+      "subtitle": "Lara is a small utility app for iOS. This build has been patched with sideload fixers so it installs and runs correctly through sideloading.",
+      "localizedDescription": "• Tweaks: libCylinderTweak, libIconBounceTweak, libSnowTweak, libxpf\n• Bundle ID: com.roooot.lara\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nContains kernel exploit code, the kind jailbreak tools use.\n\nLara is a small utility app for iOS. This build has been patched with sideload fixers so it installs and runs correctly through sideloading.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lara-f2/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lara-f2/icon.webp",
+      "tintColor": "1590b3",
+      "versions": [
+        {
+          "version": "2.0.4",
+          "buildVersion": "52",
+          "date": "2026-12-28",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.0.4-terminus/lara-f2.ipa",
+          "size": 15668370,
+          "minOSVersion": "16.0",
+          "localizedDescription": "• Tweaks: libCylinderTweak, libIconBounceTweak, libSnowTweak, libxpf\n• Bundle ID: com.roooot.lara\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nContains kernel exploit code, the kind jailbreak tools use.\n\nLara is a small utility app for iOS. This build has been patched with sideload fixers so it installs and runs correctly through sideloading."
+        }
+      ],
+      "version": "2.0.4",
+      "versionDate": "2026-12-28",
+      "versionDescription": "• Tweaks: libCylinderTweak, libIconBounceTweak, libSnowTweak, libxpf\n• Bundle ID: com.roooot.lara\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nContains kernel exploit code, the kind jailbreak tools use.\n\nLara is a small utility app for iOS. This build has been patched with sideload fixers so it installs and runs correctly through sideloading.",
+      "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.0.4-terminus/lara-f2.ipa",
+      "size": 15668370,
+      "minOSVersion": "16.0",
+      "fullDate": "20261228000000",
+      "type": 1
+    }
+  ]
+}

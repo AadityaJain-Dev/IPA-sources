@@ -18,11 +18,20 @@
       "bundleID": "com.hobo.app",
       "developerName": "ashshay",
       "subtitle": "Hobo is a third-party client for Weibo, the Chinese social network, with its interface in Chinese.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.hobo.app\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHobo is a third-party client for Weibo, the Chinese social network, with its interface in Chinese.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.hobo.app\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHobo is a third-party client for Weibo, the Chinese social network, with its interface in Chinese.",
       "iconURL": "https://raw.githubusercontent.com/ashshay/hobo/eee6b6c0f2dd237ff67ce40a67298af32956e70c/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/ashshay/hobo/eee6b6c0f2dd237ff67ce40a67298af32956e70c/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "ea3e4a",
       "versions": [
+        {
+          "version": "2.1.5",
+          "buildVersion": "56",
+          "date": "2026-12-31",
+          "downloadURL": "https://github.com/ashshay/hobo/releases/download/v2.1.5/Hobo-2.1.5-56-unsigned.ipa",
+          "size": 10323170,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.hobo.app\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHobo is a third-party client for Weibo, the Chinese social network, with its interface in Chinese."
+        },
         {
           "version": "2.1.2",
           "buildVersion": "50",
@@ -42,13 +51,13 @@
           "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.hobo.app\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHobo is a third-party client for Weibo, the Chinese social network, with its interface in Chinese."
         }
       ],
-      "version": "2.1.2",
-      "versionDate": "2026-12-29",
+      "version": "2.1.5",
+      "versionDate": "2026-12-31",
       "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.hobo.app\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nHobo is a third-party client for Weibo, the Chinese social network, with its interface in Chinese.",
-      "downloadURL": "https://github.com/ashshay/hobo/releases/download/v2.1.2/Hobo-2.1.2-50-unsigned.ipa",
-      "size": 10120737,
+      "downloadURL": "https://github.com/ashshay/hobo/releases/download/v2.1.5/Hobo-2.1.5-56-unsigned.ipa",
+      "size": 10323170,
       "minOSVersion": "15.0",
-      "fullDate": "20261229000000",
+      "fullDate": "20261231000000",
       "type": 1
     },
     {
@@ -57,11 +66,20 @@
       "bundleID": "dev.local.tiebaFrosted",
       "developerName": "ashshay",
       "subtitle": "A Chinese-language client for Baidu Tieba forums, styled with a frosted glass interface.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: dev.local.tiebaFrosted\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA Chinese-language client for Baidu Tieba forums, styled with a frosted glass interface.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: dev.local.tiebaFrosted\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA Chinese-language client for Baidu Tieba forums, styled with a frosted glass interface.",
       "iconURL": "https://raw.githubusercontent.com/ashshay/TiebaFrosted/c67fd57b4c51b24aca574dfb6096d4223d1bf642/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/ashshay/TiebaFrosted/c67fd57b4c51b24aca574dfb6096d4223d1bf642/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "1698f0",
       "versions": [
+        {
+          "version": "2.1.0",
+          "buildVersion": "2046",
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/ashshay/TiebaFrosted/releases/download/v2.1.0/TiebaFrosted-2.1.0-2046-unsigned.ipa",
+          "size": 11645837,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: dev.local.tiebaFrosted\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA Chinese-language client for Baidu Tieba forums, styled with a frosted glass interface."
+        },
         {
           "version": "2.0.2",
           "buildVersion": "2043",
@@ -72,13 +90,13 @@
           "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: dev.local.tiebaFrosted\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA Chinese-language client for Baidu Tieba forums, styled with a frosted glass interface."
         }
       ],
-      "version": "2.0.2",
-      "versionDate": "2026-12-25",
+      "version": "2.1.0",
+      "versionDate": "2026-12-30",
       "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: dev.local.tiebaFrosted\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA Chinese-language client for Baidu Tieba forums, styled with a frosted glass interface.",
-      "downloadURL": "https://github.com/ashshay/TiebaFrosted/releases/download/v2.0.2/TiebaFrosted-2.0.2-2043-unsigned.ipa",
-      "size": 11178576,
+      "downloadURL": "https://github.com/ashshay/TiebaFrosted/releases/download/v2.1.0/TiebaFrosted-2.1.0-2046-unsigned.ipa",
+      "size": 11645837,
       "minOSVersion": "15.0",
-      "fullDate": "20261225000000",
+      "fullDate": "20261230000000",
       "type": 1
     }
   ]

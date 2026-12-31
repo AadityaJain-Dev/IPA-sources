@@ -18,7 +18,7 @@
       "bundleID": "thewonderofyou.Feather",
       "developerName": "Samara",
       "subtitle": "Feather is an on-device app manager and installer for iOS and iPadOS that signs and installs IPA files using your own Apple Developer Program…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: thewonderofyou.Feather\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFeather is an on-device app manager and installer for iOS and iPadOS that signs and installs IPA files using your own Apple Developer Program certificate, with built-in tools for managing installed apps.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: thewonderofyou.Feather\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFeather is an on-device app manager and installer for iOS and iPadOS that signs and installs IPA files using your own Apple Developer Program certificate, with built-in tools for managing installed apps.",
       "iconURL": "https://github.com/khcrysalis/Feather/blob/v1.x/iOS/Resources/Icons/Main/Mac@3x.png?raw=true",
       "icon": "https://github.com/khcrysalis/Feather/blob/v1.x/iOS/Resources/Icons/Main/Mac@3x.png?raw=true",
       "tintColor": "7784f9",

@@ -18,7 +18,7 @@
       "bundleID": "com.neogamelab.neostation",
       "developerName": "TarbleFR",
       "subtitle": "RewindBox is an iOS and iPadOS fork of NeoStation that turns your device into a gamepad-friendly, console-style retro game library. It bundles…",
-      "localizedDescription": "• Tweaks: libRPCS3Core\n• Bundle ID: com.neogamelab.neostation\n• iOS 18.0 or later · iPhone, iPad · uses 11 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRewindBox is an iOS and iPadOS fork of NeoStation that turns your device into a gamepad-friendly, console-style retro game library. It bundles Libretro cores plus MeloNX, Dolphin, ARMSX2 and RPCS3 runtimes, with JIT workflows and support for your own firmware, keys and BIOS.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: libRPCS3Core\n• Bundle ID: com.neogamelab.neostation\n• iOS 18.0 or later · iPhone, iPad · uses 11 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRewindBox is an iOS and iPadOS fork of NeoStation that turns your device into a gamepad-friendly, console-style retro game library. It bundles Libretro cores plus MeloNX, Dolphin, ARMSX2 and RPCS3 runtimes, with JIT workflows and support for your own firmware, keys and BIOS.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RewindBox/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RewindBox/icon.webp",
       "tintColor": "3d3d3c",

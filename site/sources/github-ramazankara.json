@@ -18,11 +18,20 @@
       "bundleID": "io.github.ramazankara.nightjar.ios.unmodified",
       "developerName": "RamazanKara",
       "subtitle": "Nightjar streams games and your desktop from a PC running a Moonlight-compatible host, letting you play remotely on your iPhone or iPad.",
-      "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: none (unmodified app)\n• Bundle ID: io.github.ramazankara.nightjar.ios\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNightjar streams games and your desktop from a PC running a Moonlight-compatible host, letting you play remotely on your iPhone or iPad.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: none (unmodified app)\n• Bundle ID: io.github.ramazankara.nightjar.ios\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNightjar streams games and your desktop from a PC running a Moonlight-compatible host, letting you play remotely on your iPhone or iPad.",
       "iconURL": "https://raw.githubusercontent.com/RamazanKara/nightjar/e0610a09afd560cce7e4f389b5b00687445ffbc8/fastlane/metadata/android/en-US/images/icon.png",
       "icon": "https://raw.githubusercontent.com/RamazanKara/nightjar/e0610a09afd560cce7e4f389b5b00687445ffbc8/fastlane/metadata/android/en-US/images/icon.png",
       "tintColor": "ef2f53",
       "versions": [
+        {
+          "version": "8.3.0",
+          "buildVersion": "8.3.0",
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v8.3.0/nightjar-ios-8.3.0-arm64.ipa",
+          "size": 37087327,
+          "minOSVersion": "16.0",
+          "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: none (unmodified app)\n• Bundle ID: io.github.ramazankara.nightjar.ios\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNightjar streams games and your desktop from a PC running a Moonlight-compatible host, letting you play remotely on your iPhone or iPad."
+        },
         {
           "version": "8.2.1",
           "buildVersion": "8.2.1",
@@ -51,11 +60,11 @@
           "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: none (unmodified app)\n• Bundle ID: io.github.ramazankara.nightjar.ios\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNightjar streams games and your desktop from a PC running a Moonlight-compatible host, letting you play remotely on your iPhone or iPad."
         }
       ],
-      "version": "8.2.1",
+      "version": "8.3.0",
       "versionDate": "2026-12-30",
       "versionDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: none (unmodified app)\n• Bundle ID: io.github.ramazankara.nightjar.ios\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nNightjar streams games and your desktop from a PC running a Moonlight-compatible host, letting you play remotely on your iPhone or iPad.",
-      "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v8.2.1/nightjar-ios-8.2.1-arm64.ipa",
-      "size": 34680642,
+      "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v8.3.0/nightjar-ios-8.3.0-arm64.ipa",
+      "size": 37087327,
       "minOSVersion": "16.0",
       "fullDate": "20261230000000",
       "type": 1

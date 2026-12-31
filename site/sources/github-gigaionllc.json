@@ -19,7 +19,7 @@
       "bundleID": "com.gigaionllc.airclone",
       "developerName": "GigaionLLC",
       "subtitle": "Airclone is a graphical front end for rclone, letting you browse, copy and sync files across a wide range of cloud storage services from one…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.gigaionllc.airclone\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAirclone is a graphical front end for rclone, letting you browse, copy and sync files across a wide range of cloud storage services from one interface.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.gigaionllc.airclone\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAirclone is a graphical front end for rclone, letting you browse, copy and sync files across a wide range of cloud storage services from one interface.",
       "iconURL": "https://raw.githubusercontent.com/GigaionLLC/Airclone/8050c2b73915c48bb937b6b6e9277a3c9899b15d/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/GigaionLLC/Airclone/8050c2b73915c48bb937b6b6e9277a3c9899b15d/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "tintColor": "1357b0",

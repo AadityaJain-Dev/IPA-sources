@@ -18,7 +18,7 @@
       "bundleID": "org.ipawatch.app",
       "developerName": "ahalotaibi",
       "subtitle": "IPA Watch tracks GitHub releases for your sideloaded apps, so you can see when new builds are published without checking each repo by hand.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.ipawatch.app\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nIPA Watch tracks GitHub releases for your sideloaded apps, so you can see when new builds are published without checking each repo by hand.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.ipawatch.app\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nIPA Watch tracks GitHub releases for your sideloaded apps, so you can see when new builds are published without checking each repo by hand.",
       "iconURL": "https://raw.githubusercontent.com/ahalotaibi/IPA-Watch/56af28b2e30f6ac770d0f61e170738c2a57291a8/ios/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "icon": "https://raw.githubusercontent.com/ahalotaibi/IPA-Watch/56af28b2e30f6ac770d0f61e170738c2a57291a8/ios/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "5197eb",

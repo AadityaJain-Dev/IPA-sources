@@ -19,7 +19,7 @@
       "bundleID": "com.aigch.OpenParsec",
       "developerName": "hugeBlack",
       "subtitle": "OpenParsec is an open-source client for Parsec, the game streaming service, letting you connect to a remote PC from your iPhone or iPad. It supports…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.aigch.OpenParsec\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOpenParsec is an open-source client for Parsec, the game streaming service, letting you connect to a remote PC from your iPhone or iPad. It supports mouse, keyboard, and touch-screen input for controlling the host machine.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.aigch.OpenParsec\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOpenParsec is an open-source client for Parsec, the game streaming service, letting you connect to a remote PC from your iPhone or iPad. It supports mouse, keyboard, and touch-screen input for controlling the host machine.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenParsec/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenParsec/icon.webp",
       "tintColor": "50008a",

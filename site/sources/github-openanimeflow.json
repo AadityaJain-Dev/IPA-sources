@@ -19,7 +19,7 @@
       "bundleID": "com.ligg.animeflow",
       "developerName": "openAnimeFlow",
       "subtitle": "AnimeFlow is a cross-platform anime streaming app with multiple built-in sources, custom XPath scraper support, and Bangumi sync for your watchlist…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.ligg.animeflow\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAnimeFlow is a cross-platform anime streaming app with multiple built-in sources, custom XPath scraper support, and Bangumi sync for your watchlist. It also offers real-time 4K upscaling via Anime4K and multi-platform danmaku with detailed display settings.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.ligg.animeflow\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAnimeFlow is a cross-platform anime streaming app with multiple built-in sources, custom XPath scraper support, and Bangumi sync for your watchlist. It also offers real-time 4K upscaling via Anime4K and multi-platform danmaku with detailed display settings.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AnimeFlow/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AnimeFlow/icon.webp",
       "tintColor": "5698e1",

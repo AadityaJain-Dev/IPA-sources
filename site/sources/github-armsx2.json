@@ -2,7 +2,7 @@
   "name": "ARMSX2",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-armsx2",
   "subtitle": "Developer’s own releases",
-  "description": "Apps from ARMSX2, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
+  "description": "Apps from ARMSX2, a developer’s own releases: 2 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-armsx2.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-armsx2.png",
   "website": "https://github.com/ARMSX2",
@@ -41,6 +41,36 @@
       "size": 43185569,
       "minOSVersion": "17.4",
       "fullDate": "20261220000000",
+      "type": 1
+    },
+    {
+      "name": "ARMSX2 2",
+      "bundleIdentifier": "com.armsx2.ios",
+      "bundleID": "com.armsx2.ios",
+      "developerName": "ARMSX2",
+      "subtitle": "ARMSX2 is a free, open-source PlayStation 2 emulator built on PCSX2, using native ARM64 JIT recompilers to run PS2 games on your phone, PC, or…",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.armsx2.ios\n• iOS 17.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nARMSX2 is a free, open-source PlayStation 2 emulator built on PCSX2, using native ARM64 JIT recompilers to run PS2 games on your phone, PC, or gaming handheld.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/icon.webp",
+      "tintColor": "010f37",
+      "versions": [
+        {
+          "version": "2.6.1",
+          "buildVersion": "261",
+          "date": "2026-11-25",
+          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/iOSv2.6.1/ARMSX2-iOS-2.6.1.ipa",
+          "size": 41420239,
+          "minOSVersion": "17.4",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.armsx2.ios\n• iOS 17.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nARMSX2 is a free, open-source PlayStation 2 emulator built on PCSX2, using native ARM64 JIT recompilers to run PS2 games on your phone, PC, or…"
+        }
+      ],
+      "version": "2.6.1",
+      "versionDate": "2026-11-25",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.armsx2.ios\n• iOS 17.4 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nARMSX2 is a free, open-source PlayStation 2 emulator built on PCSX2, using native ARM64 JIT recompilers to run PS2 games on your phone, PC, or…",
+      "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/iOSv2.6.1/ARMSX2-iOS-2.6.1.ipa",
+      "size": 41420239,
+      "minOSVersion": "17.4",
+      "fullDate": "20261125000000",
       "type": 1
     }
   ]
