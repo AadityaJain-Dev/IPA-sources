@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31T10:30:28.470Z",
+  "generatedAt": "2027-01-01T10:55:51.874Z",
   "aggregate": {
-    "entries": 16597
+    "entries": 16612
   },
   "sources": [
     {
@@ -16,7 +16,7 @@
       "trustReason": "Official AltStore CDN and first-party app distribution infrastructure.",
       "cautionReason": null,
       "icon": "icons/altstore.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "apptesters-ipa-repo",
@@ -24,13 +24,13 @@
       "kind": "repository",
       "url": "https://ipa-sources.aadityajain.dev/sources/apptesters-ipa-repo.json",
       "apps": 1117,
-      "entries": 11144,
+      "entries": 11149,
       "unverified": 11,
       "trust": "trusted",
       "trustReason": "Widely used and recommended on r/sideloaded; large, very active tweaked-IPA library that re-hosts builds on its own GitHub releases; listed on FMHY, no known malware reports.",
       "cautionReason": null,
       "icon": "icons/apptesters-ipa-repo.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "binnichtaktivsipas",
@@ -44,21 +44,21 @@
       "trustReason": "Listed on Champagne Wiki and FMHY; some of its IPAs added intrusive ads and were pulled (TrollStore-IPAs notice, Sep 2024).",
       "cautionReason": null,
       "icon": "icons/binnichtaktivsipas.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "blatants",
       "name": "@blatants",
       "kind": "telegram",
       "url": "https://ipa-sources.aadityajain.dev/sources/blatants.json",
-      "apps": 31,
-      "entries": 41,
+      "apps": 32,
+      "entries": 44,
       "unverified": 0,
       "trust": "trusted",
       "trustReason": "Very popular on r/sideloaded, starred on FMHY and listed on Champagne Wiki. VirusTotal flagged a Lightroom tweak linking here for stealing Adobe logins (Nov 2025).",
       "cautionReason": null,
       "icon": "icons/blatants.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "bunduuk",
@@ -72,35 +72,35 @@
       "trustReason": "Personal AltStore source re-hosting other people's apps, cracked ones included; untouched since Jun 2020, so every build is badly outdated.",
       "cautionReason": "Personal AltStore source re-hosting other people's apps, cracked ones included; untouched since Jun 2020, so every build is badly outdated.",
       "icon": "icons/bunduuk.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "ciesipas",
       "name": "@ciesIPAs",
       "kind": "telegram",
       "url": "https://ipa-sources.aadityajain.dev/sources/ciesipas.json",
-      "apps": 7,
-      "entries": 7,
+      "apps": 8,
+      "entries": 8,
       "unverified": 0,
       "trust": "unverified",
       "trustReason": "Channel run by @VAXMG, listed on FMHY and community channel lists; no independent review of its builds found.",
       "cautionReason": null,
       "icon": "icons/ciesipas.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "compiledipas",
       "name": "@compiledipas",
       "kind": "telegram",
       "url": "https://ipa-sources.aadityajain.dev/sources/compiledipas.json",
-      "apps": 3,
-      "entries": 4,
+      "apps": 4,
+      "entries": 5,
       "unverified": 0,
       "trust": "trusted",
       "trustReason": "Channel of jaydenjcpy, an EeveeSpotifyReincarnated maintainer, recommended on r/sideloaded; listed on Champagne Wiki (as Random IPAs) and FMHY (as Jayden's IPAs).",
       "cautionReason": null,
       "icon": "icons/compiledipas.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "crystall1ne",
@@ -114,7 +114,7 @@
       "trustReason": "Official source of PojavLauncher's iOS developer, now shipping its successor Angel Aura Amethyst; listed in AltStore's Trusted Sources.",
       "cautionReason": null,
       "icon": "icons/crystall1ne.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "cypwn-ipa-library",
@@ -128,7 +128,7 @@
       "trustReason": "Listed on FMHY; named as a reposter in the TrollStore-IPAs notices; no new builds since Jul 2026.",
       "cautionReason": null,
       "icon": "icons/cypwn-ipa-library.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "dvntm",
@@ -142,7 +142,7 @@
       "trustReason": "Official AltStore source of Dan's Workshop (dvntm, GitHub dayanch96), author of YouTube Plus (formerly YTLite).",
       "cautionReason": null,
       "icon": "icons/dvntm.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "fouad-raheb",
@@ -156,7 +156,7 @@
       "trustReason": "Official source of Fouad Raheb, iOS tweak developer since 2014 (Watusi for WhatsApp, Regram for Instagram).",
       "cautionReason": null,
       "icon": "icons/fouad-raheb.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "glesign",
@@ -170,7 +170,7 @@
       "trustReason": "Russian certificate-signing service whose channel posts game ports and apps; listed on FMHY and community channel lists.",
       "cautionReason": null,
       "icon": "icons/glesign.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "hot-tub",
@@ -184,7 +184,7 @@
       "trustReason": "Official source of c1d3r's Hot Tub, an adult video browser notarized by Apple and sold on AltStore PAL since Feb 2025; NSFW, not malware.",
       "cautionReason": null,
       "icon": "icons/hot-tub.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "iosdecrypted",
@@ -198,7 +198,7 @@
       "trustReason": "Recommended on r/sideloaded and listed on FMHY and community channel lists for modded social apps and hard-to-find decrypted apps; very active.",
       "cautionReason": null,
       "icon": "icons/iosdecrypted.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "ipa-dark",
@@ -212,35 +212,35 @@
       "trustReason": "Russian-language channel focused on games; listed on FMHY and community channel lists, with no independent review of its builds found.",
       "cautionReason": null,
       "icon": "icons/ipa-dark.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "ipavault",
       "name": "@ipavault",
       "kind": "telegram",
       "url": "https://ipa-sources.aadityajain.dev/sources/ipavault.json",
-      "apps": 73,
-      "entries": 354,
+      "apps": 74,
+      "entries": 369,
       "unverified": 0,
       "trust": "trusted",
       "trustReason": "Recommended on r/sideloaded and listed on FMHY for modded social apps; TubeVault mirrors its builds with credit. Ships a cracked YouTube Plus (crack by Spy_G).",
       "cautionReason": null,
       "icon": "icons/ipavault.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "kamohacks",
       "name": "@kamohacks",
       "kind": "telegram",
       "url": "https://ipa-sources.aadityajain.dev/sources/kamohacks.json",
-      "apps": 396,
-      "entries": 413,
+      "apps": 402,
+      "entries": 422,
       "unverified": 0,
       "trust": "trusted",
       "trustReason": "One of the largest Telegram IPA channels; reposts mods from iOSGods and others without credit (TrollStore-IPAs reposter list, Aug 2024).",
       "cautionReason": null,
       "icon": "icons/kamohacks.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "libretro",
@@ -254,7 +254,7 @@
       "trustReason": "Official first-party Libretro / RetroArch buildbot.",
       "cautionReason": null,
       "icon": "icons/libretro.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "madari-media",
@@ -268,7 +268,7 @@
       "trustReason": "First-party download host of Madari, an open-source media manager (GitHub madari-media); its main website was offline in Dec 2026.",
       "cautionReason": null,
       "icon": "icons/madari-media.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "melonx",
@@ -282,7 +282,7 @@
       "trustReason": "Official MeloNX (iOS Switch emulator) project host; downloads moved from git.ryujinx.app to starforgejo.dev, which melonx.org links.",
       "cautionReason": null,
       "icon": "icons/melonx.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "neoncat-og-trollstore-ipas",
@@ -296,7 +296,7 @@
       "trustReason": "Copy of TrollStore-IPAs made after its end (Sep 2024); credits tweak authors and lists reposters; listed on FMHY; last release Apr 2026.",
       "cautionReason": null,
       "icon": "icons/neoncat-og-trollstore-ipas.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "nexsideloading",
@@ -304,27 +304,27 @@
       "kind": "repository",
       "url": "https://ipa-sources.aadityajain.dev/sources/nexsideloading.json",
       "apps": 7,
-      "entries": 7,
+      "entries": 8,
       "unverified": 0,
       "trust": "standard",
       "trustReason": "App source of the NexSideloading project (makers of NexStore, starred on FMHY), mostly re-hosting other projects' sideloading tools and emulators.",
       "cautionReason": null,
       "icon": "icons/nexsideloading.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "owo-source",
       "name": "OwO Source",
       "kind": "repository",
       "url": "https://ipa-sources.aadityajain.dev/sources/owo-source.json",
-      "apps": 60,
-      "entries": 158,
+      "apps": 61,
+      "entries": 160,
       "unverified": 0,
       "trust": "trusted",
       "trustReason": "GPL-3.0 GitHub IPA repo (OwO-Network/Repo) with strict naming rules for injected plugins and a rule against IPAs that advertise a channel; active.",
       "cautionReason": null,
       "icon": "icons/owo-source.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "pokemmo",
@@ -332,13 +332,13 @@
       "kind": "website",
       "url": "https://ipa-sources.aadityajain.dev/sources/pokemmo.json",
       "apps": 1,
-      "entries": 1,
+      "entries": 2,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "Official first-party PokeMMO IPA download host.",
       "cautionReason": null,
       "icon": "icons/pokemmo.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "quantum-source",
@@ -352,7 +352,7 @@
       "trustReason": "Former QuarkSources aggregator; its owner archived the repo and turned off its update job in Jan 2026, so its apps no longer update.",
       "cautionReason": "Former QuarkSources aggregator; its owner archived the repo and turned off its update job in Jan 2026, so its apps no longer update.",
       "icon": "icons/quantum-source.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "ramramzz",
@@ -366,7 +366,7 @@
       "trustReason": "Anonymous GitHub repo (ramramzz/descfsr) publishing IPAs as frequent releases; no community reviews found.",
       "cautionReason": null,
       "icon": "icons/ramramzz.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "randomblock1",
@@ -380,7 +380,7 @@
       "trustReason": "Same archived repository as Randomblock1 AltStore, under its old name (randomsource); IPAs date from 2020-2022 and are severely outdated.",
       "cautionReason": "Same archived repository as Randomblock1 AltStore, under its old name (randomsource); IPAs date from 2020-2022 and are severely outdated.",
       "icon": "icons/randomblock1.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "randomblock1-altstore",
@@ -394,7 +394,7 @@
       "trustReason": "Archived read-only in Jan 2025; last IPA releases date from 2020-2022 and are severely outdated. Same repository as the Randomblock1 Source.",
       "cautionReason": "Archived read-only in Jan 2025; last IPA releases date from 2020-2022 and are severely outdated. Same repository as the Randomblock1 Source.",
       "icon": "icons/randomblock1-altstore.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "riftysipalibrary",
@@ -408,7 +408,7 @@
       "trustReason": "Recommended on r/sideloaded and listed on FMHY and community channel lists as a tweaked-app library; no malware reports found.",
       "cautionReason": null,
       "icon": "icons/riftysipalibrary.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "ryuksign",
@@ -422,7 +422,7 @@
       "trustReason": "The RyukGram developer's own source, linked from the RyukGram README; carries only RyukGram builds, including no-plugins variants. Started Nov 2026.",
       "cautionReason": null,
       "icon": "icons/ryuksign.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "sa1y0miii",
@@ -436,7 +436,7 @@
       "trustReason": "Listed on FMHY and community channel lists of tweaked-app channels; no independent review of its builds found.",
       "cautionReason": null,
       "icon": "icons/sa1y0miii.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "scholars-lounge",
@@ -444,13 +444,13 @@
       "kind": "telegram",
       "url": "https://ipa-sources.aadityajain.dev/sources/scholars-lounge.json",
       "apps": 32,
-      "entries": 57,
+      "entries": 59,
       "unverified": 0,
       "trust": "trusted",
       "trustReason": "Recommended on r/sideloaded and listed on Champagne Wiki and FMHY for clean tweaked apps such as Reddit, Apollo and YouTube builds.",
       "cautionReason": null,
       "icon": "icons/scholars-lounge.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "scummvm",
@@ -464,7 +464,7 @@
       "trustReason": "Official first-party ScummVM download server.",
       "cautionReason": null,
       "icon": "icons/scummvm.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "sidestore-connect",
@@ -478,7 +478,7 @@
       "trustReason": "Official SideStore infrastructure and first-party domain.",
       "cautionReason": null,
       "icon": "icons/sidestore-connect.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "spyg-vault",
@@ -492,7 +492,7 @@
       "trustReason": "Small channel by Spy_G, credited with cracking YouTube Plus's paywall for IPA Vault builds; listed on FMHY, no independent review found.",
       "cautionReason": null,
       "icon": "icons/spyg-vault.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "swaggyp36000-trollstore-ipas",
@@ -506,7 +506,7 @@
       "trustReason": "Once the go-to TrollStore IPA library; its owner declared it end-of-life in Sep 2024 and does not endorse forks. No releases since Sep 2024, so its builds are outdated.",
       "cautionReason": "Once the go-to TrollStore IPA library; its owner declared it end-of-life in Sep 2024 and does not endorse forks. No releases since Sep 2024, so its builds are outdated.",
       "icon": "icons/swaggyp36000-trollstore-ipas.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "tdmbest-ipas",
@@ -520,7 +520,7 @@
       "trustReason": "Small channel of game ports made and tested by TDMBest; listed on FMHY, no independent review found. No new builds since Nov 2025.",
       "cautionReason": null,
       "icon": "icons/tdmbest-ipas.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "tubevault",
@@ -534,7 +534,7 @@
       "trustReason": "YouTube, YouTube Music and Spotify tweak archive run by BallerMC (u/ballermc123), recommended on r/YoutubePlusSideloaded; listed on FMHY.",
       "cautionReason": null,
       "icon": "icons/tubevault.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "unc0ver",
@@ -548,7 +548,7 @@
       "trustReason": "Official first-party unc0ver site (legacy/inactive for modern iOS, but authentic official domain).",
       "cautionReason": null,
       "icon": "icons/unc0ver.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "wuxu-s-library",
@@ -562,7 +562,7 @@
       "trustReason": "Actively updated GitHub AltStore source (MIT) of emulators, utilities and tweaked apps, recommended on r/AltStore and r/sideloaded and widely listed in source directories.",
       "cautionReason": null,
       "icon": "icons/wuxu-s-library.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-1600822305",
@@ -576,7 +576,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-1600822305.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-5rahim",
@@ -590,7 +590,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-5rahim.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-81199000",
@@ -598,13 +598,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-81199000.json",
       "apps": 2,
-      "entries": 2,
+      "entries": 4,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-81199000.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-999sian",
@@ -618,7 +618,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-999sian.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-aayush2622",
@@ -632,7 +632,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-aayush2622.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-abooodix0",
@@ -646,7 +646,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-abooodix0.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-absenti",
@@ -660,7 +660,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-absenti.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-adeeteya",
@@ -674,7 +674,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-adeeteya.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-adrbn",
@@ -688,7 +688,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-adrbn.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-aeharding",
@@ -702,7 +702,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-aeharding.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-aetherkiri",
@@ -716,7 +716,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-aetherkiri.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-ahalotaibi",
@@ -730,7 +730,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-ahalotaibi.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-ahmedbafkir",
@@ -744,7 +744,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-ahmedbafkir.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-ahpxex",
@@ -758,7 +758,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-ahpxex.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-wizaarddlabs",
@@ -766,13 +766,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-wizaarddlabs.json",
       "apps": 1,
-      "entries": 2,
+      "entries": 3,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-wizaarddlabs.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-aiyakuaile",
@@ -786,7 +786,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-aiyakuaile.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-akashdh11",
@@ -794,13 +794,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-akashdh11.json",
       "apps": 1,
-      "entries": 1,
+      "entries": 2,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-akashdh11.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-akinal5765-byte",
@@ -814,7 +814,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-akinal5765-byte.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-mrdrvt99",
@@ -828,7 +828,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-mrdrvt99.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-aloosely",
@@ -842,7 +842,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-aloosely.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-alpha-liu-01",
@@ -856,7 +856,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-alpha-liu-01.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-eater-altria",
@@ -864,13 +864,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-eater-altria.json",
       "apps": 1,
-      "entries": 3,
+      "entries": 4,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-eater-altria.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-amar-d3v",
@@ -884,7 +884,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-amar-d3v.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-aminark",
@@ -898,7 +898,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-aminark.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-aminewallah",
@@ -912,7 +912,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-aminewallah.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-amirwmr",
@@ -926,7 +926,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-amirwmr.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-anibakabaka",
@@ -940,7 +940,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-anibakabaka.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-antigluten",
@@ -954,7 +954,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-antigluten.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-anyu1014",
@@ -962,13 +962,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-anyu1014.json",
       "apps": 1,
-      "entries": 3,
+      "entries": 4,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-anyu1014.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-apps2samsung",
@@ -982,7 +982,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-apps2samsung.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-appsono",
@@ -996,7 +996,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-appsono.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-armsx2",
@@ -1010,7 +1010,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-armsx2.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-arthi-chaud",
@@ -1024,7 +1024,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-arthi-chaud.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-ashshay",
@@ -1032,13 +1032,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-ashshay.json",
       "apps": 2,
-      "entries": 5,
+      "entries": 6,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-ashshay.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-asrielxuwu",
@@ -1052,7 +1052,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-asrielxuwu.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-astral-app",
@@ -1060,13 +1060,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-astral-app.json",
       "apps": 1,
-      "entries": 6,
+      "entries": 8,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-astral-app.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-auties00",
@@ -1080,7 +1080,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-auties00.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-aventurasteam",
@@ -1094,7 +1094,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-aventurasteam.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-baconium",
@@ -1108,7 +1108,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-baconium.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-bartuzen",
@@ -1122,7 +1122,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-bartuzen.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-bggrgjqaubcoe",
@@ -1150,7 +1150,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-biolend83.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-bjarneo",
@@ -1164,7 +1164,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-bjarneo.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-blackhatdevx",
@@ -1178,7 +1178,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-blackhatdevx.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-blueturboguy07",
@@ -1186,13 +1186,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-blueturboguy07.json",
       "apps": 1,
-      "entries": 4,
+      "entries": 5,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-blueturboguy07.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-boierito",
@@ -1206,7 +1206,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-boierito.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-bomberfish",
@@ -1220,7 +1220,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-bomberfish.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-brandomoore",
@@ -1228,13 +1228,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-brandomoore.json",
       "apps": 1,
-      "entries": 2,
+      "entries": 3,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-brandomoore.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-brandonp2412",
@@ -1248,7 +1248,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-brandonp2412.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-brandonplank",
@@ -1262,7 +1262,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-brandonplank.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-bryanthaboi",
@@ -1270,13 +1270,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-bryanthaboi.json",
       "apps": 1,
-      "entries": 3,
+      "entries": 4,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-bryanthaboi.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-raulsaeed",
@@ -1290,7 +1290,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-raulsaeed.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-moffatman",
@@ -1304,7 +1304,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-moffatman.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-capbeard",
@@ -1312,13 +1312,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-capbeard.json",
       "apps": 1,
-      "entries": 2,
+      "entries": 3,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-capbeard.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-ceylo",
@@ -1332,7 +1332,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-ceylo.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-chevey339",
@@ -1346,7 +1346,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-chevey339.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-chrismack32",
@@ -1360,7 +1360,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-chrismack32.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-chrissotraidis",
@@ -1374,21 +1374,21 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-chrissotraidis.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-apollo-reborn",
       "name": "Christian Selig (& Apollo-Reborn contributors)",
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-apollo-reborn.json",
-      "apps": 0,
-      "entries": 0,
+      "apps": 1,
+      "entries": 1,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-apollo-reborn.png",
-      "lastRead": null
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-balackburn",
@@ -1402,7 +1402,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-balackburn.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-ckopoer",
@@ -1410,13 +1410,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-ckopoer.json",
       "apps": 1,
-      "entries": 2,
+      "entries": 3,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-ckopoer.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-ckxkx",
@@ -1430,7 +1430,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-ckxkx.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-clarklevis1995",
@@ -1438,13 +1438,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-clarklevis1995.json",
       "apps": 1,
-      "entries": 2,
+      "entries": 3,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-clarklevis1995.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-cloudysn0w",
@@ -1458,7 +1458,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-cloudysn0w.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-clquwu",
@@ -1472,7 +1472,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-clquwu.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-coflyn",
@@ -1480,13 +1480,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-coflyn.json",
       "apps": 1,
-      "entries": 1,
+      "entries": 2,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-coflyn.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-cogwheel0",
@@ -1500,7 +1500,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-cogwheel0.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-comicsparks",
@@ -1514,7 +1514,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-comicsparks.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-coolapk-desktop",
@@ -1528,7 +1528,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-coolapk-desktop.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-copymuse",
@@ -1542,7 +1542,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-copymuse.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-costben",
@@ -1556,7 +1556,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-costben.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-crispstrobe",
@@ -1570,7 +1570,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-crispstrobe.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-cstaelen",
@@ -1584,7 +1584,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-cstaelen.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-cyrilpeng",
@@ -1592,13 +1592,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-cyrilpeng.json",
       "apps": 1,
-      "entries": 1,
+      "entries": 2,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-cyrilpeng.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-czy0729",
@@ -1612,7 +1612,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-czy0729.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-d2r-mobile",
@@ -1626,7 +1626,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-d2r-mobile.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-daijro",
@@ -1640,7 +1640,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-daijro.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-dancancer",
@@ -1648,13 +1648,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-dancancer.json",
       "apps": 1,
-      "entries": 3,
+      "entries": 4,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-dancancer.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-dan1eltheman1el",
@@ -1668,7 +1668,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-dan1eltheman1el.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-darriousliu",
@@ -1682,7 +1682,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-darriousliu.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-dddevid",
@@ -1696,7 +1696,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-dddevid.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-decryptu",
@@ -1710,7 +1710,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-decryptu.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-breeze-project-org",
@@ -1724,7 +1724,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-breeze-project-org.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-djangocustard225",
@@ -1738,7 +1738,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-djangocustard225.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-doen1el",
@@ -1746,13 +1746,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-doen1el.json",
       "apps": 1,
-      "entries": 2,
+      "entries": 3,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-doen1el.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-donbytyqi",
@@ -1766,7 +1766,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-donbytyqi.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-donutware",
@@ -1780,7 +1780,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-donutware.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-doraemoe",
@@ -1794,7 +1794,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-doraemoe.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-driftywinds",
@@ -1808,7 +1808,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-driftywinds.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-duell10111",
@@ -1822,7 +1822,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-duell10111.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-duke486",
@@ -1836,7 +1836,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-duke486.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-dupitydumb",
@@ -1844,13 +1844,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-dupitydumb.json",
       "apps": 1,
-      "entries": 1,
+      "entries": 2,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-dupitydumb.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-edualexxis",
@@ -1864,7 +1864,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-edualexxis.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-ehpanda-team",
@@ -1878,7 +1878,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-ehpanda-team.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-eiffelbeef",
@@ -1892,7 +1892,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-eiffelbeef.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-ekomlenovic",
@@ -1906,7 +1906,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-ekomlenovic.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-coolstar",
@@ -1920,7 +1920,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-coolstar.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-eltavine",
@@ -1934,7 +1934,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-eltavine.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-elymsyr",
@@ -1948,7 +1948,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-elymsyr.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-enmity-mod",
@@ -1962,7 +1962,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-enmity-mod.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-yabdelsa2862-lab",
@@ -1976,7 +1976,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-yabdelsa2862-lab.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-envermeister",
@@ -1990,7 +1990,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-envermeister.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-ephone-ios",
@@ -1998,13 +1998,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-ephone-ios.json",
       "apps": 1,
-      "entries": 3,
+      "entries": 4,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-ephone-ios.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-epxiaohua",
@@ -2018,7 +2018,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-epxiaohua.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-ernani1234",
@@ -2032,7 +2032,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-ernani1234.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-eslzzyl",
@@ -2046,7 +2046,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-eslzzyl.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-everettjf",
@@ -2060,7 +2060,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-everettjf.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-exptechtw",
@@ -2074,7 +2074,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-exptechtw.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-paperback-ios",
@@ -2088,7 +2088,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-paperback-ios.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-faroukbmiled",
@@ -2102,7 +2102,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-faroukbmiled.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-ferrite-ios",
@@ -2116,7 +2116,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-ferrite-ios.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-flectar",
@@ -2130,7 +2130,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-flectar.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-forwardemail",
@@ -2138,13 +2138,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-forwardemail.json",
       "apps": 1,
-      "entries": 1,
+      "entries": 2,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-forwardemail.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-friesi23",
@@ -2158,7 +2158,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-friesi23.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-frizzlem",
@@ -2172,7 +2172,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-frizzlem.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-frs0n",
@@ -2186,7 +2186,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-frs0n.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-fspecii",
@@ -2200,7 +2200,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-fspecii.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-funnycups",
@@ -2214,7 +2214,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-funnycups.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-g-ray",
@@ -2228,7 +2228,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-g-ray.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-g8row",
@@ -2242,7 +2242,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-g8row.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-garfiec",
@@ -2250,13 +2250,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-garfiec.json",
       "apps": 1,
-      "entries": 1,
+      "entries": 2,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-garfiec.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-geode-sdk",
@@ -2270,7 +2270,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-geode-sdk.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-getlantern",
@@ -2284,7 +2284,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-getlantern.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-getzemani63",
@@ -2298,7 +2298,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-getzemani63.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-ghl3m0n",
@@ -2312,7 +2312,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-ghl3m0n.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-gigaionllc",
@@ -2326,7 +2326,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-gigaionllc.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-goduni",
@@ -2340,7 +2340,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-goduni.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-thenightmancodeth",
@@ -2354,7 +2354,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-thenightmancodeth.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-gopeedlab",
@@ -2362,13 +2362,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-gopeedlab.json",
       "apps": 1,
-      "entries": 1,
+      "entries": 2,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-gopeedlab.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-gorlev",
@@ -2382,7 +2382,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-gorlev.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-guardianproject",
@@ -2396,7 +2396,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-guardianproject.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-gyc-12",
@@ -2410,7 +2410,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-gyc-12.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-hajisensai",
@@ -2424,7 +2424,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-hajisensai.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-haxi0",
@@ -2438,7 +2438,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-haxi0.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-hrydgard",
@@ -2452,7 +2452,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-hrydgard.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-herbrine8403",
@@ -2466,7 +2466,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-herbrine8403.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-maanya145",
@@ -2480,7 +2480,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-maanya145.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-hseons",
@@ -2494,7 +2494,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-hseons.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-huacnlee",
@@ -2508,7 +2508,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-huacnlee.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-huami1314",
@@ -2522,7 +2522,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-huami1314.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-huamurui",
@@ -2536,7 +2536,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-huamurui.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-hugeblack",
@@ -2550,7 +2550,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-hugeblack.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-nearframe",
@@ -2564,7 +2564,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-nearframe.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-iam567",
@@ -2578,7 +2578,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-iam567.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-ilyasaftr",
@@ -2592,7 +2592,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-ilyasaftr.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-impin2rex",
@@ -2600,13 +2600,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-impin2rex.json",
       "apps": 1,
-      "entries": 1,
+      "entries": 2,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-impin2rex.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-imxieyi",
@@ -2620,7 +2620,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-imxieyi.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-inds-team",
@@ -2634,7 +2634,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-inds-team.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-infinityf4p",
@@ -2648,7 +2648,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-infinityf4p.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-inokoru",
@@ -2662,7 +2662,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-inokoru.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-intraducine",
@@ -2676,7 +2676,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-intraducine.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-inukaasith",
@@ -2690,7 +2690,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-inukaasith.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-ishtiaq156",
@@ -2704,7 +2704,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-ishtiaq156.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-itzzace",
@@ -2718,7 +2718,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-itzzace.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-j0shua-syson",
@@ -2732,7 +2732,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-j0shua-syson.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-jackharvest",
@@ -2746,7 +2746,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-jackharvest.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-jailbreakdotparty",
@@ -2760,7 +2760,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-jailbreakdotparty.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-jaromiru",
@@ -2774,7 +2774,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-jaromiru.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-jellify-music",
@@ -2788,7 +2788,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-jellify-music.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-jellybookorg",
@@ -2802,7 +2802,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-jellybookorg.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-jerkgram",
@@ -2810,13 +2810,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-jerkgram.json",
       "apps": 1,
-      "entries": 1,
+      "entries": 2,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-jerkgram.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-jonzey231",
@@ -2830,7 +2830,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-jonzey231.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-jotalac",
@@ -2844,7 +2844,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-jotalac.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-juananzzz",
@@ -2852,13 +2852,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-juananzzz.json",
       "apps": 1,
-      "entries": 1,
+      "entries": 2,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-juananzzz.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-june6699",
@@ -2872,21 +2872,21 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-june6699.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-juniexd",
       "name": "JunieXD",
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-juniexd.json",
-      "apps": 1,
-      "entries": 3,
+      "apps": 2,
+      "entries": 4,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-juniexd.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-justlookatnow",
@@ -2900,7 +2900,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-justlookatnow.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-justshivv",
@@ -2914,7 +2914,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-justshivv.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-jxxghp",
@@ -2922,13 +2922,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-jxxghp.json",
       "apps": 1,
-      "entries": 2,
+      "entries": 3,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-jxxghp.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-kaic5504",
@@ -2942,7 +2942,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-kaic5504.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-kellyvv",
@@ -2956,7 +2956,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-kellyvv.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-khanhduytran0",
@@ -2970,7 +2970,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-khanhduytran0.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-khcrysalis",
@@ -2984,7 +2984,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-khcrysalis.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-kianuni",
@@ -2998,7 +2998,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-kianuni.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-lo-cafe",
@@ -3012,7 +3012,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-lo-cafe.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-kitshn-app",
@@ -3026,7 +3026,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-kitshn-app.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-knikt",
@@ -3034,13 +3034,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-knikt.json",
       "apps": 1,
-      "entries": 7,
+      "entries": 8,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-knikt.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-kolbicz",
@@ -3054,7 +3054,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-kolbicz.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-kolbyml",
@@ -3068,7 +3068,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-kolbyml.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-kosthi",
@@ -3090,13 +3090,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-kototoro-app.json",
       "apps": 1,
-      "entries": 2,
+      "entries": 3,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-kototoro-app.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-krmanik",
@@ -3110,7 +3110,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-krmanik.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-kulikov0",
@@ -3124,7 +3124,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-kulikov0.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-kuroyukihime0",
@@ -3138,21 +3138,21 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-kuroyukihime0.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-kuscholar",
       "name": "kuscholar",
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-kuscholar.json",
-      "apps": 1,
-      "entries": 1,
+      "apps": 2,
+      "entries": 2,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-kuscholar.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-kyosee",
@@ -3160,13 +3160,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-kyosee.json",
       "apps": 1,
-      "entries": 1,
+      "entries": 2,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-kyosee.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-gimgyumin",
@@ -3180,7 +3180,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-gimgyumin.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-l1xu4n",
@@ -3194,7 +3194,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-l1xu4n.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-lakr233",
@@ -3208,7 +3208,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-lakr233.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-lcmovie",
@@ -3222,7 +3222,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-lcmovie.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-leminlimez",
@@ -3236,7 +3236,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-leminlimez.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-qnblackcat",
@@ -3250,7 +3250,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-qnblackcat.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-leviidev",
@@ -3264,7 +3264,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-leviidev.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-licpp",
@@ -3278,7 +3278,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-licpp.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-lightnovelshelf",
@@ -3292,7 +3292,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-lightnovelshelf.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-liji32",
@@ -3306,7 +3306,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-liji32.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-lingyan000",
@@ -3320,7 +3320,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-lingyan000.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-linkpass888",
@@ -3334,7 +3334,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-linkpass888.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-linkzenic",
@@ -3348,7 +3348,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-linkzenic.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-linroid",
@@ -3362,7 +3362,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-linroid.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-litchie",
@@ -3376,7 +3376,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-litchie.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-liuchuancong",
@@ -3390,7 +3390,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-liuchuancong.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-liuliuya2333",
@@ -3404,7 +3404,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-liuliuya2333.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-livecontainer",
@@ -3418,7 +3418,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-livecontainer.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-lnbits",
@@ -3432,7 +3432,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-lnbits.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-lollipopkit",
@@ -3446,7 +3446,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-lollipopkit.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-loriage",
@@ -3460,7 +3460,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-loriage.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-lotusprey",
@@ -3468,13 +3468,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-lotusprey.json",
       "apps": 1,
-      "entries": 1,
+      "entries": 2,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-lotusprey.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-lovegaoshi",
@@ -3488,7 +3488,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-lovegaoshi.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-lpfoj",
@@ -3502,7 +3502,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-lpfoj.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-lyskouski",
@@ -3516,7 +3516,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-lyskouski.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-m3ue",
@@ -3530,7 +3530,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-m3ue.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-mac-xk",
@@ -3544,7 +3544,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-mac-xk.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-madeye",
@@ -3558,7 +3558,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-madeye.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-mak5er",
@@ -3572,7 +3572,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-mak5er.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-makrsas",
@@ -3586,7 +3586,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-makrsas.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-manic-emu",
@@ -3594,13 +3594,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-manic-emu.json",
       "apps": 1,
-      "entries": 1,
+      "entries": 2,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-manic-emu.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-maftymanicemu",
@@ -3614,7 +3614,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-maftymanicemu.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-marcowindt",
@@ -3628,7 +3628,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-marcowindt.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-margbug01",
@@ -3636,13 +3636,27 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-margbug01.json",
       "apps": 1,
-      "entries": 5,
+      "entries": 6,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-margbug01.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
+    },
+    {
+      "slug": "github-maskarauder",
+      "name": "maskarauder",
+      "kind": "developer",
+      "url": "https://ipa-sources.aadityajain.dev/sources/github-maskarauder.json",
+      "apps": 1,
+      "entries": 1,
+      "unverified": 0,
+      "trust": "verified",
+      "trustReason": "The developer's own GitHub releases.",
+      "cautionReason": null,
+      "icon": "icons/github-maskarauder.png",
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-mateo-m",
@@ -3650,13 +3664,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-mateo-m.json",
       "apps": 1,
-      "entries": 1,
+      "entries": 2,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-mateo-m.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-matteofx1",
@@ -3670,7 +3684,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-matteofx1.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-matthw-labs",
@@ -3678,13 +3692,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-matthw-labs.json",
       "apps": 1,
-      "entries": 2,
+      "entries": 3,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-matthw-labs.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-maxrave-dev",
@@ -3698,7 +3712,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-maxrave-dev.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-mcdfsteve",
@@ -3712,7 +3726,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-mcdfsteve.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-mchinamd57764",
@@ -3726,7 +3740,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-mchinamd57764.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-mcxen",
@@ -3740,7 +3754,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-mcxen.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-mengangs",
@@ -3754,7 +3768,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-mengangs.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-metrolistgroup",
@@ -3768,7 +3782,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-metrolistgroup.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-michael-128",
@@ -3782,7 +3796,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-michael-128.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-micyou-dev",
@@ -3796,7 +3810,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-micyou-dev.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-mikevillarroel",
@@ -3810,7 +3824,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-mikevillarroel.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-milkfeng",
@@ -3824,7 +3838,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-milkfeng.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-minh-ton",
@@ -3838,7 +3852,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-minh-ton.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-mirarr-app",
@@ -3852,7 +3866,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-mirarr-app.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-missuo",
@@ -3866,7 +3880,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-missuo.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-miwr",
@@ -3880,7 +3894,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-miwr.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-moezakura",
@@ -3894,7 +3908,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-moezakura.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-moliango",
@@ -3908,7 +3922,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-moliango.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-mona-hrt",
@@ -3922,7 +3936,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-mona-hrt.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-monal-im",
@@ -3936,7 +3950,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-monal-im.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-mongoosemonke504",
@@ -3950,7 +3964,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-mongoosemonke504.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-moonfin-client",
@@ -3964,7 +3978,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-moonfin-client.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-mxhm11cr",
@@ -3978,7 +3992,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-mxhm11cr.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-my-name-is-alan",
@@ -3992,7 +4006,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-my-name-is-alan.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-mynamesemurray",
@@ -4006,7 +4020,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-mynamesemurray.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-n3d1117",
@@ -4020,7 +4034,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-n3d1117.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-nab138",
@@ -4034,7 +4048,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-nab138.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-naivg",
@@ -4048,7 +4062,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-naivg.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-nathanatgit",
@@ -4062,7 +4076,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-nathanatgit.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-nathanialf",
@@ -4076,7 +4090,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-nathanialf.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-ndgthuan",
@@ -4090,7 +4104,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-ndgthuan.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-nekohasekai",
@@ -4104,7 +4118,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-nekohasekai.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-neoarz",
@@ -4118,7 +4132,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-neoarz.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-neofreebird",
@@ -4132,7 +4146,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-neofreebird.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-neuralnomadsai",
@@ -4146,7 +4160,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-neuralnomadsai.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-nightcodex7",
@@ -4160,7 +4174,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-nightcodex7.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-nihildigit",
@@ -4174,7 +4188,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-nihildigit.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-nikita-sud",
@@ -4188,7 +4202,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-nikita-sud.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-nspire-emus",
@@ -4202,7 +4216,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-nspire-emus.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-nuviomedia",
@@ -4216,7 +4230,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-nuviomedia.png",
-      "lastRead": "2026-12-31"
+      "lastRead": null
     },
     {
       "slug": "github-nyasami",
@@ -4230,7 +4244,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-nyasami.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-oatmealdome",
@@ -4244,7 +4258,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-oatmealdome.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-obbyworld",
@@ -4258,7 +4272,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-obbyworld.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-octonezd",
@@ -4272,7 +4286,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-octonezd.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-odyssey-team",
@@ -4286,7 +4300,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-odyssey-team.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-off-grid-ai",
@@ -4300,7 +4314,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-off-grid-ai.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-oneamendez",
@@ -4314,7 +4328,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-oneamendez.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-onekb",
@@ -4328,7 +4342,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-onekb.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-onionbrowser",
@@ -4342,7 +4356,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-onionbrowser.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-ooiua",
@@ -4356,7 +4370,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-ooiua.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-opa334",
@@ -4370,7 +4384,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-opa334.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-open-ani",
@@ -4384,7 +4398,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-open-ani.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-openanimeflow",
@@ -4398,7 +4412,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-openanimeflow.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-opend2k",
@@ -4412,7 +4426,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-opend2k.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-openstrap",
@@ -4426,7 +4440,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-openstrap.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-optimalabsistem",
@@ -4440,7 +4454,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-optimalabsistem.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-ossappscollective",
@@ -4454,7 +4468,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-ossappscollective.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-utmapp",
@@ -4468,7 +4482,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-utmapp.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-owngoal-dev",
@@ -4482,7 +4496,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-owngoal-dev.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-pepotechyt",
@@ -4496,7 +4510,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-pepotechyt.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-peteroooooooo",
@@ -4510,7 +4524,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-peteroooooooo.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-picguard",
@@ -4524,7 +4538,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-picguard.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-ping-2o",
@@ -4538,7 +4552,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-ping-2o.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-pixes-app",
@@ -4552,7 +4566,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-pixes-app.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-playportdev",
@@ -4566,7 +4580,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-playportdev.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-pojavlauncherteam",
@@ -4580,7 +4594,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-pojavlauncherteam.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-pookjw",
@@ -4594,7 +4608,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-pookjw.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-poppingmoon",
@@ -4608,7 +4622,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-poppingmoon.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-pounat",
@@ -4622,7 +4636,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-pounat.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-ppy",
@@ -4630,13 +4644,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-ppy.json",
       "apps": 1,
-      "entries": 1,
+      "entries": 2,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-ppy.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-predidit",
@@ -4650,7 +4664,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-predidit.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-project-holon",
@@ -4658,13 +4672,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-project-holon.json",
       "apps": 1,
-      "entries": 1,
+      "entries": 2,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-project-holon.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-project-robius",
@@ -4678,7 +4692,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-project-robius.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-provenance-emu",
@@ -4686,13 +4700,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-provenance-emu.json",
       "apps": 4,
-      "entries": 11,
+      "entries": 12,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-provenance-emu.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-joematt",
@@ -4700,13 +4714,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-joematt.json",
       "apps": 1,
-      "entries": 4,
+      "entries": 5,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-joematt.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-pwn20wndstuff",
@@ -4720,7 +4734,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-pwn20wndstuff.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-pwnapplehat",
@@ -4734,21 +4748,21 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-pwnapplehat.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-pxx917144686",
       "name": "pxx917144686",
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-pxx917144686.json",
-      "apps": 2,
+      "apps": 1,
       "entries": 4,
-      "unverified": 1,
+      "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-pxx917144686.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-ramazankara",
@@ -4756,13 +4770,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-ramazankara.json",
       "apps": 1,
-      "entries": 4,
+      "entries": 5,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-ramazankara.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-level3tjg",
@@ -4776,7 +4790,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-level3tjg.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-resistanceto",
@@ -4790,7 +4804,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-resistanceto.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-rhine-music-database",
@@ -4804,7 +4818,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-rhine-music-database.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-altstoreio",
@@ -4818,7 +4832,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-altstoreio.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-rocketchat",
@@ -4832,7 +4846,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-rocketchat.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-rone89",
@@ -4846,7 +4860,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-rone89.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-rrroyal",
@@ -4860,7 +4874,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-rrroyal.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-rusty4444",
@@ -4874,7 +4888,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-rusty4444.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-burritosoftware",
@@ -4888,7 +4902,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-burritosoftware.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-ryanbr",
@@ -4902,7 +4916,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-ryanbr.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-ryanyuuki",
@@ -4916,7 +4930,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-ryanyuuki.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-saber-notes",
@@ -4930,7 +4944,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-saber-notes.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-sag333ar",
@@ -4944,7 +4958,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-sag333ar.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-spknetwork",
@@ -4958,7 +4972,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-spknetwork.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-saksham2001",
@@ -4972,7 +4986,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-saksham2001.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-claration",
@@ -4986,7 +5000,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-claration.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-sciencelabwork",
@@ -5000,7 +5014,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-sciencelabwork.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-seanhowarthdev",
@@ -5014,7 +5028,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-seanhowarthdev.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-session-foundation",
@@ -5028,7 +5042,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-session-foundation.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-shazanzaidii",
@@ -5042,7 +5056,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-shazanzaidii.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-shplash",
@@ -5056,7 +5070,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-shplash.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-sidestore",
@@ -5070,7 +5084,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-sidestore.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-silentprovider423",
@@ -5084,7 +5098,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-silentprovider423.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-simonoppowa",
@@ -5098,7 +5112,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-simonoppowa.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-singleton-altman",
@@ -5112,7 +5126,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-singleton-altman.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-aidoku",
@@ -5126,7 +5140,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-aidoku.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-sle2p",
@@ -5140,7 +5154,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-sle2p.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-notrifty1",
@@ -5154,7 +5168,7 @@
       "trustReason": "Personal re-host of other developers' paid games (repo riftysrepo, now rifty600); not the developer's own releases.",
       "cautionReason": null,
       "icon": "icons/github-notrifty1.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-snozxyx",
@@ -5168,7 +5182,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-snozxyx.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-sobranie2406",
@@ -5182,7 +5196,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-sobranie2406.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-songloft-org",
@@ -5196,7 +5210,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-songloft-org.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-speedyfriend433",
@@ -5210,7 +5224,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-speedyfriend433.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-spyou",
@@ -5224,7 +5238,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-spyou.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-squairdev",
@@ -5238,7 +5252,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-squairdev.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-ssttkkl",
@@ -5252,7 +5266,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-ssttkkl.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-starfallan",
@@ -5266,7 +5280,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-starfallan.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-stikdebug",
@@ -5280,7 +5294,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-stikdebug.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-stikemu",
@@ -5294,7 +5308,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-stikemu.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-stossy11",
@@ -5308,7 +5322,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-stossy11.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-stossycord",
@@ -5322,7 +5336,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-stossycord.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-streamerapp",
@@ -5336,7 +5350,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-streamerapp.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-streamyfin",
@@ -5350,7 +5364,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-streamyfin.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-sun-jiao",
@@ -5364,7 +5378,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-sun-jiao.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-suversal",
@@ -5378,7 +5392,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-suversal.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-suwayomi",
@@ -5392,7 +5406,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-suwayomi.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-svanichkin",
@@ -5400,13 +5414,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-svanichkin.json",
       "apps": 1,
-      "entries": 1,
+      "entries": 2,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-svanichkin.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-swiftymedia",
@@ -5420,7 +5434,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-swiftymedia.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-swipt-automation",
@@ -5434,7 +5448,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-swipt-automation.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-swisslite",
@@ -5448,7 +5462,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-swisslite.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-t-pau",
@@ -5462,7 +5476,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-t-pau.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-tarblefr",
@@ -5476,7 +5490,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-tarblefr.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-tareqameer",
@@ -5490,7 +5504,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-tareqameer.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-team-spotube",
@@ -5504,7 +5518,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-team-spotube.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-techguy541",
@@ -5518,7 +5532,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-techguy541.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-termix-ssh",
@@ -5532,7 +5546,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-termix-ssh.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-termoso",
@@ -5546,7 +5560,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-termoso.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-tfourj",
@@ -5560,7 +5574,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-tfourj.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-tg-twilight",
@@ -5574,7 +5588,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-tg-twilight.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-thebaselab",
@@ -5588,7 +5602,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-thebaselab.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-theoden8",
@@ -5602,7 +5616,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-theoden8.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-ish-app",
@@ -5616,7 +5630,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-ish-app.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-thevolecitor",
@@ -5630,7 +5644,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-thevolecitor.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-thunder-app",
@@ -5644,7 +5658,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-thunder-app.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-timi2506",
@@ -5658,7 +5672,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-timi2506.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-tmaume",
@@ -5672,7 +5686,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-tmaume.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-tnt-likely",
@@ -5686,7 +5700,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-tnt-likely.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-toamdou",
@@ -5700,7 +5714,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-toamdou.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-tomorrowx6",
@@ -5708,13 +5722,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-tomorrowx6.json",
       "apps": 1,
-      "entries": 4,
+      "entries": 5,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-tomorrowx6.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-twilitrealm",
@@ -5728,7 +5742,21 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-twilitrealm.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
+    },
+    {
+      "slug": "github-un1dea",
+      "name": "un1dea",
+      "kind": "developer",
+      "url": "https://ipa-sources.aadityajain.dev/sources/github-un1dea.json",
+      "apps": 1,
+      "entries": 1,
+      "unverified": 0,
+      "trust": "verified",
+      "trustReason": "The developer's own GitHub releases.",
+      "cautionReason": null,
+      "icon": "icons/github-un1dea.jpg",
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-0xjohnnydev",
@@ -5742,7 +5770,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-0xjohnnydev.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-sonphantrung",
@@ -5756,7 +5784,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-sonphantrung.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-varunsalian",
@@ -5770,7 +5798,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-varunsalian.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-vcmi",
@@ -5778,13 +5806,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-vcmi.json",
       "apps": 2,
-      "entries": 2,
+      "entries": 3,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-vcmi.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-verback2308",
@@ -5798,21 +5826,21 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-verback2308.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-viktor-svirsky",
-      "name": "viktor-svirsky",
+      "name": "Viktor Svirsky",
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-viktor-svirsky.json",
       "apps": 1,
-      "entries": 1,
+      "entries": 2,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-viktor-svirsky.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-vito0912",
@@ -5826,7 +5854,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-vito0912.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-vortxtv",
@@ -5840,7 +5868,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-vortxtv.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-vrcm-team",
@@ -5854,7 +5882,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-vrcm-team.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-weiran",
@@ -5868,7 +5896,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-weiran.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-wh0ba",
@@ -5882,7 +5910,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-wh0ba.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-willfaust",
@@ -5896,7 +5924,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-willfaust.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-winters27",
@@ -5910,7 +5938,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-winters27.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-wm0104",
@@ -5924,7 +5952,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-wm0104.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-wow-caicai",
@@ -5938,7 +5966,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-wow-caicai.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-wsvn53",
@@ -5952,7 +5980,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-wsvn53.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-wszqkzqk",
@@ -5966,7 +5994,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-wszqkzqk.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-xenios-jp",
@@ -5980,7 +6008,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-xenios-jp.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-xiaodou0416",
@@ -5994,7 +6022,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-xiaodou0416.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-xiaoguan521",
@@ -6008,7 +6036,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-xiaoguan521.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-xiaosu19",
@@ -6022,7 +6050,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-xiaosu19.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-xibrox",
@@ -6036,7 +6064,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-xibrox.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-xitrix",
@@ -6050,7 +6078,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-xitrix.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-xmiguel911x",
@@ -6064,7 +6092,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-xmiguel911x.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-xmz28",
@@ -6072,13 +6100,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-xmz28.json",
       "apps": 1,
-      "entries": 3,
+      "entries": 4,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-xmz28.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-yangjiiii",
@@ -6092,7 +6120,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-yangjiiii.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-yangokok886",
@@ -6106,7 +6134,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-yangokok886.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-yattee",
@@ -6120,21 +6148,21 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-yattee.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-yoroin",
       "name": "Yoroin",
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-yoroin.json",
-      "apps": 1,
-      "entries": 2,
+      "apps": 2,
+      "entries": 3,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-yoroin.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-yoshisuga",
@@ -6148,7 +6176,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-yoshisuga.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-youshen2",
@@ -6162,7 +6190,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-youshen2.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-yuandevteam",
@@ -6170,13 +6198,13 @@
       "kind": "developer",
       "url": "https://ipa-sources.aadityajain.dev/sources/github-yuandevteam.json",
       "apps": 1,
-      "entries": 1,
+      "entries": 2,
       "unverified": 0,
       "trust": "verified",
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-yuandevteam.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-yukh975",
@@ -6190,7 +6218,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-yukh975.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-yuroyami",
@@ -6204,7 +6232,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-yuroyami.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-mornyeapp",
@@ -6232,7 +6260,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-zhosix.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-zhou-shilin",
@@ -6246,7 +6274,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-zhou-shilin.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-zxfccmm4",
@@ -6260,7 +6288,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-zxfccmm4.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-zxsos",
@@ -6274,7 +6302,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-zxsos.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-zydeco",
@@ -6288,7 +6316,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-zydeco.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-zzanehip",
@@ -6302,7 +6330,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-zzanehip.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "github-sngxpro3",
@@ -6316,7 +6344,7 @@
       "trustReason": "The developer's own GitHub releases.",
       "cautionReason": null,
       "icon": "icons/github-sngxpro3.jpg",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     },
     {
       "slug": "unclassified",
@@ -6324,13 +6352,13 @@
       "kind": "mixed",
       "url": "https://ipa-sources.aadityajain.dev/sources/unclassified.json",
       "apps": 38,
-      "entries": 70,
+      "entries": 72,
       "unverified": 8,
       "trust": "unverified",
       "trustReason": "Entries no known Source claims; where they come from is not reviewed.",
       "cautionReason": null,
       "icon": "icons/unclassified.png",
-      "lastRead": "2026-12-31"
+      "lastRead": "2027-01-01"
     }
   ]
 }

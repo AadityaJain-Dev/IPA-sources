@@ -14,12 +14,12 @@
   "news": [],
   "apps": [
     {
-      "name": "Discord (Astral 0.89.0)",
+      "name": "Discord (Astral 0.96.3)",
       "bundleIdentifier": "com.hammerandchisel.discord",
       "bundleID": "com.hammerandchisel.discord",
       "developerName": "astral-app",
       "subtitle": "Tweaks: astral",
-      "localizedDescription": "• Tweaks: AstralGroups, astral\n• Bundle ID: com.hammerandchisel.discord\n• iOS 18.0 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAstral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the top of the Settings page. The slim build omits React Native and Hermes, so use the full build if Discord disables the native client.",
+      "localizedDescription": "• Tweaks: AstralGroups, astral\n• Bundle ID: com.hammerandchisel.discord\n• iOS 18.0 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAstral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the top of the Settings page. The slim build omits React Native and Hermes, so use the full build if Discord disables the native client.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.hammerandchisel.discord.png",
       "icon": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.hammerandchisel.discord.png",
       "tintColor": "5662f6",
@@ -44,13 +44,22 @@
       ],
       "versions": [
         {
+          "version": "361.0_0.96.3",
+          "buildVersion": "128765.20270101081824",
+          "date": "2027-01-01",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.96.3/astral-0.96.3.ipa",
+          "size": 110826752,
+          "minOSVersion": "18.0",
+          "localizedDescription": "• Tweaks: AstralGroups, astral\n• Bundle ID: com.hammerandchisel.discord\n• iOS 18.0 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAstral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the…"
+        },
+        {
           "version": "361.0_0.89.0",
           "buildVersion": "128741.20261231063956",
           "date": "2026-12-31",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.89.0/astral-0.89.0.ipa",
-          "size": 110401088,
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.89.0/astral-0.89.0-slim.ipa",
+          "size": 84023870,
           "minOSVersion": "18.0",
-          "localizedDescription": "• Tweaks: AstralGroups, astral\n• Bundle ID: com.hammerandchisel.discord\n• iOS 18.0 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAstral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the…"
+          "localizedDescription": "• Tweaks: AstralGroups, astral\n• Bundle ID: com.hammerandchisel.discord\n• iOS 18.0 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAstral is a native client mod for Discord that adds sandboxed Lua plugins, themes, icon packs and emoji packs rendered with Discord's own…"
         },
         {
           "version": "361.0_0.83.1",
@@ -71,13 +80,13 @@
           "localizedDescription": "• Tweaks: AstralGroups, astral\n• Bundle ID: com.hammerandchisel.discord\n• iOS 18.0 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAstral is a native client mod for Discord that adds sandboxed Lua plugins, themes, icon packs and emoji packs rendered with Discord's own…"
         }
       ],
-      "version": "361.0_0.89.0",
-      "versionDate": "2026-12-31",
+      "version": "361.0_0.96.3",
+      "versionDate": "2027-01-01",
       "versionDescription": "• Tweaks: AstralGroups, astral\n• Bundle ID: com.hammerandchisel.discord\n• iOS 18.0 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAstral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the…",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.89.0/astral-0.89.0.ipa",
-      "size": 110401088,
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.96.3/astral-0.96.3.ipa",
+      "size": 110826752,
       "minOSVersion": "18.0",
-      "fullDate": "20261231000000",
+      "fullDate": "20270101000000",
       "type": 1
     }
   ]

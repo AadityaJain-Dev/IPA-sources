@@ -18,7 +18,7 @@
       "bundleID": "com.aura.goldian",
       "developerName": "adrbn",
       "subtitle": "Aura is a music player for your own Navidrome or Subsonic server, with synced lyrics and offline downloads for listening without a connection.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.aura.goldian\n• iOS 18.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAura is a music player for your own Navidrome or Subsonic server, with synced lyrics and offline downloads for listening without a connection.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.aura.goldian\n• iOS 18.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAura is a music player for your own Navidrome or Subsonic server, with synced lyrics and offline downloads for listening without a connection.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/adrbn/aura/2e8ca14f69209fa1ed126b787ab9a7d08b1934c4/docs/assets/icon.png",
       "icon": "https://raw.githubusercontent.com/adrbn/aura/2e8ca14f69209fa1ed126b787ab9a7d08b1934c4/docs/assets/icon.png",
       "tintColor": "ff2d55",

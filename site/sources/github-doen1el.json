@@ -19,7 +19,7 @@
       "bundleID": "de.doen1el.calibrewebcompanion.app",
       "developerName": "doen1el",
       "subtitle": "Calibre Web Companion lets you browse and download books from Calibre-Web, Calibre, or OPDS servers, then send them straight to your e-reader.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: de.doen1el.calibrewebcompanion.app\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalibre Web Companion lets you browse and download books from Calibre-Web, Calibre, or OPDS servers, then send them straight to your e-reader.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: de.doen1el.calibrewebcompanion.app\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalibre Web Companion lets you browse and download books from Calibre-Web, Calibre, or OPDS servers, then send them straight to your e-reader.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/doen1el/calibre-web-companion/d3df59741ddbe197cf3a4517eb8fca77bc3244a3/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
       "icon": "https://raw.githubusercontent.com/doen1el/calibre-web-companion/d3df59741ddbe197cf3a4517eb8fca77bc3244a3/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
       "tintColor": "889d4c",
@@ -42,6 +42,15 @@
       ],
       "versions": [
         {
+          "version": "2.3.19",
+          "buildVersion": "653",
+          "date": "2027-01-01",
+          "downloadURL": "https://github.com/doen1el/calibre-web-companion/releases/download/v2.3.19/calibre_web_companion_unsigned.ipa",
+          "size": 17964933,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: de.doen1el.calibrewebcompanion.app\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalibre Web Companion lets you browse and download books from Calibre-Web, Calibre, or OPDS servers, then send them straight to your e-reader."
+        },
+        {
           "version": "2.3.18",
           "buildVersion": "643",
           "date": "2026-12-29",
@@ -60,13 +69,13 @@
           "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: de.doen1el.calibrewebcompanion.app\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalibre Web Companion lets you browse and download books from Calibre-Web, Calibre, or OPDS servers, then send them straight to your e-reader."
         }
       ],
-      "version": "2.3.18",
-      "versionDate": "2026-12-29",
+      "version": "2.3.19",
+      "versionDate": "2027-01-01",
       "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: de.doen1el.calibrewebcompanion.app\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCalibre Web Companion lets you browse and download books from Calibre-Web, Calibre, or OPDS servers, then send them straight to your e-reader.",
-      "downloadURL": "https://github.com/doen1el/calibre-web-companion/releases/download/v2.3.18/calibre_web_companion_unsigned.ipa",
-      "size": 17946170,
+      "downloadURL": "https://github.com/doen1el/calibre-web-companion/releases/download/v2.3.19/calibre_web_companion_unsigned.ipa",
+      "size": 17964933,
       "minOSVersion": "15.0",
-      "fullDate": "20261229000000",
+      "fullDate": "20270101000000",
       "type": 1
     }
   ]

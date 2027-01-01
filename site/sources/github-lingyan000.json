@@ -18,7 +18,7 @@
       "bundleID": "com.github.lingyan000.fluxdo",
       "developerName": "Lingyan000",
       "subtitle": "FluxDO is a third-party client for the Linux.do forum, with the interface mainly in Chinese.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.github.lingyan000.fluxdo\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFluxDO is a third-party client for the Linux.do forum, with the interface mainly in Chinese.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.github.lingyan000.fluxdo\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFluxDO is a third-party client for the Linux.do forum, with the interface mainly in Chinese.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/Lingyan000/fluxdo/a8bfb85d4fe5ab5bb851e9f982a96ed40cfa3a27/ios/Runner/Assets.xcassets/ModernIcon.appiconset/ModernIcon-Light-1024x1024.png",
       "icon": "https://raw.githubusercontent.com/Lingyan000/fluxdo/a8bfb85d4fe5ab5bb851e9f982a96ed40cfa3a27/ios/Runner/Assets.xcassets/ModernIcon.appiconset/ModernIcon-Light-1024x1024.png",
       "tintColor": "c68902",

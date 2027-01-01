@@ -18,7 +18,7 @@
       "bundleID": "com.makr.orchard",
       "developerName": "MakrSas",
       "subtitle": "Orchard runs a real arm64 macOS Ventura virtual machine on your iPhone using Apple's own boot chain, with graphics drawn through Metal. It needs…",
-      "localizedDescription": "• Tweaks: libqemu-aarch64-softmmu\n• Bundle ID: com.makr.orchard\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOrchard runs a real arm64 macOS Ventura virtual machine on your iPhone using Apple's own boot chain, with graphics drawn through Metal. It needs JIT, a signing tool that adds the increased memory limit, and a macOS VM you create yourself. Expect it to be slow, with light scenes reaching 30 to 40 fps at best.",
+      "localizedDescription": "• Tweaks: libqemu-aarch64-softmmu\n• Bundle ID: com.makr.orchard\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOrchard runs a real arm64 macOS Ventura virtual machine on your iPhone using Apple's own boot chain, with graphics drawn through Metal. It needs JIT, a signing tool that adds the increased memory limit, and a macOS VM you create yourself. Expect it to be slow, with light scenes reaching 30 to 40 fps at best.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orchard/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orchard/icon.webp",
       "tintColor": "dc7334",

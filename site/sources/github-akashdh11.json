@@ -18,11 +18,20 @@
       "bundleID": "dev.akash.skystream",
       "developerName": "akashdh11",
       "subtitle": "SkyStream is a media player that streams from extensions you install yourself, and it ships with no sources, so you add your own before anything…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: dev.akash.skystream\n• iOS 15.6 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSkyStream is a media player that streams from extensions you install yourself, and it ships with no sources, so you add your own before anything plays.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: dev.akash.skystream\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSkyStream is a media player that streams from extensions you install yourself, and it ships with no sources, so you add your own before anything plays.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/akashdh11/skystream/f5523ae07d729b579be30976df8783a0b98c4559/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
       "icon": "https://raw.githubusercontent.com/akashdh11/skystream/f5523ae07d729b579be30976df8783a0b98c4559/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
       "tintColor": "0b0735",
       "versions": [
+        {
+          "version": "3.0.0",
+          "buildVersion": "3.0.0",
+          "date": "2027-01-01",
+          "downloadURL": "https://github.com/akashdh11/skystream/releases/download/v3.0.0/skystream-ios-unsigned-v3.0.0.ipa",
+          "size": 95792104,
+          "minOSVersion": "18.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: dev.akash.skystream\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSkyStream is a media player that streams from extensions you install yourself, and it ships with no sources, so you add your own before anything…"
+        },
         {
           "version": "2.9.0",
           "buildVersion": "2.9.0",
@@ -33,13 +42,13 @@
           "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: dev.akash.skystream\n• iOS 15.6 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSkyStream is a media player that streams from extensions you install yourself, and it ships with no sources, so you add your own before anything…"
         }
       ],
-      "version": "2.9.0",
-      "versionDate": "2026-10-17",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: dev.akash.skystream\n• iOS 15.6 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSkyStream is a media player that streams from extensions you install yourself, and it ships with no sources, so you add your own before anything…",
-      "downloadURL": "https://github.com/akashdh11/skystream/releases/download/v2.9.0/skystream-ios-unsigned-v2.9.0.ipa",
-      "size": 75949734,
-      "minOSVersion": "15.6",
-      "fullDate": "20261017000000",
+      "version": "3.0.0",
+      "versionDate": "2027-01-01",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: dev.akash.skystream\n• iOS 18.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSkyStream is a media player that streams from extensions you install yourself, and it ships with no sources, so you add your own before anything…",
+      "downloadURL": "https://github.com/akashdh11/skystream/releases/download/v3.0.0/skystream-ios-unsigned-v3.0.0.ipa",
+      "size": 95792104,
+      "minOSVersion": "18.0",
+      "fullDate": "20270101000000",
       "type": 1
     }
   ]

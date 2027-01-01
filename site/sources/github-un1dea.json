@@ -1,0 +1,46 @@
+{
+  "name": "un1dea",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-un1dea",
+  "subtitle": "Developer’s own releases",
+  "description": "Apps from un1dea, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-un1dea.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-un1dea.jpg",
+  "website": "https://github.com/un1dea",
+  "META": {
+    "repoName": "un1dea",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-un1dea.jpg"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "Swiftlili",
+      "bundleIdentifier": "life.vae.Swiftlili",
+      "bundleID": "life.vae.Swiftlili",
+      "developerName": "un1dea",
+      "subtitle": "Swiftlili is an unofficial native Bilibili client for iPhone, iPad, Apple TV and macOS, built with SwiftUI, UIKit and AVFoundation in a liquid glass…",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: life.vae.Swiftlili\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSwiftlili is an unofficial native Bilibili client for iPhone, iPad, Apple TV and macOS, built with SwiftUI, UIKit and AVFoundation in a liquid glass style.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swiftlili/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swiftlili/icon.webp",
+      "tintColor": "f4548f",
+      "versions": [
+        {
+          "version": "2.2.5",
+          "buildVersion": "225",
+          "date": "2027-01-01",
+          "downloadURL": "https://github.com/un1dea/Swiftlili/releases/download/v2.2.5/Swiftlili-2.2.5-iOS.ipa",
+          "size": 10991395,
+          "minOSVersion": "16.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: life.vae.Swiftlili\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSwiftlili is an unofficial native Bilibili client for iPhone, iPad, Apple TV and macOS, built with SwiftUI, UIKit and AVFoundation in a liquid glass…"
+        }
+      ],
+      "version": "2.2.5",
+      "versionDate": "2027-01-01",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: life.vae.Swiftlili\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSwiftlili is an unofficial native Bilibili client for iPhone, iPad, Apple TV and macOS, built with SwiftUI, UIKit and AVFoundation in a liquid glass…",
+      "downloadURL": "https://github.com/un1dea/Swiftlili/releases/download/v2.2.5/Swiftlili-2.2.5-iOS.ipa",
+      "size": 10991395,
+      "minOSVersion": "16.0",
+      "fullDate": "20270101000000",
+      "type": 1
+    }
+  ]
+}

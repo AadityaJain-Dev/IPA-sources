@@ -19,11 +19,20 @@
       "bundleID": "sh.ppy.osulazer",
       "developerName": "ppy",
       "subtitle": "osu! is a rhythm game where you click, tap and hold in time with music across community-made beatmaps.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: sh.ppy.osulazer\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nosu! is a rhythm game where you click, tap and hold in time with music across community-made beatmaps.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: sh.ppy.osulazer\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nosu! is a rhythm game where you click, tap and hold in time with music across community-made beatmaps.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/ppy/osu/6d791db98645502b3a3a5239bcf10f32a138e04a/assets/lazer.png",
       "icon": "https://raw.githubusercontent.com/ppy/osu/6d791db98645502b3a3a5239bcf10f32a138e04a/assets/lazer.png",
       "tintColor": "d14d8a",
       "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "2026.1231.0",
+          "date": "2026-12-31",
+          "downloadURL": "https://github.com/ppy/osu/releases/download/2026.1231.0-lazer/osu.iOS.ipa",
+          "size": 269884865,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: sh.ppy.osulazer\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nosu! is a rhythm game where you click, tap and hold in time with music across community-made beatmaps."
+        },
         {
           "version": "1.0",
           "buildVersion": "2026.1223.1",
@@ -35,12 +44,12 @@
         }
       ],
       "version": "1.0",
-      "versionDate": "2026-12-23",
+      "versionDate": "2026-12-31",
       "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: sh.ppy.osulazer\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nosu! is a rhythm game where you click, tap and hold in time with music across community-made beatmaps.",
-      "downloadURL": "https://github.com/ppy/osu/releases/download/2026.1223.1-lazer/osu.iOS.ipa",
-      "size": 269844589,
+      "downloadURL": "https://github.com/ppy/osu/releases/download/2026.1231.0-lazer/osu.iOS.ipa",
+      "size": 269884865,
       "minOSVersion": "15.0",
-      "fullDate": "20261223000000",
+      "fullDate": "20261231000000",
       "type": 1
     }
   ]

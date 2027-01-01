@@ -18,7 +18,7 @@
       "bundleID": "com.example.tether",
       "developerName": "amirwmr",
       "subtitle": "Cellular lets your iPhone use an Android phone's calls, texts, and contacts over an encrypted Bluetooth link. It is a companion utility rather than…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.example.tether\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCellular lets your iPhone use an Android phone's calls, texts, and contacts over an encrypted Bluetooth link. It is a companion utility rather than a standalone phone app, so both devices need to be paired and nearby.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.example.tether\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCellular lets your iPhone use an Android phone's calls, texts, and contacts over an encrypted Bluetooth link. It is a companion utility rather than a standalone phone app, so both devices need to be paired and nearby.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/amirwmr/tether/e0a79c1d222fd45b3e3e0d306cc7b4b80487f3e6/ios/Tether/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "icon": "https://raw.githubusercontent.com/amirwmr/tether/e0a79c1d222fd45b3e3e0d306cc7b4b80487f3e6/ios/Tether/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "tintColor": "28ab3c",

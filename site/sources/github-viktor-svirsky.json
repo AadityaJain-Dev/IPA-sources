@@ -1,13 +1,13 @@
 {
-  "name": "viktor-svirsky",
+  "name": "Viktor Svirsky",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-viktor-svirsky",
   "subtitle": "Developer’s own releases",
-  "description": "Apps from viktor-svirsky, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
+  "description": "Apps from Viktor Svirsky, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-viktor-svirsky.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-viktor-svirsky.jpg",
   "website": "https://github.com/viktor-svirsky",
   "META": {
-    "repoName": "viktor-svirsky",
+    "repoName": "Viktor Svirsky",
     "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-viktor-svirsky.jpg"
   },
   "news": [],
@@ -16,13 +16,22 @@
       "name": "Tether",
       "bundleIdentifier": "com.vsvirskyi.phoneshare",
       "bundleID": "com.vsvirskyi.phoneshare",
-      "developerName": "viktor-svirsky",
-      "subtitle": "Tether shares your iPhone's mobile data with other devices over WireGuard, so their traffic routes through the phone's connection. It's useful for…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.vsvirskyi.phoneshare\n• iOS 26.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTether shares your iPhone's mobile data with other devices over WireGuard, so their traffic routes through the phone's connection. It's useful for getting a laptop or tablet online through your phone's data plan.",
-      "iconURL": "https://raw.githubusercontent.com/viktor-svirsky/tether/cbb65bd900e7010f35d6ead734f3193dbc1b117f/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
-      "icon": "https://raw.githubusercontent.com/viktor-svirsky/tether/cbb65bd900e7010f35d6ead734f3193dbc1b117f/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "developerName": "Viktor Svirsky",
+      "subtitle": "Tether runs a WireGuard server on your iPhone's Personal Hotspot so your laptop, Android phone, iPad or travel router can use the phone's data as…",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.vsvirskyi.phoneshare\n• iOS 26.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTether runs a WireGuard server on your iPhone's Personal Hotspot so your laptop, Android phone, iPad or travel router can use the phone's data as its own traffic instead of hotspot data. Devices that only support a proxy can use Tether's HTTP and SOCKS5 proxy instead, though games and apps that skip the proxy still count as hotspot data.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Tether/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Tether/icon.webp",
       "tintColor": "e54430",
       "versions": [
+        {
+          "version": "1.19.0",
+          "buildVersion": "878",
+          "date": "2027-01-01",
+          "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.19.0/Tether.ipa",
+          "size": 7313453,
+          "minOSVersion": "26.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.vsvirskyi.phoneshare\n• iOS 26.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTether runs a WireGuard server on your iPhone's Personal Hotspot so your laptop, Android phone, iPad or travel router can use the phone's data as…"
+        },
         {
           "version": "1.18.0",
           "buildVersion": "865",
@@ -33,13 +42,13 @@
           "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.vsvirskyi.phoneshare\n• iOS 26.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTether shares your iPhone's mobile data with other devices over WireGuard, so their traffic routes through the phone's connection. It's useful for…"
         }
       ],
-      "version": "1.18.0",
-      "versionDate": "2026-12-27",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.vsvirskyi.phoneshare\n• iOS 26.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTether shares your iPhone's mobile data with other devices over WireGuard, so their traffic routes through the phone's connection. It's useful for…",
-      "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.18.0/Tether.ipa",
-      "size": 7166044,
+      "version": "1.19.0",
+      "versionDate": "2027-01-01",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.vsvirskyi.phoneshare\n• iOS 26.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTether runs a WireGuard server on your iPhone's Personal Hotspot so your laptop, Android phone, iPad or travel router can use the phone's data as…",
+      "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.19.0/Tether.ipa",
+      "size": 7313453,
       "minOSVersion": "26.0",
-      "fullDate": "20261227000000",
+      "fullDate": "20270101000000",
       "type": 1
     }
   ]

@@ -19,11 +19,20 @@
       "bundleID": "com.otraku.app",
       "developerName": "lotusprey",
       "subtitle": "Otraku is an unofficial AniList client for tracking and browsing anime and manga, with a cleaner interface and richer stats than most App Store…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.otraku.app\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOtraku is an unofficial AniList client for tracking and browsing anime and manga, with a cleaner interface and richer stats than most App Store alternatives. This build is for iOS 16.6 and later.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.otraku.app\n• iOS 15.8.8 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOtraku is an unofficial AniList client for tracking and browsing anime and manga, with a cleaner interface and richer stats than most App Store alternatives. This build is for iOS 16.6 and later.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/lotusprey/otraku/989e543ac494e55119c97ffc4a2e28ad747a6c23/ios/Runner/Assets.xcassets/AppIcon-dev.appiconset/AppIcon-dev-1024x1024@1x.png",
       "icon": "https://raw.githubusercontent.com/lotusprey/otraku/989e543ac494e55119c97ffc4a2e28ad747a6c23/ios/Runner/Assets.xcassets/AppIcon-dev.appiconset/AppIcon-dev-1024x1024@1x.png",
       "tintColor": "4299e8",
       "versions": [
+        {
+          "version": "1.14.2",
+          "buildVersion": "99",
+          "date": "2026-12-31",
+          "downloadURL": "https://github.com/lotusprey/otraku/releases/download/v1.14.2/otraku-1.14.2.ipa",
+          "size": 10543028,
+          "minOSVersion": "15.8.8",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.otraku.app\n• iOS 15.8.8 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOtraku is an unofficial AniList client for tracking and browsing anime and manga, with a cleaner interface and richer stats than most App Store…"
+        },
         {
           "version": "1.13.1",
           "buildVersion": "96",
@@ -34,13 +43,13 @@
           "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.otraku.app\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOtraku is an unofficial AniList client for tracking and browsing anime and manga, with a cleaner interface and richer stats than most App Store…"
         }
       ],
-      "version": "1.13.1",
-      "versionDate": "2026-09-22",
-      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.otraku.app\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOtraku is an unofficial AniList client for tracking and browsing anime and manga, with a cleaner interface and richer stats than most App Store…",
-      "downloadURL": "https://github.com/lotusprey/otraku/releases/download/v.1.13.1/Otraku-v.1.13.1-ios17+.ipa",
-      "size": 10342358,
-      "minOSVersion": "17.0",
-      "fullDate": "20260922000000",
+      "version": "1.14.2",
+      "versionDate": "2026-12-31",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.otraku.app\n• iOS 15.8.8 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOtraku is an unofficial AniList client for tracking and browsing anime and manga, with a cleaner interface and richer stats than most App Store…",
+      "downloadURL": "https://github.com/lotusprey/otraku/releases/download/v1.14.2/otraku-1.14.2.ipa",
+      "size": 10543028,
+      "minOSVersion": "15.8.8",
+      "fullDate": "20261231000000",
       "type": 1
     }
   ]

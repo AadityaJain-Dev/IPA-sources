@@ -19,7 +19,7 @@
       "bundleID": "rs.robius.robrix.unmodified",
       "developerName": "project-robius",
       "subtitle": "Robrix is a Matrix chat client with tabs for keeping several rooms open at once.",
-      "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: none (unmodified app)\n• Bundle ID: rs.robius.robrix\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRobrix is a Matrix chat client with tabs for keeping several rooms open at once.",
+      "localizedDescription": "⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• Tweaks: none (unmodified app)\n• Bundle ID: rs.robius.robrix\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nRobrix is a Matrix chat client with tabs for keeping several rooms open at once.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/project-robius/robrix/a14c51850c8904fa62db09f6768fb3a88d929709/packaging/ios/icons/Assets.xcassets/AppIcon.appiconset/AppIcon1024x1024.png",
       "icon": "https://raw.githubusercontent.com/project-robius/robrix/a14c51850c8904fa62db09f6768fb3a88d929709/packaging/ios/icons/Assets.xcassets/AppIcon.appiconset/AppIcon1024x1024.png",
       "tintColor": "6b48d6",

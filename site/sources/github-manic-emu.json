@@ -13,12 +13,12 @@
   "news": [],
   "apps": [
     {
-      "name": "Manic EMU v2.1.0",
+      "name": "Manic EMU v2.1.1",
       "bundleIdentifier": "com.aoshuang.manicemu",
       "bundleID": "com.aoshuang.manicemu",
       "developerName": "Manic EMU Development Team",
       "subtitle": "Manic EMU is an all-in-one retro emulator that runs console, handheld, arcade, and computer classics from a single library, covering Nintendo, Sony…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.aoshuang.manicemu\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nManic EMU is an all-in-one retro emulator that runs console, handheld, arcade, and computer classics from a single library, covering Nintendo, Sony, Sega, and NEC systems. It ships without games, BIOS, or game data, so you supply your own legally owned backups, homebrew, or public-domain software.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.aoshuang.manicemu\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nManic EMU is an all-in-one retro emulator that runs console, handheld, arcade, and computer classics from a single library, covering Nintendo, Sony, Sega, and NEC systems. It ships without games, BIOS, or game data, so you supply your own legally owned backups, homebrew, or public-domain software.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://apps.manicemu.site/images/manicicon.jpg",
       "icon": "https://apps.manicemu.site/images/manicicon.jpg",
       "tintColor": "ff2442",
@@ -51,6 +51,15 @@
       ],
       "versions": [
         {
+          "version": "2.1.1",
+          "buildVersion": "5",
+          "date": "2027-01-01",
+          "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.1/ManicEMU.v2.1.1.SideloadJIT.ipa",
+          "size": 354438899,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.aoshuang.manicemu\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nManic EMU is an all-in-one retro emulator that runs console, handheld, arcade, and computer classics from a single library, covering Nintendo, Sony…"
+        },
+        {
           "version": "2.1.0",
           "buildVersion": "9",
           "date": "2026-12-09",
@@ -60,13 +69,13 @@
           "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.aoshuang.manicemu\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nManic EMU is an all-in-one retro emulator that runs console, handheld, arcade, and computer classics from a single library, covering Nintendo, Sony…"
         }
       ],
-      "version": "2.1.0",
-      "versionDate": "2026-12-09",
+      "version": "2.1.1",
+      "versionDate": "2027-01-01",
       "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.aoshuang.manicemu\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nManic EMU is an all-in-one retro emulator that runs console, handheld, arcade, and computer classics from a single library, covering Nintendo, Sony…",
-      "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.0/ManicEMU.v2.1.0.SideloadJIT.ipa",
-      "size": 326348407,
+      "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.1/ManicEMU.v2.1.1.SideloadJIT.ipa",
+      "size": 354438899,
       "minOSVersion": "15.0",
-      "fullDate": "20261209000000",
+      "fullDate": "20270101000000",
       "type": 1
     }
   ]

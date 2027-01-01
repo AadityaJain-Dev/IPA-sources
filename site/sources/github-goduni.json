@@ -18,7 +18,7 @@
       "bundleID": "me.goduni.unissh",
       "developerName": "goduni",
       "subtitle": "UniSSH is an SSH client that keeps your connection details in end-to-end encrypted vaults, which sync through a server you host yourself.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: me.goduni.unissh\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUniSSH is an SSH client that keeps your connection details in end-to-end encrypted vaults, which sync through a server you host yourself.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: me.goduni.unissh\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUniSSH is an SSH client that keeps your connection details in end-to-end encrypted vaults, which sync through a server you host yourself.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/goduni/unissh/93504a1dd16810fc1c24f0cf9347b321034250d9/client/src-tauri/icons/ios/AppIcon-512@2x.png",
       "icon": "https://raw.githubusercontent.com/goduni/unissh/93504a1dd16810fc1c24f0cf9347b321034250d9/client/src-tauri/icons/ios/AppIcon-512@2x.png",
       "tintColor": "8755ea",

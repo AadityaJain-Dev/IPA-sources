@@ -19,7 +19,7 @@
       "bundleID": "com.md3music.md3music",
       "developerName": "EPXiaohua",
       "subtitle": "MD3Music is a Flutter music player built on the Kugou Music API, with an embedded Rust API server so it works without any external server. It offers…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.md3music.md3music\n• iOS 15.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMD3Music is a Flutter music player built on the Kugou Music API, with an embedded Rust API server so it works without any external server. It offers Material 3 and Apple Music style player pages, word-by-word lyrics, and several audio output options.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.md3music.md3music\n• iOS 15.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMD3Music is a Flutter music player built on the Kugou Music API, with an embedded Rust API server so it works without any external server. It offers Material 3 and Apple Music style player pages, word-by-word lyrics, and several audio output options.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MD3Music-iOS/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MD3Music-iOS/icon.webp",
       "tintColor": "8296b7",

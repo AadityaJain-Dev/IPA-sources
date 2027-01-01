@@ -18,7 +18,7 @@
       "bundleID": "net.yukh.xui.ios",
       "developerName": "yukh975",
       "subtitle": "An iOS client for managing 3x-ui proxy server panels, covering inbounds, clients and nodes from your phone.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: net.yukh.xui.ios\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAn iOS client for managing 3x-ui proxy server panels, covering inbounds, clients and nodes from your phone.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: net.yukh.xui.ios\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAn iOS client for managing 3x-ui proxy server panels, covering inbounds, clients and nodes from your phone.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/yukh975/3X-UI-Manager/0929f7ea7a529ca15dab429e7f298505c9687d9c/fastlane/metadata/android/en-US/images/icon.png",
       "icon": "https://raw.githubusercontent.com/yukh975/3X-UI-Manager/0929f7ea7a529ca15dab429e7f298505c9687d9c/fastlane/metadata/android/en-US/images/icon.png",
       "tintColor": "3f51b5",

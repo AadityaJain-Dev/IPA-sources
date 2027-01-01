@@ -2,7 +2,7 @@
   "name": "kuscholar",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-kuscholar",
   "subtitle": "Developer’s own releases",
-  "description": "Apps from kuscholar, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
+  "description": "Apps from kuscholar, a developer’s own releases: 2 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-kuscholar.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-kuscholar.jpg",
   "website": "https://github.com/kuscholar",
@@ -13,7 +13,37 @@
   "news": [],
   "apps": [
     {
-      "name": "iDeck",
+      "name": "iDeck (app)",
+      "bundleIdentifier": "com.kuscholar.ideck.native",
+      "bundleID": "com.kuscholar.ideck.native",
+      "developerName": "kuscholar",
+      "subtitle": "iDeck runs Valve's Steam client in Big Picture mode and compatible Windows PC games locally on iPhone and iPad, using Madeira, Wine, FEX and Metal…",
+      "localizedDescription": "• Tweaks: app, libMacShim\n• Bundle ID: com.kuscholar.ideck.native\n• iOS 27.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niDeck runs Valve's Steam client in Big Picture mode and compatible Windows PC games locally on iPhone and iPad, using Madeira, Wine, FEX and Metal. It is experimental and requires iOS 26 or later, JIT, and your own Steam files.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDeck/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDeck/icon.webp",
+      "tintColor": "031536",
+      "versions": [
+        {
+          "version": "0.2.0",
+          "buildVersion": "811",
+          "date": "2027-01-01",
+          "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/iDeck-0.2.0-build811.ipa",
+          "size": 61517337,
+          "minOSVersion": "27.0",
+          "localizedDescription": "• Tweaks: app, libMacShim\n• Bundle ID: com.kuscholar.ideck.native\n• iOS 27.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niDeck runs Valve's Steam client in Big Picture mode and compatible Windows PC games locally on iPhone and iPad, using Madeira, Wine, FEX and Metal…"
+        }
+      ],
+      "version": "0.2.0",
+      "versionDate": "2027-01-01",
+      "versionDescription": "• Tweaks: app, libMacShim\n• Bundle ID: com.kuscholar.ideck.native\n• iOS 27.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niDeck runs Valve's Steam client in Big Picture mode and compatible Windows PC games locally on iPhone and iPad, using Madeira, Wine, FEX and Metal…",
+      "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/iDeck-0.2.0-build811.ipa",
+      "size": 61517337,
+      "minOSVersion": "27.0",
+      "fullDate": "20270101000000",
+      "type": 1
+    },
+    {
+      "name": "iDeck (Madeira.debug)",
       "bundleIdentifier": "com.kuschqin.madeira.steamui",
       "bundleID": "com.kuschqin.madeira.steamui",
       "developerName": "kuscholar",

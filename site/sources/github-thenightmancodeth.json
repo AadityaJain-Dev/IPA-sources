@@ -19,7 +19,7 @@
       "bundleID": "org.chromium.chrome.ios.dev",
       "developerName": "Google",
       "subtitle": "Chromium is the open source browser that Chrome is built on, offering the same tabbed browsing, sync, and privacy controls in a community-maintained…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.chromium.chrome.ios.dev\n• iOS 12.2 or later · iPhone, iPad · uses 6 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nChromium is the open source browser that Chrome is built on, offering the same tabbed browsing, sync, and privacy controls in a community-maintained build. This iOS version is a developer build, so expect rough edges compared with the stable Chrome release.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.chromium.chrome.ios.dev\n• iOS 12.2 or later · iPhone, iPad · uses 6 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nChromium is the open source browser that Chrome is built on, offering the same tabbed browsing, sync, and privacy controls in a community-maintained build. This iOS version is a developer build, so expect rough edges compared with the stable Chrome release.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://github.com/TheNightmanCodeth/chromium-ios/raw/master/Icon.png",
       "icon": "https://github.com/TheNightmanCodeth/chromium-ios/raw/master/Icon.png",
       "tintColor": "386bd6",

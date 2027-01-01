@@ -19,7 +19,7 @@
       "bundleID": "com.hammerandchisel.discord",
       "developerName": "Emnity Team",
       "subtitle": "A modified Discord client built on Vencord that adds a plugin system for customizing the app, with many Enmity plugins also available. Enmity themes…",
-      "localizedDescription": "• Tweaks: Enmity\n• Bundle ID: com.hammerandchisel.discord\n• iOS 15.1 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified Discord client built on Vencord that adds a plugin system for customizing the app, with many Enmity plugins also available. Enmity themes can be imported, though expect some interface glitches when doing so.",
+      "localizedDescription": "• Tweaks: Enmity\n• Bundle ID: com.hammerandchisel.discord\n• iOS 15.1 or later · iPhone, iPad · uses 5 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA modified Discord client built on Vencord that adds a plugin system for customizing the app, with many Enmity plugins also available. Enmity themes can be imported, though expect some interface glitches when doing so.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://files.enmity.app/icon-altstore.png",
       "icon": "https://files.enmity.app/icon-altstore.png",
       "tintColor": "6d01ff",

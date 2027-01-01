@@ -18,11 +18,20 @@
       "bundleID": "com.audionplayer.audion",
       "developerName": "dupitydumb",
       "subtitle": "Audion is a music player for your own library, with synced lyrics, themes and self-hosted streaming. This build is unmodified.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.audionplayer.audion\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAudion is a music player for your own library, with synced lyrics, themes and self-hosted streaming. This build is unmodified.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.audionplayer.audion\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAudion is a music player for your own library, with synced lyrics, themes and self-hosted streaming. This build is unmodified.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/dupitydumb/Audion/8a0d1155a3add7946d6abf97f206e4b39ee53f58/src-tauri/AudionLogo.png",
       "icon": "https://raw.githubusercontent.com/dupitydumb/Audion/8a0d1155a3add7946d6abf97f206e4b39ee53f58/src-tauri/AudionLogo.png",
       "tintColor": "1c1477",
       "versions": [
+        {
+          "version": "1.6.7",
+          "buildVersion": "1.6.7",
+          "date": "2027-01-01",
+          "downloadURL": "https://github.com/dupitydumb/Audion/releases/download/v1.6.7/Audion-1.6.7-ios-unsigned.ipa",
+          "size": 14904032,
+          "minOSVersion": "14.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.audionplayer.audion\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAudion is a music player for your own library, with synced lyrics, themes and self-hosted streaming. This build is unmodified."
+        },
         {
           "version": "1.6.5",
           "buildVersion": "1.6.5",
@@ -33,13 +42,13 @@
           "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.audionplayer.audion\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAudion is a music player for your own library, with synced lyrics, themes and self-hosted streaming. This build is unmodified."
         }
       ],
-      "version": "1.6.5",
-      "versionDate": "2026-12-26",
+      "version": "1.6.7",
+      "versionDate": "2027-01-01",
       "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.audionplayer.audion\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAudion is a music player for your own library, with synced lyrics, themes and self-hosted streaming. This build is unmodified.",
-      "downloadURL": "https://github.com/dupitydumb/Audion/releases/download/v1.6.5-6/Audion-1.6.5-6-ios-unsigned.ipa",
-      "size": 12768937,
+      "downloadURL": "https://github.com/dupitydumb/Audion/releases/download/v1.6.7/Audion-1.6.7-ios-unsigned.ipa",
+      "size": 14904032,
       "minOSVersion": "14.0",
-      "fullDate": "20261226000000",
+      "fullDate": "20270101000000",
       "type": 1
     }
   ]

@@ -2,7 +2,7 @@
   "name": "pxx917144686",
   "identifier": "io.github.aadityajain-dev.ipa-sources.github-pxx917144686",
   "subtitle": "Developer’s own releases",
-  "description": "Apps from pxx917144686, a developer’s own releases: 2 apps, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
+  "description": "Apps from pxx917144686, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
   "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-pxx917144686.json",
   "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-pxx917144686.png",
   "website": "https://github.com/pxx917144686",
@@ -14,16 +14,25 @@
   "news": [],
   "apps": [
     {
-      "name": "APP (InAppPurchase)",
+      "name": "APP",
       "bundleIdentifier": "com.pxx917144686.App",
       "bundleID": "com.pxx917144686.App",
       "developerName": "pxx917144686",
       "subtitle": "A tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates.",
-      "localizedDescription": "• Tweaks: InAppPurchase\n• Bundle ID: com.pxx917144686.App\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates.",
+      "localizedDescription": "• Tweaks: InAppPurchase\n• Bundle ID: com.pxx917144686.App\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
       "tintColor": "4aa57b",
       "versions": [
+        {
+          "version": "3.3.9",
+          "buildVersion": "1",
+          "date": "2026-12-31",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.9/APP_3.3.9.ipa",
+          "size": 69424428,
+          "minOSVersion": "17.0",
+          "localizedDescription": "• Tweaks: InAppPurchase\n• Bundle ID: com.pxx917144686.App\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates."
+        },
         {
           "version": "3.3.8",
           "buildVersion": "1",
@@ -52,42 +61,13 @@
           "localizedDescription": "• Tweaks: InAppPurchase\n• Bundle ID: com.pxx917144686.App\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates."
         }
       ],
-      "version": "3.3.8",
-      "versionDate": "2026-12-30",
+      "version": "3.3.9",
+      "versionDate": "2026-12-31",
       "versionDescription": "• Tweaks: InAppPurchase\n• Bundle ID: com.pxx917144686.App\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates.",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.8/APP_3.3.8.ipa",
-      "size": 69218408,
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.9/APP_3.3.9.ipa",
+      "size": 69424428,
       "minOSVersion": "17.0",
-      "fullDate": "20261230000000",
-      "type": 1
-    },
-    {
-      "name": "APP (variant)",
-      "bundleIdentifier": "com.pxx917144686.App.variant",
-      "bundleID": "com.pxx917144686.App.variant",
-      "developerName": "pxx917144686",
-      "subtitle": "A tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates.",
-      "localizedDescription": "⚠ Not yet verified; details below are the Source's\n⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• iOS 17.0 or later\n──────────\nA tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates.\n\nFastSign is operated by CertFish.\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
-      "tintColor": "000000",
-      "versions": [
-        {
-          "version": "3.3.5",
-          "date": "2026-12-28",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.4.5.ipa",
-          "size": 69128217,
-          "minOSVersion": "17.0",
-          "localizedDescription": "⚠ Not yet verified; details below are the Source's\n⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• iOS 17.0 or later\n──────────\nA tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates."
-        }
-      ],
-      "version": "3.3.5",
-      "versionDate": "2026-12-28",
-      "versionDescription": "⚠ Not yet verified; details below are the Source's\n⚠ Listed under a changed bundle ID, so each different build of this app is listed and updated separately. AltStore can't install it. In SideStore turn off Settings → Advanced → User Customizations → Bundle Identifier Check.\n• iOS 17.0 or later\n──────────\nA tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates.",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.4.5.ipa",
-      "size": 69128217,
-      "minOSVersion": "17.0",
-      "fullDate": "20261228000000",
+      "fullDate": "20261231000000",
       "type": 1
     }
   ]

@@ -18,7 +18,7 @@
       "bundleID": "com.stremio.pal",
       "developerName": "gorlev",
       "subtitle": "Stremio is a media hub that pulls together movies, TV series and live channels from add-on sources you choose, with a built-in player and library…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.stremio.pal\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nStremio is a media hub that pulls together movies, TV series and live channels from add-on sources you choose, with a built-in player and library. This build is the 2.0.0 iOS release, so you get the current interface and playback engine.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.stremio.pal\n• iOS 15.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nStremio is a media hub that pulls together movies, TV series and live channels from add-on sources you choose, with a built-in player and library. This build is the 2.0.0 iOS release, so you get the current interface and playback engine.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/gorlev/stremio-altstore/30e557dc3e1af377ddcd66d085ee0285665e67ed/stremio-icon-512.png",
       "icon": "https://raw.githubusercontent.com/gorlev/stremio-altstore/30e557dc3e1af377ddcd66d085ee0285665e67ed/stremio-icon-512.png",
       "tintColor": "7473f0",

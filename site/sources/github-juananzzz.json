@@ -19,11 +19,20 @@
       "bundleID": "com.juananzzz.resonus",
       "developerName": "juananzzz",
       "subtitle": "Resonus is a music player that streams from Navidrome, Subsonic, Jellyfin and Ampache servers and also plays your local files.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.juananzzz.resonus\n• iOS 16.4 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nResonus is a music player that streams from Navidrome, Subsonic, Jellyfin and Ampache servers and also plays your local files.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.juananzzz.resonus\n• iOS 16.4 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nResonus is a music player that streams from Navidrome, Subsonic, Jellyfin and Ampache servers and also plays your local files.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/juananzzz/resonus/28048d89fd5c0c6fa4a49a48a2e7f068f84780a6/assets/images/icon.png",
       "icon": "https://raw.githubusercontent.com/juananzzz/resonus/28048d89fd5c0c6fa4a49a48a2e7f068f84780a6/assets/images/icon.png",
       "tintColor": "22ab37",
       "versions": [
+        {
+          "version": "0.8.16",
+          "buildVersion": "1",
+          "date": "2026-12-31",
+          "downloadURL": "https://github.com/juananzzz/resonus/releases/download/v0.8.16/resonus-v0.8.16.ipa",
+          "size": 24199643,
+          "minOSVersion": "16.4",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.juananzzz.resonus\n• iOS 16.4 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nResonus is a music player that streams from Navidrome, Subsonic, Jellyfin and Ampache servers and also plays your local files."
+        },
         {
           "version": "0.8.15",
           "buildVersion": "1",
@@ -34,13 +43,13 @@
           "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.juananzzz.resonus\n• iOS 16.4 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nResonus is a music player that streams from Navidrome, Subsonic, Jellyfin and Ampache servers and also plays your local files."
         }
       ],
-      "version": "0.8.15",
-      "versionDate": "2026-12-25",
+      "version": "0.8.16",
+      "versionDate": "2026-12-31",
       "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.juananzzz.resonus\n• iOS 16.4 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nResonus is a music player that streams from Navidrome, Subsonic, Jellyfin and Ampache servers and also plays your local files.",
-      "downloadURL": "https://github.com/juananzzz/resonus/releases/download/v0.8.15/resonus-v0.8.15.ipa",
-      "size": 24171294,
+      "downloadURL": "https://github.com/juananzzz/resonus/releases/download/v0.8.16/resonus-v0.8.16.ipa",
+      "size": 24199643,
       "minOSVersion": "16.4",
-      "fullDate": "20261225000000",
+      "fullDate": "20261231000000",
       "type": 1
     }
   ]

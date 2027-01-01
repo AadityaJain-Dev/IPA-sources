@@ -18,7 +18,7 @@
       "bundleID": "com.kdt.livecontainer",
       "developerName": "khanhduytran0",
       "subtitle": "LiveContainer is an app launcher that runs iOS apps inside it without installing them, letting you keep unlimited apps and multiple versions under a…",
-      "localizedDescription": "• Tweaks: TestJITLess, TweakLoader\n• Bundle ID: com.kdt.livecontainer\n• iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLiveContainer is an app launcher that runs iOS apps inside it without installing them, letting you keep unlimited apps and multiple versions under a single app ID. This beta fork is built from the latest upstream commits and is not meant for use yet.",
+      "localizedDescription": "• Tweaks: TestJITLess, TweakLoader\n• Bundle ID: com.kdt.livecontainer\n• iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLiveContainer is an app launcher that runs iOS apps inside it without installing them, letting you keep unlimited apps and multiple versions under a single app ID. This beta fork is built from the latest upstream commits and is not meant for use yet.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://cdn-icons-png.flaticon.com/512/9402/9402265.png",
       "icon": "https://cdn-icons-png.flaticon.com/512/9402/9402265.png",
       "tintColor": "000000",

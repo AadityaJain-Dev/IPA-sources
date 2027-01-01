@@ -1,0 +1,62 @@
+{
+  "name": "maskarauder",
+  "identifier": "io.github.aadityajain-dev.ipa-sources.github-maskarauder",
+  "subtitle": "Developer’s own releases",
+  "description": "Apps from maskarauder, a developer’s own releases: 1 app, builds checked from their IPAs and unchecked ones marked. Updated daily by ipa-sources.aadityajain.dev from Alan’s Gigantic Repo and feeds.",
+  "sourceURL": "https://ipa-sources.aadityajain.dev/sources/github-maskarauder.json",
+  "iconURL": "https://ipa-sources.aadityajain.dev/icons/github-maskarauder.png",
+  "website": "https://github.com/maskarauder",
+  "tintColor": "009ee3",
+  "META": {
+    "repoName": "maskarauder",
+    "repoIcon": "https://ipa-sources.aadityajain.dev/icons/github-maskarauder.png"
+  },
+  "news": [],
+  "apps": [
+    {
+      "name": "MicDrop",
+      "bundleIdentifier": "com.maskarauder.micdrop",
+      "bundleID": "com.maskarauder.micdrop",
+      "developerName": "maskarauder",
+      "subtitle": "MicDrop streams your computer's audio to your iPhone over Wi-Fi and can send your iPhone or headset mic back to desktop apps. It works with Windows…",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.maskarauder.micdrop\n• iOS 17.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMicDrop streams your computer's audio to your iPhone over Wi-Fi and can send your iPhone or headset mic back to desktop apps. It works with Windows 11, macOS and Linux hosts on your local network, with no account or cloud service needed.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MicDrop/icon.webp",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MicDrop/icon.webp",
+      "tintColor": "202832",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/ee/e1/19eee1a3-8a41-c2a6-0425-f7dd907e78af/01-connection-setup.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/42/ce/10/42ce1095-1929-98f7-d419-0a815c2610ca/02-connected-audio-output.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/c2/21/8ec221be-addb-8ade-6959-c75a84c18e8e/03-microphone-controls.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0b/93/54/0b93547d-c207-3954-53bf-8715116c0ebe/04-diagnostics-local-test.png/320x480bb.jpg"
+        ]
+      },
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/ee/e1/19eee1a3-8a41-c2a6-0425-f7dd907e78af/01-connection-setup.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/42/ce/10/42ce1095-1929-98f7-d419-0a815c2610ca/02-connected-audio-output.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/c2/21/8ec221be-addb-8ade-6959-c75a84c18e8e/03-microphone-controls.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0b/93/54/0b93547d-c207-3954-53bf-8715116c0ebe/04-diagnostics-local-test.png/320x480bb.jpg"
+      ],
+      "versions": [
+        {
+          "version": "0.1.10",
+          "buildVersion": "18",
+          "date": "2026-12-31",
+          "downloadURL": "https://github.com/maskarauder/MicDrop/releases/download/v0.1.10/MicDrop-0.1.10-ios-arm64-unsigned.ipa",
+          "size": 13942050,
+          "minOSVersion": "17.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.maskarauder.micdrop\n• iOS 17.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMicDrop streams your computer's audio to your iPhone over Wi-Fi and can send your iPhone or headset mic back to desktop apps. It works with Windows…"
+        }
+      ],
+      "version": "0.1.10",
+      "versionDate": "2026-12-31",
+      "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.maskarauder.micdrop\n• iOS 17.0 or later · iPhone\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMicDrop streams your computer's audio to your iPhone over Wi-Fi and can send your iPhone or headset mic back to desktop apps. It works with Windows…",
+      "downloadURL": "https://github.com/maskarauder/MicDrop/releases/download/v0.1.10/MicDrop-0.1.10-ios-arm64-unsigned.ipa",
+      "size": 13942050,
+      "minOSVersion": "17.0",
+      "fullDate": "20261231000000",
+      "type": 1
+    }
+  ]
+}

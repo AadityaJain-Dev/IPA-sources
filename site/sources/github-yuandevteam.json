@@ -19,7 +19,7 @@
       "bundleID": "net.yuandev.onexray",
       "developerName": "YuanDevTeam",
       "subtitle": "OneXray is a proxy client built on Xray-core, with routing rules and subscription support for managing your own servers. It does not include any…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: net.yuandev.onexray\n• iOS 16.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOneXray is a proxy client built on Xray-core, with routing rules and subscription support for managing your own servers. It does not include any servers, so you bring your own configuration.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: net.yuandev.onexray\n• iOS 16.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOneXray is a proxy client built on Xray-core, with routing rules and subscription support for managing your own servers. It does not include any servers, so you bring your own configuration.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/YuanDevTeam/OneXray/febf6ddca8b6f5e2566386d6822b76bdf7437930/assets/logo.png",
       "icon": "https://raw.githubusercontent.com/YuanDevTeam/OneXray/febf6ddca8b6f5e2566386d6822b76bdf7437930/assets/logo.png",
       "tintColor": "0179ff",
@@ -42,6 +42,15 @@
       ],
       "versions": [
         {
+          "version": "27.1.1",
+          "buildVersion": "510",
+          "date": "2026-12-31",
+          "downloadURL": "https://github.com/YuanDevTeam/OneXray/releases/download/v27.1.1/OneXray-ios.ipa",
+          "size": 93697526,
+          "minOSVersion": "16.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: net.yuandev.onexray\n• iOS 16.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOneXray is a proxy client built on Xray-core, with routing rules and subscription support for managing your own servers. It does not include any…"
+        },
+        {
           "version": "26.12.5",
           "buildVersion": "508",
           "date": "2026-12-27",
@@ -51,13 +60,13 @@
           "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: net.yuandev.onexray\n• iOS 16.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOneXray is a proxy client built on Xray-core, with routing rules and subscription support for managing your own servers. It does not include any…"
         }
       ],
-      "version": "26.12.5",
-      "versionDate": "2026-12-27",
+      "version": "27.1.1",
+      "versionDate": "2026-12-31",
       "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: net.yuandev.onexray\n• iOS 16.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nOneXray is a proxy client built on Xray-core, with routing rules and subscription support for managing your own servers. It does not include any…",
-      "downloadURL": "https://github.com/YuanDevTeam/OneXray/releases/download/v26.12.5/OneXray-ios.ipa",
-      "size": 93506560,
+      "downloadURL": "https://github.com/YuanDevTeam/OneXray/releases/download/v27.1.1/OneXray-ios.ipa",
+      "size": 93697526,
       "minOSVersion": "16.0",
-      "fullDate": "20261227000000",
+      "fullDate": "20261231000000",
       "type": 1
     }
   ]

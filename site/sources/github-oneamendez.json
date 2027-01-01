@@ -19,7 +19,7 @@
       "bundleID": "com.amendez.crate",
       "developerName": "oneamendez",
       "subtitle": "Crate runs full Arm Linux distributions, desktop included, in virtual machines on your iPhone or iPad.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.amendez.crate\n• iOS 18.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCrate runs full Arm Linux distributions, desktop included, in virtual machines on your iPhone or iPad.",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.amendez.crate\n• iOS 18.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCrate runs full Arm Linux distributions, desktop included, in virtual machines on your iPhone or iPad.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
       "iconURL": "https://raw.githubusercontent.com/oneamendez/crate-ios/c20ac9f127190f7041c64cf2221d3a036520bec6/docs/media/icon.png",
       "icon": "https://raw.githubusercontent.com/oneamendez/crate-ios/c20ac9f127190f7041c64cf2221d3a036520bec6/docs/media/icon.png",
       "tintColor": "c08a4d",
