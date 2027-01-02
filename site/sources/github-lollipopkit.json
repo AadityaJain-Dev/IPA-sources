@@ -18,7 +18,7 @@
       "bundleID": "com.lollipopkit.toolbox",
       "developerName": "lollipopkit",
       "subtitle": "ServerBox is an open source toolbox for monitoring and managing Linux, Unix, and Windows servers from your phone. It combines live metrics, SSH and…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.lollipopkit.toolbox\n• iOS 15.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nServerBox is an open source toolbox for monitoring and managing Linux, Unix, and Windows servers from your phone. It combines live metrics, SSH and Mosh terminals, file management, containers, virtualization, remote desktop, and an AI Agent in one app.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.lollipopkit.toolbox\n• iOS 15.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nServerBox is an open source toolbox for monitoring and managing Linux, Unix, and Windows servers from your phone. It combines live metrics, SSH and Mosh terminals, file management, containers, virtualization, remote desktop, and an AI Agent in one app.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/icon.webp",
       "tintColor": "3a4c67",

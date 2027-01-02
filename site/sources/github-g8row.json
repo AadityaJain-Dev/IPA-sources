@@ -18,7 +18,7 @@
       "bundleID": "com.g8row.photosbackup",
       "developerName": "g8row",
       "subtitle": "An experimental iPhone app that backs up selected photos, videos, and albums to Google Photos, with all processing done on device.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.g8row.photosbackup\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAn experimental iPhone app that backs up selected photos, videos, and albums to Google Photos, with all processing done on device.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.g8row.photosbackup\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAn experimental iPhone app that backs up selected photos, videos, and albums to Google Photos, with all processing done on device.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PhotosBackup/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PhotosBackup/icon.webp",
       "tintColor": "2a8efd",

@@ -19,7 +19,7 @@
       "bundleID": "com.ipaside.escapeos",
       "developerName": "pwnapplehat",
       "subtitle": "EscapeOS browses, edits, backs up and restores another app's Data container on device, with file copy, archive support, SQLite viewing and SHA-256…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.ipaside.escapeos\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUses worse_query, an iOS exploit that can read and change other apps' files.\n\nEscapeOS browses, edits, backs up and restores another app's Data container on device, with file copy, archive support, SQLite viewing and SHA-256 backup manifests. It needs LocalDevVPN and a pairing file, and leaves the Keychain untouched.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.ipaside.escapeos\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUses worse_query, an iOS exploit that can read and change other apps' files.\n\nEscapeOS browses, edits, backs up and restores another app's Data container on device, with file copy, archive support, SQLite viewing and SHA-256 backup manifests. It needs LocalDevVPN and a pairing file, and leaves the Keychain untouched.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EscapeOS/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EscapeOS/icon.webp",
       "tintColor": "0c4c55",

@@ -18,11 +18,20 @@
       "bundleID": "com.linkpass.kazumi",
       "developerName": "LinkPass888",
       "subtitle": "Kazumi-Swift is a native SwiftUI anime client for browsing and streaming shows from custom sources, with danmaku comments, an mpv player with…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.linkpass.kazumi\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKazumi-Swift is a native SwiftUI anime client for browsing and streaming shows from custom sources, with danmaku comments, an mpv player with Anime4K upscaling, Bangumi tracking, schedules, downloads, and WebDAV backup.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.linkpass.kazumi\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKazumi-Swift is a native SwiftUI anime client for browsing and streaming shows from custom sources, with danmaku comments, an mpv player with Anime4K upscaling, Bangumi tracking, schedules, downloads, and WebDAV backup.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi-Swift/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi-Swift/icon.webp",
       "tintColor": "48312e",
       "versions": [
+        {
+          "version": "3.2.4",
+          "buildVersion": "30204",
+          "date": "2027-01-01",
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.4/Kazumi_ios_v3.2.4_no_sign.ipa",
+          "size": 21189714,
+          "minOSVersion": "26.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.linkpass.kazumi\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKazumi-Swift is a native SwiftUI anime client for browsing and streaming shows from custom sources, with danmaku comments, an mpv player with…"
+        },
         {
           "version": "3.2.3",
           "buildVersion": "30203",
@@ -42,13 +51,13 @@
           "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.linkpass.kazumi\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKazumi-Swift is a native SwiftUI anime client for browsing and streaming shows from custom sources, with danmaku comments, an mpv player with…"
         }
       ],
-      "version": "3.2.3",
-      "versionDate": "2026-12-29",
+      "version": "3.2.4",
+      "versionDate": "2027-01-01",
       "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.linkpass.kazumi\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKazumi-Swift is a native SwiftUI anime client for browsing and streaming shows from custom sources, with danmaku comments, an mpv player with…",
-      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.3/Kazumi_ios_v3.2.3_no_sign.ipa",
-      "size": 21143556,
+      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.4/Kazumi_ios_v3.2.4_no_sign.ipa",
+      "size": 21189714,
       "minOSVersion": "26.0",
-      "fullDate": "20261229000000",
+      "fullDate": "20270101000000",
       "type": 1
     },
     {
@@ -57,7 +66,7 @@
       "bundleID": "com.carcanvas.wq",
       "developerName": "LinkPass",
       "subtitle": "CarCanvas lets you replace the CarPlay wallpaper with your own photos, keeping a backup of the original cache so you can restore it later. It…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.carcanvas.wq\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUses hotd0g and worse_query, iOS exploits that can read and change other apps' files.\n\nCarCanvas lets you replace the CarPlay wallpaper with your own photos, keeping a backup of the original cache so you can restore it later. It requires iOS 16.0 through 27.3 RC, and later versions are not blocked.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.carcanvas.wq\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUses hotd0g and worse_query, iOS exploits that can read and change other apps' files.\n\nCarCanvas lets you replace the CarPlay wallpaper with your own photos, keeping a backup of the original cache so you can restore it later. It requires iOS 16.0 through 27.3 RC, and later versions are not blocked.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarCanvas/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarCanvas/icon.webp",
       "tintColor": "1a2943",
@@ -87,7 +96,7 @@
       "bundleID": "com.linkpass888.airbeep",
       "developerName": "LinkPass888",
       "subtitle": "AirBeep is an iOS utility that silences the built-in call-recording disclosure tones. Original tones are backed up automatically and can be restored…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.linkpass888.airbeep\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUses hotd0g, an iOS exploit that can read and change other apps' files.\n\nAirBeep is an iOS utility that silences the built-in call-recording disclosure tones. Original tones are backed up automatically and can be restored at any time.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.linkpass888.airbeep\n• iOS 26.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUses hotd0g, an iOS exploit that can read and change other apps' files.\n\nAirBeep is an iOS utility that silences the built-in call-recording disclosure tones. Original tones are backed up automatically and can be restored at any time.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirBeep/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirBeep/icon.webp",
       "tintColor": "0179ff",

@@ -18,7 +18,7 @@
       "bundleID": "com.moviepilot.app",
       "developerName": "jxxghp",
       "subtitle": "MoviePilot is an iOS client for the MoviePilot media automation server, with native navigation, search, and a quick panel, plus MoviePilot-Frontend…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.moviepilot.app\n• iOS 16.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMoviePilot is an iOS client for the MoviePilot media automation server, with native navigation, search, and a quick panel, plus MoviePilot-Frontend pages, dialogs, and plugins. It adds Liquid Glass on iOS 26+, swipe-back, long-press card menus, and background state restore.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.moviepilot.app\n• iOS 16.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nMoviePilot is an iOS client for the MoviePilot media automation server, with native navigation, search, and a quick panel, plus MoviePilot-Frontend pages, dialogs, and plugins. It adds Liquid Glass on iOS 26+, swipe-back, long-press card menus, and background state restore.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilot-App/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilot-App/icon.webp",
       "tintColor": "b26dfa",

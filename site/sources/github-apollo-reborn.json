@@ -19,7 +19,7 @@
       "bundleID": "com.christianselig.Apollo",
       "developerName": "Christian Selig (& Apollo-Reborn contributors)",
       "subtitle": "Apollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own…",
-      "localizedDescription": "• Tweaks: ApolloOpenInFix, ApolloReborn, libFLEX\n• Bundle ID: com.christianselig.Apollo\n• iOS 15.0 or later · iPhone, iPad · uses 8 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nApollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own Reddit and Imgur API keys, unlocks several Ultra features, and adds inline media, translation, avatars, saved categories and an iOS 26 Liquid Glass refresh.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: ApolloOpenInFix, ApolloReborn, libFLEX\n• Bundle ID: com.christianselig.Apollo\n• iOS 15.0 or later · iPhone, iPad · uses 8 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nApollo was a popular Reddit client that shut down in 2023 after Reddit's API pricing changes. This community revival keeps it running with your own Reddit and Imgur API keys, unlocks several Ultra features, and adds inline media, translation, avatars, saved categories and an iOS 26 Liquid Glass refresh.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Apollo-Reborn/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Apollo-Reborn/icon.webp",
       "tintColor": "5973ff",

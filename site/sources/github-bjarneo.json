@@ -18,11 +18,20 @@
       "bundleID": "org.omarchy.flux.ios",
       "developerName": "bjarneo",
       "subtitle": "Flux connects your iPhone to an Omarchy Linux computer, letting you share files, sync the clipboard, mirror notifications, control media playback…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.omarchy.flux.ios\n• iOS 17.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFlux connects your iPhone to an Omarchy Linux computer, letting you share files, sync the clipboard, mirror notifications, control media playback, and use the phone's camera from the desktop.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.omarchy.flux.ios\n• iOS 17.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFlux connects your iPhone to an Omarchy Linux computer, letting you share files, sync the clipboard, mirror notifications, control media playback, and use the phone's camera from the desktop.",
       "iconURL": "https://raw.githubusercontent.com/bjarneo/flux/5471ba757ece5fa7e862ae8a2d9072bd4e0ac978/ios/App/Assets.xcassets/AppIcon.appiconset/icon_1024.png",
       "icon": "https://raw.githubusercontent.com/bjarneo/flux/5471ba757ece5fa7e862ae8a2d9072bd4e0ac978/ios/App/Assets.xcassets/AppIcon.appiconset/icon_1024.png",
       "tintColor": "222537",
       "versions": [
+        {
+          "version": "0.24.0",
+          "buildVersion": "1",
+          "date": "2027-01-01",
+          "downloadURL": "https://github.com/bjarneo/flux/releases/download/v0.24.0/flux-ios-0.24.0.ipa",
+          "size": 10647449,
+          "minOSVersion": "17.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.omarchy.flux.ios\n• iOS 17.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFlux connects your iPhone to an Omarchy Linux computer, letting you share files, sync the clipboard, mirror notifications, control media playback…"
+        },
         {
           "version": "0.22.0",
           "buildVersion": "1",
@@ -33,13 +42,13 @@
           "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.omarchy.flux.ios\n• iOS 17.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFlux connects your iPhone to an Omarchy Linux computer, letting you share files, sync the clipboard, mirror notifications, control media playback…"
         }
       ],
-      "version": "0.22.0",
-      "versionDate": "2026-12-24",
+      "version": "0.24.0",
+      "versionDate": "2027-01-01",
       "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.omarchy.flux.ios\n• iOS 17.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nFlux connects your iPhone to an Omarchy Linux computer, letting you share files, sync the clipboard, mirror notifications, control media playback…",
-      "downloadURL": "https://github.com/bjarneo/flux/releases/download/v0.22.0/flux-ios-0.22.0.ipa",
-      "size": 10643471,
+      "downloadURL": "https://github.com/bjarneo/flux/releases/download/v0.24.0/flux-ios-0.24.0.ipa",
+      "size": 10647449,
       "minOSVersion": "17.0",
-      "fullDate": "20261224000000",
+      "fullDate": "20270101000000",
       "type": 1
     }
   ]

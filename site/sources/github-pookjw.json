@@ -18,7 +18,7 @@
       "bundleID": "com.example.HermesEnabler",
       "developerName": "pookjw",
       "subtitle": "A utility that unlocks Hermès and Ultra watch faces on any Apple Watch, plus display, sensor, and Siri tweaks via MobileGestalt changes with…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.example.HermesEnabler\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUses worse_query, an iOS exploit that can read and change other apps' files.\n\nA utility that unlocks Hermès and Ultra watch faces on any Apple Watch, plus display, sensor, and Siri tweaks via MobileGestalt changes with automatic backups. It requires watchOS 27.0 through 27.3 beta 1 and a paid Apple Developer account.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.example.HermesEnabler\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUses worse_query, an iOS exploit that can read and change other apps' files.\n\nA utility that unlocks Hermès and Ultra watch faces on any Apple Watch, plus display, sensor, and Siri tweaks via MobileGestalt changes with automatic backups. It requires watchOS 27.0 through 27.3 beta 1 and a paid Apple Developer account.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HermesEnabler/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HermesEnabler/icon.webp",
       "tintColor": "171e3d",

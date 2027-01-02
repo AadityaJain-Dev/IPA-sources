@@ -19,11 +19,20 @@
       "bundleID": "ai.neuralnomads.codenomad",
       "developerName": "NeuralNomadsAI",
       "subtitle": "CodeNomad is a workspace for running OpenCode coding agent sessions across your projects from an iPhone or iPad. This build is unmodified.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: ai.neuralnomads.codenomad\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCodeNomad is a workspace for running OpenCode coding agent sessions across your projects from an iPhone or iPad. This build is unmodified.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: ai.neuralnomads.codenomad\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCodeNomad is a workspace for running OpenCode coding agent sessions across your projects from an iPhone or iPad. This build is unmodified.",
       "iconURL": "https://raw.githubusercontent.com/NeuralNomadsAI/CodeNomad/1d3adecc4db47842a9be1a4bcd8801aa5a97da29/images/CodeNomad-Icon.png",
       "icon": "https://raw.githubusercontent.com/NeuralNomadsAI/CodeNomad/1d3adecc4db47842a9be1a4bcd8801aa5a97da29/images/CodeNomad-Icon.png",
       "tintColor": "949494",
       "versions": [
+        {
+          "version": "2.2.0",
+          "buildVersion": "80",
+          "date": "2027-01-01",
+          "downloadURL": "https://github.com/NeuralNomadsAI/CodeNomad/releases/download/v2.2.0/CodeNomad-ios-2.2.0-unsigned.ipa",
+          "size": 42550762,
+          "minOSVersion": "16.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: ai.neuralnomads.codenomad\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCodeNomad is a workspace for running OpenCode coding agent sessions across your projects from an iPhone or iPad. This build is unmodified."
+        },
         {
           "version": "2.1.2",
           "buildVersion": "79",
@@ -34,13 +43,13 @@
           "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: ai.neuralnomads.codenomad\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCodeNomad is a workspace for running OpenCode coding agent sessions across your projects from an iPhone or iPad. This build is unmodified."
         }
       ],
-      "version": "2.1.2",
-      "versionDate": "2026-12-26",
+      "version": "2.2.0",
+      "versionDate": "2027-01-01",
       "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: ai.neuralnomads.codenomad\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nCodeNomad is a workspace for running OpenCode coding agent sessions across your projects from an iPhone or iPad. This build is unmodified.",
-      "downloadURL": "https://github.com/NeuralNomadsAI/CodeNomad/releases/download/v2.1.2/CodeNomad-ios-2.1.2-unsigned.ipa",
-      "size": 39716547,
+      "downloadURL": "https://github.com/NeuralNomadsAI/CodeNomad/releases/download/v2.2.0/CodeNomad-ios-2.2.0-unsigned.ipa",
+      "size": 42550762,
       "minOSVersion": "16.0",
-      "fullDate": "20261226000000",
+      "fullDate": "20270101000000",
       "type": 1
     }
   ]

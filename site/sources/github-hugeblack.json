@@ -18,7 +18,7 @@
       "bundleID": "com.aigch.nmsl",
       "developerName": "hugeBlack",
       "subtitle": "A utility that turns on the Increased Memory Limit entitlement for sideloaded apps without Xcode. Sign in with the same account used to sign the…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.aigch.nmsl\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA utility that turns on the Increased Memory Limit entitlement for sideloaded apps without Xcode. Sign in with the same account used to sign the app, refresh your App IDs, add the entitlement, then reinstall the app with your sideloading tool.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.aigch.nmsl\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nA utility that turns on the Increased Memory Limit entitlement for sideloaded apps without Xcode. Sign in with the same account used to sign the app, refresh your App IDs, add the entitlement, then reinstall the app with your sideloading tool.",
       "iconURL": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/empty.png",
       "icon": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/empty.png",
       "tintColor": "000000",

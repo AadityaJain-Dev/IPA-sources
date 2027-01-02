@@ -18,7 +18,7 @@
       "bundleID": "com.xenios.jp",
       "developerName": "xenios-jp",
       "subtitle": "An experimental Xbox 360 emulator for iOS, ported from Xenia. It requires JIT and your own game dumps to run anything.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.xenios.jp\n• iOS 26.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAn experimental Xbox 360 emulator for iOS, ported from Xenia. It requires JIT and your own game dumps to run anything.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.xenios.jp\n• iOS 26.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAn experimental Xbox 360 emulator for iOS, ported from Xenia. It requires JIT and your own game dumps to run anything.",
       "iconURL": "https://raw.githubusercontent.com/xenios-jp/XeniOS/a743863e5a1d0c773e113d7ac262d81ee1bea1a2/assets/apple/XeniOSAssets.xcassets/AppIconLight.appiconset/Icon1024.png",
       "icon": "https://raw.githubusercontent.com/xenios-jp/XeniOS/a743863e5a1d0c773e113d7ac262d81ee1bea1a2/assets/apple/XeniOSAssets.xcassets/AppIconLight.appiconset/Icon1024.png",
       "tintColor": "46342f",

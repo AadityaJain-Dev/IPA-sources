@@ -19,11 +19,20 @@
       "bundleID": "com.xycz.simple-live",
       "developerName": "June6699",
       "subtitle": "Simple Live is an open source live streaming aggregator that pulls streams and chat from Huya, Douyu, Bilibili, Douyin and Kuaishou, plus built-in…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.xycz.simple-live\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSimple Live is an open source live streaming aggregator that pulls streams and chat from Huya, Douyu, Bilibili, Douyin and Kuaishou, plus built-in public IPTV sources. It adds follows, tags, watch history, chat keyword filters, and config import/export with sync over LAN or WebDAV.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.xycz.simple-live\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSimple Live is an open source live streaming aggregator that pulls streams and chat from Huya, Douyu, Bilibili, Douyin and Kuaishou, plus built-in public IPTV sources. It adds follows, tags, watch history, chat keyword filters, and config import/export with sync over LAN or WebDAV.",
       "iconURL": "https://raw.githubusercontent.com/June6699/dart_simple_live/8ba46dd3a254e8cd7854b52abba9ca27691eebce/simple_live_app/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "icon": "https://raw.githubusercontent.com/June6699/dart_simple_live/8ba46dd3a254e8cd7854b52abba9ca27691eebce/simple_live_app/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "tintColor": "229ddd",
       "versions": [
+        {
+          "version": "1.13.6",
+          "buildVersion": "11306",
+          "date": "2027-01-02",
+          "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/1.13.6/SimpleLive-iOS-v1.13.6-unsigned.ipa",
+          "size": 35454666,
+          "minOSVersion": "14.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.xycz.simple-live\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSimple Live is an open source live streaming aggregator that pulls streams and chat from Huya, Douyu, Bilibili, Douyin and Kuaishou, plus built-in…"
+        },
         {
           "version": "1.13.5",
           "buildVersion": "11305",
@@ -43,13 +52,13 @@
           "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.xycz.simple-live\n• iOS 13.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSimple Live is an open source live streaming aggregator that pulls streams and chat from Huya, Douyu, Bilibili, Douyin and Kuaishou, plus built-in…"
         }
       ],
-      "version": "1.13.5",
-      "versionDate": "2026-12-21",
+      "version": "1.13.6",
+      "versionDate": "2027-01-02",
       "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.xycz.simple-live\n• iOS 14.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nSimple Live is an open source live streaming aggregator that pulls streams and chat from Huya, Douyu, Bilibili, Douyin and Kuaishou, plus built-in…",
-      "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.5/SimpleLive-iOS-v1.13.5-unsigned.ipa",
-      "size": 35420463,
+      "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/1.13.6/SimpleLive-iOS-v1.13.6-unsigned.ipa",
+      "size": 35454666,
       "minOSVersion": "14.0",
-      "fullDate": "20261221000000",
+      "fullDate": "20270102000000",
       "type": 1
     }
   ]

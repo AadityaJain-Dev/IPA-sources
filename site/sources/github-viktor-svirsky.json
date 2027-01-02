@@ -18,7 +18,7 @@
       "bundleID": "com.vsvirskyi.phoneshare",
       "developerName": "Viktor Svirsky",
       "subtitle": "Tether runs a WireGuard server on your iPhone's Personal Hotspot so your laptop, Android phone, iPad or travel router can use the phone's data as…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.vsvirskyi.phoneshare\n• iOS 26.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTether runs a WireGuard server on your iPhone's Personal Hotspot so your laptop, Android phone, iPad or travel router can use the phone's data as its own traffic instead of hotspot data. Devices that only support a proxy can use Tether's HTTP and SOCKS5 proxy instead, though games and apps that skip the proxy still count as hotspot data.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.vsvirskyi.phoneshare\n• iOS 26.0 or later · iPhone · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nTether runs a WireGuard server on your iPhone's Personal Hotspot so your laptop, Android phone, iPad or travel router can use the phone's data as its own traffic instead of hotspot data. Devices that only support a proxy can use Tether's HTTP and SOCKS5 proxy instead, though games and apps that skip the proxy still count as hotspot data.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Tether/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Tether/icon.webp",
       "tintColor": "e54430",

@@ -18,7 +18,7 @@
       "bundleID": "mumu.pduola.HDManager",
       "developerName": "hseons",
       "subtitle": "HDmanager is an open-source tool for backing up and restoring app data, clearing selected cache and temporary folders, and browsing accessible app…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: mumu.pduola.HDManager\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUses hotd0g and worse_query, iOS exploits that can read and change other apps' files.\n\nHDmanager is an open-source tool for backing up and restoring app data, clearing selected cache and temporary folders, and browsing accessible app containers. All processing happens locally on your device, and what it can reach depends on your iOS build and signing environment.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: mumu.pduola.HDManager\n• iOS 16.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nUses hotd0g and worse_query, iOS exploits that can read and change other apps' files.\n\nHDmanager is an open-source tool for backing up and restoring app data, clearing selected cache and temporary folders, and browsing accessible app containers. All processing happens locally on your device, and what it can reach depends on your iOS build and signing environment.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HDmanager/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HDmanager/icon.webp",
       "tintColor": "959491",

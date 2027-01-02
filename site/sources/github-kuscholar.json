@@ -18,7 +18,7 @@
       "bundleID": "com.kuscholar.ideck.native",
       "developerName": "kuscholar",
       "subtitle": "iDeck runs Valve's Steam client in Big Picture mode and compatible Windows PC games locally on iPhone and iPad, using Madeira, Wine, FEX and Metal…",
-      "localizedDescription": "• Tweaks: app, libMacShim\n• Bundle ID: com.kuscholar.ideck.native\n• iOS 27.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niDeck runs Valve's Steam client in Big Picture mode and compatible Windows PC games locally on iPhone and iPad, using Madeira, Wine, FEX and Metal. It is experimental and requires iOS 26 or later, JIT, and your own Steam files.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: app, libMacShim\n• Bundle ID: com.kuscholar.ideck.native\n• iOS 27.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\niDeck runs Valve's Steam client in Big Picture mode and compatible Windows PC games locally on iPhone and iPad, using Madeira, Wine, FEX and Metal. It is experimental and requires iOS 26 or later, JIT, and your own Steam files.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDeck/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDeck/icon.webp",
       "tintColor": "031536",

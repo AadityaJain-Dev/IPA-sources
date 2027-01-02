@@ -18,7 +18,7 @@
       "bundleID": "com.poppingmoon.aria",
       "developerName": "poppingmoon",
       "subtitle": "Aria is a third-party client for Misskey, the federated social platform, covering timelines, posting notes, clips, lists and antennas. It gives you…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.poppingmoon.aria\n• iOS 15.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAria is a third-party client for Misskey, the federated social platform, covering timelines, posting notes, clips, lists and antennas. It gives you a native way to browse and post on Misskey servers.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.poppingmoon.aria\n• iOS 15.0 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAria is a third-party client for Misskey, the federated social platform, covering timelines, posting notes, clips, lists and antennas. It gives you a native way to browse and post on Misskey servers.",
       "iconURL": "https://raw.githubusercontent.com/poppingmoon/aria/9d8865b73b14867c3279e33bdd46cc502d97a8f0/assets/icons/aria.png",
       "icon": "https://raw.githubusercontent.com/poppingmoon/aria/9d8865b73b14867c3279e33bdd46cc502d97a8f0/assets/icons/aria.png",
       "tintColor": "5097ec",

@@ -18,11 +18,20 @@
       "bundleID": "sh.mateo.empo",
       "developerName": "mateo-m",
       "subtitle": "Empo runs RPG Maker and PSDK games that you add yourself, so it works as a player for those titles rather than shipping with any games included.",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: sh.mateo.empo\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nEmpo runs RPG Maker and PSDK games that you add yourself, so it works as a player for those titles rather than shipping with any games included.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: sh.mateo.empo\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nEmpo runs RPG Maker and PSDK games that you add yourself, so it works as a player for those titles rather than shipping with any games included.",
       "iconURL": "https://raw.githubusercontent.com/mateo-m/empo-app/b1514e21a66bf5d8a7fa69d639d552b810d84258/ios/Empo/Assets.xcassets/AppIcon.appiconset/empo-1024.png",
       "icon": "https://raw.githubusercontent.com/mateo-m/empo-app/b1514e21a66bf5d8a7fa69d639d552b810d84258/ios/Empo/Assets.xcassets/AppIcon.appiconset/empo-1024.png",
       "tintColor": "db7d2c",
       "versions": [
+        {
+          "version": "0.15.0",
+          "buildVersion": "1035",
+          "date": "2027-01-02",
+          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.15.0/Empo-ios.ipa",
+          "size": 165989946,
+          "minOSVersion": "17.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: sh.mateo.empo\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nEmpo runs RPG Maker and PSDK games that you add yourself, so it works as a player for those titles rather than shipping with any games included."
+        },
         {
           "version": "0.14.5",
           "buildVersion": "1014",
@@ -42,13 +51,13 @@
           "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: sh.mateo.empo\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nEmpo runs RPG Maker and PSDK games that you add yourself, so it works as a player for those titles rather than shipping with any games included."
         }
       ],
-      "version": "0.14.5",
-      "versionDate": "2027-01-01",
+      "version": "0.15.0",
+      "versionDate": "2027-01-02",
       "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: sh.mateo.empo\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nEmpo runs RPG Maker and PSDK games that you add yourself, so it works as a player for those titles rather than shipping with any games included.",
-      "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.14.5/Empo-ios.ipa",
-      "size": 102940069,
+      "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.15.0/Empo-ios.ipa",
+      "size": 165989946,
       "minOSVersion": "17.0",
-      "fullDate": "20270101000000",
+      "fullDate": "20270102000000",
       "type": 1
     }
   ]

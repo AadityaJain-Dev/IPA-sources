@@ -19,11 +19,20 @@
       "bundleID": "dev.bilisail.bilisail",
       "developerName": "CKopoer",
       "subtitle": "BiliSail is a video and live-stream player for watching videos, films, live broadcasts, and courses. It adds multi-tab browsing, on-screen comments…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: dev.bilisail.bilisail\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBiliSail is a video and live-stream player for watching videos, films, live broadcasts, and courses. It adds multi-tab browsing, on-screen comments, cloud watch history, local resume, and a download queue with offline playback.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: dev.bilisail.bilisail\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBiliSail is a video and live-stream player for watching videos, films, live broadcasts, and courses. It adds multi-tab browsing, on-screen comments, cloud watch history, local resume, and a download queue with offline playback.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/icon.webp",
       "tintColor": "f36488",
       "versions": [
+        {
+          "version": "1.3.5",
+          "buildVersion": "4",
+          "date": "2027-01-01",
+          "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.5+4/BiliSail-1.3.5+4-ios-arm64-unsigned.ipa",
+          "size": 32853733,
+          "minOSVersion": "15.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: dev.bilisail.bilisail\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBiliSail is a video and live-stream player for watching videos, films, live broadcasts, and courses. It adds multi-tab browsing, on-screen comments…"
+        },
         {
           "version": "1.3.5",
           "buildVersion": "2",
@@ -55,8 +64,8 @@
       "version": "1.3.5",
       "versionDate": "2027-01-01",
       "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: dev.bilisail.bilisail\n• iOS 15.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nBiliSail is a video and live-stream player for watching videos, films, live broadcasts, and courses. It adds multi-tab browsing, on-screen comments…",
-      "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.5+2/BiliSail-1.3.5+2-ios-arm64-unsigned.ipa",
-      "size": 49595076,
+      "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.5+4/BiliSail-1.3.5+4-ios-arm64-unsigned.ipa",
+      "size": 32853733,
       "minOSVersion": "15.0",
       "fullDate": "20270101000000",
       "type": 1

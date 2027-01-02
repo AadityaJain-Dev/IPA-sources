@@ -18,11 +18,20 @@
       "bundleID": "com.antunes.app",
       "developerName": "Anyu1014",
       "subtitle": "Antunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.antunes.app\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAntunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android. It offers cross-platform search, favorites and playlists, offline playback, lyrics and custom audio sources.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.antunes.app\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAntunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android. It offers cross-platform search, favorites and playlists, offline playback, lyrics and custom audio sources.",
+      "iconURL": "https://raw.githubusercontent.com/Anyu1014/Antunes/c20d6ecbe5c6d5af7c4ac61294261e06c639369e/ios/KumoneIOS/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "icon": "https://raw.githubusercontent.com/Anyu1014/Antunes/c20d6ecbe5c6d5af7c4ac61294261e06c639369e/ios/KumoneIOS/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "2a2936",
       "versions": [
+        {
+          "version": "5.9",
+          "buildVersion": "76",
+          "date": "2027-01-02",
+          "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/5.9/Antunes-5.9.ipa",
+          "size": 15339526,
+          "minOSVersion": "16.0",
+          "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.antunes.app\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAntunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android…"
+        },
         {
           "version": "5.8",
           "buildVersion": "75",
@@ -60,13 +69,13 @@
           "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.antunes.app\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAntunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android…"
         }
       ],
-      "version": "5.8",
-      "versionDate": "2026-12-31",
+      "version": "5.9",
+      "versionDate": "2027-01-02",
       "versionDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: com.antunes.app\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nAntunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android…",
-      "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/5.8/Antunes-5.8.ipa",
-      "size": 14838689,
+      "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/5.9/Antunes-5.9.ipa",
+      "size": 15339526,
       "minOSVersion": "16.0",
-      "fullDate": "20261231000000",
+      "fullDate": "20270102000000",
       "type": 1
     }
   ]

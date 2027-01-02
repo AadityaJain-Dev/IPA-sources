@@ -19,7 +19,7 @@
       "bundleID": "lo.cafe.winston",
       "developerName": "Kinark",
       "subtitle": "Winston is a free, open-source Reddit client for iOS with a native, user-friendly interface built for easy navigation. It is still in development…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: lo.cafe.winston\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWinston is a free, open-source Reddit client for iOS with a native, user-friendly interface built for easy navigation. It is still in development, so expect rough edges.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: lo.cafe.winston\n• iOS 17.0 or later · iPhone, iPad · uses 2 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nWinston is a free, open-source Reddit client for iOS with a native, user-friendly interface built for easy navigation. It is still in development, so expect rough edges.",
       "iconURL": "https://raw.githubusercontent.com/lo-cafe/winston-altstore/main/images/0.png",
       "icon": "https://raw.githubusercontent.com/lo-cafe/winston-altstore/main/images/0.png",
       "tintColor": "9f965b",

@@ -18,7 +18,7 @@
       "bundleID": "io.ankidesk.kioku",
       "developerName": "krmanik",
       "subtitle": "Kioku brings the Anki desktop experience to touch screens, including add-ons and the card browser. It is a port of the desktop app rather than a…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: io.ankidesk.kioku\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKioku brings the Anki desktop experience to touch screens, including add-ons and the card browser. It is a port of the desktop app rather than a mobile-first redesign, so expect a desktop-style interface adapted for touch.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: io.ankidesk.kioku\n• iOS 17.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nKioku brings the Anki desktop experience to touch screens, including add-ons and the card browser. It is a port of the desktop app rather than a mobile-first redesign, so expect a desktop-style interface adapted for touch.",
       "iconURL": "https://raw.githubusercontent.com/krmanik/kioku/e6467d01072258f801bad7e5bf9f024889c3ce10/ios/res/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "icon": "https://raw.githubusercontent.com/krmanik/kioku/e6467d01072258f801bad7e5bf9f024889c3ce10/ios/res/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "tintColor": "2563eb",

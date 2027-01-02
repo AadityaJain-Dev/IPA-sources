@@ -19,7 +19,7 @@
       "bundleID": "org.peonpad.ios",
       "developerName": "chrissotraidis",
       "subtitle": "PeonPad runs Warcraft II on iPad using your own game data, with touch controls built for the tablet. You supply the game files yourself.",
-      "localizedDescription": "⚠ Not made for iPhone\n• Tweaks: none (unmodified app)\n• Bundle ID: org.peonpad.ios\n• iOS 16.0 or later · iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPeonPad runs Warcraft II on iPad using your own game data, with touch controls built for the tablet. You supply the game files yourself.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "⚠ Not made for iPhone\n• Tweaks: none (unmodified app)\n• Bundle ID: org.peonpad.ios\n• iOS 16.0 or later · iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nPeonPad runs Warcraft II on iPad using your own game data, with touch controls built for the tablet. You supply the game files yourself.",
       "iconURL": "https://raw.githubusercontent.com/chrissotraidis/peonpad/e0a08435207a91431186fae776202651d470f5c5/platform/apple/ios/PeonPadAssets.xcassets/AppIcon.appiconset/PeonPadIcon.png",
       "icon": "https://raw.githubusercontent.com/chrissotraidis/peonpad/e0a08435207a91431186fae776202651d470f5c5/platform/apple/ios/PeonPadAssets.xcassets/AppIcon.appiconset/PeonPadIcon.png",
       "tintColor": "000000",

@@ -18,7 +18,7 @@
       "bundleID": "com.roooot.lara",
       "developerName": "Ping-2o",
       "subtitle": "Lara is a small utility app for iOS. This build has been patched with sideload fixers so it installs and runs correctly through sideloading.",
-      "localizedDescription": "• Tweaks: libCylinderTweak, libIconBounceTweak, libSnowTweak, libxpf\n• Bundle ID: com.roooot.lara\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nContains kernel exploit code, the kind jailbreak tools use.\n\nLara is a small utility app for iOS. This build has been patched with sideload fixers so it installs and runs correctly through sideloading.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: libCylinderTweak, libIconBounceTweak, libSnowTweak, libxpf\n• Bundle ID: com.roooot.lara\n• iOS 16.0 or later · iPhone, iPad\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nContains kernel exploit code, the kind jailbreak tools use.\n\nLara is a small utility app for iOS. This build has been patched with sideload fixers so it installs and runs correctly through sideloading.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lara-f2/icon.webp",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lara-f2/icon.webp",
       "tintColor": "1590b3",

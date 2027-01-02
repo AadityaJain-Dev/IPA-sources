@@ -19,7 +19,7 @@
       "bundleID": "org.getlantern.lantern",
       "developerName": "getlantern",
       "subtitle": "Lantern is a nonprofit VPN built to get around censorship and keep your connection private, developed over years of work in heavily restricted…",
-      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.getlantern.lantern\n• iOS 15.6 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLantern is a nonprofit VPN built to get around censorship and keep your connection private, developed over years of work in heavily restricted networks. Pro subscriptions fund access for people who need it most.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+      "localizedDescription": "• Tweaks: none (unmodified app)\n• Bundle ID: org.getlantern.lantern\n• iOS 15.6 or later · iPhone, iPad · uses 3 App IDs\n✔ Verified from the IPA · ipa-sources.aadityajain.dev\n──────────\nLantern is a nonprofit VPN built to get around censorship and keep your connection private, developed over years of work in heavily restricted networks. Pro subscriptions fund access for people who need it most.",
       "iconURL": "https://raw.githubusercontent.com/getlantern/lantern/3a90e59bdfb357ce0861c7395856a627d4b843f7/ios/Runner/Assets.xcassets/AppIcon.appiconset/ItunesArtwork@2x.png",
       "icon": "https://raw.githubusercontent.com/getlantern/lantern/3a90e59bdfb357ce0861c7395856a627d4b843f7/ios/Runner/Assets.xcassets/AppIcon.appiconset/ItunesArtwork@2x.png",
       "tintColor": "00a3b8",
